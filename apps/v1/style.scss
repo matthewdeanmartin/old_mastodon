@@ -1,0 +1,30 @@
+@import '../../upstream/v1/app/javascript/styles/mixins';
+@import '../../upstream/v1/app/javascript/styles/variables';
+@import '../../upstream/v1/app/javascript/styles/reset';
+@import '../../upstream/v1/app/javascript/styles/basics';
+@import '../../upstream/v1/app/javascript/styles/components';
+body.app-body { position: static; }
+#app { height: 100vh; }
+.standalone { display:flex; height:100%; overflow:auto; }
+.standalone aside { width:285px; flex-shrink:0; padding:20px; box-sizing:border-box; }
+.standalone h1 { font-size:24px; margin-bottom:20px; }
+.standalone label { display:block; margin:15px 0; }
+.standalone input { box-sizing:border-box; width:100%; padding:10px; }
+.standalone button { cursor:pointer; padding:10px; margin:5px 0; }
+.standalone footer { margin-top:25px; display:grid; gap:12px; }
+.standalone .column { min-width:320px; max-width:600px; flex:1; }
+.standalone .column-header { padding:18px; }
+.standalone .scrollable { overflow:auto; flex:1; }
+.standalone .status__avatar { position:static; float:left; margin-right:10px; }
+.standalone .status__content { clear:both; padding-top:12px; }
+.standalone a { color:#9baec8; }
+.standalone [role=alert] { padding:12px; color:#ffb4b4; }
+@media(max-width:650px) { .standalone { display:block; height:auto; } .standalone aside { width:auto; } .standalone .column { min-height:65vh; max-width:none; } }
+
+.standalone aside { font-size:1rem; line-height:1.5; }
+.standalone input, .standalone button { font:inherit; }
+.standalone aside button, .standalone .column > button, .standalone .scrollable > button { background:#595fac; color:white; border:0; border-radius:4px; }
+.standalone button:disabled { opacity:.6; cursor:wait; }
+.standalone .column { width:auto; }
+.standalone .status { padding:16px; }
+.standalone a:focus-visible, .standalone button:focus-visible { outline:2px solid white; outline-offset:3px; }

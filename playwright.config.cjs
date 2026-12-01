@@ -1,0 +1,10 @@
+const { defineConfig } = require('@playwright/test');
+const { resolve } = require('node:path');
+module.exports = defineConfig({
+  testDir:'./tests/e2e', workers:1, retries:0,
+  use:{ baseURL:'http://127.0.0.1:4187/old_mastodon/', browserName:'chromium', trace:'retain-on-failure' },
+  webServer:[
+    { command:'node scripts/serve.mjs', url:'http://127.0.0.1:4187/old_mastodon/', reuseExistingServer:false },
+    { command:`uv run --no-dev --project ${process.env.MASTODON_MOCK_PROJECT || '../mastodon_mock'} --frozen mastodon_mock serve --in-memory --port 3199`, url:'http://127.0.0.1:3199/api/v1/instance', env:{PYTHONUTF8:'1', UV_PROJECT_ENVIRONMENT:resolve('.test-venv')}, reuseExistingServer:false, timeout:120000 }
+  ]
+});

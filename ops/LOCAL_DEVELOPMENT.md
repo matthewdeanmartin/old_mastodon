@@ -1,0 +1,42 @@
+# Local development and tests
+
+The production build is static JavaScript/CSS/HTML. There is no Ruby runtime.
+Node builds with esbuild and Dart Sass. The initial toolchain uses React 16.14
+and Redux 3; v1's original components remain compatible, while later components
+need React fragments. Every app has separate source and adapters. Do not upgrade
+major dependencies without exercising all four versions.
+
+```sh
+npm ci
+npx playwright install chromium
+make test
+make serve
+```
+
+Open http://127.0.0.1:4187/old_mastodon/v1/ . The test configuration launches
+the sibling `../mastodon_mock` with uv, its frozen lock, UTF-8 mode and disposable
+in-memory state on port 3199. It does not modify the sibling repository or use
+its Angular UI. Both ports must be free; tests never reuse an unknown server.
+
+Playwright tests use real HTTP and the mock's OAuth account picker. Its permissive
+OAuth implementation does not establish production PKCE enforcement. The client
+sends S256 PKCE and checks state/expiry, but real mastodon.social login still needs
+an owner-run check. No production account has been used during development.
+
+Session credentials are tab-scoped in sessionStorage; app registration credentials
+exist only for the pending OAuth exchange and are removed on callback. No secret
+is compiled into the bundle. Log out clears local credentials; it does not revoke
+the grant at the instance. The current preview requests only `read` scope.
+
+The test harness currently covers sign-in, home timeline, content warnings,
+refresh persistence, instance settings links, logout, invalid sign-in input, expired-session recovery, the picker and mobile overflow.
+Posting, notifications, media rendering, streaming and the remaining historical
+screens are pending. Links open the full instance interface in the meantime.
+
+`npm audit` is part of dependency-change verification. Immutable 3.8.4 fixes
+advisories in the original 3.x line. A node-fetch 2.7.0 override prevents reintroducing an affected legacy
+transitive dependency; the browser transport uses native fetch.
+
+The source snapshots remain byte-identical to upstream. `npm run verify:upstream`
+checks them against the reference Git checkout. The local server deliberately
+serves only the Pages project prefix to catch accidental root-relative paths.

@@ -1,0 +1,44 @@
+{
+  "name": "old_mastodon",
+  "version": "1.0.0",
+  "description": "Historical Mastodon frontends adapted for GitHub Pages and current instances.",
+  "private": true,
+  "overrides": {
+    "node-fetch": "2.7.0"
+  },
+  "license": "AGPL-3.0",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "test": "playwright test",
+    "verify:upstream": "node scripts/verify-upstream.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/matthewdeanmartin/old_mastodon.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/matthewdeanmartin/old_mastodon/issues"
+  },
+  "homepage": "https://github.com/matthewdeanmartin/old_mastodon#readme",
+  "dependencies": {
+    "classnames": "2.5.1",
+    "detect-passive-events": "1.0.5",
+    "dompurify": "3.5.0",
+    "immutable": "3.8.4",
+    "prop-types": "15.8.1",
+    "react": "16.14.0",
+    "react-dom": "16.14.0",
+    "react-immutable-proptypes": "2.2.0",
+    "react-intl": "2.9.0",
+    "react-redux": "5.1.2",
+    "redux": "3.7.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "esbuild": "0.28.2",
+    "sass": "1.108.2"
+  }
+}

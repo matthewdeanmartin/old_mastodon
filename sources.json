@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/mastodon/mastodon",
+  "versions": {
+    "v1": { "tag": "v1.6.1", "commit": "4c14ff659b8a03c69123ef7b78f4db5c137deeb0" },
+    "v2": { "tag": "v2.9.4", "commit": "9bace2dd88d127d396794375c8fcb2132619a799" },
+    "v3": { "tag": "v3.5.19", "commit": "e9123ad691727ffec3672ff3912ef56e67c930ef" },
+    "v4": { "tag": "v4.0.15", "commit": "e5726d211fd3dc1d640f202e808e25891d765586" }
+  }
+}

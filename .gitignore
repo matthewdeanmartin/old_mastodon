@@ -1,3 +1,11 @@
+node_modules/
+.test-server/
+.test-venv/
+dist/
+test-results/
+playwright-report/
+log/
+.env
 *.gem
 *.rbc
 /.config

@@ -1,0 +1,2 @@
+# Preserve imported Git blob bytes across Windows checkouts.
+upstream/** -text

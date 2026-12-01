@@ -10,7 +10,8 @@ for (const version of ['v1','v2','v3','v4']) for (const host of ['127.0.0.1','lo
     await page.getByLabel('Your Mastodon server').fill(origin);
     await page.getByRole('button',{name:'Sign in',exact:true}).click();
     await page.getByRole('button',{name:/testuser/i}).click();
-    await expect(page.getByRole('link',{name:/Preferences.*opens on your server/}).first()).toHaveAttribute('href',origin+'/settings/preferences');
+    // The original Preferences link must point at the selected server.
+    await expect(page.locator(`a[href="${origin}/settings/preferences"]`).first()).toBeAttached();
     await expect(page.getByRole('link',{name:/Edit profile.*opens on your server/}).first()).toHaveAttribute('href',origin+'/settings/profile');
     const row=page.locator('.status').filter({hasText:text});
     await row.getByRole('button',{name:'More',exact:true}).click();

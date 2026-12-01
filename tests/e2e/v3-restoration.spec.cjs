@@ -40,7 +40,7 @@ for(const version of ['v2','v3','v4']) {
     await page.goto(version+'/');
     await page.evaluate(({version,origin})=>sessionStorage.setItem('old-mastodon:'+version+':session',JSON.stringify({origin,token:'mock_token',scope:'read'})),{version,origin});
     await page.reload();
-    await expect(page.getByRole('alert')).toContainText('Sign in again to authorize');
+    await expect(page.getByRole('alert')).toContainText('Please sign in again');
     await expect(page.getByRole('button',{name:'Sign in',exact:true})).toBeEnabled();
   });
 }

@@ -24,9 +24,9 @@ for(const version of ['v1','v2','v3','v4']) {
       await login(page,version);
       const row=page.locator('.status').filter({hasText:'Future content'});
       await expect(row).toContainText('This post quotes another post.');
-      await expect(row).toContainText('unsupported media');
+      await expect(row).toContainText("media this version can't show");
       await expect(row.getByRole('link',{name:'opens on your server',exact:true})).toHaveAttribute('href',origin+'/@testuser/'+post.id);
-      await expect(page.locator('.notification--server-only')).toContainText('future_notification');
+      await expect(page.locator('.notification--server-only')).toContainText("notification this version can't show");
       await expect(page.locator('.notification--server-only a')).toHaveAttribute('href',origin+'/notifications');
       await expect(page.getByText('SECRET QUOTE MUST NOT RENDER')).toHaveCount(0);
       expect(await page.evaluate(()=>window.compromised)).toBeUndefined();

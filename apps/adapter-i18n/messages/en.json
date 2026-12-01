@@ -23,7 +23,7 @@
   "old_mastodon.server_link.title": "{title} (opens on your server)",
   "old_mastodon.server_notification.summary": "{name} sent you a notification this version can't show.",
   "old_mastodon.session.declined": "Sign-in was cancelled.",
-  "old_mastodon.session.https_required": "Enter your server's address, for example mastodon.social.",
+  "old_mastodon.session.https_required": "Enter your server's address, for example mastodon.social. It must use a secure (https) connection.",
   "old_mastodon.session.invalid_app": "Your server didn't accept the sign-in request. Please try again later.",
   "old_mastodon.session.no_pending": "That sign-in has expired. Please sign in again.",
   "old_mastodon.session.no_token": "Your server didn't finish signing you in. Please try again.",

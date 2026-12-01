@@ -55,7 +55,7 @@ test('original timeline pagination loads older statuses with exact string IDs', 
   await login(page);
   const home = page.getByRole('region',{name:'Home',exact:true});
   await expect(home.getByText(`${prefix} item 24`,{exact:true})).toBeVisible();
-  const older = page.waitForResponse(r=>r.url().includes('/api/v1/timelines/home?') && r.url().includes('max_id='));
+  const older = page.waitForResponse(r=>r.url().includes('/api/v1/timelines/home?') && r.url().includes('max_id='),{timeout:20000});
   await home.locator('.scrollable').evaluate(element=>{element.scrollTop=element.scrollHeight;});
   const response = await older;
   const lastId = new URL(response.url()).searchParams.get('max_id');

@@ -48,6 +48,6 @@ test('old read-only preview sessions require fresh authorization', async ({page}
   await page.goto('v1/');
   await page.evaluate(() => sessionStorage.setItem('old-mastodon:v1:session',JSON.stringify({origin:'http://127.0.0.1:3199',token:'mock_token',scope:'read'})));
   await page.reload();
-  await expect(page.getByRole('alert')).toContainText('Sign in again to authorize');
+  await expect(page.getByRole('alert')).toContainText('Please sign in again');
   await expect(page.getByRole('button',{name:'Sign in',exact:true})).toBeEnabled();
 });

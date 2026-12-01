@@ -114,7 +114,8 @@ for(const version of ['v1','v2','v3','v4']) {
     stream.send(JSON.stringify({event:'update',payload:JSON.stringify({...post,content:'<p>Sanitized stream fixture</p><img src=x onerror="window.compromised=true">'})}));
     await expect(page.locator('.status').filter({hasText:'Sanitized stream fixture'})).toBeVisible();
     stream.send(JSON.stringify({event:'notification',payload:JSON.stringify({id:'119999999999999998',type:'future_notification',account:post.account,created_at:new Date().toISOString()})}));
-    await expect(page.locator('.notification--server-only').filter({hasText:'future_notification'})).toBeVisible();
+    // The newest notification is listed first.
+    await expect(page.locator('.notification--server-only').filter({hasText:"notification this version can't show"}).first()).toBeVisible();
     expect(await page.evaluate(()=>window.compromised)).toBeUndefined();
     expect(errors).toEqual([]);
   });

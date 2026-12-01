@@ -47,7 +47,7 @@ test('rejects insecure remote instances', async ({page}) => {
   await page.goto(version + '/');
   await page.getByLabel('Your Mastodon server').fill('http://example.org');
   await page.getByRole('button', {name:'Sign in', exact:true}).click();
-  await expect(page.getByRole('alert')).toContainText('HTTPS');
+  await expect(page.getByRole('alert')).toContainText('https');
 });
 test('rejects a callback with mismatched state', async ({page}) => {
   await page.goto(version + '/');

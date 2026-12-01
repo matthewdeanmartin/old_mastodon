@@ -175,31 +175,35 @@ Batch acceptance and publication evidence for Sprints 10–12 is recorded in
 [HARDENING.md](../ops/HARDENING.md), including the local follow-up for list-write
 and v1 timeline-reopening races. Original interfaces remain separate.
 
-## Sprint 13 — live-instance acceptance and release readiness
+## Sprint 13 — adapter translations and session isolation
 
-Planned: [detailed scope and acceptance](SPRINT_13.md). Verify account/instance
-isolation, local layout and language preferences, browser coverage and owner
-live-instance results. Integrate supplied reviewed translations using
-[the handoff](../ops/TRANSLATION_HANDOFF.md); existing locale loading is already
-implemented. Prepare a traceable Pages candidate and rollback record. Publication
-requires the owner's explicit instruction.
+In progress: [detailed scope](SPRINT_13.md). Move the port's own labels into a
+shared adapter catalog that adds to the upstream catalogs and never replaces
+them, for a separate translation agent to fill. Review session and preference
+isolation in code.
 
-## Sprint 14 — remaining historical workflows
+## Sprint 14 — work against the current server
 
-Planned: [detailed scope and acceptance](SPRINT_14.md). Cover original audio/video
-and OCR capabilities, conversations, list contents, stream filtering combinations
-and bounded reconciliation of missed edits/deletions. Record capabilities separately
-for each historical baseline and distinguish real mock behavior from fixtures.
-Keep server-only features as explicit selected-instance handoffs.
+Planned: [detailed scope](SPRINT_14.md). Audit each version's API use against the
+server mastodon.social runs now (5.x) and fix differences in the adapters. No new
+features in old versions and no offline reconciliation.
 
-## Sprint 15 — incremental transport extraction
+## Sprint 15 — Mastodon 4.3 and 5.x baselines
 
-Planned, gated: [detailed scope and acceptance](SPRINT_15.md). After the independent
-interfaces meet the extraction gate, move equivalent WebSocket lifecycle behavior
-behind the existing per-version adapters. Preserve normalization, polling contracts,
-stores, reducers, routes, catalogs and screens. Prove isolation and behavior parity
-before removing duplicate transport code. Further service extraction is a separate
-decision; rebranding and UI merging remain out of scope.
+Proposed: [outline](SPRINT_15.md). Add the highest 4.3.x patch release and the
+latest 5.x release as new independent apps. v4 stays at 4.0.15. Running 5.x
+against older 4.x servers is a later, separate spec.
+
+## Sprint 16 — incremental transport extraction
+
+Planned, gated: [detailed scope](SPRINT_16.md). After all six apps exist, move
+equivalent WebSocket lifecycle behavior behind the per-version adapters. Preserve
+normalization, polling contracts, stores, reducers, routes, catalogs and screens.
+
+## Sprint 17 — integration tests and release acceptance
+
+Planned, last: [detailed scope](SPRINT_17.md). Firefox-only Playwright suite
+against the mock, owner live checks on mastodon.social, and the release record.
 
 ## Working rules
 

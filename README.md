@@ -69,6 +69,18 @@ about 60,000 in v4.
 | v4 | 4.0.15 (2022) | A navigation panel in single-column mode, the new logo, about and privacy-policy pages, a filters UI, choosing which languages to see, and the "interact from your own server" dialog. Visually close to v3, and adds post editing. |
 
 The major visual redesign arrived in Mastodon 4.3 (2024), after the v4.0 baseline.
+Interfaces based on the latest 4.3.x and 5.x releases are planned.
+
+## Compatibility
+
+Each interface is the old frontend made to work with the Mastodon server that
+people actually use today. mastodon.social runs 5.x in 2026. Old interfaces don't
+gain newer features; anything they can't show links to your server instead.
+
+| Interface | Current server (5.x) | Older servers |
+|---|---|---|
+| v1–v4 | The goal; in progress. | Not a goal. |
+| 4.3 and 5.x (planned) | The goal. | Maybe someday: the 5.x interface for people whose server still runs 4.x. |
 
 ## License
 

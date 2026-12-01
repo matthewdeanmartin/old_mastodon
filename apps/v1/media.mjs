@@ -1,3 +1,4 @@
+import { t } from '../adapter-i18n/intl.mjs';
 // Keep the historical upload UI; adapt only the current asynchronous API.
 export async function uploadMedia(client, file, onUploadProgress, wait = ms => new Promise(resolve => setTimeout(resolve, ms))) {
   const data = new FormData();
@@ -10,5 +11,5 @@ export async function uploadMedia(client, file, onUploadProgress, wait = ms => n
     await wait(1000);
     response = await client.get(`/api/v1/media/${encodeURIComponent(id)}`);
   }
-  throw new Error('Media is still processing. Please try uploading again.');
+  throw new Error(t('old_mastodon.media.processing'));
 }

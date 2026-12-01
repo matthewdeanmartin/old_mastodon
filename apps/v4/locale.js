@@ -3,8 +3,9 @@ import englishData from 'react-intl/locale-data/en';
 import englishMessages from './frontend/mastodon/locales/en.json';
 import {setLocale} from './frontend/mastodon/locales';
 import catalogs from 'old-mastodon:locales';
+import {adapterEnglish,setAdapterLocale} from '../adapter-i18n/intl.mjs';
 export {catalogs};
-export let locale='en',messages=englishMessages,languageError=false;
+export let locale='en',messages={...englishMessages,...adapterEnglish},languageError=false;
 const preferenceKey='old-mastodon:v4:locale';
 
 export function matchLocale(preference) {
@@ -49,8 +50,12 @@ export async function initializeLocale() {
       const url=new URL('locales/'+locale+'.js',new URL('./',location.href));
       const pack=await import(url.href);
       localeData=pack.localeData;
-      messages={...englishMessages,...Object.fromEntries(Object.entries(pack.messages).filter(([,text])=>typeof text==='string' && text.trim()))};
-    } catch {locale='en';messages=englishMessages;languageError=true;}
+      // Additive order: upstream English, upstream locale, repairs of malformed
+      // historical strings, then the port's own labels (prefixed keys only).
+      const usable=Object.fromEntries(Object.entries(pack.messages).filter(([,text])=>typeof text==='string' && text.trim()));
+      messages={...englishMessages,...usable,...(pack.overrides || {}),...adapterEnglish,...(pack.adapterMessages || {})};
+      setAdapterLocale(locale,pack.adapterMessages);
+    } catch {locale='en';messages={...englishMessages,...adapterEnglish};languageError=true;setAdapterLocale('en',{});}
   }
   addLocaleData(localeData);
   setLocale({localeData,messages});

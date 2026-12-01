@@ -2,7 +2,9 @@
 
 The owner requested reuse of historical translations, with new translation work
 handed off rather than authored during the port. Do not rewrite the frozen upstream
-catalogs or generate translations automatically.
+catalogs. As of 2026-12-01 the owner assigns adapter-label translation to a
+separate translation agent. Its output is an additive overlay labelled as machine
+translation; see [Sprint 13.2](../spec/SPRINT_13.md).
 
 ## What already works
 
@@ -29,26 +31,64 @@ the application. The browser loads only the selected pack; English fallback is
 bundled. Document lang/dir and the original body.rtl styles follow the selection.
 No shared runtime client was introduced.
 
-## Work to hand off
+## Work to hand off (for the translation agent)
 
-1. Extract the port's new English labels into an adapter-message catalog outside
-   frontend/. Give them stable identifiers, then supply reviewed translations.
-   Begin with Russian. Reuse a historical message only when its meaning matches;
-   a posting-language control is not an interface-language control.
-2. Cover main.jsx (sign-in, loading, authorization explanation, footer),
-   language-select.jsx (Language, Interface language, Browser preference, load
-   failure, Retry), layout-switch.jsx, server-link.jsx,
-   server-notification.jsx, compatibility.js and session.js error messages in
-   each apps/v1–v4 directory. The root site/index.html also needs a separate
-   localization pass. Those additions currently remain English.
-3. Repair the historical malformed messages listed below as reviewed overrides
-   outside the original trees. Preserve all ICU argument names, plural/select
-   branches and escaping. Compare with the same version's en.json; newer Mastodon
-   catalogs can use different identifiers or placeholders.
-4. Supply reviewed formatting data where noted below. Do not invent plural rules
-   or treat English fallback as complete language support.
-5. Return the catalogs, reviewer/language information, placeholder checks and
-   screenshots. Commit/push only when the owner explicitly asks; no co-signatures.
+The port's own labels are now in one shared English catalog,
+`apps/adapter-i18n/messages/en.json`. It covers the sign-in screen, loading text,
+footer, language picker, layout switch, server links, the embed dialog, newer-
+notification and post notices, the rate-limit message and session errors, for all
+four versions. The root picker page (`site/index.html`) is not included yet.
+
+### Adding translations
+
+1. Create `apps/adapter-i18n/messages/<code>.json`. Use the upstream catalog code
+   exactly as its file is named under `apps/vN/frontend/mastodon/locales/` (for
+   example `ru`, `pt-BR`, `zh-TW`, `sr-Latn`). One file serves every version that
+   has that catalog. Begin with Russian.
+2. Copy keys from `en.json` and translate the values. Leave a key out rather than
+   copying the English text; missing keys fall back to English one at a time.
+3. Keep every ICU argument name (`{version}`, `{status}`, `{seconds}`, `{title}`,
+   `{name}`, `{type}`) exactly as in English. For plurals, keep the argument and
+   use that language's categories, for example Russian `one`, `few`, `many`,
+   `other`.
+4. Never edit anything under `apps/vN/frontend/` or `upstream/`, and never add a
+   key without the `old_mastodon.` prefix. The build rejects files that break
+   these rules.
+5. Run `npm run build` and `node --test tests/unit/*.test.mjs`. A build failure
+   lists each bad key and the reason.
+6. These are machine translations. Record each language here as
+   "machine-translated, unreviewed". Don't describe a language as reviewed or
+   complete.
+
+### Repairing malformed historical strings
+
+To fix a historical string listed below, add
+`apps/vN/locale-overrides/<code>.json` for that version:
+
+```json
+{
+  "status.example": {
+    "message": "Corrected text with the same {placeholders}",
+    "reason": "Historical entry had an unbalanced brace."
+  }
+}
+```
+
+The key must exist in that version's upstream `en.json`, the ICU arguments must
+match it, and `reason` is required. The upstream JSON stays untouched; the build
+records repaired keys under `overridden` in `dist/vN/locales/validation.json`.
+
+### Still to do
+
+- Supply formatting data where noted below. Do not invent plural rules or treat
+  English fallback as complete language support.
+- Commit or push only when the owner explicitly asks; no co-signatures.
+
+### Translation status
+
+| Code | Status |
+|---|---|
+| (none yet) | |
 
 ## Historical malformed strings
 

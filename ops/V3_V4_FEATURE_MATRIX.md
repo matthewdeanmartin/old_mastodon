@@ -70,3 +70,6 @@ checkout; tests start the sibling mock server through its frozen uv environment.
 Review images under test-results for restored layouts, media, polls and pinned
 columns. Release gates remain open for streaming, the listed cases and live
 instance validation; successful mock tests do not establish production parity.
+
+Current-server API differences, adapter fixes and deprecated endpoints are listed
+in [CURRENT_SERVER_AUDIT.md](CURRENT_SERVER_AUDIT.md).

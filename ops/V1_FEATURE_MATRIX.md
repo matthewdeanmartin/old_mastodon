@@ -59,3 +59,6 @@ For the next streaming task, use the documented
 [WebSocket authentication options](https://docs.joinmastodon.org/methods/streaming/#websocket)
 and avoid putting access tokens in URLs. Keep these changes per version until
 the four original applications are working independently.
+
+Current-server API differences, adapter fixes and deprecated endpoints are listed
+in [CURRENT_SERVER_AUDIT.md](CURRENT_SERVER_AUDIT.md).

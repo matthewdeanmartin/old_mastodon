@@ -1,5 +1,6 @@
-import { withCompatibilityNotice, respectRateLimit, rememberRateLimit } from './compatibility';
+import { withCompatibilityNotice, respectRateLimit, rememberRateLimit, SUPPORTED_NOTIFICATION_TYPES } from './compatibility';
 import axios from 'axios';
+import { t } from '../adapter-i18n/intl.mjs';
 import { isBlurhashValid } from 'blurhash';
 import DOMPurify from 'dompurify';
 import LinkHeader from 'http-link-header';
@@ -23,8 +24,11 @@ export default function api(getState) {
   client.interceptors.request.use(config => {
     respectRateLimit(config);
     const url = new URL(config.url, session.origin);
-    if (url.origin !== session.origin) throw new Error('Refusing to send credentials to another instance.');
+    if (url.origin !== session.origin) throw new Error(t('old_mastodon.api.wrong_instance'));
     if (url.pathname === '/api/v1/search') url.pathname = '/api/v2/search';
+    if ((config.method || 'get') === 'get' && /^\/api\/v1\/notifications(\/[^/]+)?$/.test(url.pathname) && !url.pathname.endsWith('/unread_count') && !url.searchParams.has('supported_types[]')) {
+      for (const type of SUPPORTED_NOTIFICATION_TYPES) url.searchParams.append('supported_types[]', type);
+    }
     if (config.method === 'put' && url.pathname.startsWith('/api/v1/media/') && config.data && !(config.data instanceof FormData)) {
       config.data = new URLSearchParams(config.data);
     }

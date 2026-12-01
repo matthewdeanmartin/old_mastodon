@@ -31,3 +31,6 @@ successful build with a complete port.
 Sprint 05 supplies a tested daily-use candidate. Its release gate remains open
 until the remaining rows are resolved or explicitly accepted as limitations.
 Do not describe mock coverage as proof of complete live-server compatibility.
+
+Current-server API differences, adapter fixes and deprecated endpoints are listed
+in [CURRENT_SERVER_AUDIT.md](CURRENT_SERVER_AUDIT.md).

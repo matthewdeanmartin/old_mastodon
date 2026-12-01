@@ -1,5 +1,6 @@
 import ServerLink from './server-link';
 import LanguageSelect from './language-select';
+import {t} from '../adapter-i18n/intl.mjs';
 import {initializeLocale,locale} from './locale';
 import React from 'react';
 import ReactDOM from 'react-dom';
@@ -16,15 +17,15 @@ class SignIn extends React.Component {
     catch(error) { this.setState({busy:false,error:error.message}); }
   };
   render() {
-    return <main className="login"><h1>Old Mastodon v2</h1><p>Mastodon 2.9.4 · application restoration in progress</p>
-      <LanguageSelect/><form onSubmit={this.submit}><label>Instance<input required value={this.state.instance} onChange={e => this.setState({instance:e.target.value})} /></label><button className="button" disabled={this.state.busy}>Sign in</button></form>
+    return <main className="login"><h1>Old Mastodon v2</h1><p>{t('old_mastodon.sign_in.subtitle',{version:'2.9.4'})}</p>
+      <LanguageSelect/><form onSubmit={this.submit}><label>{t('old_mastodon.sign_in.instance')}<input required value={this.state.instance} onChange={e => this.setState({instance:e.target.value})} /></label><button className="button" disabled={this.state.busy}>{t('old_mastodon.sign_in.submit')}</button></form>
       {this.state.error && <p role="alert">{this.state.error}</p>}
-      <p>You authorize access on your instance. Your password stays there.</p><a href="../">Choose a version</a>
+      <p>{t('old_mastodon.sign_in.password_note')}</p><a href="../">{t('old_mastodon.sign_in.choose_version')}</a>
     </main>;
   }
 }
 const showLogin = error => ReactDOM.render(<SignIn error={error}/>,mount);
-ReactDOM.render(<p role="status">Loading…</p>,mount);
+ReactDOM.render(<p role="status">{t('old_mastodon.loading')}</p>,mount);
 initializeLocale().then(()=>restore()).then(async session => {
   if (!session) {showLogin(); return;}
   const account = normalizeResponse(await json(session.origin,'/api/v1/accounts/verify_credentials',{headers:{Authorization:`Bearer ${session.token}`}}));
@@ -54,5 +55,5 @@ initializeLocale().then(()=>restore()).then(async session => {
     const next={...store.getState().get('settings').toJS(),pagesAdvancedLayout:!advanced};
     localStorage.setItem(settingsKey(),JSON.stringify(next)); location.reload();
   };
-  ReactDOM.render(<div className="historical-app"><Mastodon locale={locale}/><footer className="version-tools"><LanguageSelect/><ServerLink path="/settings/preferences" /><a href="../">Switch version</a><span>v2.9.4 · restoration in progress</span><button onClick={toggleLayout}>{advanced ? 'Use single-column layout' : 'Use advanced layout'}</button><a href="https://github.com/matthewdeanmartin/old_mastodon">Source</a></footer></div>,mount);
+  ReactDOM.render(<div className="historical-app"><Mastodon locale={locale}/><footer className="version-tools"><LanguageSelect/><ServerLink path="/settings/preferences" /><a href="../">{t('old_mastodon.footer.switch_version')}</a><span>{t('old_mastodon.footer.status',{version:'2.9.4'})}</span><button onClick={toggleLayout}>{advanced ? t('old_mastodon.footer.use_single_column') : t('old_mastodon.footer.use_advanced')}</button><a href="https://github.com/matthewdeanmartin/old_mastodon">{t('old_mastodon.footer.source')}</a></footer></div>,mount);
 }).catch(error => {sessionStorage.removeItem('old-mastodon:v2:session');showLogin(error.message);});

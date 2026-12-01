@@ -2,9 +2,12 @@ import { normalizeResponse } from './api';
 
 let discovery;
 async function streamingURL(origin) {
-  if (!discovery) discovery = fetch(new URL('/api/v1/instance', origin), {signal:AbortSignal.timeout(10000)})
-    .then(response => { if (!response.ok) throw new Error('No instance discovery'); return response.json(); })
-    .then(instance => instance.urls?.streaming_api || origin)
+  // /api/v1/instance is deprecated; prefer v2 and keep v1 for older servers.
+  const fetchInstance = path => fetch(new URL(path, origin), {signal:AbortSignal.timeout(10000)})
+    .then(response => { if (!response.ok) throw new Error('No instance discovery'); return response.json(); });
+  if (!discovery) discovery = fetchInstance('/api/v2/instance')
+    .then(instance => instance.configuration?.urls?.streaming || Promise.reject(new Error('No v2 streaming URL')))
+    .catch(() => fetchInstance('/api/v1/instance').then(instance => instance.urls?.streaming_api || origin))
     .catch(() => origin);
   const url = new URL(await discovery);
   if (url.protocol === 'https:') url.protocol = 'wss:';

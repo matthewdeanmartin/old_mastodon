@@ -14,7 +14,8 @@
     "test": "node --test tests/unit/*.test.mjs && playwright test",
     "verify:upstream": "node scripts/verify-upstream.mjs",
     "report:compatibility": "node scripts/compatibility-report.mjs",
-    "install:v5": "cd apps/v5 && YARN_ENABLE_SCRIPTS=false npx --yes @yarnpkg/cli-dist@4.18.1 install --immutable"
+    "install:v5": "cd apps/v5 && YARN_ENABLE_SCRIPTS=false npx --yes @yarnpkg/cli-dist@4.18.1 install --immutable",
+    "install:v4.3": "cd apps/v4.3 && YARN_ENABLE_SCRIPTS=false npx --yes @yarnpkg/cli-dist@4.5.0 install --immutable"
   },
   "repository": {
     "type": "git",

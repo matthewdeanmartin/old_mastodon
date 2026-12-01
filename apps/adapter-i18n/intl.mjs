@@ -2,8 +2,15 @@
 // "old_mastodon." and never replace an upstream Mastodon catalog entry.
 // Translations are loaded with the selected upstream locale pack; any missing
 // key falls back to English individually.
-import IntlMessageFormat from 'intl-messageformat';
+import * as messageFormatModule from 'intl-messageformat';
 import english from './messages/en.json' with {type:'json'};
+
+// Each version bundles its own intl-messageformat: v2 (v1–v4, CommonJS whose
+// export is the class), v10 (4.3, CommonJS with a named export) or v11 (5.0, ESM).
+const namespaceDefault=messageFormatModule.default;
+const IntlMessageFormat=messageFormatModule.IntlMessageFormat
+  || namespaceDefault?.IntlMessageFormat
+  || (typeof namespaceDefault==='function' ? namespaceDefault : namespaceDefault?.default);
 
 let locale='en';
 let translated={};

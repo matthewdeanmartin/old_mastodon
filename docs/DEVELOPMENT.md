@@ -32,6 +32,15 @@ npm run serve
 Open http://127.0.0.1:4187/old_mastodon/v1/ . Browser tests use Playwright and the
 sibling `../mastodon_mock` server. See [local development](../ops/LOCAL_DEVELOPMENT.md).
 
+## Mastodon 4.3 (v4.3)
+
+4.3 is built like v5, in its own Yarn workspace (`apps/v4.3`, 4.3's own lockfile,
+`npm run install:v4.3`), with its source at `apps/v4.3/app/javascript`. Its
+original Webpack 4 build does not run cleanly on current Node, so
+`scripts/build-v43.mjs` builds the same source with esbuild and reproduces what
+the frontend needs from `config/webpack` (path aliases, SVGR icons, asset files,
+Tesseract files and the build-time emoji table). Its adapters match v5's.
+
 ## Mastodon 5.0 (v5)
 
 v5 is built differently from v1–v4. Mastodon 5.0 uses React 19, TypeScript and
@@ -49,8 +58,8 @@ listed under `v5` in `ops/frontend-patches.json`.
 
 ## Upstream sources
 
-The five independent source baselines are Mastodon v1.6.1, v2.9.4, v3.5.19,
-v4.0.15, displayed as v1–v4, plus v5.0.0-beta.1 as v5. Exact commits are recorded in
+The six independent source baselines are Mastodon v1.6.1, v2.9.4, v3.5.19,
+v4.0.15, displayed as v1–v4, v4.3.23 as v4.3, and v5.0.0-beta.1 as v5. Exact commits are recorded in
 [sources.json](../sources.json). `upstream/` contains untouched frontend source,
 the original dependency locks and build references. Do not install or run those
 historical packages directly. The adaptations live separately under `apps/v1`

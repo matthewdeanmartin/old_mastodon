@@ -1,7 +1,7 @@
 # Sprint 15 — Mastodon 4.3 and 5.x baselines
 
-Status: 5.0 beta imported and running locally as v5 (2026-12-01), uncommitted.
-4.3.x not started. Owner decisions, 2026-12-01:
+Status: done locally (2026-12-01): 4.3.23 runs as v4.3 and the 5.0 beta as v5.
+Browser acceptance is Sprint 17. Owner decisions, 2026-12-01:
 
 - Add them after Sprints 13 and 14, as new picker entries. v4 stays at 4.0.15.
 - Use the highest 4.3.x patch tag, not 4.3.0. 4.3 is the first release with
@@ -33,14 +33,23 @@ importing anything.
   - Streaming against the mock fails: 5.0 connects to `/api/v1/streaming/`
     (trailing slash, channels sent as messages), which `scripts/mock_streaming.py`
     does not bridge. Real Mastodon servers support it.
-  - Embed dialog calls the private `/api/web/embeds` endpoint; push
-    notification settings call `/api/web/push_subscriptions`. Both need a link to
-    the server, as in v1–v4.
-  - Links inside posts to the user's own server open in a new tab instead of
-    in the app (5.0 compares link hosts with the page's host).
+  - Fixed: the embed dialog now links to the server instead of calling the
+    private `/api/web/embeds` endpoint (v4.3 and v5).
+  - Not a gap: push settings only appear after a service-worker push
+    subscription, which is never registered here, so `/api/web/push_subscriptions`
+    is not called. Links in posts behave as on the server.
   - Default layout is single-column, like 5.0 itself; the Old Mastodon line
     offers multi-column.
-- 4.3.x (v4.3.23 at last check) is still to do.
+
+## v4.3 status (2026-12-01)
+
+- Imported v4.3.23 (efb25b6a), including its Yarn patch file; verified.
+- Own Yarn workspace; built with esbuild (`scripts/build-v43.mjs`) because
+  Webpack 4 does not run cleanly on current Node.
+- One-off Firefox check against mastodon_mock: sign-in, home timeline, composer,
+  navigation and the footer with the Old Mastodon line; no page errors or failed
+  requests. Streaming has the same mock limitation as v5.
+- Patches are listed under `v4.3` in `ops/frontend-patches.json`.
 
 ## Later, not in this sprint
 

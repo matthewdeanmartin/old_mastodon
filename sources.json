@@ -17,6 +17,26 @@
       "tag": "v4.0.15",
       "commit": "e5726d211fd3dc1d640f202e808e25891d765586"
     },
+    "v4.3": {
+      "tag": "v4.3.23",
+      "commit": "efb25b6aa2014201b04f25c390ad1f516a3ff52d",
+      "paths": [
+        "app/javascript",
+        "package.json",
+        "yarn.lock",
+        ".yarnrc.yml",
+        ".yarn/patches",
+        "streaming/package.json",
+        "config/webpack",
+        "tsconfig.json",
+        "babel.config.js",
+        ".browserslistrc",
+        "LICENSE",
+        "public/emoji",
+        "public/sounds",
+        "public/ocr"
+      ]
+    },
     "v5": {
       "tag": "v5.0.0-beta.1",
       "commit": "08b05423b5e1f8c6c57a10d49760fd0ecd8846f4",

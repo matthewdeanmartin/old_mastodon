@@ -190,7 +190,7 @@ features in old versions and no offline reconciliation.
 
 ## Sprint 15 — Mastodon 4.3 and 5.x baselines
 
-Proposed: [outline](SPRINT_15.md). Add the highest 4.3.x patch release and the
+Done locally 2026-12-01: [details](SPRINT_15.md). Add the highest 4.3.x patch release and the
 latest 5.x release as new independent apps. v4 stays at 4.0.15. Running 5.x
 against older 4.x servers is a later, separate spec.
 

@@ -36,7 +36,8 @@ jobs:
           path: .test-server
           persist-credentials: false
       - run: npm ci
-      # Mastodon 5.0 has its own pinned Yarn workspace (apps/v5); install scripts stay off.
+      # Mastodon 4.3 and 5.0 have their own pinned Yarn workspaces; install scripts stay off.
+      - run: npm run install:v4.3
       - run: npm run install:v5
       - run: npx playwright install --with-deps chromium
       - run: npm run build

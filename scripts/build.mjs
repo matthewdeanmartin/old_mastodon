@@ -5,11 +5,12 @@ import { resolve } from 'node:path';
 import { v1Compat } from './v1-compat.mjs';
 import { modernCompat } from './modern-compat.mjs';
 import { buildLocales, loadAdapterCatalogs } from './locales.mjs';
+import { buildV43 } from './build-v43.mjs';
 import { buildV5 } from './build-v5.mjs';
 const versions = JSON.parse(readFileSync('sources.json', 'utf8')).versions;
 const adapterCatalogs = loadAdapterCatalogs(Object.keys(versions));
 for (const version of Object.keys(versions)) {
-  if (version === 'v5') continue; // Built with Mastodon's own toolchain below.
+  if (version === 'v4.3' || version === 'v5') continue; // Own workspaces, built below.
   const out = `dist/${version}`;
   const app = resolve(`apps/${version}`);
   mkdirSync(`${out}/styles`, { recursive: true });
@@ -41,6 +42,7 @@ for (const version of Object.keys(versions)) {
   writeFileSync(`${out}/index.html`, readFileSync(`${app}/index.html`, 'utf8').replace('./style.css', './styles/style.css'));
   console.log(`Built ${version} (${versions[version].tag})`);
 }
+await buildV43();
 buildV5();
 cpSync('LICENSE', 'dist/LICENSE');
 cpSync('site/index.html', 'dist/index.html');

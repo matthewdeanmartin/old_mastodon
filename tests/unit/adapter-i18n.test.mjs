@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createRequire} from 'node:module';
 import {build} from 'esbuild';
-import {loadAdapterCatalogs,validateAdapterCatalogs,validateOverrides,messageArguments,localeInventory} from '../../scripts/locales.mjs';
+import {frontendRoot,loadAdapterCatalogs,validateAdapterCatalogs,validateOverrides,messageArguments,localeInventory} from '../../scripts/locales.mjs';
 
 const require=createRequire(import.meta.url);
 const versions=['v1','v2','v3','v4'];
@@ -14,7 +14,7 @@ test('the shipped adapter catalogs are valid and additive',()=>{
   const {english:shipped}=loadAdapterCatalogs(versions);
   assert.ok(Object.keys(shipped).length>0);
   for(const version of versions) {
-    const upstream=JSON.parse(readFileSync(`${version==='v5'?'apps/v5/app/javascript':`apps/${version}/frontend`}/mastodon/locales/en.json`,'utf8'));
+    const upstream=JSON.parse(readFileSync(`${frontendRoot(version)}/mastodon/locales/en.json`,'utf8'));
     for(const key of Object.keys(shipped)) {
       assert.ok(key.startsWith('old_mastodon.'),key);
       assert.ok(!(key in upstream),`${key} shadows a ${version} upstream message`);

@@ -1,0 +1,17 @@
+// Mastodon 4.3's default theme, plus the sign-in screen and this site's controls.
+@import 'application';
+
+.login { max-width:420px; margin:12vh auto; padding:24px; font-size:16px; line-height:1.6; }
+.login h1 { font-size:28px; margin-bottom:16px; }
+.login label { display:block; margin:20px 0; }
+.login input { display:block; box-sizing:border-box; padding:12px; width:100%; font:inherit; }
+.login a { color:#9baec8; }
+.login [role=alert] { color:#ffb4b4; }
+
+.server-only-hint { font-size:0.85em; }
+.pages-version-links { margin-top:8px; }
+.pages-link-button { background:none; border:0; padding:0; color:inherit; font:inherit; text-decoration:underline; cursor:pointer; }
+.pages-language-select { display:inline-block; }
+.pages-language-select select { max-width:16rem; padding:.25rem; color:#fff; background:#282c37; border:1px solid #9baec8; font:inherit; }
+.pages-language-select--compact select { max-width:11rem; padding:0; color:inherit; background:transparent; border:0; border-bottom:1px dotted currentColor; cursor:pointer; }
+.pages-language-select--compact option { color:#d9e1e8; background:#282c37; }

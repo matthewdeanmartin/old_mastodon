@@ -60,8 +60,8 @@ maintainer notes are in [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
 
 ## The versions
 
-The baselines are Mastodon releases v1.6.1, v2.9.4, v3.5.19, v4.0.15 and
-v5.0.0-beta.1.
+The baselines are Mastodon releases v1.6.1, v2.9.4, v3.5.19, v4.0.15, v4.3.23
+and v5.0.0-beta.1.
 Each one is a separate copy of that release's frontend source, not one interface
 adapted to different server APIs.
 
@@ -77,10 +77,10 @@ about 60,000 in v4.
 | v2 | 2.9.4 (2019) | Adds the single-column layout and the advanced-interface choice, plus lists, direct messages, search, the emoji picker, keyboard shortcuts, onboarding and domain blocks. |
 | v3 | 3.5.19 (2022) | Adds Explore, the profile directory, bookmarks, the audio player, picture-in-picture video and follow suggestions, plus general polish. |
 | v4 | 4.0.15 (2022) | A navigation panel in single-column mode, the new logo, about and privacy-policy pages, a filters UI, choosing which languages to see, and the "interact from your own server" dialog. Visually close to v3, and adds post editing. |
+| v4.3 | 4.3.23 (2024) | Mastodon's big redesign: new icons, a reworked compose box and navigation, and a cleaner, more modern look. Starts in single-column mode, as 4.3 did. |
 | v5 | 5.0.0-beta.1 (2026) | Mastodon's current redesign: a new navigation sidebar, custom feeds, quote posts and a light theme that follows your system. A beta, so expect rough edges. |
 
 The major visual redesign arrived in Mastodon 4.3 (2024), after the v4.0 baseline.
-An interface based on the latest 4.3.x release, Mastodon's first big redesign, is planned.
 
 ## Compatibility
 
@@ -92,7 +92,7 @@ gain newer features; anything they can't show links to your server instead.
 |---|---|---|
 | v1–v4 | The goal; in progress. | Not a goal. |
 | v5 | The goal. | Maybe someday: the 5.0 interface for people whose server still runs 4.x. |
-| 4.3 (planned) | The goal. | Not a goal. |
+| v4.3 | The goal. | Not a goal. |
 
 ## License
 

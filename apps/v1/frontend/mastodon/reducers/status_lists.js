@@ -43,7 +43,7 @@ const appendToList = (state, listType, statuses, next) => {
 
 const prependOneToList = (state, listType, status) => {
   return state.update(listType, listMap => listMap.withMutations(map => {
-    map.set('items', map.get('items').unshift(status.get('id')));
+    map.set('items', map.get('items').filter(id => id !== status.get('id')).unshift(status.get('id')));
   }));
 };
 

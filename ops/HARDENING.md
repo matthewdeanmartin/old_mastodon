@@ -1,8 +1,10 @@
 # Compatibility hardening candidate
 
-Sprints 10–12, 2026-12-01, based on repository HEAD 94903b5. Changes are local;
-publication and authenticated live-account acceptance remain separate. All four
-original applications and styles are retained.
+Sprints 10–12, 2026-12-01. The owner committed and pushed the main implementation
+as e3f0e0b; its Pages build and deployment succeeded. Subsequent regression fixes
+and these acceptance notes remain local until separately committed and published.
+Authenticated live-account acceptance remains separate. All four original
+applications and styles are retained.
 
 ## Behavior
 
@@ -22,6 +24,9 @@ original applications and styles are retained.
   The original
   error surface explains the delay. Writes are never automatically retried; drafts
   survive rate limits and offline failures for explicit resubmission.
+- Delayed successful favourite/bookmark/pin responses cannot duplicate an item
+  already returned by a list fetch. This race caused a prior Linux Pages test
+  failure; a deterministic regression reproduces it against the original reducers.
 - Original follow-request authorization/rejection works in all four versions.
   Original list membership add/remove and persistence works in v2–v4.
 

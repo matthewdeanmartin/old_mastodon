@@ -68,6 +68,7 @@ export function refreshTimeline(timelineId, path, params = {}) {
   return function (dispatch, getState) {
     const timeline = getState().getIn(['timelines', timelineId], ImmutableMap());
 
+    console.log('DEBUG refresh', timelineId, JSON.stringify(timeline.toJS()));
     if (timeline.get('isLoading') || timeline.get('online')) {
       return;
     }

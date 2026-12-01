@@ -33,6 +33,7 @@
     "mastodon/features/ui/util/react_router_helpers.js": "Pass location to the original route switch.",
     "mastodon/middleware/sounds.js": "Explicitly disable unported sounds.",
     "mastodon/reducers/compose.js": "Do not insert or remove missing legacy media text URLs.",
+    "mastodon/reducers/status_lists.js": "Deduplicate delayed successful favourite/bookmark/pin writes when a list fetch already contains the item.",
     "mastodon/reducers/timelines.js": "Preserve streaming arrivals during initial HTTP loads and deduplicate reconnect responses without numeric ID conversion.",
     "mastodon/stream.js": "Resolve the independent authenticated WebSocket transport with reconnect and polling fallback."
   },
@@ -61,6 +62,7 @@
     "mastodon/features/ui/components/navigation_panel.js": "Resolve server-only navigation on the selected instance, preserving original controls.",
     "mastodon/features/ui/index.js": "Guard the original wrapped ref during unmount with the supported React Redux version.",
     "mastodon/middleware/sounds.js": "Disable audio notifications until their browser permission and delivery flow is ported.",
+    "mastodon/reducers/status_lists.js": "Deduplicate delayed successful favourite/bookmark/pin writes when a list fetch already contains the item.",
     "mastodon/settings.js": "Namespace tag-history storage by frontend version, account and instance.",
     "mastodon/storage/db.js": "Namespace the original IndexedDB cache by frontend version, account and instance.",
     "mastodon/storage/modifier.js": "Namespace cached account data by frontend version, account and instance.",
@@ -93,6 +95,7 @@
     "mastodon/features/ui/components/link_footer.js": "Resolve server-only links on the selected instance and expose a clearly labeled local layout switch.",
     "mastodon/features/ui/components/navigation_panel.js": "Resolve server-only navigation on the selected instance, preserving original controls.",
     "mastodon/middleware/sounds.js": "Disable audio notifications until their browser permission and delivery flow is ported.",
+    "mastodon/reducers/status_lists.js": "Deduplicate delayed successful favourite/bookmark/pin writes when a list fetch already contains the item.",
     "mastodon/settings.js": "Namespace tag-history storage by frontend version, account and instance.",
     "mastodon/storage/db.js": "Namespace the original IndexedDB cache by frontend version, account and instance.",
     "mastodon/storage/modifier.js": "Namespace cached account data by frontend version, account and instance.",
@@ -136,6 +139,7 @@
     "mastodon/features/ui/components/navigation_panel.js": "Resolve server-only navigation on the selected instance, preserving original controls.",
     "mastodon/features/ui/components/sign_in_banner.js": "Make server-only controls explicit links to the selected instance, preserving surrounding UI.",
     "mastodon/middleware/sounds.js": "Disable audio notifications until their browser permission and delivery flow is ported.",
+    "mastodon/reducers/status_lists.js": "Deduplicate delayed successful favourite/bookmark/pin writes when a list fetch already contains the item.",
     "mastodon/settings.js": "Namespace original tag-history and banner storage by frontend version, account and instance.",
     "mastodon/stream.js": "Resolve the independent authenticated WebSocket transport with reconnect and polling fallback.",
     "mastodon/utils/log_out.js": "End the tab-local OAuth session from the original logout confirmation."

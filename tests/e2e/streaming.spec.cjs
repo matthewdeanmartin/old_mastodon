@@ -1,6 +1,7 @@
 const {test,expect}=require('@playwright/test');
 const origin='http://127.0.0.1:3199',headers={Authorization:'Bearer mock_token'};
 async function login(page,version) {
+  page.on('console',msg=>{if(msg.text().startsWith('DEBUG')) console.log(msg.text());});
   await page.addInitScript(()=>{
     const Native=window.WebSocket;
     window.streams=[];

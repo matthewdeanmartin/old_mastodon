@@ -1,4 +1,5 @@
 import api from '../api';
+import { uploadMedia } from '../../../media.mjs';
 
 import {
   updateTimeline,
@@ -149,15 +150,10 @@ export function uploadCompose(files) {
 
     dispatch(uploadComposeRequest());
 
-    let data = new FormData();
-    data.append('file', files[0]);
-
-    api(getState).post('/api/v1/media', data, {
-      onUploadProgress: function (e) {
-        dispatch(uploadComposeProgress(e.loaded, e.total));
-      },
-    }).then(function (response) {
-      dispatch(uploadComposeSuccess(response.data));
+    uploadMedia(api(getState), files[0], e => {
+      dispatch(uploadComposeProgress(e.loaded, e.total));
+    }).then(function (media) {
+      dispatch(uploadComposeSuccess(media));
     }).catch(function (error) {
       dispatch(uploadComposeFail(error));
     });

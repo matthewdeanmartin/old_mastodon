@@ -39,11 +39,20 @@ Adaptations:
   mobile tab updates under the current build/runtime combination.
 - scroll.jsx bridges the unpublished historical router-scroll fork without
   changing the original scrollable child markup.
-- Home/notifications use the upstream 20-second polling fallback. Authenticated
-  WebSocket streaming and public-timeline polling remain Sprint 02 work.
+- Home/notifications and local/federated/hashtag timelines use the upstream
+  20-second polling fallback. Authenticated WebSocket streaming remains open.
+- media.mjs uses POST /api/v2/media and polls processing attachments, with a
+  bounded wait and the original error notice. Missing legacy text URLs no longer
+  insert `null` into the draft. The original upload controls are retained.
+- Status cards come from the current status response instead of the removed
+  /api/v1/statuses/:id/card endpoint.
 
-Known limits: the full daily-use matrix is not validated yet. Media uploads,
-alt text, reports, search, follow/mute/block, pinned/reordered columns and large-ID
-fixtures need explicit end-to-end coverage. Sounds and push registration are not
-enabled. Existing upstream help links still need the link audit in Sprint 03.
-No automated write touches a real instance. Live account checks remain separate.
+The working v1 copy now has 318 unchanged and 30 modified original files.
+[frontend-patches.json](frontend-patches.json) records each changed path and its
+reason. `npm test` fails on undocumented source changes, missing files or changes
+to original styles, and runs the browser suite against the real mock server.
+
+See [V1_FEATURE_MATRIX.md](V1_FEATURE_MATRIX.md) for checked workflows and open
+release work. No automated write touches a real instance. The owner confirmed
+that deployed v1 loads with the expected deck layout; live workflow testing is
+still separate from mock coverage.

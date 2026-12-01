@@ -3,6 +3,9 @@ import {
   updateTimeline,
   deleteFromTimelines,
   refreshHomeTimeline,
+  refreshCommunityTimeline,
+  refreshPublicTimeline,
+  refreshHashtagTimeline,
   connectTimeline,
   disconnectTimeline,
 } from './timelines';
@@ -19,6 +22,7 @@ export function connectTimelineStream (timelineId, path, pollingRefresh = null) 
     let polling = null;
 
     const setupPolling = () => {
+      if (polling) return;
       polling = setInterval(() => {
         pollingRefresh(dispatch);
       }, 20000);
@@ -88,7 +92,7 @@ function refreshHomeTimelineAndNotification (dispatch) {
 }
 
 export const connectUserStream = () => connectTimelineStream('home', 'user', refreshHomeTimelineAndNotification);
-export const connectCommunityStream = () => connectTimelineStream('community', 'public:local');
-export const connectMediaStream = () => connectTimelineStream('community', 'public:local');
-export const connectPublicStream = () => connectTimelineStream('public', 'public');
-export const connectHashtagStream = (tag) => connectTimelineStream(`hashtag:${tag}`, `hashtag&tag=${tag}`);
+export const connectCommunityStream = () => connectTimelineStream('community', 'public:local', dispatch => dispatch(refreshCommunityTimeline()));
+export const connectMediaStream = () => connectCommunityStream();
+export const connectPublicStream = () => connectTimelineStream('public', 'public', dispatch => dispatch(refreshPublicTimeline()));
+export const connectHashtagStream = (tag) => connectTimelineStream(`hashtag:${tag}`, `hashtag&tag=${tag}`, dispatch => dispatch(refreshHashtagTimeline(tag)));

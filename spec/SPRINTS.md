@@ -1,10 +1,10 @@
 # Restore the actual historical applications
 
-The published preview is a scaffold, not a completed port. Its custom home-feed
-shell does not meet the preservation goal. Replace it with the upstream application
-tree; do not expand the scaffold into another bespoke client.
+v1 now publishes the copied upstream application. v2–v4 still use the original
+preview scaffold and await restoration. Replace those shells with their upstream
+application trees; do not expand them into bespoke clients.
 
-## Sprint 01 — v1 application restoration (implemented locally)
+## Sprint 01 — v1 application restoration (published)
 
 Mount upstream `features/ui`, reducers, actions, composer, navigation, columns and
 screens. Replace only server integration boundaries: initial state, authentication,
@@ -25,7 +25,9 @@ exercise original navigation, refresh, composer submission and status detail.
 The root picker is absent from the authenticated UI; only a small footer link
 remains. The copied v1 frontend has 323 byte-identical files and 25 modified files.
 The other three editable frontend copies are byte-identical to their baselines
-and still await application restoration. These changes are not yet published.
+and still await application restoration. Published as dc28b74 on 2026-12-01;
+both Actions workflows passed. The owner confirmed the deployed v1 loads and
+looks like the original multi-column interface. Broader live testing continues.
 
 ## Sprint 02 — v1 daily-use behavior
 
@@ -35,6 +37,14 @@ removed endpoints and current response shapes. Test large string IDs, pagination
 polling/reconnection, empty/error states and OAuth permission upgrades. Write only
 to mastodon_mock in automated tests. No disabled controls masquerading as features.
 
+In progress: original reply/CW/privacy, keyboard submission, image upload/removal,
+favourite/boost and undo, search/profile, follow/unfollow, mute/unmute, block/unblock,
+notifications, pagination and expired-token draft retention have mock coverage.
+All browser fixtures use 18-digit IDs and enforce OAuth scopes. Media now uses
+the asynchronous v2 endpoint; the null text-URL and removed card endpoint are
+adapted. Local/federated/hashtag polling has been connected. Streaming and the
+remaining daily-use cases remain open; see [the matrix](../ops/V1_FEATURE_MATRIX.md).
+
 ## Sprint 03 — v1 preservation and release gate
 
 Compare the actual upstream component hierarchy and original styles to the port.
@@ -42,6 +52,14 @@ Check pinned/reordered columns, keyboard use, mobile tabs, emoji/media and every
 server-only link. Add regression screenshots and an explicit feature matrix.
 Publish a candidate only when the original workflows are usable; label remaining
 unsupported features precisely. Owner checks the live account flow.
+
+In progress: original column pin/move/unpin persistence, keyboard posting,
+emoji loading/insertion and active instance links have browser checks. A source
+preservation test requires every original file and documents all modified paths;
+all original styles remain byte-identical. Desktop/mobile screenshot capture
+exists, with pinned-column and emoji captures added. These are review artifacts,
+not yet cross-platform pixel baselines. Release remains a candidate until the
+open matrix rows are resolved or explicitly accepted as limitations.
 
 ## Sprint 04 — v2 application restoration
 

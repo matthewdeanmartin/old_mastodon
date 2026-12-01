@@ -31,8 +31,14 @@ v2–v4 still request read only.
 
 The test harness currently covers sign-in, home timeline, content warnings,
 refresh persistence, instance settings links, logout, invalid sign-in input, expired-session recovery, the picker and mobile overflow.
-v1 now mounts the copied original application and tests original composer writes
-and status detail against the mock. The remaining daily-use matrix is pending.
+v1 mounts the copied original application. The expanded suite covers replies,
+CW/privacy, image uploads, favourite/boost, profile relationships, pagination,
+notifications, pinned columns, emoji and failed-write draft retention. See
+[the feature matrix](V1_FEATURE_MATRIX.md) for exact scope and remaining gaps.
+The mock fixtures enforce OAuth scopes and generate 18-digit IDs through a
+test-only launcher, exposing precision bugs that smaller mock IDs would hide.
+Node's built-in test runner checks asynchronous media and source preservation
+before Playwright. All original source patches are listed in frontend-patches.json.
 v2–v4 are still scaffolds. See V1_PORT.md and spec/SPRINTS.md.
 
 `npm audit` is part of dependency-change verification. Immutable 3.8.4 fixes

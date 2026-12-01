@@ -12,12 +12,13 @@ export function fetchStatusCard(id) {
 
     dispatch(fetchStatusCardRequest(id));
 
-    api(getState).get(`/api/v1/statuses/${id}/card`).then(response => {
-      if (!response.data.url) {
+    // The separate card endpoint was removed; cards now belong to the status.
+    api(getState).get(`/api/v1/statuses/${id}`).then(response => {
+      if (!response.data.card || !response.data.card.url) {
         return;
       }
 
-      dispatch(fetchStatusCardSuccess(id, response.data));
+      dispatch(fetchStatusCardSuccess(id, response.data.card));
     }).catch(error => {
       dispatch(fetchStatusCardFail(id, error));
     });

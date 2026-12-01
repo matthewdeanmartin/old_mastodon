@@ -5,9 +5,10 @@ Historical Mastodon frontends adapted for GitHub Pages and current instances.
 The first published release was a login/home-feed scaffold, not a complete port.
 Work now follows [the restoration sprints](spec/SPRINTS.md): full editable frontend
 copies live under apps/v1/frontend through apps/v4/frontend. The v1 original
-application is restored locally, including its composer, navigation, desktop
+application is published on Pages, including its composer, navigation, desktop
 columns and mobile tabs. v2–v4 still use the earlier scaffold while awaiting
-their restoration sprints. See [v1 port details](ops/V1_PORT.md).
+their restoration sprints. Sprints 2 and 3 are in progress; see the
+[v1 feature matrix](ops/V1_FEATURE_MATRIX.md) and [port details](ops/V1_PORT.md).
 
 Run `npm ci`, `npm run build`, then `npm run serve`; open
 http://127.0.0.1:4187/old_mastodon/v1/ . Browser tests use Playwright and the sibling

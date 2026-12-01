@@ -1,0 +1,17 @@
+[[seed.accounts]]
+username = "testuser"
+display_name = "Test User"
+access_token = "mock_token"
+
+[[seed.accounts]]
+username = "alice"
+display_name = "Alice Example"
+access_token = "alice_mock_token"
+
+[[seed.accounts]]
+username = "bob"
+display_name = "Bob Example"
+access_token = "bob_mock_token"
+[auth]
+enforce_scopes = true
+

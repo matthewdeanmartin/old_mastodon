@@ -1,2 +1,3 @@
 # Preserve imported Git blob bytes across Windows checkouts.
 upstream/** -text
+apps/*/frontend/** -text

@@ -25,6 +25,10 @@ when it retains the intended UI. Preserve upstream license and attribution.
 
 ## Phases and completion gates
 
+The concrete execution plan is now [SPRINTS.md](SPRINTS.md). The first published
+preview did not satisfy UI preservation; restoring the copied applications takes
+priority over expanding those preview shells.
+
 1. **Source foundation (started):** import frontend trees and build references
    from pinned commits; retain original yarn locks as historical evidence, not
    as approval to run obsolete dependencies. Add provenance verification.

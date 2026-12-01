@@ -26,12 +26,14 @@ an owner-run check. No production account has been used during development.
 Session credentials are tab-scoped in sessionStorage; app registration credentials
 exist only for the pending OAuth exchange and are removed on callback. No secret
 is compiled into the bundle. Log out clears local credentials; it does not revoke
-the grant at the instance. The current preview requests only `read` scope.
+the grant at the instance. v1 now requests read/write/follow; old read-only sessions require reauthorization.
+v2–v4 still request read only.
 
 The test harness currently covers sign-in, home timeline, content warnings,
 refresh persistence, instance settings links, logout, invalid sign-in input, expired-session recovery, the picker and mobile overflow.
-Posting, notifications, media rendering, streaming and the remaining historical
-screens are pending. Links open the full instance interface in the meantime.
+v1 now mounts the copied original application and tests original composer writes
+and status detail against the mock. The remaining daily-use matrix is pending.
+v2–v4 are still scaffolds. See V1_PORT.md and spec/SPRINTS.md.
 
 `npm audit` is part of dependency-change verification. Immutable 3.8.4 fixes
 advisories in the original 3.x line. A node-fetch 2.7.0 override prevents reintroducing an affected legacy

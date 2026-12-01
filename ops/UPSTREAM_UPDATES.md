@@ -35,15 +35,13 @@ The build toolchain and tests may be shared without merging the independent apps
 
 ## Current adaptation inventory
 
-- Each app imports its own original Column, Avatar and DisplayName components.
-- v1 imports original StatusContent directly. v2–v4 keep a copy with relative
-  imports adjusted and same-origin links redirected to the selected instance.
-  v4's legacy injectIntl decorator is expressed as a normal function call.
-- The initial-state shim disables autoplay and translation until those features
-  are ported. Polls have an explicit instance fallback. The overall shell is a
-  minimal preview, not yet the complete historical multi-column interface.
-- React 16.14 is used by the initial common build toolchain because later source
-  components use fragments; v1's original components pass on this runtime too.
-- Historical yarn locks are evidence, not executable dependency policies. The
-  root package-lock.json is the active build lock. No upstream lifecycle scripts
-  are run by the build.
+Each release has a full editable copy of app/javascript under apps/vN/frontend.
+Use `node scripts/source-diff.mjs` to list changes relative to the immutable
+snapshot; use `git diff --no-index` on the two directories to inspect those edits.
+The v1 original application is mounted; v2–v4 are still awaiting restoration.
+See V1_PORT.md for the exact boundary adapters and spec/SPRINTS.md for progress.
+
+Historical yarn locks are evidence, not executable dependency policies. The root
+package-lock.json is the active build lock. No upstream lifecycle scripts run.
+The original source's dependency assumptions are handled by the build compiler;
+there are no hidden textual source rewrites during compilation.

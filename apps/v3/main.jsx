@@ -5,9 +5,9 @@ import { Provider, connect } from 'react-redux';
 import { IntlProvider } from 'react-intl';
 import { fromJS } from 'immutable';
 import DOMPurify from 'dompurify';
-import Column from '../../upstream/v3/app/javascript/mastodon/components/column';
-import Avatar from '../../upstream/v3/app/javascript/mastodon/components/avatar';
-import DisplayName from '../../upstream/v3/app/javascript/mastodon/components/display_name';
+import Column from './frontend/mastodon/components/column';
+import Avatar from './frontend/mastodon/components/avatar';
+import DisplayName from './frontend/mastodon/components/display_name';
 import StatusContent from './status-content';
 import { json, signIn, restore, logout } from './session';
 

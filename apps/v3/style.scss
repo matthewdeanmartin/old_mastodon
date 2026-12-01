@@ -1,8 +1,8 @@
-@import '../../upstream/v3/app/javascript/styles/mastodon/mixins';
-@import '../../upstream/v3/app/javascript/styles/mastodon/variables';
-@import '../../upstream/v3/app/javascript/styles/mastodon/reset';
-@import '../../upstream/v3/app/javascript/styles/mastodon/basics';
-@import '../../upstream/v3/app/javascript/styles/mastodon/components';
+@import './frontend/styles/mastodon/mixins';
+@import './frontend/styles/mastodon/variables';
+@import './frontend/styles/mastodon/reset';
+@import './frontend/styles/mastodon/basics';
+@import './frontend/styles/mastodon/components';
 body.app-body { position: static; }
 #app { height: 100vh; }
 .standalone { display:flex; height:100%; overflow:auto; }

@@ -2,10 +2,12 @@
 
 Historical Mastodon frontends adapted for GitHub Pages and current instances.
 
-All four standalone timeline previews build and run without Ruby. Each uses its
-own original React components and styles with a static entry point. Sign-in and
-timeline reading are implemented; the full historical interfaces are still being ported.
-See [the phased plan](spec/PLAN.md) for scope and acceptance gates.
+The first published release was a login/home-feed scaffold, not a complete port.
+Work now follows [the restoration sprints](spec/SPRINTS.md): full editable frontend
+copies live under apps/v1/frontend through apps/v4/frontend. The v1 original
+application is restored locally, including its composer, navigation, desktop
+columns and mobile tabs. v2–v4 still use the earlier scaffold while awaiting
+their restoration sprints. See [v1 port details](ops/V1_PORT.md).
 
 Run `npm ci`, `npm run build`, then `npm run serve`; open
 http://127.0.0.1:4187/old_mastodon/v1/ . Browser tests use Playwright and the sibling

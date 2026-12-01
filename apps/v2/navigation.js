@@ -1,3 +1,4 @@
+import { t } from '../adapter-i18n/intl.mjs';
 import { logout } from './session';
 export function instanceUrl(path) {
   const session = JSON.parse(sessionStorage.getItem('old-mastodon:v2:session'));
@@ -11,3 +12,6 @@ export function installLogout() {
     }
   },true);
 }
+
+// Suffix for links that leave this page for the user's own server.
+export const serverHint = () => t('old_mastodon.server_link.hint');

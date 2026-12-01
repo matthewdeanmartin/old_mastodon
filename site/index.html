@@ -1,16 +1,32 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Explore historical Mastodon interfaces with your current account. Four independent previews based on Mastodon v1 through v4."><title>Old Mastodon — choose an interface</title><link rel="stylesheet" href="./picker.css"></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Use your Mastodon account with the web interface from an earlier version of Mastodon."><title data-i18n="page_title">Old Mastodon: Mastodon the way it used to look</title><link rel="stylesheet" href="./picker.css"><script defer src="./picker.js"></script></head>
 <body><main>
-<header><p class="eyebrow">Historical interfaces · current accounts</p><h1>Old Mastodon</h1><p class="intro">A place to revisit earlier Mastodon interfaces, connected to your instance today.</p><p>Choose a version, enter your instance (such as mastodon.social), and sign in there. Your account and posts stay on your instance. This site is a static client, not a Mastodon server.</p></header>
-<section aria-labelledby="versions"><h2 id="versions">Choose your version</h2><p>Each version has its own frontend and sign-in session. All four versions now run their original applications, including their composers and navigation. v2, v3 and v4 offer their original single-column and advanced layouts. In v2–v4, use “Layout on this device” in Getting started or the navigation footer to switch layouts. That choice is saved here separately from your server’s web-interface setting. Compatibility work is still in progress. Server-only features show “Visit your server for that” and link to the instance you signed in with.</p>
+<header>
+<nav class="picker-languages" aria-label="Language / Язык"><a href="?lang=en" lang="en" hreflang="en" aria-current="page">English</a><a href="?lang=ru" lang="ru" hreflang="ru">Русский</a></nav>
+<h1>Old Mastodon</h1>
+<p class="intro" data-i18n="tagline">Use your Mastodon account with the web interface from an earlier version of Mastodon.</p>
+<p data-i18n="how_it_works">Pick a version and sign in with your own Mastodon server. Your posts, follows and settings stay on your server; nothing is stored here.</p>
+</header>
+<section aria-labelledby="versions"><h2 id="versions" data-i18n="pick_version">Pick a version</h2>
 <div class="versions">
-<a class="card" href="./v1/"><span class="version">v1</span><h3>The early interface</h3><p>Based on Mastodon 1.6.1.</p><span>Open v1 preview</span></a>
-<a class="card" href="./v2/"><span class="version">v2</span><h3>The second generation</h3><p>Based on Mastodon 2.9.4.</p><span>Open v2 preview</span></a>
-<a class="card" href="./v3/"><span class="version">v3</span><h3>The v3 years</h3><p>Based on Mastodon 3.5.19.</p><span>Open v3 preview</span></a>
-<a class="card" href="./v4/"><span class="version">v4</span><h3>The original v4 release line</h3><p>Based on Mastodon 4.0.15.</p><span>Open v4 preview</span></a>
+<a class="card" href="./v1/"><span class="version">v1</span><h3 data-i18n="v1_when">2017 · Mastodon 1.6</h3><p data-i18n="v1_what">The original multi-column look.</p><span data-i18n="v1_cta">Open v1</span></a>
+<a class="card" href="./v2/"><span class="version">v2</span><h3 data-i18n="v2_when">2019 · Mastodon 2.9</h3><p data-i18n="v2_what">Adds the single-column layout, lists and direct messages.</p><span data-i18n="v2_cta">Open v2</span></a>
+<a class="card" href="./v3/"><span class="version">v3</span><h3 data-i18n="v3_when">2022 · Mastodon 3.5</h3><p data-i18n="v3_what">Adds Explore, bookmarks and the audio player.</p><span data-i18n="v3_cta">Open v3</span></a>
+<a class="card" href="./v4/"><span class="version">v4</span><h3 data-i18n="v4_when">2022 · Mastodon 4.0</h3><p data-i18n="v4_what">Adds post editing and the redesigned navigation.</p><span data-i18n="v4_cta">Open v4</span></a>
+<a class="card" href="./v5/"><span class="version">v5</span><h3 data-i18n="v5_when">2026 · Mastodon 5.0 (beta)</h3><p data-i18n="v5_what">The newest Mastodon design.</p><span data-i18n="v5_cta">Open v5</span></a>
 </div></section>
-<section class="notice" aria-labelledby="branding"><h2 id="branding">Rebranding is planned</h2><p>“Old Mastodon” is a working name. I’m planning a distinct project name and identity, including replacing logos used as this app’s branding. That work has not happened yet. The aim is to preserve the historical layouts and behavior while making the project’s independence clear.</p><p>Original copyright notices, license information, and source credits will stay. Read Mastodon’s <a href="https://joinmastodon.org/trademark">trademark policy</a> and <a href="https://joinmastodon.org/branding">brand toolkit</a>.</p></section>
-<section><h2>What comes next</h2><p>All four original interfaces now run independently. Next, expand live-instance acceptance and cover the remaining historical workflows. A shared service layer can follow once the interfaces are stable. v5 is outside this project’s current scope.</p><p>The historical source versions stay pinned. Compatibility fixes will be tested against all four previews so an API change does not silently redesign an older interface.</p></section>
-<footer><p>This site is not affiliated with or endorsed by Mastodon GmbH or Mastodon Inc.</p><nav aria-label="Project links"><a href="https://github.com/matthewdeanmartin/old_mastodon">Source and development plan</a><a href="./LICENSE">AGPLv3 license</a></nav><p>Derived from Mastodon source code. Copyright belongs to the original contributors and authors of subsequent changes.</p></footer>
+<section aria-labelledby="good-to-know">
+<h2 id="good-to-know" data-i18n="good_to_know">Good to know</h2>
+<ul>
+<li data-i18n="tip_server_links">Some things, like editing your profile or account settings, still happen on your server. Those links say “opens on your server”.</li>
+<li data-i18n="tip_controls">To switch to another version, change the layout or pick a display language, use the “Old Mastodon” line at the bottom of the menu.</li>
+<li data-i18n="tip_sign_out">Each version signs in separately. Signing out only signs out this browser tab. To remove access completely, go to your server’s settings and remove “Old Mastodon” from your authorized apps.</li>
+</ul>
+</section>
+<footer>
+<p data-i18n="affiliation">This site is not affiliated with or endorsed by Mastodon GmbH or Mastodon Inc.</p>
+<nav aria-label="Project links" data-i18n-label="project_links"><a data-i18n="source_code" href="https://github.com/matthewdeanmartin/old_mastodon">Source code</a><a data-i18n="license" href="./LICENSE">AGPLv3 license</a></nav>
+<p data-i18n="credits">Built from Mastodon’s open-source code. Copyright belongs to Mastodon’s contributors.</p>
+</footer>
 </main></body></html>

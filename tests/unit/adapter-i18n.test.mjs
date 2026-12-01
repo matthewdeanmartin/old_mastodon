@@ -14,7 +14,7 @@ test('the shipped adapter catalogs are valid and additive',()=>{
   const {english:shipped}=loadAdapterCatalogs(versions);
   assert.ok(Object.keys(shipped).length>0);
   for(const version of versions) {
-    const upstream=JSON.parse(readFileSync(`apps/${version}/frontend/mastodon/locales/en.json`,'utf8'));
+    const upstream=JSON.parse(readFileSync(`${version==='v5'?'apps/v5/app/javascript':`apps/${version}/frontend`}/mastodon/locales/en.json`,'utf8'));
     for(const key of Object.keys(shipped)) {
       assert.ok(key.startsWith('old_mastodon.'),key);
       assert.ok(!(key in upstream),`${key} shadows a ${version} upstream message`);
@@ -56,14 +56,20 @@ test('ICU arguments are collected from nested plural branches',()=>{
 });
 
 test('built locale packs carry adapter labels separately from upstream messages',async()=>{
+  const {english,translations}=loadAdapterCatalogs(versions);
+  // Translations may be partial; missing keys fall back to English.
+  assert.ok(Object.keys(translations.ru).every(key=>key in english));
   for(const version of versions) {
-    const source=readFileSync(`dist/${version}/locales/ru.js`,'utf8');
-    const pack=await import('data:text/javascript;base64,'+Buffer.from(source).toString('base64'));
-    assert.equal(typeof pack.adapterMessages,'object',version);
-    assert.equal(typeof pack.overrides,'object',version);
-    assert.ok(Object.keys(pack.messages).every(key=>!key.startsWith('old_mastodon.')),version);
+    for(const {code} of localeInventory(version)) {
+      if(!translations[code]) continue;
+      const label=`${version}/${code}`;
+      const source=readFileSync(`dist/${version}/locales/${code}.js`,'utf8');
+      const pack=await import('data:text/javascript;base64,'+Buffer.from(source).toString('base64'));
+      assert.deepEqual(pack.adapterMessages,translations[code],label);
+      assert.equal(typeof pack.overrides,'object',label);
+      assert.ok(Object.keys(pack.messages).every(key=>!key.startsWith('old_mastodon.')),label);
+    }
   }
-  assert.ok(localeInventory('v1').some(item=>item.code==='ru'));
 });
 
 const bundled=await build({entryPoints:['apps/adapter-i18n/intl.mjs'],bundle:true,write:false,platform:'node',format:'cjs',packages:'external'});
@@ -73,13 +79,17 @@ const {t,setAdapterLocale,escapeHtml}=intl.exports;
 
 test('runtime labels fall back to English per key and format plurals',()=>{
   setAdapterLocale('en',{});
-  assert.equal(t('old_mastodon.rate_limited',{seconds:1}),'Your server is rate limiting requests. Try again in 1 second; your draft has been kept.');
-  assert.equal(t('old_mastodon.rate_limited',{seconds:5}),'Your server is rate limiting requests. Try again in 5 seconds; your draft has been kept.');
+  assert.equal(t('old_mastodon.rate_limited',{seconds:1}),'Your server asked us to slow down. Try again in 1 second. Your draft is still here.');
+  assert.equal(t('old_mastodon.rate_limited',{seconds:5}),'Your server asked us to slow down. Try again in 5 seconds. Your draft is still here.');
   setAdapterLocale('ru',{'old_mastodon.embed.close':'Закрыть','old_mastodon.embed.title':'{broken'});
   assert.equal(t('old_mastodon.embed.close'),'Закрыть');
   assert.equal(t('old_mastodon.embed.title'),'Embed post');
   assert.equal(t('old_mastodon.loading'),'Loading…');
   assert.equal(t('old_mastodon.not_a_key'),'old_mastodon.not_a_key');
+  setAdapterLocale('ru',{'old_mastodon.rate_limited':'Повторите через {seconds, plural, one {# секунду} few {# секунды} many {# секунд} other {# секунды}}.'});
+  for(const [seconds,phrase] of [[1,'1 секунду'],[2,'2 секунды'],[5,'5 секунд'],[21,'21 секунду']]) {
+    assert.ok(t('old_mastodon.rate_limited',{seconds}).includes(`через ${phrase}.`));
+  }
   setAdapterLocale('en',{});
 });
 

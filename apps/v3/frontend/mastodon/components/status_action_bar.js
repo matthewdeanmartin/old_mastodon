@@ -1,4 +1,4 @@
-import { instanceUrl } from '../../../navigation';
+import { instanceUrl, serverHint } from '../../../navigation';
 import React from 'react';
 import ImmutablePropTypes from 'react-immutable-proptypes';
 import { connect } from 'react-redux';
@@ -298,8 +298,8 @@ class StatusActionBar extends ImmutablePureComponent {
 
       if (isStaff) {
         menu.push(null);
-        menu.push({ text: intl.formatMessage(messages.admin_account, { name: account.get('username') }) + ' — Visit your server for that', href: instanceUrl(`/admin/accounts/${status.getIn(['account', 'id'])}`) });
-        menu.push({ text: intl.formatMessage(messages.admin_status) + ' — Visit your server for that', href: instanceUrl(`/admin/accounts/${status.getIn(['account', 'id'])}/statuses?id=${status.get('id')}`) });
+        menu.push({ text: intl.formatMessage(messages.admin_account, { name: account.get('username') }) + ' — ' + serverHint(), href: instanceUrl(`/admin/accounts/${status.getIn(['account', 'id'])}`) });
+        menu.push({ text: intl.formatMessage(messages.admin_status) + ' — ' + serverHint(), href: instanceUrl(`/admin/accounts/${status.getIn(['account', 'id'])}/statuses?id=${status.get('id')}`) });
       }
     }
 

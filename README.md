@@ -19,11 +19,14 @@ browser tab.
 ## Usage
 
 1. Open https://matthewdeanmartin.github.io/old_mastodon/ and choose a version.
-2. Type your server's domain in the **Instance** box (it starts as
-   `mastodon.social`), choose an interface language if you like, and click
-   **Sign in**.
+2. Type your server's address in the **Your Mastodon server** box (it starts as
+   `mastodon.social`) and click **Sign in**.
 3. Approve the app on your server's authorization page. You're returned to the
    old interface, signed in.
+
+Each version shows its menus in your browser's language when that version of
+Mastodon had a translation for it. The text this site adds is being retranslated;
+see the [translation handoff](ops/TRANSLATION_HANDOFF.md).
 
 Sign-in lasts for that browser tab, so a new tab or a different version asks you
 to sign in again.
@@ -36,9 +39,15 @@ Some features only work in the server's own web interface, such as account
 settings, filters in older versions and administration. The old interfaces link
 to those pages on your own server.
 
-V2–v4 have both the single-column and advanced (multi-column) layouts. Switch
-between them from the Getting started panel or the navigation footer. The
-"advanced web interface" setting on your server does not affect this client.
+At the bottom of each version's menu (Getting started, or the navigation panel
+in v4) there is one extra line, **Old Mastodon**. Use it to:
+
+- open another version;
+- switch between single-column and multi-column layouts (v2–v4). This only
+  affects this browser; your server's "advanced web interface" setting isn't
+  used;
+- pick a different display language, if your browser's language isn't the one
+  you want.
 
 ## Installation
 
@@ -51,7 +60,8 @@ maintainer notes are in [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
 
 ## The versions
 
-The four baselines are Mastodon releases v1.6.1, v2.9.4, v3.5.19 and v4.0.15.
+The baselines are Mastodon releases v1.6.1, v2.9.4, v3.5.19, v4.0.15 and
+v5.0.0-beta.1.
 Each one is a separate copy of that release's frontend source, not one interface
 adapted to different server APIs.
 
@@ -67,9 +77,10 @@ about 60,000 in v4.
 | v2 | 2.9.4 (2019) | Adds the single-column layout and the advanced-interface choice, plus lists, direct messages, search, the emoji picker, keyboard shortcuts, onboarding and domain blocks. |
 | v3 | 3.5.19 (2022) | Adds Explore, the profile directory, bookmarks, the audio player, picture-in-picture video and follow suggestions, plus general polish. |
 | v4 | 4.0.15 (2022) | A navigation panel in single-column mode, the new logo, about and privacy-policy pages, a filters UI, choosing which languages to see, and the "interact from your own server" dialog. Visually close to v3, and adds post editing. |
+| v5 | 5.0.0-beta.1 (2026) | Mastodon's current redesign: a new navigation sidebar, custom feeds, quote posts and a light theme that follows your system. A beta, so expect rough edges. |
 
 The major visual redesign arrived in Mastodon 4.3 (2024), after the v4.0 baseline.
-Interfaces based on the latest 4.3.x and 5.x releases are planned.
+An interface based on the latest 4.3.x release, Mastodon's first big redesign, is planned.
 
 ## Compatibility
 
@@ -80,7 +91,8 @@ gain newer features; anything they can't show links to your server instead.
 | Interface | Current server (5.x) | Older servers |
 |---|---|---|
 | v1–v4 | The goal; in progress. | Not a goal. |
-| 4.3 and 5.x (planned) | The goal. | Maybe someday: the 5.x interface for people whose server still runs 4.x. |
+| v5 | The goal. | Maybe someday: the 5.0 interface for people whose server still runs 4.x. |
+| 4.3 (planned) | The goal. | Not a goal. |
 
 ## License
 

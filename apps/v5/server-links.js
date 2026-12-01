@@ -1,0 +1,35 @@
+// Mastodon's web app links to some pages its own server renders (settings,
+// sign-out, admin, OAuth). In-app links use hash routes ("#/home"), so any link
+// whose href is a site-root path ("/settings/...") belongs to the server. Send
+// those to the signed-in server instead of this static site.
+import { instanceUrl, serverHint } from './navigation';
+
+const isServerPath=href=>typeof href==='string' && href.startsWith('/') && !href.startsWith('//');
+
+function retarget(anchor) {
+  const href=anchor.getAttribute('href');
+  if(!isServerPath(href)) return;
+  anchor.setAttribute('href',instanceUrl(href));
+  anchor.setAttribute('target','_blank');
+  anchor.setAttribute('rel','noopener noreferrer');
+  if(!anchor.title) anchor.title=serverHint();
+}
+
+export function startServerLinks(root=document) {
+  root.querySelectorAll('a[href^="/"]').forEach(retarget);
+  new MutationObserver(records=>{
+    for(const record of records) {
+      if(record.type==='attributes') {retarget(record.target);continue;}
+      for(const node of record.addedNodes) {
+        if(node.nodeType!==1) continue;
+        if(node.matches('a[href^="/"]')) retarget(node);
+        node.querySelectorAll?.('a[href^="/"]').forEach(retarget);
+      }
+    }
+  }).observe(root.documentElement || root,{subtree:true,childList:true,attributes:true,attributeFilter:['href']});
+  // Catch a click that lands before the observer has run.
+  document.addEventListener('click',event=>{
+    const anchor=event.target instanceof Element ? event.target.closest('a[href]') : null;
+    if(anchor && isServerPath(anchor.getAttribute('href'))) retarget(anchor);
+  },true);
+}

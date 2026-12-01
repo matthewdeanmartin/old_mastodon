@@ -1,4 +1,4 @@
-import { instanceUrl } from '../../../../../navigation';
+import { instanceUrl, serverHint } from '../../../../../navigation';
 import React from 'react';
 import PropTypes from 'prop-types';
 import { defineMessages, injectIntl } from 'react-intl';
@@ -91,7 +91,7 @@ class NavigationPanel extends React.Component {
 
             <hr />
 
-            <ColumnLink transparent href={instanceUrl('/settings/preferences')} icon='cog' text={intl.formatMessage(messages.preferences) + ' — Visit your server for that'} />
+            <ColumnLink transparent href={instanceUrl('/settings/preferences')} icon='cog' text={intl.formatMessage(messages.preferences) + ' — ' + serverHint()} />
           </React.Fragment>
         )}
 

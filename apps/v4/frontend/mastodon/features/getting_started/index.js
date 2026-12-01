@@ -1,4 +1,4 @@
-import { instanceUrl } from '../../../../navigation';
+import { instanceUrl, serverHint } from '../../../../navigation';
 import React from 'react';
 import Column from 'mastodon/components/column';
 import ColumnHeader from 'mastodon/components/column_header';
@@ -125,7 +125,7 @@ class GettingStarted extends ImmutablePureComponent {
 
       navItems.push(
         <ColumnSubheading key='header-settings' text={intl.formatMessage(messages.settings_subheading)} />,
-        <ColumnLink key='preferences' icon='gears' text={intl.formatMessage(messages.preferences) + ' — Visit your server for that'} href={instanceUrl('/settings/preferences')} />,
+        <ColumnLink key='preferences' icon='gears' text={intl.formatMessage(messages.preferences) + ' — ' + serverHint()} href={instanceUrl('/settings/preferences')} />,
       );
     }
 

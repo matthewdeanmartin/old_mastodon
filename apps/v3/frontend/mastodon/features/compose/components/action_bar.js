@@ -1,4 +1,4 @@
-import { instanceUrl } from '../../../../../navigation';
+import { instanceUrl, serverHint } from '../../../../../navigation';
 import React from 'react';
 import ImmutablePropTypes from 'react-immutable-proptypes';
 import PropTypes from 'prop-types';
@@ -38,8 +38,8 @@ class ActionBar extends React.PureComponent {
 
     let menu = [];
 
-    menu.push({ text: intl.formatMessage(messages.edit_profile) + ' — Visit your server for that', href: instanceUrl('/settings/profile') });
-    menu.push({ text: intl.formatMessage(messages.preferences) + ' — Visit your server for that', href: instanceUrl('/settings/preferences') });
+    menu.push({ text: intl.formatMessage(messages.edit_profile) + ' — ' + serverHint(), href: instanceUrl('/settings/profile') });
+    menu.push({ text: intl.formatMessage(messages.preferences) + ' — ' + serverHint(), href: instanceUrl('/settings/preferences') });
     menu.push({ text: intl.formatMessage(messages.pins), to: '/pinned' });
     menu.push(null);
     menu.push({ text: intl.formatMessage(messages.follow_requests), to: '/follow_requests' });
@@ -50,7 +50,7 @@ class ActionBar extends React.PureComponent {
     menu.push({ text: intl.formatMessage(messages.mutes), to: '/mutes' });
     menu.push({ text: intl.formatMessage(messages.blocks), to: '/blocks' });
     menu.push({ text: intl.formatMessage(messages.domain_blocks), to: '/domain_blocks' });
-    menu.push({ text: intl.formatMessage(messages.filters) + ' — Visit your server for that', href: instanceUrl('/filters') });
+    menu.push({ text: intl.formatMessage(messages.filters) + ' — ' + serverHint(), href: instanceUrl('/filters') });
     menu.push(null);
     menu.push({ text: intl.formatMessage(messages.logout), action: this.handleLogout });
 

@@ -1,0 +1,165 @@
+// Entry point for the Mastodon 5.0 interface on a static site. It replaces the
+// page the Rails server would render: sign in with OAuth, build the initial
+// state the server used to embed, then start Mastodon's own application.
+import axios from 'axios';
+import { StrictMode, useState } from 'react';
+import { createRoot } from 'react-dom/client';
+
+import './app/javascript/inline/theme-selection.js';
+import 'styles/application.scss';
+import './style.scss';
+
+import { t } from '../adapter-i18n/intl.mjs';
+import LanguageSelect from './language-select';
+import { initializeLocale, locale } from './locale';
+import { startServerLinks } from './server-links';
+import { json, signIn, restore } from './session';
+import { settingsKey } from './settings';
+
+const VERSION = '5.0.0-beta.1';
+const mount = document.getElementById('mastodon');
+const root = createRoot(mount);
+
+function SignIn({ error: initialError = '' }) {
+  const [instance, setInstance] = useState('mastodon.social');
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState(initialError);
+  const submit = async event => {
+    event.preventDefault(); setBusy(true); setError('');
+    try { await signIn(instance); }
+    catch (failure) { setBusy(false); setError(failure.message); }
+  };
+  return <main className="login"><h1>Old Mastodon v5</h1><p>{t('old_mastodon.sign_in.subtitle', { version: VERSION })}</p>
+    <LanguageSelect /><form onSubmit={submit}><label>{t('old_mastodon.sign_in.instance')}<input required value={instance} onChange={e => setInstance(e.target.value)} /></label><button className="button" disabled={busy}>{t('old_mastodon.sign_in.submit')}</button></form>
+    {error && <p role="alert">{error}</p>}
+    <p>{t('old_mastodon.sign_in.password_note')}</p><a href="../">{t('old_mastodon.sign_in.choose_version')}</a>
+  </main>;
+}
+
+const showLogin = error => root.render(<SignIn error={error} />);
+
+async function publicJson(origin, path) {
+  try { return await json(origin, path); } catch { return null; }
+}
+
+// Languages offered for new posts, as [code, name, local name]. Servers return
+// [{code, name}]; accept bare codes too and skip anything malformed.
+function postingLanguages(list) {
+  const entries = (Array.isArray(list) ? list : [])
+    .map(item => typeof item === 'string' ? { code: item, name: item } : item)
+    .filter(item => item && typeof item.code === 'string' && item.code)
+    .map(item => [item.code, item.name || item.code, item.name || item.code]);
+  return entries.length ? entries : [[locale, locale, locale]];
+}
+
+function feedAccess(value, fallback) {
+  return ['public', 'authenticated', 'disabled'].includes(value) ? value : fallback;
+}
+
+async function start(session) {
+  const authorization = { headers: { Authorization: `Bearer ${session.token}` } };
+  const account = await json(session.origin, '/api/v1/accounts/verify_credentials', authorization);
+  sessionStorage.setItem('old-mastodon:v5:session', JSON.stringify({ ...session, accountId: account.id }));
+
+  const [instance, serverLanguages] = await Promise.all([
+    publicJson(session.origin, '/api/v2/instance'),
+    publicJson(session.origin, '/api/v1/instance/languages'),
+  ]);
+  let settings = {};
+  try { settings = JSON.parse(localStorage.getItem(settingsKey()) || '{}'); } catch { /* Use Mastodon's defaults. */ }
+  const advanced = settings.pagesAdvancedLayout === true;
+  const timelines = instance?.configuration?.timelines_access ?? {};
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Mastodon's own HTTP clients have no base URL; point them at the server.
+  axios.defaults.baseURL = session.origin;
+
+  const initialState = {
+    meta: {
+      access_token: session.token,
+      advanced_layout: advanced,
+      activity_api_enabled: true,
+      auto_play_gif: false,
+      boost_modal: false,
+      delete_modal: true,
+      missing_alt_text_modal: true,
+      display_media: 'default',
+      domain: instance?.domain || new URL(session.origin).host,
+      expand_spoilers: false,
+      limited_federation_mode: false,
+      locale,
+      mascot: null,
+      me: account.id,
+      profile_directory: true,
+      registrations_open: false,
+      reduce_motion: reduceMotion,
+      repository: 'matthewdeanmartin/old_mastodon',
+      source_url: 'https://github.com/matthewdeanmartin/old_mastodon',
+      search_enabled: true,
+      trends_enabled: true,
+      show_trends: true,
+      single_user_mode: false,
+      streaming_api_base_url: instance?.configuration?.urls?.streaming || session.origin.replace(/^http/, 'ws'),
+      local_live_feed_access: feedAccess(timelines.live_feeds?.local, 'authenticated'),
+      remote_live_feed_access: feedAccess(timelines.live_feeds?.remote, 'authenticated'),
+      local_topic_feed_access: feedAccess(timelines.hashtag_feeds?.local, 'authenticated'),
+      remote_topic_feed_access: feedAccess(timelines.hashtag_feeds?.remote, 'authenticated'),
+      title: instance?.title || new URL(session.origin).host,
+      custom_app_icon: null,
+      landing_page: 'trends',
+      use_blurhash: true,
+      use_pending_items: false,
+      version: VERSION,
+      sso_redirect: null,
+      status_page_url: null,
+      terms_of_service_enabled: false,
+      emoji_style: 'auto',
+      wrapstodon: null,
+    },
+    accounts: { [account.id]: account },
+    compose: {
+      text: '',
+      me: account.id,
+      default_privacy: account.source?.privacy || 'public',
+      default_sensitive: account.source?.sensitive || false,
+      default_language: account.source?.language || locale,
+      default_quote_policy: account.source?.quote_policy,
+    },
+    languages: postingLanguages(serverLanguages),
+    role: account.role,
+    features: [],
+    settings,
+  };
+  const element = document.createElement('script');
+  element.type = 'application/json';
+  element.id = 'initial-state';
+  element.textContent = JSON.stringify(initialState);
+  document.head.appendChild(element);
+  document.documentElement.classList.toggle('reduce-motion', reduceMotion);
+  document.documentElement.classList.toggle('no-reduce-motion', !reduceMotion);
+  startServerLinks();
+
+  // Same steps as Mastodon's application entry point, without the service
+  // worker and push registration, which need the server's own domain.
+  const { loadPolyfills } = await import('mastodon/polyfills');
+  await loadPolyfills();
+  const { loadLocale } = await import('mastodon/locales');
+  await loadLocale();
+  const [{ default: Mastodon }, { store }, { setupBrowserNotifications }, { Globals }, { initializeEmoji }] = await Promise.all([
+    import('mastodon/containers/mastodon'),
+    import('mastodon/store'),
+    import('mastodon/actions/notifications'),
+    import('@react-spring/web'),
+    import('mastodon/features/emoji/index'),
+  ]);
+  if (reduceMotion) Globals.assign({ skipAnimation: true });
+  await initializeEmoji();
+  root.render(<StrictMode><Mastodon locale={locale} /></StrictMode>);
+  store.dispatch(setupBrowserNotifications());
+}
+
+root.render(<p role="status">{t('old_mastodon.loading')}</p>);
+initializeLocale().then(() => restore()).then(session => {
+  if (!session) { showLogin(); return; }
+  return start(session);
+}).catch(error => { sessionStorage.removeItem('old-mastodon:v5:session'); showLogin(error.message); });

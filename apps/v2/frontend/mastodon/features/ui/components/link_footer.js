@@ -1,4 +1,4 @@
-import LayoutSwitch from '../../../../../layout-switch';
+import VersionLinks from '../../../../../version-links';
 import ServerLink from '../../../../../server-link';
 import { instanceUrl } from '../../../../../navigation';
 import React from 'react';
@@ -9,7 +9,6 @@ import { invitesEnabled, version, repository, source_url } from 'mastodon/initia
 
 const LinkFooter = ({ withHotkeys }) => (
   <div className='getting-started__footer'>
-        <LayoutSwitch />
     <ul>
       {invitesEnabled && <li><ServerLink href={instanceUrl('/invites')} target='_blank'><FormattedMessage id='getting_started.invite' defaultMessage='Invite people' /></ServerLink> · </li>}
       {withHotkeys && <li><Link to='/keyboard-shortcuts'><FormattedMessage id='navigation_bar.keyboard_shortcuts' defaultMessage='Hotkeys' /></Link> · </li>}
@@ -29,6 +28,7 @@ const LinkFooter = ({ withHotkeys }) => (
         values={{ github: <span><a href={source_url} rel='noopener' target='_blank'>{repository}</a> (v{version})</span> }}
       />
     </p>
+    <VersionLinks />
   </div>
 );
 

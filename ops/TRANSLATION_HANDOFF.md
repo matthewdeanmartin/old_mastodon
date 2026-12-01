@@ -2,9 +2,8 @@
 
 The owner requested reuse of historical translations, with new translation work
 handed off rather than authored during the port. Do not rewrite the frozen upstream
-catalogs. As of 2026-12-01 the owner assigns adapter-label translation to a
-separate translation agent. Its output is an additive overlay labelled as machine
-translation; see [Sprint 13.2](../spec/SPRINT_13.md).
+catalogs. Adapter-label translations are additive overlays labelled as machine
+translation. See [Sprint 13.1](../spec/SPRINT_13.md#131--adapter-catalog-additive-overlay).
 
 ## What already works
 
@@ -31,13 +30,17 @@ the application. The browser loads only the selected pack; English fallback is
 bundled. Document lang/dir and the original body.rtl styles follow the selection.
 No shared runtime client was introduced.
 
-## Work to hand off (for the translation agent)
+## Translating port-owned text
 
 The port's own labels are now in one shared English catalog,
 `apps/adapter-i18n/messages/en.json`. It covers the sign-in screen, loading text,
 footer, language picker, layout switch, server links, the embed dialog, newer-
 notification and post notices, the rate-limit message and session errors, for all
-four versions. The root picker page (`site/index.html`) is not included yet.
+four versions. The root picker uses English text in `site/index.html` and
+Russian text in `site/ru.json`. It uses the first supported browser language,
+with English as the fallback. The page's language links override the browser
+for that URL via `?lang=en` or `?lang=ru`. The frontend language preferences
+remain per version.
 
 ### Adding translations
 
@@ -86,9 +89,45 @@ records repaired keys under `overridden` in `dist/vN/locales/validation.json`.
 
 ### Translation status
 
-| Code | Status |
-|---|---|
-| (none yet) | |
+| Language | Catalog codes | Status |
+|---|---|---|
+| Arabic | `ar` | Adapter, machine-translated, unreviewed |
+| Bengali | `bn` | Adapter, machine-translated, unreviewed |
+| Chinese | `zh-CN`, `zh-HK`, `zh-TW` | Adapter, machine-translated, unreviewed |
+| French | `fr` | Adapter, machine-translated, unreviewed |
+| German | `de` | Adapter, machine-translated, unreviewed |
+| Hindi | `hi` | Adapter, machine-translated, unreviewed |
+| Indonesian | `id` | Adapter, machine-translated, unreviewed |
+| Japanese | `ja` | Adapter, machine-translated, unreviewed |
+| Korean | `ko` | Adapter, machine-translated, unreviewed |
+| Marathi | `mr` | Adapter, machine-translated, unreviewed |
+| Persian | `fa` | Adapter, machine-translated, unreviewed |
+| Portuguese | `pt-BR`, `pt-PT` | Adapter, machine-translated, unreviewed |
+| Punjabi (Gurmukhi) | `pa` | Adapter, machine-translated, unreviewed |
+| Russian | `ru` | Landing page and adapter, machine-translated, unreviewed |
+| Spanish | `es`, `es-AR`, `es-MX` | Adapter, machine-translated, unreviewed |
+| Tamil | `ta` | Adapter, machine-translated, unreviewed |
+| Telugu | `te` | Adapter, machine-translated, unreviewed |
+| Thai | `th` | Adapter, machine-translated, unreviewed |
+| Turkish | `tr` | Adapter, machine-translated, unreviewed |
+| Urdu | `ur` | Adapter, machine-translated, unreviewed |
+| Vietnamese | `vi` | Adapter, machine-translated, unreviewed |
+
+**Needs retranslation (2026-12-01).** The English was rewritten in plain,
+user-facing language, and the bottom bar was replaced by one line in the original
+footer. Every file above now keeps only the five keys whose English did not
+change (`embed.close`, `embed.title`, `language.label`, `loading`,
+`sign_in.submit`); everything else shows English until it is retranslated. The
+adapter catalog has 36 keys. The landing page (`site/index.html`, keys in its
+`data-i18n` attributes, Russian in `site/ru.json`) was rewritten too; `ru.json`
+keeps only `affiliation`, `license` and `project_links`.
+
+Style for retranslation: plain words for someone who just wants to use an older
+Mastodon look. No technical terms such as instance, adapter, frontend or API.
+"Server" means the user's Mastodon server.
+
+The version's historical catalog inventory determines whether the overlay is
+available.
 
 ## Historical malformed strings
 

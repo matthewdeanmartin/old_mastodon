@@ -1,0 +1,20 @@
+{
+  "tag": "v5.0.0-beta.1",
+  "commit": "08b05423b5e1f8c6c57a10d49760fd0ecd8846f4",
+  "paths": [
+    "app/javascript",
+    "package.json",
+    "yarn.lock",
+    ".yarnrc.yml",
+    "streaming/package.json",
+    "vite.config.mts",
+    "config/vite",
+    "config/formatjs-formatter.js",
+    "tsconfig.json",
+    ".browserslistrc",
+    "LICENSE",
+    "public/emoji",
+    "public/sounds",
+    "public/ocr"
+  ]
+}

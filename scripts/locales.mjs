@@ -8,6 +8,8 @@ const MessageFormat=frameworkRequire('intl-messageformat');
 const MessageParser=frameworkRequire('intl-messageformat-parser');
 const ADAPTER_MESSAGES='apps/adapter-i18n/messages';
 const ADAPTER_PREFIX='old_mastodon.';
+// v5 mirrors upstream's app/javascript layout; v1–v4 use frontend/.
+export const frontendRoot=version=>version==='v5' ? `apps/${version}/app/javascript` : `apps/${version}/frontend`;
 
 export function readCatalog(path) {
   const messages={},invalid=[],empty=[];
@@ -22,7 +24,7 @@ export function readCatalog(path) {
 // Match the pinned upstream generateLocalePacks.js: catalogs, then React Intl
 // locale data, upstream custom data, and finally English formatting data.
 export function localeInventory(version) {
-  const root=resolve(`apps/${version}/frontend/mastodon/locales`);
+  const root=resolve(`${frontendRoot(version)}/mastodon/locales`);
   return readdirSync(root).filter(name=>name.endsWith('.json') && name!=='defaultMessages.json' && !name.startsWith('whitelist_')).sort().map(name=>{
     const code=name.slice(0,-5),base=code.split('-')[0];
     const candidates=[resolve(`node_modules/react-intl/locale-data/${base}.js`),`${root}/locale-data/${base}.js`,resolve('node_modules/react-intl/locale-data/en.js')];
@@ -106,7 +108,7 @@ export function validateOverrides({code,overrides,upstreamEnglish}) {
 }
 
 function upstreamEnglish(version) {
-  return readJson(resolve(`apps/${version}/frontend/mastodon/locales/en.json`));
+  return readJson(resolve(`${frontendRoot(version)}/mastodon/locales/en.json`));
 }
 
 export function loadAdapterCatalogs(versions) {

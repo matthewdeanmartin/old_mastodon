@@ -8,7 +8,13 @@ suite.
 
 - Run the existing Playwright suite against the pinned mastodon_mock in
   **Firefox only** (`PLAYWRIGHT_BROWSER=firefox`). Fix or update tests broken by
-  Sprints 13–16, and add the 4.3 and 5.x apps.
+  Sprints 13–16, and add the 4.3 and v5 apps. Extend `scripts/mock_streaming.py`
+  for 5.0's `/api/v1/streaming/` connection.
+- Update the many browser tests that check text rewritten on 2026-12-01 (the
+  "Visit your server for that" hint, the removed bottom bar and layout
+  paragraph, the landing page, session errors). Check that the full-screen
+  layout fills the window now that the bottom bar is gone, and that the
+  compact "Old Mastodon" line works in each version's footer.
 - Browser checks deferred from earlier sprints:
   - **Session isolation:** login, logout, expiry, switching account or instance,
     concurrent tabs and version switching.

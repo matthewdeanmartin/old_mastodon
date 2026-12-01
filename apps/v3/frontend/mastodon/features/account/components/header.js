@@ -1,5 +1,5 @@
 import ServerLink from '../../../../../server-link';
-import { instanceUrl } from '../../../../../navigation';
+import { instanceUrl, serverHint } from '../../../../../navigation';
 import React from 'react';
 import ImmutablePropTypes from 'react-immutable-proptypes';
 import PropTypes from 'prop-types';
@@ -190,8 +190,8 @@ class Header extends ImmutablePureComponent {
     }
 
     if (account.get('id') === me) {
-      menu.push({ text: intl.formatMessage(messages.edit_profile) + ' — Visit your server for that', href: instanceUrl('/settings/profile') });
-      menu.push({ text: intl.formatMessage(messages.preferences) + ' — Visit your server for that', href: instanceUrl('/settings/preferences') });
+      menu.push({ text: intl.formatMessage(messages.edit_profile) + ' — ' + serverHint(), href: instanceUrl('/settings/profile') });
+      menu.push({ text: intl.formatMessage(messages.preferences) + ' — ' + serverHint(), href: instanceUrl('/settings/preferences') });
       menu.push({ text: intl.formatMessage(messages.pins), to: '/pinned' });
       menu.push(null);
       menu.push({ text: intl.formatMessage(messages.follow_requests), to: '/follow_requests' });
@@ -245,7 +245,7 @@ class Header extends ImmutablePureComponent {
 
     if (account.get('id') !== me && isStaff) {
       menu.push(null);
-      menu.push({ text: intl.formatMessage(messages.admin_account, { name: account.get('username') }) + ' — Visit your server for that', href: instanceUrl(`/admin/accounts/${account.get('id')}`) });
+      menu.push({ text: intl.formatMessage(messages.admin_account, { name: account.get('username') }) + ' — ' + serverHint(), href: instanceUrl(`/admin/accounts/${account.get('id')}`) });
     }
 
     const content         = { __html: account.get('note_emojified') };

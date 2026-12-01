@@ -1,4 +1,3 @@
-import ServerLink from './server-link';
 import LanguageSelect from './language-select';
 import {t} from '../adapter-i18n/intl.mjs';
 import {initializeLocale,locale,messages} from './locale';
@@ -29,8 +28,12 @@ class SignIn extends React.Component {
   }
 }
 const showLogin = error => ReactDOM.render(<SignIn error={error} />, mount);
-ReactDOM.render(<p role="status">{t('old_mastodon.loading')}</p>, mount);
-initializeLocale().then(()=>restore()).then(async session => {
+const showLoading = () => ReactDOM.render(<p role="status">{t('old_mastodon.loading')}</p>, mount);
+showLoading();
+initializeLocale().then(() => {
+  showLoading();
+  return restore();
+}).then(async session => {
   if (!session) { showLogin(); return; }
   const account = normalizeResponse(await json(session.origin, '/api/v1/accounts/verify_credentials', {headers:{Authorization:`Bearer ${session.token}`}}));
   sessionStorage.setItem('old-mastodon:v1:session',JSON.stringify({...session,accountId:account.id}));
@@ -52,7 +55,7 @@ initializeLocale().then(()=>restore()).then(async session => {
   store.dispatch({type:'ACCOUNT_FETCH_SUCCESS',account});
   ReactDOM.render(<IntlProvider locale={locale} messages={messages}><Provider store={store}>
     <div className="historical-app"><HashRouter><Route path="/" component={UI} /></HashRouter>
-    <footer className="version-tools"><LanguageSelect/><ServerLink path="/settings/preferences" /><a href="../">{t('old_mastodon.footer.switch_version')}</a><span>{t('old_mastodon.footer.status',{version:'1.6.1'})}</span><a href="https://github.com/matthewdeanmartin/old_mastodon">{t('old_mastodon.footer.source')}</a></footer></div>
+    </div>
   </Provider></IntlProvider>,mount);
   const disconnect = store.dispatch(connectUserStream());
   window.addEventListener('pagehide',disconnect,{once:true});

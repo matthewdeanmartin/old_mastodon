@@ -1,4 +1,4 @@
-import LayoutSwitch from '../../../../../layout-switch';
+import VersionLinks from '../../../../../version-links';
 import ServerLink from '../../../../../server-link';
 import { instanceUrl } from '../../../../../navigation';
 import { connect } from 'react-redux';
@@ -57,7 +57,6 @@ class LinkFooter extends React.PureComponent {
 
     return (
       <div className='link-footer'>
-        <LayoutSwitch />
         <p>
           <strong>{domain}</strong>:
           {' '}
@@ -91,6 +90,8 @@ class LinkFooter extends React.PureComponent {
           {' · '}
           v{version}
         </p>
+
+        <VersionLinks />
       </div>
     );
   }

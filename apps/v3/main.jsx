@@ -1,4 +1,3 @@
-import ServerLink from './server-link';
 import LanguageSelect from './language-select';
 import {t} from '../adapter-i18n/intl.mjs';
 import {initializeLocale,locale} from './locale';
@@ -24,8 +23,12 @@ class SignIn extends React.Component {
   }
 }
 const showLogin = error => ReactDOM.render(<SignIn error={error}/>,mount);
-ReactDOM.render(<p role="status">{t('old_mastodon.loading')}</p>,mount);
-initializeLocale().then(()=>restore()).then(async session => {
+const showLoading = () => ReactDOM.render(<p role="status">{t('old_mastodon.loading')}</p>,mount);
+showLoading();
+initializeLocale().then(() => {
+  showLoading();
+  return restore();
+}).then(async session => {
   if (!session) {showLogin(); return;}
   const account = normalizeResponse(await json(session.origin,'/api/v1/accounts/verify_credentials',{headers:{Authorization:`Bearer ${session.token}`}}));
   sessionStorage.setItem('old-mastodon:v3:session',JSON.stringify({...session,accountId:account.id}));
@@ -49,9 +52,7 @@ initializeLocale().then(()=>restore()).then(async session => {
   const cdn=document.createElement('meta'); cdn.name='cdn-host'; cdn.content=assetBase; document.head.appendChild(cdn);
   document.body.classList.add('app-body');
   const {default:Mastodon,store}=await import('./frontend/mastodon/containers/mastodon');
-  const toggleLayout = () => {
-    const next={...store.getState().get('settings').toJS(),pagesAdvancedLayout:!advanced};
-    localStorage.setItem(settingsKey(),JSON.stringify(next)); location.reload();
-  };
-  ReactDOM.render(<div className="historical-app"><Mastodon locale={locale}/><footer className="version-tools"><LanguageSelect/><ServerLink path="/settings/preferences" /><a href="../">{t('old_mastodon.footer.switch_version')}</a><span>{t('old_mastodon.footer.status',{version:'3.5.19'})}</span><button onClick={toggleLayout}>{advanced ? t('old_mastodon.footer.use_single_column') : t('old_mastodon.footer.use_advanced')}</button><a href="https://github.com/matthewdeanmartin/old_mastodon">{t('old_mastodon.footer.source')}</a></footer></div>,mount);
+  // Same root element as the original page: <div class="app-holder" id="mastodon">.
+  mount.className='app-holder';
+  ReactDOM.render(<Mastodon locale={locale}/>,mount);
 }).catch(error => {sessionStorage.removeItem('old-mastodon:v3:session');showLogin(error.message);});

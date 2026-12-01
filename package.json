@@ -13,7 +13,8 @@
     "serve": "node scripts/serve.mjs",
     "test": "node --test tests/unit/*.test.mjs && playwright test",
     "verify:upstream": "node scripts/verify-upstream.mjs",
-    "report:compatibility": "node scripts/compatibility-report.mjs"
+    "report:compatibility": "node scripts/compatibility-report.mjs",
+    "install:v5": "cd apps/v5 && YARN_ENABLE_SCRIPTS=false npx --yes @yarnpkg/cli-dist@4.18.1 install --immutable"
   },
   "repository": {
     "type": "git",

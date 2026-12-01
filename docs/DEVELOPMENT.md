@@ -32,14 +32,29 @@ npm run serve
 Open http://127.0.0.1:4187/old_mastodon/v1/ . Browser tests use Playwright and the
 sibling `../mastodon_mock` server. See [local development](../ops/LOCAL_DEVELOPMENT.md).
 
+## Mastodon 5.0 (v5)
+
+v5 is built differently from v1–v4. Mastodon 5.0 uses React 19, TypeScript and
+Vite, so `apps/v5` is its own Yarn workspace with Mastodon's own `package.json`
+and `yarn.lock`, and its source sits at `apps/v5/app/javascript` (the same depth
+as upstream, which some upstream code relies on). Install it once with
+`npm run install:v5` (Yarn 4.18.1 from npm, lockfile frozen, install scripts
+off); `npm run build` then builds it with `apps/v5/vite.config.mts`.
+
+The adapters beside the source replace what the Rails server did: `main.jsx`
+signs in and builds the initial state, `server-links.js` sends links to
+server-rendered pages (settings, admin, sign-out) to the user's server, and
+`settings.js` keeps settings in the browser. Patches to the copied source are
+listed under `v5` in `ops/frontend-patches.json`.
+
 ## Upstream sources
 
-The four independent source baselines are Mastodon v1.6.1, v2.9.4, v3.5.19 and
-v4.0.15, displayed as v1–v4. Exact commits are recorded in
+The five independent source baselines are Mastodon v1.6.1, v2.9.4, v3.5.19,
+v4.0.15, displayed as v1–v4, plus v5.0.0-beta.1 as v5. Exact commits are recorded in
 [sources.json](../sources.json). `upstream/` contains untouched frontend source,
 the original dependency locks and build references. Do not install or run those
 historical packages directly. The adaptations live separately under `apps/v1`
-through `apps/v4`.
+through `apps/v5`.
 
 Verify the imported files against a local Mastodon Git checkout:
 

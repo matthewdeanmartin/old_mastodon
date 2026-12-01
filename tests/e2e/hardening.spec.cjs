@@ -2,7 +2,7 @@ const {test,expect}=require('@playwright/test');
 const origin='http://127.0.0.1:3199',headers={Authorization:'Bearer mock_token'},aliceHeaders={Authorization:'Bearer alice_mock_token'};
 async function login(page,version) {
   await page.goto(version+'/');
-  await page.getByLabel('Instance').fill(origin);
+  await page.getByLabel('Your Mastodon server').fill(origin);
   await page.getByRole('button',{name:'Sign in',exact:true}).click();
   await page.getByRole('button',{name:/testuser/i}).click();
   await expect(page.locator('.compose-form textarea').last()).toBeVisible();
@@ -23,9 +23,9 @@ for(const version of ['v1','v2','v3','v4']) {
     try {
       await login(page,version);
       const row=page.locator('.status').filter({hasText:'Future content'});
-      await expect(row).toContainText('This post contains a quote.');
+      await expect(row).toContainText('This post quotes another post.');
       await expect(row).toContainText('unsupported media');
-      await expect(row.getByRole('link',{name:'Visit your server for that',exact:true})).toHaveAttribute('href',origin+'/@testuser/'+post.id);
+      await expect(row.getByRole('link',{name:'opens on your server',exact:true})).toHaveAttribute('href',origin+'/@testuser/'+post.id);
       await expect(page.locator('.notification--server-only')).toContainText('future_notification');
       await expect(page.locator('.notification--server-only a')).toHaveAttribute('href',origin+'/notifications');
       await expect(page.getByText('SECRET QUOTE MUST NOT RENDER')).toHaveCount(0);
@@ -46,7 +46,7 @@ for(const version of ['v1','v2','v3','v4']) {
       await draft.press('Control+Enter');
       await failed;
       await expect(draft).toHaveValue(text);
-      await expect(page.locator('.notification-bar')).toContainText('rate limiting');
+      await expect(page.locator('.notification-bar')).toContainText('asked us to slow down');
       await page.clock.fastForward(59000);
       await draft.press('Control+Enter');
       await expect(draft).toHaveValue(text);

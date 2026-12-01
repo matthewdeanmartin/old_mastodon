@@ -1,7 +1,7 @@
 const {test,expect}=require('@playwright/test');
 async function login(page,version) {
   await page.goto(version+'/');
-  await page.getByLabel('Instance').fill('http://127.0.0.1:3199');
+  await page.getByLabel('Your Mastodon server').fill('http://127.0.0.1:3199');
   await page.getByRole('button',{name:'Sign in',exact:true}).click();
   await page.getByRole('button',{name:/testuser/i}).click();
   await expect(page.getByPlaceholder("What's on your mind?")).toBeVisible();

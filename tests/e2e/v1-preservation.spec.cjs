@@ -2,7 +2,7 @@ const {test,expect} = require('@playwright/test');
 const origin = 'http://127.0.0.1:3199';
 async function login(page) {
   await page.goto('v1/');
-  await page.getByLabel('Instance').fill(origin);
+  await page.getByLabel('Your Mastodon server').fill(origin);
   await page.getByRole('button',{name:'Sign in',exact:true}).click();
   await page.getByRole('button',{name:/testuser/i}).click();
   await expect(page.locator('.drawer')).toBeVisible();
@@ -39,7 +39,7 @@ test('server links leave Pages and original emoji assets load locally', async ({
   page.on('response',response=>{if(response.status()>=400) missing.push(response.url());});
   await login(page);
   await expect(page.getByRole('link',{name:'Preferences',exact:true}).first()).toHaveAttribute('href',origin+'/settings/preferences');
-  await expect(page.getByRole('link',{name:/Edit profile.*Visit your server for that/})).toHaveAttribute('href',origin+'/settings/profile');
+  await expect(page.getByRole('link',{name:/Edit profile.*opens on your server/})).toHaveAttribute('href',origin+'/settings/profile');
   await expect(page.getByRole('link',{name:/About this instance/})).toHaveAttribute('href',origin+'/about');
   await page.getByRole('button',{name:'Insert emoji',exact:true}).click();
   await expect(page.locator('.emoji-dialog')).toBeVisible();
@@ -51,6 +51,6 @@ test('server links leave Pages and original emoji assets load locally', async ({
   await page.screenshot({path:info.outputPath('original-v1-emoji-composer.png'),fullPage:true,animations:'disabled'});
   await page.locator('.navigation-bar__profile-account').click();
   await page.locator('.account__action-bar').getByRole('button',{name:'Menu',exact:true}).click();
-  await expect(page.locator('.account__action-bar').getByRole('button',{name:/Edit profile.*Visit your server for that/})).toHaveAttribute('href',origin+'/settings/profile');
+  await expect(page.locator('.account__action-bar').getByRole('button',{name:/Edit profile.*opens on your server/})).toHaveAttribute('href',origin+'/settings/profile');
   expect(missing).toEqual([]);
 });

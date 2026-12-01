@@ -5,7 +5,7 @@ const aliceHeaders = {Authorization:'Bearer alice_mock_token'};
 
 async function login(page) {
   await page.goto('v1/');
-  await page.getByLabel('Instance').fill(origin);
+  await page.getByLabel('Your Mastodon server').fill(origin);
   await page.getByRole('button',{name:'Sign in',exact:true}).click();
   await page.getByRole('button',{name:/testuser/i}).click();
   await expect(page.getByPlaceholder('What is on your mind?')).toBeVisible();

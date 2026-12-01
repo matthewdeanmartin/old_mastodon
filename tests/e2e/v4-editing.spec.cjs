@@ -4,7 +4,7 @@ test('v4 original edit flow saves changes to an existing post',async({page,reque
   const text='V4 editable post '+Date.now();
   const item=await(await request.post(origin+'/api/v1/statuses',{headers,form:{status:text}})).json();
   await page.goto('v4/');
-  await page.getByLabel('Instance').fill(origin);
+  await page.getByLabel('Your Mastodon server').fill(origin);
   await page.getByRole('button',{name:'Sign in',exact:true}).click();
   await page.getByRole('button',{name:/testuser/i}).click();
   const row=page.locator('.status').filter({hasText:text});

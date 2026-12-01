@@ -7,7 +7,7 @@ for (const version of ['v3','v4']) {
 test.describe(version,()=>{
 async function login(page) {
   await page.goto(version+'/');
-  await page.getByLabel('Instance').fill(origin);
+  await page.getByLabel('Your Mastodon server').fill(origin);
   await page.getByRole('button',{name:'Sign in',exact:true}).click();
   await page.getByRole('button',{name:/testuser/i}).click();
   await expect(page.getByPlaceholder("What's on your mind?")).toBeVisible();

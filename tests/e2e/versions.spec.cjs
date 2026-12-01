@@ -4,7 +4,7 @@ test.describe(version, () => {
 const mock = 'http://127.0.0.1:3199';
 async function login(page) {
   await page.goto(version + '/');
-  await page.getByLabel('Instance').fill(mock);
+  await page.getByLabel('Your Mastodon server').fill(mock);
   await page.getByRole('button', {name:'Sign in', exact:true}).click();
   await expect(page).toHaveURL(/3199\/oauth\/authorize/);
   await page.getByRole('button', {name:/testuser/i}).click();
@@ -40,12 +40,12 @@ test('OAuth, real home timeline, CW, reload, instance links, logout', async ({pa
 });
 test('rejects an unsolicited OAuth callback and clears URL', async ({page}) => {
   await page.goto(version + '/?code=untrusted&state=wrong');
-  await expect(page.getByRole('alert')).toContainText('No pending sign-in');
+  await expect(page.getByRole('alert')).toContainText('That sign-in has expired');
   await expect(page).toHaveURL(new RegExp('/' + version + '/$'));
 });
 test('rejects insecure remote instances', async ({page}) => {
   await page.goto(version + '/');
-  await page.getByLabel('Instance').fill('http://example.org');
+  await page.getByLabel('Your Mastodon server').fill('http://example.org');
   await page.getByRole('button', {name:'Sign in', exact:true}).click();
   await expect(page.getByRole('alert')).toContainText('HTTPS');
 });
@@ -53,14 +53,14 @@ test('rejects a callback with mismatched state', async ({page}) => {
   await page.goto(version + '/');
   await page.evaluate(v => sessionStorage.setItem('old-mastodon:' + v + ':oauth', JSON.stringify({state:'expected', created:Date.now()})), version);
   await page.goto(version + '/?code=untrusted&state=wrong');
-  await expect(page.getByRole('alert')).toContainText('verification failed');
+  await expect(page.getByRole('alert')).toContainText("couldn't be confirmed");
   expect(await page.evaluate(v => sessionStorage.getItem('old-mastodon:' + v + ':oauth'), version)).toBeNull();
 });
 test('expired credentials return to a usable sign-in screen', async ({page}) => {
   await page.goto(version + '/');
   await page.evaluate(v => sessionStorage.setItem('old-mastodon:' + v + ':session', JSON.stringify({origin:'http://127.0.0.1:3199',token:'invalid-token',scope:'read write follow'})), version);
   await page.reload();
-  await expect(page.getByRole('alert')).toContainText('Instance request failed');
+  await expect(page.getByRole('alert')).toContainText("Couldn't reach your server");
   await expect(page.getByRole('button', {name:'Sign in', exact:true})).toBeEnabled();
   expect(await page.evaluate(v => sessionStorage.getItem('old-mastodon:' + v + ':session'), version)).toBeNull();
 });

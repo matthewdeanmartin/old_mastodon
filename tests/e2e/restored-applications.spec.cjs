@@ -7,7 +7,7 @@ for (const version of ['v2','v3','v4']) {
     const text=`Original ${version} application`;
     await request.post(origin+'/api/v1/statuses',{headers:{Authorization:'Bearer mock_token'},form:{status:text}});
     await page.goto(version+'/');
-    await page.getByLabel('Instance').fill(origin);
+    await page.getByLabel('Your Mastodon server').fill(origin);
     await page.getByRole('button',{name:'Sign in',exact:true}).click();
     await page.getByRole('button',{name:/testuser/i}).click();
     await expect(page.getByPlaceholder("What's on your mind?")).toBeVisible();
@@ -21,13 +21,13 @@ for (const version of ['v2','v3','v4']) {
     await expect(page.locator('.column-header').filter({hasText:'Local timeline'})).toBeVisible();
     await expect(page.getByText(text,{exact:true}).first()).toBeVisible();
     await page.getByRole('link',{name:'Getting started',exact:true}).first().click();
-    await page.getByRole('button',{name:'Switch to single column',exact:true}).click();
+    await page.getByRole('button',{name:'Use single-column layout',exact:true}).click();
     await expect(page.locator('.navigation-panel')).toBeVisible();
     await expect(page.locator('.drawer')).toHaveCount(0);
     await page.locator('.navigation-panel').getByRole('link',{name:/Home$/}).click();
     await expect(page.getByText(text,{exact:true}).first()).toBeVisible();
     await page.screenshot({path:info.outputPath(`${version}-original-single.png`),fullPage:version !== 'v4',animations:'disabled'});
-    await page.getByRole('button',{name:'Switch to multi-column',exact:true}).click();
+    await page.getByRole('button',{name:'Use multi-column layout',exact:true}).click();
     await expect(page.locator('.drawer')).toBeVisible();
     await page.setViewportSize({width:390,height:844});
     await expect(page.locator('.drawer')).toHaveCount(0);

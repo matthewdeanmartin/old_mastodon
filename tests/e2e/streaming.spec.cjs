@@ -14,7 +14,7 @@ async function login(page,version) {
     };
   });
   await page.goto(version+'/');
-  await page.getByLabel('Instance').fill(origin);
+  await page.getByLabel('Your Mastodon server').fill(origin);
   await page.getByRole('button',{name:'Sign in',exact:true}).click();
   await page.getByRole('button',{name:/testuser/i}).click();
   await expect(page.locator('.compose-form textarea').last()).toBeVisible();

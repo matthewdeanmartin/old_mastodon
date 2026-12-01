@@ -1,7 +1,12 @@
 const {test,expect}=require('@playwright/test');
 const {readFileSync}=require('node:fs');
 const catalogs=(version,locale)=>JSON.parse(readFileSync(`apps/${version}/frontend/mastodon/locales/${locale}.json`,'utf8'));
-const adapterLabel=(locale,id)=>require(`../../apps/adapter-i18n/messages/${locale}.json`)[`old_mastodon.${id}`];
+// Adapter translations may be partial; the app falls back to English per key.
+const adapterLabel=(locale,id)=>{
+  let translated={};
+  try {translated=require(`../../apps/adapter-i18n/messages/${locale}.json`);} catch {}
+  return translated[`old_mastodon.${id}`] ?? require('../../apps/adapter-i18n/messages/en.json')[`old_mastodon.${id}`];
+};
 const counts={v1:31,v2:56,v3:85,v4:88};
 test.use({locale:'ru-RU'});
 async function login(page,version,locale='ru') {
@@ -19,18 +24,20 @@ for(const version of Object.keys(counts)) {
   test(`${version} Russian browser preference and explicit language choice persist`,async({page},info)=>{
     const packs=[];page.on('request',request=>{if(/\/locales\/[^/]+\.js$/.test(request.url())) packs.push(request.url());});
     await login(page,version);await home(page,version,'ru');
-    const language=page.getByLabel('Язык интерфейса');
+    if(version==='v1') await page.goto(page.url().split('#')[0]+'#/getting-started');
+    const language=page.locator('.pages-version-links').getByLabel(adapterLabel('ru','language.select'));
     await expect(language.locator('option')).toHaveCount(counts[version]+1);
-    await expect(page.getByRole('link',{name:'Сменить версию',exact:true})).toBeVisible();
+    await expect(page.locator('.pages-version-links').getByRole('link',{name:adapterLabel('ru','footer.other_versions'),exact:true})).toBeVisible();
     expect(packs.every(url=>url.endsWith('/ru.js'))).toBe(true);
     await page.screenshot({path:info.outputPath(version+'-russian.png'),animations:'disabled'});
     await language.selectOption('en');
     await home(page,version,'en');await page.reload();await home(page,version,'en');
-    await page.getByLabel('Interface language').selectOption('');await home(page,version,'ru');
+    if(version==='v1') await page.goto(page.url().split('#')[0]+'#/getting-started');
+    await page.locator('.pages-version-links').getByLabel(adapterLabel('en','language.select')).selectOption('');await home(page,version,'ru');
   });
   test(`${version} Arabic direction and Japanese interface use original catalogs`,async({page},info)=>{
     await page.goto(version+'/');
-    await page.getByLabel('Язык интерфейса').selectOption('ar');
+    await page.getByLabel(adapterLabel('ru','language.select')).selectOption('ar');
     await expect(page.locator('html')).toHaveAttribute('lang','ar');
     await login(page,version,'ar');await home(page,version,'ar');
     await expect(page.locator('html')).toHaveAttribute('dir','rtl');
@@ -50,7 +57,7 @@ for(const version of Object.keys(counts)) {
     await login(page,version);await home(page,version,'ru');
     await page.route('**/locales/ru.js',route=>route.abort());
     await page.reload();await home(page,version,'en');
-    await expect(page.getByRole('status')).toContainText('Language file unavailable');
+    await expect(page.getByRole('status')).toContainText("That language couldn't be loaded");
     await page.unroute('**/locales/ru.js');
     await page.getByRole('button',{name:'Retry',exact:true}).click();await home(page,version,'ru');
   });

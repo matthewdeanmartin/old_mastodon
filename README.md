@@ -2,13 +2,15 @@
 
 Historical Mastodon frontends adapted for GitHub Pages and current instances.
 
-The first published release was a login/home-feed scaffold, not a complete port.
-Work now follows [the restoration sprints](spec/SPRINTS.md): full editable frontend
-copies live under apps/v1/frontend through apps/v4/frontend. The v1 original
-application is published on Pages, including its composer, navigation, desktop
-columns and mobile tabs. v2–v4 still use the earlier scaffold while awaiting
-their restoration sprints. Sprints 2 and 3 are in progress; see the
-[v1 feature matrix](ops/V1_FEATURE_MATRIX.md) and [port details](ops/V1_PORT.md).
+The original v1 application is published on Pages. The local v2 and v3 candidates
+now mount their complete copied upstream applications, including their original
+composer, navigation, dialogs and single-column/advanced layouts. V4 still uses
+the earlier login/home-feed scaffold and awaits restoration.
+
+Work follows [the restoration sprints](spec/SPRINTS.md). See the
+[v1 feature matrix](ops/V1_FEATURE_MATRIX.md), [v2 feature matrix](ops/V2_FEATURE_MATRIX.md)
+and [v2/v3 port details](ops/V2_V3_PORT.md) for tested workflows and release gaps.
+These are compatibility candidates, not complete claims of live-server parity.
 
 Run `npm ci`, `npm run build`, then `npm run serve`; open
 http://127.0.0.1:4187/old_mastodon/v1/ . Browser tests use Playwright and the sibling
@@ -28,6 +30,8 @@ node scripts/verify-upstream.mjs ../REFERENCE/mastodon
 
 For a fresh import only, use `node scripts/import-upstream.mjs <checkout>`.
 The importer refuses to overwrite existing snapshots and verifies tag commits.
+Run `python -X utf8 scripts/import-runtime-assets.py` to import v2/v3 public
+emoji, sounds and v3 English OCR data from those same pinned commits.
 
 Hosting: `https://matthewdeanmartin.github.io/old_mastodon/`, with a root
 picker and `v1/` through `v4/` subpaths. See [deployment](ops/DEPLOY.md) and

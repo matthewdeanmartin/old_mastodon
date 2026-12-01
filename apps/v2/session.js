@@ -17,10 +17,10 @@ export async function signIn(value) {
   const verifier = random(), state = random();
   const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(verifier));
   const challenge = btoa(String.fromCharCode(...new Uint8Array(digest))).replace(/=/g, '').replace(/\+/g, '-').replace(/\//g, '_');
-  const app = await json(origin, '/api/v1/apps', { method:'POST', body:new URLSearchParams({ client_name:'Old Mastodon v2', redirect_uris:redirect_uri, scopes:'read' }) });
+  const app = await json(origin, '/api/v1/apps', { method:'POST', body:new URLSearchParams({ client_name:'Old Mastodon v2', redirect_uris:redirect_uri, scopes:'read write follow' }) });
   if (!app.client_id || !app.client_secret) throw new Error('The instance did not return valid app credentials.');
   sessionStorage.setItem(pendingKey, JSON.stringify({ origin, redirect_uri, verifier, state, client_id:app.client_id, client_secret:app.client_secret, created:Date.now() }));
-  location.assign(`${origin}/oauth/authorize?${new URLSearchParams({ client_id:app.client_id, redirect_uri, response_type:'code', scope:'read', state, code_challenge:challenge, code_challenge_method:'S256' })}`);
+  location.assign(`${origin}/oauth/authorize?${new URLSearchParams({ client_id:app.client_id, redirect_uri, response_type:'code', scope:'read write follow', state, code_challenge:challenge, code_challenge_method:'S256' })}`);
 }
 export async function restore() {
   const query = new URLSearchParams(location.search);
@@ -34,8 +34,13 @@ export async function restore() {
     if (query.has('error')) throw new Error('Sign-in was declined.');
     const token = await json(pending.origin, '/oauth/token', { method:'POST', body:new URLSearchParams({ grant_type:'authorization_code', code:query.get('code'), client_id:pending.client_id, client_secret:pending.client_secret, redirect_uri:pending.redirect_uri, code_verifier:pending.verifier }) });
     if (typeof token.access_token !== 'string' || !token.access_token) throw new Error('The instance did not return an access token.');
-    sessionStorage.setItem(sessionKey, JSON.stringify({ origin:pending.origin, token:token.access_token }));
+    sessionStorage.setItem(sessionKey, JSON.stringify({ origin:pending.origin, token:token.access_token, scope:token.scope }));
   }
-  return JSON.parse(sessionStorage.getItem(sessionKey) || 'null');
+  const session = JSON.parse(sessionStorage.getItem(sessionKey) || 'null');
+  if (session && !['read','write','follow'].every(scope => (session.scope || '').split(' ').includes(scope))) {
+    sessionStorage.removeItem(sessionKey);
+    throw new Error('Sign in again to authorize the original composer and account controls.');
+  }
+  return session;
 }
 export function logout() { sessionStorage.removeItem(sessionKey); sessionStorage.removeItem(pendingKey); location.assign(location.pathname); }

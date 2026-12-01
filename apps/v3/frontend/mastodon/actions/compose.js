@@ -184,22 +184,22 @@ export function submitCompose(routerHistory) {
 
       // To make the app more responsive, immediately push the status
       // into the columns
-      const insertIfOnline = timelineId => {
+      const insertIntoLoadedTimeline = timelineId => {
         const timeline = getState().getIn(['timelines', timelineId]);
 
-        if (timeline && timeline.get('items').size > 0 && timeline.getIn(['items', 0]) !== null && timeline.get('online')) {
+        if (timeline && timeline.get('items')) {
           dispatch(updateTimeline(timelineId, { ...response.data }));
         }
       };
 
       if (statusId === null && response.data.visibility !== 'direct') {
-        insertIfOnline('home');
+        insertIntoLoadedTimeline('home');
       }
 
       if (statusId === null && response.data.in_reply_to_id === null && response.data.visibility === 'public') {
-        insertIfOnline('community');
-        insertIfOnline('public');
-        insertIfOnline(`account:${response.data.account.id}`);
+        insertIntoLoadedTimeline('community');
+        insertIntoLoadedTimeline('public');
+        insertIntoLoadedTimeline(`account:${response.data.account.id}`);
       }
     }).catch(function (error) {
       dispatch(submitComposeFail(error));

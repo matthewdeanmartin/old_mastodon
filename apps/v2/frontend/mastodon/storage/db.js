@@ -8,7 +8,7 @@ export default () => new Promise((resolve, reject) => {
     return;
   }
 
-  const request = indexedDB.open('mastodon');
+  const request = indexedDB.open('old-mastodon:v2:' + sessionStorage.getItem('old-mastodon:v2:cache-scope'));
 
   request.onerror = reject;
   request.onsuccess = ({ target }) => resolve(target.result);

@@ -30,7 +30,8 @@ After publication check the root and /v1/ through /v4/, refresh each page, and
 verify each Sign in button reaches the selected instance. The callback is that
 version's canonical directory URL. Do not add SPA routing that consumes OAuth
 query parameters before session restoration. The client creates an app per login,
-uses state and S256 PKCE, and requests read scope only.
+uses state and S256 PKCE. V1–v3 request read/write/follow; v4 still requests
+read only. Existing read-only v1–v3 sessions require fresh authorization.
 
 Owner live check: sign in to mastodon.social, approve the application, verify Home,
 reload, follow the instance settings link, then log out. Repeat for each version.

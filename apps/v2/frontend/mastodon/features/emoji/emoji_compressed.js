@@ -25,7 +25,8 @@ const shortCodesToEmojiData = {};
 const emojisWithoutShortCodes = [];
 
 Object.keys(emojiIndex.emojis).forEach(key => {
-  shortcodeMap[emojiIndex.emojis[key].native] = emojiIndex.emojis[key].id;
+  const emoji = emojiIndex.emojis[key]['1'] || emojiIndex.emojis[key];
+  shortcodeMap[emoji.native] = emoji.id;
 });
 
 const stripModifiers = unicode => {
@@ -69,7 +70,7 @@ Object.keys(emojiMap).forEach(key => {
 });
 
 Object.keys(emojiIndex.emojis).forEach(key => {
-  const { native } = emojiIndex.emojis[key];
+  const { native } = emojiIndex.emojis[key]['1'] || emojiIndex.emojis[key];
   let { short_names, search, unified } = emojiMartData.emojis[key];
   if (short_names[0] !== key) {
     throw new Error('The compresser expects the first short_code to be the ' +
@@ -85,6 +86,7 @@ Object.keys(emojiIndex.emojis).forEach(key => {
     searchData.push(unified);
   }
 
+  if (!Array.isArray(shortCodesToEmojiData[key])) shortCodesToEmojiData[key] = [[]];
   shortCodesToEmojiData[key].push(searchData);
 });
 

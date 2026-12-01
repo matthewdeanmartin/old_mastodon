@@ -1,8 +1,8 @@
 # Restore the actual historical applications
 
-v1 now publishes the copied upstream application. v2–v4 still use the original
-preview scaffold and await restoration. Replace those shells with their upstream
-application trees; do not expand them into bespoke clients.
+v1 publishes the copied upstream application. Local v2 and v3 candidates now
+mount their copied upstream applications too. V4 still awaits restoration;
+replace its shell with its upstream application tree.
 
 ## Sprint 01 — v1 application restoration (published)
 
@@ -61,21 +61,42 @@ exists, with pinned-column and emoji captures added. These are review artifacts,
 not yet cross-platform pixel baselines. Release remains a candidate until the
 open matrix rows are resolved or explicitly accepted as limitations.
 
-## Sprint 04 — v2 application restoration
+## Sprint 04 — v2 application restoration (local candidate)
 
 Mount the v2 upstream application independently. Reuse lessons, not a shared
 replacement UI. Preserve v2's simple/advanced interface choices. Match Sprint 01
 acceptance, then cover v2-specific polls and navigation.
+
+Result, 2026-12-01: original v2.9.4 application mounted with its own store, routes,
+composer, dialogs and full styles. Both layout modes, desktop/mobile navigation,
+route reload and OAuth have browser coverage. Poll creation and voting use the
+original controls. All 546 source files remain; 527 are byte-identical.
+See [the port inventory](../ops/V2_V3_PORT.md).
 
 ## Sprint 05 — v2 daily use and release gate
 
 Apply the full Sprint 02/03 matrix to v2, including polls. Preserve version-specific
 behavior and document current-API adaptations.
 
-## Sprint 06 — v3 application restoration
+Result, 2026-12-01: daily-use candidate covers replies/CW/privacy, keyboard posting,
+image uploads/removal, attachment descriptions, polls, favourite/boost and undo,
+search/profile, follow/mute/block, pagination, notifications, polling, draft
+retention on rejection, column order/pinning and emoji. Source preservation and
+review screenshots are included. The release gate is still open for streaming,
+remaining workflow cases and owner testing on mastodon.social; see the explicit
+[v2 feature matrix](../ops/V2_FEATURE_MATRIX.md).
+
+## Sprint 06 — v3 application restoration (local candidate)
 
 Mount v3's original application independently, including its layout modes,
 navigation and settings. Match Sprint 01 acceptance.
+
+Result, 2026-12-01: original v3.5.19 application mounted independently. Both layout
+modes, mobile navigation, OAuth/error recovery, composer submission, status detail
+and route reload are covered. Original confirmations retain browser Back behavior
+on Pages hash routes. All 696 frontend files remain, 674 unchanged; original styles
+are untouched. V3 daily-use validation remains Sprint 07. Changes from Sprints
+04–06 are uncommitted and not deployed.
 
 ## Sprint 07 — v3 daily use and release gate
 

@@ -1,0 +1,36 @@
+const {test,expect}=require('@playwright/test');
+const origin='http://127.0.0.1:3199';
+for (const version of ['v2','v3']) {
+  test(`${version} original application, navigation and layout modes`,async({page,request},info)=>{
+    const errors=[];
+    page.on('pageerror',e=>errors.push(e.message));
+    const text=`Original ${version} application`;
+    await request.post(origin+'/api/v1/statuses',{headers:{Authorization:'Bearer mock_token'},form:{status:text}});
+    await page.goto(version+'/');
+    await page.getByLabel('Instance').fill(origin);
+    await page.getByRole('button',{name:'Sign in',exact:true}).click();
+    await page.getByRole('button',{name:/testuser/i}).click();
+    await expect(page.getByPlaceholder("What's on your mind?")).toBeVisible();
+    await expect(page.locator('.standalone')).toHaveCount(0);
+    await expect(page.locator('.drawer')).toBeVisible();
+    await expect(page.getByText(text,{exact:true}).first()).toBeVisible();
+    await page.screenshot({path:info.outputPath(`${version}-original-deck.png`),fullPage:true,animations:'disabled'});
+    await page.getByRole('link',{name:'Local timeline',exact:true}).first().click();
+    await expect(page.locator('.column-header').filter({hasText:'Local timeline'})).toBeVisible();
+    await page.reload();
+    await expect(page.locator('.column-header').filter({hasText:'Local timeline'})).toBeVisible();
+    await expect(page.getByText(text,{exact:true}).first()).toBeVisible();
+    await page.getByRole('button',{name:'Use single-column layout'}).click();
+    await expect(page.locator('.navigation-panel')).toBeVisible();
+    await expect(page.locator('.drawer')).toHaveCount(0);
+    await expect(page.getByText(text,{exact:true}).first()).toBeVisible();
+    await page.screenshot({path:info.outputPath(`${version}-original-single.png`),fullPage:true,animations:'disabled'});
+    await page.getByRole('button',{name:'Use advanced layout'}).click();
+    await expect(page.locator('.drawer')).toBeVisible();
+    await page.setViewportSize({width:390,height:844});
+    await expect(page.locator('.drawer')).toHaveCount(0);
+    await expect(page.getByText(text,{exact:true}).first()).toBeVisible();
+    await page.screenshot({path:info.outputPath(`${version}-original-mobile.png`),fullPage:true,animations:'disabled'});
+    expect(errors).toEqual([]);
+  });
+}

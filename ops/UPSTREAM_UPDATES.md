@@ -13,10 +13,12 @@ Mastodon releases. The active maintenance target is today's server API.
    Include upstream release notes, dependency changes, license changes and visual
    differences in a local proposal. Never silently advance a tag in sources.json.
 3. Compare a copied adaptation to its source with
-   `git diff --no-index upstream/v4/app/javascript/mastodon/components/status_content.js apps/v4/status-content.jsx`.
-   Exit 1 here means differences were found. v2 and v3 have equivalent files.
+   `node scripts/source-diff.mjs v2` and
+   `git diff --no-index upstream/v2/app/javascript apps/v2/frontend`.
+   Exit 1 here means differences were found. Review frontend-patches.json for
+   the reason for every modified original file.
 4. For routine API changes, fix apps/vN/session.js, main.jsx or the explicit
-   standalone boundaries, leaving upstream/ untouched. Add a regression test
+   API/settings/navigation/streaming adapters, leaving upstream/ untouched. Add a regression test
    against mastodon_mock and run the complete four-version browser matrix.
 5. Validate clean builds, account-error recovery, sanitizer behavior, Pages paths,
    OAuth redirects, and screenshots. Record a real-instance smoke test separately
@@ -38,8 +40,9 @@ The build toolchain and tests may be shared without merging the independent apps
 Each release has a full editable copy of app/javascript under apps/vN/frontend.
 Use `node scripts/source-diff.mjs` to list changes relative to the immutable
 snapshot; use `git diff --no-index` on the two directories to inspect those edits.
-The v1 original application is mounted; v2–v4 are still awaiting restoration.
-See V1_PORT.md for the exact boundary adapters and spec/SPRINTS.md for progress.
+V1–v3 mount their original applications; v4 still awaits restoration.
+See V1_PORT.md and V2_V3_PORT.md for the exact boundaries and spec/SPRINTS.md
+for progress. Original public assets have the same pinned commit provenance.
 
 Historical yarn locks are evidence, not executable dependency policies. The root
 package-lock.json is the active build lock. No upstream lifecycle scripts run.

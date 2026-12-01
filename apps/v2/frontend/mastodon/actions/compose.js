@@ -1,4 +1,5 @@
 import api from '../api';
+import { uploadMedia } from '../../../media.mjs';
 import { CancelToken, isCancel } from 'axios';
 import { throttle } from 'lodash';
 import { search as emojiSearch } from '../features/emoji/emoji_mart_search_light';
@@ -159,21 +160,21 @@ export function submitCompose(routerHistory) {
       // To make the app more responsive, immediately push the status
       // into the columns
 
-      const insertIfOnline = timelineId => {
+      const insertIntoLoadedTimeline = timelineId => {
         const timeline = getState().getIn(['timelines', timelineId]);
 
-        if (timeline && timeline.get('items').size > 0 && timeline.getIn(['items', 0]) !== null && timeline.get('online')) {
+        if (timeline && timeline.get('items')) {
           dispatch(updateTimeline(timelineId, { ...response.data }));
         }
       };
 
       if (response.data.visibility !== 'direct') {
-        insertIfOnline('home');
+        insertIntoLoadedTimeline('home');
       }
 
       if (response.data.in_reply_to_id === null && response.data.visibility === 'public') {
-        insertIfOnline('community');
-        insertIfOnline('public');
+        insertIntoLoadedTimeline('community');
+        insertIntoLoadedTimeline('public');
       }
     }).catch(function (error) {
       dispatch(submitComposeFail(error));
@@ -224,17 +225,13 @@ export function uploadCompose(files) {
       if (media.size + i > 3) break;
 
       resizeImage(f).then(file => {
-        const data = new FormData();
-        data.append('file', file);
         // Account for disparity in size of original image and resized data
         total += file.size - f.size;
 
-        return api(getState).post('/api/v1/media', data, {
-          onUploadProgress: function({ loaded }){
+        return uploadMedia(api(getState), file, ({ loaded }) => {
             progress[i] = loaded;
             dispatch(uploadComposeProgress(progress.reduce((a, v) => a + v, 0), total));
-          },
-        }).then(({ data }) => dispatch(uploadComposeSuccess(data)));
+        }).then(data => dispatch(uploadComposeSuccess(data)));
       }).catch(error => dispatch(uploadComposeFail(error)));
     };
   };

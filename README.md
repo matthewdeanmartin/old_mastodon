@@ -2,15 +2,15 @@
 
 Historical Mastodon frontends adapted for GitHub Pages and current instances.
 
-The original v1 application is published on Pages. The local v2 and v3 candidates
-now mount their complete copied upstream applications, including their original
-composer, navigation, dialogs and single-column/advanced layouts. V4 still uses
-the earlier login/home-feed scaffold and awaits restoration.
+All four versions now mount their complete copied upstream applications, with
+their original composers, navigation, dialogs and styles. V2–v4 retain their
+single-column and advanced layouts. Each version has independent adapters.
 
 Work follows [the restoration sprints](spec/SPRINTS.md). See the
-[v1 feature matrix](ops/V1_FEATURE_MATRIX.md), [v2 feature matrix](ops/V2_FEATURE_MATRIX.md)
-and [v2/v3 port details](ops/V2_V3_PORT.md) for tested workflows and release gaps.
-These are compatibility candidates, not complete claims of live-server parity.
+[v1 matrix](ops/V1_FEATURE_MATRIX.md), [v2 matrix](ops/V2_FEATURE_MATRIX.md),
+[v3/v4 matrix](ops/V3_V4_FEATURE_MATRIX.md) and
+[server-only handoffs](ops/SERVER_HANDOFFS.md). Current changes are local candidates;
+mock coverage is not a claim of complete live-server parity.
 
 Run `npm ci`, `npm run build`, then `npm run serve`; open
 http://127.0.0.1:4187/old_mastodon/v1/ . Browser tests use Playwright and the sibling
@@ -30,8 +30,8 @@ node scripts/verify-upstream.mjs ../REFERENCE/mastodon
 
 For a fresh import only, use `node scripts/import-upstream.mjs <checkout>`.
 The importer refuses to overwrite existing snapshots and verifies tag commits.
-Run `python -X utf8 scripts/import-runtime-assets.py` to import v2/v3 public
-emoji, sounds and v3 English OCR data from those same pinned commits.
+Run `python -X utf8 scripts/import-runtime-assets.py` to import v2–v4 public
+emoji/sounds and v3/v4 English OCR data from those same pinned commits.
 
 Hosting: `https://matthewdeanmartin.github.io/old_mastodon/`, with a root
 picker and `v1/` through `v4/` subpaths. See [deployment](ops/DEPLOY.md) and

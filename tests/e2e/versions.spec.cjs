@@ -8,7 +8,7 @@ async function login(page) {
   await page.getByRole('button', {name:'Sign in', exact:true}).click();
   await expect(page).toHaveURL(/3199\/oauth\/authorize/);
   await page.getByRole('button', {name:/testuser/i}).click();
-  await expect(version !== 'v4' ? page.locator('.navigation-bar__profile-account') : page.getByText('Signed in as @testuser')).toBeVisible();
+  await expect(page.locator('.navigation-bar__profile-account')).toBeVisible();
 }
 test('OAuth, real home timeline, CW, reload, instance links, logout', async ({page, request}, info) => {
   const errors = []; page.on('pageerror', error => errors.push(error.message));
@@ -20,16 +20,20 @@ test('OAuth, real home timeline, CW, reload, instance links, logout', async ({pa
   await expect(page.getByText('A real mock-server post', {exact:true}).first()).toBeVisible();
   await page.screenshot({path:info.outputPath(version + '-desktop.png'), fullPage:true});
   await page.setViewportSize({width:390,height:844});
-  if (version !== 'v4') await page.goto(version + '/#/getting-started');
-  await expect(version !== 'v4' ? page.getByRole('link', {name:'Logout',exact:true}).first() : page.getByRole('button', {name:'Log out'})).toBeVisible();
+  await page.goto(version + '/#/getting-started');
+  if (version === 'v4') {
+    await page.getByRole('button',{name:'Menu',exact:true}).click();
+    await expect(page.getByRole('button',{name:'Logout',exact:true})).toBeVisible();
+    await page.keyboard.press('Escape');
+  } else await expect(page.getByRole('link', {name:'Logout',exact:true}).first()).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy();
   await page.screenshot({path:info.outputPath(version + '-mobile.png'), fullPage:true});
   await page.setViewportSize({width:1280,height:720});
-  await expect((version !== 'v4' ? page.getByRole('link', {name:'Edit profile'}) : page.getByRole('link', {name:'Account settings on your instance'}))).toHaveAttribute('href', `${mock}/settings/profile`);
+  await expect((page.getByRole('link', {name:'Edit profile'}))).toHaveAttribute('href', `${mock}/settings/profile`);
   await page.reload();
-  await expect(version !== 'v4' ? page.locator('.navigation-bar__profile-account') : page.getByText('Signed in as @testuser')).toBeVisible();
-  await (version !== 'v4' ? page.getByRole('link', {name:'Logout',exact:true}).first() : page.getByRole('button', {name:'Log out'})).click();
-  if (version === 'v3') await page.getByRole('button', {name:'Log out',exact:true}).click();
+  await expect(page.locator('.navigation-bar__profile-account')).toBeVisible();
+  await (page.getByRole('link', {name:'Logout',exact:true}).first()).click();
+  if (['v3','v4'].includes(version)) await page.getByRole('button', {name:'Log out',exact:true}).click();
   await expect(page.getByRole('button', {name:'Sign in', exact:true})).toBeEnabled();
   expect(await page.evaluate(v => sessionStorage.getItem('old-mastodon:' + v + ':session'), version)).toBeNull();
   expect(errors).toEqual([]);

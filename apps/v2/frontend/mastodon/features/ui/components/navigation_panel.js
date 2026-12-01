@@ -1,3 +1,4 @@
+import ServerLink from '../../../../../server-link';
 import { instanceUrl } from '../../../../../navigation';
 import React from 'react';
 import { NavLink, withRouter } from 'react-router-dom';
@@ -23,9 +24,9 @@ const NavigationPanel = () => (
 
     <hr />
 
-    <a className='column-link column-link--transparent' href={instanceUrl('/settings/preferences')}><Icon className='column-link__icon' id='cog' fixedWidth /><FormattedMessage id='navigation_bar.preferences' defaultMessage='Preferences' /></a>
-    <a className='column-link column-link--transparent' href={instanceUrl('/relationships')}><Icon className='column-link__icon' id='users' fixedWidth /><FormattedMessage id='navigation_bar.follows_and_followers' defaultMessage='Follows and followers' /></a>
-    {!!profile_directory && <a className='column-link column-link--transparent' href={instanceUrl('/explore')}><Icon className='column-link__icon' id='address-book-o' fixedWidth /><FormattedMessage id='navigation_bar.profile_directory' defaultMessage='Profile directory' /></a>}
+    <ServerLink className='column-link column-link--transparent' href={instanceUrl('/settings/preferences')}><Icon className='column-link__icon' id='cog' fixedWidth /><FormattedMessage id='navigation_bar.preferences' defaultMessage='Preferences' /></ServerLink>
+    <ServerLink className='column-link column-link--transparent' href={instanceUrl('/relationships')}><Icon className='column-link__icon' id='users' fixedWidth /><FormattedMessage id='navigation_bar.follows_and_followers' defaultMessage='Follows and followers' /></ServerLink>
+    {!!profile_directory && <ServerLink className='column-link column-link--transparent' href={instanceUrl('/explore')}><Icon className='column-link__icon' id='address-book-o' fixedWidth /><FormattedMessage id='navigation_bar.profile_directory' defaultMessage='Profile directory' /></ServerLink>}
   </div>
 );
 

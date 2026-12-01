@@ -1,3 +1,4 @@
+import ServerLink from './server-link';
 import React from 'react';
 import ReactDOM from 'react-dom';
 import english from 'react-intl/locale-data/en';
@@ -53,5 +54,5 @@ restore().then(async session => {
     const next={...store.getState().get('settings').toJS(),pagesAdvancedLayout:!advanced};
     localStorage.setItem(settingsKey(),JSON.stringify(next)); location.reload();
   };
-  ReactDOM.render(<div className="historical-app"><Mastodon locale="en"/><footer className="version-tools"><a href="../">Switch version</a><span>v3.5.19 · restoration in progress</span><button onClick={toggleLayout}>{advanced ? 'Use single-column layout' : 'Use advanced layout'}</button><a href="https://github.com/matthewdeanmartin/old_mastodon">Source</a></footer></div>,mount);
+  ReactDOM.render(<div className="historical-app"><Mastodon locale="en"/><footer className="version-tools"><ServerLink path="/settings/preferences" /><a href="../">Switch version</a><span>v3.5.19 · restoration in progress</span><button onClick={toggleLayout}>{advanced ? 'Use single-column layout' : 'Use advanced layout'}</button><a href="https://github.com/matthewdeanmartin/old_mastodon">Source</a></footer></div>,mount);
 }).catch(error => {sessionStorage.removeItem('old-mastodon:v3:session');showLogin(error.message);});

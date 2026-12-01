@@ -127,7 +127,8 @@ test('current media upload and removal do not corrupt original composer text', a
 test('polling refreshes local timeline and notifications without reloading', async ({page,request}) => {
   await page.clock.install();
   await login(page);
-  const mine = await post(request,'Notification target '+Date.now());
+  const target = 'v1 notification target '+Date.now();
+  const mine = await post(request,target);
   await page.getByRole('link',{name:'Local timeline',exact:true}).first().click();
   await expect(page.locator('.column-header').filter({hasText:'Local timeline'})).toBeVisible();
   const text = 'Arrived after navigation '+Date.now();
@@ -135,7 +136,7 @@ test('polling refreshes local timeline and notifications without reloading', asy
   await request.post(`${origin}/api/v1/statuses/${mine.id}/favourite`,{headers:aliceHeaders});
   await page.clock.fastForward(21000);
   await expect(page.getByText(text,{exact:true})).toBeVisible();
-  await expect(page.locator('.notification').filter({hasText:'Alice Example'})).toContainText('favourited your status');
+  await expect(page.locator('.notification').filter({hasText:target}).filter({hasText:'Alice Example'})).toContainText('favourited your status');
 });
 
 test('a failed post keeps the draft and original error notice', async ({page}) => {

@@ -40,8 +40,8 @@ The build toolchain and tests may be shared without merging the independent apps
 Each release has a full editable copy of app/javascript under apps/vN/frontend.
 Use `node scripts/source-diff.mjs` to list changes relative to the immutable
 snapshot; use `git diff --no-index` on the two directories to inspect those edits.
-V1–v3 mount their original applications; v4 still awaits restoration.
-See V1_PORT.md and V2_V3_PORT.md for the exact boundaries and spec/SPRINTS.md
+All four versions mount their original applications.
+See V1_PORT.md, V2_V3_PORT.md and V3_V4_FEATURE_MATRIX.md for the exact boundaries and spec/SPRINTS.md
 for progress. Original public assets have the same pinned commit provenance.
 
 Historical yarn locks are evidence, not executable dependency policies. The root

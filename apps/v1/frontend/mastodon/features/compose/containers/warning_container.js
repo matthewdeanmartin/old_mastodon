@@ -1,3 +1,5 @@
+import { instanceUrl } from '../../../../../navigation';
+import ServerLink from '../../../../../server-link';
 import React from 'react';
 import ImmutablePropTypes from 'react-immutable-proptypes';
 import { connect } from 'react-redux';
@@ -26,7 +28,7 @@ const mapStateToProps = state => {
 
 const WarningWrapper = ({ needsLeakWarning, needsLockWarning, mentionedDomains }) => {
   if (needsLockWarning) {
-    return <Warning message={<FormattedMessage id='compose_form.lock_disclaimer' defaultMessage='Your account is not {locked}. Anyone can follow you to view your follower-only posts.' values={{ locked: <a href={JSON.parse(sessionStorage.getItem('old-mastodon:v1:session')).origin + '/settings/profile'}><FormattedMessage id='compose_form.lock_disclaimer.lock' defaultMessage='locked' /></a> }} />} />;
+    return <Warning message={<FormattedMessage id='compose_form.lock_disclaimer' defaultMessage='Your account is not {locked}. Anyone can follow you to view your follower-only posts.' values={{ locked: <ServerLink href={instanceUrl('/settings/profile')}><FormattedMessage id='compose_form.lock_disclaimer.lock' defaultMessage='locked' /></ServerLink> }} />} />;
   } else if (needsLeakWarning) {
     return (
       <Warning

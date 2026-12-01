@@ -1,3 +1,5 @@
+import ServerLink from '../../../../server-link';
+import { instanceUrl } from '../../../../navigation';
 import React from 'react';
 import PropTypes from 'prop-types';
 import ImmutablePropTypes from 'react-immutable-proptypes';
@@ -59,12 +61,12 @@ class AddedToFilter extends React.PureComponent {
     }
 
     const settings_link = (
-      <a href={`/filters/${filter.get('id')}/edit`}>
+      <ServerLink href={instanceUrl(`/filters/${filter.get('id')}/edit`)}>
         <FormattedMessage
           id='filter_modal.added.settings_link'
           defaultMessage='settings page'
         />
-      </a>
+      </ServerLink>
     );
 
     return (

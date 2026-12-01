@@ -1,4 +1,4 @@
-"""Copy missing public assets from the exact v2/v3 baseline commits.
+"""Copy missing public assets from the exact v2/v3/v4 baseline commits.
 
 Run with python -X utf8. Existing files must match; snapshots are never replaced.
 """
@@ -11,9 +11,9 @@ import tarfile
 root = Path(__file__).resolve().parent.parent
 sources = json.loads((root / 'sources.json').read_text(encoding='utf-8'))['versions']
 reference = root.parent / 'REFERENCE' / 'mastodon'
-for version in ['v2', 'v3']:
+for version in ['v2', 'v3', 'v4']:
     commit = sources[version]['commit']
-    paths = ['public/emoji', 'public/sounds'] + (['public/ocr'] if version == 'v3' else [])
+    paths = ['public/emoji', 'public/sounds'] + (['public/ocr'] if version in ['v3', 'v4'] else [])
     archive = subprocess.check_output(['git', '-C', str(reference), 'archive', commit, *paths])
     target = (root / 'upstream' / version).resolve()
     count = 0

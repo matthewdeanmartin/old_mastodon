@@ -107,7 +107,7 @@ class GettingStarted extends ImmutablePureComponent {
 
       if (profile_directory) {
         navItems.push(
-          <ColumnLink key={i++} icon='address-book' text={intl.formatMessage(messages.profile_directory)} href={instanceUrl('/explore')} />
+          <ColumnLink key={i++} icon='address-book' text={intl.formatMessage(messages.profile_directory) + ' — Visit your server for that'} href={instanceUrl('/explore')} />
         );
 
         height += 48;
@@ -120,7 +120,7 @@ class GettingStarted extends ImmutablePureComponent {
       height += 34;
     } else if (profile_directory) {
       navItems.push(
-        <ColumnLink key={i++} icon='address-book' text={intl.formatMessage(messages.profile_directory)} href={instanceUrl('/explore')} />
+        <ColumnLink key={i++} icon='address-book' text={intl.formatMessage(messages.profile_directory) + ' — Visit your server for that'} href={instanceUrl('/explore')} />
       );
 
       height += 48;
@@ -142,7 +142,7 @@ class GettingStarted extends ImmutablePureComponent {
     if (!multiColumn) {
       navItems.push(
         <ColumnSubheading key={i++} text={intl.formatMessage(messages.settings_subheading)} />,
-        <ColumnLink key={i++} icon='gears' text={intl.formatMessage(messages.preferences)} href={instanceUrl('/settings/preferences')} />,
+        <ColumnLink key={i++} icon='gears' text={intl.formatMessage(messages.preferences) + ' — Visit your server for that'} href={instanceUrl('/settings/preferences')} />,
       );
 
       height += 34 + 48;

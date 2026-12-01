@@ -1,3 +1,4 @@
+import ServerLink from '../../../../../server-link';
 import { instanceUrl } from '../../../../../navigation';
 import React from 'react';
 import PropTypes from 'prop-types';
@@ -29,7 +30,7 @@ export default class NavigationBar extends ImmutablePureComponent {
             <strong className='navigation-bar__profile-account'>@{this.props.account.get('acct')}</strong>
           </Permalink>
 
-          <a href={instanceUrl('/settings/profile')} className='navigation-bar__profile-edit'><FormattedMessage id='navigation_bar.edit_profile' defaultMessage='Edit profile' /></a>
+          <ServerLink href={instanceUrl('/settings/profile')} className='navigation-bar__profile-edit'><FormattedMessage id='navigation_bar.edit_profile' defaultMessage='Edit profile' /></ServerLink>
         </div>
 
         <div className='navigation-bar__actions'>

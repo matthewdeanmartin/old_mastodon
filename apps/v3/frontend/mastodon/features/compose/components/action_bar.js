@@ -38,8 +38,8 @@ class ActionBar extends React.PureComponent {
 
     let menu = [];
 
-    menu.push({ text: intl.formatMessage(messages.edit_profile), href: instanceUrl('/settings/profile') });
-    menu.push({ text: intl.formatMessage(messages.preferences), href: instanceUrl('/settings/preferences') });
+    menu.push({ text: intl.formatMessage(messages.edit_profile) + ' — Visit your server for that', href: instanceUrl('/settings/profile') });
+    menu.push({ text: intl.formatMessage(messages.preferences) + ' — Visit your server for that', href: instanceUrl('/settings/preferences') });
     menu.push({ text: intl.formatMessage(messages.pins), to: '/pinned' });
     menu.push(null);
     menu.push({ text: intl.formatMessage(messages.follow_requests), to: '/follow_requests' });
@@ -50,7 +50,7 @@ class ActionBar extends React.PureComponent {
     menu.push({ text: intl.formatMessage(messages.mutes), to: '/mutes' });
     menu.push({ text: intl.formatMessage(messages.blocks), to: '/blocks' });
     menu.push({ text: intl.formatMessage(messages.domain_blocks), to: '/domain_blocks' });
-    menu.push({ text: intl.formatMessage(messages.filters), href: '/filters' });
+    menu.push({ text: intl.formatMessage(messages.filters) + ' — Visit your server for that', href: instanceUrl('/filters') });
     menu.push(null);
     menu.push({ text: intl.formatMessage(messages.logout), action: this.handleLogout });
 

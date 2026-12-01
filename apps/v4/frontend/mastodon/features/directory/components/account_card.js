@@ -1,3 +1,4 @@
+import { instanceUrl } from '../../../../../navigation';
 import React from 'react';
 import ImmutablePureComponent from 'react-immutable-pure-component';
 import ImmutablePropTypes from 'react-immutable-proptypes';
@@ -143,7 +144,7 @@ class AccountCard extends ImmutablePureComponent {
   }
 
   handleEditProfile = () => {
-    window.open('/settings/profile', '_blank');
+    window.open(instanceUrl('/settings/profile'), '_blank');
   }
 
   render() {

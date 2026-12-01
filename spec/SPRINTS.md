@@ -1,8 +1,8 @@
 # Restore the actual historical applications
 
-v1 publishes the copied upstream application. Local v2 and v3 candidates now
-mount their copied upstream applications too. V4 still awaits restoration;
-replace its shell with its upstream application tree.
+All four versions mount their copied upstream applications. Keep original screens
+and styles; use narrow adapters for Pages, OAuth and current API compatibility.
+Server-only features explicitly link to the signed-in user's instance.
 
 ## Sprint 01 — v1 application restoration (published)
 
@@ -95,31 +95,65 @@ Result, 2026-12-01: original v3.5.19 application mounted independently. Both lay
 modes, mobile navigation, OAuth/error recovery, composer submission, status detail
 and route reload are covered. Original confirmations retain browser Back behavior
 on Pages hash routes. All 696 frontend files remain, 674 unchanged; original styles
-are untouched. V3 daily-use validation remains Sprint 07. Changes from Sprints
-04–06 are uncommitted and not deployed.
+are untouched. V3 daily-use validation follows in Sprint 07. This records the
+04–06 batch, now included in repository HEAD f96a994; subsequent counts and
+coverage are in the v3/v4 matrix.
 
 ## Sprint 07 — v3 daily use and release gate
 
 Apply Sprint 02/03 acceptance, plus lists and bookmarks. Verify preferences and
 notification behavior against current APIs.
 
+Local candidate, 2026-12-01: expanded coverage includes original replies/CW/privacy,
+media/alt text, polls, reactions, relationships, bookmarks, lists, reports,
+pagination, notifications and column/emoji controls. Corrected the v3 polling
+boundary to use its object-shaped subscription parameters. Remaining release
+cases are recorded in [the v3/v4 matrix](../ops/V3_V4_FEATURE_MATRIX.md).
+
 ## Sprint 08 — v4 application restoration
 
 Mount the pinned v4.0 application's own tree, styles and layout. Match Sprint 01
 acceptance. Do not accidentally substitute later v4 or v5 interface changes.
+
+Local candidate, 2026-12-01: original v4.0.15 container, store, composer, routes,
+modals and styles are mounted. Original single/advanced layouts and mobile
+navigation remain. Public assets come from the exact baseline commit. The earlier
+custom feed scaffold is removed. No v5 source is used.
 
 ## Sprint 09 — v4 daily use and release gate
 
 Complete the common functional matrix, plus v4-specific features. Explicitly
 handle new server content types without changing the historical interface.
 
-## Sprint 10 — maintenance and optional deduplication
+Local candidate, 2026-12-01: the common daily-use suite now runs against v4,
+including polls, attachment descriptions, lists/bookmarks and reports, plus its
+original edit-post flow. All four versions have explicit server handoffs for
+private Rails features. Release gates remain open for streaming, newer content
+fallbacks and live testing; see the matrix. This batch is uncommitted.
 
-Freeze preservation screenshots; run the common contract suite against all four.
-Reconcile ops runbooks with real adaptations. Only then assess extraction of
-transport/auth/data code. Rebranding remains planned until separately requested.
+## Sprint 10 — streaming and reconnection
+
+Implement authenticated streaming independently for each version. Verify reconnect,
+subscription cleanup, remote deletions/edits and polling fallback with the mock.
+Preserve each historical store/event contract and keep credentials out of URLs.
+
+## Sprint 11 — release hardening and current-server gaps
+
+Cover newer content/notification fallbacks, remaining list membership/follow-request
+cases, rate limits, offline recovery and additional browsers. Recheck every server
+handoff. Run owner-authorized live-account checks and prepare a Pages candidate
+with explicit limitations; deployment still requires owner authorization.
+
+## Sprint 12 — maintenance automation and service-layer assessment
+
+Automate upstream/API diff reports, preservation checks and compatibility evidence.
+Reconcile runbooks with all four working ports. Assess extraction of duplicate
+transport/auth code only after parity is established; do not merge the original
+UIs. Rebranding remains planned until separately requested.
 
 ## Working rules
+
+After every batch, tell the owner which three sprints come next.
 
 Each sprint ends with working code, behavior tests, screenshot review, a recorded
 feature/limitation list and a clear next task. Builds and successful login alone

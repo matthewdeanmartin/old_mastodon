@@ -1,3 +1,4 @@
+import ServerLink from '../../../../../server-link';
 import { instanceUrl } from '../../../../../navigation';
 import React from 'react';
 import { NavLink, withRouter } from 'react-router-dom';
@@ -26,8 +27,8 @@ const NavigationPanel = () => (
 
     <hr />
 
-    <a className='column-link column-link--transparent' href={instanceUrl('/settings/preferences')}><Icon className='column-link__icon' id='cog' fixedWidth /><FormattedMessage id='navigation_bar.preferences' defaultMessage='Preferences' /></a>
-    <a className='column-link column-link--transparent' href={instanceUrl('/relationships')}><Icon className='column-link__icon' id='users' fixedWidth /><FormattedMessage id='navigation_bar.follows_and_followers' defaultMessage='Follows and followers' /></a>
+    <ServerLink className='column-link column-link--transparent' href={instanceUrl('/settings/preferences')}><Icon className='column-link__icon' id='cog' fixedWidth /><FormattedMessage id='navigation_bar.preferences' defaultMessage='Preferences' /></ServerLink>
+    <ServerLink className='column-link column-link--transparent' href={instanceUrl('/relationships')}><Icon className='column-link__icon' id='users' fixedWidth /><FormattedMessage id='navigation_bar.follows_and_followers' defaultMessage='Follows and followers' /></ServerLink>
 
     {showTrends && <div className='flex-spacer' />}
     {showTrends && <TrendsContainer />}

@@ -1,3 +1,5 @@
+import ServerLink from '../../../../../server-link';
+import { instanceUrl } from '../../../../../navigation';
 import React, { useCallback } from 'react';
 import { FormattedMessage } from 'react-intl';
 import { useDispatch } from 'react-redux';
@@ -16,9 +18,9 @@ const SignInBanner = () => {
 
   if (registrationsOpen) {
     signupButton = (
-      <a href='/auth/sign_up' className='button button--block button-tertiary'>
+      <ServerLink href={instanceUrl('/auth/sign_up')} className='button button--block button-tertiary'>
         <FormattedMessage id='sign_in_banner.create_account' defaultMessage='Create account' />
-      </a>
+      </ServerLink>
     );
   } else {
     signupButton = (
@@ -31,7 +33,7 @@ const SignInBanner = () => {
   return (
     <div className='sign-in-banner'>
       <p><FormattedMessage id='sign_in_banner.text' defaultMessage='Sign in to follow profiles or hashtags, favourite, share and reply to posts, or interact from your account on a different server.' /></p>
-      <a href='/auth/sign_in' className='button button--block'><FormattedMessage id='sign_in_banner.sign_in' defaultMessage='Sign in' /></a>
+      <ServerLink href={instanceUrl('/auth/sign_in')} className='button button--block'><FormattedMessage id='sign_in_banner.sign_in' defaultMessage='Sign in' /></ServerLink>
       {signupButton}
     </div>
   );

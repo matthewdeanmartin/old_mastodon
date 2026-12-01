@@ -1,3 +1,4 @@
+import { instanceUrl } from '../../../../../navigation';
 import React from 'react';
 import PropTypes from 'prop-types';
 import { connect } from 'react-redux';
@@ -250,8 +251,8 @@ class ActionBar extends React.PureComponent {
 
       if (isStaff) {
         menu.push(null);
-        menu.push({ text: intl.formatMessage(messages.admin_account, { name: status.getIn(['account', 'username']) }), href: `/admin/accounts/${status.getIn(['account', 'id'])}` });
-        menu.push({ text: intl.formatMessage(messages.admin_status), href: `/admin/accounts/${status.getIn(['account', 'id'])}/statuses?id=${status.get('id')}` });
+        menu.push({ text: intl.formatMessage(messages.admin_account, { name: status.getIn(['account', 'username']) }) + ' — Visit your server for that', href: instanceUrl(`/admin/accounts/${status.getIn(['account', 'id'])}`) });
+        menu.push({ text: intl.formatMessage(messages.admin_status) + ' — Visit your server for that', href: instanceUrl(`/admin/accounts/${status.getIn(['account', 'id'])}/statuses?id=${status.get('id')}`) });
       }
     }
 

@@ -1,0 +1,23 @@
+const {test,expect}=require('@playwright/test');
+test('v4 original edit flow saves changes to an existing post',async({page,request})=>{
+  const origin='http://127.0.0.1:3199',headers={Authorization:'Bearer mock_token'};
+  const text='V4 editable post '+Date.now();
+  const item=await(await request.post(origin+'/api/v1/statuses',{headers,form:{status:text}})).json();
+  await page.goto('v4/');
+  await page.getByLabel('Instance').fill(origin);
+  await page.getByRole('button',{name:'Sign in',exact:true}).click();
+  await page.getByRole('button',{name:/testuser/i}).click();
+  const row=page.locator('.status').filter({hasText:text});
+  await row.getByRole('button',{name:'More',exact:true}).click();
+  await page.getByRole('button',{name:'Edit',exact:true}).click();
+  const composer=page.getByPlaceholder("What's on your mind?");
+  await expect(composer).toHaveValue(text);
+  await composer.fill(text+' revised');
+  const saved=page.waitForResponse(r=>r.url()===origin+'/api/v1/statuses/'+item.id&&r.request().method()==='PUT');
+  await composer.press('Control+Enter');
+  expect((await(await saved).json()).content).toContain(text+' revised');
+  await expect(row).toContainText('revised');
+  await page.reload();
+  await expect(row).toContainText('revised');
+  expect((await(await request.get(origin+'/api/v1/statuses/'+item.id,{headers})).json()).content).toContain('revised');
+});

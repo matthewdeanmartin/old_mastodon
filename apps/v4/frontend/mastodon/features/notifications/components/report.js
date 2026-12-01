@@ -1,3 +1,5 @@
+import { instanceUrl } from '../../../../../navigation';
+import ServerLink from '../../../../../server-link';
 import React, { Fragment } from 'react';
 import ImmutablePropTypes from 'react-immutable-proptypes';
 import PropTypes from 'prop-types';
@@ -52,7 +54,7 @@ class Report extends ImmutablePureComponent {
           </div>
 
           <div className='notification__report__actions'>
-            <a href={`/admin/reports/${report.get('id')}`} className='button' target='_blank' rel='noopener noreferrer'>{intl.formatMessage(messages.openReport)}</a>
+            <ServerLink href={instanceUrl(`/admin/reports/${report.get('id')}`)} className='button' target='_blank' rel='noopener noreferrer'>{intl.formatMessage(messages.openReport)}</ServerLink>
           </div>
         </div>
       </div>

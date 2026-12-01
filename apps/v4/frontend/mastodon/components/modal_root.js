@@ -90,33 +90,32 @@ export default class ModalRoot extends React.PureComponent {
   }
 
   componentWillUnmount () {
+    if (this.unlistenHistory) this.unlistenHistory();
     window.removeEventListener('keyup', this.handleKeyUp);
     window.removeEventListener('keydown', this.handleKeyDown);
   }
 
   _handleModalOpen () {
     this._modalHistoryKey = Date.now();
-    this.unlistenHistory = this.history.listen((_, action) => {
-      if (action === 'POP') {
-        this.props.onClose();
-      }
-    });
+    // Hash history cannot store state. Keep the modal-only back entry in the
+    // browser history without changing the Pages route.
+    const onPop = () => this.props.onClose();
+    window.addEventListener('popstate', onPop);
+    this.unlistenHistory = () => window.removeEventListener('popstate', onPop);
   }
 
   _handleModalClose () {
-    if (this.unlistenHistory) {
-      this.unlistenHistory();
-    }
-    const { state } = this.history.location;
+    if (this.unlistenHistory) this.unlistenHistory();
+    const { state } = window.history;
     if (state && state.mastodonModalKey === this._modalHistoryKey) {
-      this.history.goBack();
+      window.history.back();
     }
   }
 
   _ensureHistoryBuffer () {
-    const { pathname, state } = this.history.location;
+    const { state } = window.history;
     if (!state || state.mastodonModalKey !== this._modalHistoryKey) {
-      this.history.push(pathname, { ...state, mastodonModalKey: this._modalHistoryKey });
+      window.history.pushState({ ...state, mastodonModalKey: this._modalHistoryKey }, '', window.location.href);
     }
   }
 

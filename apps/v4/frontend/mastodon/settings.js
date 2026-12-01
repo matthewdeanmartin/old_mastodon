@@ -5,7 +5,7 @@ export default class Settings {
   }
 
   generateKey(id) {
-    return this.keyBase ? [this.keyBase, `id${id}`].join('.') : id;
+    return ['old-mastodon:v4', sessionStorage.getItem('old-mastodon:v4:cache-scope'), this.keyBase, id].join(':');
   }
 
   set(id, data) {

@@ -1,3 +1,5 @@
+import ServerLink from '../../../../../server-link';
+import { instanceUrl } from '../../../../../navigation';
 import React from 'react';
 import ImmutablePropTypes from 'react-immutable-proptypes';
 import PropTypes from 'prop-types';
@@ -105,7 +107,7 @@ class Header extends ImmutablePureComponent {
   };
 
   openEditProfile = () => {
-    window.open('/settings/profile', '_blank');
+    window.open(instanceUrl('/settings/profile'), '_blank');
   }
 
   isStatusesPageActive = (match, location) => {
@@ -194,7 +196,7 @@ class Header extends ImmutablePureComponent {
         actionBtn = <Button className='logo-button' text={intl.formatMessage(messages.unblock, { name: account.get('username') })} onClick={this.props.onBlock} />;
       }
     } else {
-      actionBtn = <Button className='logo-button' text={intl.formatMessage(messages.edit_profile)} onClick={this.openEditProfile} />;
+      actionBtn = <ServerLink className='button logo-button' path='/settings/profile'>{intl.formatMessage(messages.edit_profile)}</ServerLink>;
     }
 
     if (account.get('moved') && !account.getIn(['relationship', 'following'])) {
@@ -222,8 +224,8 @@ class Header extends ImmutablePureComponent {
     }
 
     if (account.get('id') === me) {
-      menu.push({ text: intl.formatMessage(messages.edit_profile), href: '/settings/profile' });
-      menu.push({ text: intl.formatMessage(messages.preferences), href: '/settings/preferences' });
+      menu.push({ text: intl.formatMessage(messages.edit_profile) + ' — Visit your server for that', href: instanceUrl('/settings/profile') });
+      menu.push({ text: intl.formatMessage(messages.preferences) + ' — Visit your server for that', href: instanceUrl('/settings/preferences') });
       menu.push({ text: intl.formatMessage(messages.pins), to: '/pinned' });
       menu.push(null);
       menu.push({ text: intl.formatMessage(messages.follow_requests), to: '/follow_requests' });
@@ -278,7 +280,7 @@ class Header extends ImmutablePureComponent {
 
     if (account.get('id') !== me && (this.context.identity.permissions & PERMISSION_MANAGE_USERS) === PERMISSION_MANAGE_USERS) {
       menu.push(null);
-      menu.push({ text: intl.formatMessage(messages.admin_account, { name: account.get('username') }), href: `/admin/accounts/${account.get('id')}` });
+      menu.push({ text: intl.formatMessage(messages.admin_account, { name: account.get('username') }) + ' — Visit your server for that', href: instanceUrl(`/admin/accounts/${account.get('id')}`) });
     }
 
     const content         = { __html: account.get('note_emojified') };

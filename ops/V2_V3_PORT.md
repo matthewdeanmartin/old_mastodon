@@ -1,6 +1,10 @@
 # v2 and v3 original application ports
 
-Updated 2026-12-01. These changes are local candidates, not yet deployed.
+Historical record of Sprints 04–06, validated 2026-12-01. Those changes are now
+included in repository HEAD f96a994. Counts and test totals below describe that
+batch. For subsequent v3 daily-use work, v4 restoration and updated limitations,
+see [V3_V4_FEATURE_MATRIX.md](V3_V4_FEATURE_MATRIX.md) and
+[SERVER_HANDOFFS.md](SERVER_HANDOFFS.md).
 
 Both versions now mount their copied upstream `containers/mastodon` application:
 v2.9.4 and v3.5.19. That container initializes the original Redux store, actions,

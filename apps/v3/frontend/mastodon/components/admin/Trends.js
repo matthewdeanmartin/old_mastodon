@@ -1,3 +1,4 @@
+import { instanceUrl } from '../../../../navigation';
 import React from 'react';
 import PropTypes from 'prop-types';
 import api from 'mastodon/api';
@@ -50,7 +51,7 @@ export default class Trends extends React.PureComponent {
             <Hashtag
               key={hashtag.name}
               name={hashtag.name}
-              href={`/admin/tags/${hashtag.id}`}
+              href={instanceUrl(`/admin/tags/${hashtag.id}`)}
               people={hashtag.history[0].accounts * 1 + hashtag.history[1].accounts * 1}
               uses={hashtag.history[0].uses * 1 + hashtag.history[1].uses * 1}
               history={hashtag.history.reverse().map(day => day.uses)}

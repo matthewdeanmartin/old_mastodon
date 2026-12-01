@@ -14,3 +14,9 @@ html, body, #app, .historical-app { height:100%; }
 
 .historical-app > div { flex:1; min-height:0; }
 .version-tools button { background:none; border:0; color:inherit; text-decoration:underline; cursor:pointer; font:inherit; }
+
+.server-only-hint { font-size:0.85em; }
+.drawer__tab .server-only-hint { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+.version-tools { flex-wrap:wrap; }
+
+.column-link[href^="http"], .dropdown-menu a[href^="http"] { white-space:normal; }

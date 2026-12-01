@@ -1,3 +1,4 @@
+import ServerLink from './server-link';
 import React from 'react';
 import ReactDOM from 'react-dom';
 import { Provider } from 'react-redux';
@@ -53,7 +54,7 @@ restore().then(async session => {
   store.dispatch({type:'ACCOUNT_FETCH_SUCCESS',account});
   ReactDOM.render(<IntlProvider locale="en" messages={messages}><Provider store={store}>
     <div className="historical-app"><HashRouter><Route path="/" component={UI} /></HashRouter>
-    <footer className="version-tools"><a href="../">Switch version</a><span>v1.6.1 · restoration in progress</span><a href="https://github.com/matthewdeanmartin/old_mastodon">Source</a></footer></div>
+    <footer className="version-tools"><ServerLink path="/settings/preferences" /><a href="../">Switch version</a><span>v1.6.1 · restoration in progress</span><a href="https://github.com/matthewdeanmartin/old_mastodon">Source</a></footer></div>
   </Provider></IntlProvider>,mount);
   const disconnect = store.dispatch(connectUserStream());
   window.addEventListener('pagehide',disconnect,{once:true});

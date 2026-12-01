@@ -1,3 +1,5 @@
+import ServerLink from '../../../../../server-link';
+import { instanceUrl } from '../../../../../navigation';
 import React from 'react';
 import PropTypes from 'prop-types';
 import { connect } from 'react-redux';
@@ -79,9 +81,9 @@ class DisabledAccountBanner extends React.PureComponent {
             />
           )}
         </p>
-        <a href='/auth/edit' className='button button--block'>
+        <ServerLink href={instanceUrl('/auth/edit')} className='button button--block'>
           <FormattedMessage id='disabled_account_banner.account_settings' defaultMessage='Account settings' />
-        </a>
+        </ServerLink>
         <button type='button' className='button button--block button-tertiary' onClick={this.handleLogOutClick}>
           <FormattedMessage id='confirmations.logout.confirm' defaultMessage='Log out' />
         </button>

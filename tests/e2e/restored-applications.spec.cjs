@@ -1,6 +1,6 @@
 const {test,expect}=require('@playwright/test');
 const origin='http://127.0.0.1:3199';
-for (const version of ['v2','v3']) {
+for (const version of ['v2','v3','v4']) {
   test(`${version} original application, navigation and layout modes`,async({page,request},info)=>{
     const errors=[];
     page.on('pageerror',e=>errors.push(e.message));
@@ -14,7 +14,7 @@ for (const version of ['v2','v3']) {
     await expect(page.locator('.standalone')).toHaveCount(0);
     await expect(page.locator('.drawer')).toBeVisible();
     await expect(page.getByText(text,{exact:true}).first()).toBeVisible();
-    await page.screenshot({path:info.outputPath(`${version}-original-deck.png`),fullPage:true,animations:'disabled'});
+    await page.screenshot({path:info.outputPath(`${version}-original-deck.png`),fullPage:version !== 'v4',animations:'disabled'});
     await page.getByRole('link',{name:'Local timeline',exact:true}).first().click();
     await expect(page.locator('.column-header').filter({hasText:'Local timeline'})).toBeVisible();
     await page.reload();
@@ -24,13 +24,13 @@ for (const version of ['v2','v3']) {
     await expect(page.locator('.navigation-panel')).toBeVisible();
     await expect(page.locator('.drawer')).toHaveCount(0);
     await expect(page.getByText(text,{exact:true}).first()).toBeVisible();
-    await page.screenshot({path:info.outputPath(`${version}-original-single.png`),fullPage:true,animations:'disabled'});
+    await page.screenshot({path:info.outputPath(`${version}-original-single.png`),fullPage:version !== 'v4',animations:'disabled'});
     await page.getByRole('button',{name:'Use advanced layout'}).click();
     await expect(page.locator('.drawer')).toBeVisible();
     await page.setViewportSize({width:390,height:844});
     await expect(page.locator('.drawer')).toHaveCount(0);
     await expect(page.getByText(text,{exact:true}).first()).toBeVisible();
-    await page.screenshot({path:info.outputPath(`${version}-original-mobile.png`),fullPage:true,animations:'disabled'});
+    await page.screenshot({path:info.outputPath(`${version}-original-mobile.png`),fullPage:version !== 'v4',animations:'disabled'});
     expect(errors).toEqual([]);
   });
 }

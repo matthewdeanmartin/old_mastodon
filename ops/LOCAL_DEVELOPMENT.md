@@ -2,7 +2,7 @@
 
 The production build is static JavaScript/CSS/HTML. There is no Ruby runtime.
 Node builds with esbuild and Dart Sass. The initial toolchain uses React 16.14
-with Redux 3 for v1 and aliased Redux 4/React Redux 7 for v2/v3.
+with Redux 3 for v1 and aliased Redux 4/React Redux 7 for v2–v4.
 Version-specific dependency aliases preserve incompatible historical APIs. Every app has separate source and adapters. Do not upgrade
 major dependencies without exercising all four versions.
 
@@ -26,8 +26,7 @@ an owner-run check. No production account has been used during development.
 Session credentials are tab-scoped in sessionStorage; app registration credentials
 exist only for the pending OAuth exchange and are removed on callback. No secret
 is compiled into the bundle. Log out clears local credentials; it does not revoke
-the grant at the instance. v1–v3 request read/write/follow; old read-only sessions require reauthorization.
-V4 still requests read only.
+the grant at the instance. all versions request read/write/follow; old read-only sessions require reauthorization.
 
 The test harness currently covers sign-in, home timeline, content warnings,
 refresh persistence, instance settings links, logout, invalid sign-in input, expired-session recovery, the picker and mobile overflow.
@@ -39,9 +38,10 @@ The mock fixtures enforce OAuth scopes and generate 18-digit IDs through a
 test-only launcher, exposing precision bugs that smaller mock IDs would hide.
 Node's built-in test runner checks asynchronous media and source preservation
 before Playwright. All original source patches are listed in frontend-patches.json.
-V2 and v3 now mount their original applications. V2 adds poll and alt-text
-coverage; v3 adds original layout, composer, detail and modal history checks.
-V4 remains a scaffold. See V2_V3_PORT.md and spec/SPRINTS.md.
+All four versions mount their original applications. V3/v4 add daily-use,
+lists/bookmarks, media descriptions and original dialog checks; v4 adds editing.
+Server-handoff tests use two different instance origins. See V3_V4_FEATURE_MATRIX.md,
+SERVER_HANDOFFS.md and spec/SPRINTS.md.
 
 `npm audit` is part of dependency-change verification. Immutable 3.8.4 fixes
 advisories in the original 3.x line. A node-fetch 2.7.0 override prevents reintroducing an affected legacy

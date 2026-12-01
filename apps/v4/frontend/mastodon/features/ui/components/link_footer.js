@@ -1,3 +1,5 @@
+import ServerLink from '../../../../../server-link';
+import { instanceUrl } from '../../../../../navigation';
 import { connect } from 'react-redux';
 import React from 'react';
 import PropTypes from 'prop-types';
@@ -61,7 +63,7 @@ class LinkFooter extends React.PureComponent {
           {canInvite && (
             <>
               {' · '}
-              <a key='invites' href='/invites' target='_blank'><FormattedMessage id='footer.invite' defaultMessage='Invite people' /></a>
+              <ServerLink key='invites' href={instanceUrl('/invites')} target='_blank'><FormattedMessage id='footer.invite' defaultMessage='Invite people' /></ServerLink>
             </>
           )}
           {canProfileDirectory && (

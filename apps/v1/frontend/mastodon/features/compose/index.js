@@ -1,3 +1,5 @@
+import { instanceUrl } from '../../../../navigation';
+import ServerLink from '../../../../server-link';
 import React from 'react';
 import ComposeFormContainer from './containers/compose_form_container';
 import NavigationContainer from './containers/navigation_container';
@@ -78,7 +80,7 @@ export default class Compose extends React.PureComponent {
           {!columns.some(column => column.get('id') === 'PUBLIC') && (
             <Link to='/timelines/public' className='drawer__tab' title={intl.formatMessage(messages.public)} aria-label={intl.formatMessage(messages.public)}><i role='img' className='fa fa-fw fa-globe' /></Link>
           )}
-          <a href={JSON.parse(sessionStorage.getItem('old-mastodon:v1:session')).origin + '/settings/preferences'} className='drawer__tab' title={intl.formatMessage(messages.preferences)} aria-label={intl.formatMessage(messages.preferences)}><i role='img' className='fa fa-fw fa-cog' /></a>
+          <ServerLink href={instanceUrl('/settings/preferences')} className='drawer__tab' title={intl.formatMessage(messages.preferences)} aria-label={intl.formatMessage(messages.preferences)}><i role='img' className='fa fa-fw fa-cog' /></ServerLink>
           <a href='#' onClick={event => { event.preventDefault(); sessionStorage.removeItem('old-mastodon:v1:session'); location.assign(location.pathname); }} className='drawer__tab' data-method='delete' title={intl.formatMessage(messages.logout)} aria-label={intl.formatMessage(messages.logout)}><i role='img' className='fa fa-fw fa-sign-out' /></a>
         </nav>
       );

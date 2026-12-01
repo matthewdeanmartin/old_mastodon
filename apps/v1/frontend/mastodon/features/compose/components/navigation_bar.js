@@ -1,3 +1,5 @@
+import { instanceUrl } from '../../../../../navigation';
+import ServerLink from '../../../../../server-link';
 import React from 'react';
 import PropTypes from 'prop-types';
 import ImmutablePropTypes from 'react-immutable-proptypes';
@@ -27,7 +29,7 @@ export default class NavigationBar extends ImmutablePureComponent {
             <strong className='navigation-bar__profile-account'>@{this.props.account.get('acct')}</strong>
           </Permalink>
 
-          <a href={JSON.parse(sessionStorage.getItem('old-mastodon:v1:session')).origin + '/settings/profile'} className='navigation-bar__profile-edit'><FormattedMessage id='navigation_bar.edit_profile' defaultMessage='Edit profile' /></a>
+          <ServerLink href={instanceUrl('/settings/profile')} className='navigation-bar__profile-edit'><FormattedMessage id='navigation_bar.edit_profile' defaultMessage='Edit profile' /></ServerLink>
         </div>
 
         <IconButton title='' icon='close' onClick={this.props.onClose} />

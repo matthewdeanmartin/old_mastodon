@@ -52,6 +52,7 @@
     "querystring-es3": "0.2.1",
     "react": "16.14.0",
     "react-dom": "16.14.0",
+    "react-helmet": "6.1.0",
     "react-hotkeys": "1.1.4",
     "react-immutable-proptypes": "2.2.0",
     "react-immutable-pure-component": "1.2.4",

@@ -35,7 +35,8 @@
     "mastodon/reducers/compose.js": "Do not insert or remove missing legacy media text URLs.",
     "mastodon/reducers/status_lists.js": "Deduplicate delayed successful favourite/bookmark/pin writes when a list fetch already contains the item.",
     "mastodon/reducers/timelines.js": "Preserve streaming arrivals during initial HTTP loads and deduplicate reconnect responses without numeric ID conversion.",
-    "mastodon/stream.js": "Resolve the independent authenticated WebSocket transport with reconnect and polling fallback."
+    "mastodon/stream.js": "Resolve the independent authenticated WebSocket transport with reconnect and polling fallback.",
+    "mastodon/actions/timelines.js": "Queue one catch-up refresh behind an in-flight initial or older-page request when a timeline is reopened."
   },
   "v2": {
     "mastodon/actions/compose.js": "Publish into loaded timelines while polling; v2 also uses the asynchronous media adapter.",

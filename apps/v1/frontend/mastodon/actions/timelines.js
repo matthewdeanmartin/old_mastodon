@@ -64,32 +64,55 @@ export function refreshTimelineRequest(timeline, skipLoading) {
   };
 };
 
-export function refreshTimeline(timelineId, path, params = {}) {
+// A column can reopen while an older page request is still running. Keep one
+// requested catch-up behind it instead of losing the refresh to isLoading.
+const timelineRequests = new Map();
+const queuedRefreshes = new Map();
+const trackTimelineRequest = (timelineId, request) => {
+  const settled = request.finally(() => timelineRequests.delete(timelineId));
+  timelineRequests.set(timelineId, settled);
+  return settled;
+};
+
+export function refreshTimeline(timelineId, path, params = {}, catchUp = false) {
   return function (dispatch, getState) {
     const timeline = getState().getIn(['timelines', timelineId], ImmutableMap());
 
-    console.log('DEBUG refresh', timelineId, JSON.stringify(timeline.toJS()));
-    if (timeline.get('isLoading') || timeline.get('online')) {
-      return;
+    if (timeline.get('isLoading')) {
+      const request = timelineRequests.get(timelineId);
+      if (!request) return;
+      if (!queuedRefreshes.has(timelineId)) {
+        const pendingParams = { ...params };
+        const boundary = timeline.getIn(['items', 0]);
+        if (boundary) pendingParams.since_id = boundary;
+        queuedRefreshes.set(timelineId, request.then(() => {
+          queuedRefreshes.delete(timelineId);
+          // The socket may have connected while HTTP was pending. It cannot
+          // supply posts made before that connection, so fetch once regardless.
+          return dispatch(refreshTimeline(timelineId, path, pendingParams, true));
+        }));
+      }
+      return queuedRefreshes.get(timelineId);
     }
+    if (timeline.get('online') && !catchUp) return;
 
     const ids      = timeline.get('items', ImmutableList());
     const newestId = ids.size > 0 ? ids.first() : null;
 
     let skipLoading = timeline.get('loaded');
 
-    if (newestId !== null) {
+    if (newestId !== null && !catchUp) {
       params.since_id = newestId;
     }
 
     dispatch(refreshTimelineRequest(timelineId, skipLoading));
 
-    api(getState).get(path, { params }).then(response => {
+    return trackTimelineRequest(timelineId, api(getState).get(path, { params }).then(response => {
       const next = getLinks(response).refs.find(link => link.rel === 'next');
       dispatch(refreshTimelineSuccess(timelineId, response.data, skipLoading, next ? next.uri : null));
     }).catch(error => {
       dispatch(refreshTimelineFail(timelineId, error, skipLoading));
-    });
+    }));
   };
 };
 
@@ -124,12 +147,12 @@ export function expandTimeline(timelineId, path, params = {}) {
 
     dispatch(expandTimelineRequest(timelineId));
 
-    api(getState).get(path, { params }).then(response => {
+    return trackTimelineRequest(timelineId, api(getState).get(path, { params }).then(response => {
       const next = getLinks(response).refs.find(link => link.rel === 'next');
       dispatch(expandTimelineSuccess(timelineId, response.data, next ? next.uri : null));
     }).catch(error => {
       dispatch(expandTimelineFail(timelineId, error));
-    });
+    }));
   };
 };
 

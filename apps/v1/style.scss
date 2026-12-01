@@ -17,3 +17,6 @@ html, body, #app, .historical-app { height:100%; }
 .version-tools { flex-wrap:wrap; }
 
 .column-link[href^="http"], .dropdown-menu a[href^="http"] { white-space:normal; }
+
+.pages-language-select select { max-width: 16rem; color: #fff; background: #282c37; border: 1px solid #9baec8; padding: .25rem; }
+.pages-language-select { display: inline-block; margin: .25rem; }

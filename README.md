@@ -1,48 +1,78 @@
-# old_mastodon
+# Old Mastodon
 
-Historical Mastodon frontends adapted for GitHub Pages and current instances.
+Use your Mastodon account through the web interface as it looked in earlier
+Mastodon releases, from the 2017 TweetDeck-style deck to the 2022 4.0 interface.
 
-All four versions now mount their complete copied upstream applications, with
-their original composers, navigation, dialogs and styles. V2–v4 retain their
-single-column and advanced layouts. Each version has independent adapters.
-Live streaming has reconnect and polling fallback. V2–v4 expose a local layout
-switch in Getting started/the navigation footer; the server's own advanced-web
-checkbox does not control this client. See [layout and hardening notes](ops/HARDENING.md).
+**Open it: https://matthewdeanmartin.github.io/old_mastodon/**
 
-Work follows [the restoration sprints](spec/SPRINTS.md). See the
-[v1 matrix](ops/V1_FEATURE_MATRIX.md), [v2 matrix](ops/V2_FEATURE_MATRIX.md),
-[v3/v4 matrix](ops/V3_V4_FEATURE_MATRIX.md) and
-[server-only handoffs](ops/SERVER_HANDOFFS.md). Current changes are local candidates;
-mock coverage is not a claim of complete live-server parity.
-Use [compatibility reports](ops/MAINTENANCE_AUTOMATION.md) to compare API and source
-changes without rebasing or merging the historical UIs.
+## What is it?
 
-Run `npm ci`, `npm run build`, then `npm run serve`; open
-http://127.0.0.1:4187/old_mastodon/v1/ . Browser tests use Playwright and the sibling
-mastodon_mock server. See [local development](ops/LOCAL_DEVELOPMENT.md).
+Old Mastodon hosts four historical Mastodon web frontends as static pages, adapted
+to work with current Mastodon servers. They are the real upstream frontend code,
+with their original screens, composers, dialogs and styles, not imitations. Each
+version has a small adapter layer that connects it to today's server API.
 
-The four independent source baselines are v1.6.1, v2.9.4, v3.5.19 and v4.0.15,
-displayed as v1–v4. Exact commits are recorded in [sources.json](sources.json).
-`upstream/` contains untouched frontend source, original dependency locks and
-build references. Do not install or run those historical packages directly.
-Adaptations live separately under `apps/v1` through `apps/v4`.
+It runs entirely in your browser. There is no Old Mastodon server: your browser
+talks directly to your own Mastodon instance. Your login is stored only in that
+browser tab.
 
-Verify imported bytes against a local Mastodon Git checkout:
+## Usage
 
-```sh
-node scripts/verify-upstream.mjs ../REFERENCE/mastodon
-```
+1. Open https://matthewdeanmartin.github.io/old_mastodon/ and choose a version.
+2. Type your server's domain in the **Instance** box (it starts as
+   `mastodon.social`), choose an interface language if you like, and click
+   **Sign in**.
+3. Approve the app on your server's authorization page. You're returned to the
+   old interface, signed in.
 
-For a fresh import only, use `node scripts/import-upstream.mjs <checkout>`.
-The importer refuses to overwrite existing snapshots and verifies tag commits.
-Run `python -X utf8 scripts/import-runtime-assets.py` to import v2–v4 public
-emoji/sounds and v3/v4 English OCR data from those same pinned commits.
+Sign-in lasts for that browser tab, so a new tab or a different version asks you
+to sign in again.
 
-Hosting: `https://matthewdeanmartin.github.io/old_mastodon/`, with a root
-picker and `v1/` through `v4/` subpaths. See [deployment](ops/DEPLOY.md) and
-[future updates](ops/UPSTREAM_UPDATES.md). Rebranding is planned, not implemented.
+To leave, log out from the app's menu. That clears the credentials stored in the
+browser. To revoke the app's access completely, remove it under
+**Preferences → Account → Authorized apps** on your server.
 
-Mastodon source is copyright its original contributors and distributed under
-the GNU Affero General Public License v3; see [LICENSE](LICENSE) and the retained
-per-version licenses. Preserve source notices and provide corresponding source
-links in the deployed apps. This is an independent project.
+Some features only work in the server's own web interface, such as account
+settings, filters in older versions and administration. The old interfaces link
+to those pages on your own server.
+
+V2–v4 have both the single-column and advanced (multi-column) layouts. Switch
+between them from the Getting started panel or the navigation footer. The
+"advanced web interface" setting on your server does not affect this client.
+
+## Installation
+
+You don't need to install anything; just use the link above. It works in any
+modern desktop or mobile browser.
+
+To host your own copy, build it from source, or deploy it to your own GitHub
+Pages, see [docs/SELF_HOSTING.md](docs/SELF_HOSTING.md). Contributor and
+maintainer notes are in [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
+
+## The versions
+
+The four baselines are Mastodon releases v1.6.1, v2.9.4, v3.5.19 and v4.0.15.
+Each one is a separate copy of that release's frontend source, not one interface
+adapted to different server APIs.
+
+They look similar because Mastodon's web interface kept the same dark multi-column
+design from 2016 until its 2024 redesign. Most changes between these releases
+added columns, modals and features inside that design. The code changed much more
+than the look: upstream frontend source grows from about 24,000 lines in v1 to
+about 60,000 in v4.
+
+| Version | Mastodon release | What's different |
+|---|---|---|
+| v1 | 1.6.1 (2017) | The original. Multi-column desktop deck only, with no single-column mode. |
+| v2 | 2.9.4 (2019) | Adds the single-column layout and the advanced-interface choice, plus lists, direct messages, search, the emoji picker, keyboard shortcuts, onboarding and domain blocks. |
+| v3 | 3.5.19 (2022) | Adds Explore, the profile directory, bookmarks, the audio player, picture-in-picture video and follow suggestions, plus general polish. |
+| v4 | 4.0.15 (2022) | A navigation panel in single-column mode, the new logo, about and privacy-policy pages, a filters UI, choosing which languages to see, and the "interact from your own server" dialog. Visually close to v3, and adds post editing. |
+
+The major visual redesign arrived in Mastodon 4.3 (2024), after the v4.0 baseline.
+
+## License
+
+Mastodon source is copyright its original contributors and distributed under the
+GNU Affero General Public License v3; see [LICENSE](LICENSE) and the per-version
+licenses kept with each source snapshot. This is an independent project, not
+affiliated with Mastodon gGmbH.

@@ -104,7 +104,9 @@ for(const version of ['v1','v2','v3','v4']) {
     let stream;
     const errors=[];page.on('pageerror',error=>errors.push(error.message));
     await page.routeWebSocket(/\/api\/v1\/streaming/,socket=>{stream=socket;});
-    await login(page,version);await connected(page,'user');
+    const initialHome=page.waitForResponse(response=>response.url().includes('/api/v1/timelines/home') && response.request().method()==='GET');
+    await login(page,version);await initialHome;await connected(page,'user');
+    await page.waitForLoadState('networkidle'); // Finish the real initial snapshot before sending a deliberately different fixture.
     const post=await(await request.post(origin+'/api/v1/statuses',{headers,form:{status:version+' frame fixture'}})).json();
     stream.send('not json');
     stream.send(JSON.stringify({event:'update',payload:'null'}));

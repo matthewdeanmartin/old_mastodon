@@ -23,3 +23,6 @@ html, body, #app, .historical-app { height:100%; }
 
 .pages-layout-switch { line-height:1.5; }
 .pages-layout-switch .text-btn { color:#d9e1e8; font-weight:600; text-decoration:underline; }
+
+.pages-language-select select { max-width: 16rem; color: #fff; background: #282c37; border: 1px solid #9baec8; padding: .25rem; }
+.pages-language-select { display: inline-block; margin: .25rem; }

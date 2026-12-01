@@ -4,6 +4,7 @@ import { mkdirSync, writeFileSync, cpSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { v1Compat } from './v1-compat.mjs';
 import { modernCompat } from './modern-compat.mjs';
+import { buildLocales } from './locales.mjs';
 const versions = JSON.parse(readFileSync('sources.json', 'utf8')).versions;
 for (const version of Object.keys(versions)) {
   const out = `dist/${version}`;
@@ -29,9 +30,10 @@ for (const version of Object.keys(versions)) {
     cpSync('node_modules/emojione/assets/svg', `${out}/emoji`, {recursive:true});
     cpSync('node_modules/emojione/assets/png', `${out}/emoji`, {recursive:true});
   }
+  const localesPlugin=await buildLocales(version,out);
   await build({ entryPoints: [`${app}/main.jsx`], bundle: true, outfile: `${out}/app.js`, loader: { '.js': 'jsx', '.svg':'file', '.png':'file', '.jpg':'file' }, assetNames:'assets/[name]-[hash]', define: { 'process.env.NODE_ENV': '"production"', 'process.env.CDN_HOST':JSON.stringify(`/old_mastodon/${version}`) }, minify: true,
     keepNames: true,
-    plugins: version === 'v1' ? [v1Compat()] : [modernCompat(version)],
+    plugins: [localesPlugin, version === 'v1' ? v1Compat() : modernCompat(version)],
   });
   writeFileSync(`${out}/index.html`, readFileSync(`${app}/index.html`, 'utf8').replace('./style.css', './styles/style.css'));
   console.log(`Built ${version} (${versions[version].tag})`);

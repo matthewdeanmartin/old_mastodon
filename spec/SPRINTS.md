@@ -171,26 +171,35 @@ the offline report. The extraction assessment recommends transport as the first
 future candidate; this batch keeps runtime clients independent. See the
 [maintenance runbook](../ops/MAINTENANCE_AUTOMATION.md).
 
+Batch acceptance and publication evidence for Sprints 10–12 is recorded in
+[HARDENING.md](../ops/HARDENING.md), including the local follow-up for list-write
+and v1 timeline-reopening races. Original interfaces remain separate.
+
 ## Sprint 13 — live-instance acceptance and release readiness
 
-Incorporate owner testing on real accounts, verify layout/account/instance switching,
-and extend browser acceptance where needed. Fix observed failures and prepare a
-Pages candidate with a recorded feature matrix and rollback evidence. Publish only
-on the owner's explicit instruction.
+Planned: [detailed scope and acceptance](SPRINT_13.md). Verify account/instance
+isolation, local layout and language preferences, browser coverage and owner
+live-instance results. Integrate supplied reviewed translations using
+[the handoff](../ops/TRANSLATION_HANDOFF.md); existing locale loading is already
+implemented. Prepare a traceable Pages candidate and rollback record. Publication
+requires the owner's explicit instruction.
 
 ## Sprint 14 — remaining historical workflows
 
-Cover audio/video processing, media viewing/OCR, conversations, list timeline
-contents, hashtag/media/remote stream combinations and missed-edit reconciliation.
-Keep server-only features as explicit handoffs. Prioritize actual user failures
-over adding later-generation UI features.
+Planned: [detailed scope and acceptance](SPRINT_14.md). Cover original audio/video
+and OCR capabilities, conversations, list contents, stream filtering combinations
+and bounded reconciliation of missed edits/deletions. Record capabilities separately
+for each historical baseline and distinguish real mock behavior from fixtures.
+Keep server-only features as explicit selected-instance handoffs.
 
 ## Sprint 15 — incremental transport extraction
 
-After the independent interfaces meet acceptance, extract the duplicated WebSocket
-transport behind the per-version adapters in a separate change. Preserve original
-reducers, routes and screens, and run the same four-version regression matrix.
-Assess OAuth/pure HTTP utilities afterward; do not bundle rebranding or UI merging.
+Planned, gated: [detailed scope and acceptance](SPRINT_15.md). After the independent
+interfaces meet the extraction gate, move equivalent WebSocket lifecycle behavior
+behind the existing per-version adapters. Preserve normalization, polling contracts,
+stores, reducers, routes, catalogs and screens. Prove isolation and behavior parity
+before removing duplicate transport code. Further service extraction is a separate
+decision; rebranding and UI merging remain out of scope.
 
 ## Working rules
 

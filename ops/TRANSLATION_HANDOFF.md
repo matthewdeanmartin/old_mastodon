@@ -51,7 +51,7 @@ remain per version.
 2. Copy keys from `en.json` and translate the values. Leave a key out rather than
    copying the English text; missing keys fall back to English one at a time.
 3. Keep every ICU argument name (`{version}`, `{status}`, `{seconds}`, `{title}`,
-   `{name}`, `{type}`) exactly as in English. For plurals, keep the argument and
+   `{name}`) exactly as in English. For plurals, keep the argument and
    use that language's categories, for example Russian `one`, `few`, `many`,
    `other`.
 4. Never edit anything under `apps/vN/frontend/` or `upstream/`, and never add a
@@ -113,14 +113,9 @@ records repaired keys under `overridden` in `dist/vN/locales/validation.json`.
 | Urdu | `ur` | Adapter, machine-translated, unreviewed |
 | Vietnamese | `vi` | Adapter, machine-translated, unreviewed |
 
-**Needs retranslation (2026-12-01).** The English was rewritten in plain,
-user-facing language, and the bottom bar was replaced by one line in the original
-footer. Every file above now keeps only the five keys whose English did not
-change (`embed.close`, `embed.title`, `language.label`, `loading`,
-`sign_in.submit`); everything else shows English until it is retranslated. The
-adapter catalog has 36 keys. The landing page (`site/index.html`, keys in its
-`data-i18n` attributes, Russian in `site/ru.json`) was rewritten too; `ru.json`
-keeps only `affiliation`, `license` and `project_links`.
+All 26 adapter locale files follow the current 36-key English catalog. The
+Russian landing page catalog follows the current copy in `site/index.html`,
+including the new version cards and the usage notes.
 
 Style for retranslation: plain words for someone who just wants to use an older
 Mastodon look. No technical terms such as instance, adapter, frontend or API.

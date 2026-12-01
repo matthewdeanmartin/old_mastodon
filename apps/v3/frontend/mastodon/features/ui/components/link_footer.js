@@ -1,3 +1,4 @@
+import LayoutSwitch from '../../../../../layout-switch';
 import ServerLink from '../../../../../server-link';
 import { instanceUrl } from '../../../../../navigation';
 import { connect } from 'react-redux';
@@ -49,6 +50,7 @@ class LinkFooter extends React.PureComponent {
 
     return (
       <div className='getting-started__footer'>
+        <LayoutSwitch />
         <ul>
           {invitesEnabled && <li><ServerLink href={instanceUrl('/invites')} target='_blank'><FormattedMessage id='getting_started.invite' defaultMessage='Invite people' /></ServerLink> · </li>}
           {withHotkeys && <li><Link to='/keyboard-shortcuts'><FormattedMessage id='navigation_bar.keyboard_shortcuts' defaultMessage='Hotkeys' /></Link> · </li>}

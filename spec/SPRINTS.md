@@ -137,6 +137,12 @@ Implement authenticated streaming independently for each version. Verify reconne
 subscription cleanup, remote deletions/edits and polling fallback with the mock.
 Preserve each historical store/event contract and keep credentials out of URLs.
 
+Local candidate: all four versions now discover the server's streaming host,
+authenticate without URL tokens, process original update/delete/notification
+events, reconnect and fall back to polling. V1/v2 support remote edits; v2's stale
+render cache and v1's initial-load/reconnect overlap are corrected. Column teardown
+clears subscriptions and fallback timers. See [streaming details](../ops/STREAMING.md).
+
 ## Sprint 11 — release hardening and current-server gaps
 
 Cover newer content/notification fallbacks, remaining list membership/follow-request
@@ -144,12 +150,47 @@ cases, rate limits, offline recovery and additional browsers. Recheck every serv
 handoff. Run owner-authorized live-account checks and prepare a Pages candidate
 with explicit limitations; deployment still requires owner authorization.
 
+Local candidate: newer quote/media and notification types have explicit server
+handoffs. Rate limits and offline failures retain drafts for manual retry. Original
+follow requests and list membership have real mock API coverage. Layout switches
+are now labeled in the original navigation footer, separately from the server's
+web-interface checkbox. Public mastodon.social metadata probes succeed; authenticated
+live-account acceptance remains open. See [hardening notes](../ops/HARDENING.md).
+
 ## Sprint 12 — maintenance automation and service-layer assessment
 
 Automate upstream/API diff reports, preservation checks and compatibility evidence.
 Reconcile runbooks with all four working ports. Assess extraction of duplicate
 transport/auth code only after parity is established; do not merge the original
 UIs. Rebranding remains planned until separately requested.
+
+Local candidate: `npm run report:compatibility` inventories source preservation,
+patch/adapter/lock hashes, optional upstream candidates and public API capabilities.
+It compares reports without editing sources or changing baselines. CI generates
+the offline report. The extraction assessment recommends transport as the first
+future candidate; this batch keeps runtime clients independent. See the
+[maintenance runbook](../ops/MAINTENANCE_AUTOMATION.md).
+
+## Sprint 13 — live-instance acceptance and release readiness
+
+Incorporate owner testing on real accounts, verify layout/account/instance switching,
+and extend browser acceptance where needed. Fix observed failures and prepare a
+Pages candidate with a recorded feature matrix and rollback evidence. Publish only
+on the owner's explicit instruction.
+
+## Sprint 14 — remaining historical workflows
+
+Cover audio/video processing, media viewing/OCR, conversations, list timeline
+contents, hashtag/media/remote stream combinations and missed-edit reconciliation.
+Keep server-only features as explicit handoffs. Prioritize actual user failures
+over adding later-generation UI features.
+
+## Sprint 15 — incremental transport extraction
+
+After the independent interfaces meet acceptance, extract the duplicated WebSocket
+transport behind the per-version adapters in a separate change. Preserve original
+reducers, routes and screens, and run the same four-version regression matrix.
+Assess OAuth/pure HTTP utilities afterward; do not bundle rebranding or UI merging.
 
 ## Working rules
 

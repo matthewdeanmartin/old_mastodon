@@ -66,7 +66,7 @@ test('original favourite and boost buttons persist and undo', async ({page,reque
   const item = await post(request,text,aliceHeaders);
   await login(page);
   await page.getByRole('link',{name:'Local timeline',exact:true}).first().click();
-  const row = page.locator('.status').filter({hasText:text});
+  const row = page.locator('.column').filter({has:page.locator('.column-header').filter({hasText:'Local timeline'})}).locator('.status').filter({hasText:text}).first();
   await row.getByRole('button',{name:'Favourite',exact:true}).click();
   await expect.poll(async()=>(await status(request,item.id)).favourited).toBe(true);
   await row.getByRole('button',{name:'Boost',exact:true}).click();
@@ -151,5 +151,5 @@ test('a failed post keeps the draft and original error notice', async ({page}) =
   await page.getByRole('button',{name:'Toot!',exact:true}).click();
   expect((await failed).status()).toBe(401);
   await expect(page.getByPlaceholder("What's on your mind?")).toHaveValue(text);
-  await expect(page.locator('.notification-bar')).toBeVisible();
+  await expect(page.locator('.notification-bar').first()).toBeVisible();
 });

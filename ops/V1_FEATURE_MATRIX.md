@@ -1,5 +1,9 @@
 # v1 preservation and compatibility status
 
+This records an earlier batch. For streaming, newer-content fallbacks, recovery,
+layout controls and follow-request/list membership coverage added in Sprints 10–12,
+see [the current hardening candidate](HARDENING.md).
+
 Updated 2026-12-01. Published baseline: dc28b74, Mastodon v1.6.1.
 The Sprint 02/03 changes below are local and have not been committed or deployed.
 The owner reports that the deployed original multi-column interface loads and

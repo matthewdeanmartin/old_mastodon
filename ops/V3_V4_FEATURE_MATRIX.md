@@ -1,5 +1,9 @@
 # v3/v4 daily-use and preservation candidates
 
+This records an earlier batch. For streaming, newer-content fallbacks, recovery,
+layout controls and follow-request/list membership coverage added in Sprints 10–12,
+see [the current hardening candidate](HARDENING.md).
+
 Updated 2026-12-01. Baselines: v3.5.19 and v4.0.15. This batch is local and
 uncommitted. Hosted CI and owner testing on mastodon.social remain separate.
 

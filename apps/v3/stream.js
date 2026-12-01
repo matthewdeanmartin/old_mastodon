@@ -1,10 +1,14 @@
+import { openStream } from './stream-transport';
 import { expandHomeTimeline, expandCommunityTimeline, expandPublicTimeline, expandHashtagTimeline, expandListTimeline } from './frontend/mastodon/actions/timelines';
 import { expandNotifications } from './frontend/mastodon/actions/notifications';
 import { expandConversations } from './frontend/mastodon/actions/conversations';
 
-// These releases pass stream parameters as an object, not a polling callback.
-// Own one interval per subscription; do not also start upstream fallback timers.
-export const connectStream = (channel, params = {}) => dispatch => {
+// Keep this release's original event handlers; own fallback timers here so
+// disconnect/unmount cannot leave the original recursive timers running.
+export const connectStream = (channel, params = {}, callbacks) => (dispatch,getState) => {
+  const handlers=callbacks(dispatch,getState);
+  const session=JSON.parse(sessionStorage.getItem('old-mastodon:v3:session'));
+  let timer;
   const refresh = () => {
     if (channel === 'user') {
       dispatch(expandHomeTimeline());
@@ -19,7 +23,10 @@ export const connectStream = (channel, params = {}) => dispatch => {
       dispatch(expandListTimeline(params.list));
     } else if (channel === 'direct') dispatch(expandConversations());
   };
-  const timer=setInterval(refresh,20000);
-  window.addEventListener('online',refresh);
-  return () => {clearInterval(timer);window.removeEventListener('online',refresh);};
+  const close=openStream(session.origin,session.token,channel,params,{
+    connected() { clearInterval(timer); timer=null; handlers.onConnect(); refresh(); },
+    disconnected() { handlers.onDisconnect(); if (!timer) timer=setInterval(refresh,20000); },
+    received:handlers.onReceive,
+  });
+  return () => {close();clearInterval(timer);handlers.onDisconnect();};
 };

@@ -1,6 +1,8 @@
 # API compatibility maintenance
 
-This is the procedure to complete as each frontend becomes runnable.
+All four frontends are runnable. Use this for live-instance acceptance alongside
+[the current hardening candidate](HARDENING.md) and
+[automated compatibility reports](MAINTENANCE_AUTOMATION.md).
 
 1. Record the date, instance version from `/api/v2/instance`, app commit and
    browser used. Consult official Mastodon API changelogs and deprecations.

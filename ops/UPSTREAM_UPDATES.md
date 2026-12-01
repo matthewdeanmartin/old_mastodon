@@ -4,6 +4,11 @@ The baselines in sources.json are historical source choices, not versions to
 continually advance. v1 already uses 1.6.1. Its UI does not need to track modern
 Mastodon releases. The active maintenance target is today's server API.
 
+Generate source/capability comparisons with `npm run report:compatibility`.
+See [the automation runbook](MAINTENANCE_AUTOMATION.md) for public probes, baseline
+candidate diffs and before/after reports. Nothing is automatically updated,
+committed or published.
+
 ## What a future bot can do
 
 1. Read sources.json and the per-version SOURCE.json files. Verify original bytes

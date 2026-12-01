@@ -1,3 +1,4 @@
+import ServerNotification from '../../../../../server-notification';
 import React from 'react';
 import ImmutablePropTypes from 'react-immutable-proptypes';
 import { injectIntl, FormattedMessage, defineMessages } from 'react-intl';
@@ -394,7 +395,7 @@ class Notification extends ImmutablePureComponent {
       return this.renderAdminSignUp(notification, account, link);
     }
 
-    return null;
+    return <ServerNotification notification={notification} />;
   }
 
 }

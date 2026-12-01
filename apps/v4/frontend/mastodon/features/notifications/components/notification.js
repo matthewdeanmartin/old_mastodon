@@ -1,3 +1,4 @@
+import ServerNotification from '../../../../../server-notification';
 import { instanceUrl } from '../../../../../navigation';
 import React from 'react';
 import ImmutablePropTypes from 'react-immutable-proptypes';
@@ -429,7 +430,7 @@ class Notification extends ImmutablePureComponent {
       return this.renderAdminReport(notification, account, link);
     }
 
-    return null;
+    return <ServerNotification notification={notification} />;
   }
 
 }

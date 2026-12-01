@@ -1,3 +1,4 @@
+import { importFetchedStatus } from './importer';
 import { connectStream } from '../stream';
 import {
   updateTimeline,
@@ -31,6 +32,9 @@ export function connectTimelineStream (timelineId, path, pollingRefresh = null, 
         switch(data.event) {
         case 'update':
           dispatch(updateTimeline(timelineId, JSON.parse(data.payload), accept));
+          break;
+        case 'status.update':
+          dispatch(importFetchedStatus(JSON.parse(data.payload)));
           break;
         case 'delete':
           dispatch(deleteFromTimelines(data.payload));

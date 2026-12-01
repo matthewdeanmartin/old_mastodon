@@ -1,3 +1,4 @@
+import { withCompatibilityNotice, respectRateLimit, rememberRateLimit } from './compatibility';
 import axios from 'axios';
 import { isBlurhashValid } from 'blurhash';
 import DOMPurify from 'dompurify';
@@ -9,17 +10,18 @@ export const getLinks = response => response.headers.link ? LinkHeader.parse(res
 export function normalizeResponse(value) {
   if (Array.isArray(value)) return value.map(normalizeResponse);
   if (!value || typeof value !== 'object') return value;
-  return Object.fromEntries(Object.entries(value).map(([key, entry]) => {
+  return withCompatibilityNotice(Object.fromEntries(Object.entries(value).map(([key, entry]) => {
     if (key === 'blurhash' && entry && !isBlurhashValid(entry).result) return [key, null];
     if (['content', 'note'].includes(key) && typeof entry === 'string') return [key, DOMPurify.sanitize(entry, {USE_PROFILES:{html:true}})];
     if ((key === 'id' || key.endsWith('_id')) && entry !== null) return [key, String(entry)];
     return [key, normalizeResponse(entry)];
-  }));
+  })));
 }
 export default function api(getState) {
   const session = JSON.parse(sessionStorage.getItem('old-mastodon:v2:session'));
   const client = axios.create({baseURL:session.origin, timeout:20000, headers:{Authorization:`Bearer ${getState ? getState().getIn(['meta','access_token'], session.token) : session.token}`}});
   client.interceptors.request.use(config => {
+    respectRateLimit(config);
     const url = new URL(config.url, session.origin);
     if (url.origin !== session.origin) throw new Error('Refusing to send credentials to another instance.');
     if (url.pathname === '/api/v1/search') url.pathname = '/api/v2/search';
@@ -32,6 +34,6 @@ export default function api(getState) {
   client.interceptors.response.use(response => {
     response.data = normalizeResponse(response.data);
     return response;
-  });
+  }, rememberRateLimit);
   return client;
 }

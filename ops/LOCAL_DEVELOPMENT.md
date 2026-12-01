@@ -50,3 +50,14 @@ transitive dependency; OAuth uses native fetch and original application actions 
 The source snapshots remain byte-identical to upstream. `npm run verify:upstream`
 checks them against the reference Git checkout. The local server deliberately
 serves only the Pages project prefix to catch accidental root-relative paths.
+
+## Additional browser and maintenance checks
+
+Run `npx playwright install firefox`, then
+`PLAYWRIGHT_BROWSER=firefox npx playwright test restored-applications streaming server-handoffs hardening`.
+The default complete suite still uses Chromium. Generate an offline source report
+with `npm run report:compatibility`; optional instance probes and upstream candidate
+diffs are documented in MAINTENANCE_AUTOMATION.md.
+
+The mock harness has explicit streaming protocol/disconnect and fault-response CORS
+adaptations; see STREAMING.md before updating the pinned mock revision.

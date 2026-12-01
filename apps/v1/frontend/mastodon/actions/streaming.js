@@ -56,6 +56,9 @@ export function connectTimelineStream (timelineId, path, pollingRefresh = null) 
         case 'update':
           dispatch(updateTimeline(timelineId, JSON.parse(data.payload)));
           break;
+        case 'status.update':
+          dispatch({type:'STATUS_FETCH_SUCCESS', status:JSON.parse(data.payload)});
+          break;
         case 'delete':
           dispatch(deleteFromTimelines(data.payload));
           break;
@@ -80,6 +83,7 @@ export function connectTimelineStream (timelineId, path, pollingRefresh = null) 
         subscription.close();
       }
       clearPolling();
+      dispatch(disconnectTimeline(timelineId));
     };
 
     return disconnect;

@@ -31,7 +31,6 @@ const initialTimeline = ImmutableMap({
 
 const normalizeTimeline = (state, timeline, statuses, next) => {
   const ids       = ImmutableList(statuses.map(status => status.get('id')));
-  const wasLoaded = state.getIn([timeline, 'loaded']);
   const hadNext   = state.getIn([timeline, 'next']);
   const oldIds    = state.getIn([timeline, 'items'], ImmutableList());
 
@@ -39,7 +38,9 @@ const normalizeTimeline = (state, timeline, statuses, next) => {
     mMap.set('loaded', true);
     mMap.set('isLoading', false);
     if (!hadNext) mMap.set('next', next);
-    mMap.set('items', wasLoaded ? ids.concat(oldIds) : ids);
+    // Streaming can arrive while the first HTTP page is in flight. Retain those
+    // items and deduplicate overlapping reconnect responses using opaque IDs.
+    mMap.set('items', ids.concat(oldIds).toOrderedSet().toList().sort((a, b) => b.length - a.length || b.localeCompare(a)));
   }));
 };
 

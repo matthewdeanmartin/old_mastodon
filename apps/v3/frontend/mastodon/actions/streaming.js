@@ -27,13 +27,6 @@ import { getLocale } from '../locales';
 const { messages } = getLocale();
 
 /**
- * @param {number} max
- * @return {number}
- */
-const randomUpTo = max =>
-  Math.floor(Math.random() * Math.floor(max));
-
-/**
  * @param {string} timelineId
  * @param {string} channelName
  * @param {Object.<string, string>} params
@@ -47,25 +40,9 @@ export const connectTimelineStream = (timelineId, channelName, params = {}, opti
   connectStream(channelName, params, (dispatch, getState) => {
     const locale = getState().getIn(['meta', 'locale']);
 
-    let pollingId;
-
-    /**
-     * @param {function(Function, Function): void} fallback
-     */
-    const useFallback = fallback => {
-      fallback(dispatch, () => {
-        pollingId = setTimeout(() => useFallback(fallback), 20000 + randomUpTo(20000));
-      });
-    };
-
     return {
       onConnect() {
         dispatch(connectTimeline(timelineId));
-
-        if (pollingId) {
-          clearTimeout(pollingId);
-          pollingId = null;
-        }
 
         if (options.fillGaps) {
           dispatch(options.fillGaps());
@@ -75,9 +52,6 @@ export const connectTimelineStream = (timelineId, channelName, params = {}, opti
       onDisconnect() {
         dispatch(disconnectTimeline(timelineId));
 
-        if (options.fallback) {
-          pollingId = setTimeout(() => useFallback(options.fallback), randomUpTo(40000));
-        }
       },
 
       onReceive (data) {

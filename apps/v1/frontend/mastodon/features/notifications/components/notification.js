@@ -1,3 +1,4 @@
+import ServerNotification from '../../../../../server-notification';
 import React from 'react';
 import PropTypes from 'prop-types';
 import ImmutablePropTypes from 'react-immutable-proptypes';
@@ -81,7 +82,7 @@ export default class Notification extends ImmutablePureComponent {
       return this.renderReblog(notification, link);
     }
 
-    return null;
+    return <ServerNotification notification={notification} />;
   }
 
 }

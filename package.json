@@ -12,7 +12,8 @@
     "build": "node scripts/build.mjs",
     "serve": "node scripts/serve.mjs",
     "test": "node --test tests/unit/*.test.mjs && playwright test",
-    "verify:upstream": "node scripts/verify-upstream.mjs"
+    "verify:upstream": "node scripts/verify-upstream.mjs",
+    "report:compatibility": "node scripts/compatibility-report.mjs"
   },
   "repository": {
     "type": "git",

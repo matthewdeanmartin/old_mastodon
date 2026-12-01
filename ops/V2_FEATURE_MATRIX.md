@@ -1,5 +1,9 @@
 # v2 preservation and compatibility status
 
+This records an earlier batch. For streaming, newer-content fallbacks, recovery,
+layout controls and follow-request/list membership coverage added in Sprints 10–12,
+see [the current hardening candidate](HARDENING.md).
+
 Updated 2026-12-01. Baseline: Mastodon v2.9.4. Local candidate; not deployed.
 This matrix records tested workflows and release gaps rather than equating a
 successful build with a complete port.

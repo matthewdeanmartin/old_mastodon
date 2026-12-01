@@ -5,12 +5,17 @@ Historical Mastodon frontends adapted for GitHub Pages and current instances.
 All four versions now mount their complete copied upstream applications, with
 their original composers, navigation, dialogs and styles. V2–v4 retain their
 single-column and advanced layouts. Each version has independent adapters.
+Live streaming has reconnect and polling fallback. V2–v4 expose a local layout
+switch in Getting started/the navigation footer; the server's own advanced-web
+checkbox does not control this client. See [layout and hardening notes](ops/HARDENING.md).
 
 Work follows [the restoration sprints](spec/SPRINTS.md). See the
 [v1 matrix](ops/V1_FEATURE_MATRIX.md), [v2 matrix](ops/V2_FEATURE_MATRIX.md),
 [v3/v4 matrix](ops/V3_V4_FEATURE_MATRIX.md) and
 [server-only handoffs](ops/SERVER_HANDOFFS.md). Current changes are local candidates;
 mock coverage is not a claim of complete live-server parity.
+Use [compatibility reports](ops/MAINTENANCE_AUTOMATION.md) to compare API and source
+changes without rebasing or merging the historical UIs.
 
 Run `npm ci`, `npm run build`, then `npm run serve`; open
 http://127.0.0.1:4187/old_mastodon/v1/ . Browser tests use Playwright and the sibling

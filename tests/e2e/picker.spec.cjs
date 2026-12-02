@@ -1,7 +1,7 @@
 const { test, expect } = require('@playwright/test');
 const versions = ['v1', 'v2', 'v3', 'v4', 'v4.3', 'v5'];
 
-test('landing page explains the site and opens every version', async ({page}, info) => {
+test('@smoke landing page explains the site and opens every version', async ({page}, info) => {
   await page.goto('./');
   await expect(page.getByRole('heading', {name:'Pick a version'})).toBeVisible();
   await expect(page.getByRole('heading', {name:'Good to know'})).toBeVisible();

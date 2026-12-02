@@ -9,14 +9,18 @@ const args=Object.fromEntries(process.argv.slice(2).map(arg=>{
   return [match[1],match[2]];
 }));
 const hash=path=>createHash('sha256').update(readFileSync(path)).digest('hex');
-const walk=path=>readdirSync(path,{withFileTypes:true}).flatMap(entry=>entry.isDirectory()?walk(join(path,entry.name)):[join(path,entry.name)]).sort();
+// Installed dependencies and Yarn state are not source; skip them.
+const SKIP=new Set(['node_modules','.yarn']);
+const walk=path=>readdirSync(path,{withFileTypes:true}).filter(entry=>!SKIP.has(entry.name)).flatMap(entry=>entry.isDirectory()?walk(join(path,entry.name)):[join(path,entry.name)]).sort();
+// v4.3 and v5 keep upstream's app/javascript layout in their own workspaces.
+const workingRoot=version=>['v4.3','v5'].includes(version) ? `apps/${version}/app/javascript` : `apps/${version}/frontend`;
 const git=(...values)=>execFileSync('git',values,{encoding:'utf8',maxBuffer:10*1024*1024}).trim();
 const sources=JSON.parse(readFileSync('sources.json','utf8')).versions;
 const patches=JSON.parse(readFileSync('ops/frontend-patches.json','utf8'));
 const report={schema:1,generated_at:new Date().toISOString(),head:git('rev-parse','HEAD'),dirty:!!git('status','--porcelain'),locks:{},versions:{}};
-for(const path of ['package-lock.json','.github/workflows/actions.lock']) report.locks[path]=hash(path);
+for(const path of ['package-lock.json','apps/v4.3/yarn.lock','apps/v5/yarn.lock','.github/workflows/actions.lock']) report.locks[path]=hash(path);
 for(const [version,source] of Object.entries(sources)) {
-  const baseline=`upstream/${version}/app/javascript`,working=`apps/${version}/frontend`;
+  const baseline=`upstream/${version}/app/javascript`,working=workingRoot(version);
   const files=walk(baseline).map(file=>relative(baseline,file).replaceAll('\\','/'));
   const modified=[],missing=[];
   for(const file of files) {
@@ -34,8 +38,8 @@ for(const [version,source] of Object.entries(sources)) {
   if(missing.length || added.length || modified.some(item=>!item.reason) || Object.keys(patches[version]).some(path=>!modified.some(item=>item.path===path))) process.exitCode=1;
 }
 if(args.candidate) {
-  const match=args.candidate.match(/^(v[1-4]):([a-zA-Z0-9][a-zA-Z0-9_.\/-]*)$/);
-  if(!match) throw new Error('Candidate must be v1:REF through v4:REF');
+  const match=args.candidate.match(/^(v[1-4]|v4\.3|v5):([a-zA-Z0-9][a-zA-Z0-9_.\/-]*)$/);
+  if(!match) throw new Error('Candidate must be VERSION:REF, for example v4:REF or v5:REF');
   const [,version,ref]=match,reference=args.reference || '../REFERENCE/mastodon';
   const commit=git('-C',reference,'rev-parse','--verify',ref+'^{commit}');
   const base=sources[version].commit;

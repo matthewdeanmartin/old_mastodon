@@ -13,6 +13,12 @@ make test
 make serve
 ```
 
+`make test` (or `npm test`) runs the unit tests and the quick browser smoke tests
+(the landing page plus a sign-in for each version, about 15 seconds). The full
+browser suite takes about 4 minutes: run `make test-all` or `npm run test:e2e`
+before a release or after changing an adapter. In GitHub Actions, pushes run the
+smoke tests; use **Run workflow** with "full" ticked for the whole suite.
+
 Open http://127.0.0.1:4187/old_mastodon/v1/ . The test configuration launches
 the sibling `../mastodon_mock` with uv, its frozen lock, UTF-8 mode and disposable
 in-memory state on port 3199. It does not modify the sibling repository or use

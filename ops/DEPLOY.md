@@ -3,8 +3,10 @@
 Production URL: https://matthewdeanmartin.github.io/old_mastodon/
 
 Pages is configured for GitHub Actions. A main-branch push builds static files,
-starts a pinned checkout of mastodon_mock with its uv lock, runs Chromium tests,
-and publishes only after they pass. Pull requests test without deploying.
+starts a pinned checkout of mastodon_mock with its uv lock, runs the unit tests and
+the Chromium smoke tests, and publishes only after they pass. The full browser
+suite runs on demand: Actions → Test and publish Pages → Run workflow, with
+"full" ticked. Pull requests test without deploying.
 The deploy job alone receives pages:write and id-token:write.
 
 Before an owner-authorized push:
@@ -13,6 +15,7 @@ Before an owner-authorized push:
 npm ci
 npm run build
 npm test
+npm run test:e2e
 npm audit
 gh actions-lock --verify
 gh actions-lock --verify-local

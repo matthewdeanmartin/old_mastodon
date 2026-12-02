@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      full:
+        description: Run the full browser suite (about 5 minutes) instead of the quick smoke tests
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -36,13 +41,19 @@ jobs:
           path: .test-server
           persist-credentials: false
       - run: npm ci
+      # Cheapest checks first, so most failures show up within a minute or two.
+      - run: npm run report:compatibility
       # Mastodon 4.3 and 5.0 have their own pinned Yarn workspaces; install scripts stay off.
       - run: npm run install:v4.3
       - run: npm run install:v5
-      - run: npx playwright install --with-deps chromium
       - run: npm run build
-      - run: npm test
-      - run: npm run report:compatibility
+      - run: npm run test:unit
+      - run: npx playwright install --with-deps chromium
+      # Pushes run the quick smoke tests; the full suite runs from "Run workflow".
+      - name: Browser tests
+        env:
+          SUITE: ${{ inputs.full && 'test:e2e' || 'test:smoke' }}
+        run: npm run "$SUITE"
       - uses: actions/upload-pages-artifact@v5.0.0
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:

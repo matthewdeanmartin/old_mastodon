@@ -4,6 +4,9 @@
   "tagline": "使用你的 Mastodon 帳戶體驗舊版網頁介面。",
   "how_it_works": "選擇版本，然後登入自己的 Mastodon 伺服器。你的帖文、追蹤和設定都留在你的伺服器上，本站不會儲存這些內容。",
   "pick_version": "選擇版本",
+  "v0_when": "2016 · Mastodon 0.1",
+  "v0_what": "多欄介面之前：2016 年的原始頁面，依據當年的範本和樣式重建。",
+  "v0_cta": "開啟 v0",
   "v1_when": "2017 · Mastodon 1.6",
   "v1_what": "原有的多欄介面。",
   "v1_cta": "開啟 v1",
@@ -19,7 +22,7 @@
   "v43_when": "2024 · Mastodon 4.3",
   "v43_what": "大改版：新圖示、更清晰的版面和全新外觀。",
   "v43_cta": "開啟 v4.3",
-  "v5_when": "2026 · Mastodon 5.0 （測試版）",
+  "v5_when": "2026 · Mastodon 5.0",
   "v5_what": "Mastodon 的最新設計。",
   "v5_cta": "開啟 v5",
   "good_to_know": "使用須知",
@@ -36,5 +39,5 @@
   "preview_hint": "將滑鼠指標移到某個版本上，即可查看它的樣子。",
   "preview_caption": "{version}，使用虛構的範例嘟文。",
   "guest_intro": "只是看看？不用登入即可瀏覽 mastodon.social：",
-  "guest_note": "（Mastodon 4.0 及更新版本；更早的版本需要帳戶。）"
+  "guest_note": "（v1–v3 一直都需要帳戶。）"
 }

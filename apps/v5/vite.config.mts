@@ -7,10 +7,13 @@ import path from 'node:path';
 import formatjs from '@formatjs/unplugin/vite';
 import react from '@vitejs/plugin-react';
 import postcssPresetEnv from 'postcss-preset-env';
+import { readFileSync, writeFileSync } from 'node:fs';
+
 import { defineConfig } from 'vite';
 import svgr from 'vite-plugin-svgr';
 
 const here = import.meta.dirname;
+const upstreamTag: string = JSON.parse(readFileSync(path.resolve(here, '../../sources.json'), 'utf8')).versions.v5.tag;
 const jsRoot = path.resolve(here, 'app/javascript');
 const cssAliasClasses: ReadonlyArray<string> = ['components', 'features'];
 
@@ -18,6 +21,7 @@ export default defineConfig({
   root: here,
   base: '/old_mastodon/v5/',
   envDir: here,
+  define: { __OLD_MASTODON_UPSTREAM_VERSION__: JSON.stringify(upstreamTag.replace(/^v/, '')) },
   resolve: {
     alias: [
       { find: /^~\//, replacement: `${jsRoot}/` },
@@ -64,5 +68,24 @@ export default defineConfig({
     assetsInlineLimit: (filePath) => (/\.woff2?$/.exec(filePath) ? false : undefined),
   },
   worker: { format: 'es' },
-  plugins: [react(), formatjs(), svgr()],
+  plugins: [react(), formatjs(), svgr(), process.env.OLD_MASTODON_METAFILE ? bundledPackages() : null],
 });
+
+// `OLD_MASTODON_METAFILE=1`: write the npm packages that reach the browser to
+// dist/v5/packages.json, to compare with `yarn npm audit` (see SECURITY.md).
+function bundledPackages() {
+  return {
+    name: 'old-mastodon-bundled-packages',
+    generateBundle(_, bundle) {
+      const packages = new Set<string>();
+      for (const chunk of Object.values(bundle)) {
+        if (chunk.type !== 'chunk') continue;
+        for (const id of Object.keys(chunk.modules)) {
+          const match = id.split('\\').join('/').match(/.*node_modules\/((?:@[^/]+\/)?[^/]+)/);
+          if (match) packages.add(match[1]);
+        }
+      }
+      writeFileSync(path.resolve(here, '../../dist/v5/packages.json'), JSON.stringify([...packages].sort(), null, 1));
+    },
+  };
+}

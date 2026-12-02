@@ -32,6 +32,17 @@ npm run serve
 Open http://127.0.0.1:4187/old_mastodon/v1/ . Browser tests use Playwright and the
 sibling `../mastodon_mock` server. See [local development](../ops/LOCAL_DEVELOPMENT.md).
 
+## Mastodon 0.1, reconstructed (v0)
+
+v0 is the server-rendered Mastodon of 18 August 2016 (commit `68c93f8b`, the
+last before the React app). It had no browser code, so unlike the other versions
+it is a reconstruction: `upstream/v0/app` holds the original Haml templates,
+stylesheets and images; `apps/v0/frontend` is a copy with one recorded stylesheet
+patch; and `apps/v0/*.jsx` rebuild the pages in React 16 with the original
+markup and class names (each component names its template). Built by
+`scripts/build-v0.mjs`. Additions that did not exist in 2016: clickable
+boost/favourite counters, paging, and browsing without an account.
+
 ## Mastodon 4.3 (v4.3)
 
 4.3 is built like v5, in its own Yarn workspace (`apps/v4.3`, 4.3's own lockfile,
@@ -59,7 +70,7 @@ listed under `v5` in `ops/frontend-patches.json`.
 ## Upstream sources
 
 The six independent source baselines are Mastodon v1.6.1, v2.9.4, v3.5.19,
-v4.0.15, displayed as v1–v4, v4.3.23 as v4.3, and v5.0.0-beta.1 as v5. Exact commits are recorded in
+v4.0.15, displayed as v1–v4, v4.3.23 as v4.3, and v5.0.0 as v5. Exact commits are recorded in
 [sources.json](../sources.json). `upstream/` contains untouched frontend source,
 the original dependency locks and build references. Do not install or run those
 historical packages directly. The adaptations live separately under `apps/v1`

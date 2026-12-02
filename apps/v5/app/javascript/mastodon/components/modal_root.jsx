@@ -108,6 +108,7 @@ class ModalRoot extends PureComponent {
   }
 
   _handleModalOpen () {
+    // TODO: Replace with `useCloseOnHistoryBack` hook
     this._modalHistoryKey = Date.now();
     // Hash history cannot store state, so the modal's Back entry uses the
     // browser history directly without changing the hash route.
@@ -127,6 +128,7 @@ class ModalRoot extends PureComponent {
   }
 
   _ensureHistoryBuffer () {
+    // TODO: Replace with `useCloseOnHistoryBack` hook
     const { state } = window.history;
     if (!state || state.mastodonModalKey !== this._modalHistoryKey) {
       window.history.pushState({

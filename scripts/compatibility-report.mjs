@@ -20,7 +20,7 @@ const patches=JSON.parse(readFileSync('ops/frontend-patches.json','utf8'));
 const report={schema:1,generated_at:new Date().toISOString(),head:git('rev-parse','HEAD'),dirty:!!git('status','--porcelain'),locks:{},versions:{}};
 for(const path of ['package-lock.json','apps/v4.3/yarn.lock','apps/v5/yarn.lock','.github/workflows/actions.lock']) report.locks[path]=hash(path);
 for(const [version,source] of Object.entries(sources)) {
-  const baseline=`upstream/${version}/app/javascript`,working=workingRoot(version);
+  const baseline=version==='v0' ? 'upstream/v0/app' : `upstream/${version}/app/javascript`,working=workingRoot(version);
   const files=walk(baseline).map(file=>relative(baseline,file).replaceAll('\\','/'));
   const modified=[],missing=[];
   for(const file of files) {

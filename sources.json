@@ -1,6 +1,22 @@
 {
   "repository": "https://github.com/mastodon/mastodon",
   "versions": {
+    "v0": {
+      "tag": "68c93f8b859617fb6bb2dc5cf6c5f9a6362bf6a8",
+      "commit": "68c93f8b859617fb6bb2dc5cf6c5f9a6362bf6a8",
+      "label": "0.1.2+49 (2016-08-18, last server-rendered version)",
+      "paths": [
+        "app/views",
+        "app/assets/stylesheets",
+        "app/assets/images",
+        "app/assets/javascripts",
+        "app/helpers",
+        "Gemfile",
+        "Gemfile.lock",
+        "LICENSE",
+        "README.md"
+      ]
+    },
     "v1": {
       "tag": "v1.6.1",
       "commit": "4c14ff659b8a03c69123ef7b78f4db5c137deeb0"
@@ -40,13 +56,14 @@
       ]
     },
     "v5": {
-      "tag": "v5.0.0-beta.1",
-      "commit": "08b05423b5e1f8c6c57a10d49760fd0ecd8846f4",
+      "tag": "v5.0.0",
+      "commit": "0406ba23be3de39ca5b0383ce83916e4b8645036",
       "paths": [
         "app/javascript",
         "package.json",
         "yarn.lock",
         ".yarnrc.yml",
+        ".yarn/patches",
         "streaming/package.json",
         "vite.config.mts",
         "config/vite",

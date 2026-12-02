@@ -68,6 +68,7 @@ artifacts/
 __pycache__/
 
 # v5 Yarn workspace state
-apps/v5/.yarn/
+apps/v5/.yarn/*
 apps/v4.3/.yarn/*
 !apps/v4.3/.yarn/patches/
+!apps/v5/.yarn/patches/

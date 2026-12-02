@@ -59,7 +59,8 @@ const signOut = {
     await page.getByText('Logout', { exact: true }).click();
   },
   v5: async page => {
-    await page.getByRole('button', { name: 'Account settings' }).click();
+    // The account menu button is "Account settings" in the beta, "Account" in 5.0.0.
+    await page.getByRole('button', { name: /^Account( settings)?$/ }).first().click();
     await page.getByText('Sign Out', { exact: true }).click();
   },
 };
@@ -83,7 +84,7 @@ for (const [version, openSignOut] of Object.entries(signOut)) {
 }
 
 // The local layout switch really changes 4.3 and 5.0 to multi-column (they
-// need the initialPath the server used to send), and the mascot then appears.
+// need the initialPath the server used to send).
 for (const version of ['v4.3', 'v5']) {
   test(`@smoke ${version} switches to the multi-column layout`, async ({ page }) => {
     await page.setViewportSize({ width: 1400, height: 900 });
@@ -95,7 +96,45 @@ for (const version of ['v4.3', 'v5']) {
     await page.getByRole('button', { name: 'Use multi-column layout' }).first().click();
     await page.goto(page.url().split('#')[0] + '#/home');
     await page.reload();
-    await expect(page.locator('.drawer__inner__mastodon img')).toBeVisible();
+    await expect(page.locator('body')).toHaveClass(/layout-multiple-columns/);
+    // 4.3 shows the mascot under the compose column; 5.0 moved it elsewhere.
+    if (version === 'v4.3') await expect(page.locator('.drawer__inner__mastodon img')).toBeVisible();
+    // 5.0 collapses its menu in multi-column mode; the footer line is inside it.
+    const expand = page.getByRole('button', { name: 'Expand Menu' });
+    if (await expand.count()) await expand.click();
     await expect(page.getByRole('button', { name: 'Use single-column layout' }).first()).toBeAttached();
   });
 }
+
+// v0: the reconstructed 2016 interface (React rebuild of the original pages).
+test('@smoke v0 signs in, shows the home timeline and posts an update', async ({ page, request }) => {
+  const text = `v0 smoke ${Date.now()}`;
+  await request.post(`${origin}/api/v1/statuses`, { headers: { Authorization: 'Bearer mock_token' }, form: { status: text } });
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto('v0/');
+  await page.getByLabel('Your Mastodon server').fill(origin);
+  await page.getByRole('button', { name: 'Sign in', exact: true }).click();
+  await page.getByRole('button', { name: /testuser/i }).click();
+  await expect(page.locator('.dashboard__current-user__username')).toHaveText('@testuser');
+  await expect(page.getByText(text, { exact: true })).toBeVisible();
+  await page.getByPlaceholder('What are you up to?').fill(`${text} reply from v0`);
+  await page.getByRole('button', { name: 'Post update' }).click();
+  await expect(page.getByText(`${text} reply from v0`, { exact: true })).toBeVisible();
+  expect(errors).toEqual([]);
+});
+
+test('@smoke v0 profiles and posts can be browsed without signing in', async ({ page, request }) => {
+  const text = `v0 public ${Date.now()}`;
+  const post = await (await request.post(`${origin}/api/v1/statuses`, { headers: { Authorization: 'Bearer alice_mock_token' }, form: { status: text } })).json();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  page.on('request', r => { if (r.headers().authorization) errors.push('sent credentials: ' + r.url()); });
+  await page.goto(`v0/?server=${encodeURIComponent(origin)}`);
+  await page.goto(page.url().split('#')[0] + '#/@alice');
+  await expect(page.locator('.card h1.name')).toContainText('Alice Example');
+  await expect(page.getByText(text, { exact: true })).toBeVisible();
+  await page.goto(page.url().split('#')[0] + `#/@alice/${post.id}`);
+  await expect(page.locator('.activity-stream-headless').getByText(text, { exact: true })).toBeVisible();
+  expect(errors).toEqual([]);
+});

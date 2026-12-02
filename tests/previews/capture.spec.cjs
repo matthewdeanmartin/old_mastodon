@@ -3,7 +3,7 @@ const origin = 'http://127.0.0.1:3199';
 const as = token => ({ Authorization: `Bearer ${token}` });
 
 // Where each version is shown: Explore exists from v3 on; v1 and v2 show home.
-const views = { v1: '', v2: '', v3: '#/explore', v4: '#/explore', 'v4.3': '#/explore', v5: '#/explore' };
+const views = { v0: '', v1: '', v2: '', v3: '#/explore', v4: '#/explore', 'v4.3': '#/explore', v5: '#/explore' };
 const posts = [
   ['alice_mock_token', 'Morning walk by the harbour. The fog is lifting and the ferries are running again. #photography #morning'],
   ['bob_mock_token', 'Finally finished the bookshelf. Three weekends, one bent nail, zero regrets. #woodworking'],

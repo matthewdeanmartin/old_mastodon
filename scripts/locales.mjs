@@ -118,8 +118,10 @@ export function loadAdapterCatalogs(versions) {
   for(const name of readdirSync(ADAPTER_MESSAGES).filter(name=>name.endsWith('.json') && name!=='en.json').sort()) {
     translations[name.slice(0,-5)]=readJson(`${ADAPTER_MESSAGES}/${name}`);
   }
-  const upstreamKeys=new Set(versions.flatMap(version=>Object.keys(upstreamEnglish(version))));
-  const codes=new Set(versions.flatMap(version=>localeInventory(version).map(item=>item.code)));
+  // v0 (2016) was English only and has no catalogs of its own.
+  const withCatalogs=versions.filter(version=>existsSync(resolve(`${frontendRoot(version)}/mastodon/locales`)));
+  const upstreamKeys=new Set(withCatalogs.flatMap(version=>Object.keys(upstreamEnglish(version))));
+  const codes=new Set(withCatalogs.flatMap(version=>localeInventory(version).map(item=>item.code)));
   const errors=validateAdapterCatalogs({english,translations,upstreamKeys,codes});
   if(errors.length) throw new Error('Invalid adapter catalogs:\n'+errors.join('\n'));
   return {english,translations};

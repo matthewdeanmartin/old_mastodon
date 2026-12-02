@@ -4,6 +4,9 @@
   "tagline": "Mastodon hesabınızı eski bir Mastodon sürümünün web arayüzüyle kullanın.",
   "how_it_works": "Bir sürüm seçin ve kendi Mastodon sunucunuzda oturum açın. Gönderileriniz, takip ettiğiniz hesaplar ve ayarlarınız sunucunuzda kalır. Burada hiçbir şey saklanmaz.",
   "pick_version": "Bir sürüm seçin",
+  "v0_when": "2016 · Mastodon 0.1",
+  "v0_what": "Çok sütunlu görünümden önce: 2016'nın orijinal sayfaları, kendi şablonları ve stilleriyle yeniden oluşturuldu.",
+  "v0_cta": "v0 sürümünü aç",
   "v1_when": "2017 · Mastodon 1.6",
   "v1_what": "Birden çok sütunlu özgün görünüm.",
   "v1_cta": "v1 sürümünü aç",
@@ -19,7 +22,7 @@
   "v43_when": "2024 · Mastodon 4.3",
   "v43_what": "Büyük tasarım değişikliği: yeni simgeler, daha sade bir düzen ve yeni bir görünüm.",
   "v43_cta": "v4.3 sürümünü aç",
-  "v5_when": "2026 · Mastodon 5.0 (beta)",
+  "v5_when": "2026 · Mastodon 5.0",
   "v5_what": "En yeni Mastodon tasarımı.",
   "v5_cta": "v5 sürümünü aç",
   "good_to_know": "Bilmenizde yarar var",
@@ -36,5 +39,5 @@
   "preview_hint": "Nasıl göründüğünü görmek için bir sürümün üzerine gelin.",
   "preview_caption": "{version}, uydurma örnek gönderilerle.",
   "guest_intro": "Sadece bakıyor musunuz? Giriş yapmadan mastodon.social'a göz atın:",
-  "guest_note": "(Mastodon 4.0 ve sonrası; önceki sürümler hesap gerektirir.)"
+  "guest_note": "(v1–v3 her zaman hesap gerektirir.)"
 }

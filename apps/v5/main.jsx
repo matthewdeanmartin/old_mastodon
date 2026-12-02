@@ -16,7 +16,8 @@ import { startServerLinks } from './server-links';
 import { json, signIn, restore, startGuest } from './session';
 import { settingsKey } from './settings';
 
-const VERSION = '5.0.0-beta.1';
+// The Mastodon release this build is based on (from sources.json, via Vite).
+const VERSION = __OLD_MASTODON_UPSTREAM_VERSION__;
 const mount = document.getElementById('mastodon');
 const root = createRoot(mount);
 

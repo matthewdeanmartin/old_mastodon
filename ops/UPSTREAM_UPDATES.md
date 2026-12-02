@@ -9,6 +9,39 @@ See [the automation runbook](MAINTENANCE_AUTOMATION.md) for public probes, basel
 candidate diffs and before/after reports. Nothing is automatically updated,
 committed or published.
 
+The exception is **v5**, which follows Mastodon's current release line (5.0, 5.1,
+6.x…). Upgrade it when the owner asks, using the procedure below.
+
+## Upgrading v5 (or v4.3) to a newer Mastodon release
+
+Done for 5.0.0-beta.1 → 5.0.0 on 2026-12-02 (about an hour; 527 upstream files
+changed, 13 patches).
+
+1. Fetch the tag: `git -C ../REFERENCE/mastodon fetch --tags origin`.
+2. Run `node scripts/upgrade-workspace.mjs v5 v5.0.0`. It replaces
+   `upstream/v5`, copies every unpatched file from the new tag, three-way merges
+   each patched file (old upstream → our copy, onto the new upstream), copies
+   the new `package.json`, `yarn.lock`, `.yarnrc.yml` and `streaming/package.json`,
+   and updates `sources.json`. It lists:
+   - **conflicts**: files left with `<<<<<<<` markers. Keep upstream's change
+     and re-apply ours. A file we replace entirely (such as `embed_modal.tsx`)
+     can simply be rewritten.
+   - **patched files removed upstream**: find where the feature moved
+     (`grep` for a string it rendered), re-apply the patch there, and rename the
+     entry in `ops/frontend-patches.json`.
+3. If the new release added paths (for example `.yarn/patches`), add them to the
+   version's `paths` in `sources.json`, extract them into `upstream/` and the
+   workspace, and keep them committed (see `.gitignore`).
+4. `npm run install:v5` uses the Yarn release named in the workspace's
+   `package.json`, so a Yarn version change needs no edit.
+5. Build and test: `npm run build`, `npm test`, `npm run test:e2e`,
+   `node scripts/verify-upstream.mjs ../REFERENCE/mastodon`. Expect a few smoke
+   tests to need new names when the interface changes (5.0.0 renamed "Account
+   settings" to "Account" and moved the mascot out of the compose column).
+6. Check known vulnerabilities in what ships (see SECURITY.md), update the
+   README version table, the landing card and `spec/`, then refresh the landing
+   preview with `npm run previews`.
+
 ## What a future bot can do
 
 1. Read sources.json and the per-version SOURCE.json files. Verify original bytes

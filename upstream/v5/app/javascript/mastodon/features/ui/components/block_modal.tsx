@@ -13,7 +13,7 @@ import CollectionsIcon from '@/material-icons/400-24px/category.svg?react';
 import VisibilityOffIcon from '@/material-icons/400-24px/visibility_off.svg?react';
 import { blockAccount } from 'mastodon/actions/accounts';
 import { closeModal } from 'mastodon/actions/modal';
-import { Button } from 'mastodon/components/button/redesign';
+import { Button } from 'mastodon/components/button';
 import { Icon } from 'mastodon/components/icon';
 import { NavigationFocusTarget } from 'mastodon/components/navigation_focus_target';
 
@@ -157,24 +157,26 @@ export const BlockModal: React.FC<{ accountId: string; acct: string }> = ({
 
           <div className='spacer' />
 
-          <Button onClick={handleCancel}>
-            <FormattedMessage
-              id='confirmation_modal.cancel'
-              defaultMessage='Cancel'
-            />
-          </Button>
+          <div className='safety-action-modal__button-group'>
+            <Button onClick={handleCancel}>
+              <FormattedMessage
+                id='confirmation_modal.cancel'
+                defaultMessage='Cancel'
+              />
+            </Button>
 
-          <Button
-            onClick={handleClick}
-            variant='solid'
-            color='destructive'
-            autoFocus
-          >
-            <FormattedMessage
-              id='confirmations.block.confirm'
-              defaultMessage='Block'
-            />
-          </Button>
+            <Button
+              onClick={handleClick}
+              variant='solid'
+              color='destructive'
+              autoFocus
+            >
+              <FormattedMessage
+                id='confirmations.block.confirm'
+                defaultMessage='Block'
+              />
+            </Button>
+          </div>
         </div>
       </div>
     </div>

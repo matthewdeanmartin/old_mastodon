@@ -4,6 +4,9 @@
   "tagline": "Use your Mastodon account with the web interface from an earlier version of Mastodon.",
   "how_it_works": "Pick a version and sign in with your own Mastodon server. Your posts, follows and settings stay on your server; nothing is stored here.",
   "pick_version": "Pick a version",
+  "v0_when": "2016 · Mastodon 0.1",
+  "v0_what": "Before the multi-column deck: the original 2016 pages, rebuilt from their own templates and styles.",
+  "v0_cta": "Open v0",
   "v1_when": "2017 · Mastodon 1.6",
   "v1_what": "The original multi-column look.",
   "v1_cta": "Open v1",
@@ -19,7 +22,7 @@
   "v43_when": "2024 · Mastodon 4.3",
   "v43_what": "The big redesign: new icons, a cleaner layout and a fresh look.",
   "v43_cta": "Open v4.3",
-  "v5_when": "2026 · Mastodon 5.0 (beta)",
+  "v5_when": "2026 · Mastodon 5.0",
   "v5_what": "The newest Mastodon design.",
   "v5_cta": "Open v5",
   "good_to_know": "Good to know",
@@ -36,5 +39,5 @@
   "preview_hint": "Point at a version to see what it looks like.",
   "preview_caption": "{version}, with made-up example posts.",
   "guest_intro": "Just looking? Browse mastodon.social without signing in:",
-  "guest_note": "(Mastodon 4.0 and later; earlier versions need an account.)"
+  "guest_note": "(v1–v3 always need an account.)"
 }

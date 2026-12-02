@@ -12,7 +12,7 @@ import { blockAccount } from 'mastodon/actions/accounts';
 import { blockDomain } from 'mastodon/actions/domain_blocks';
 import { closeModal } from 'mastodon/actions/modal';
 import { apiRequest } from 'mastodon/api';
-import { Button } from 'mastodon/components/button/redesign';
+import { Button } from 'mastodon/components/button';
 import { Icon } from 'mastodon/components/icon';
 import { NavigationFocusTarget } from 'mastodon/components/navigation_focus_target';
 import { ShortNumber } from 'mastodon/components/short_number';
@@ -194,24 +194,26 @@ export const DomainBlockModal: React.FC<{
 
           <div className='spacer' />
 
-          <Button onClick={handleCancel}>
-            <FormattedMessage
-              id='confirmation_modal.cancel'
-              defaultMessage='Cancel'
-            />
-          </Button>
+          <div className='safety-action-modal__button-group'>
+            <Button onClick={handleCancel}>
+              <FormattedMessage
+                id='confirmation_modal.cancel'
+                defaultMessage='Cancel'
+              />
+            </Button>
 
-          <Button
-            onClick={handleClick}
-            variant='solid'
-            color='destructive'
-            loading={loading}
-          >
-            <FormattedMessage
-              id='domain_block_modal.block'
-              defaultMessage='Block server'
-            />
-          </Button>
+            <Button
+              onClick={handleClick}
+              variant='solid'
+              color='destructive'
+              loading={loading}
+            >
+              <FormattedMessage
+                id='domain_block_modal.block'
+                defaultMessage='Block server'
+              />
+            </Button>
+          </div>
         </div>
       </div>
     </div>

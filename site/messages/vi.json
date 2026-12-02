@@ -4,6 +4,9 @@
   "tagline": "Dùng tài khoản Mastodon của bạn với giao diện web của một phiên bản cũ hơn.",
   "how_it_works": "Chọn một phiên bản rồi đăng nhập trên máy chủ Mastodon của bạn. Bài đăng, tài khoản bạn theo dõi và các thiết lập vẫn ở trên máy chủ của bạn. Trang này không lưu chúng.",
   "pick_version": "Chọn phiên bản",
+  "v0_when": "2016 · Mastodon 0.1",
+  "v0_what": "Trước giao diện nhiều cột: các trang gốc năm 2016, được dựng lại từ chính mẫu và kiểu dáng của chúng.",
+  "v0_cta": "Mở v0",
   "v1_when": "2017 · Mastodon 1.6",
   "v1_what": "Giao diện nhiều cột ban đầu.",
   "v1_cta": "Mở v1",
@@ -19,7 +22,7 @@
   "v43_when": "2024 · Mastodon 4.3",
   "v43_what": "Đợt thiết kế lại lớn với biểu tượng mới, bố cục gọn hơn và diện mạo mới.",
   "v43_cta": "Mở v4.3",
-  "v5_when": "2026 · Mastodon 5.0 (bản thử nghiệm)",
+  "v5_when": "2026 · Mastodon 5.0",
   "v5_what": "Thiết kế mới nhất của Mastodon.",
   "v5_cta": "Mở v5",
   "good_to_know": "Thông tin cần biết",
@@ -36,5 +39,5 @@
   "preview_hint": "Trỏ vào một phiên bản để xem nó trông như thế nào.",
   "preview_caption": "{version}, với các bài đăng mẫu được tạo ra.",
   "guest_intro": "Chỉ muốn xem thử? Duyệt mastodon.social mà không cần đăng nhập:",
-  "guest_note": "(Từ Mastodon 4.0 trở đi; các phiên bản cũ hơn cần tài khoản.)"
+  "guest_note": "(v1–v3 luôn cần tài khoản.)"
 }

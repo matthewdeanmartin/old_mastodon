@@ -1,0 +1,17 @@
+// Mastodon's August 2016 stylesheet (frontend/assets/stylesheets), compiled with
+// a small image-url() helper (scripts/build-v0.mjs). Fonts are served locally.
+@font-face { font-family: 'Roboto'; font-weight: 400; font-style: normal; src: url('../fonts/roboto-regular-webfont.woff2') format('woff2'); }
+@font-face { font-family: 'Roboto'; font-weight: 400; font-style: italic; src: url('../fonts/roboto-italic-webfont.woff2') format('woff2'); }
+@font-face { font-family: 'Roboto'; font-weight: 500; font-style: normal; src: url('../fonts/roboto-medium-webfont.woff2') format('woff2'); }
+@font-face { font-family: 'Roboto Mono'; font-weight: 400; font-style: normal; src: url('../fonts/robotomono-regular-webfont.woff2') format('woff2'); }
+
+@import 'application';
+
+// This site's additions.
+.pages-version-links { margin-left: 10px; }
+.pages-version-links a, .form-footer a { color: inherit; }
+.counter-btn[role=button] { cursor: pointer; }
+.form-container .error { color: #df405a; margin-top: 10px; text-align: center; }
+.form-footer p { margin-top: 15px; line-height: 18px; }
+.pagination .disabled { opacity: 0.4; }
+.activity-stream .content a { word-break: break-word; }

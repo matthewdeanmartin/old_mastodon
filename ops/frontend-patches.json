@@ -1,4 +1,7 @@
 {
+  "v0": {
+    "assets/stylesheets/application.scss": "Serve Roboto from this site instead of Google Fonts, and fix the 'background-photo.jpeg' filename typo (the file is .jpg) so the intended background photo shows."
+  },
   "v1": {
     "mastodon/actions/cards.js": "Read embedded cards from the status; the separate endpoint was removed.",
     "mastodon/actions/compose.js": "Use the current asynchronous media API through a v1 adapter.",
@@ -167,9 +170,9 @@
     "mastodon/components/gif.tsx": "Load images such as /loading.gif and /oops.gif from this app's folder instead of the site root.",
     "mastodon/components/modal_root.jsx": "Keep the modal's Back entry in browser history state, which hash routing cannot store; otherwise dialogs close as soon as they open.",
     "mastodon/components/router.tsx": "Use hash routing so routes survive reloads on GitHub Pages, which has no server-side routing.",
-    "mastodon/features/discovery_panel/footer_links.tsx": "Add the compact Old Mastodon section (other versions, local layout, language) to the redesigned navigation footer.",
     "mastodon/features/emoji/index.ts": "Load emoji data on the main thread; the worker cannot see which server the tab signed in to.",
     "mastodon/features/emoji/loader.ts": "Fetch custom emoji from the selected server instead of this static site.",
+    "mastodon/features/navigation_panel/footer_links.tsx": "Add the compact Old Mastodon section (other versions, local layout, language) to the redesigned navigation footer.",
     "mastodon/features/ui/components/embed_modal.tsx": "Replace the private /api/web/embeds call with a short dialog linking to the selected server.",
     "mastodon/features/ui/components/link_footer.tsx": "Add the compact Old Mastodon section (other versions, local layout, language) to the original footer.",
     "mastodon/stream.js": "Apply the same missing-field defaults to streamed posts and notifications.",

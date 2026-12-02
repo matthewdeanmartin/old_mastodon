@@ -205,6 +205,20 @@ normalization, polling contracts, stores, reducers, routes, catalogs and screens
 Planned, last: [detailed scope](SPRINT_17.md). Firefox-only Playwright suite
 against the mock, owner live checks on mastodon.social, and the release record.
 
+## Sprint 18 — Mastodon 5.0.0
+
+Done locally 2026-12-02: v5 moved from 5.0.0-beta.1 to 5.0.0 with
+`scripts/upgrade-workspace.mjs` (see ops/UPSTREAM_UPDATES.md). Two patch
+conflicts and one moved file resolved; no known vulnerabilities in what ships.
+
+## Sprint 19 — v0, the 2016 interface (reconstructed)
+
+Started 2026-12-02. The August 2016 server-rendered pages (dashboard, home
+timeline with compose box, profiles, threads, follower lists) rebuilt as a
+browser app from the original templates and stylesheet. Basic features only:
+reading, posting, boosts and favourites, paging, browsing without an account.
+Not planned: notifications, mentions, search (they did not exist in 2016).
+
 ## Working rules
 
 After every batch, tell the owner which three sprints come next.

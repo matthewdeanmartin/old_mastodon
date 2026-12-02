@@ -4,6 +4,9 @@
   "tagline": "Gunakan akun Mastodon Anda dengan tampilan web dari versi Mastodon yang lebih lama.",
   "how_it_works": "Pilih versi dan masuk ke server Mastodon Anda sendiri. Kiriman, akun yang Anda ikuti, dan pengaturan tetap ada di server Anda. Tidak ada yang disimpan di sini.",
   "pick_version": "Pilih versi",
+  "v0_when": "2016 · Mastodon 0.1",
+  "v0_what": "Sebelum tampilan banyak kolom: halaman asli tahun 2016, dibangun ulang dari templat dan gayanya sendiri.",
+  "v0_cta": "Buka v0",
   "v1_when": "2017 · Mastodon 1.6",
   "v1_what": "Tampilan asli dengan beberapa kolom.",
   "v1_cta": "Buka v1",
@@ -19,7 +22,7 @@
   "v43_when": "2024 · Mastodon 4.3",
   "v43_what": "Perombakan besar: ikon baru, tata letak lebih rapi, dan tampilan baru.",
   "v43_cta": "Buka v4.3",
-  "v5_when": "2026 · Mastodon 5.0 (beta)",
+  "v5_when": "2026 · Mastodon 5.0",
   "v5_what": "Desain terbaru Mastodon.",
   "v5_cta": "Buka v5",
   "good_to_know": "Yang perlu diketahui",
@@ -36,5 +39,5 @@
   "preview_hint": "Arahkan penunjuk ke sebuah versi untuk melihat tampilannya.",
   "preview_caption": "{version}, dengan contoh kiriman rekaan.",
   "guest_intro": "Hanya ingin melihat-lihat? Jelajahi mastodon.social tanpa masuk:",
-  "guest_note": "(Mastodon 4.0 dan yang lebih baru; versi sebelumnya memerlukan akun.)"
+  "guest_note": "(v1–v3 selalu memerlukan akun.)"
 }

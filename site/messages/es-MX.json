@@ -4,6 +4,9 @@
   "tagline": "Usa tu cuenta de Mastodon con la interfaz web de una versión anterior.",
   "how_it_works": "Elige una versión e inicia sesión en tu propio servidor de Mastodon. Tus publicaciones, las cuentas que sigues y tu configuración se quedan en tu servidor. Aquí no se guarda nada.",
   "pick_version": "Elige una versión",
+  "v0_when": "2016 · Mastodon 0.1",
+  "v0_what": "Antes de la vista de varias columnas: las páginas originales de 2016, reconstruidas a partir de sus propias plantillas y estilos.",
+  "v0_cta": "Abrir v0",
   "v1_when": "2017 · Mastodon 1.6",
   "v1_what": "El diseño original con varias columnas.",
   "v1_cta": "Abrir v1",
@@ -19,7 +22,7 @@
   "v43_when": "2024 · Mastodon 4.3",
   "v43_what": "El gran rediseño: íconos nuevos, un diseño más claro y un aspecto renovado.",
   "v43_cta": "Abrir v4.3",
-  "v5_when": "2026 · Mastodon 5.0 (beta)",
+  "v5_when": "2026 · Mastodon 5.0",
   "v5_what": "El diseño más reciente de Mastodon.",
   "v5_cta": "Abrir v5",
   "good_to_know": "Conviene saber",
@@ -36,5 +39,5 @@
   "preview_hint": "Pasa el cursor sobre una versión para ver cómo se ve.",
   "preview_caption": "{version}, con publicaciones de ejemplo inventadas.",
   "guest_intro": "¿Solo quieres echar un vistazo? Navega por mastodon.social sin iniciar sesión:",
-  "guest_note": "(Mastodon 4.0 y posteriores; las versiones anteriores necesitan una cuenta.)"
+  "guest_note": "(v1–v3 siempre necesitan una cuenta.)"
 }

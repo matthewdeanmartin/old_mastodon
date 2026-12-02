@@ -1,6 +1,6 @@
 {
-  "tag": "v5.0.0-beta.1",
-  "commit": "08b05423b5e1f8c6c57a10d49760fd0ecd8846f4",
+  "tag": "v5.0.0",
+  "commit": "0406ba23be3de39ca5b0383ce83916e4b8645036",
   "paths": [
     "app/javascript",
     "package.json",
@@ -15,6 +15,10 @@
     "LICENSE",
     "public/emoji",
     "public/sounds",
-    "public/ocr"
+    "public/ocr",
+    "public/loading.gif",
+    "public/loading.png",
+    "public/oops.gif",
+    "public/oops.png"
   ]
 }

@@ -9,6 +9,16 @@ const isServerPath=href=>typeof href==='string' && href.startsWith('/') && !href
 function retarget(anchor) {
   const href=anchor.getAttribute('href');
   if(!isServerPath(href) || href.startsWith(location.pathname)) return;
+  // "Open in advanced web interface" links to /deck plus the page path. Here the
+  // page is a hash route; reload it as #/deck/... so multi-column mode applies,
+  // as a full page load did on the server.
+  if(href.startsWith('/deck')) {
+    const route=location.hash.slice(1).split('?')[0] || '/';
+    anchor.setAttribute('href',location.pathname+'#/deck'+(route==='/' ? '' : route));
+    anchor.removeAttribute('target');
+    anchor.addEventListener('click',event=>{event.preventDefault();location.assign(anchor.href);location.reload();});
+    return;
+  }
   // Signed-out "Log in" buttons lead to this site's own sign-in screen.
   if(href.startsWith('/auth/sign_in')) {
     anchor.setAttribute('href',location.pathname+'?sign_in');

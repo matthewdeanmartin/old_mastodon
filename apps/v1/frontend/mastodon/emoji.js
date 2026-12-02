@@ -1,5 +1,6 @@
 import { unicodeMapping } from './emojione_light';
 import Trie from 'substring-trie';
+import DOMPurify from 'dompurify';
 
 const trie = new Trie(Object.keys(unicodeMapping));
 
@@ -27,4 +28,6 @@ const emojify = str => {
   return rtn + str;
 };
 
-export default emojify;
+// Emoji are inserted by scanning raw HTML. Sanitize the result so markup can
+// never end up inside an attribute (fixed upstream in 3.5/4.0, #20640).
+export default str => DOMPurify.sanitize(emojify(str), { USE_PROFILES: { html: true } });

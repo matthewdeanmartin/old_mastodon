@@ -1,6 +1,7 @@
 import { autoPlayGif } from '../../initial_state';
 import unicodeMapping from './emoji_unicode_mapping_light';
 import Trie from 'substring-trie';
+import DOMPurify from 'dompurify';
 
 const trie = new Trie(Object.keys(unicodeMapping));
 
@@ -73,7 +74,9 @@ const emojify = (str, customEmojis = {}) => {
   return rtn + str;
 };
 
-export default emojify;
+// Emoji are inserted by scanning raw HTML. Sanitize the result so markup can
+// never end up inside an attribute (fixed upstream in 3.5/4.0, #20640).
+export default (str, customEmojis) => DOMPurify.sanitize(emojify(str, customEmojis), { USE_PROFILES: { html: true } });
 
 export const buildCustomEmojis = (customEmojis) => {
   const emojis = [];

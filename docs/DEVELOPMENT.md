@@ -11,7 +11,7 @@ single-column and advanced (multi-column) layouts. Each version has its own
 adapters. Live streaming reconnects and falls back to polling. V2–v4 have a local
 layout switch in Getting started or the navigation footer. The server's own
 advanced-web-interface checkbox does not control this client. See
-[layout and hardening notes](../ops/HARDENING.md).
+[layout and hardening notes](../ops/HARDENING.md). Security backports are listed in [SECURITY.md](../SECURITY.md).
 
 Work follows [the restoration sprints](../spec/SPRINTS.md). See the
 [v1 matrix](../ops/V1_FEATURE_MATRIX.md), [v2 matrix](../ops/V2_FEATURE_MATRIX.md),

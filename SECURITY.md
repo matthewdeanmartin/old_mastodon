@@ -1,0 +1,70 @@
+# Security
+
+## Reporting
+
+Please report vulnerabilities privately through GitHub's
+[security advisories](https://github.com/matthewdeanmartin/old_mastodon/security/advisories/new)
+for this repository, not in a public issue. Vulnerabilities in Mastodon itself
+belong with [the Mastodon project](https://github.com/mastodon/mastodon/security).
+
+## How this site is exposed
+
+Old Mastodon is static HTML and JavaScript. It has no server, stores nothing
+server-side, and talks only to the Mastodon server you sign in to. Your access
+token stays in that browser tab (`sessionStorage`). Almost all Mastodon security
+fixes are server-side (federation, authentication, SSRF, admin), so they protect
+you through **your server being up to date**, whichever interface you use here.
+
+## Backported fixes
+
+Reviewed on 2026-12-02 against Mastodon's changelogs (2.5–5.0 beta) and release
+notes (1.6.1–2.4). Only fixes in the web interface's own code apply here. v4.3
+(4.3.23) already contains every relevant fix; v5 (beta) is left as released.
+
+| Fix | Upstream | Applies to | Change here |
+|---|---|---|---|
+| Replies that point at each other hung the thread view (a malicious server could freeze the tab) | #17041, 3.4 | v2 | Ported the upstream fix. |
+| Emoji replacement scanned raw HTML, so crafted markup could end up inside an attribute (XSS risk) | #20640, 3.5/4.0 | v1, v2 | Emoji output is sanitized again with DOMPurify. |
+| Link-preview embed code could carry script (XSS) | CVE-2023-36459, fixed on servers | v1–v4 | Embed HTML is reduced to a plain `https` iframe before display, even if a server sends it unsanitized. |
+
+Regression tests for the thread and embed fixes: `tests/e2e/security.spec.cjs`
+(both fail without the fix). The emoji change is covered by the existing v1/v2
+emoji tests continuing to pass.
+
+## Dependencies
+
+Policy: fix known vulnerabilities in code that reaches the browser, only within
+the version ranges each release already declares. No major upgrades.
+
+- **v1–v4** (shared `package.json`): `npm audit` reports no vulnerabilities. The
+  old libraries are already on the last release of their major versions.
+- **v4.3**: on 2026-12-02 `yarn up -R` moved axios (1.7.7 → 1.22.0), immutable
+  (4.3.8 → 4.3.9), path-to-regexp (1.8.0 → 1.9.0), @babel/runtime (→ 7.29.17)
+  and ws (→ 6.2.7 / 7.5.14 / 8.23.1) to the newest versions their ranges allow.
+  Only `apps/v4.3/yarn.lock` changed; `upstream/v4.3` keeps Mastodon's original.
+  What remains in the browser bundle: one `@babel/runtime@7.0.0` pinned exactly by
+  react-swipeable-views (a regular-expression helper it does not use). The many
+  other advisories are in 4.3's Webpack toolchain, which this project never runs.
+- **v5** (beta): not changed while on hold.
+
+To check what reaches the browser, build with `OLD_MASTODON_METAFILE=1` and
+compare `dist/v4.3/meta.json` with `yarn npm audit --environment production
+--recursive --json` in `apps/v4.3`.
+
+## Hardening already in place
+
+- Post and profile HTML is sanitized with DOMPurify in v1–v4 before display.
+- The access token is sent only to the signed-in server, never in URLs; the
+  streaming connection uses the WebSocket protocol header, as Mastodon requires.
+- Sign-in uses OAuth with PKCE and a state check.
+- The private `/api/web/*` endpoints (settings, embeds, push) are never called.
+- Referrer policy is `strict-origin-when-cross-origin`: other sites see only the
+  site's origin, never paths or sign-in codes.
+
+## Known limits
+
+- Profile field values are displayed as the server sends them (servers sanitize
+  them).
+- There is no Content-Security-Policy, as GitHub Pages cannot send headers.
+- The dependency versions bundled into each old interface are pinned and are
+  not routinely upgraded; `npm audit` covers the shared toolchain.

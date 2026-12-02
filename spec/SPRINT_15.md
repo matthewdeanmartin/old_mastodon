@@ -41,6 +41,10 @@ importing anything.
   - Minor: the "home feed is being prepared" image loads from `/loading.png` on
     this site's root and is missing; it only appears while a server rebuilds a
     feed.
+  - Fixed 2026-12-02: the multi-column switch did nothing in v4.3 and v5. Both
+    only allow multi-column when the server's `initialPath` tag names a deck
+    path; `main.jsx` now writes it (signed-in only, as the server did), and the
+    "Open in advanced web interface" banner reloads the hash route as `/deck/...`.
   - Default layout is single-column, like 5.0 itself; the Old Mastodon line
     offers multi-column.
 

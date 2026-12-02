@@ -81,3 +81,21 @@ for (const [version, openSignOut] of Object.entries(signOut)) {
     expect(errors).toEqual([]);
   });
 }
+
+// The local layout switch really changes 4.3 and 5.0 to multi-column (they
+// need the initialPath the server used to send), and the mascot then appears.
+for (const version of ['v4.3', 'v5']) {
+  test(`@smoke ${version} switches to the multi-column layout`, async ({ page }) => {
+    await page.setViewportSize({ width: 1400, height: 900 });
+    await page.goto(version + '/');
+    await page.getByLabel('Your Mastodon server').fill(origin);
+    await page.getByRole('button', { name: 'Sign in', exact: true }).click();
+    await page.getByRole('button', { name: /testuser/i }).click();
+    await expect(ready[version](page)).toBeVisible();
+    await page.getByRole('button', { name: 'Use multi-column layout' }).first().click();
+    await page.goto(page.url().split('#')[0] + '#/home');
+    await page.reload();
+    await expect(page.locator('.drawer__inner__mastodon img')).toBeVisible();
+    await expect(page.getByRole('button', { name: 'Use single-column layout' }).first()).toBeAttached();
+  });
+}

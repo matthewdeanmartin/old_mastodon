@@ -7,11 +7,20 @@ export const getLinks = response => response.headers.link ? LinkHeader.parse(res
 
 // Current servers use opaque string IDs. Sanitize HTML before the old reducers
 // decorate it with emoji; keep the original actions and normalization pipeline.
+const EMBED_ATTRIBUTES=['src','width','height','allow','allowfullscreen','frameborder','scrolling','title','referrerpolicy'];
+function sanitizeEmbed(html) {
+  return DOMPurify.sanitize(html, {ALLOWED_TAGS:['iframe'], ALLOWED_ATTR:EMBED_ATTRIBUTES, ALLOWED_URI_REGEXP:/^https:\/\//i});
+}
+
 export function normalizeResponse(value) {
   if (Array.isArray(value)) return value.map(normalizeResponse);
   if (!value || typeof value !== 'object') return value;
   return withCompatibilityNotice(Object.fromEntries(Object.entries(value).map(([key, entry]) => {
     if (['content', 'note'].includes(key) && typeof entry === 'string') return [key, DOMPurify.sanitize(entry, {USE_PROFILES:{html:true}})];
+    // Link-preview embed code (oEmbed) is inserted as HTML. Servers sanitize it
+    // since CVE-2023-36459; keep only plain iframes here too, in case a server
+    // has not been updated.
+    if (key === 'html' && typeof entry === 'string') return [key, sanitizeEmbed(entry)];
     if ((key === 'id' || key.endsWith('_id')) && entry !== null) return [key, String(entry)];
     return [key, normalizeResponse(entry)];
   })));

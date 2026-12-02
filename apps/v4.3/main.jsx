@@ -122,6 +122,14 @@ async function start(session) {
     role: account?.role,
     settings,
   };
+  // The server wrote the requested path for signed-in visitors; multi-column
+  // mode only applies to "/", "/home", "/getting-started" and "/deck/...".
+  if (account) {
+    const initialPath = document.createElement('meta');
+    initialPath.name = 'initialPath';
+    initialPath.content = location.hash.slice(1).split('?')[0] || '/';
+    document.head.appendChild(initialPath);
+  }
   const element = document.createElement('script');
   element.type = 'application/json';
   element.id = 'initial-state';

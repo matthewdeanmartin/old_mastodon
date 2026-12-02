@@ -67,7 +67,7 @@ export async function buildV43() {
   for (const folder of ['emoji', 'sounds', 'ocr']) cpSync(`upstream/v4.3/public/${folder}`, resolve(out, folder), { recursive: true });
   for (const image of ['oops.gif', 'oops.png']) cpSync(`upstream/v4.3/public/${image}`, resolve(out, image));
 
-  await build({
+  const result = await build({
     entryPoints: { app: resolve(app, 'main.jsx') },
     bundle: true, splitting: true, format: 'esm', outdir: out,
     chunkNames: 'chunks/[name]-[hash]', assetNames: 'assets/[name]-[hash]',
@@ -77,7 +77,10 @@ export async function buildV43() {
     define: { 'process.env.NODE_ENV': '"production"' },
     minify: !process.env.OLD_MASTODON_DEBUG, keepNames: true, logLevel: 'warning',
     plugins: [v43Compat()],
+    metafile: !!process.env.OLD_MASTODON_METAFILE,
   });
+  // `OLD_MASTODON_METAFILE=1` records which packages reach the browser (for audits).
+  if (result.metafile) writeFileSync(resolve(out, 'meta.json'), JSON.stringify(result.metafile));
   writeFileSync(resolve(out, 'index.html'), readFileSync(resolve(app, 'index.html'), 'utf8'));
   console.log('Built v4.3 (v4.3.23)');
 }

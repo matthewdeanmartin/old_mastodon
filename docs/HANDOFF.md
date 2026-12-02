@@ -1,0 +1,76 @@
+# Handoff — 2026-12-02
+
+State of the work for the next session. Repo: `C:\github\mimb\old_mastodon`.
+Read AGENTS.md (parent and repo), README.md, docs/DEVELOPMENT.md, SECURITY.md,
+ops/UPSTREAM_UPDATES.md first.
+
+## Uncommitted (≈1,160 files) — owner has not yet said "push"
+
+Last commit: `f2b8951 security`. Everything below is local only. The owner has
+authorized commits only per batch, message style "more...", no co-signatures.
+
+1. **v5 → Mastodon 5.0.0** (from 5.0.0-beta.1). Done with the new
+   `scripts/upgrade-workspace.mjs`. Resolved: `modal_root.jsx` and
+   `embed_modal.tsx` conflicts; footer moved to
+   `features/navigation_panel/footer_links.tsx` (patch manifest updated).
+   5.0.0 needs Yarn 4.19.0 and `.yarn/patches` (added to sources.json paths,
+   upstream snapshot and workspace). Version label now comes from sources.json
+   (Vite `define`). Smoke tests updated: menu button is "Account"; mascot is no
+   longer in the compose column; in multi-column the menu is collapsed ("Expand
+   Menu") and the Old Mastodon line is inside it. No known advisories in the v5
+   browser bundle (123 packages).
+2. **v0 — Mastodon 0.1, Aug 2016, reconstructed.** Snapshot `68c93f8b`
+   (last server-rendered commit before React). `upstream/v0/app` = original
+   Haml/SCSS/images; `apps/v0/frontend` = copy with one recorded patch
+   (local Roboto instead of Google Fonts; `background-photo.jpeg` → `.jpg`
+   typo fix). React 16 rebuild in `apps/v0/{app,main,api,locale}.jsx/js`,
+   built by `scripts/build-v0.mjs`. Pages: sign-in, dashboard home (compose +
+   timeline), Edit profile (update_credentials), profiles, threads,
+   followers/following, guest browsing (`?server=`; guest start = server's
+   contact account). Additions: clickable boost/favourite counters, Prev/Next
+   paging, a "‹ Home" link above public pages (2016 had none), footer domain
+   links home. Authorized apps and change password stay server links (no API).
+   Landing card, hover preview, guest link, README/DEVELOPMENT/SPRINTS updated.
+   Two landing strings translated into 26 languages (owner allows 1–2 strings;
+   delegate dozens to Sol).
+3. **Line endings fixed for good**: `.gitattributes` = `* text=auto eol=lf`,
+   plus `-text` for `upstream/**`, `apps/*/frontend/**`,
+   `apps/*/app/javascript/**`. 13 stray CRLF files converted. Importer and
+   upgrade script export with `core.autocrlf=false`.
+4. **Install scripts** now `node scripts/install-workspace.mjs <v>` (reads Yarn
+   version from the workspace's packageManager; works on Windows).
+5. Earlier in this batch (also uncommitted): multi-column fix for v4.3/v5
+   (`initialPath` meta + "Open in advanced web interface" link), security
+   backports (v2 reply-cycle loop, v1/v2 emoji re-sanitize, v1–v4 embed iframe
+   sanitizer; `tests/e2e/security.spec.cjs`), v4.3 dependency fixes within
+   semver (`apps/v4.3/yarn.lock`), referrer policy, missing loading/oops images,
+   SECURITY.md.
+
+## Verification status
+
+- Last complete run before the final v0 "Home link" change: **161/161 browser,
+  33/33 unit**, verify-upstream OK for all seven snapshots.
+- After the Home link: v0 smoke tests pass (3/3); the final full run's result
+  was lost to a tool error. **First action next session:**
+  `npm run build && npm test && npm run test:e2e` (≈5 min).
+
+## Next steps
+
+- Run the full suite; if green, ask the owner to push (or push if authorized).
+- Owner's live checks on mastodon.social in Firefox, especially v0, v4.3, v5.
+- Sol: retranslation queue is in ops/TRANSLATION_HANDOFF.md (landing page and
+  any new strings).
+- Optional, owner's call: v0 Follow/Unfollow button (would be an invention).
+- Later: Sprint 16 (shared streaming code) only if wanted; future v5 upgrades
+  per ops/UPSTREAM_UPDATES.md.
+
+## Gotchas
+
+- Shell: Git Bash. Python one-off scripts: write to the scratchpad and run
+  them; heredocs eat backslashes in regexes.
+- Playwright leaves servers on ports 4187/3199 if a run is killed; stop them
+  before rerunning.
+- Pushes run only smoke tests in CI; full suite = Actions "Run workflow" with
+  "full", or `npm run test:e2e` locally.
+- React 16 (v0–v1) recycles events: capture `event.currentTarget` before `await`.
+- The mock can't stream to v4.3/v5 (`/api/v1/streaming/` path); real servers can.

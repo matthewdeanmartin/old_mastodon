@@ -1,3 +1,11 @@
-# Preserve imported Git blob bytes across Windows checkouts.
+# Line endings are LF in the repository and in every working tree, whatever a
+# machine's core.autocrlf says. (Later lines override earlier ones.)
+* text=auto eol=lf
+
+# Imported Mastodon files must stay byte-identical to Mastodon's commits, so Git
+# never converts them: the snapshots and the copies of their source.
 upstream/** -text
 apps/*/frontend/** -text
+apps/*/app/javascript/** -text
+
+# Windows-only scripts would need CRLF; this project has none (see AGENTS.md).

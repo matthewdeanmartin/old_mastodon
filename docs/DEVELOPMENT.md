@@ -40,8 +40,11 @@ it is a reconstruction: `upstream/v0/app` holds the original Haml templates,
 stylesheets and images; `apps/v0/frontend` is a copy with one recorded stylesheet
 patch; and `apps/v0/*.jsx` rebuild the pages in React 16 with the original
 markup and class names (each component names its template). Built by
-`scripts/build-v0.mjs`. Additions that did not exist in 2016: clickable
-boost/favourite counters, paging, and browsing without an account.
+`scripts/build-v0.mjs`. The 2016 Edit profile page works through the API's
+`update_credentials`; Authorized apps and Change password stay links to the
+server, because the API cannot list or revoke a user's apps or change a
+password. Additions that did not exist in 2016: clickable boost/favourite
+counters, paging, and browsing without an account.
 
 ## Mastodon 4.3 (v4.3)
 

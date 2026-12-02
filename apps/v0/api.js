@@ -19,8 +19,10 @@ export async function api(path, { method = 'GET', body } = {}) {
   if (url.origin !== current.origin) throw new Error(t('old_mastodon.api.wrong_instance'));
   const headers = { Accept: 'application/json' };
   if (current.token) headers.Authorization = `Bearer ${current.token}`;
-  if (body) headers['Content-Type'] = 'application/json';
-  const response = await fetch(url, { method, headers, body: body && JSON.stringify(body), signal: AbortSignal.timeout(20000) });
+  // FormData (file uploads) sets its own content type; other bodies are JSON.
+  const form = typeof FormData !== 'undefined' && body instanceof FormData;
+  if (body && !form) headers['Content-Type'] = 'application/json';
+  const response = await fetch(url, { method, headers, body: body && (form ? body : JSON.stringify(body)), signal: AbortSignal.timeout(60000) });
   if (!response.ok) throw new Error(t('old_mastodon.session.request_failed', { status: response.status }));
   return { data: await response.json(), next: nextMaxId(response.headers.get('link')) };
 }

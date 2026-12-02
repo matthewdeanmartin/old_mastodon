@@ -39,12 +39,20 @@ const VersionLinks = () => (
 
 const domain = () => new URL(session().origin).host;
 
-// app/views/layouts/public.html.haml
+// app/views/layouts/public.html.haml. In 2016 these public pages had no
+// navigation (you went home with the browser); this app adds one link back.
 const PublicLayout = ({ children }) => (
   <>
-    <div className="container">{children}</div>
+    <div className="container">
+      <div className="pages-public-nav">
+        {signedIn()
+          ? <Link to="/"><i className="fa fa-chevron-left" /> Home</Link>
+          : <a href={`${location.pathname}?sign_in`}><i className="fa fa-sign-in" /> {t('old_mastodon.sign_in.submit')}</a>}
+      </div>
+      {children}
+    </div>
     <div className="footer">
-      <span className="domain">{domain()}</span>
+      <Link to="/" className="domain">{domain()}</Link>
       <span className="powered-by"> // powered by <a href="https://github.com/Gargron/mastodon" rel="noopener noreferrer" target="_blank">Mastodon</a></span>
       <VersionLinks />
     </div>
@@ -52,7 +60,7 @@ const PublicLayout = ({ children }) => (
 );
 
 // app/views/layouts/dashboard.html.haml
-function DashboardLayout({ me, title = 'Mastodon', children, raw }) {
+function DashboardLayout({ me, title = 'Mastodon', active = 'home', children, raw }) {
   return (
     <>
       <div className="dashboard-wrapper">
@@ -66,9 +74,9 @@ function DashboardLayout({ me, title = 'Mastodon', children, raw }) {
             </Link>
           </div>
           <ul>
-            <li className="active"><Link to="/"><i className="fa fa-home" /> Home</Link></li>
+            <li className={active === 'home' ? 'active' : ''}><Link to="/"><i className="fa fa-home" /> Home</Link></li>
             <li><a href={instanceUrl('/oauth/authorized_applications')} title={t('old_mastodon.server_link.hint')}><i className="fa fa-shield" /> Authorized apps</a></li>
-            <li><a href={instanceUrl('/settings/profile')} title={t('old_mastodon.server_link.hint')}><i className="fa fa-user" /> Edit profile</a></li>
+            <li className={active === 'settings' ? 'active' : ''}><Link to="/settings"><i className="fa fa-user" /> Edit profile</Link></li>
           </ul>
         </div>
         <div className="dashboard__content">
@@ -322,11 +330,71 @@ function HomePage({ location, me }) {
   );
 }
 
-export default function App({ me, guestStart }) {
+// app/views/settings/show.html.haml: display name, bio, avatar and header.
+// Saved with the API's update_credentials; the original posted to the server.
+function SettingsPage({ me, onSaved }) {
+  const [displayName, setDisplayName] = useState(me.display_name || '');
+  const [note, setNote] = useState(me.source?.note ?? plainText(me.note));
+  const [busy, setBusy] = useState(false);
+  const [message, setMessage] = useState(null);
+  const submit = async event => {
+    event.preventDefault();
+    // React 16 reuses event objects, so keep the form element itself.
+    const element = event.currentTarget;
+    const form = new FormData();
+    form.append('display_name', displayName);
+    form.append('note', note);
+    for (const field of ['avatar', 'header']) {
+      const file = element.elements[field].files[0];
+      if (file) form.append(field, file);
+    }
+    setBusy(true); setMessage(null);
+    try {
+      const { data } = await api('/api/v1/accounts/update_credentials', { method: 'PATCH', body: form });
+      onSaved({ ...me, ...data });
+      for (const field of ['avatar', 'header']) element.elements[field].value = '';
+      setMessage({ ok: true, text: 'Changes saved.' });
+    } catch (failure) { setMessage({ ok: false, text: failure.message }); }
+    setBusy(false);
+  };
+  return (
+    <DashboardLayout me={me} title="Edit profile" active="settings">
+      <form className="simple_form edit_account" onSubmit={submit}>
+        {message && !message.ok && <p className="error_notification">{message.text}</p>}
+        <div className="form-inputs">
+          <div className="input string optional account_display_name">
+            <label htmlFor="account_display_name">Display name</label>
+            <input type="text" id="account_display_name" value={displayName} onChange={event => setDisplayName(event.target.value)} />
+          </div>
+          <div className="input text optional account_note">
+            <label htmlFor="account_note">Note</label>
+            <textarea id="account_note" value={note} onChange={event => setNote(event.target.value)} />
+          </div>
+          <div className="input file optional account_avatar">
+            <label htmlFor="account_avatar">Avatar</label>
+            <input type="file" id="account_avatar" name="avatar" accept="image/*" />
+          </div>
+          <div className="input file optional account_header">
+            <label htmlFor="account_header">Header</label>
+            <input type="file" id="account_header" name="header" accept="image/*" />
+          </div>
+        </div>
+        <div className="form-actions">
+          <input type="submit" className="btn" value="Save changes" disabled={busy} />
+          {message?.ok && <span className="hint" role="status">{message.text}</span>}
+        </div>
+      </form>
+    </DashboardLayout>
+  );
+}
+
+export default function App({ me: initialMe, guestStart }) {
+  const [me, setMe] = useState(initialMe);
   return (
     <HashRouter>
       <Switch>
         <Route exact path="/" render={props => (me ? <HomePage {...props} me={me} /> : <Redirect to={guestStart} />)} />
+        <Route exact path="/settings" render={() => (me ? <SettingsPage me={me} onSaved={setMe} /> : <Redirect to={guestStart} />)} />
         <Route path="/@:acct/followers" render={props => <FollowPage {...props} kind="followers" />} />
         <Route path="/@:acct/following" render={props => <FollowPage {...props} kind="following" />} />
         <Route path="/@:acct/:statusId" component={StatusPage} />

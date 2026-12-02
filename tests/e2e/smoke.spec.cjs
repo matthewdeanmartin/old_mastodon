@@ -118,6 +118,11 @@ test('@smoke v0 signs in, shows the home timeline and posts an update', async ({
   await page.getByRole('button', { name: /testuser/i }).click();
   await expect(page.locator('.dashboard__current-user__username')).toHaveText('@testuser');
   await expect(page.getByText(text, { exact: true })).toBeVisible();
+  // From a profile page, the added link leads back to the home timeline.
+  await page.locator('.entry .name').first().click();
+  await expect(page.locator('.card h1.name')).toBeVisible();
+  await page.locator('.pages-public-nav').getByRole('link', { name: /Home/ }).click();
+  await expect(page.getByPlaceholder('What are you up to?')).toBeVisible();
   await page.getByPlaceholder('What are you up to?').fill(`${text} reply from v0`);
   await page.getByRole('button', { name: 'Post update' }).click();
   await expect(page.getByText(`${text} reply from v0`, { exact: true })).toBeVisible();
@@ -137,4 +142,23 @@ test('@smoke v0 profiles and posts can be browsed without signing in', async ({ 
   await page.goto(page.url().split('#')[0] + `#/@alice/${post.id}`);
   await expect(page.locator('.activity-stream-headless').getByText(text, { exact: true })).toBeVisible();
   expect(errors).toEqual([]);
+});
+
+test('@smoke v0 edits the profile from its 2016 settings page', async ({ page, request }) => {
+  const name = `Test User ${Date.now() % 100000}`;
+  await page.goto('v0/');
+  await page.getByLabel('Your Mastodon server').fill(origin);
+  await page.getByRole('button', { name: 'Sign in', exact: true }).click();
+  await page.getByRole('button', { name: /testuser/i }).click();
+  await page.getByRole('link', { name: 'Edit profile' }).click();
+  await page.getByLabel('Display name').fill(name);
+  await page.getByLabel('Note').fill('Edited from the 2016 settings page.');
+  await page.getByRole('button', { name: 'Save changes' }).click();
+  await expect(page.getByRole('status')).toHaveText('Changes saved.');
+  await expect(page.locator('.dashboard__current-user__display-name')).toHaveText(name);
+  const me = await (await request.get(`${origin}/api/v1/accounts/verify_credentials`, { headers: { Authorization: 'Bearer mock_token' } })).json();
+  expect(me.display_name).toBe(name);
+  await page.screenshot({ path: test.info().outputPath('v0-settings.png') });
+  // Restore the fixture's name for other tests.
+  await request.patch(`${origin}/api/v1/accounts/update_credentials`, { headers: { Authorization: 'Bearer mock_token' }, form: { display_name: 'Test User' } });
 });

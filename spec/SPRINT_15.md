@@ -38,6 +38,9 @@ importing anything.
   - Not a gap: push settings only appear after a service-worker push
     subscription, which is never registered here, so `/api/web/push_subscriptions`
     is not called. Links in posts behave as on the server.
+  - Minor: the "home feed is being prepared" image loads from `/loading.png` on
+    this site's root and is missing; it only appears while a server rebuilds a
+    feed.
   - Default layout is single-column, like 5.0 itself; the Old Mastodon line
     offers multi-column.
 

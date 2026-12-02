@@ -43,8 +43,41 @@ for (const version of ['v4', 'v4.3', 'v5']) {
     await page.goto(`${version}/?server=${encodeURIComponent(origin)}`);
     await page.goto(page.url().split('#')[0] + `#/@alice/${post.id}`);
     await expect(page.getByText(text, { exact: true }).first()).toBeVisible();
+    // Sign-in prompts lead to this site's sign-in screen, never the server's web app.
+    await expect(page.locator('a[href*="/auth/sign_in"]')).toHaveCount(0);
     await page.goto(page.url().split('#')[0] + '?sign_in');
     await expect(page.getByLabel('Your Mastodon server')).toBeVisible();
+    expect(errors).toEqual([]);
+  });
+}
+
+// Signing out through the app's own menu and confirmation dialog (regression:
+// the dialog used to close itself under hash routing).
+const signOut = {
+  'v4.3': async page => {
+    await page.locator('.navigation-bar').getByRole('button').last().click();
+    await page.getByText('Logout', { exact: true }).click();
+  },
+  v5: async page => {
+    await page.getByRole('button', { name: 'Account settings' }).click();
+    await page.getByText('Sign Out', { exact: true }).click();
+  },
+};
+for (const [version, openSignOut] of Object.entries(signOut)) {
+  test(`@smoke ${version} signs out from its own menu`, async ({ page }) => {
+    const errors = [];
+    page.on('pageerror', error => errors.push(error.message));
+    await page.goto(version + '/');
+    await page.getByLabel('Your Mastodon server').fill(origin);
+    await page.getByRole('button', { name: 'Sign in', exact: true }).click();
+    await page.getByRole('button', { name: /testuser/i }).click();
+    await expect(ready[version](page)).toBeVisible();
+    await openSignOut(page);
+    const dialog = page.locator('.modal-root');
+    await expect(dialog.getByRole('button').last()).toBeVisible();
+    await dialog.getByRole('button').last().click();
+    await expect(page.getByLabel('Your Mastodon server')).toBeVisible();
+    expect(await page.evaluate(version => sessionStorage.getItem(`old-mastodon:${version}:session`), version)).toBeNull();
     expect(errors).toEqual([]);
   });
 }

@@ -31,6 +31,7 @@
   "old_mastodon.session.request_failed": "Couldn't reach your server (error {status}). Please try signing in again.",
   "old_mastodon.session.verification_failed": "That sign-in couldn't be confirmed. Please sign in again.",
   "old_mastodon.sign_in.browse": "Look around without signing in",
+  "old_mastodon.sign_in.browse_unavailable": "This version always needed an account. To look around without one, choose v4 or later.",
   "old_mastodon.sign_in.choose_version": "Choose a different version",
   "old_mastodon.sign_in.instance": "Your Mastodon server",
   "old_mastodon.sign_in.password_note": "You'll sign in on your own server's page. Your password is never shared with this site.",

@@ -56,4 +56,10 @@ export async function restore() {
   }
   return session;
 }
-export function logout() { sessionStorage.removeItem(sessionKey); sessionStorage.removeItem(pendingKey); location.assign(location.pathname); }
+export function logout() {
+  sessionStorage.removeItem(sessionKey);
+  sessionStorage.removeItem(pendingKey);
+  // The sign-out dialog steps back in history as it closes, which would cancel
+  // an immediate page change; go to the sign-in screen once that has happened.
+  setTimeout(() => location.replace(location.pathname), 100);
+}

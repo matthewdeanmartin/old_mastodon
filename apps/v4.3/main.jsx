@@ -95,7 +95,8 @@ async function start(session) {
       show_trends: true,
       single_user_mode: false,
       streaming_api_base_url: instance?.configuration?.urls?.streaming || session.origin.replace(/^http/, 'ws'),
-      timeline_preview: true,
+      // Guests only see live timelines the server lets signed-out visitors read.
+      timeline_preview: !!account || instance?.configuration?.timelines_access?.live_feeds?.local === 'public',
       title: instance?.title || new URL(session.origin).host,
       custom_app_icon: null,
       trends_as_landing_page: true,

@@ -28,6 +28,11 @@ Each version shows its menus in your browser's language when that version of
 Mastodon had a translation for it. The text this site adds is being retranslated;
 see the [translation handoff](ops/TRANSLATION_HANDOFF.md).
 
+Just want a look? v4, v4.3 and v5 can be browsed without an account: use the
+"Just looking?" links on the landing page (mastodon.social), or **Look around
+without signing in** on a version's sign-in screen for any server. Versions
+before Mastodon 4.0 always need an account, as they did originally.
+
 Sign-in lasts for that browser tab, so a new tab or a different version asks you
 to sign in again.
 

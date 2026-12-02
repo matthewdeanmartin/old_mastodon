@@ -51,6 +51,13 @@ The landing page uses the same 26 locale codes as the adapter catalogs
 `site/messages/en.json`. Run `node --test tests/unit/site.test.mjs` to check
 that translations have known keys and nonempty text.
 
+New strings since Sol's last pass: `old_mastodon.sign_in.browse` and
+`old_mastodon.sign_in.browse_unavailable` (app
+catalog) and `preview_hint`, `preview_caption`, `guest_intro`, `guest_note`,
+`language`, `browser_language` (landing page). `preview_caption` keeps the
+`{version}` placeholder. The insecure-server message
+(`old_mastodon.session.https_required`) also changed.
+
 Language order everywhere: a version's own choice, then the landing page's
 choice (`old-mastodon:locale` in the browser), then the browser's languages,
 then English.

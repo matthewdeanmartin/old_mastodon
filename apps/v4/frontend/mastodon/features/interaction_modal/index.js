@@ -146,7 +146,7 @@ class InteractionModal extends React.PureComponent {
         <div className='interaction-modal__choices'>
           <div className='interaction-modal__choices__choice'>
             <h3><FormattedMessage id='interaction_modal.on_this_server' defaultMessage='On this server' /></h3>
-            <ServerLink href={instanceUrl('/auth/sign_in')} className='button button--block'><FormattedMessage id='sign_in_banner.sign_in' defaultMessage='Sign in' /></ServerLink>
+            <a href='?sign_in' className='button button--block'><FormattedMessage id='sign_in_banner.sign_in' defaultMessage='Sign in' /></a>
             {signupButton}
           </div>
 

@@ -19,6 +19,10 @@ browser suite takes about 4 minutes: run `make test-all` or `npm run test:e2e`
 before a release or after changing an adapter. In GitHub Actions, pushes run the
 smoke tests; use **Run workflow** with "full" ticked for the whole suite.
 
+The landing page's version screenshots (`site/previews/*.jpg`) come from the mock
+server's made-up accounts, never a real server. Refresh them with `npm run previews`
+after a visible change, then commit the images.
+
 Open http://127.0.0.1:4187/old_mastodon/v1/ . The test configuration launches
 the sibling `../mastodon_mock` with uv, its frozen lock, UTF-8 mode and disposable
 in-memory state on port 3199. It does not modify the sibling repository or use

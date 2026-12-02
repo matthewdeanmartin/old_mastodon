@@ -23,7 +23,7 @@ class SignIn extends React.Component {
     return <main className="login"><h1>Old Mastodon v1</h1><p>{t('old_mastodon.sign_in.subtitle',{version:'1.6.1'})}</p>
       <LanguageSelect/><form onSubmit={this.submit}><label>{t('old_mastodon.sign_in.instance')}<input required value={this.state.instance} onChange={e => this.setState({instance:e.target.value})} /></label><button className="button" disabled={this.state.busy}>{t('old_mastodon.sign_in.submit')}</button></form>
       {this.state.error && <p role="alert">{this.state.error}</p>}
-      <p>{t('old_mastodon.sign_in.password_note')}</p><a href="../">{t('old_mastodon.sign_in.choose_version')}</a>
+      <p>{t('old_mastodon.sign_in.password_note')}</p><p>{t('old_mastodon.sign_in.browse_unavailable')}</p><a href="../">{t('old_mastodon.sign_in.choose_version')}</a>
     </main>;
   }
 }

@@ -36,6 +36,9 @@ initializeLocale().then(() => {
   if (!session) {showLogin(); return;}
   // Guests look around signed out (Mastodon 4.0's signed-out mode): no account, no token.
   const account = session.guest ? null : normalizeResponse(await json(session.origin,'/api/v1/accounts/verify_credentials',{headers:{Authorization:`Bearer ${session.token}`}}));
+  // Guests only see live timelines the server lets signed-out visitors read.
+  const instance = account ? null : await json(session.origin,'/api/v2/instance').catch(() => null);
+  const publicFeeds = instance?.configuration?.timelines_access?.live_feeds?.local === 'public';
   if (account) sessionStorage.setItem('old-mastodon:v4:session',JSON.stringify({...session,accountId:account.id}));
   sessionStorage.setItem('old-mastodon:v4:cache-scope',session.origin + ':' + (account ? account.id : 'guest'));
   let settings = {};
@@ -48,7 +51,7 @@ initializeLocale().then(() => {
       advanced_layout:advanced,reduce_motion:true,auto_play_gif:false,display_media:'default',expand_spoilers:false,
       unfollow_modal:false,boost_modal:false,delete_modal:true,search_enabled:true,invites_enabled:false,
       repository:'matthewdeanmartin/old_mastodon',source_url:'https://github.com/matthewdeanmartin/old_mastodon',version:'4.0.15',
-      mascot:assetBase+'/images/elephant_ui_plane.svg',profile_directory:false,is_staff:false,use_blurhash:false,use_pending_items:false,trends:!account,crop_images:true,disable_swiping:false,title:'Old Mastodon v4'},
+      mascot:assetBase+'/images/elephant_ui_plane.svg',profile_directory:false,is_staff:false,use_blurhash:false,use_pending_items:false,trends:!account,timeline_preview:!!account || publicFeeds,crop_images:true,disable_swiping:false,title:'Old Mastodon v4'},
     accounts:account ? {[account.id]:account} : {},
     media_attachments:{accept_content_types:['image/jpeg','image/png','image/gif','image/webp','video/mp4','video/webm','audio/mpeg']},
     compose:{default_privacy:account?.source?.privacy || 'public',default_sensitive:account?.source?.sensitive || false},

@@ -109,31 +109,31 @@ class ModalRoot extends PureComponent {
 
   _handleModalOpen () {
     this._modalHistoryKey = Date.now();
-    this.unlistenHistory = this.history.listen((_, action) => {
-      if (action === 'POP') {
-        this.props.onClose();
-      }
-    });
+    // Hash history cannot store state, so the modal's Back entry uses the
+    // browser history directly without changing the hash route.
+    const onPop = () => this.props.onClose();
+    window.addEventListener('popstate', onPop);
+    this.unlistenHistory = () => window.removeEventListener('popstate', onPop);
   }
 
   _handleModalClose () {
     if (this.unlistenHistory) {
       this.unlistenHistory();
     }
-    const { state } = this.history.location;
+    const { state } = window.history;
     if (state && state.mastodonModalKey === this._modalHistoryKey) {
-      this.history.goBack();
+      window.history.back();
     }
   }
 
   _ensureHistoryBuffer () {
-    const { pathname, search, hash, state } = this.history.location;
+    const { state } = window.history;
     if (!state || state.mastodonModalKey !== this._modalHistoryKey) {
-      this.history.push({ pathname, search, hash }, {
+      window.history.pushState({
         ...state,
         focusTarget: this.props.ignoreFocus !== IGNORE_FOCUS_ON_OPEN,
         mastodonModalKey: this._modalHistoryKey,
-      });
+      }, '', window.location.href);
     }
   }
 

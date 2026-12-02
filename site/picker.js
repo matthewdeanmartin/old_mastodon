@@ -73,3 +73,17 @@ select.addEventListener('change', () => {
   url.searchParams.delete('lang');
   location.assign(url.href);
 });
+
+// Show a version's screenshot under the cards while it is pointed at or focused.
+const previewImage = document.querySelector('#preview-image');
+const previewCaption = document.querySelector('#preview-caption');
+const showPreview = version => {
+  previewImage.src = `./previews/${version}.jpg`;
+  previewImage.alt = text('preview_caption').replace('{version}', `Old Mastodon ${version}`);
+  previewImage.hidden = false;
+  previewCaption.textContent = previewImage.alt;
+};
+for (const card of document.querySelectorAll('.card[data-preview]')) {
+  card.addEventListener('mouseenter', () => showPreview(card.dataset.preview));
+  card.addEventListener('focus', () => showPreview(card.dataset.preview));
+}

@@ -58,7 +58,7 @@ export default defineConfig({
     outDir: path.resolve(here, '../../dist/v5'),
     emptyOutDir: true,
     assetsDir: 'assets',
-    sourcemap: false,
+    sourcemap: !!process.env.OLD_MASTODON_DEBUG,
     chunkSizeWarningLimit: 2 * 1024 * 1024,
     commonjsOptions: { transformMixedEsModules: true },
     assetsInlineLimit: (filePath) => (/\.woff2?$/.exec(filePath) ? false : undefined),

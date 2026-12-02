@@ -3,7 +3,7 @@ import {t} from '../adapter-i18n/intl.mjs';
 import {initializeLocale,locale} from './locale';
 import React from 'react';
 import ReactDOM from 'react-dom';
-import { json, signIn, restore } from './session';
+import { json, signIn, restore, startGuest } from './session';
 import { normalizeResponse } from './api';
 import { settingsKey } from './settings';
 const mount = document.getElementById('app');
@@ -14,9 +14,13 @@ class SignIn extends React.Component {
     try { await signIn(this.state.instance); }
     catch(error) { this.setState({busy:false,error:error.message}); }
   };
+  browse = () => {
+    try { startGuest(this.state.instance); location.reload(); }
+    catch(error) { this.setState({error:error.message}); }
+  };
   render() {
     return <main className="login"><h1>Old Mastodon v4</h1><p>{t('old_mastodon.sign_in.subtitle',{version:'4.0.15'})}</p>
-      <LanguageSelect/><form onSubmit={this.submit}><label>{t('old_mastodon.sign_in.instance')}<input required value={this.state.instance} onChange={e => this.setState({instance:e.target.value})} /></label><button className="button" disabled={this.state.busy}>{t('old_mastodon.sign_in.submit')}</button></form>
+      <LanguageSelect/><form onSubmit={this.submit}><label>{t('old_mastodon.sign_in.instance')}<input required value={this.state.instance} onChange={e => this.setState({instance:e.target.value})} /></label><button className="button" disabled={this.state.busy}>{t('old_mastodon.sign_in.submit')}</button> <button type="button" className="button button-secondary" onClick={this.browse}>{t('old_mastodon.sign_in.browse')}</button></form>
       {this.state.error && <p role="alert">{this.state.error}</p>}
       <p>{t('old_mastodon.sign_in.password_note')}</p><a href="../">{t('old_mastodon.sign_in.choose_version')}</a>
     </main>;
@@ -30,22 +34,24 @@ initializeLocale().then(() => {
   return restore();
 }).then(async session => {
   if (!session) {showLogin(); return;}
-  const account = normalizeResponse(await json(session.origin,'/api/v1/accounts/verify_credentials',{headers:{Authorization:`Bearer ${session.token}`}}));
-  sessionStorage.setItem('old-mastodon:v4:session',JSON.stringify({...session,accountId:account.id}));
-  sessionStorage.setItem('old-mastodon:v4:cache-scope',session.origin + ':' + account.id);
+  // Guests look around signed out (Mastodon 4.0's signed-out mode): no account, no token.
+  const account = session.guest ? null : normalizeResponse(await json(session.origin,'/api/v1/accounts/verify_credentials',{headers:{Authorization:`Bearer ${session.token}`}}));
+  if (account) sessionStorage.setItem('old-mastodon:v4:session',JSON.stringify({...session,accountId:account.id}));
+  sessionStorage.setItem('old-mastodon:v4:cache-scope',session.origin + ':' + (account ? account.id : 'guest'));
   let settings = {};
   try { settings = JSON.parse(localStorage.getItem(settingsKey()) || '{}'); } catch { /* Use original defaults. */ }
-  const advanced = settings.pagesAdvancedLayout !== false;
+  // Signed-out visitors always got the single-column layout from the server.
+  const advanced = !!account && settings.pagesAdvancedLayout !== false;
   const assetBase = new URL('./',location.href.split('#')[0]).pathname.replace(/\/$/,'');
   const initial = {
-    meta:{domain:new URL(session.origin).host,me:account.id,access_token:session.token,locale,streaming_api_base_url:session.origin,
+    meta:{domain:new URL(session.origin).host,...(account ? {me:account.id,access_token:session.token} : {}),locale,streaming_api_base_url:session.origin,
       advanced_layout:advanced,reduce_motion:true,auto_play_gif:false,display_media:'default',expand_spoilers:false,
       unfollow_modal:false,boost_modal:false,delete_modal:true,search_enabled:true,invites_enabled:false,
       repository:'matthewdeanmartin/old_mastodon',source_url:'https://github.com/matthewdeanmartin/old_mastodon',version:'4.0.15',
-      mascot:assetBase+'/images/elephant_ui_plane.svg',profile_directory:false,is_staff:false,use_blurhash:false,use_pending_items:false,trends:false,crop_images:true,disable_swiping:false,title:'Old Mastodon v4'},
-    accounts:{[account.id]:account},
+      mascot:assetBase+'/images/elephant_ui_plane.svg',profile_directory:false,is_staff:false,use_blurhash:false,use_pending_items:false,trends:!account,crop_images:true,disable_swiping:false,title:'Old Mastodon v4'},
+    accounts:account ? {[account.id]:account} : {},
     media_attachments:{accept_content_types:['image/jpeg','image/png','image/gif','image/webp','video/mp4','video/webm','audio/mpeg']},
-    compose:{default_privacy:account.source?.privacy || 'public',default_sensitive:account.source?.sensitive || false},
+    compose:{default_privacy:account?.source?.privacy || 'public',default_sensitive:account?.source?.sensitive || false},
     settings:{...settings,onboarded:true,introductionVersion:20181216044202},languages:[['en','English','English']],
   };
   const element=document.createElement('script'); element.type='application/json'; element.id='initial-state'; element.textContent=JSON.stringify(initial); document.head.appendChild(element);

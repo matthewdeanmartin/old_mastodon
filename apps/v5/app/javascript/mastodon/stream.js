@@ -1,5 +1,6 @@
 // @ts-check
 
+import { withServerDefaults } from '../../../server-defaults';
 import WebSocketClient from '@gamestdio/websocket';
 
 import { getAccessToken } from './initial_state';
@@ -247,7 +248,7 @@ const createConnection = (streamingAPIBaseURL, accessToken, channelName, { conne
     const ws = new WebSocketClient(`${streamingAPIBaseURL}/api/v1/streaming/?${params.join('&')}`, accessToken);
 
     ws.onopen = connected;
-    ws.onmessage = e => received(JSON.parse(e.data));
+    ws.onmessage = e => received(withServerDefaults(JSON.parse(e.data)));
     ws.onclose = disconnected;
     ws.onreconnect = reconnected;
 

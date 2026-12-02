@@ -23,8 +23,19 @@ export async function signIn(value) {
   sessionStorage.setItem(pendingKey, JSON.stringify({ origin, redirect_uri, verifier, state, client_id:app.client_id, client_secret:app.client_secret, created:Date.now() }));
   location.assign(`${origin}/oauth/authorize?${new URLSearchParams({ client_id:app.client_id, redirect_uri, response_type:'code', scope:'read write follow', state, code_challenge:challenge, code_challenge_method:'S256' })}`);
 }
+// Looking around without signing in (Mastodon 4.0+ has a signed-out mode): a
+// session with the server's address and no token.
+export function startGuest(value) {
+  sessionStorage.setItem(sessionKey, JSON.stringify({ origin:instanceOrigin(value), token:null, guest:true, accountId:'guest' }));
+}
 export async function restore() {
   const query = new URLSearchParams(location.search);
+  // ?server=example.social opens that server signed out; ?sign_in leaves guest mode.
+  if (query.has('server') || query.has('sign_in')) {
+    history.replaceState(null, '', location.pathname);
+    if (query.has('sign_in')) { sessionStorage.removeItem(sessionKey); return null; }
+    startGuest(query.get('server') || 'mastodon.social');
+  }
   if (query.has('code') || query.has('error')) {
     const saved = sessionStorage.getItem(pendingKey);
     sessionStorage.removeItem(pendingKey);
@@ -38,6 +49,7 @@ export async function restore() {
     sessionStorage.setItem(sessionKey, JSON.stringify({ origin:pending.origin, token:token.access_token, scope:token.scope }));
   }
   const session = JSON.parse(sessionStorage.getItem(sessionKey) || 'null');
+  if (session?.guest) return session;
   if (session && !['read','write','follow'].every(scope => (session.scope || '').split(' ').includes(scope))) {
     sessionStorage.removeItem(sessionKey);
     throw new Error(t('old_mastodon.session.reauthorize'));

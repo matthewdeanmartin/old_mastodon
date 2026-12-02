@@ -135,10 +135,10 @@
     "mastodon/features/ui/components/boost_modal.js": "Resolve fallback and new-tab links on the selected server instead of the Pages origin.",
     "mastodon/features/ui/components/disabled_account_banner.js": "Make server-only controls explicit links to the selected instance, preserving surrounding UI.",
     "mastodon/features/ui/components/embed_modal.js": "Replace the private Rails embed endpoint with an explicit link to the selected server.",
-    "mastodon/features/ui/components/header.js": "Make server-only controls explicit links to the selected instance, preserving surrounding UI.",
+    "mastodon/features/ui/components/header.js": "Make server-only controls explicit links to the selected instance, preserving surrounding UI. Signed-out \"Sign in\" buttons open this site's sign-in screen.",
     "mastodon/features/ui/components/link_footer.js": "Resolve server-only links on the selected instance and add the compact Old Mastodon line (other versions, local layout, language).",
     "mastodon/features/ui/components/navigation_panel.js": "Resolve server-only navigation on the selected instance, preserving original controls.",
-    "mastodon/features/ui/components/sign_in_banner.js": "Make server-only controls explicit links to the selected instance, preserving surrounding UI.",
+    "mastodon/features/ui/components/sign_in_banner.js": "Make server-only controls explicit links to the selected instance, preserving surrounding UI. Signed-out \"Sign in\" buttons open this site's sign-in screen.",
     "mastodon/middleware/sounds.js": "Disable audio notifications until their browser permission and delivery flow is ported.",
     "mastodon/reducers/status_lists.js": "Deduplicate delayed successful favourite/bookmark/pin writes when a list fetch already contains the item.",
     "mastodon/settings.js": "Namespace original tag-history and banner storage by frontend version, account and instance.",
@@ -148,16 +148,19 @@
   "v4.3": {
     "mastodon/actions/markers.ts": "Send page-close timeline markers to the selected server instead of this static site.",
     "mastodon/actions/settings.js": "Persist settings through the account-scoped local adapter instead of the private /api/web/settings endpoint.",
+    "mastodon/api.ts": "Fill in fields newer Mastodon versions always send (empty tagged_collections, card authors) so posts from older servers still load.",
     "mastodon/components/modal_root.jsx": "Use hash history so modal Back behavior works on a static site.",
     "mastodon/components/router.tsx": "Use hash routing so routes survive reloads on GitHub Pages, which has no server-side routing.",
     "mastodon/features/ui/components/embed_modal.tsx": "Replace the private /api/web/embeds call with a short dialog linking to the selected server.",
     "mastodon/features/ui/components/link_footer.jsx": "Add the compact Old Mastodon line (other versions, local layout, language) to the original footer.",
     "mastodon/locales/load_locale.ts": "Import catalogs by relative path so esbuild can bundle them (Webpack resolved the mastodon/ alias).",
+    "mastodon/stream.js": "Apply the same missing-field defaults to streamed posts and notifications.",
     "mastodon/utils/log_out.ts": "End the tab-local OAuth session instead of calling the server's cookie-based sign-out."
   },
   "v5": {
     "mastodon/actions/markers.ts": "Send page-close timeline markers to the selected server instead of this static site.",
     "mastodon/actions/settings.js": "Persist settings through the account-scoped local adapter instead of the private /api/web/settings endpoint.",
+    "mastodon/api.ts": "Fill in fields newer Mastodon versions always send (empty tagged_collections, card authors) so posts from older servers still load.",
     "mastodon/components/modal_root.jsx": "Use hash history so modal Back behavior works on a static site.",
     "mastodon/components/router.tsx": "Use hash routing so routes survive reloads on GitHub Pages, which has no server-side routing.",
     "mastodon/features/discovery_panel/footer_links.tsx": "Add the compact Old Mastodon section (other versions, local layout, language) to the redesigned navigation footer.",
@@ -165,6 +168,7 @@
     "mastodon/features/emoji/loader.ts": "Fetch custom emoji from the selected server instead of this static site.",
     "mastodon/features/ui/components/embed_modal.tsx": "Replace the private /api/web/embeds call with a short dialog linking to the selected server.",
     "mastodon/features/ui/components/link_footer.tsx": "Add the compact Old Mastodon section (other versions, local layout, language) to the original footer.",
+    "mastodon/stream.js": "Apply the same missing-field defaults to streamed posts and notifications.",
     "mastodon/utils/log_out.ts": "End the tab-local OAuth session instead of calling the server's cookie-based sign-out."
   }
 }

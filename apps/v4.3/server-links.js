@@ -8,7 +8,13 @@ const isServerPath=href=>typeof href==='string' && href.startsWith('/') && !href
 
 function retarget(anchor) {
   const href=anchor.getAttribute('href');
-  if(!isServerPath(href)) return;
+  if(!isServerPath(href) || href.startsWith(location.pathname)) return;
+  // Signed-out "Log in" buttons lead to this site's own sign-in screen.
+  if(href.startsWith('/auth/sign_in')) {
+    anchor.setAttribute('href',location.pathname+'?sign_in');
+    anchor.removeAttribute('target');
+    return;
+  }
   anchor.setAttribute('href',instanceUrl(href));
   anchor.setAttribute('target','_blank');
   anchor.setAttribute('rel','noopener noreferrer');

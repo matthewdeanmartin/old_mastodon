@@ -20,7 +20,9 @@ export function normalizeResponse(value) {
 }
 export default function api(getState) {
   const session = JSON.parse(sessionStorage.getItem('old-mastodon:v4:session'));
-  const client = axios.create({baseURL:session.origin, timeout:20000, headers:{Authorization:`Bearer ${getState ? getState().getIn(['meta','access_token'], session.token) : session.token}`}});
+  const token = getState ? getState().getIn(['meta','access_token'], session.token) : session.token;
+  // Guests (signed out) send no Authorization header.
+  const client = axios.create({baseURL:session.origin, timeout:20000, headers:token ? {Authorization:`Bearer ${token}`} : {}});
   client.interceptors.request.use(config => {
     respectRateLimit(config);
     const url = new URL(config.url, session.origin);

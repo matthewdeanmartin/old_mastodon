@@ -8,6 +8,7 @@ import { expandConversations } from './frontend/mastodon/actions/conversations';
 export const connectStream = (channel, params = {}, callbacks) => (dispatch,getState) => {
   const handlers=callbacks(dispatch,getState);
   const session=JSON.parse(sessionStorage.getItem('old-mastodon:v4:session'));
+  if (!session.token) return () => {}; // Guests get no live updates.
   let timer;
   const refresh = () => {
     if (channel === 'user') {

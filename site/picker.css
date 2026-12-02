@@ -17,4 +17,11 @@ footer { border-top:1px solid #4b5265; padding-top:24px; color:#b4bfd2; }
 nav { display:flex; flex-wrap:wrap; gap:24px; }
 .picker-language { display:inline-flex; gap:8px; align-items:center; color:#b4bfda; }
 .picker-language select { font:inherit; color:#e8ebf1; background:#282c37; border:1px solid #4b5265; border-radius:6px; padding:4px 8px; }
+/* Version previews: a shared panel on wide screens, thumbnails in the cards on small ones. */
+.card .thumb { display:none; width:100%; height:auto; aspect-ratio:16/10; object-fit:cover; object-position:top left; border-radius:8px; margin-bottom:12px; }
+.guest { color:#c5cddd; }
+.preview { margin:8px 0 0; min-height:2em; }
+.preview img { display:block; width:100%; max-width:960px; height:auto; border:1px solid #4b5265; border-radius:12px; }
+.preview figcaption { color:#b4bfda; margin-top:8px; }
+@media(max-width:700px), (hover:none) { .card .thumb { display:block; } .preview { display:none; } }
 @media(max-width:520px) { main { padding:32px 20px; } .versions { grid-template-columns:1fr; } }

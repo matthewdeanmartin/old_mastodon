@@ -1,5 +1,6 @@
 // @ts-check
 
+import { withServerDefaults } from '../../../server-defaults';
 import WebSocketClient from '@gamestdio/websocket';
 
 import { getAccessToken } from './initial_state';
@@ -244,7 +245,7 @@ const createConnection = (streamingAPIBaseURL, accessToken, channelName, { conne
 
     // @ts-expect-error
     ws.onopen = connected;
-    ws.onmessage = e => received(JSON.parse(e.data));
+    ws.onmessage = e => received(withServerDefaults(JSON.parse(e.data)));
     // @ts-expect-error
     ws.onclose = disconnected;
     // @ts-expect-error

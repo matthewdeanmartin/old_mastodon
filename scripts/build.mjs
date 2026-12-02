@@ -35,7 +35,7 @@ for (const version of Object.keys(versions)) {
     cpSync('node_modules/emojione/assets/png', `${out}/emoji`, {recursive:true});
   }
   const localesPlugin=await buildLocales(version,out,adapterCatalogs);
-  await build({ entryPoints: [`${app}/main.jsx`], bundle: true, outfile: `${out}/app.js`, loader: { '.js': 'jsx', '.svg':'file', '.png':'file', '.jpg':'file' }, assetNames:'assets/[name]-[hash]', define: { 'process.env.NODE_ENV': '"production"', 'process.env.CDN_HOST':JSON.stringify(`/old_mastodon/${version}`) }, minify: true,
+  await build({ entryPoints: [`${app}/main.jsx`], bundle: true, outfile: `${out}/app.js`, loader: { '.js': 'jsx', '.svg':'file', '.png':'file', '.jpg':'file' }, assetNames:'assets/[name]-[hash]', define: { 'process.env.NODE_ENV': '"production"', 'process.env.CDN_HOST':JSON.stringify(`/old_mastodon/${version}`) }, minify: !process.env.OLD_MASTODON_DEBUG,
     keepNames: true,
     plugins: [localesPlugin, version === 'v1' ? v1Compat() : modernCompat(version)],
   });
@@ -47,6 +47,7 @@ buildV5();
 cpSync('LICENSE', 'dist/LICENSE');
 cpSync('site/index.html', 'dist/index.html');
 cpSync('site/picker.css', 'dist/picker.css');
+cpSync('site/previews', 'dist/previews', { recursive: true });
 // Landing page: languages are the files in site/messages (English is the source).
 const siteLanguages={name:'site-languages',setup(builder) {
   builder.onResolve({filter:/^old-mastodon:site-languages$/},()=>({path:'site-languages',namespace:'site-languages'}));

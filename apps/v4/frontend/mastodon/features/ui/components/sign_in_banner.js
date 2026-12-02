@@ -33,7 +33,7 @@ const SignInBanner = () => {
   return (
     <div className='sign-in-banner'>
       <p><FormattedMessage id='sign_in_banner.text' defaultMessage='Sign in to follow profiles or hashtags, favourite, share and reply to posts, or interact from your account on a different server.' /></p>
-      <ServerLink href={instanceUrl('/auth/sign_in')} className='button button--block'><FormattedMessage id='sign_in_banner.sign_in' defaultMessage='Sign in' /></ServerLink>
+      <a href='?sign_in' className='button button--block'><FormattedMessage id='sign_in_banner.sign_in' defaultMessage='Sign in' /></a>
       {signupButton}
     </div>
   );

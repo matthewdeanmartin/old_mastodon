@@ -44,7 +44,7 @@ class Header extends React.PureComponent {
     } else {
       content = (
         <>
-          <ServerLink href={instanceUrl('/auth/sign_in')} className='button'><FormattedMessage id='sign_in_banner.sign_in' defaultMessage='Sign in' /></ServerLink>
+          <a href='?sign_in' className='button'><FormattedMessage id='sign_in_banner.sign_in' defaultMessage='Sign in' /></a>
           <a href={registrationsOpen ? instanceUrl('/auth/sign_up') : 'https://joinmastodon.org/servers'} className='button button-tertiary'><FormattedMessage id='sign_in_banner.create_account' defaultMessage='Create account' /></a>
         </>
       );

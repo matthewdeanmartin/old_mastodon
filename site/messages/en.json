@@ -32,5 +32,9 @@
   "credits": "Built from Mastodon’s open-source code. Copyright belongs to Mastodon’s contributors.",
   "project_links": "Project links",
   "language": "Language",
-  "browser_language": "Same as my browser"
+  "browser_language": "Same as my browser",
+  "preview_hint": "Point at a version to see what it looks like.",
+  "preview_caption": "{version}, with made-up example posts.",
+  "guest_intro": "Just looking? Browse mastodon.social without signing in:",
+  "guest_note": "(Mastodon 4.0 and later; earlier versions need an account.)"
 }

@@ -7,6 +7,8 @@ import type {
 import { create as createAxiosInstance } from 'axios';
 import LinkHeader from 'http-link-header';
 
+import { withServerDefaults } from '../../../server-defaults';
+
 import { getAccessToken } from './initial_state';
 import ready from './ready';
 
@@ -102,7 +104,7 @@ export default function api(withAuthorization = true) {
     transformResponse: [
       function (data: unknown) {
         try {
-          return JSON.parse(data as string) as unknown;
+          return withServerDefaults(JSON.parse(data as string)) as unknown;
         } catch {
           return data;
         }

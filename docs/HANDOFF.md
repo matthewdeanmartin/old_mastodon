@@ -4,10 +4,12 @@ State of the work for the next session. Repo: `C:\github\mimb\old_mastodon`.
 Read AGENTS.md (parent and repo), README.md, docs/DEVELOPMENT.md, SECURITY.md,
 ops/UPSTREAM_UPDATES.md first.
 
-## Uncommitted (≈1,160 files) — owner has not yet said "push"
+## Status
 
-Last commit: `f2b8951 security`. Everything below is local only. The owner has
-authorized commits only per batch, message style "more...", no co-signatures.
+Items 1–5 below were committed by the owner (`84fd9d2`, `aa45a68` "0.1").
+Uncommitted since then: the v0 hashtag feed (item 2) and a fix for a flaky v0
+smoke test. The owner authorizes commits per batch only (message style
+"more...", no co-signatures).
 
 1. **v5 → Mastodon 5.0.0** (from 5.0.0-beta.1). Done with the new
    `scripts/upgrade-workspace.mjs`. Resolved: `modal_root.jsx` and
@@ -49,15 +51,14 @@ authorized commits only per batch, message style "more...", no co-signatures.
 
 ## Verification status
 
-- Last complete run before the final v0 "Home link" change: **161/161 browser,
-  33/33 unit**, verify-upstream OK for all seven snapshots.
-- After the Home link: v0 smoke tests pass (3/3); the final full run's result
-  was lost to a tool error. **First action next session:**
-  `npm run build && npm test && npm run test:e2e` (≈5 min).
+- 2026-12-02, with the hashtag feed: build OK, **33/33 unit**, full browser run
+  160/161; the one failure was a race in the v0 smoke test (typing before the
+  home timeline's first render). Fixed by waiting for the timeline; the v0 smoke
+  tests then passed 30/30 over ten repeats, and the full smoke set 17/17.
 
 ## Next steps
 
-- Run the full suite; if green, ask the owner to push (or push if authorized).
+- Ask the owner to push the hashtag-feed batch (or push if authorized).
 - Owner's live checks on mastodon.social in Firefox, especially v0, v4.3, v5.
 - Sol: retranslation queue is in ops/TRANSLATION_HANDOFF.md (landing page and
   any new strings).

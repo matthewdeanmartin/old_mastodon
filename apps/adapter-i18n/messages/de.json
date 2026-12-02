@@ -23,7 +23,7 @@
   "old_mastodon.server_link.title": "{title} (wird auf deinem Server geöffnet)",
   "old_mastodon.server_notification.summary": "{name} hat dir eine Benachrichtigung gesendet, die diese Version nicht anzeigen kann.",
   "old_mastodon.session.declined": "Die Anmeldung wurde abgebrochen.",
-  "old_mastodon.session.https_required": "Gib die Adresse deines Servers ein, zum Beispiel mastodon.social.",
+  "old_mastodon.session.https_required": "Gib die Adresse deines Servers ein, zum Beispiel mastodon.social. Er muss eine sichere Verbindung (https) verwenden.",
   "old_mastodon.session.invalid_app": "Dein Server hat die Anmeldeanfrage nicht angenommen. Versuche es später erneut.",
   "old_mastodon.session.no_pending": "Diese Anmeldung ist abgelaufen. Melde dich erneut an.",
   "old_mastodon.session.no_token": "Dein Server hat die Anmeldung nicht abgeschlossen. Versuche es erneut.",
@@ -34,5 +34,7 @@
   "old_mastodon.sign_in.instance": "Dein Mastodon-Server",
   "old_mastodon.sign_in.password_note": "Du meldest dich auf der Seite deines Servers an. Dein Passwort wird nie an diese Website weitergegeben.",
   "old_mastodon.sign_in.submit": "Anmelden",
-  "old_mastodon.sign_in.subtitle": "So sah Mastodon in Version {version} aus."
+  "old_mastodon.sign_in.subtitle": "So sah Mastodon in Version {version} aus.",
+  "old_mastodon.sign_in.browse": "Ohne Anmeldung umsehen",
+  "old_mastodon.sign_in.browse_unavailable": "Für diese Version war schon immer ein Konto nötig. Um dich ohne Konto umzusehen, wähle v4 oder neuer."
 }

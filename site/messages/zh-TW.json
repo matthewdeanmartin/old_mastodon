@@ -32,5 +32,9 @@
   "credits": "本站以 Mastodon 的開放原始碼為基礎。著作權歸 Mastodon 的貢獻者所有。",
   "project_links": "專案連結",
   "language": "語言",
-  "browser_language": "與瀏覽器設定相同"
+  "browser_language": "與瀏覽器設定相同",
+  "preview_hint": "將游標移到某個版本上，即可查看它的樣子。",
+  "preview_caption": "{version}，使用虛構的範例嘟文。",
+  "guest_intro": "只是看看？不用登入即可瀏覽 mastodon.social：",
+  "guest_note": "（Mastodon 4.0 及更新版本；更早的版本需要帳號。）"
 }

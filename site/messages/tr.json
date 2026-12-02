@@ -32,5 +32,9 @@
   "credits": "Mastodon’un açık kaynak koduyla oluşturulmuştur. Telif hakkı Mastodon’a katkıda bulunanlara aittir.",
   "project_links": "Proje bağlantıları",
   "language": "Dil",
-  "browser_language": "Tarayıcımla aynı"
+  "browser_language": "Tarayıcımla aynı",
+  "preview_hint": "Nasıl göründüğünü görmek için bir sürümün üzerine gelin.",
+  "preview_caption": "{version}, uydurma örnek gönderilerle.",
+  "guest_intro": "Sadece bakıyor musunuz? Giriş yapmadan mastodon.social'a göz atın:",
+  "guest_note": "(Mastodon 4.0 ve sonrası; önceki sürümler hesap gerektirir.)"
 }

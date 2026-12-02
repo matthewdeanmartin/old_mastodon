@@ -32,5 +32,9 @@
   "credits": "بُني الموقع من الشيفرة المفتوحة المصدر لـ Mastodon. حقوق النشر للمساهمين في Mastodon.",
   "project_links": "روابط المشروع",
   "language": "اللغة",
-  "browser_language": "مثل لغة متصفحي"
+  "browser_language": "مثل لغة متصفحي",
+  "preview_hint": "أشِر إلى إصدار لترى شكله.",
+  "preview_caption": "{version}، مع منشورات أمثلة مُختلَقة.",
+  "guest_intro": "تريد إلقاء نظرة فقط؟ تصفّح mastodon.social دون تسجيل الدخول:",
+  "guest_note": "(Mastodon 4.0 وما بعده؛ الإصدارات الأقدم تتطلب حسابًا.)"
 }

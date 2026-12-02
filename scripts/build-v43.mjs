@@ -65,6 +65,7 @@ export async function buildV43() {
   cpSync(resolve(js, 'images'), resolve(out, 'images'), { recursive: true });
   cpSync(resolve(js, 'fonts'), resolve(out, 'fonts'), { recursive: true });
   for (const folder of ['emoji', 'sounds', 'ocr']) cpSync(`upstream/v4.3/public/${folder}`, resolve(out, folder), { recursive: true });
+  for (const image of ['oops.gif', 'oops.png']) cpSync(`upstream/v4.3/public/${image}`, resolve(out, image));
 
   await build({
     entryPoints: { app: resolve(app, 'main.jsx') },

@@ -32,5 +32,9 @@
   "credits": "Ce site repose sur le code source ouvert de Mastodon. Les droits d’auteur appartiennent aux personnes qui contribuent à Mastodon.",
   "project_links": "Liens du projet",
   "language": "Langue",
-  "browser_language": "Comme dans mon navigateur"
+  "browser_language": "Comme dans mon navigateur",
+  "preview_hint": "Survolez une version pour voir à quoi elle ressemble.",
+  "preview_caption": "{version}, avec des publications d’exemple fictives.",
+  "guest_intro": "Juste pour voir ? Parcourez mastodon.social sans vous connecter :",
+  "guest_note": "(Mastodon 4.0 et versions suivantes ; les versions antérieures nécessitent un compte.)"
 }

@@ -23,7 +23,7 @@
   "old_mastodon.server_link.title": "{title} (మీ సర్వర్‌లో తెరుచుకుంటుంది)",
   "old_mastodon.server_notification.summary": "ఈ వెర్షన్ చూపించలేని నోటిఫికేషన్‌ను {name} మీకు పంపారు.",
   "old_mastodon.session.declined": "లాగిన్ రద్దయింది.",
-  "old_mastodon.session.https_required": "మీ సర్వర్ చిరునామాను నమోదు చేయండి, ఉదాహరణకు mastodon.social.",
+  "old_mastodon.session.https_required": "మీ సర్వర్ చిరునామాను నమోదు చేయండి, ఉదాహరణకు mastodon.social. అది సురక్షిత కనెక్షన్ (https)ను ఉపయోగించాలి.",
   "old_mastodon.session.invalid_app": "మీ సర్వర్ లాగిన్ అభ్యర్థనను అంగీకరించలేదు. తర్వాత మళ్లీ ప్రయత్నించండి.",
   "old_mastodon.session.no_pending": "ఆ లాగిన్ గడువు ముగిసింది. మళ్లీ లాగిన్ చేయండి.",
   "old_mastodon.session.no_token": "మీ సర్వర్ లాగిన్‌ను పూర్తి చేయలేదు. మళ్లీ ప్రయత్నించండి.",
@@ -34,5 +34,7 @@
   "old_mastodon.sign_in.instance": "మీ Mastodon సర్వర్",
   "old_mastodon.sign_in.password_note": "మీ సర్వర్ పేజీలోనే లాగిన్ చేస్తారు. మీ పాస్‌వర్డ్ ఈ సైట్‌కు ఎప్పుడూ అందదు.",
   "old_mastodon.sign_in.submit": "లాగిన్ చేయండి",
-  "old_mastodon.sign_in.subtitle": "{version} వెర్షన్‌లో Mastodon కనిపించిన తీరు."
+  "old_mastodon.sign_in.subtitle": "{version} వెర్షన్‌లో Mastodon కనిపించిన తీరు.",
+  "old_mastodon.sign_in.browse": "సైన్ ఇన్ చేయకుండా చూడండి",
+  "old_mastodon.sign_in.browse_unavailable": "ఈ సంస్కరణకు ఎప్పుడూ ఖాతా అవసరమే. ఖాతా లేకుండా చూడటానికి v4 లేదా తర్వాతి సంస్కరణను ఎంచుకోండి."
 }

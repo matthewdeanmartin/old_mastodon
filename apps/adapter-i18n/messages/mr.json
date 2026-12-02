@@ -23,7 +23,7 @@
   "old_mastodon.server_link.title": "{title} (तुमच्या सर्व्हरवर उघडेल)",
   "old_mastodon.server_notification.summary": "{name} यांनी पाठवलेली सूचना या आवृत्तीत दाखवता येत नाही.",
   "old_mastodon.session.declined": "लॉगिन रद्द झाले.",
-  "old_mastodon.session.https_required": "तुमच्या सर्व्हरचा पत्ता द्या, उदाहरणार्थ mastodon.social.",
+  "old_mastodon.session.https_required": "तुमच्या सर्व्हरचा पत्ता द्या, उदाहरणार्थ mastodon.social. तो सुरक्षित कनेक्शन (https) वापरणारा असावा.",
   "old_mastodon.session.invalid_app": "तुमच्या सर्व्हरने लॉगिनची विनंती स्वीकारली नाही. नंतर पुन्हा प्रयत्न करा.",
   "old_mastodon.session.no_pending": "लॉगिनची वेळ संपली. कृपया पुन्हा लॉगिन करा.",
   "old_mastodon.session.no_token": "तुमच्या सर्व्हरने लॉगिन पूर्ण केले नाही. कृपया पुन्हा प्रयत्न करा.",
@@ -34,5 +34,7 @@
   "old_mastodon.sign_in.instance": "तुमचा Mastodon सर्व्हर",
   "old_mastodon.sign_in.password_note": "तुम्ही तुमच्या स्वतःच्या सर्व्हरच्या पानावर लॉगिन कराल. तुमचा पासवर्ड या साइटला कधीही दिला जात नाही.",
   "old_mastodon.sign_in.submit": "लॉगिन करा",
-  "old_mastodon.sign_in.subtitle": "आवृत्ती {version} मध्ये Mastodon असे दिसत होते."
+  "old_mastodon.sign_in.subtitle": "आवृत्ती {version} मध्ये Mastodon असे दिसत होते.",
+  "old_mastodon.sign_in.browse": "साइन इन न करता पाहा",
+  "old_mastodon.sign_in.browse_unavailable": "या आवृत्तीसाठी नेहमीच खाते आवश्यक होते. खात्याशिवाय पाहण्यासाठी v4 किंवा पुढील आवृत्ती निवडा."
 }

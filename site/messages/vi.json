@@ -32,5 +32,9 @@
   "credits": "Được xây dựng từ mã nguồn mở của Mastodon. Bản quyền thuộc về những người đóng góp cho Mastodon.",
   "project_links": "Liên kết dự án",
   "language": "Ngôn ngữ",
-  "browser_language": "Giống trình duyệt của tôi"
+  "browser_language": "Giống trình duyệt của tôi",
+  "preview_hint": "Trỏ vào một phiên bản để xem nó trông như thế nào.",
+  "preview_caption": "{version}, với các bài đăng mẫu được tạo ra.",
+  "guest_intro": "Chỉ muốn xem thử? Duyệt mastodon.social mà không cần đăng nhập:",
+  "guest_note": "(Từ Mastodon 4.0 trở đi; các phiên bản cũ hơn cần tài khoản.)"
 }

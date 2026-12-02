@@ -23,7 +23,7 @@
   "old_mastodon.server_link.title": "{title} (se abre en tu servidor)",
   "old_mastodon.server_notification.summary": "{name} te envió una notificación que esta versión no puede mostrar.",
   "old_mastodon.session.declined": "Se canceló el inicio de sesión.",
-  "old_mastodon.session.https_required": "Ingresá la dirección de tu servidor, por ejemplo mastodon.social.",
+  "old_mastodon.session.https_required": "Ingresá la dirección de tu servidor, por ejemplo mastodon.social. Tiene que usar una conexión segura (https).",
   "old_mastodon.session.invalid_app": "Tu servidor no aceptó la solicitud de inicio de sesión. Volvé a intentarlo más tarde.",
   "old_mastodon.session.no_pending": "El plazo para iniciar sesión venció. Volvé a iniciar sesión.",
   "old_mastodon.session.no_token": "Tu servidor no completó el inicio de sesión. Volvé a intentarlo.",
@@ -34,5 +34,7 @@
   "old_mastodon.sign_in.instance": "Tu servidor de Mastodon",
   "old_mastodon.sign_in.password_note": "Iniciarás sesión en la página de tu propio servidor. Tu contraseña nunca se comparte con este sitio.",
   "old_mastodon.sign_in.submit": "Iniciar sesión",
-  "old_mastodon.sign_in.subtitle": "Así era Mastodon en la versión {version}."
+  "old_mastodon.sign_in.subtitle": "Así era Mastodon en la versión {version}.",
+  "old_mastodon.sign_in.browse": "Echar un vistazo sin iniciar sesión",
+  "old_mastodon.sign_in.browse_unavailable": "Esta versión siempre necesitó una cuenta. Para echar un vistazo sin una, elegí v4 o posterior."
 }

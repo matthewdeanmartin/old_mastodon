@@ -23,7 +23,7 @@
   "old_mastodon.server_link.title": "{title} (mở trên máy chủ của bạn)",
   "old_mastodon.server_notification.summary": "{name} đã gửi cho bạn một thông báo mà phiên bản này không thể hiển thị.",
   "old_mastodon.session.declined": "Đã hủy đăng nhập.",
-  "old_mastodon.session.https_required": "Nhập địa chỉ máy chủ của bạn, ví dụ mastodon.social.",
+  "old_mastodon.session.https_required": "Nhập địa chỉ máy chủ của bạn, ví dụ mastodon.social. Máy chủ phải dùng kết nối an toàn (https).",
   "old_mastodon.session.invalid_app": "Máy chủ của bạn không chấp nhận yêu cầu đăng nhập. Vui lòng thử lại sau.",
   "old_mastodon.session.no_pending": "Yêu cầu đăng nhập đã hết hạn. Vui lòng đăng nhập lại.",
   "old_mastodon.session.no_token": "Máy chủ của bạn chưa hoàn tất việc đăng nhập. Vui lòng thử lại.",
@@ -34,5 +34,7 @@
   "old_mastodon.sign_in.instance": "Máy chủ Mastodon của bạn",
   "old_mastodon.sign_in.password_note": "Bạn sẽ đăng nhập trên trang của máy chủ mình. Mật khẩu của bạn không bao giờ được chia sẻ với trang web này.",
   "old_mastodon.sign_in.submit": "Đăng nhập",
-  "old_mastodon.sign_in.subtitle": "Giao diện Mastodon ở phiên bản {version}."
+  "old_mastodon.sign_in.subtitle": "Giao diện Mastodon ở phiên bản {version}.",
+  "old_mastodon.sign_in.browse": "Xem thử mà không đăng nhập",
+  "old_mastodon.sign_in.browse_unavailable": "Phiên bản này luôn cần tài khoản. Để xem thử mà không cần tài khoản, hãy chọn v4 trở lên."
 }

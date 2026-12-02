@@ -23,7 +23,7 @@
   "old_mastodon.server_link.title": "{title}（ご利用のサーバーで開きます）",
   "old_mastodon.server_notification.summary": "{name}さんから、このバージョンでは表示できない通知が届きました。",
   "old_mastodon.session.declined": "ログインがキャンセルされました。",
-  "old_mastodon.session.https_required": "ご利用のサーバーのアドレスを入力してください。例：mastodon.social",
+  "old_mastodon.session.https_required": "ご利用のサーバーのアドレスを入力してください。例：mastodon.social。安全な接続（https）を使っている必要があります。",
   "old_mastodon.session.invalid_app": "サーバーがログインのリクエストを受け付けませんでした。しばらくしてからもう一度お試しください。",
   "old_mastodon.session.no_pending": "ログインの有効期限が切れました。もう一度ログインしてください。",
   "old_mastodon.session.no_token": "サーバーでログインが完了しませんでした。もう一度お試しください。",
@@ -34,5 +34,7 @@
   "old_mastodon.sign_in.instance": "ご利用の Mastodon サーバー",
   "old_mastodon.sign_in.password_note": "ログインはご利用のサーバーのページで行います。このサイトにパスワードが渡ることはありません。",
   "old_mastodon.sign_in.submit": "ログイン",
-  "old_mastodon.sign_in.subtitle": "バージョン {version} 当時の Mastodon です。"
+  "old_mastodon.sign_in.subtitle": "バージョン {version} 当時の Mastodon です。",
+  "old_mastodon.sign_in.browse": "ログインせずに見てみる",
+  "old_mastodon.sign_in.browse_unavailable": "このバージョンでは常にアカウントが必要でした。アカウントなしで見てみるには、v4 以降を選んでください。"
 }

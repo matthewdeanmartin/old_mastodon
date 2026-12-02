@@ -23,7 +23,7 @@
   "old_mastodon.server_link.title": "{title} (ਤੁਹਾਡੇ ਸਰਵਰ ਉੱਤੇ ਖੁੱਲ੍ਹਦਾ ਹੈ)",
   "old_mastodon.server_notification.summary": "{name} ਨੇ ਤੁਹਾਨੂੰ ਇੱਕ ਸੂਚਨਾ ਭੇਜੀ ਹੈ ਜੋ ਇਹ ਵਰਜਨ ਨਹੀਂ ਦਿਖਾ ਸਕਦਾ।",
   "old_mastodon.session.declined": "ਲਾਗਇਨ ਰੱਦ ਹੋ ਗਿਆ।",
-  "old_mastodon.session.https_required": "ਆਪਣੇ ਸਰਵਰ ਦਾ ਪਤਾ ਭਰੋ, ਜਿਵੇਂ mastodon.social।",
+  "old_mastodon.session.https_required": "ਆਪਣੇ ਸਰਵਰ ਦਾ ਪਤਾ ਭਰੋ, ਜਿਵੇਂ mastodon.social। ਇਹ ਸੁਰੱਖਿਅਤ ਕਨੈਕਸ਼ਨ (https) ਵਰਤਦਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।",
   "old_mastodon.session.invalid_app": "ਤੁਹਾਡੇ ਸਰਵਰ ਨੇ ਲਾਗਇਨ ਦੀ ਬੇਨਤੀ ਨਹੀਂ ਮੰਨੀ। ਬਾਅਦ ਵਿੱਚ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
   "old_mastodon.session.no_pending": "ਲਾਗਇਨ ਦਾ ਸਮਾਂ ਲੰਘ ਗਿਆ। ਮੁੜ ਲਾਗਇਨ ਕਰੋ।",
   "old_mastodon.session.no_token": "ਤੁਹਾਡਾ ਸਰਵਰ ਲਾਗਇਨ ਪੂਰਾ ਨਹੀਂ ਕਰ ਸਕਿਆ। ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
@@ -34,5 +34,7 @@
   "old_mastodon.sign_in.instance": "ਤੁਹਾਡਾ Mastodon ਸਰਵਰ",
   "old_mastodon.sign_in.password_note": "ਤੁਸੀਂ ਆਪਣੇ ਸਰਵਰ ਦੇ ਸਫ਼ੇ ਉੱਤੇ ਲਾਗਇਨ ਕਰੋਗੇ। ਤੁਹਾਡਾ ਪਾਸਵਰਡ ਇਸ ਸਾਈਟ ਨੂੰ ਕਦੇ ਨਹੀਂ ਦਿੱਤਾ ਜਾਂਦਾ।",
   "old_mastodon.sign_in.submit": "ਲਾਗਇਨ ਕਰੋ",
-  "old_mastodon.sign_in.subtitle": "Mastodon ਜਿਵੇਂ ਵਰਜਨ {version} ਵਿੱਚ ਦਿਖਦਾ ਸੀ।"
+  "old_mastodon.sign_in.subtitle": "Mastodon ਜਿਵੇਂ ਵਰਜਨ {version} ਵਿੱਚ ਦਿਖਦਾ ਸੀ।",
+  "old_mastodon.sign_in.browse": "ਸਾਈਨ ਇਨ ਕੀਤੇ ਬਿਨਾਂ ਵੇਖੋ",
+  "old_mastodon.sign_in.browse_unavailable": "ਇਸ ਸੰਸਕਰਣ ਲਈ ਹਮੇਸ਼ਾ ਖਾਤਾ ਲੋੜੀਂਦਾ ਸੀ। ਖਾਤੇ ਤੋਂ ਬਿਨਾਂ ਵੇਖਣ ਲਈ v4 ਜਾਂ ਬਾਅਦ ਵਾਲਾ ਚੁਣੋ।"
 }

@@ -32,5 +32,9 @@
   "credits": "Mastodon のオープンソースコードをもとに作られています。著作権は Mastodon の貢献者に帰属します。",
   "project_links": "プロジェクトのリンク",
   "language": "言語",
-  "browser_language": "ブラウザーと同じ"
+  "browser_language": "ブラウザーと同じ",
+  "preview_hint": "バージョンにポインターを合わせると、見た目を確認できます。",
+  "preview_caption": "{version}（架空の投稿例を表示）",
+  "guest_intro": "ちょっと見てみたい？ ログインせずに mastodon.social を閲覧できます：",
+  "guest_note": "（Mastodon 4.0 以降。それより前のバージョンにはアカウントが必要です。）"
 }

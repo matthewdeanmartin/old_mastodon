@@ -12,5 +12,6 @@ export function buildV5() {
   execFileSync(process.execPath, [vite, 'build', '--config', 'apps/v5/vite.config.mts', '--logLevel', 'warn'], { stdio: 'inherit' });
   // Files the Rails server served from public/ (sounds, emoji images, OCR data).
   for (const folder of ['sounds', 'emoji', 'ocr']) cpSync(`upstream/v5/public/${folder}`, `dist/v5/${folder}`, { recursive: true });
+  for (const image of ['loading.gif', 'loading.png', 'oops.gif', 'oops.png']) cpSync(`upstream/v5/public/${image}`, `dist/v5/${image}`);
   console.log('Built v5 (v5.0.0-beta.1)');
 }

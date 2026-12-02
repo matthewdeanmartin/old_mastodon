@@ -23,7 +23,7 @@
   "old_mastodon.server_link.title": "{title} (abre no teu servidor)",
   "old_mastodon.server_notification.summary": "{name} enviou-te uma notificação que esta versão não consegue mostrar.",
   "old_mastodon.session.declined": "O início de sessão foi cancelado.",
-  "old_mastodon.session.https_required": "Introduz o endereço do teu servidor, por exemplo mastodon.social.",
+  "old_mastodon.session.https_required": "Introduz o endereço do teu servidor, por exemplo mastodon.social. Tem de usar uma ligação segura (https).",
   "old_mastodon.session.invalid_app": "O teu servidor não aceitou o pedido de início de sessão. Tenta novamente mais tarde.",
   "old_mastodon.session.no_pending": "O prazo para iniciar sessão expirou. Inicia sessão novamente.",
   "old_mastodon.session.no_token": "O teu servidor não concluiu o início de sessão. Tenta novamente.",
@@ -34,5 +34,7 @@
   "old_mastodon.sign_in.instance": "O teu servidor Mastodon",
   "old_mastodon.sign_in.password_note": "Vais iniciar sessão na página do teu próprio servidor. A tua palavra-passe nunca é partilhada com este site.",
   "old_mastodon.sign_in.submit": "Iniciar sessão",
-  "old_mastodon.sign_in.subtitle": "O Mastodon tal como era na versão {version}."
+  "old_mastodon.sign_in.subtitle": "O Mastodon tal como era na versão {version}.",
+  "old_mastodon.sign_in.browse": "Espreitar sem iniciar sessão",
+  "old_mastodon.sign_in.browse_unavailable": "Esta versão sempre precisou de uma conta. Para espreitar sem conta, escolhe a v4 ou posterior."
 }

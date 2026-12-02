@@ -23,7 +23,7 @@
   "old_mastodon.server_link.title": "{title} (আপনার সার্ভারে খুলবে)",
   "old_mastodon.server_notification.summary": "{name} আপনাকে এমন একটি বিজ্ঞপ্তি পাঠিয়েছেন যা এই সংস্করণে দেখানো যায় না।",
   "old_mastodon.session.declined": "লগইন বাতিল হয়েছে।",
-  "old_mastodon.session.https_required": "আপনার সার্ভারের ঠিকানা লিখুন, যেমন mastodon.social।",
+  "old_mastodon.session.https_required": "আপনার সার্ভারের ঠিকানা লিখুন, যেমন mastodon.social। এটি অবশ্যই নিরাপদ সংযোগ (https) ব্যবহার করবে।",
   "old_mastodon.session.invalid_app": "আপনার সার্ভার লগইনের অনুরোধ গ্রহণ করেনি। পরে আবার চেষ্টা করুন।",
   "old_mastodon.session.no_pending": "লগইনের সময়সীমা পেরিয়ে গেছে। আবার লগইন করুন।",
   "old_mastodon.session.no_token": "আপনার সার্ভার লগইন শেষ করেনি। আবার চেষ্টা করুন।",
@@ -34,5 +34,7 @@
   "old_mastodon.sign_in.instance": "আপনার Mastodon সার্ভার",
   "old_mastodon.sign_in.password_note": "আপনি নিজের সার্ভারের পৃষ্ঠায় লগইন করবেন। আপনার পাসওয়ার্ড কখনো এই সাইটকে দেওয়া হয় না।",
   "old_mastodon.sign_in.submit": "লগইন করুন",
-  "old_mastodon.sign_in.subtitle": "{version} সংস্করণে Mastodon দেখতে যেমন ছিল।"
+  "old_mastodon.sign_in.subtitle": "{version} সংস্করণে Mastodon দেখতে যেমন ছিল।",
+  "old_mastodon.sign_in.browse": "সাইন ইন না করে দেখুন",
+  "old_mastodon.sign_in.browse_unavailable": "এই সংস্করণে সবসময় অ্যাকাউন্ট লাগত। অ্যাকাউন্ট ছাড়া দেখতে v4 বা পরের সংস্করণ বেছে নিন।"
 }

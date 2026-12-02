@@ -23,7 +23,7 @@
   "old_mastodon.server_link.title": "{title} (در سرور شما باز می‌شود)",
   "old_mastodon.server_notification.summary": "{name} اعلانی برایتان فرستاد که این نسخه نمی‌تواند نشان دهد.",
   "old_mastodon.session.declined": "ورود لغو شد.",
-  "old_mastodon.session.https_required": "نشانی سرور خود را وارد کنید، برای نمونه mastodon.social.",
+  "old_mastodon.session.https_required": "نشانی سرور خود را وارد کنید، برای نمونه mastodon.social. سرور باید از اتصال امن (https) استفاده کند.",
   "old_mastodon.session.invalid_app": "سرور شما درخواست ورود را نپذیرفت. بعداً دوباره تلاش کنید.",
   "old_mastodon.session.no_pending": "مهلت این تلاش برای ورود گذشته است. دوباره وارد شوید.",
   "old_mastodon.session.no_token": "سرور شما ورودتان را کامل نکرد. دوباره تلاش کنید.",
@@ -34,5 +34,7 @@
   "old_mastodon.sign_in.instance": "سرور Mastodon شما",
   "old_mastodon.sign_in.password_note": "در صفحهٔ سرور خود وارد می‌شوید. گذرواژهٔ شما هرگز به این سایت داده نمی‌شود.",
   "old_mastodon.sign_in.submit": "ورود",
-  "old_mastodon.sign_in.subtitle": "نمای Mastodon در نسخهٔ {version}."
+  "old_mastodon.sign_in.subtitle": "نمای Mastodon در نسخهٔ {version}.",
+  "old_mastodon.sign_in.browse": "بدون ورود نگاهی بیندازید",
+  "old_mastodon.sign_in.browse_unavailable": "این نسخه همیشه به حساب نیاز داشت. برای نگاه کردن بدون حساب، v4 یا جدیدتر را انتخاب کنید."
 }

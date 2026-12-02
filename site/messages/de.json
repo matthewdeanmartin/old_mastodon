@@ -32,5 +32,9 @@
   "credits": "Diese Website basiert auf dem offenen Quellcode von Mastodon. Die Urheberrechte liegen bei den Mitwirkenden von Mastodon.",
   "project_links": "Projektlinks",
   "language": "Sprache",
-  "browser_language": "Wie in meinem Browser"
+  "browser_language": "Wie in meinem Browser",
+  "preview_hint": "Zeige auf eine Version, um zu sehen, wie sie aussieht.",
+  "preview_caption": "{version}, mit erfundenen Beispielbeiträgen.",
+  "guest_intro": "Nur mal schauen? Stöbere ohne Anmeldung auf mastodon.social:",
+  "guest_note": "(Ab Mastodon 4.0; frühere Versionen brauchen ein Konto.)"
 }

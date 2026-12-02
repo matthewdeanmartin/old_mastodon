@@ -32,5 +32,9 @@
   "credits": "本站基于 Mastodon 的开源代码。版权归 Mastodon 的贡献者所有。",
   "project_links": "项目链接",
   "language": "语言",
-  "browser_language": "与浏览器设置相同"
+  "browser_language": "与浏览器设置相同",
+  "preview_hint": "将指针移到某个版本上，即可查看它的样子。",
+  "preview_caption": "{version}，使用虚构的示例嘟文。",
+  "guest_intro": "只是看看？无需登录即可浏览 mastodon.social：",
+  "guest_note": "（Mastodon 4.0 及更高版本；更早的版本需要账号。）"
 }

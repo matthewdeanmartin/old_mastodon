@@ -23,7 +23,7 @@
   "old_mastodon.server_link.title": "{title}（在你的伺服器開啟）",
   "old_mastodon.server_notification.summary": "{name} 傳送了一則此版本無法顯示的通知給你。",
   "old_mastodon.session.declined": "登入已取消。",
-  "old_mastodon.session.https_required": "請輸入你的伺服器地址，例如 mastodon.social。",
+  "old_mastodon.session.https_required": "請輸入你的伺服器地址，例如 mastodon.social。伺服器必須使用安全連線（https）。",
   "old_mastodon.session.invalid_app": "你的伺服器未接受登入請求，請稍後重試。",
   "old_mastodon.session.no_pending": "此登入已逾時，請重新登入。",
   "old_mastodon.session.no_token": "你的伺服器未完成登入，請重試。",
@@ -34,5 +34,7 @@
   "old_mastodon.sign_in.instance": "你的 Mastodon 伺服器",
   "old_mastodon.sign_in.password_note": "你將在自己伺服器的頁面登入。本站不會收到你的密碼。",
   "old_mastodon.sign_in.submit": "登入",
-  "old_mastodon.sign_in.subtitle": "Mastodon 在 {version} 版本時的樣子。"
+  "old_mastodon.sign_in.subtitle": "Mastodon 在 {version} 版本時的樣子。",
+  "old_mastodon.sign_in.browse": "不用登入，隨意看看",
+  "old_mastodon.sign_in.browse_unavailable": "這個版本一直都需要帳戶。若想不登入隨意看看，請選擇 v4 或更新版本。"
 }

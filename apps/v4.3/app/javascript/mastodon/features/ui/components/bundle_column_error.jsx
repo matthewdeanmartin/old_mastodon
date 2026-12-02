@@ -10,6 +10,10 @@ import { Link } from 'react-router-dom';
 import { Button } from 'mastodon/components/button';
 import Column from 'mastodon/components/column';
 import { autoPlayGif } from 'mastodon/initial_state';
+import { assetHost } from 'mastodon/utils/config';
+
+// Images such as /oops.gif live beside this app, not at the site root.
+const fromAssetHost = path => path.startsWith('/') && !path.startsWith('//') ? `${assetHost}${path}` : path;
 
 class GIF extends PureComponent {
 
@@ -51,7 +55,7 @@ class GIF extends PureComponent {
     return (
       <img
         className={className}
-        src={(hovering || animate) ? src : staticSrc}
+        src={fromAssetHost((hovering || animate) ? src : staticSrc)}
         alt=''
         role='presentation'
         onMouseEnter={this.handleMouseEnter}

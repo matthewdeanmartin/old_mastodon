@@ -32,5 +32,9 @@
   "credits": "Dibuat dari kode sumber terbuka Mastodon. Hak cipta dimiliki para kontributor Mastodon.",
   "project_links": "Tautan proyek",
   "language": "Bahasa",
-  "browser_language": "Sama seperti peramban saya"
+  "browser_language": "Sama seperti peramban saya",
+  "preview_hint": "Arahkan penunjuk ke sebuah versi untuk melihat tampilannya.",
+  "preview_caption": "{version}, dengan contoh kiriman rekaan.",
+  "guest_intro": "Hanya ingin melihat-lihat? Jelajahi mastodon.social tanpa masuk:",
+  "guest_note": "(Mastodon 4.0 dan yang lebih baru; versi sebelumnya memerlukan akun.)"
 }

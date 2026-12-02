@@ -23,7 +23,7 @@
   "old_mastodon.server_link.title": "{title} (dibuka di server Anda)",
   "old_mastodon.server_notification.summary": "{name} mengirim notifikasi yang tidak dapat ditampilkan versi ini.",
   "old_mastodon.session.declined": "Proses masuk dibatalkan.",
-  "old_mastodon.session.https_required": "Masukkan alamat server Anda, misalnya mastodon.social.",
+  "old_mastodon.session.https_required": "Masukkan alamat server Anda, misalnya mastodon.social. Server harus memakai koneksi aman (https).",
   "old_mastodon.session.invalid_app": "Server Anda tidak menerima permintaan masuk. Coba lagi nanti.",
   "old_mastodon.session.no_pending": "Permintaan masuk ini telah kedaluwarsa. Silakan masuk lagi.",
   "old_mastodon.session.no_token": "Server Anda tidak menyelesaikan proses masuk. Coba lagi.",
@@ -34,5 +34,7 @@
   "old_mastodon.sign_in.instance": "Server Mastodon Anda",
   "old_mastodon.sign_in.password_note": "Anda akan masuk di halaman server Anda sendiri. Kata sandi Anda tidak pernah dibagikan ke situs ini.",
   "old_mastodon.sign_in.submit": "Masuk",
-  "old_mastodon.sign_in.subtitle": "Tampilan Mastodon pada versi {version}."
+  "old_mastodon.sign_in.subtitle": "Tampilan Mastodon pada versi {version}.",
+  "old_mastodon.sign_in.browse": "Lihat-lihat tanpa masuk",
+  "old_mastodon.sign_in.browse_unavailable": "Versi ini selalu memerlukan akun. Untuk melihat-lihat tanpa akun, pilih v4 atau yang lebih baru."
 }

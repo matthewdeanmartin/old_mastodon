@@ -23,7 +23,7 @@
   "old_mastodon.server_link.title": "{title} (يُفتح على خادمك)",
   "old_mastodon.server_notification.summary": "أرسل إليك {name} إشعارًا لا يستطيع هذا الإصدار عرضه.",
   "old_mastodon.session.declined": "أُلغي تسجيل الدخول.",
-  "old_mastodon.session.https_required": "أدخِل عنوان خادمك، مثل mastodon.social.",
+  "old_mastodon.session.https_required": "أدخِل عنوان خادمك، مثل mastodon.social. يجب أن يستخدم اتصالًا آمنًا (https).",
   "old_mastodon.session.invalid_app": "لم يقبل خادمك طلب تسجيل الدخول. حاول مجددًا لاحقًا.",
   "old_mastodon.session.no_pending": "انتهت صلاحية محاولة تسجيل الدخول. سجّل الدخول مجددًا.",
   "old_mastodon.session.no_token": "لم يُكمل خادمك تسجيل دخولك. حاول مجددًا.",
@@ -34,5 +34,7 @@
   "old_mastodon.sign_in.instance": "خادم Mastodon الخاص بك",
   "old_mastodon.sign_in.password_note": "ستسجّل الدخول على صفحة خادمك. لن تصل كلمة مرورك إلى هذا الموقع.",
   "old_mastodon.sign_in.submit": "تسجيل الدخول",
-  "old_mastodon.sign_in.subtitle": "Mastodon كما بدا في الإصدار {version}."
+  "old_mastodon.sign_in.subtitle": "Mastodon كما بدا في الإصدار {version}.",
+  "old_mastodon.sign_in.browse": "ألقِ نظرة دون تسجيل الدخول",
+  "old_mastodon.sign_in.browse_unavailable": "تطلّب هذا الإصدار حسابًا دائمًا. لإلقاء نظرة دون حساب، اختر v4 أو أحدث."
 }

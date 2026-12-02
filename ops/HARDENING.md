@@ -124,3 +124,11 @@ actual instance. Record browser, version, failures and any explicitly authorized
 test writes using API_COMPATIBILITY.md's procedure. WebKit, wider media/OCR
 coverage, missed remote-edit reconciliation and less common stream combinations
 remain open. Do not claim complete API parity or silently advance baselines.
+
+## Referrer policy
+
+Every version's page uses `strict-origin-when-cross-origin` (the browser
+default). Other sites receive only `https://matthewdeanmartin.github.io`, never
+the path or query, so OAuth codes and hash routes are not shared. `no-referrer`
+was used until 2026-12-02 but broke embedded YouTube players in post cards:
+YouTube refuses to play embeds that arrive without a referrer.

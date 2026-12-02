@@ -23,7 +23,7 @@
   "old_mastodon.server_link.title": "{title} (เปิดบนเซิร์ฟเวอร์ของคุณ)",
   "old_mastodon.server_notification.summary": "{name} ส่งการแจ้งเตือนที่เวอร์ชันนี้แสดงไม่ได้มาให้คุณ",
   "old_mastodon.session.declined": "ยกเลิกการเข้าสู่ระบบแล้ว",
-  "old_mastodon.session.https_required": "ป้อนที่อยู่เซิร์ฟเวอร์ของคุณ เช่น mastodon.social",
+  "old_mastodon.session.https_required": "ป้อนที่อยู่เซิร์ฟเวอร์ของคุณ เช่น mastodon.social เซิร์ฟเวอร์ต้องใช้การเชื่อมต่อที่ปลอดภัย (https)",
   "old_mastodon.session.invalid_app": "เซิร์ฟเวอร์ของคุณไม่รับคำขอเข้าสู่ระบบ โปรดลองอีกครั้งในภายหลัง",
   "old_mastodon.session.no_pending": "การเข้าสู่ระบบครั้งนี้หมดเวลาแล้ว โปรดเข้าสู่ระบบอีกครั้ง",
   "old_mastodon.session.no_token": "เซิร์ฟเวอร์ของคุณเข้าสู่ระบบให้ไม่สำเร็จ โปรดลองอีกครั้ง",
@@ -34,5 +34,7 @@
   "old_mastodon.sign_in.instance": "เซิร์ฟเวอร์ Mastodon ของคุณ",
   "old_mastodon.sign_in.password_note": "คุณจะเข้าสู่ระบบบนหน้าของเซิร์ฟเวอร์คุณเอง เว็บไซต์นี้จะไม่ได้รับรหัสผ่านของคุณ",
   "old_mastodon.sign_in.submit": "เข้าสู่ระบบ",
-  "old_mastodon.sign_in.subtitle": "หน้าตาของ Mastodon ในเวอร์ชัน {version}"
+  "old_mastodon.sign_in.subtitle": "หน้าตาของ Mastodon ในเวอร์ชัน {version}",
+  "old_mastodon.sign_in.browse": "ดูโดยไม่ต้องลงชื่อเข้าใช้",
+  "old_mastodon.sign_in.browse_unavailable": "รุ่นนี้ต้องใช้บัญชีมาตลอด หากต้องการดูโดยไม่มีบัญชี ให้เลือก v4 ขึ้นไป"
 }

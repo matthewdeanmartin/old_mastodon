@@ -23,7 +23,7 @@
   "old_mastodon.server_link.title": "{title} (s’ouvre sur votre serveur)",
   "old_mastodon.server_notification.summary": "{name} vous a envoyé une notification que cette version ne peut pas afficher.",
   "old_mastodon.session.declined": "La connexion a été annulée.",
-  "old_mastodon.session.https_required": "Saisissez l’adresse de votre serveur, par exemple mastodon.social.",
+  "old_mastodon.session.https_required": "Saisissez l’adresse de votre serveur, par exemple mastodon.social. Il doit utiliser une connexion sécurisée (https).",
   "old_mastodon.session.invalid_app": "Votre serveur n’a pas accepté la demande de connexion. Réessayez plus tard.",
   "old_mastodon.session.no_pending": "La demande de connexion a expiré. Veuillez vous reconnecter.",
   "old_mastodon.session.no_token": "Votre serveur n’a pas pu terminer la connexion. Veuillez réessayer.",
@@ -34,5 +34,7 @@
   "old_mastodon.sign_in.instance": "Votre serveur Mastodon",
   "old_mastodon.sign_in.password_note": "Vous vous connecterez sur la page de votre serveur. Votre mot de passe ne sera jamais transmis à ce site.",
   "old_mastodon.sign_in.submit": "Se connecter",
-  "old_mastodon.sign_in.subtitle": "Mastodon tel qu’il était dans la version {version}."
+  "old_mastodon.sign_in.subtitle": "Mastodon tel qu’il était dans la version {version}.",
+  "old_mastodon.sign_in.browse": "Visiter sans se connecter",
+  "old_mastodon.sign_in.browse_unavailable": "Cette version a toujours nécessité un compte. Pour visiter sans compte, choisissez v4 ou une version plus récente."
 }

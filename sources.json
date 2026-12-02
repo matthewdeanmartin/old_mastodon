@@ -34,7 +34,9 @@
         "LICENSE",
         "public/emoji",
         "public/sounds",
-        "public/ocr"
+        "public/ocr",
+        "public/oops.gif",
+        "public/oops.png"
       ]
     },
     "v5": {
@@ -54,7 +56,11 @@
         "LICENSE",
         "public/emoji",
         "public/sounds",
-        "public/ocr"
+        "public/ocr",
+        "public/loading.gif",
+        "public/loading.png",
+        "public/oops.gif",
+        "public/oops.png"
       ]
     }
   }

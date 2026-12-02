@@ -23,7 +23,7 @@
   "old_mastodon.server_link.title": "{title} (آپ کے سرور پر کھلتا ہے)",
   "old_mastodon.server_notification.summary": "{name} نے آپ کو ایسا نوٹیفکیشن بھیجا ہے جو یہ ورژن نہیں دکھا سکتا۔",
   "old_mastodon.session.declined": "لاگ اِن منسوخ ہو گیا۔",
-  "old_mastodon.session.https_required": "اپنے سرور کا پتہ درج کریں، مثلاً mastodon.social۔",
+  "old_mastodon.session.https_required": "اپنے سرور کا پتہ درج کریں، مثلاً mastodon.social۔ اسے محفوظ کنکشن (https) استعمال کرنا چاہیے۔",
   "old_mastodon.session.invalid_app": "آپ کے سرور نے لاگ اِن کی درخواست قبول نہیں کی۔ بعد میں دوبارہ کوشش کریں۔",
   "old_mastodon.session.no_pending": "لاگ اِن کی اس کوشش کا وقت گزر گیا ہے۔ دوبارہ لاگ اِن کریں۔",
   "old_mastodon.session.no_token": "آپ کے سرور نے لاگ اِن مکمل نہیں کیا۔ دوبارہ کوشش کریں۔",
@@ -34,5 +34,7 @@
   "old_mastodon.sign_in.instance": "آپ کا Mastodon سرور",
   "old_mastodon.sign_in.password_note": "آپ اپنے سرور کے صفحے پر لاگ اِن کریں گے۔ آپ کا پاس ورڈ اس سائٹ کو کبھی نہیں دیا جاتا۔",
   "old_mastodon.sign_in.submit": "لاگ اِن کریں",
-  "old_mastodon.sign_in.subtitle": "Mastodon جیسا ورژن {version} میں دکھتا تھا۔"
+  "old_mastodon.sign_in.subtitle": "Mastodon جیسا ورژن {version} میں دکھتا تھا۔",
+  "old_mastodon.sign_in.browse": "سائن اِن کیے بغیر دیکھیں",
+  "old_mastodon.sign_in.browse_unavailable": "اس ورژن میں ہمیشہ اکاؤنٹ درکار رہا۔ اکاؤنٹ کے بغیر دیکھنے کے لیے v4 یا بعد کا ورژن منتخب کریں۔"
 }

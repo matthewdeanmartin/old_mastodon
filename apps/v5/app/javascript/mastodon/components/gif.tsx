@@ -1,5 +1,10 @@
 import { useHovering } from 'mastodon/hooks/useHovering';
 import { autoPlayGif } from 'mastodon/initial_state';
+import { assetHost } from 'mastodon/utils/config';
+
+// Images such as /loading.gif live beside this app, not at the site root.
+const fromAssetHost = (path: string) =>
+  path.startsWith('/') && !path.startsWith('//') ? `${assetHost}${path}` : path;
 
 export const GIF: React.FC<{
   src: string;
@@ -12,7 +17,7 @@ export const GIF: React.FC<{
   return (
     <img
       className={className}
-      src={hovering || animate ? src : staticSrc}
+      src={fromAssetHost(hovering || animate ? src : staticSrc)}
       alt=''
       role='presentation'
       onMouseEnter={handleMouseEnter}

@@ -23,7 +23,7 @@
   "old_mastodon.server_link.title": "{title} (abre no seu servidor)",
   "old_mastodon.server_notification.summary": "{name} enviou uma notificação que esta versão não consegue mostrar.",
   "old_mastodon.session.declined": "O login foi cancelado.",
-  "old_mastodon.session.https_required": "Digite o endereço do seu servidor, por exemplo mastodon.social.",
+  "old_mastodon.session.https_required": "Digite o endereço do seu servidor, por exemplo mastodon.social. Ele precisa usar uma conexão segura (https).",
   "old_mastodon.session.invalid_app": "Seu servidor não aceitou o pedido de login. Tente de novo mais tarde.",
   "old_mastodon.session.no_pending": "O prazo para entrar expirou. Entre novamente.",
   "old_mastodon.session.no_token": "Seu servidor não concluiu o login. Tente novamente.",
@@ -34,5 +34,7 @@
   "old_mastodon.sign_in.instance": "Seu servidor Mastodon",
   "old_mastodon.sign_in.password_note": "Você vai entrar na página do seu próprio servidor. Sua senha nunca é compartilhada com este site.",
   "old_mastodon.sign_in.submit": "Entrar",
-  "old_mastodon.sign_in.subtitle": "Veja como era o Mastodon na versão {version}."
+  "old_mastodon.sign_in.subtitle": "Veja como era o Mastodon na versão {version}.",
+  "old_mastodon.sign_in.browse": "Dar uma olhada sem entrar",
+  "old_mastodon.sign_in.browse_unavailable": "Esta versão sempre exigiu uma conta. Para dar uma olhada sem conta, escolha a v4 ou posterior."
 }

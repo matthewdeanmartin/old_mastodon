@@ -23,7 +23,7 @@
   "old_mastodon.server_link.title": "{title} (sunucunuzda açılır)",
   "old_mastodon.server_notification.summary": "{name} size bu sürümün gösteremediği bir bildirim gönderdi.",
   "old_mastodon.session.declined": "Oturum açma iptal edildi.",
-  "old_mastodon.session.https_required": "Sunucunuzun adresini girin, örneğin mastodon.social.",
+  "old_mastodon.session.https_required": "Sunucunuzun adresini girin, örneğin mastodon.social. Sunucu güvenli bir bağlantı (https) kullanmalıdır.",
   "old_mastodon.session.invalid_app": "Sunucunuz oturum açma isteğini kabul etmedi. Lütfen daha sonra yeniden deneyin.",
   "old_mastodon.session.no_pending": "Oturum açma isteğinin süresi doldu. Lütfen yeniden oturum açın.",
   "old_mastodon.session.no_token": "Sunucunuz oturum açma işlemini tamamlamadı. Lütfen yeniden deneyin.",
@@ -34,5 +34,7 @@
   "old_mastodon.sign_in.instance": "Mastodon sunucunuz",
   "old_mastodon.sign_in.password_note": "Kendi sunucunuzun sayfasında oturum açacaksınız. Parolanız bu siteyle asla paylaşılmaz.",
   "old_mastodon.sign_in.submit": "Oturum aç",
-  "old_mastodon.sign_in.subtitle": "Mastodon’un {version} sürümündeki görünümü."
+  "old_mastodon.sign_in.subtitle": "Mastodon’un {version} sürümündeki görünümü.",
+  "old_mastodon.sign_in.browse": "Giriş yapmadan göz at",
+  "old_mastodon.sign_in.browse_unavailable": "Bu sürüm her zaman bir hesap gerektirdi. Hesapsız göz atmak için v4 veya sonrasını seçin."
 }

@@ -32,5 +32,9 @@
   "credits": "Este site foi criado com o código aberto do Mastodon. Os direitos autorais pertencem a quem contribui com o Mastodon.",
   "project_links": "Links do projeto",
   "language": "Idioma",
-  "browser_language": "Igual ao meu navegador"
+  "browser_language": "Igual ao meu navegador",
+  "preview_hint": "Aponte para uma versão para ver como ela é.",
+  "preview_caption": "{version}, com publicações de exemplo inventadas.",
+  "guest_intro": "Só dando uma olhada? Navegue pelo mastodon.social sem entrar:",
+  "guest_note": "(Mastodon 4.0 em diante; versões anteriores exigem uma conta.)"
 }

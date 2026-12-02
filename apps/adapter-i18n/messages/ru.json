@@ -23,7 +23,7 @@
   "old_mastodon.server_link.title": "{title} (откроется на вашем сервере)",
   "old_mastodon.server_notification.summary": "{name} отправил(а) вам уведомление, которое эта версия не может показать.",
   "old_mastodon.session.declined": "Вход отменён.",
-  "old_mastodon.session.https_required": "Введите адрес своего сервера, например mastodon.social.",
+  "old_mastodon.session.https_required": "Введите адрес своего сервера, например mastodon.social. Сервер должен использовать защищённое соединение (https).",
   "old_mastodon.session.invalid_app": "Ваш сервер не принял запрос на вход. Попробуйте позже.",
   "old_mastodon.session.no_pending": "Время для входа истекло. Войдите снова.",
   "old_mastodon.session.no_token": "Ваш сервер не завершил вход. Попробуйте снова.",
@@ -34,5 +34,7 @@
   "old_mastodon.sign_in.instance": "Ваш сервер Mastodon",
   "old_mastodon.sign_in.password_note": "Вы войдёте на странице своего сервера. Этот сайт не получит ваш пароль.",
   "old_mastodon.sign_in.submit": "Войти",
-  "old_mastodon.sign_in.subtitle": "Mastodon таким, каким он был в версии {version}."
+  "old_mastodon.sign_in.subtitle": "Mastodon таким, каким он был в версии {version}.",
+  "old_mastodon.sign_in.browse": "Посмотреть без входа",
+  "old_mastodon.sign_in.browse_unavailable": "В этой версии всегда нужен был аккаунт. Чтобы посмотреть без него, выберите v4 или новее."
 }

@@ -32,5 +32,9 @@
   "credits": "Mastodon의 오픈 소스 코드로 만들었습니다. 저작권은 Mastodon 기여자에게 있습니다.",
   "project_links": "프로젝트 링크",
   "language": "언어",
-  "browser_language": "내 브라우저와 동일하게"
+  "browser_language": "내 브라우저와 동일하게",
+  "preview_hint": "버전에 마우스를 올리면 어떻게 보이는지 확인할 수 있습니다.",
+  "preview_caption": "{version}, 가상의 예시 게시물 포함.",
+  "guest_intro": "구경만 하고 싶나요? 로그인하지 않고 mastodon.social을 둘러보세요:",
+  "guest_note": "(Mastodon 4.0 이상. 그 이전 버전은 계정이 필요합니다.)"
 }

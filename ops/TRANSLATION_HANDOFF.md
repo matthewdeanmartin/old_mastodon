@@ -58,6 +58,14 @@ catalog) and `preview_hint`, `preview_caption`, `guest_intro`, `guest_note`,
 `{version}` placeholder. The insecure-server message
 (`old_mastodon.session.https_required`) also changed.
 
+Translated by Claude on 2026-12-02 (machine translation, unreviewed, matching
+Sol's register per language): `old_mastodon.sign_in.browse`,
+`old_mastodon.sign_in.browse_unavailable` and the https wording of
+`old_mastodon.session.https_required` in all 26 app catalogs, and
+`preview_hint`, `preview_caption`, `guest_intro`, `guest_note` on the landing page.
+Sol's existing landing-page translations were kept as they were. Sol may revise
+any of these.
+
 Language order everywhere: a version's own choice, then the landing page's
 choice (`old-mastodon:locale` in the browser), then the browser's languages,
 then English.

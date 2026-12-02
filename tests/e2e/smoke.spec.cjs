@@ -122,7 +122,8 @@ test('@smoke v0 signs in, shows the home timeline and posts an update', async ({
   await page.locator('.entry .name').first().click();
   await expect(page.locator('.card h1.name')).toBeVisible();
   await page.locator('.pages-public-nav').getByRole('link', { name: /Home/ }).click();
-  await expect(page.getByPlaceholder('What are you up to?')).toBeVisible();
+  // Wait for the timeline: typing during its first render can be overwritten.
+  await expect(page.getByText(text, { exact: true })).toBeVisible();
   await page.getByPlaceholder('What are you up to?').fill(`${text} reply from v0`);
   await page.getByRole('button', { name: 'Post update' }).click();
   await expect(page.getByText(`${text} reply from v0`, { exact: true })).toBeVisible();
@@ -141,6 +142,15 @@ test('@smoke v0 profiles and posts can be browsed without signing in', async ({ 
   await expect(page.getByText(text, { exact: true })).toBeVisible();
   await page.goto(page.url().split('#')[0] + `#/@alice/${post.id}`);
   await expect(page.locator('.activity-stream-headless').getByText(text, { exact: true })).toBeVisible();
+  // Hashtag links open the tag's feed inside v0 rather than the server's page.
+  const tagged = `v0 tagged ${Date.now()} #oldmastodon ${origin}/tags/oldmastodon`;
+  await request.post(`${origin}/api/v1/statuses`, { headers: { Authorization: 'Bearer alice_mock_token' }, form: { status: tagged } });
+  await page.goto(page.url().split('#')[0] + '#/@alice');
+  await page.locator('.entry .content a', { hasText: '/tags/oldmastodon' }).first().click();
+  await expect(page).toHaveURL(/#\/tags\/oldmastodon$/);
+  await expect(page.locator('.tag-card h1')).toHaveText('#oldmastodon');
+  await expect(page.locator('.activity-stream .entry').first()).toBeVisible();
+  await page.screenshot({ path: test.info().outputPath('v0-tag.png') });
   expect(errors).toEqual([]);
 });
 

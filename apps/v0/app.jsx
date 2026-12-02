@@ -4,7 +4,7 @@
 // names the template it mirrors. Clickable boost/favourite counters and "load
 // more" paging are additions; the originals were read-only.
 import React, { useEffect, useState } from 'react';
-import { HashRouter, Link, Redirect, Route, Switch } from 'react-router-dom';
+import { HashRouter, Link, Redirect, Route, Switch, withRouter } from 'react-router-dom';
 import { api, clean, displayName, entryClasses, plainText, properStatus, relativeTime, session } from './api';
 import { instanceUrl } from './navigation';
 import { logout } from './session';
@@ -13,6 +13,35 @@ import { t } from '../adapter-i18n/intl.mjs';
 const accountPath = account => `/@${account.acct}`;
 const statusPath = status => `/@${status.account.acct}/${status.id}`;
 const signedIn = () => !!session()?.token;
+
+// Where a link inside a post or bio leads in this app, if anywhere: hashtags
+// open the tag feed and mentions open the profile, instead of leaving for the
+// server's own pages. Other links still go out.
+export function internalPath(anchor, mentions = []) {
+  let url;
+  try { url = new URL(anchor.getAttribute('href') || '', location.href); } catch { return null; }
+  const classes = (anchor.getAttribute('class') || '').split(/\s+/);
+  const rel = (anchor.getAttribute('rel') || '').split(/\s+/);
+  const local = url.origin === session()?.origin;
+  const tag = url.pathname.match(/^\/tags\/([^/]+)\/?$/);
+  if (tag && (classes.includes('hashtag') || rel.includes('tag') || local)) return `/tags/${decodeURIComponent(tag[1])}`;
+  const mention = mentions.find(item => item.url === url.href);
+  if (mention) return `/@${mention.acct}`;
+  const profile = url.pathname.match(/^\/@([^/]+)\/?$/);
+  if (profile && (classes.includes('mention') || local)) return `/@${decodeURIComponent(profile[1])}${local ? '' : `@${url.host}`}`;
+  return null;
+}
+
+// Server HTML (a post or a bio) whose hashtag and mention links stay in the app.
+const ServerHtml = withRouter(({ html, mentions, className, history }) => (
+  <div className={className} dangerouslySetInnerHTML={{ __html: clean(html) }}
+    onClick={event => {
+      const anchor = event.target.closest('a');
+      if (!anchor || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey) return;
+      const path = internalPath(anchor, mentions);
+      if (path) { event.preventDefault(); history.push(path); }
+    }} />
+));
 
 // app/views/application/_logo.html.erb
 export const Logo = ({ dim }) => (
@@ -145,7 +174,7 @@ function StatusEntry({ status: initial, ...position }) {
             </div>
           </div>
           {proper.spoiler_text && <p><strong>{proper.spoiler_text}</strong></p>}
-          <div className="content" dangerouslySetInnerHTML={{ __html: clean(proper.content) }} />
+          <ServerHtml className="content" html={proper.content} mentions={proper.mentions} />
         </div>
       </div>
     </div>
@@ -199,7 +228,7 @@ const AccountHeader = ({ account, active }) => (
           </Link>
         </div>
       ))}
-      <div className="bio" dangerouslySetInnerHTML={{ __html: clean(account.note) }} />
+      <ServerHtml className="bio" html={account.note} />
     </div>
   </div>
 );
@@ -284,6 +313,25 @@ function StatusPage({ match }) {
         <StatusEntry key={status.id} status={status} center />
         {context.descendants.map(item => <StatusEntry key={item.id} status={item} successor />)}
       </div>
+    </PublicLayout>
+  );
+}
+
+// Not in 2016 (hashtags arrived later that year): the tag's public feed, laid
+// out like a profile page so hashtags in posts have somewhere to go.
+function TagPage({ match, location }) {
+  const { tag } = match.params, maxId = maxIdFrom(location);
+  const state = useLoad(() => api(`/api/v1/timelines/tag/${encodeURIComponent(tag)}?limit=20${maxId ? `&max_id=${maxId}` : ''}`), `${tag}:${maxId}`);
+  useEffect(() => { document.title = `#${tag} - Mastodon`; }, [tag]);
+  return (
+    <PublicLayout>
+      <div className="card tag-card"><h1 className="name">#{tag}</h1></div>
+      <div className="activity-stream">
+        {state.value?.data.map(status => <StatusEntry key={status.id} status={status} />)}
+      </div>
+      {!state.value && <Nothing text={state.error || t('old_mastodon.loading')} />}
+      {state.value && state.value.data.length === 0 && <Nothing />}
+      {state.value && <Pagination base={`/tags/${encodeURIComponent(tag)}`} maxId={maxId} next={state.value.next} />}
     </PublicLayout>
   );
 }
@@ -395,6 +443,7 @@ export default function App({ me: initialMe, guestStart }) {
       <Switch>
         <Route exact path="/" render={props => (me ? <HomePage {...props} me={me} /> : <Redirect to={guestStart} />)} />
         <Route exact path="/settings" render={() => (me ? <SettingsPage me={me} onSaved={setMe} /> : <Redirect to={guestStart} />)} />
+        <Route path="/tags/:tag" component={TagPage} />
         <Route path="/@:acct/followers" render={props => <FollowPage {...props} kind="followers" />} />
         <Route path="/@:acct/following" render={props => <FollowPage {...props} kind="following" />} />
         <Route path="/@:acct/:statusId" component={StatusPage} />

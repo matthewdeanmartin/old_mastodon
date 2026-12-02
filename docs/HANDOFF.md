@@ -28,7 +28,8 @@ authorized commits only per batch, message style "more...", no co-signatures.
    timeline), Edit profile (update_credentials), profiles, threads,
    followers/following, guest browsing (`?server=`; guest start = server's
    contact account). Additions: clickable boost/favourite counters, Prev/Next
-   paging, a "‹ Home" link above public pages (2016 had none), footer domain
+   paging, a "‹ Home" link above public pages (2016 had none), an in-app
+   hashtag feed (hashtag/mention links in posts stay in the app), footer domain
    links home. Authorized apps and change password stay server links (no API).
    Landing card, hover preview, guest link, README/DEVELOPMENT/SPRINTS updated.
    Two landing strings translated into 26 languages (owner allows 1–2 strings;

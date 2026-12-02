@@ -44,7 +44,9 @@ markup and class names (each component names its template). Built by
 `update_credentials`; Authorized apps and Change password stay links to the
 server, because the API cannot list or revoke a user's apps or change a
 password. Additions that did not exist in 2016: clickable boost/favourite
-counters, paging, and browsing without an account.
+counters, paging, a Home link on public pages, browsing without an account, and
+a hashtag feed (`#/tags/<name>`): hashtag and mention links in posts and bios
+stay in the app instead of opening the server's pages.
 
 ## Mastodon 4.3 (v4.3)
 

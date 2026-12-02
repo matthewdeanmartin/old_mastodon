@@ -78,7 +78,7 @@ about 60,000 in v4.
 
 | Version | Mastodon release | What's different |
 |---|---|---|
-| v0 | 0.1 (Aug 2016), reconstructed | Before the React app: the original server-rendered dashboard, profiles and post pages, rebuilt as a browser app from their own templates and stylesheet. It has a home timeline, posting, boosts and favourites, and its original Edit profile page; authorized apps and password changes open on your server, as the API can't do them. |
+| v0 | 0.1 (Aug 2016), reconstructed | Before the React app: the original server-rendered dashboard, profiles and post pages, rebuilt as a browser app from their own templates and stylesheet. It has a home timeline, posting, boosts and favourites, hashtag feeds (an addition), and its original Edit profile page; authorized apps and password changes open on your server, as the API can't do them. |
 | v1 | 1.6.1 (2017) | The original. Multi-column desktop deck only, with no single-column mode. |
 | v2 | 2.9.4 (2019) | Adds the single-column layout and the advanced-interface choice, plus lists, direct messages, search, the emoji picker, keyboard shortcuts, onboarding and domain blocks. |
 | v3 | 3.5.19 (2022) | Adds Explore, the profile directory, bookmarks, the audio player, picture-in-picture video and follow suggestions, plus general polish. |

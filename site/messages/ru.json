@@ -30,5 +30,7 @@
   "source_code": "Исходный код",
   "license": "Лицензия AGPLv3",
   "credits": "Сайт создан на основе открытого кода Mastodon. Авторские права принадлежат участникам проекта Mastodon.",
-  "project_links": "Ссылки проекта"
+  "project_links": "Ссылки проекта",
+  "language": "Язык",
+  "browser_language": "Как в браузере"
 }

@@ -38,18 +38,18 @@ footer, language picker, layout switch, server links, the embed dialog, newer-
 notification and post notices, the rate-limit message and session errors, for all
 six versions.
 
-### Landing page (next request, 2026-12-01)
+### Landing page
 
 The landing page now has a language dropdown and browser detection like the
 apps. Its English text is `site/messages/en.json` (kept identical to
 `site/index.html` by a unit test). Each `site/messages/<code>.json` that exists
 appears in the dropdown automatically, named in its own language; missing keys
-show English. Only Russian exists so far.
+show English.
 
-Please add landing-page translations for the same 26 languages as the adapter
-catalogs, using the same codes (`de`, `pt-BR`, `zh-TW`, …), the same plain style,
-and every key in `site/messages/en.json`. Run `node --test tests/unit/*.test.mjs`
-afterwards; it rejects unknown keys and empty text.
+The landing page uses the same 26 locale codes as the adapter catalogs
+(`de`, `pt-BR`, `zh-TW`, …). Each translation covers the 34 keys in
+`site/messages/en.json`. Run `node --test tests/unit/site.test.mjs` to check
+that translations have known keys and nonempty text.
 
 Language order everywhere: a version's own choice, then the landing page's
 choice (`old-mastodon:locale` in the browser), then the browser's languages,
@@ -104,31 +104,29 @@ records repaired keys under `overridden` in `dist/vN/locales/validation.json`.
 
 | Language | Catalog codes | Status |
 |---|---|---|
-| Arabic | `ar` | Adapter, machine-translated, unreviewed |
-| Bengali | `bn` | Adapter, machine-translated, unreviewed |
-| Chinese | `zh-CN`, `zh-HK`, `zh-TW` | Adapter, machine-translated, unreviewed |
-| French | `fr` | Adapter, machine-translated, unreviewed |
-| German | `de` | Adapter, machine-translated, unreviewed |
-| Hindi | `hi` | Adapter, machine-translated, unreviewed |
-| Indonesian | `id` | Adapter, machine-translated, unreviewed |
-| Japanese | `ja` | Adapter, machine-translated, unreviewed |
-| Korean | `ko` | Adapter, machine-translated, unreviewed |
-| Marathi | `mr` | Adapter, machine-translated, unreviewed |
-| Persian | `fa` | Adapter, machine-translated, unreviewed |
-| Portuguese | `pt-BR`, `pt-PT` | Adapter, machine-translated, unreviewed |
-| Punjabi (Gurmukhi) | `pa` | Adapter, machine-translated, unreviewed |
+| Arabic | `ar` | Landing page and adapter, machine-translated, unreviewed |
+| Bengali | `bn` | Landing page and adapter, machine-translated, unreviewed |
+| Chinese | `zh-CN`, `zh-HK`, `zh-TW` | Landing page and adapter, machine-translated, unreviewed |
+| French | `fr` | Landing page and adapter, machine-translated, unreviewed |
+| German | `de` | Landing page and adapter, machine-translated, unreviewed |
+| Hindi | `hi` | Landing page and adapter, machine-translated, unreviewed |
+| Indonesian | `id` | Landing page and adapter, machine-translated, unreviewed |
+| Japanese | `ja` | Landing page and adapter, machine-translated, unreviewed |
+| Korean | `ko` | Landing page and adapter, machine-translated, unreviewed |
+| Marathi | `mr` | Landing page and adapter, machine-translated, unreviewed |
+| Persian | `fa` | Landing page and adapter, machine-translated, unreviewed |
+| Portuguese | `pt-BR`, `pt-PT` | Landing page and adapter, machine-translated, unreviewed |
+| Punjabi (Gurmukhi) | `pa` | Landing page and adapter, machine-translated, unreviewed |
 | Russian | `ru` | Landing page and adapter, machine-translated, unreviewed |
-| Spanish | `es`, `es-AR`, `es-MX` | Adapter, machine-translated, unreviewed |
-| Tamil | `ta` | Adapter, machine-translated, unreviewed |
-| Telugu | `te` | Adapter, machine-translated, unreviewed |
-| Thai | `th` | Adapter, machine-translated, unreviewed |
-| Turkish | `tr` | Adapter, machine-translated, unreviewed |
-| Urdu | `ur` | Adapter, machine-translated, unreviewed |
-| Vietnamese | `vi` | Adapter, machine-translated, unreviewed |
+| Spanish | `es`, `es-AR`, `es-MX` | Landing page and adapter, machine-translated, unreviewed |
+| Tamil | `ta` | Landing page and adapter, machine-translated, unreviewed |
+| Telugu | `te` | Landing page and adapter, machine-translated, unreviewed |
+| Thai | `th` | Landing page and adapter, machine-translated, unreviewed |
+| Turkish | `tr` | Landing page and adapter, machine-translated, unreviewed |
+| Urdu | `ur` | Landing page and adapter, machine-translated, unreviewed |
+| Vietnamese | `vi` | Landing page and adapter, machine-translated, unreviewed |
 
-All 26 adapter locale files follow the current 36-key English catalog. The
-Russian landing page catalog (`site/messages/ru.json`) covers the page except the
-new dropdown's "Language" and "Same as my browser" labels.
+All 26 adapter locale files follow the current 36-key English catalog.
 
 Style for retranslation: plain words for someone who just wants to use an older
 Mastodon look. No technical terms such as instance, adapter, frontend or API.

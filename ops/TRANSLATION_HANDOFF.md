@@ -36,11 +36,24 @@ The port's own labels are now in one shared English catalog,
 `apps/adapter-i18n/messages/en.json`. It covers the sign-in screen, loading text,
 footer, language picker, layout switch, server links, the embed dialog, newer-
 notification and post notices, the rate-limit message and session errors, for all
-four versions. The root picker uses English text in `site/index.html` and
-Russian text in `site/ru.json`. It uses the first supported browser language,
-with English as the fallback. The page's language links override the browser
-for that URL via `?lang=en` or `?lang=ru`. The frontend language preferences
-remain per version.
+six versions.
+
+### Landing page (next request, 2026-12-01)
+
+The landing page now has a language dropdown and browser detection like the
+apps. Its English text is `site/messages/en.json` (kept identical to
+`site/index.html` by a unit test). Each `site/messages/<code>.json` that exists
+appears in the dropdown automatically, named in its own language; missing keys
+show English. Only Russian exists so far.
+
+Please add landing-page translations for the same 26 languages as the adapter
+catalogs, using the same codes (`de`, `pt-BR`, `zh-TW`, …), the same plain style,
+and every key in `site/messages/en.json`. Run `node --test tests/unit/*.test.mjs`
+afterwards; it rejects unknown keys and empty text.
+
+Language order everywhere: a version's own choice, then the landing page's
+choice (`old-mastodon:locale` in the browser), then the browser's languages,
+then English.
 
 ### Adding translations
 
@@ -114,8 +127,8 @@ records repaired keys under `overridden` in `dist/vN/locales/validation.json`.
 | Vietnamese | `vi` | Adapter, machine-translated, unreviewed |
 
 All 26 adapter locale files follow the current 36-key English catalog. The
-Russian landing page catalog follows the current copy in `site/index.html`,
-including the new version cards and the usage notes.
+Russian landing page catalog (`site/messages/ru.json`) covers the page except the
+new dropdown's "Language" and "Same as my browser" labels.
 
 Style for retranslation: plain words for someone who just wants to use an older
 Mastodon look. No technical terms such as instance, adapter, frontend or API.

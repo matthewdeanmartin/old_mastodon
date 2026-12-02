@@ -20,20 +20,25 @@ test('@smoke landing page explains the site and opens every version', async ({pa
 test.describe('Russian landing page', () => {
   test.use({locale:'ru-RU',viewport:{width:390,height:844}});
 
-  // Most landing text is waiting for retranslation; untranslated text stays English.
-  test('uses the browser language and supports an explicit language choice', async ({page}, info) => {
+  test('follows the browser language and remembers a choice from the list', async ({page}, info) => {
     await page.goto('./');
     await expect(page.locator('html')).toHaveAttribute('lang','ru');
-    await expect(page.getByRole('navigation',{name:'Ссылки проекта'})).toBeVisible();
+    await expect(page.getByRole('heading',{name:'Выберите версию'})).toBeVisible();
     for (const version of versions) {
       await expect(page.locator(`a.card[href="./${version}/"]`)).toBeVisible();
     }
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy();
     await page.screenshot({path:info.outputPath('picker-russian-mobile.png'),fullPage:true});
-    await page.getByRole('link',{name:'English',exact:true}).click();
+    const language = page.locator('#site-language');
+    await expect(language.locator('option[value="en"]')).toHaveCount(1);
+    await language.selectOption('en');
     await expect(page.locator('html')).toHaveAttribute('lang','en');
-    await expect(page.getByRole('navigation',{name:'Project links'})).toBeVisible();
-    await page.getByRole('link',{name:'Русский',exact:true}).click();
+    await expect(page.getByRole('heading',{name:'Pick a version'})).toBeVisible();
+    // The landing choice carries into the apps.
+    await page.goto('v4/');
+    await expect(page.locator('html')).toHaveAttribute('lang','en');
+    await page.goto('./');
+    await page.locator('#site-language').selectOption('');
     await expect(page.locator('html')).toHaveAttribute('lang','ru');
   });
 });

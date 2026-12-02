@@ -1,25 +1,75 @@
-import russian from './ru.json';
+// Landing page language: the same rules as the apps. A ?lang= link wins, then a
+// saved choice, then the browser's languages in order, then English. The list holds
+// every language with a file in site/messages/ (built into this script), and
+// untranslated text stays English. A choice made here is also what the apps use
+// unless the visitor picks a language inside a version.
+import codes from 'old-mastodon:site-languages';
 
-// Follows the browser language unless ?lang= is given. Any text without a
-// translation stays in English.
-const requested = new URLSearchParams(location.search).get('lang');
-const supported = new Set(['en', 'ru']);
-const browserLanguage = (navigator.languages || [navigator.language])
-  .map(code => code.toLowerCase().split('-')[0])
-  .find(code => supported.has(code));
-const language = supported.has(requested) ? requested : browserLanguage || 'en';
+const SHARED_KEY = 'old-mastodon:locale';
+const RTL_SCRIPTS = ['Arab', 'Hebr', 'Thaa', 'Nkoo', 'Adlm', 'Syrc'];
+const english = await import('./messages/en.json').then(module => module.default);
 
-document.querySelector('.picker-languages [aria-current]').removeAttribute('aria-current');
-document.querySelector(`.picker-languages [hreflang="${language}"]`).setAttribute('aria-current', 'page');
-
-if (language === 'ru') {
-  document.documentElement.lang = language;
-  for (const element of document.querySelectorAll('[data-i18n]')) {
-    element.textContent = russian[element.dataset.i18n] ?? element.textContent;
+function matchLanguage(preference) {
+  if (typeof preference !== 'string' || !preference) return null;
+  const code = preference.replace(/_/g, '-').toLowerCase();
+  const exact = value => codes.find(item => item.toLowerCase() === value);
+  if (exact(code)) return exact(code);
+  if (code.startsWith('zh-')) {
+    if (code.includes('-hk')) return exact('zh-hk');
+    if (code.includes('-hant') || code.includes('-tw')) return exact('zh-tw');
+    return exact('zh-cn');
   }
-  for (const element of document.querySelectorAll('[data-i18n-label]')) {
-    const label = russian[element.dataset.i18nLabel];
-    if (label) element.setAttribute('aria-label', label);
+  for (let parent = code; parent.includes('-');) {
+    parent = parent.slice(0, parent.lastIndexOf('-'));
+    if (exact(parent)) return exact(parent);
   }
-  if (russian.description) document.querySelector('meta[name="description"]').content = russian.description;
+  const base = code.split('-')[0];
+  if (base === 'pt') return exact('pt-pt') || exact('pt-br');
+  return exact(base) || codes.find(item => item.toLowerCase().split('-')[0] === base) || null;
 }
+
+function savedLanguage() {
+  try { return localStorage.getItem(SHARED_KEY) || ''; } catch { return ''; }
+}
+
+const requested = new URLSearchParams(location.search).get('lang');
+const language = [requested, savedLanguage(), ...(navigator.languages || [navigator.language])]
+  .map(matchLanguage).find(Boolean) || 'en';
+
+const nativeName = code => {
+  try { return new Intl.DisplayNames([code], { type: 'language' }).of(code) || code; } catch { return code; }
+};
+const direction = code => {
+  try { return RTL_SCRIPTS.includes(new Intl.Locale(code).maximize().script) ? 'rtl' : 'ltr'; } catch { return 'ltr'; }
+};
+
+let messages = english;
+if (language !== 'en') {
+  try { messages = { ...english, ...(await import(`./messages/${language}.json`)).default }; } catch { /* English */ }
+}
+const text = key => messages[key] ?? english[key];
+
+document.documentElement.lang = language;
+document.documentElement.dir = direction(language);
+for (const element of document.querySelectorAll('[data-i18n]')) element.textContent = text(element.dataset.i18n);
+for (const element of document.querySelectorAll('[data-i18n-label]')) element.setAttribute('aria-label', text(element.dataset.i18nLabel));
+document.querySelector('meta[name="description"]').content = text('description');
+
+// The dropdown: browser default first, then every language by its own name.
+const select = document.querySelector('#site-language');
+const saved = savedLanguage();
+select.replaceChildren(
+  new Option(text('browser_language'), ''),
+  ...codes.slice().sort((a, b) => nativeName(a).localeCompare(nativeName(b)))
+    .map(code => Object.assign(new Option(nativeName(code), code), { lang: code })),
+);
+select.value = matchLanguage(saved) || '';
+select.addEventListener('change', () => {
+  try {
+    if (select.value) localStorage.setItem(SHARED_KEY, select.value);
+    else localStorage.removeItem(SHARED_KEY);
+  } catch { /* Private browsing: the choice lasts for this page only. */ }
+  const url = new URL(location.href);
+  url.searchParams.delete('lang');
+  location.assign(url.href);
+});

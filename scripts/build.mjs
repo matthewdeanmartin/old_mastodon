@@ -1,6 +1,6 @@
 import { build } from 'esbuild';
 import * as sass from 'sass';
-import { mkdirSync, writeFileSync, cpSync, readFileSync } from 'node:fs';
+import { mkdirSync, writeFileSync, cpSync, readFileSync, readdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { v1Compat } from './v1-compat.mjs';
 import { modernCompat } from './modern-compat.mjs';
@@ -47,5 +47,10 @@ buildV5();
 cpSync('LICENSE', 'dist/LICENSE');
 cpSync('site/index.html', 'dist/index.html');
 cpSync('site/picker.css', 'dist/picker.css');
-await build({entryPoints:['site/picker.js'],bundle:true,outfile:'dist/picker.js',minify:true});
+// Landing page: languages are the files in site/messages (English is the source).
+const siteLanguages={name:'site-languages',setup(builder) {
+  builder.onResolve({filter:/^old-mastodon:site-languages$/},()=>({path:'site-languages',namespace:'site-languages'}));
+  builder.onLoad({filter:/.*/,namespace:'site-languages'},()=>({contents:`export default ${JSON.stringify(readdirSync('site/messages').filter(name=>name.endsWith('.json')).map(name=>name.slice(0,-5)).sort())};`,loader:'js'}));
+}};
+await build({entryPoints:['site/picker.js'],bundle:true,format:'esm',outfile:'dist/picker.js',minify:true,plugins:[siteLanguages]});
 writeFileSync('dist/.nojekyll', '');

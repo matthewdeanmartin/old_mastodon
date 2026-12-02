@@ -46,12 +46,17 @@ export function resolveLocale(preferences) {
 export function languagePreference() {
   try {return localStorage.getItem(preferenceKey) || '';} catch {return '';}
 }
+// Language picked on the landing page; applies to every version.
+function sitePreference() {
+  try {return localStorage.getItem('old-mastodon:locale') || '';} catch {return '';}
+}
 export function chooseLanguage(value) {
   if(value) localStorage.setItem(preferenceKey,value);else localStorage.removeItem(preferenceKey);
   location.reload();
 }
 export async function initializeLocale() {
-  locale=resolveLocale([languagePreference(),...(navigator.languages || [navigator.language])]);
+  // This version's own choice, then the landing page's, then the browser's.
+  locale=resolveLocale([languagePreference(),sitePreference(),...(navigator.languages || [navigator.language])]);
   const loader=adapterCatalogs[`../adapter-i18n/messages/${locale}.json`];
   try {setAdapterLocale(locale,loader ? (await loader()).default : {});}
   catch {setAdapterLocale(locale,{});languageError=true;}

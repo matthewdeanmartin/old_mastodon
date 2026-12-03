@@ -19,7 +19,7 @@ you through **your server being up to date**, whichever interface you use here.
 
 Reviewed on 2026-12-02 against Mastodon's changelogs (2.5–5.0) and release
 notes (1.6.1–2.4). Only fixes in the web interface's own code apply here. v4.3
-(4.3.23) and v5 (5.0.0) already contain every relevant fix.
+(4.3.23), v4.7 (4.7.7) and v5 (5.0.0) already contain every relevant fix.
 
 | Fix | Upstream | Applies to | Change here |
 |---|---|---|---|
@@ -45,11 +45,19 @@ the version ranges each release already declares. No major upgrades.
   What remains in the browser bundle: one `@babel/runtime@7.0.0` pinned exactly by
   react-swipeable-views (a regular-expression helper it does not use). The many
   other advisories are in 4.3's Webpack toolchain, which this project never runs.
+- **v4.7** (4.7.7, checked 2026-12-02): of the 119 packages in its browser
+  bundle, only axios has advisories. 4.7.7 pins it to exactly `1.19.0`; the fixes
+  are in 1.20.0, so there is no fixed version inside the declared range and the
+  lockfile is unchanged. Most of the twelve advisories concern axios's Node
+  adapters (HTTP/2, proxies, Node HTTP), which a browser never uses; the rest are
+  prototype-pollution gadgets that need a separate pollution bug to matter.
+  Moving the pin to the newest 1.x (as v4.3 has) is the owner's call. core-js 2
+  and intersection-observer are flagged only as deprecated.
 - **v5** (5.0.0): none of the 123 packages in its browser bundle has a known
   advisory; the workspace's 22 advisories are all in build tooling.
 
 To check what reaches the browser, build with `OLD_MASTODON_METAFILE=1` and
-compare `dist/v4.3/meta.json` (or `dist/v5/packages.json`) with
+compare `dist/v4.3/meta.json` (or `dist/v4.7/packages.json`, `dist/v5/packages.json`) with
 `yarn npm audit --environment production --recursive --json` in that workspace.
 
 ## Hardening already in place

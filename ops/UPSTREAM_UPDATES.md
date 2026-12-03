@@ -12,10 +12,18 @@ committed or published.
 The exception is **v5**, which follows Mastodon's current release line (5.0, 5.1,
 6.x…). Upgrade it when the owner asks, using the procedure below.
 
-## Upgrading v5 (or v4.3) to a newer Mastodon release
+## Upgrading v5 (or v4.3, v4.7) to a newer Mastodon release
 
 Done for 5.0.0-beta.1 → 5.0.0 on 2026-12-02 (about an hour; 527 upstream files
 changed, 13 patches).
+
+The same script also creates a new workspace version from an existing one. v4.7
+was made on 2026-12-02 by copying `apps/v5`, `upstream/v5`, its `sources.json`
+entry and its patch list to `v4.7`, then running
+`node scripts/upgrade-workspace.mjs v4.7 v4.7.7` (two conflicts; the 5.0-only
+`footer_links.tsx` patch dropped). Then retarget the copied adapters (session
+keys, base path, output folder) and add the version to the build, install,
+tests and landing page.
 
 1. Fetch the tag: `git -C ../REFERENCE/mastodon fetch --tags origin`.
 2. Run `node scripts/upgrade-workspace.mjs v5 v5.0.0`. It replaces

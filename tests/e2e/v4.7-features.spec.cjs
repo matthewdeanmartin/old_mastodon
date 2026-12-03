@@ -48,7 +48,9 @@ test('v4.7 quotes a post and shows quoted posts', async ({ page, request }) => {
     const statuses = await (await request.get(`${origin}/api/v1/timelines/home?limit=40`, auth('mock_token'))).json();
     return statuses.find(status => status.content.includes(reply))?.quote?.quoted_status?.id;
   }).toBe(original.id);
+  // Reload so the timeline is fetched fresh (the mock cannot stream to 4.7).
   await go(page, '/home');
+  await page.reload();
   const posted = page.locator('.status', { hasText: reply }).first();
   await expect(posted.getByText(text, { exact: true })).toBeVisible();
   await page.screenshot({ path: test.info().outputPath('v4.7-quote.png') });

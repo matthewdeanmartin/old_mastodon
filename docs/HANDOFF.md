@@ -6,6 +6,15 @@ ops/UPSTREAM_UPDATES.md first.
 
 ## Status
 
+**Newest (2026-12-02, uncommitted): v4.7 — Mastodon 4.7.7**, the eighth version
+(quote posts, collections, profile Featured tab). Built like v5 (Vite workspace,
+`npm run install:v4.7`); see docs/DEVELOPMENT.md and Sprint 20 in spec/SPRINTS.md.
+Landing page is now 2 rows of 4 cards; v4.7 card strings translated into all
+languages. `quotes_count` default added to v4.7 and v5 `server-defaults.js`
+(boost count showed NaN without it). Tests: `tests/e2e/v4.7-features.spec.cjs`
+(the mock lacks `quote_approval`, so that test adds it). Open: owner's call on
+the axios pin (SECURITY.md), owner live check on mastodon.social.
+
 Items 1–5 below were committed by the owner (`84fd9d2`, `aa45a68` "0.1").
 Uncommitted since then: the v0 hashtag feed (item 2) and a fix for a flaky v0
 smoke test. The owner authorizes commits per batch only (message style

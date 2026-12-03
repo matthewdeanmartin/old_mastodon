@@ -8,6 +8,7 @@ import { api, session } from './api';
 import { restore, signIn, startGuest } from './session';
 import { initializeLocale } from './locale';
 import AppearanceSelect from './appearance-select';
+import { setStaySignedIn, staySignedIn } from '../adapter-auth/signin.mjs';
 import { t } from '../adapter-i18n/intl.mjs';
 import { defaultServer } from '../hosted/hosted.mjs';
 
@@ -35,6 +36,7 @@ function SignIn({ error: initialError = '' }) {
             <input type="text" required value={instance} onChange={event => setInstance(event.target.value)}
               placeholder={t('old_mastodon.sign_in.instance')} aria-label={t('old_mastodon.sign_in.instance')} />
           </div>
+          <label className="old-mastodon-push old-mastodon-stay"><input type="checkbox" defaultChecked={staySignedIn()} onChange={e => setStaySignedIn(e.target.checked)} /> {t('old_mastodon.sign_in.stay')}</label>
           <div className="actions"><button type="submit" disabled={busy}>{t('old_mastodon.sign_in.submit')}</button></div>
         </form>
         {error && <p className="error" role="alert">{error}</p>}

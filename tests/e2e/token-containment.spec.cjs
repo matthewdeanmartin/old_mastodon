@@ -37,7 +37,7 @@ async function run(page, context, version, request, hosted) {
   const alice = await (await request.get(`${origin}/api/v1/accounts/lookup?acct=alice`)).json();
   const post = await (await request.post(`${origin}/api/v1/statuses`, { headers: { Authorization: 'Bearer alice_mock_token' }, form: { status: `Token containment ${version}` } })).json();
   if (hosted) {
-    const app = await (await request.post(`${origin}/api/v1/apps`, { form: { client_name: 'hosted', scopes: 'read write follow', redirect_uris: `${site}/${version}/` } })).json();
+    const app = await (await request.post(`${origin}/api/v1/apps`, { form: { client_name: 'hosted', scopes: 'read write follow', redirect_uris: `${site}/signed-in/` } })).json();
     await context.route(`${site}/old-mastodon.json`, route => route.fulfill({ json: { server: origin, client_id: app.client_id, client_secret: app.client_secret, shared_sign_in: true } }));
     await page.goto(`${version}/`);
   } else {
@@ -73,14 +73,27 @@ for (const version of Object.keys(ready)) {
     checkTraffic(token, traffic);
     expect(page.url()).not.toContain(token);
     expect(JSON.stringify(await context.cookies())).not.toContain(token);
-    const stored = await page.evaluate(() => JSON.stringify({ ...localStorage }));
-    expect(stored, 'token in localStorage').not.toContain(token);
+    // "Stay signed in" (the default) keeps it under the one sign-in key, nowhere else.
+    const stored = await page.evaluate(() => Object.fromEntries(Object.entries(localStorage)));
+    for (const [key, value] of Object.entries(stored)) if (key !== 'old-mastodon:signin') expect(value, `token in localStorage under ${key}`).not.toContain(token);
+    expect(JSON.parse(stored['old-mastodon:signin']).token).toBe(token);
   });
 }
 
 test('hosted shared sign-in keeps the token in localStorage only for the configured server', async ({ page, context, request }) => {
   const { token, traffic } = await run(page, context, 'v4.7', request, true);
   checkTraffic(token, traffic);
-  const shared = JSON.parse(await page.evaluate(() => localStorage.getItem('old-mastodon:hosted:session')));
+  const shared = JSON.parse(await page.evaluate(() => localStorage.getItem('old-mastodon:signin')));
   expect(shared).toEqual({ origin, token, scope: expect.any(String) });
+});
+
+test('with "Stay signed in" unticked, the token is never kept in localStorage', async ({ page }) => {
+  await page.goto('v4.7/');
+  await page.getByLabel('Stay signed in on this browser').uncheck();
+  await page.getByLabel('Your Mastodon server').fill(origin);
+  await page.getByRole('button', { name: 'Sign in', exact: true }).click();
+  await page.getByRole('button', { name: /testuser/i }).click();
+  await expect(ready['v4.7'](page)).toBeVisible();
+  const token = JSON.parse(await page.evaluate(() => sessionStorage.getItem('old-mastodon:v4.7:session'))).token;
+  expect(await page.evaluate(() => JSON.stringify({ ...localStorage }))).not.toContain(token);
 });

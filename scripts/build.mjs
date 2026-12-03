@@ -56,6 +56,8 @@ cpSync('site/picker.css', 'dist/picker.css');
 cpSync('site/push-sw.js', 'dist/push-sw.js');
 // Appearance (Auto / Dark / Light), loaded by every version's page.
 cpSync('site/appearance.js', 'dist/appearance.js');
+// The one page every sign-in returns to (apps/adapter-auth/signin.mjs).
+cpSync('site/signed-in', 'dist/signed-in', { recursive: true });
 cpSync('site/previews', 'dist/previews', { recursive: true });
 // The landing page's elephant: the waving one from 4.x's empty screens, with
 // its light-theme ground shadow darkened for the dark page.

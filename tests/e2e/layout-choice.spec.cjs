@@ -34,8 +34,8 @@ test('choosing Advanced at sign-in opens 4.7 in the multi-column layout', async 
 test('choosing Single column at sign-in opens v2 single-column, and the choice carries to other versions', async ({ page }) => {
   await signIn(page, 'v2', 'single');
   await expect(footer(page)).toHaveText('Use multi-column layout');
-  // Another version, signed in without touching the select, uses the same choice.
-  await signIn(page, 'v3');
+  // Another version (already signed in: one sign-in for the whole site) uses the same choice.
+  await page.goto('v3/');
   await expect(footer(page)).toHaveText('Use multi-column layout');
 });
 

@@ -51,10 +51,10 @@ test('rejects insecure remote instances', async ({page}) => {
 });
 test('rejects a callback with mismatched state', async ({page}) => {
   await page.goto(version + '/');
-  await page.evaluate(v => sessionStorage.setItem('old-mastodon:' + v + ':oauth', JSON.stringify({state:'expected', created:Date.now()})), version);
+  await page.evaluate(v => sessionStorage.setItem('old-mastodon:oauth', JSON.stringify({state:'expected', created:Date.now()})), version);
   await page.goto(version + '/?code=untrusted&state=wrong');
   await expect(page.getByRole('alert')).toContainText("couldn't be confirmed");
-  expect(await page.evaluate(v => sessionStorage.getItem('old-mastodon:' + v + ':oauth'), version)).toBeNull();
+  expect(await page.evaluate(() => sessionStorage.getItem('old-mastodon:oauth'))).toBeNull();
 });
 test('expired credentials return to a usable sign-in screen', async ({page}) => {
   await page.goto(version + '/');

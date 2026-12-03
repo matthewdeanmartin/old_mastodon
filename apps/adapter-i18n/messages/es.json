@@ -43,6 +43,7 @@
   "old_mastodon.sign_in.choose_version": "Elige otra versión",
   "old_mastodon.sign_in.instance": "Tu servidor de Mastodon",
   "old_mastodon.sign_in.password_note": "Iniciarás sesión en la página de tu propio servidor. Tu contraseña nunca se comparte con este sitio.",
+  "old_mastodon.sign_in.stay": "Mantener la sesión iniciada en este navegador",
   "old_mastodon.sign_in.submit": "Iniciar sesión",
   "old_mastodon.sign_in.subtitle": "Así era Mastodon en la versión {version}.",
   "old_mastodon.sign_in.browse": "Echar un vistazo sin iniciar sesión",

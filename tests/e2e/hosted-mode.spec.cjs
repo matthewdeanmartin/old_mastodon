@@ -22,7 +22,8 @@ const ready = {
 async function adminApp(request) {
   const response = await request.post(`${origin}/api/v1/apps`, { form: {
     client_name: 'Old Mastodon (hosted)', scopes: 'read write follow',
-    redirect_uris: versions.map(version => `${site}/${version}/`).join('\n'),
+    // Every version signs in through the one callback page.
+    redirect_uris: `${site}/signed-in/`,
   } });
   return response.json();
 }
@@ -75,7 +76,7 @@ test('hosted mode can share one sign-in between versions and tabs', async ({ con
   await page.getByText('Logout', { exact: true }).click();
   await page.locator('.modal-root').getByRole('button').last().click();
   await expect(page.getByLabel('Your Mastodon server')).toHaveValue('127.0.0.1:3199');
-  expect(await page.evaluate(() => localStorage.getItem('old-mastodon:hosted:session'))).toBeNull();
+  expect(await page.evaluate(() => localStorage.getItem('old-mastodon:signin'))).toBeNull();
   expect(authorizations).toHaveLength(1);
 });
 
@@ -84,11 +85,11 @@ test('a shared sign-in that stopped working is dropped and signs in again', asyn
   await host(context, { server: origin, client_id: app.client_id, client_secret: app.client_secret, shared_sign_in: true });
   // Plant it from the landing page (same origin), since v4.7 would leave at once.
   await page.goto('./');
-  await page.evaluate(origin => localStorage.setItem('old-mastodon:hosted:session', JSON.stringify({ origin, token: 'revoked-token', scope: 'read write follow' })), origin);
+  await page.evaluate(origin => localStorage.setItem('old-mastodon:signin', JSON.stringify({ origin, token: 'revoked-token', scope: 'read write follow' })), origin);
   await page.goto('v4.7/');
   await page.getByRole('button', { name: /testuser/i }).click();
   await expect(ready['v4.7'](page)).toBeVisible();
-  const shared = JSON.parse(await page.evaluate(() => localStorage.getItem('old-mastodon:hosted:session')));
+  const shared = JSON.parse(await page.evaluate(() => localStorage.getItem('old-mastodon:signin')));
   expect(shared.token).not.toBe('revoked-token');
 });
 

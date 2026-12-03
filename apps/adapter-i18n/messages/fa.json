@@ -43,6 +43,7 @@
   "old_mastodon.sign_in.choose_version": "نسخهٔ دیگری انتخاب کنید",
   "old_mastodon.sign_in.instance": "سرور Mastodon شما",
   "old_mastodon.sign_in.password_note": "در صفحهٔ سرور خود وارد می‌شوید. گذرواژهٔ شما هرگز به این سایت داده نمی‌شود.",
+  "old_mastodon.sign_in.stay": "در این مرورگر وارد بمان",
   "old_mastodon.sign_in.submit": "ورود",
   "old_mastodon.sign_in.subtitle": "نمای Mastodon در نسخهٔ {version}.",
   "old_mastodon.sign_in.browse": "بدون ورود نگاهی بیندازید",

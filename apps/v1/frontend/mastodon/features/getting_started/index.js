@@ -10,6 +10,7 @@ import { connect } from 'react-redux';
 import PropTypes from 'prop-types';
 import ImmutablePropTypes from 'react-immutable-proptypes';
 import ImmutablePureComponent from 'react-immutable-pure-component';
+import { logout } from '../../../../session';
 
 const messages = defineMessages({
   heading: { id: 'getting_started.heading', defaultMessage: 'Getting started' },
@@ -90,7 +91,7 @@ export default class GettingStarted extends ImmutablePureComponent {
           <ColumnSubheading text={intl.formatMessage(messages.settings_subheading)} />
           <ColumnLink icon='book' text={intl.formatMessage(messages.info) + ' — ' + t('old_mastodon.server_link.hint')} href={instanceUrl('/about')} />
           <ColumnLink icon='cog' text={intl.formatMessage(messages.preferences) + ' — ' + t('old_mastodon.server_link.hint')} href={instanceUrl('/settings/preferences')} />
-          <ColumnLink icon='sign-out' text={intl.formatMessage(messages.sign_out)} href='#' onClick={event => { event.preventDefault(); sessionStorage.removeItem('old-mastodon:v1:session'); location.assign(location.pathname); }} method='delete' />
+          <ColumnLink icon='sign-out' text={intl.formatMessage(messages.sign_out)} href='#' onClick={event => { event.preventDefault(); logout(); }} method='delete' />
         </div>
 
         <div className='getting-started__footer scrollable optionally-scrollable'>

@@ -43,6 +43,7 @@
   "old_mastodon.sign_in.choose_version": "Başka bir sürüm seçin",
   "old_mastodon.sign_in.instance": "Mastodon sunucunuz",
   "old_mastodon.sign_in.password_note": "Kendi sunucunuzun sayfasında oturum açacaksınız. Parolanız bu siteyle asla paylaşılmaz.",
+  "old_mastodon.sign_in.stay": "Bu tarayıcıda oturumu açık tut",
   "old_mastodon.sign_in.submit": "Oturum aç",
   "old_mastodon.sign_in.subtitle": "Mastodon’un {version} sürümündeki görünümü.",
   "old_mastodon.sign_in.browse": "Giriş yapmadan göz at",

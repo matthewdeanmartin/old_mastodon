@@ -43,6 +43,7 @@
   "old_mastodon.sign_in.choose_version": "別のバージョンを選ぶ",
   "old_mastodon.sign_in.instance": "ご利用の Mastodon サーバー",
   "old_mastodon.sign_in.password_note": "ログインはご利用のサーバーのページで行います。このサイトにパスワードが渡ることはありません。",
+  "old_mastodon.sign_in.stay": "このブラウザでログインしたままにする",
   "old_mastodon.sign_in.submit": "ログイン",
   "old_mastodon.sign_in.subtitle": "バージョン {version} 当時の Mastodon です。",
   "old_mastodon.sign_in.browse": "ログインせずに見てみる",

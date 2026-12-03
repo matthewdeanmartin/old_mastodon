@@ -43,6 +43,7 @@
   "old_mastodon.sign_in.choose_version": "Chọn phiên bản khác",
   "old_mastodon.sign_in.instance": "Máy chủ Mastodon của bạn",
   "old_mastodon.sign_in.password_note": "Bạn sẽ đăng nhập trên trang của máy chủ mình. Mật khẩu của bạn không bao giờ được chia sẻ với trang web này.",
+  "old_mastodon.sign_in.stay": "Duy trì đăng nhập trên trình duyệt này",
   "old_mastodon.sign_in.submit": "Đăng nhập",
   "old_mastodon.sign_in.subtitle": "Giao diện Mastodon ở phiên bản {version}.",
   "old_mastodon.sign_in.browse": "Xem thử mà không đăng nhập",

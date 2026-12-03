@@ -33,8 +33,10 @@ Just want a look? v0, v4, v4.3, v4.7 and v5 can be browsed without an account: u
 without signing in** on a version's sign-in screen for any server. v1–v3 always
 need an account, as they did originally.
 
-Sign-in lasts for that browser tab, so a new tab or a different version asks you
-to sign in again.
+You sign in once: every version uses the same sign-in. With **Stay signed in on
+this browser** (ticked by default) it lasts until you sign out, in every tab; untick
+it on a shared computer and it ends when the tab closes. Signing out in any
+version signs you out of all of them.
 
 ### Why it may not look like your usual Mastodon
 

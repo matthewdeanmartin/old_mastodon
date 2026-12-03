@@ -43,6 +43,7 @@
   "old_mastodon.sign_in.choose_version": "Andere Version auswählen",
   "old_mastodon.sign_in.instance": "Dein Mastodon-Server",
   "old_mastodon.sign_in.password_note": "Du meldest dich auf der Seite deines Servers an. Dein Passwort wird nie an diese Website weitergegeben.",
+  "old_mastodon.sign_in.stay": "In diesem Browser angemeldet bleiben",
   "old_mastodon.sign_in.submit": "Anmelden",
   "old_mastodon.sign_in.subtitle": "So sah Mastodon in Version {version} aus.",
   "old_mastodon.sign_in.browse": "Ohne Anmeldung umsehen",

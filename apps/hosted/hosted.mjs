@@ -9,10 +9,9 @@
 //   Mastodon also skips its authorization screen);
 // - starts that sign-in straight away (`auto_sign_in`, default on), except
 //   right after the person signed out;
-// - optionally shares one sign-in between versions and tabs (`shared_sign_in`,
-//   default off; the token is then kept in localStorage until sign-out).
+// - sets the default for "Stay signed in on this browser" (`shared_sign_in`;
+//   see ../adapter-auth/signin.mjs, which shares one sign-in across versions).
 const configPath = '../old-mastodon.json';
-const sharedKey = 'old-mastodon:hosted:session';
 const signedOutKey = 'old-mastodon:hosted:signed-out';
 let pending;
 let resolved = null;
@@ -43,7 +42,7 @@ async function load() {
       client_id: data.client_id,
       client_secret: typeof data.client_secret === 'string' && data.client_secret ? data.client_secret : undefined,
       auto_sign_in: data.auto_sign_in !== false,
-      shared_sign_in: data.shared_sign_in === true,
+      shared_sign_in: data.shared_sign_in !== false,
     };
   } catch (error) {
     console.warn(`Old Mastodon: ignoring old-mastodon.json (${error.message})`);
@@ -60,36 +59,15 @@ export function hostedConfig() {
 // The server to offer on the sign-in screen (after hostedConfig() has loaded).
 export const defaultServer = fallback => (resolved ? new URL(resolved.server).host : fallback);
 
-const storage = {
-  get(key) { try { return localStorage.getItem(key); } catch { return null; } },
-  set(key, value) { try { localStorage.setItem(key, value); } catch { /* Private browsing: this tab only. */ } },
-  remove(key) { try { localStorage.removeItem(key); } catch { /* Nothing stored. */ } },
-};
+// The hosted copy's settings once loaded (null when not hosted), for defaults.
+export const hostedDefaults = () => resolved;
 
 export const hostedSession = {
-  // The sign-in shared by other versions and tabs, if that is switched on.
-  async load() {
-    const config = await hostedConfig();
-    if (!config?.shared_sign_in) return null;
-    try {
-      const session = JSON.parse(storage.get(sharedKey) || 'null');
-      return session?.origin === config.server && typeof session.token === 'string' && session.token ? session : null;
-    } catch { return null; }
-  },
-  async save({ origin, token, scope }) {
-    const config = await hostedConfig();
-    if (config?.shared_sign_in && origin === config.server) storage.set(sharedKey, JSON.stringify({ origin, token, scope }));
-  },
   // Sign in straight away, unless this tab has just signed out.
   async shouldSignIn() {
     const config = await hostedConfig();
     return !!config?.auto_sign_in && !sessionStorage.getItem(signedOutKey);
   },
-  // A shared sign-in that no longer works (revoked, or expired).
-  forget() { storage.remove(sharedKey); },
-  signOut() {
-    storage.remove(sharedKey);
-    sessionStorage.setItem(signedOutKey, '1');
-  },
+  signOut() { sessionStorage.setItem(signedOutKey, '1'); },
   signingIn() { sessionStorage.removeItem(signedOutKey); },
 };

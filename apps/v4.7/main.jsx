@@ -12,6 +12,7 @@ import './style.scss';
 import { t } from '../adapter-i18n/intl.mjs';
 import { defaultServer } from '../hosted/hosted.mjs';
 import { askForPush, enablePush, pushSupported } from '../adapter-push/push.mjs';
+import { setStaySignedIn, staySignedIn } from '../adapter-auth/signin.mjs';
 import LanguageSelect from './language-select';
 import AppearanceSelect from './appearance-select';
 import LayoutSelect from './layout-select';
@@ -45,7 +46,7 @@ function SignIn({ error: initialError = '' }) {
     catch (failure) { setError(failure.message); }
   };
   return <main className="login"><h1>Old Mastodon v4.7</h1><p>{t('old_mastodon.sign_in.subtitle', { version: VERSION })}</p>
-    <LanguageSelect /><AppearanceSelect /><LayoutSelect versionDefault="single" /><form onSubmit={submit}><label>{t('old_mastodon.sign_in.instance')}<input required value={instance} onChange={e => setInstance(e.target.value)} /></label>{pushSupported() && <label className="old-mastodon-push"><input type="checkbox" checked={push} onChange={e => setPush(e.target.checked)} /> {t('old_mastodon.push.ask')}</label>}<button className="button" disabled={busy}>{t('old_mastodon.sign_in.submit')}</button> <button type="button" className="button button-secondary" onClick={browse}>{t('old_mastodon.sign_in.browse')}</button></form>
+    <LanguageSelect /><AppearanceSelect /><LayoutSelect versionDefault="single" /><form onSubmit={submit}><label>{t('old_mastodon.sign_in.instance')}<input required value={instance} onChange={e => setInstance(e.target.value)} /></label><label className="old-mastodon-push"><input type="checkbox" defaultChecked={staySignedIn()} onChange={e => setStaySignedIn(e.target.checked)} /> {t('old_mastodon.sign_in.stay')}</label>{pushSupported() && <label className="old-mastodon-push"><input type="checkbox" checked={push} onChange={e => setPush(e.target.checked)} /> {t('old_mastodon.push.ask')}</label>}<button className="button" disabled={busy}>{t('old_mastodon.sign_in.submit')}</button> <button type="button" className="button button-secondary" onClick={browse}>{t('old_mastodon.sign_in.browse')}</button></form>
     {error && <p role="alert">{error}</p>}
     <p>{t('old_mastodon.sign_in.password_note')}</p><a href="../">{t('old_mastodon.sign_in.choose_version')}</a>
   </main>;

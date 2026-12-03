@@ -45,6 +45,7 @@
   "old_mastodon.sign_in.choose_version": "Choose a different version",
   "old_mastodon.sign_in.instance": "Your Mastodon server",
   "old_mastodon.sign_in.password_note": "You'll sign in on your own server's page. Your password is never shared with this site.",
+  "old_mastodon.sign_in.stay": "Stay signed in on this browser",
   "old_mastodon.sign_in.submit": "Sign in",
   "old_mastodon.sign_in.subtitle": "Mastodon as it looked in version {version}."
 }

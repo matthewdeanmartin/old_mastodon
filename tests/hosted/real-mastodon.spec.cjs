@@ -11,6 +11,7 @@ const ready = {
   v0: page => page.locator('.dashboard__current-user__username'),
   v1: page => page.locator('.compose-form textarea').last(),
   v2: page => page.locator('.compose-form textarea').last(),
+  v3: page => page.locator('.compose-form textarea').last(),
   v4: page => page.locator('.compose-form textarea').last(),
   'v4.3': page => page.locator('.compose-form textarea').last(),
   'v4.7': page => page.locator('.compose-form textarea').last(),
@@ -56,14 +57,17 @@ test('runbook step 4: one sign-in on the server, no Authorize screen, every vers
   await page.getByRole('button', { name: 'Post', exact: true }).click();
   await expect(page.getByText(text, { exact: true }).first()).toBeVisible();
 
-  // 4.2 Other versions sign in with just a redirect: no login, no Authorize screen.
-  for (const version of ['v1', 'v5', 'v0']) {
+  // 4.2 All eight versions are signed in already (one sign-in for the whole
+  // site, kept by "Stay signed in"): no trip to the server at all.
+  const signedIn = seen.authorize.length;
+  for (const version of Object.keys(ready)) {
     const other = await context.newPage();
     await other.goto(`${version}/`);
-    await expect(ready[version](other)).toBeVisible();
+    await expect(ready[version](other), version).toBeVisible();
     await other.close();
   }
   expect(seen.login).toBe(1);
+  expect(seen.authorize.length, 'no version went back to the server').toBe(signedIn);
   expect(seen.authorize.every(status => status === 302), `authorization pages: ${seen.authorize}`).toBe(true);
 
   // 4.3 Signing out shows the sign-in screen with the server filled in, and
@@ -79,20 +83,20 @@ test('runbook step 4: one sign-in on the server, no Authorize screen, every vers
   expect(errors).toEqual([]);
 });
 
-test('shared_sign_in: one sign-in covers other versions and tabs, with no redirect at all', async ({ context, page }) => {
-  // The rehearsal serves the runbook's default config (shared_sign_in false);
-  // this test turns the option on for its browser only.
+test('shared_sign_in off: a new tab signs in with just a redirect (nothing to click)', async ({ context, page }) => {
+  // The runbook's default is on; this test turns it off for its browser only.
   const config = JSON.parse(readFileSync('docker/hosted-mode/generated/old-mastodon.json', 'utf8'));
-  await context.route('**/old_mastodon/old-mastodon.json', route => route.fulfill({ json: { ...config, shared_sign_in: true } }));
+  await context.route('**/old_mastodon/old-mastodon.json', route => route.fulfill({ json: { ...config, shared_sign_in: false } }));
   const seen = watchServer(context);
   await page.goto('v4.7/');
   await logInOnServer(page);
   await expect(ready['v4.7'](page)).toBeVisible();
-  const authorizations = seen.authorize.length;
   const other = await context.newPage();
   await other.goto('v2/');
   await expect(ready.v2(other)).toBeVisible();
-  expect(seen.authorize.length, 'no trip to the server for the second version').toBe(authorizations);
+  expect(seen.login, 'logged in on the server only once').toBe(1);
+  expect(seen.authorize.every(status => status === 302), `authorization pages: ${seen.authorize}`).toBe(true);
+  expect(await other.evaluate(() => localStorage.getItem('old-mastodon:signin')), 'nothing kept after the tab').toBeNull();
 });
 
 test('push notifications: the runbook\'s app allows them and the real server stores the subscription', async ({ context, page }) => {

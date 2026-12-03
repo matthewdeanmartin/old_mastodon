@@ -13,12 +13,13 @@ function watchTokenRequests(page) {
   page.on('request', request => { if (request.url() === `${origin}/oauth/token`) exchanges.push(request.url()); });
   return exchanges;
 }
-const pendingKey = version => `old-mastodon:${version}:oauth`;
+// One sign-in in progress per tab, for the whole site (apps/adapter-auth/signin.mjs).
+const pendingKey = () => 'old-mastodon:oauth';
 const sessionKey = version => `old-mastodon:${version}:session`;
 async function setPending(page, version, pending) {
   await page.goto(`${version}/`);
   await page.evaluate(([key, value]) => sessionStorage.setItem(key, JSON.stringify(value)), [pendingKey(version), {
-    origin, redirect_uri: `${site}/${version}/`, verifier: 'v'.repeat(64), client_id: 'id', client_secret: 'secret', ...pending,
+    origin, redirect_uri: `${site}/signed-in/`, returnTo: `${site}/${version}/`, verifier: 'v'.repeat(64), client_id: 'id', client_secret: 'secret', ...pending,
   }]);
 }
 async function expectSignInScreen(page, version, message) {

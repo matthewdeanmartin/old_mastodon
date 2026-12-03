@@ -43,6 +43,7 @@
   "old_mastodon.sign_in.choose_version": "اختر إصدارًا آخر",
   "old_mastodon.sign_in.instance": "خادم Mastodon الخاص بك",
   "old_mastodon.sign_in.password_note": "ستسجّل الدخول على صفحة خادمك. لن تصل كلمة مرورك إلى هذا الموقع.",
+  "old_mastodon.sign_in.stay": "ابقَ مسجّل الدخول على هذا المتصفح",
   "old_mastodon.sign_in.submit": "تسجيل الدخول",
   "old_mastodon.sign_in.subtitle": "Mastodon كما بدا في الإصدار {version}.",
   "old_mastodon.sign_in.browse": "ألقِ نظرة دون تسجيل الدخول",

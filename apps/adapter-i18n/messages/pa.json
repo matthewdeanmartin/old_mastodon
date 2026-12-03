@@ -43,6 +43,7 @@
   "old_mastodon.sign_in.choose_version": "ਕੋਈ ਹੋਰ ਵਰਜਨ ਚੁਣੋ",
   "old_mastodon.sign_in.instance": "ਤੁਹਾਡਾ Mastodon ਸਰਵਰ",
   "old_mastodon.sign_in.password_note": "ਤੁਸੀਂ ਆਪਣੇ ਸਰਵਰ ਦੇ ਸਫ਼ੇ ਉੱਤੇ ਲਾਗਇਨ ਕਰੋਗੇ। ਤੁਹਾਡਾ ਪਾਸਵਰਡ ਇਸ ਸਾਈਟ ਨੂੰ ਕਦੇ ਨਹੀਂ ਦਿੱਤਾ ਜਾਂਦਾ।",
+  "old_mastodon.sign_in.stay": "ਇਸ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਸਾਈਨ ਇਨ ਰਹੋ",
   "old_mastodon.sign_in.submit": "ਲਾਗਇਨ ਕਰੋ",
   "old_mastodon.sign_in.subtitle": "Mastodon ਜਿਵੇਂ ਵਰਜਨ {version} ਵਿੱਚ ਦਿਖਦਾ ਸੀ।",
   "old_mastodon.sign_in.browse": "ਸਾਈਨ ਇਨ ਕੀਤੇ ਬਿਨਾਂ ਵੇਖੋ",

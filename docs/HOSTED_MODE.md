@@ -18,8 +18,10 @@ and put one small file next to the site.
 - They open, for example, `https://old.example.social/old_mastodon/v4.7/`.
 - If they're logged in to your server in that browser, they are signed in after
   a redirect. If not, they get your server's normal login page first.
-- **Sign out** returns them to Old Mastodon's sign-in screen, with your server
-  filled in. It doesn't sign them straight back in.
+- One sign-in covers every version: switching versions doesn't sign in again.
+- **Sign out** (in any version) signs them out of all of them, and returns them
+  to Old Mastodon's sign-in screen with your server filled in. It doesn't sign
+  them straight back in.
 - They can still type another server's address there; that uses the ordinary
   sign-in, with its Authorize screen.
 - Their column layout and other interface settings are kept in their browser,
@@ -70,11 +72,10 @@ Paste the following, with your site's address in `site`:
 
 ```ruby
 site = 'https://old.example.social/old_mastodon'
-versions = %w[v0 v1 v2 v3 v4 v4.3 v4.7 v5]
 app = Doorkeeper::Application.create!(
   name: 'Old Mastodon',
   website: "#{site}/",
-  redirect_uri: versions.map { |v| "#{site}/#{v}/" }.join("\n"),
+  redirect_uri: "#{site}/signed-in/",
   scopes: 'read write follow push',
   superapp: true
 )
@@ -91,8 +92,9 @@ What this does:
 - `superapp: true` tells Mastodon to skip its Authorize screen for this app.
   Mastodon's own web app uses the same flag. Without it, each user sees the
   Authorize screen once; Mastodon then remembers their approval of this app.
-- The redirect addresses limit where Mastodon will send sign-ins for this app.
-  Only list addresses you serve. Each must match exactly, including the
+- The redirect address is where Mastodon sends sign-ins for this app: one page
+  (`signed-in/`) that every version signs in through, which then returns people
+  to the version they came from. It must match exactly, including the
   trailing `/`.
 - Users see the app as "Old Mastodon" under **Preferences → Account →
   Authorized apps**. As with Mastodon's own web app, they can't revoke a
@@ -110,7 +112,7 @@ folders, so it is served at
   "client_id": "paste client_id here",
   "client_secret": "paste client_secret here",
   "auto_sign_in": true,
-  "shared_sign_in": false
+  "shared_sign_in": true
 }
 ```
 
@@ -119,7 +121,7 @@ folders, so it is served at
 | `server` | Your Mastodon server's address: `https://` and the domain, nothing else. |
 | `client_id`, `client_secret` | From step 2. |
 | `auto_sign_in` | `true` (default): open the server's sign-in straight away. `false`: show the sign-in screen with your server filled in, and sign in when the user clicks **Sign in**. That screen is also where people can turn on browser notifications, so choose `false` if you want to offer them. |
-| `shared_sign_in` | `false` (default): each version and tab signs in on its own, which with a superapp is just a redirect. `true`: one sign-in is shared by all versions and tabs in that browser until the user signs out. See below. |
+| `shared_sign_in` | Whether "Stay signed in on this browser" on the sign-in screen starts ticked. `true` (default): one sign-in covers every version and tab in that browser until the user signs out. `false`: the sign-in lasts while the tab is open (still shared by every version in that tab). Users can change it either way. See below. |
 
 The `client_secret` isn't really secret here. Every visitor's browser downloads
 this file, just as each browser holds its own secret in the ordinary sign-in.
@@ -128,25 +130,30 @@ The redirect addresses from step 2 are what protect your users.
 Keep the file out of long-lived caches (or set a short cache time), so that
 changes reach users.
 
-### Should I turn on `shared_sign_in`?
+### Should `shared_sign_in` be on?
 
-- **Off (default).** Each tab keeps its sign-in only while it's open, which is
-  the same as on GitHub Pages. With a superapp, a new tab or version just costs
-  a redirect.
-- **On.** Users switch versions and open tabs without any redirect. The cost is
-  that the access token stays in the browser's local storage after the tab
-  closes, until the user signs out. On a shared or public computer, that means
-  the next person could use the account if the first one didn't sign out.
-  Signing out in any version ends the shared sign-in. A token that stops working
-  (revoked, or the user signed out elsewhere) is dropped automatically, and the
-  user is signed in again.
+Every version always shares one sign-in; this only sets how long it lasts by
+default.
+
+- **On (default, like the public copy).** Users sign in once per browser; every
+  version and tab is then signed in, as on Mastodon's own website. The access
+  token stays in the browser's local storage until they sign out. On a shared
+  or public computer, the next person could use the account if the first one
+  didn't sign out, so they can untick the box there.
+- **Off.** The sign-in lasts while the tab is open. A new tab costs a redirect
+  (with a superapp, nothing to click).
+
+Signing out in any version ends the sign-in everywhere in that browser and
+revokes the token on your server. A token that stops working (revoked, or the
+user signed out elsewhere) is dropped automatically.
 
 ## 4. Check it
 
 1. In a browser where you're logged in to your Mastodon server, open
    `https://old.example.social/old_mastodon/v4.7/`. You should land in the
    interface without seeing an Authorize screen.
-2. Try a few other versions, such as `v1/` and `v5/`.
+2. Open the other versions (`v0/` to `v5/`). They should all be signed in
+   already, without going to your server.
 3. Sign out from the interface's menu. You should see the sign-in screen with
    your server filled in, not be signed straight back in.
 4. In a private window, open a version. You should get your server's normal
@@ -163,12 +170,15 @@ in your browser."
 ## 6. Changing or removing it
 
 - **New versions of Old Mastodon:** rebuild (step 1) and copy `dist/` again,
-  keeping your `old-mastodon.json`. If a release adds a version folder, add its
-  address to the app:
+  keeping your `old-mastodon.json`. New version folders need nothing on your
+  server: every version signs in through the same `signed-in/` page.
+- **An app registered before the shared sign-in** (its redirect addresses were
+  one per version): add the `signed-in/` page, or sign-in fails with "The
+  redirect uri included is not valid":
 
   ```ruby
   app = Doorkeeper::Application.find_by!(name: 'Old Mastodon', superapp: true)
-  app.update!(redirect_uri: app.redirect_uri + "\nhttps://old.example.social/old_mastodon/vNEW/")
+  app.update!(redirect_uri: app.redirect_uri + "\nhttps://old.example.social/old_mastodon/signed-in/")
   ```
 
 - **Back to the ordinary sign-in:** delete `old-mastodon.json`. The site then
@@ -186,7 +196,7 @@ in your browser."
 | What you see | Likely cause |
 |---|---|
 | The ordinary sign-in screen with `mastodon.social` filled in | `old-mastodon.json` isn't found or isn't valid. Open its address in a browser: it must load as JSON. The browser console says why a file was ignored. |
-| Mastodon says "The redirect uri included is not valid" | The page's address isn't in the app's redirect list exactly. Check `https` vs `http`, the path, and the trailing `/`. |
+| Mastodon says "The redirect uri included is not valid" | The app's redirect address isn't exactly `https://old.example.social/old_mastodon/signed-in/` (check `https` vs `http`, the path, the trailing `/`), or the app was registered before the shared sign-in (see step 6). |
 | Mastodon says "Client authentication failed" or the sign-in fails after the redirect | `client_id` or `client_secret` doesn't match the app. Print them again: `Doorkeeper::Application.find_by!(name: 'Old Mastodon').then { puts _1.uid, _1.secret }`. |
 | The Authorize screen still appears | The app isn't a superapp: `app.update!(superapp: true)`. |
 | A user is signed straight back in after signing out | Shouldn't happen. Signing out turns off automatic sign-in for that tab. If it does, please report it with the version and browser. |
@@ -196,13 +206,14 @@ in your browser."
 
 **Old Mastodon's side.** Each version loads `../old-mastodon.json` when it
 starts. Without the file, nothing changes: the public GitHub Pages copy has no
-such file. With it, a sign-in to the configured server uses your app instead of
-registering a new one (the ordinary sign-in registers a new app each time,
-through `POST /api/v1/apps`), and, with `auto_sign_in`, starts right away.
-The sign-in itself is unchanged: OAuth 2 with PKCE, so Old Mastodon never sees
-a password, and afterwards it talks only to your server's public REST API with
-the access token. Signing out ends the sign-in in that tab (and the shared one,
-if `shared_sign_in` is on) and turns off this browser's notifications.
+such file. With it, a sign-in to the configured server uses your app (the
+ordinary sign-in registers one app per server through `POST /api/v1/apps`, and
+reuses it), and, with `auto_sign_in`, starts right away. The sign-in is OAuth 2
+with PKCE, so Old Mastodon never sees a password, and afterwards it talks only
+to your server's public REST API with the access token. Every version shares
+one sign-in: all of them sign in through the `signed-in/` page, which returns
+people to the version they started from. Signing out ends it for every version,
+revokes the token on your server, and turns off this browser's notifications.
 
 **Mastodon's side.** Mastodon's OAuth server is the Doorkeeper library.
 Mastodon configures Doorkeeper to skip the Authorize screen for applications

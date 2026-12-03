@@ -43,6 +43,7 @@
   "old_mastodon.sign_in.choose_version": "অন্য একটি সংস্করণ বেছে নিন",
   "old_mastodon.sign_in.instance": "আপনার Mastodon সার্ভার",
   "old_mastodon.sign_in.password_note": "আপনি নিজের সার্ভারের পৃষ্ঠায় লগইন করবেন। আপনার পাসওয়ার্ড কখনো এই সাইটকে দেওয়া হয় না।",
+  "old_mastodon.sign_in.stay": "এই ব্রাউজারে সাইন ইন থাকুন",
   "old_mastodon.sign_in.submit": "লগইন করুন",
   "old_mastodon.sign_in.subtitle": "{version} সংস্করণে Mastodon দেখতে যেমন ছিল।",
   "old_mastodon.sign_in.browse": "সাইন ইন না করে দেখুন",

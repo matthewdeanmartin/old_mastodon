@@ -43,6 +43,7 @@
   "old_mastodon.sign_in.choose_version": "کوئی دوسرا ورژن منتخب کریں",
   "old_mastodon.sign_in.instance": "آپ کا Mastodon سرور",
   "old_mastodon.sign_in.password_note": "آپ اپنے سرور کے صفحے پر لاگ اِن کریں گے۔ آپ کا پاس ورڈ اس سائٹ کو کبھی نہیں دیا جاتا۔",
+  "old_mastodon.sign_in.stay": "اس براؤزر پر سائن ان رہیں",
   "old_mastodon.sign_in.submit": "لاگ اِن کریں",
   "old_mastodon.sign_in.subtitle": "Mastodon جیسا ورژن {version} میں دکھتا تھا۔",
   "old_mastodon.sign_in.browse": "سائن اِن کیے بغیر دیکھیں",

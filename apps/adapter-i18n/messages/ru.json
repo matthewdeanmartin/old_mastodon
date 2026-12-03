@@ -43,6 +43,7 @@
   "old_mastodon.sign_in.choose_version": "Выбрать другую версию",
   "old_mastodon.sign_in.instance": "Ваш сервер Mastodon",
   "old_mastodon.sign_in.password_note": "Вы войдёте на странице своего сервера. Этот сайт не получит ваш пароль.",
+  "old_mastodon.sign_in.stay": "Оставаться в системе в этом браузере",
   "old_mastodon.sign_in.submit": "Войти",
   "old_mastodon.sign_in.subtitle": "Mastodon таким, каким он был в версии {version}.",
   "old_mastodon.sign_in.browse": "Посмотреть без входа",

@@ -43,6 +43,7 @@
   "old_mastodon.sign_in.choose_version": "เลือกเวอร์ชันอื่น",
   "old_mastodon.sign_in.instance": "เซิร์ฟเวอร์ Mastodon ของคุณ",
   "old_mastodon.sign_in.password_note": "คุณจะเข้าสู่ระบบบนหน้าของเซิร์ฟเวอร์คุณเอง เว็บไซต์นี้จะไม่ได้รับรหัสผ่านของคุณ",
+  "old_mastodon.sign_in.stay": "คงการลงชื่อเข้าใช้ไว้ในเบราว์เซอร์นี้",
   "old_mastodon.sign_in.submit": "เข้าสู่ระบบ",
   "old_mastodon.sign_in.subtitle": "หน้าตาของ Mastodon ในเวอร์ชัน {version}",
   "old_mastodon.sign_in.browse": "ดูโดยไม่ต้องลงชื่อเข้าใช้",

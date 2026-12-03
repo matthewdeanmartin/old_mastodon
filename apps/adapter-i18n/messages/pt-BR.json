@@ -43,6 +43,7 @@
   "old_mastodon.sign_in.choose_version": "Escolher outra versão",
   "old_mastodon.sign_in.instance": "Seu servidor Mastodon",
   "old_mastodon.sign_in.password_note": "Você vai entrar na página do seu próprio servidor. Sua senha nunca é compartilhada com este site.",
+  "old_mastodon.sign_in.stay": "Continuar conectado neste navegador",
   "old_mastodon.sign_in.submit": "Entrar",
   "old_mastodon.sign_in.subtitle": "Veja como era o Mastodon na versão {version}.",
   "old_mastodon.sign_in.browse": "Dar uma olhada sem entrar",

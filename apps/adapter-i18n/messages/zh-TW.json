@@ -43,6 +43,7 @@
   "old_mastodon.sign_in.choose_version": "選擇其他版本",
   "old_mastodon.sign_in.instance": "你的 Mastodon 伺服器",
   "old_mastodon.sign_in.password_note": "你會在自己的伺服器頁面登入。本站不會收到你的密碼。",
+  "old_mastodon.sign_in.stay": "在此瀏覽器上保持登入",
   "old_mastodon.sign_in.submit": "登入",
   "old_mastodon.sign_in.subtitle": "Mastodon 在 {version} 版本時的樣子。",
   "old_mastodon.sign_in.browse": "不用登入，隨意看看",

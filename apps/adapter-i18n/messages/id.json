@@ -43,6 +43,7 @@
   "old_mastodon.sign_in.choose_version": "Pilih versi lain",
   "old_mastodon.sign_in.instance": "Server Mastodon Anda",
   "old_mastodon.sign_in.password_note": "Anda akan masuk di halaman server Anda sendiri. Kata sandi Anda tidak pernah dibagikan ke situs ini.",
+  "old_mastodon.sign_in.stay": "Tetap masuk di peramban ini",
   "old_mastodon.sign_in.submit": "Masuk",
   "old_mastodon.sign_in.subtitle": "Tampilan Mastodon pada versi {version}.",
   "old_mastodon.sign_in.browse": "Lihat-lihat tanpa masuk",

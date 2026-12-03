@@ -43,6 +43,7 @@
   "old_mastodon.sign_in.choose_version": "வேறொரு பதிப்பைத் தேர்ந்தெடுக்கவும்",
   "old_mastodon.sign_in.instance": "உங்கள் Mastodon சேவையகம்",
   "old_mastodon.sign_in.password_note": "உங்கள் சேவையகத்தின் பக்கத்தில்தான் உள்நுழைவீர்கள். உங்கள் கடவுச்சொல் இந்தத் தளத்துக்கு ஒருபோதும் வழங்கப்படாது.",
+  "old_mastodon.sign_in.stay": "இந்த உலாவியில் உள்நுழைந்தே இருக்கவும்",
   "old_mastodon.sign_in.submit": "உள்நுழை",
   "old_mastodon.sign_in.subtitle": "{version} பதிப்பில் இருந்த Mastodon தோற்றம்.",
   "old_mastodon.sign_in.browse": "உள்நுழையாமல் பாருங்கள்",

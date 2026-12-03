@@ -43,6 +43,7 @@
   "old_mastodon.sign_in.choose_version": "다른 버전 선택",
   "old_mastodon.sign_in.instance": "내 Mastodon 서버",
   "old_mastodon.sign_in.password_note": "내 서버의 페이지에서 로그인하게 됩니다. 이 사이트에는 비밀번호가 전달되지 않습니다.",
+  "old_mastodon.sign_in.stay": "이 브라우저에서 로그인 상태 유지",
   "old_mastodon.sign_in.submit": "로그인",
   "old_mastodon.sign_in.subtitle": "Mastodon {version} 버전의 모습입니다.",
   "old_mastodon.sign_in.browse": "로그인하지 않고 둘러보기",

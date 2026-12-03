@@ -43,6 +43,7 @@
   "old_mastodon.sign_in.choose_version": "వేరే వెర్షన్‌ను ఎంచుకోండి",
   "old_mastodon.sign_in.instance": "మీ Mastodon సర్వర్",
   "old_mastodon.sign_in.password_note": "మీ సర్వర్ పేజీలోనే లాగిన్ చేస్తారు. మీ పాస్‌వర్డ్ ఈ సైట్‌కు ఎప్పుడూ అందదు.",
+  "old_mastodon.sign_in.stay": "ఈ బ్రౌజర్‌లో సైన్ ఇన్ అయి ఉండండి",
   "old_mastodon.sign_in.submit": "లాగిన్ చేయండి",
   "old_mastodon.sign_in.subtitle": "{version} వెర్షన్‌లో Mastodon కనిపించిన తీరు.",
   "old_mastodon.sign_in.browse": "సైన్ ఇన్ చేయకుండా చూడండి",

@@ -62,6 +62,19 @@ smoke test. The owner authorizes commits per batch only (message style
    semver (`apps/v4.3/yarn.lock`), referrer policy, missing loading/oops images,
    SECURITY.md.
 
+## One sign-in for the whole site (2026-12-03, uncommitted)
+
+apps/adapter-auth/signin.mjs: shared sign-in (localStorage with "Stay signed in",
+default on; sessionStorage otherwise), one app per server remembered
+(old-mastodon:apps), one callback page site/signed-in/ (forwards to
+pending.returnTo, same-site only), pending key old-mastodon:oauth. The 8
+session.js are generated from one template (kept identical; see
+tests/unit/session-parity.test.mjs). Logout revokes the token and clears every
+version's copy; v1's two inline logout links now call it. Hosted runbook: one
+redirect address (signed-in/), shared_sign_in = default of the checkbox (true),
+upgrade note. Rehearsal opens all 8 versions after one sign-in.
+Next: Part 2, Browser settings / Server settings pages per version.
+
 ## Tests switched off for the mastodon_mock lock bug (2026-12-03)
 
 mastodon_mock answers some writes with 500 "database is locked" during the full

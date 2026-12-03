@@ -70,6 +70,12 @@ compare `dist/v4.3/meta.json` (or `dist/v4.7/packages.json`, `dist/v5/packages.j
   after the new hostile-content test found that a hostile server could run
   script in v4.3 through a bio or profile field (v4.3–v5 relied on the server to
   sanitize). `tests/e2e/hostile-content.spec.cjs` checks all eight versions.
+- One sign-in serves every version (`apps/adapter-auth/signin.mjs`). With "Stay
+  signed in on this browser" (the default) the token is kept in localStorage until
+  sign-out, as Mastodon's own website keeps you logged in; unticked, it lasts for
+  the tab. Signing out revokes the token on the server and clears it everywhere.
+  The sign-in callback page (`signed-in/`) only forwards to pages of this site
+  and sends no referrer.
 - The access token is sent only to the signed-in server, never in URLs; the
   streaming connection uses the WebSocket protocol header, as Mastodon requires.
 - Sign-in uses OAuth with PKCE and a state check. The sign-in code is the same

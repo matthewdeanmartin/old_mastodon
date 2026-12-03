@@ -19,12 +19,14 @@ you through **your server being up to date**, whichever interface you use here.
 
 Reviewed on 2026-12-02 against Mastodon's changelogs (2.5–5.0) and release
 notes (1.6.1–2.4). Only fixes in the web interface's own code apply here. v4.3
-(4.3.23), v4.7 (4.7.7) and v5 (5.0.0) already contain every relevant fix.
+(4.3.23) and v5 (5.0.0) already contain every relevant fix; v4.7 (4.7.7) has
+all but one, backported below.
 
 | Fix | Upstream | Applies to | Change here |
 |---|---|---|---|
 | Replies that point at each other hung the thread view (a malicious server could freeze the tab) | #17041, 3.4 | v2 | Ported the upstream fix. |
 | Emoji replacement scanned raw HTML, so crafted markup could end up inside an attribute (XSS risk) | #20640, 3.5/4.0 | v1, v2 | Emoji output is sanitized again with DOMPurify. |
+| A custom emoji whose animated image fails to load was re-requested endlessly (a server could make tabs flood it) | #40884, 5.0.0 | v4.7 | Ported the upstream fix. |
 | Link-preview embed code could carry script (XSS) | CVE-2023-36459, fixed on servers | v1–v4 | Embed HTML is reduced to a plain `https` iframe before display, even if a server sends it unsanitized. |
 
 Regression tests for the thread and embed fixes: `tests/e2e/security.spec.cjs`
@@ -45,14 +47,12 @@ the version ranges each release already declares. No major upgrades.
   What remains in the browser bundle: one `@babel/runtime@7.0.0` pinned exactly by
   react-swipeable-views (a regular-expression helper it does not use). The many
   other advisories are in 4.3's Webpack toolchain, which this project never runs.
-- **v4.7** (4.7.7, checked 2026-12-02): of the 119 packages in its browser
-  bundle, only axios has advisories. 4.7.7 pins it to exactly `1.19.0`; the fixes
-  are in 1.20.0, so there is no fixed version inside the declared range and the
-  lockfile is unchanged. Most of the twelve advisories concern axios's Node
-  adapters (HTTP/2, proxies, Node HTTP), which a browser never uses; the rest are
-  prototype-pollution gadgets that need a separate pollution bug to matter.
-  Moving the pin to the newest 1.x (as v4.3 has) is the owner's call. core-js 2
-  and intersection-observer are flagged only as deprecated.
+- **v4.7** (4.7.7): 4.7.7 pins axios to exactly `1.19.0`, which has twelve
+  advisories fixed in 1.20.0. On 2026-12-02 the pin in `apps/v4.7/package.json`
+  was moved to `1.21.1` (the version 5.0.0 ships; 1.22.0 is still inside Yarn's
+  new-release quarantine). After that, none of the packages in its browser bundle
+  has a known advisory; core-js 2 and intersection-observer are flagged only as
+  deprecated.
 - **v5** (5.0.0): none of the 123 packages in its browser bundle has a known
   advisory; the workspace's 22 advisories are all in build tooling.
 

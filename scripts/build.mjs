@@ -51,6 +51,10 @@ cpSync('LICENSE', 'dist/LICENSE');
 cpSync('site/index.html', 'dist/index.html');
 cpSync('site/picker.css', 'dist/picker.css');
 cpSync('site/previews', 'dist/previews', { recursive: true });
+// The landing page's elephant: the waving one from 4.x's empty screens, with
+// its light-theme ground shadow darkened for the dark page.
+writeFileSync('dist/elephant.svg', readFileSync('upstream/v4.7/app/javascript/images/elephant_ui.svg', 'utf8')
+  .replace('var(--color-shadow, #f2f2f7)', 'rgba(0,0,0,.35)'));
 // Landing page: languages are the files in site/messages (English is the source).
 const siteLanguages={name:'site-languages',setup(builder) {
   builder.onResolve({filter:/^old-mastodon:site-languages$/},()=>({path:'site-languages',namespace:'site-languages'}));

@@ -167,6 +167,7 @@
     "mastodon/actions/markers.ts": "Send page-close timeline markers to the selected server instead of this static site.",
     "mastodon/actions/settings.js": "Persist settings through the account-scoped local adapter instead of the private /api/web/settings endpoint.",
     "mastodon/api.ts": "Fill in fields newer Mastodon versions always send (empty tagged_collections, card authors) so posts from older servers still load.",
+    "mastodon/components/emoji/index.tsx": "Backport of upstream #40884 (5.0.0): fall back to the static image when a custom emoji fails to load, instead of re-requesting it forever.",
     "mastodon/components/gif.tsx": "Load images such as /loading.gif and /oops.gif from this app's folder instead of the site root.",
     "mastodon/components/modal_root.jsx": "Keep the modal's Back entry in browser history state, which hash routing cannot store; otherwise dialogs close as soon as they open.",
     "mastodon/components/router.tsx": "Use hash routing so routes survive reloads on GitHub Pages, which has no server-side routing.",

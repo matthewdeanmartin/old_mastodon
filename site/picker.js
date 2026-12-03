@@ -83,6 +83,8 @@ const showPreview = version => {
   previewImage.hidden = false;
   previewCaption.textContent = previewImage.alt;
 };
+// Start with the classic look rather than an empty frame.
+if (matchMedia('(hover:hover) and (min-width:701px)').matches) showPreview('v1');
 for (const card of document.querySelectorAll('.card[data-preview]')) {
   card.addEventListener('mouseenter', () => showPreview(card.dataset.preview));
   card.addEventListener('focus', () => showPreview(card.dataset.preview));

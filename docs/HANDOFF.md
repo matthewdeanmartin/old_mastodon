@@ -12,8 +12,11 @@ ops/UPSTREAM_UPDATES.md first.
 Landing page is now 2 rows of 4 cards; v4.7 card strings translated into all
 languages. `quotes_count` default added to v4.7 and v5 `server-defaults.js`
 (boost count showed NaN without it). Tests: `tests/e2e/v4.7-features.spec.cjs`
-(the mock lacks `quote_approval`, so that test adds it). Open: owner's call on
-the axios pin (SECURITY.md), owner live check on mastodon.social.
+(the mock lacks `quote_approval`, so that test adds it). axios pin moved to 1.21.1 and
+upstream #40884 (emoji request loop) backported; SECURITY.md has both. Landing
+page restyled for desktop: two-column hero with 4.x's waving elephant (copied
+from upstream/v4.7 by the build, shadow darkened), card hover/chevron, v1
+preview shown by default. Open: owner live check on mastodon.social.
 
 Items 1–5 below were committed by the owner (`84fd9d2`, `aa45a68` "0.1").
 Uncommitted since then: the v0 hashtag feed (item 2) and a fix for a flaky v0

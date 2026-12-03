@@ -55,6 +55,30 @@
         "public/oops.png"
       ]
     },
+    "v4.7": {
+      "tag": "v4.7.7",
+      "commit": "9ba2d5bba7c5bc09846951e4d0423a74fb7eecb2",
+      "paths": [
+        "app/javascript",
+        "package.json",
+        "yarn.lock",
+        ".yarnrc.yml",
+        "streaming/package.json",
+        "vite.config.mts",
+        "config/vite",
+        "config/formatjs-formatter.js",
+        "tsconfig.json",
+        ".browserslistrc",
+        "LICENSE",
+        "public/emoji",
+        "public/sounds",
+        "public/ocr",
+        "public/loading.gif",
+        "public/loading.png",
+        "public/oops.gif",
+        "public/oops.png"
+      ]
+    },
     "v5": {
       "tag": "v5.0.0",
       "commit": "0406ba23be3de39ca5b0383ce83916e4b8645036",

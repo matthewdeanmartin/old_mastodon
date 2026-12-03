@@ -2,6 +2,7 @@
 install:
 	npm ci
 	npm run install:v4.3
+	npm run install:v4.7
 	npm run install:v5
 build:
 	npm run build

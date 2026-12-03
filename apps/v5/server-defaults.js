@@ -1,7 +1,9 @@
 // Mastodon's newer web apps read some fields without checking they exist:
-// `tagged_collections` on posts (5.0) and `authors` on link cards (4.3+).
-// Servers older than those releases leave them out, which stops posts from
-// loading at all. Fill in empty lists, changing nothing a server did send.
+// `tagged_collections` on posts (5.0), `quotes_count` on posts (4.5+; added to
+// the boost count, which shows NaN without it) and `authors` on link cards
+// (4.3+). Servers older than those releases leave them out, which can stop
+// posts from loading at all. Fill in empty values, changing nothing a server
+// did send.
 const isPost = value => 'account' in value && 'visibility' in value && 'content' in value;
 const isLinkCard = value => 'url' in value && 'provider_name' in value;
 
@@ -10,6 +12,7 @@ export function withServerDefaults(value) {
     value.forEach(withServerDefaults);
   } else if (value && typeof value === 'object') {
     if (isPost(value) && !Array.isArray(value.tagged_collections)) value.tagged_collections = [];
+    if (isPost(value) && typeof value.quotes_count !== 'number') value.quotes_count = 0;
     if (isLinkCard(value) && !Array.isArray(value.authors)) value.authors = [];
     // Streaming messages carry their post or notification as a JSON string.
     if (typeof value.event === 'string' && typeof value.payload === 'string' && value.payload.startsWith('{')) {

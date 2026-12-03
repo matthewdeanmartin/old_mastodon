@@ -219,6 +219,14 @@ browser app from the original templates and stylesheet. Basic features only:
 reading, posting, boosts and favourites, paging, browsing without an account.
 Not planned: notifications, mentions, search (they did not exist in 2016).
 
+## Sprint 20 — Mastodon 4.7
+
+Started 2026-12-02. v4.7 (4.7.7) added as an eighth version: quote posts,
+collections and the Featured tab, tested against the mock
+(`tests/e2e/v4.7-features.spec.cjs`). Landing page now 2 rows of 4 cards.
+Open: full browser run, owner live check on mastodon.social, SECURITY.md audit
+of the v4.7 bundle, handoff update.
+
 ## Working rules
 
 After every batch, tell the owner which three sprints come next.

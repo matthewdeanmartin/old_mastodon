@@ -28,7 +28,7 @@ Each version shows its menus in your browser's language when that version of
 Mastodon had a translation for it. The text this site adds is being retranslated;
 see the [translation handoff](ops/TRANSLATION_HANDOFF.md).
 
-Just want a look? v0, v4, v4.3 and v5 can be browsed without an account: use the
+Just want a look? v0, v4, v4.3, v4.7 and v5 can be browsed without an account: use the
 "Just looking?" links on the landing page (mastodon.social), or **Look around
 without signing in** on a version's sign-in screen for any server. v1–v3 always
 need an account, as they did originally.
@@ -65,8 +65,8 @@ maintainer notes are in [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
 
 ## The versions
 
-The baselines are Mastodon releases v1.6.1, v2.9.4, v3.5.19, v4.0.15, v4.3.23
-and v5.0.0.
+The baselines are Mastodon releases v1.6.1, v2.9.4, v3.5.19, v4.0.15, v4.3.23,
+v4.7.7 and v5.0.0.
 Each one is a separate copy of that release's frontend source, not one interface
 adapted to different server APIs.
 
@@ -84,6 +84,7 @@ about 60,000 in v4.
 | v3 | 3.5.19 (2022) | Adds Explore, the profile directory, bookmarks, the audio player, picture-in-picture video and follow suggestions, plus general polish. |
 | v4 | 4.0.15 (2022) | A navigation panel in single-column mode, the new logo, about and privacy-policy pages, a filters UI, choosing which languages to see, and the "interact from your own server" dialog. Visually close to v3, and adds post editing. |
 | v4.3 | 4.3.23 (2024) | Mastodon's big redesign: new icons, a reworked compose box and navigation, and a cleaner, more modern look. Starts in single-column mode, as 4.3 did. |
+| v4.7 | 4.7.7 (2026) | The last 4.x, in the 4.3 design: adds quote posts, collections (shareable lists of accounts), a Featured tab on profiles, "followers you know" and alt-text reminders. |
 | v5 | 5.0.0 (2026) | Mastodon's current redesign: a new navigation sidebar, custom feeds, quote posts and a light theme that follows your system. |
 
 The major visual redesign arrived in Mastodon 4.3 (2024), after the v4.0 baseline.
@@ -99,6 +100,7 @@ gain newer features; anything they can't show links to your server instead.
 | v0–v4 | The goal; in progress. | Not a goal. |
 | v5 | The goal. | Maybe someday: the 5.0 interface for people whose server still runs 4.x. |
 | v4.3 | The goal. | Not a goal. |
+| v4.7 | The goal. | Not a goal. |
 
 ## License
 

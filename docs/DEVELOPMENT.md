@@ -57,6 +57,14 @@ original Webpack 4 build does not run cleanly on current Node, so
 the frontend needs from `config/webpack` (path aliases, SVGR icons, asset files,
 Tesseract files and the build-time emoji table). Its adapters match v5's.
 
+## Mastodon 4.7 (v4.7)
+
+The last 4.x (4.7.7), in the 4.3 design with quote posts, collections and the
+profile Featured tab. 4.4+ uses Vite, so v4.7 is built exactly like v5
+(`apps/v4.7`, `npm run install:v4.7`, `buildVite` in `scripts/build-v5.mjs`). It
+was created by copying the v5 workspace and running `scripts/upgrade-workspace.mjs
+v4.7 v4.7.7`; patches are under `v4.7` in `ops/frontend-patches.json`.
+
 ## Mastodon 5.0 (v5)
 
 v5 is built differently from v1–v4. Mastodon 5.0 uses React 19, TypeScript and
@@ -75,7 +83,7 @@ listed under `v5` in `ops/frontend-patches.json`.
 ## Upstream sources
 
 The six independent source baselines are Mastodon v1.6.1, v2.9.4, v3.5.19,
-v4.0.15, displayed as v1–v4, v4.3.23 as v4.3, and v5.0.0 as v5. Exact commits are recorded in
+v4.0.15, displayed as v1–v4, v4.3.23 as v4.3, v4.7.7 as v4.7, and v5.0.0 as v5. Exact commits are recorded in
 [sources.json](../sources.json). `upstream/` contains untouched frontend source,
 the original dependency locks and build references. Do not install or run those
 historical packages directly. The adaptations live separately under `apps/v1`

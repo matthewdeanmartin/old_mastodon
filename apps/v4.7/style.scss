@@ -1,0 +1,14 @@
+// Sign-in screen and this site's controls. Mastodon's own styles are untouched.
+.login { max-width:420px; margin:12vh auto; padding:24px; font-size:16px; line-height:1.6; color:var(--color-text-primary); }
+.login h1 { font-size:28px; margin-bottom:16px; }
+.login label { display:block; margin:20px 0; }
+.login input { display:block; box-sizing:border-box; padding:12px; width:100%; font:inherit; }
+.login a { color:var(--color-text-secondary); }
+.login [role=alert] { color:var(--color-text-error, #e11d48); }
+.login .button { padding:10px 18px; }
+
+.pages-link-button { background:none; border:0; padding:0; color:inherit; font:inherit; text-decoration:underline; cursor:pointer; }
+.pages-language-select { display:inline-block; }
+.pages-language-select select { max-width:16rem; padding:.25rem; font:inherit; }
+.pages-language-select--compact select { max-width:11rem; padding:0; color:inherit; background:transparent; border:0; border-bottom:1px dotted currentColor; cursor:pointer; }
+.server-only-hint { font-size:0.85em; }

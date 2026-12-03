@@ -10,7 +10,7 @@ const ADAPTER_MESSAGES='apps/adapter-i18n/messages';
 const ADAPTER_PREFIX='old_mastodon.';
 // v4.3 and v5 mirror upstream's app/javascript layout (their own Yarn
 // workspaces); v1–v4 use frontend/.
-export const frontendRoot=version=>['v4.3','v5'].includes(version) ? `apps/${version}/app/javascript` : `apps/${version}/frontend`;
+export const frontendRoot=version=>['v4.3','v4.7','v5'].includes(version) ? `apps/${version}/app/javascript` : `apps/${version}/frontend`;
 
 export function readCatalog(path) {
   const messages={},invalid=[],empty=[];

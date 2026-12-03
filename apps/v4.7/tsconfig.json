@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "allowJs": true,
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "noEmit": true,
+    "strict": true,
+    "isolatedModules": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "types": ["vite/client"],
+    "paths": {
+      "@/*": ["./app/javascript/*"],
+      "mastodon": ["./app/javascript/mastodon"],
+      "mastodon/*": ["./app/javascript/mastodon/*"],
+      "images/*": ["./app/javascript/images/*"],
+      "styles/*": ["./app/javascript/styles/*"]
+    }
+  },
+  "include": ["app/javascript", "*.jsx", "*.js", "vite.config.mts"]
+}

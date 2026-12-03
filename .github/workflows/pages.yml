@@ -45,6 +45,7 @@ jobs:
       - run: npm run report:compatibility
       # Mastodon 4.3 and 5.0 have their own pinned Yarn workspaces; install scripts stay off.
       - run: npm run install:v4.3
+      - run: npm run install:v4.7
       - run: npm run install:v5
       - run: npm run build
       - run: npm run test:unit

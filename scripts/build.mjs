@@ -7,11 +7,11 @@ import { modernCompat } from './modern-compat.mjs';
 import { buildLocales, loadAdapterCatalogs } from './locales.mjs';
 import { buildV0 } from './build-v0.mjs';
 import { buildV43 } from './build-v43.mjs';
-import { buildV5 } from './build-v5.mjs';
+import { buildVite } from './build-v5.mjs';
 const versions = JSON.parse(readFileSync('sources.json', 'utf8')).versions;
 const adapterCatalogs = loadAdapterCatalogs(Object.keys(versions));
 for (const version of Object.keys(versions)) {
-  if (['v0', 'v4.3', 'v5'].includes(version)) continue; // Built separately below.
+  if (['v0', 'v4.3', 'v4.7', 'v5'].includes(version)) continue; // Built separately below.
   const out = `dist/${version}`;
   const app = resolve(`apps/${version}`);
   mkdirSync(`${out}/styles`, { recursive: true });
@@ -45,7 +45,8 @@ for (const version of Object.keys(versions)) {
 }
 await buildV0();
 await buildV43();
-buildV5();
+buildVite('v4.7');
+buildVite('v5');
 cpSync('LICENSE', 'dist/LICENSE');
 cpSync('site/index.html', 'dist/index.html');
 cpSync('site/picker.css', 'dist/picker.css');

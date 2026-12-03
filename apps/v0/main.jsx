@@ -8,11 +8,12 @@ import { api, session } from './api';
 import { restore, signIn, startGuest } from './session';
 import { initializeLocale } from './locale';
 import { t } from '../adapter-i18n/intl.mjs';
+import { defaultServer } from '../hosted/hosted.mjs';
 
 const mount = document.getElementById('app');
 
 function SignIn({ error: initialError = '' }) {
-  const [instance, setInstance] = useState('mastodon.social');
+  const [instance, setInstance] = useState(defaultServer('mastodon.social'));
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState(initialError);
   const submit = async event => {

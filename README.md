@@ -67,7 +67,9 @@ You don't need to install anything; just use the link above. It works in any
 modern desktop or mobile browser.
 
 To host your own copy, build it from source, or deploy it to your own GitHub
-Pages, see [docs/SELF_HOSTING.md](docs/SELF_HOSTING.md). Contributor and
+Pages, see [docs/SELF_HOSTING.md](docs/SELF_HOSTING.md). Mastodon server admins
+can host it for their users with one-step sign-in: see
+[docs/HOSTED_MODE.md](docs/HOSTED_MODE.md). Contributor and
 maintainer notes are in [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
 
 ## The versions

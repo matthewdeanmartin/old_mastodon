@@ -62,6 +62,32 @@ smoke test. The owner authorizes commits per batch only (message style
    semver (`apps/v4.3/yarn.lock`), referrer policy, missing loading/oops images,
    SECURITY.md.
 
+## Contract smoke tests (2026-12-03, uncommitted)
+
+tests/unit/contract-{http,react,adapters,toolchain}.test.mjs + helpers/contract.mjs
+(see docs/DEVELOPMENT.md). Run with npm run test:unit: 125 unit tests, ~3.5 s.
+New dev dependency: jsdom 31.0.1 (happy-dom rejected: DOMPurify passed unsafe
+markup on it). scripts/build-v43.mjs now exports v43Compat for the tests.
+
+## Tier 1 quality gates (2026-12-03, uncommitted)
+
+spec/hosting_automated_test_ideas.md (Tiers 2–3 are proposals only). New:
+tests/unit/session-parity.test.mjs, tests/unit/hosted-config.test.mjs,
+tests/e2e/oauth-edge-cases.spec.cjs, token-containment.spec.cjs,
+hostile-content.spec.cjs. Found a real XSS in v4.3 via hostile bios/fields;
+fixed with apps/adapter-safety/server-data.mjs at every version's boundary
+(api.js normalizeResponse v1–v4, server-defaults.js v4.3–v5, v0 api.js,
+session.js json()). Full run: 63 unit, 262 browser (~7 min).
+
+## Hosted mode (2026-12-03, uncommitted)
+
+For instance admins: `old-mastodon.json` next to the version folders switches
+it on (apps/hosted/hosted.mjs, wired into all eight session.js). Uses the
+admin's pre-registered superapp (no Authorize screen), signs in at once
+(`auto_sign_in`), optional `shared_sign_in` (token in localStorage, checked
+before use, cleared on sign-out). No file = unchanged GitHub Pages behaviour.
+Runbook: docs/HOSTED_MODE.md. Tests: tests/e2e/hosted-mode.spec.cjs.
+
 ## Preferences (2026-12-03, uncommitted)
 
 All seven SPA versions read GET /api/v1/preferences at sign-in (not for guests;

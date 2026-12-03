@@ -1,5 +1,6 @@
 import LanguageSelect from './language-select';
 import {t} from '../adapter-i18n/intl.mjs';
+import { defaultServer } from '../hosted/hosted.mjs';
 import {initializeLocale,locale,messages} from './locale';
 import React from 'react';
 import ReactDOM from 'react-dom';
@@ -13,7 +14,7 @@ import { settingsKey } from './settings';
 
 const mount = document.getElementById('app');
 class SignIn extends React.Component {
-  state = {instance:'mastodon.social',busy:false,error:this.props.error || ''};
+  state = {instance:defaultServer('mastodon.social'),busy:false,error:this.props.error || ''};
   submit = async event => {
     event.preventDefault(); this.setState({busy:true,error:''});
     try { await signIn(this.state.instance); }

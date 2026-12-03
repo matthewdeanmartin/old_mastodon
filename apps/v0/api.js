@@ -1,6 +1,7 @@
 // Mastodon v0 (2016) rendered its pages on the server. This reconstruction reads
 // the same information from today's REST API instead.
 import DOMPurify from 'dompurify';
+import { sanitizeServerData } from '../adapter-safety/server-data.mjs';
 import { t } from '../adapter-i18n/intl.mjs';
 
 export const sessionKey = 'old-mastodon:v0:session';
@@ -24,7 +25,7 @@ export async function api(path, { method = 'GET', body } = {}) {
   if (body && !form) headers['Content-Type'] = 'application/json';
   const response = await fetch(url, { method, headers, body: body && (form ? body : JSON.stringify(body)), signal: AbortSignal.timeout(60000) });
   if (!response.ok) throw new Error(t('old_mastodon.session.request_failed', { status: response.status }));
-  return { data: await response.json(), next: nextMaxId(response.headers.get('link')) };
+  return { data: sanitizeServerData(await response.json()), next: nextMaxId(response.headers.get('link')) };
 }
 
 // Server HTML (posts, bios) is sanitized before display.

@@ -10,6 +10,7 @@ import 'styles/application.scss';
 import './style.scss';
 
 import { t } from '../adapter-i18n/intl.mjs';
+import { defaultServer } from '../hosted/hosted.mjs';
 import LanguageSelect from './language-select';
 import { initializeLocale, locale } from './locale';
 import { startServerLinks } from './server-links';
@@ -22,7 +23,7 @@ const mount = document.getElementById('mastodon');
 const root = createRoot(mount);
 
 function SignIn({ error: initialError = '' }) {
-  const [instance, setInstance] = useState('mastodon.social');
+  const [instance, setInstance] = useState(defaultServer('mastodon.social'));
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState(initialError);
   const submit = async event => {

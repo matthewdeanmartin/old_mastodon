@@ -16,7 +16,7 @@ const js = resolve(app, 'app/javascript');
 const out = resolve('dist/v4.3');
 const appRequire = createRequire(resolve(app, 'package.json'));
 
-function v43Compat() {
+export function v43Compat() {
   return { name: 'v4.3-webpack-compat', setup(builder) {
     const SOURCE_ROOTS = /^(mastodon|images|styles|fonts|material-icons|svg-icons|entrypoints)(\/|$)/;
     const resolveFromSource = (path, kind) => builder.resolve(`./${path}`, { resolveDir: js, kind });

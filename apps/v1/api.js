@@ -3,6 +3,7 @@ import axios from 'axios';
 import { t } from '../adapter-i18n/intl.mjs';
 import DOMPurify from 'dompurify';
 import LinkHeader from './frontend/mastodon/link_header';
+import { sanitizeServerData } from '../adapter-safety/server-data.mjs';
 export const getLinks = response => response.headers.link ? LinkHeader.parse(response.headers.link) : { refs:[] };
 
 // Current servers use opaque string IDs. Sanitize HTML before the old reducers
@@ -12,8 +13,8 @@ function sanitizeEmbed(html) {
   return DOMPurify.sanitize(html, {ALLOWED_TAGS:['iframe'], ALLOWED_ATTR:EMBED_ATTRIBUTES, ALLOWED_URI_REGEXP:/^https:\/\//i});
 }
 
-export function normalizeResponse(value) {
-  if (Array.isArray(value)) return value.map(normalizeResponse);
+function normalize(value) {
+  if (Array.isArray(value)) return value.map(normalize);
   if (!value || typeof value !== 'object') return value;
   return withCompatibilityNotice(Object.fromEntries(Object.entries(value).map(([key, entry]) => {
     if (['content', 'note'].includes(key) && typeof entry === 'string') return [key, DOMPurify.sanitize(entry, {USE_PROFILES:{html:true}})];
@@ -22,9 +23,12 @@ export function normalizeResponse(value) {
     // has not been updated.
     if (key === 'html' && typeof entry === 'string') return [key, sanitizeEmbed(entry)];
     if ((key === 'id' || key.endsWith('_id')) && entry !== null) return [key, String(entry)];
-    return [key, normalizeResponse(entry)];
+    return [key, normalize(entry)];
   })));
 }
+// Every API and streaming response: sanitized first (see
+// ../adapter-safety/server-data.mjs), then normalized for this version.
+export const normalizeResponse = value => normalize(sanitizeServerData(value));
 export default function api(getState) {
   const session = JSON.parse(sessionStorage.getItem('old-mastodon:v1:session'));
   const client = axios.create({baseURL:session.origin, timeout:20000, headers:{Authorization:`Bearer ${getState().getIn(['meta','access_token'], session.token)}`}});

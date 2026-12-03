@@ -62,18 +62,26 @@ compare `dist/v4.3/meta.json` (or `dist/v4.7/packages.json`, `dist/v5/packages.j
 
 ## Hardening already in place
 
-- Post and profile HTML is sanitized with DOMPurify in v1–v4 before display.
+- Every version treats server data as untrusted, since people can sign in to any
+  server. All API and streaming responses pass through one sanitizer
+  (`apps/adapter-safety/server-data.mjs`): post, bio and profile-field HTML is
+  cleaned with DOMPurify, link-card embed code is reduced to plain `https`
+  iframes, and link and image addresses must be `http(s)`. Added 2026-12-03
+  after the new hostile-content test found that a hostile server could run
+  script in v4.3 through a bio or profile field (v4.3–v5 relied on the server to
+  sanitize). `tests/e2e/hostile-content.spec.cjs` checks all eight versions.
 - The access token is sent only to the signed-in server, never in URLs; the
   streaming connection uses the WebSocket protocol header, as Mastodon requires.
-- Sign-in uses OAuth with PKCE and a state check.
+- Sign-in uses OAuth with PKCE and a state check. The sign-in code is the same
+  in every version (enforced by `tests/unit/session-parity.test.mjs`), and
+  `tests/e2e/oauth-edge-cases.spec.cjs` and `token-containment.spec.cjs` check
+  each version.
 - The private `/api/web/*` endpoints (settings, embeds, push) are never called.
 - Referrer policy is `strict-origin-when-cross-origin`: other sites see only the
   site's origin, never paths or sign-in codes.
 
 ## Known limits
 
-- Profile field values are displayed as the server sends them (servers sanitize
-  them).
 - There is no Content-Security-Policy, as GitHub Pages cannot send headers.
 - The dependency versions bundled into each old interface are pinned and are
   not routinely upgraded; `npm audit` covers the shared toolchain.

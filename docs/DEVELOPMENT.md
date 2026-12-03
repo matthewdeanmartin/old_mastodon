@@ -32,6 +32,29 @@ npm run serve
 Open http://127.0.0.1:4187/old_mastodon/v1/ . Browser tests use Playwright and the
 sibling `../mastodon_mock` server. See [local development](../ops/LOCAL_DEVELOPMENT.md).
 
+### Contract smoke tests (no browser)
+
+`npm run test:unit` includes `tests/unit/contract-*.test.mjs`: happy-path checks
+that the code we ship still works with whatever React, axios, DOMPurify and Node
+it runs on. Run them after any dependency or Node upgrade; they take a few
+seconds. They don't re-test Mastodon's own components.
+
+- **contract-http:** each version's request client, with its own installed
+  axios, makes real requests to a tiny local server: token sent, other servers
+  refused, paging, 429 waits, error shapes, sanitized responses.
+- **contract-react:** each version's React (16, 18 or 19) renders our adapter
+  components and a few Mastodon components to HTML.
+- **contract-adapters:** the shared sanitizer, response defaults and normalizing,
+  translation plurals, and the settings storage key (changing it would lose
+  people's saved layouts).
+- **contract-toolchain:** the build scripts on this Node, and (after a build)
+  that every page in `dist/` loads only files the build produced.
+
+`tests/unit/helpers/contract.mjs` compiles each version's real modules with that
+version's own build settings and imports them, with jsdom as the DOM. (happy-dom
+was tried first: DOMPurify passed unsafe markup on it.) The v4.3+ tests need the
+workspaces installed (`make install`).
+
 ## Mastodon 0.1, reconstructed (v0)
 
 v0 is the server-rendered Mastodon of 18 August 2016 (commit `68c93f8b`, the

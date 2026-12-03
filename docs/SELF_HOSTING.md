@@ -9,6 +9,10 @@ The output is static HTML, JavaScript and CSS. No server-side code runs and no
 secrets are compiled in. Each sign-in registers a fresh OAuth app on the chosen
 Mastodon server, with its callback set to the page's own URL.
 
+If you run a Mastodon server and want to host Old Mastodon for its users, with
+sign-in that skips the server address and the Authorize screen, follow
+[HOSTED_MODE.md](HOSTED_MODE.md).
+
 ## Requirements
 
 - Node.js 24 (the version CI uses) and npm.

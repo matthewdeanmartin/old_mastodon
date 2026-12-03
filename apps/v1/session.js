@@ -1,15 +1,19 @@
 import { t } from '../adapter-i18n/intl.mjs';
+import { hostedConfig, hostedSession } from '../hosted/hosted.mjs';
+import { sanitizeServerData } from '../adapter-safety/server-data.mjs';
 const pendingKey = 'old-mastodon:v1:oauth';
 const sessionKey = 'old-mastodon:v1:session';
 export function instanceOrigin(value) {
-  const url = new URL(value.includes('://') ? value : `https://${value}`);
+  let url;
+  try { url = new URL(value.includes('://') ? value : `https://${value}`); } catch { throw new Error(t('old_mastodon.session.https_required')); }
   if (url.username || url.password || url.pathname !== '/' || url.search || url.hash || (url.protocol !== 'https:' && !(url.protocol === 'http:' && ['localhost', '127.0.0.1'].includes(url.hostname)))) throw new Error(t('old_mastodon.session.https_required'));
   return url.origin;
 }
 export async function json(origin, path, options = {}) {
   const response = await fetch(origin + path, { ...options, signal:AbortSignal.timeout(20000), redirect: 'error' });
   if (!response.ok) throw new Error(t('old_mastodon.session.request_failed',{status:response.status}));
-  return response.json();
+  // Server data is untrusted (see ../adapter-safety/server-data.mjs).
+  return sanitizeServerData(await response.json());
 }
 const random = () => Array.from(crypto.getRandomValues(new Uint8Array(32)), n => n.toString(16).padStart(2, '0')).join('');
 export async function signIn(value) {
@@ -18,12 +22,17 @@ export async function signIn(value) {
   const verifier = random(), state = random();
   const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(verifier));
   const challenge = btoa(String.fromCharCode(...new Uint8Array(digest))).replace(/=/g, '').replace(/\+/g, '-').replace(/\//g, '_');
-  const app = await json(origin, '/api/v1/apps', { method:'POST', body:new URLSearchParams({ client_name:'Old Mastodon v1', redirect_uris:redirect_uri, scopes:'read write follow' }) });
-  if (!app.client_id || !app.client_secret) throw new Error(t('old_mastodon.session.invalid_app'));
+  // Hosted mode uses the admin's pre-registered app for its server.
+  const hosted = await hostedConfig();
+  const preset = hosted?.server === origin;
+  const app = preset ? { client_id:hosted.client_id, client_secret:hosted.client_secret } : await json(origin, '/api/v1/apps', { method:'POST', body:new URLSearchParams({ client_name:'Old Mastodon v1', redirect_uris:redirect_uri, scopes:'read write follow' }) });
+  if (!app.client_id || (!preset && !app.client_secret)) throw new Error(t('old_mastodon.session.invalid_app'));
+  hostedSession.signingIn();
   sessionStorage.setItem(pendingKey, JSON.stringify({ origin, redirect_uri, verifier, state, client_id:app.client_id, client_secret:app.client_secret, created:Date.now() }));
   location.assign(`${origin}/oauth/authorize?${new URLSearchParams({ client_id:app.client_id, redirect_uri, response_type:'code', scope:'read write follow', state, code_challenge:challenge, code_challenge_method:'S256' })}`);
 }
 export async function restore() {
+  await hostedConfig();
   const query = new URLSearchParams(location.search);
   if (query.has('code') || query.has('error')) {
     const saved = sessionStorage.getItem(pendingKey);
@@ -33,15 +42,32 @@ export async function restore() {
     const pending = JSON.parse(saved);
     if (query.get('state') !== pending.state || Date.now() - pending.created > 600000) throw new Error(t('old_mastodon.session.verification_failed'));
     if (query.has('error')) throw new Error(t('old_mastodon.session.declined'));
-    const token = await json(pending.origin, '/oauth/token', { method:'POST', body:new URLSearchParams({ grant_type:'authorization_code', code:query.get('code'), client_id:pending.client_id, client_secret:pending.client_secret, redirect_uri:pending.redirect_uri, code_verifier:pending.verifier }) });
+    const token = await json(pending.origin, '/oauth/token', { method:'POST', body:new URLSearchParams({ grant_type:'authorization_code', code:query.get('code'), client_id:pending.client_id, ...(pending.client_secret ? { client_secret:pending.client_secret } : {}), redirect_uri:pending.redirect_uri, code_verifier:pending.verifier }) });
     if (typeof token.access_token !== 'string' || !token.access_token) throw new Error(t('old_mastodon.session.no_token'));
     sessionStorage.setItem(sessionKey, JSON.stringify({ origin:pending.origin, token:token.access_token, scope:token.scope }));
+    await hostedSession.save({ origin:pending.origin, token:token.access_token, scope:token.scope });
+  }
+  if (!sessionStorage.getItem(sessionKey)) {
+    const shared = await hostedSession.load();
+    // Check it still works before using it; otherwise sign in afresh.
+    if (shared) {
+      try {
+        await json(shared.origin, '/api/v1/accounts/verify_credentials', { headers:{ Authorization:`Bearer ${shared.token}` } });
+        sessionStorage.setItem(sessionKey, JSON.stringify(shared));
+      } catch { hostedSession.forget(); }
+    }
   }
   const session = JSON.parse(sessionStorage.getItem(sessionKey) || 'null');
   if (session && !['read','write','follow'].every(scope => (session.scope || '').split(' ').includes(scope))) {
     sessionStorage.removeItem(sessionKey);
     throw new Error(t('old_mastodon.session.reauthorize'));
   }
+  // Hosted mode goes straight to the server's sign-in (not right after signing out).
+  if (!session && await hostedSession.shouldSignIn()) {
+    await signIn((await hostedConfig()).server);
+    return new Promise(() => {}); // The page is leaving for the server.
+  }
   return session;
 }
-export function logout() { sessionStorage.removeItem(sessionKey); sessionStorage.removeItem(pendingKey); location.assign(location.pathname); }
+export function logout() {
+  hostedSession.signOut(); sessionStorage.removeItem(sessionKey); sessionStorage.removeItem(pendingKey); location.assign(location.pathname); }

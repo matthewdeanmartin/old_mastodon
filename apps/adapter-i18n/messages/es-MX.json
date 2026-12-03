@@ -18,6 +18,8 @@
   "old_mastodon.notice.poll": "Esta publicación tiene una encuesta.",
   "old_mastodon.notice.quote": "Esta publicación cita otra publicación.",
   "old_mastodon.notice.unsupported_media": "Esta publicación contiene archivos multimedia que esta versión no puede mostrar.",
+  "old_mastodon.notifications.filtered": "{count, plural, one {# notificación filtrada} other {# notificaciones filtradas}}",
+  "old_mastodon.push.ask": "Enviar notificaciones a este navegador",
   "old_mastodon.rate_limited": "Tu servidor nos pidió que enviemos menos solicitudes. Inténtalo de nuevo en {seconds, plural, one {# segundo} other {# segundos}}. Tu borrador sigue aquí.",
   "old_mastodon.server_link.hint": "se abre en tu servidor",
   "old_mastodon.server_link.title": "{title} (se abre en tu servidor)",

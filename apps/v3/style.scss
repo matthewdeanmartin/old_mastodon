@@ -22,3 +22,12 @@ html, body, #app { height:100%; }
 .pages-language-select--compact { margin:0; }
 .pages-language-select--compact select { max-width:11rem; padding:0; font:inherit; color:inherit; background:transparent; border:0; border-bottom:1px dotted currentColor; cursor:pointer; }
 .pages-language-select--compact option { color:#d9e1e8; background:#282c37; }
+
+// Sign-in screen: the push notifications checkbox sits inline with its label.
+.login .old-mastodon-push { display: flex; align-items: center; gap: 8px; margin: 4px 0 16px; }
+.login .old-mastodon-push input { display: inline-block; width: auto; margin: 0; }
+
+// Link to the server's filtered notifications (Mastodon 4.3+), at the top of the column.
+.old-mastodon-filtered-notifications { padding: 10px 15px; font-size: 14px; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+.old-mastodon-filtered-notifications a { color: #2b90d9; text-decoration: none; }
+.old-mastodon-filtered-notifications a:hover { text-decoration: underline; }

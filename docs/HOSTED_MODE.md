@@ -75,7 +75,7 @@ app = Doorkeeper::Application.create!(
   name: 'Old Mastodon',
   website: "#{site}/",
   redirect_uri: versions.map { |v| "#{site}/#{v}/" }.join("\n"),
-  scopes: 'read write follow',
+  scopes: 'read write follow push',
   superapp: true
 )
 puts({ client_id: app.uid, client_secret: app.secret }.to_json)
@@ -86,8 +86,11 @@ step.
 
 What this does:
 
+- `push` in the scopes lets users turn on browser notifications (a checkbox on
+  Old Mastodon's sign-in screen).
 - `superapp: true` tells Mastodon to skip its Authorize screen for this app.
-  Mastodon's own web app uses the same flag.
+  Mastodon's own web app uses the same flag. Without it, each user sees the
+  Authorize screen once; Mastodon then remembers their approval of this app.
 - The redirect addresses limit where Mastodon will send sign-ins for this app.
   Only list addresses you serve. Each must match exactly, including the
   trailing `/`.
@@ -115,7 +118,7 @@ folders, so it is served at
 |---|---|
 | `server` | Your Mastodon server's address: `https://` and the domain, nothing else. |
 | `client_id`, `client_secret` | From step 2. |
-| `auto_sign_in` | `true` (default): open the server's sign-in straight away. `false`: show the sign-in screen with your server filled in, and sign in when the user clicks **Sign in**. |
+| `auto_sign_in` | `true` (default): open the server's sign-in straight away. `false`: show the sign-in screen with your server filled in, and sign in when the user clicks **Sign in**. That screen is also where people can turn on browser notifications, so choose `false` if you want to offer them. |
 | `shared_sign_in` | `false` (default): each version and tab signs in on its own, which with a superapp is just a redirect. `true`: one sign-in is shared by all versions and tabs in that browser until the user signs out. See below. |
 
 The `client_secret` isn't really secret here. Every visitor's browser downloads
@@ -171,6 +174,9 @@ in your browser."
 - **Back to the ordinary sign-in:** delete `old-mastodon.json`. The site then
   behaves like the GitHub Pages copy.
 - **Bring back the Authorize screen:** `app.update!(superapp: false)`.
+- **An app created before notifications were supported:** allow them with
+  `app.update!(scopes: 'read write follow push')`. Without that, signing in
+  with the notifications box ticked fails with an invalid-scope error.
 - **Sign everyone out of Old Mastodon:** delete the app, which revokes all of
   its tokens: `app.destroy!`. Then remove `old-mastodon.json`, or create a new
   app and update the file.
@@ -194,3 +200,7 @@ Pages copy has no such file. With it, a sign-in to the configured server uses
 your app instead of registering a new one, and starts right away. It's the same
 OAuth flow with PKCE, so Old Mastodon still never sees a password and talks only
 to your server's public API.
+
+This guide is rehearsed against a real Mastodon 5.0.0 server: the repository's
+`docker/hosted-mode` runs steps 2 and 3 exactly as written here, then checks
+step 4 in a browser.

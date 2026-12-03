@@ -18,6 +18,8 @@
   "old_mastodon.notice.poll": "इस पोस्ट में एक पोल है।",
   "old_mastodon.notice.quote": "इस पोस्ट में दूसरी पोस्ट का उद्धरण है।",
   "old_mastodon.notice.unsupported_media": "इस पोस्ट में ऐसा मीडिया है जिसे यह संस्करण नहीं दिखा सकता।",
+  "old_mastodon.notifications.filtered": "{count, plural, one {# फ़िल्टर की गई सूचना} other {# फ़िल्टर की गई सूचनाएँ}}",
+  "old_mastodon.push.ask": "इस ब्राउज़र पर सूचनाएँ भेजें",
   "old_mastodon.rate_limited": "आपके सर्वर ने हमसे कम अनुरोध भेजने को कहा है। {seconds, plural, one {# सेकंड} other {# सेकंड}} बाद फिर कोशिश करें। आपका ड्राफ़्ट अभी भी यहाँ है।",
   "old_mastodon.server_link.hint": "आपके सर्वर पर खुलेगा",
   "old_mastodon.server_link.title": "{title} (आपके सर्वर पर खुलेगा)",

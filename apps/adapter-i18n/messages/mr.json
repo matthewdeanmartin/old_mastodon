@@ -18,6 +18,8 @@
   "old_mastodon.notice.poll": "या पोस्टमध्ये मतदान आहे.",
   "old_mastodon.notice.quote": "या पोस्टमध्ये दुसऱ्या पोस्टमधील मजकूर उद्धृत केला आहे.",
   "old_mastodon.notice.unsupported_media": "या पोस्टमध्ये या आवृत्तीत दाखवता न येणारा मीडिया आहे.",
+  "old_mastodon.notifications.filtered": "{count, plural, one {# फिल्टर केलेली सूचना} other {# फिल्टर केलेल्या सूचना}}",
+  "old_mastodon.push.ask": "या ब्राउझरवर सूचना पाठवा",
   "old_mastodon.rate_limited": "तुमच्या सर्व्हरने आम्हाला कमी विनंत्या पाठवण्यास सांगितले आहे. {seconds, plural, one {# सेकंद} other {# सेकंद}} थांबून पुन्हा प्रयत्न करा. तुमचा मसुदा अजून इथेच आहे.",
   "old_mastodon.server_link.hint": "तुमच्या सर्व्हरवर उघडेल",
   "old_mastodon.server_link.title": "{title} (तुमच्या सर्व्हरवर उघडेल)",

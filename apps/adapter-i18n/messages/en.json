@@ -18,6 +18,8 @@
   "old_mastodon.notice.poll": "This post has a poll.",
   "old_mastodon.notice.quote": "This post quotes another post.",
   "old_mastodon.notice.unsupported_media": "This post has media this version can't show.",
+  "old_mastodon.notifications.filtered": "{count, plural, one {# filtered notification} other {# filtered notifications}}",
+  "old_mastodon.push.ask": "Send notifications to this browser",
   "old_mastodon.rate_limited": "Your server asked us to slow down. Try again in {seconds, plural, one {# second} other {# seconds}}. Your draft is still here.",
   "old_mastodon.server_link.hint": "opens on your server",
   "old_mastodon.server_link.title": "{title} (opens on your server)",

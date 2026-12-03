@@ -18,6 +18,8 @@
   "old_mastodon.notice.poll": "这条帖文包含投票。",
   "old_mastodon.notice.quote": "这条帖文引用了另一条帖文。",
   "old_mastodon.notice.unsupported_media": "这条帖文包含此版本无法显示的媒体。",
+  "old_mastodon.notifications.filtered": "{count, plural, other {# 条已过滤的通知}}",
+  "old_mastodon.push.ask": "向此浏览器发送通知",
   "old_mastodon.rate_limited": "你的服务器要求我们放慢请求速度。请在 {seconds, plural, other {# 秒}}后重试。你的草稿仍在。",
   "old_mastodon.server_link.hint": "在你的服务器上打开",
   "old_mastodon.server_link.title": "{title}（在你的服务器上打开）",

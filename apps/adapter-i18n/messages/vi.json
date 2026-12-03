@@ -18,6 +18,8 @@
   "old_mastodon.notice.poll": "Bài đăng này có một cuộc thăm dò.",
   "old_mastodon.notice.quote": "Bài đăng này trích dẫn một bài đăng khác.",
   "old_mastodon.notice.unsupported_media": "Bài đăng này có nội dung đa phương tiện mà phiên bản này không thể hiển thị.",
+  "old_mastodon.notifications.filtered": "{count, plural, other {# thông báo đã lọc}}",
+  "old_mastodon.push.ask": "Gửi thông báo đến trình duyệt này",
   "old_mastodon.rate_limited": "Máy chủ của bạn yêu cầu chúng tôi gửi ít yêu cầu hơn. Hãy thử lại sau {seconds, plural, other {# giây}}. Bản nháp của bạn vẫn còn.",
   "old_mastodon.server_link.hint": "mở trên máy chủ của bạn",
   "old_mastodon.server_link.title": "{title} (mở trên máy chủ của bạn)",

@@ -1,4 +1,4 @@
-.PHONY: install build test test-all serve verify-upstream
+.PHONY: install build test test-all serve verify-upstream hosted-up hosted-test hosted-down
 install:
 	npm ci
 	npm run install:v4.3
@@ -17,3 +17,10 @@ serve: build
 	npm run serve
 verify-upstream:
 	npm run verify:upstream
+# Rehearse docs/HOSTED_MODE.md against a real Mastodon in Docker (docker/hosted-mode).
+hosted-up: build
+	node scripts/hosted-mode.mjs up
+hosted-test:
+	node scripts/hosted-mode.mjs test
+hosted-down:
+	node scripts/hosted-mode.mjs down

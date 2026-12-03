@@ -18,6 +18,8 @@
   "old_mastodon.notice.poll": "この投稿にはアンケートがあります。",
   "old_mastodon.notice.quote": "この投稿は別の投稿を引用しています。",
   "old_mastodon.notice.unsupported_media": "この投稿には、このバージョンで表示できないメディアが含まれています。",
+  "old_mastodon.notifications.filtered": "{count, plural, other {フィルターされた通知 # 件}}",
+  "old_mastodon.push.ask": "このブラウザに通知を送る",
   "old_mastodon.rate_limited": "サーバーからリクエストを減らすよう求められました。{seconds, plural, other {# 秒}}後にもう一度お試しください。下書きは残っています。",
   "old_mastodon.server_link.hint": "ご利用のサーバーで開きます",
   "old_mastodon.server_link.title": "{title}（ご利用のサーバーで開きます）",

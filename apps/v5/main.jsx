@@ -11,6 +11,7 @@ import './style.scss';
 
 import { t } from '../adapter-i18n/intl.mjs';
 import { defaultServer } from '../hosted/hosted.mjs';
+import { askForPush, enablePush, pushSupported } from '../adapter-push/push.mjs';
 import LanguageSelect from './language-select';
 import { initializeLocale, locale } from './locale';
 import { startServerLinks } from './server-links';
@@ -25,10 +26,15 @@ const root = createRoot(mount);
 function SignIn({ error: initialError = '' }) {
   const [instance, setInstance] = useState(defaultServer('mastodon.social'));
   const [busy, setBusy] = useState(false);
+  const [push, setPush] = useState(false);
   const [error, setError] = useState(initialError);
   const submit = async event => {
     event.preventDefault(); setBusy(true); setError('');
-    try { await signIn(instance); }
+    try {
+      // Ask the browser now: it only allows the question during a click.
+      const wanted = push && await askForPush();
+      await signIn(instance, { push: wanted });
+    }
     catch (failure) { setBusy(false); setError(failure.message); }
   };
   const browse = () => {
@@ -36,7 +42,7 @@ function SignIn({ error: initialError = '' }) {
     catch (failure) { setError(failure.message); }
   };
   return <main className="login"><h1>Old Mastodon v5</h1><p>{t('old_mastodon.sign_in.subtitle', { version: VERSION })}</p>
-    <LanguageSelect /><form onSubmit={submit}><label>{t('old_mastodon.sign_in.instance')}<input required value={instance} onChange={e => setInstance(e.target.value)} /></label><button className="button" disabled={busy}>{t('old_mastodon.sign_in.submit')}</button> <button type="button" className="button button-secondary" onClick={browse}>{t('old_mastodon.sign_in.browse')}</button></form>
+    <LanguageSelect /><form onSubmit={submit}><label>{t('old_mastodon.sign_in.instance')}<input required value={instance} onChange={e => setInstance(e.target.value)} /></label>{pushSupported() && <label className="old-mastodon-push"><input type="checkbox" checked={push} onChange={e => setPush(e.target.checked)} /> {t('old_mastodon.push.ask')}</label>}<button className="button" disabled={busy}>{t('old_mastodon.sign_in.submit')}</button> <button type="button" className="button button-secondary" onClick={browse}>{t('old_mastodon.sign_in.browse')}</button></form>
     {error && <p role="alert">{error}</p>}
     <p>{t('old_mastodon.sign_in.password_note')}</p><a href="../">{t('old_mastodon.sign_in.choose_version')}</a>
   </main>;
@@ -67,6 +73,8 @@ async function start(session) {
   // Guests look around signed out: no account and no token.
   const account = session.guest ? null : await json(session.origin, '/api/v1/accounts/verify_credentials', authorization);
   if (account) sessionStorage.setItem('old-mastodon:v5:session', JSON.stringify({ ...session, accountId: account.id }));
+  // Push notifications, if asked for on the sign-in screen (never blocks start-up).
+  if (account) enablePush({ origin: session.origin, token: session.token, scope: session.scope, openUrl: location.origin + location.pathname + '#/notifications' });
   // The account's own preferences, as far as the REST API exposes them
   // (GET /api/v1/preferences). Errors and older servers keep the defaults.
   const preferences = account ? await json(session.origin, '/api/v1/preferences', authorization).catch(() => ({})) : {};

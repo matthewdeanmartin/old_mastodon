@@ -43,6 +43,13 @@ don't: Mastodon only gives those to its own web app. Each version keeps its own
 layout in your browser instead, and changing it never touches what you saved on
 your server.
 
+To get notifications when no tab is open, tick **Send notifications to this
+browser** on a version's sign-in screen (v1–v5, in browsers that support it).
+Your browser asks for permission; signing out turns them off again. If your
+server holds back notifications from people you don't follow (Mastodon 4.3+),
+v1–v4 show a link to review them on your server; v4.3 and later show them
+themselves.
+
 To leave, log out from the app's menu. That clears the credentials stored in the
 browser. To revoke the app's access completely, remove it under
 **Preferences → Account → Authorized apps** on your server.

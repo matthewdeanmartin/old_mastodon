@@ -12,3 +12,7 @@
 .pages-language-select select { max-width:16rem; padding:.25rem; font:inherit; }
 .pages-language-select--compact select { max-width:11rem; padding:0; color:inherit; background:transparent; border:0; border-bottom:1px dotted currentColor; cursor:pointer; }
 .server-only-hint { font-size:0.85em; }
+
+// Sign-in screen: the push notifications checkbox sits inline with its label.
+.login .old-mastodon-push { display: flex; align-items: center; gap: 8px; margin: 4px 0 16px; }
+.login .old-mastodon-push input { display: inline-block; width: auto; margin: 0; }

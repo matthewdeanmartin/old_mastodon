@@ -73,3 +73,7 @@ apps/v4.3/.yarn/*
 apps/v4.7/.yarn/*
 !apps/v4.3/.yarn/patches/
 !apps/v5/.yarn/patches/
+
+# Hosted-mode rehearsal (scripts/hosted-mode.mjs): generated secrets and config
+docker/hosted-mode/.env.production
+docker/hosted-mode/generated/

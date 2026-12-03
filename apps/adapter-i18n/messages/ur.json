@@ -18,6 +18,8 @@
   "old_mastodon.notice.poll": "اس پوسٹ میں رائے شماری ہے۔",
   "old_mastodon.notice.quote": "اس پوسٹ میں کسی دوسری پوسٹ کا اقتباس ہے۔",
   "old_mastodon.notice.unsupported_media": "اس پوسٹ میں ایسا میڈیا ہے جو یہ ورژن نہیں دکھا سکتا۔",
+  "old_mastodon.notifications.filtered": "{count, plural, one {# فلٹر شدہ اطلاع} other {# فلٹر شدہ اطلاعات}}",
+  "old_mastodon.push.ask": "اس براؤزر پر اطلاعات بھیجیں",
   "old_mastodon.rate_limited": "آپ کے سرور نے ہم سے کم درخواستیں بھیجنے کو کہا ہے۔ {seconds, plural, one {# سیکنڈ} other {# سیکنڈ}} بعد دوبارہ کوشش کریں۔ آپ کا مسودہ اب بھی یہاں ہے۔",
   "old_mastodon.server_link.hint": "آپ کے سرور پر کھلتا ہے",
   "old_mastodon.server_link.title": "{title} (آپ کے سرور پر کھلتا ہے)",

@@ -77,6 +77,10 @@ compare `dist/v4.3/meta.json` (or `dist/v4.7/packages.json`, `dist/v5/packages.j
   `tests/e2e/oauth-edge-cases.spec.cjs` and `token-containment.spec.cjs` check
   each version.
 - The private `/api/web/*` endpoints (settings, embeds, push) are never called.
+  Push notifications use the public `/api/v1/push/subscription` with the
+  `push` scope, asked for only when the person ticks the box at sign-in. The
+  site's one service worker (`push-sw.js`) only shows notifications, as plain
+  text, and opens this site; it handles no requests and holds no token.
 - Referrer policy is `strict-origin-when-cross-origin`: other sites see only the
   site's origin, never paths or sign-in codes.
 

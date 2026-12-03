@@ -50,6 +50,8 @@ buildVite('v5');
 cpSync('LICENSE', 'dist/LICENSE');
 cpSync('site/index.html', 'dist/index.html');
 cpSync('site/picker.css', 'dist/picker.css');
+// Push notifications: one service worker for the whole site (apps/adapter-push).
+cpSync('site/push-sw.js', 'dist/push-sw.js');
 cpSync('site/previews', 'dist/previews', { recursive: true });
 // The landing page's elephant: the waving one from 4.x's empty screens, with
 // its light-theme ground shadow darkened for the dark page.

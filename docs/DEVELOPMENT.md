@@ -32,6 +32,13 @@ npm run serve
 Open http://127.0.0.1:4187/old_mastodon/v1/ . Browser tests use Playwright and the
 sibling `../mastodon_mock` server. See [local development](../ops/LOCAL_DEVELOPMENT.md).
 
+### Hosted-mode rehearsal (real Mastodon in Docker)
+
+`make hosted-up`, `make hosted-test`, `make hosted-down` run Mastodon 5.0.0 and a
+hosted copy of `dist/` in Docker, do docs/HOSTED_MODE.md's steps 2–3 with the
+runbook's own snippet and JSON, and check step 4 in a browser. Run it after
+changing sign-in code or the runbook. See [docker/hosted-mode](../docker/hosted-mode/README.md).
+
 ### Contract smoke tests (no browser)
 
 `npm run test:unit` includes `tests/unit/contract-*.test.mjs`: happy-path checks

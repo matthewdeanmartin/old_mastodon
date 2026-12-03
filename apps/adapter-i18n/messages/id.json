@@ -18,6 +18,8 @@
   "old_mastodon.notice.poll": "Kiriman ini berisi jajak pendapat.",
   "old_mastodon.notice.quote": "Kiriman ini mengutip kiriman lain.",
   "old_mastodon.notice.unsupported_media": "Kiriman ini berisi media yang tidak dapat ditampilkan versi ini.",
+  "old_mastodon.notifications.filtered": "{count, plural, other {# notifikasi tersaring}}",
+  "old_mastodon.push.ask": "Kirim notifikasi ke peramban ini",
   "old_mastodon.rate_limited": "Server Anda meminta kami mengurangi jumlah permintaan. Coba lagi dalam {seconds, plural, other {# detik}}. Draf Anda masih ada.",
   "old_mastodon.server_link.hint": "dibuka di server Anda",
   "old_mastodon.server_link.title": "{title} (dibuka di server Anda)",

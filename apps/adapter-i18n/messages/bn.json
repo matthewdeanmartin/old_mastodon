@@ -18,6 +18,8 @@
   "old_mastodon.notice.poll": "এই পোস্টে একটি জরিপ আছে।",
   "old_mastodon.notice.quote": "এই পোস্টে অন্য একটি পোস্ট উদ্ধৃত হয়েছে।",
   "old_mastodon.notice.unsupported_media": "এই পোস্টে এমন মিডিয়া আছে যা এই সংস্করণে দেখানো যায় না।",
+  "old_mastodon.notifications.filtered": "{count, plural, one {#টি ফিল্টার করা বিজ্ঞপ্তি} other {#টি ফিল্টার করা বিজ্ঞপ্তি}}",
+  "old_mastodon.push.ask": "এই ব্রাউজারে বিজ্ঞপ্তি পাঠান",
   "old_mastodon.rate_limited": "আপনার সার্ভার আমাদের কম অনুরোধ পাঠাতে বলেছে। {seconds, plural, one {# সেকেন্ড} other {# সেকেন্ড}} পরে আবার চেষ্টা করুন। আপনার খসড়া এখনো এখানে আছে।",
   "old_mastodon.server_link.hint": "আপনার সার্ভারে খুলবে",
   "old_mastodon.server_link.title": "{title} (আপনার সার্ভারে খুলবে)",

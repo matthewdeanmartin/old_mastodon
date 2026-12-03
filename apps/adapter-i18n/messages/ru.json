@@ -18,6 +18,8 @@
   "old_mastodon.notice.poll": "В этой публикации есть опрос.",
   "old_mastodon.notice.quote": "В этой публикации цитируется другая публикация.",
   "old_mastodon.notice.unsupported_media": "В этой публикации есть медиафайлы, которые эта версия не может показать.",
+  "old_mastodon.notifications.filtered": "{count, plural, one {# отфильтрованное уведомление} few {# отфильтрованных уведомления} many {# отфильтрованных уведомлений} other {# отфильтрованного уведомления}}",
+  "old_mastodon.push.ask": "Присылать уведомления в этот браузер",
   "old_mastodon.rate_limited": "Ваш сервер попросил сократить число запросов. Попробуйте снова через {seconds, plural, one {# секунду} few {# секунды} many {# секунд} other {# секунды}}. Ваш черновик на месте.",
   "old_mastodon.server_link.hint": "откроется на вашем сервере",
   "old_mastodon.server_link.title": "{title} (откроется на вашем сервере)",

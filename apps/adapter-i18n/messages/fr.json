@@ -18,6 +18,8 @@
   "old_mastodon.notice.poll": "Cette publication contient un sondage.",
   "old_mastodon.notice.quote": "Cette publication en cite une autre.",
   "old_mastodon.notice.unsupported_media": "Cette publication contient des médias que cette version ne peut pas afficher.",
+  "old_mastodon.notifications.filtered": "{count, plural, one {# notification filtrée} other {# notifications filtrées}}",
+  "old_mastodon.push.ask": "Envoyer les notifications à ce navigateur",
   "old_mastodon.rate_limited": "Votre serveur nous a demandé de ralentir. Réessayez dans {seconds, plural, one {# seconde} other {# secondes}}. Votre brouillon est toujours là.",
   "old_mastodon.server_link.hint": "s’ouvre sur votre serveur",
   "old_mastodon.server_link.title": "{title} (s’ouvre sur votre serveur)",

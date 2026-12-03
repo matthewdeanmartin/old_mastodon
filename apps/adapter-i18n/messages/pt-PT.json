@@ -18,6 +18,8 @@
   "old_mastodon.notice.poll": "Esta publicação tem uma sondagem.",
   "old_mastodon.notice.quote": "Esta publicação cita outra publicação.",
   "old_mastodon.notice.unsupported_media": "Esta publicação tem conteúdos multimédia que esta versão não consegue mostrar.",
+  "old_mastodon.notifications.filtered": "{count, plural, one {# notificação filtrada} other {# notificações filtradas}}",
+  "old_mastodon.push.ask": "Enviar notificações para este navegador",
   "old_mastodon.rate_limited": "O teu servidor pediu que enviássemos menos pedidos. Tenta novamente dentro de {seconds, plural, one {# segundo} other {# segundos}}. O teu rascunho continua aqui.",
   "old_mastodon.server_link.hint": "abre no teu servidor",
   "old_mastodon.server_link.title": "{title} (abre no teu servidor)",

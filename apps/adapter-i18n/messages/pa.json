@@ -18,6 +18,8 @@
   "old_mastodon.notice.poll": "ਇਸ ਪੋਸਟ ਵਿੱਚ ਵੋਟ ਪਾਉਣ ਲਈ ਇੱਕ ਸਵਾਲ ਹੈ।",
   "old_mastodon.notice.quote": "ਇਸ ਪੋਸਟ ਵਿੱਚ ਕਿਸੇ ਹੋਰ ਪੋਸਟ ਦਾ ਹਵਾਲਾ ਹੈ।",
   "old_mastodon.notice.unsupported_media": "ਇਸ ਪੋਸਟ ਵਿੱਚ ਅਜਿਹਾ ਮੀਡੀਆ ਹੈ ਜੋ ਇਹ ਵਰਜਨ ਨਹੀਂ ਦਿਖਾ ਸਕਦਾ।",
+  "old_mastodon.notifications.filtered": "{count, plural, one {# ਫਿਲਟਰ ਕੀਤੀ ਸੂਚਨਾ} other {# ਫਿਲਟਰ ਕੀਤੀਆਂ ਸੂਚਨਾਵਾਂ}}",
+  "old_mastodon.push.ask": "ਇਸ ਬ੍ਰਾਊਜ਼ਰ ਨੂੰ ਸੂਚਨਾਵਾਂ ਭੇਜੋ",
   "old_mastodon.rate_limited": "ਤੁਹਾਡੇ ਸਰਵਰ ਨੇ ਸਾਨੂੰ ਘੱਟ ਬੇਨਤੀਆਂ ਭੇਜਣ ਲਈ ਕਿਹਾ ਹੈ। {seconds, plural, one {# ਸਕਿੰਟ} other {# ਸਕਿੰਟ}} ਬਾਅਦ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ। ਤੁਹਾਡਾ ਖਰੜਾ ਹਾਲੇ ਇੱਥੇ ਹੈ।",
   "old_mastodon.server_link.hint": "ਤੁਹਾਡੇ ਸਰਵਰ ਉੱਤੇ ਖੁੱਲ੍ਹਦਾ ਹੈ",
   "old_mastodon.server_link.title": "{title} (ਤੁਹਾਡੇ ਸਰਵਰ ਉੱਤੇ ਖੁੱਲ੍ਹਦਾ ਹੈ)",

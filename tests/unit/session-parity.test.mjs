@@ -47,10 +47,10 @@ test('session.js startGuest() is identical where guest browsing exists', () => {
   for (const version of ['v0', 'v4', 'v4.3', 'v4.7', 'v5']) assert.equal(fn(sources[version], 'startGuest'), reference, version);
 });
 
-test('sign-out clears the tab session, the pending sign-in and the hosted sign-in', () => {
+test('sign-out clears the tab session, the pending sign-in, the hosted sign-in and push notifications', () => {
   for (const version of versions) {
     const logout = fn(sources[version], 'logout');
-    for (const step of ['hostedSession.signOut()', 'sessionStorage.removeItem(sessionKey)', 'sessionStorage.removeItem(pendingKey)']) {
+    for (const step of ['hostedSession.signOut()', 'disablePush(', 'sessionStorage.removeItem(sessionKey)', 'sessionStorage.removeItem(pendingKey)']) {
       assert.ok(logout?.includes(step), `${version} logout() is missing ${step}`);
     }
   }

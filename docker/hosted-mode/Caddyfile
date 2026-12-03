@@ -1,0 +1,29 @@
+# HTTPS for both sites, with certificates from Caddy's own local authority
+# (the rehearsal's browser is told to accept them).
+{
+	local_certs
+	skip_install_trust
+}
+
+# The Mastodon server.
+mastodon.localhost {
+	@streaming path /api/v1/streaming /api/v1/streaming/*
+	reverse_proxy @streaming streaming:4000
+	reverse_proxy web:3000
+}
+
+# Old Mastodon, as docs/HOSTED_MODE.md describes: dist/ at /old_mastodon/, with
+# old-mastodon.json next to the version folders.
+old.localhost {
+	redir / /old_mastodon/
+	handle /old_mastodon/old-mastodon.json {
+		header Cache-Control no-cache
+		root * /srv/hosted
+		rewrite * /old-mastodon.json
+		file_server
+	}
+	handle {
+		root * /srv
+		file_server
+	}
+}

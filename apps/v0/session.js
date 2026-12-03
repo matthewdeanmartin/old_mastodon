@@ -1,6 +1,7 @@
 import { t } from '../adapter-i18n/intl.mjs';
 import { hostedConfig, hostedSession } from '../hosted/hosted.mjs';
 import { sanitizeServerData } from '../adapter-safety/server-data.mjs';
+import { disablePush, pushScope } from '../adapter-push/push.mjs';
 const pendingKey = 'old-mastodon:v0:oauth';
 const sessionKey = 'old-mastodon:v0:session';
 export function instanceOrigin(value) {
@@ -16,7 +17,8 @@ export async function json(origin, path, options = {}) {
   return sanitizeServerData(await response.json());
 }
 const random = () => Array.from(crypto.getRandomValues(new Uint8Array(32)), n => n.toString(16).padStart(2, '0')).join('');
-export async function signIn(value) {
+// `push`: also ask for permission to send push notifications (sign-in screen checkbox).
+export async function signIn(value, { push = false } = {}) {
   const origin = instanceOrigin(value);
   const redirect_uri = location.origin + location.pathname;
   const verifier = random(), state = random();
@@ -25,11 +27,11 @@ export async function signIn(value) {
   // Hosted mode uses the admin's pre-registered app for its server.
   const hosted = await hostedConfig();
   const preset = hosted?.server === origin;
-  const app = preset ? { client_id:hosted.client_id, client_secret:hosted.client_secret } : await json(origin, '/api/v1/apps', { method:'POST', body:new URLSearchParams({ client_name:'Old Mastodon v0', redirect_uris:redirect_uri, scopes:'read write follow' }) });
+  const app = preset ? { client_id:hosted.client_id, client_secret:hosted.client_secret } : await json(origin, '/api/v1/apps', { method:'POST', body:new URLSearchParams({ client_name:'Old Mastodon v0', redirect_uris:redirect_uri, scopes:'read write follow push' }) });
   if (!app.client_id || (!preset && !app.client_secret)) throw new Error(t('old_mastodon.session.invalid_app'));
   hostedSession.signingIn();
   sessionStorage.setItem(pendingKey, JSON.stringify({ origin, redirect_uri, verifier, state, client_id:app.client_id, client_secret:app.client_secret, created:Date.now() }));
-  location.assign(`${origin}/oauth/authorize?${new URLSearchParams({ client_id:app.client_id, redirect_uri, response_type:'code', scope:'read write follow', state, code_challenge:challenge, code_challenge_method:'S256' })}`);
+  location.assign(`${origin}/oauth/authorize?${new URLSearchParams({ client_id:app.client_id, redirect_uri, response_type:'code', scope:`read write follow${pushScope(push)}`, state, code_challenge:challenge, code_challenge_method:'S256' })}`);
 }
 // Looking around without signing in (Mastodon 4.0+ has a signed-out mode): a
 // session with the server's address and no token.
@@ -82,4 +84,5 @@ export async function restore() {
   return session;
 }
 export function logout() {
-  hostedSession.signOut(); sessionStorage.removeItem(sessionKey); sessionStorage.removeItem(pendingKey); location.assign(location.pathname); }
+  hostedSession.signOut();
+  disablePush(JSON.parse(sessionStorage.getItem(sessionKey) || 'null') || {}); sessionStorage.removeItem(sessionKey); sessionStorage.removeItem(pendingKey); location.assign(location.pathname); }

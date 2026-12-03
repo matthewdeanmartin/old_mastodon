@@ -18,6 +18,8 @@
   "old_mastodon.notice.poll": "این نوشته یک نظرسنجی دارد.",
   "old_mastodon.notice.quote": "این نوشته از نوشته‌ای دیگر نقل‌قول می‌کند.",
   "old_mastodon.notice.unsupported_media": "این نوشته رسانه‌ای دارد که این نسخه نمی‌تواند نشان دهد.",
+  "old_mastodon.notifications.filtered": "{count, plural, one {# اعلان پالایش‌شده} other {# اعلان پالایش‌شده}}",
+  "old_mastodon.push.ask": "اعلان‌ها را به این مرورگر بفرست",
   "old_mastodon.rate_limited": "سرور شما از ما خواست درخواست‌های کمتری بفرستیم. پس از {seconds, plural, one {# ثانیه} other {# ثانیه}} دوباره تلاش کنید. پیش‌نویس شما هنوز اینجاست.",
   "old_mastodon.server_link.hint": "در سرور شما باز می‌شود",
   "old_mastodon.server_link.title": "{title} (در سرور شما باز می‌شود)",

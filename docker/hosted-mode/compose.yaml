@@ -1,0 +1,83 @@
+# A real Mastodon 5.0.0 server with Old Mastodon hosted next to it, to rehearse
+# docs/HOSTED_MODE.md end to end. Run it with scripts/hosted-mode.sh (up, test,
+# down); see README.md here.
+#
+# - https://mastodon.localhost             the Mastodon server
+# - https://old.localhost/old_mastodon/    Old Mastodon (../../dist) in hosted mode
+#
+# Services follow Mastodon's own docker-compose.yml for v5.0.0; Caddy adds HTTPS
+# with its own local certificate authority (Mastodon requires HTTPS).
+name: old-mastodon-hosted
+
+services:
+  db:
+    image: postgres:14-alpine
+    shm_size: 256mb
+    environment:
+      POSTGRES_HOST_AUTH_METHOD: trust
+    healthcheck:
+      test: ['CMD', 'pg_isready', '-U', 'postgres']
+      interval: 2s
+      retries: 30
+    volumes:
+      - postgres:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7-alpine
+    healthcheck:
+      test: ['CMD', 'redis-cli', 'ping']
+      interval: 2s
+      retries: 30
+    volumes:
+      - redis:/data
+
+  web:
+    image: ghcr.io/mastodon/mastodon:v5.0.0
+    env_file: .env.production
+    command: bundle exec puma -C config/puma.rb
+    healthcheck:
+      test: ['CMD-SHELL', "curl -s --noproxy localhost localhost:3000/health | grep -q 'OK' || exit 1"]
+      interval: 3s
+      retries: 60
+    depends_on:
+      db: { condition: service_healthy }
+      redis: { condition: service_healthy }
+    volumes:
+      - system:/mastodon/public/system
+
+  streaming:
+    image: ghcr.io/mastodon/mastodon-streaming:v5.0.0
+    env_file: .env.production
+    command: node ./streaming/index.js
+    depends_on:
+      db: { condition: service_healthy }
+      redis: { condition: service_healthy }
+
+  sidekiq:
+    image: ghcr.io/mastodon/mastodon:v5.0.0
+    env_file: .env.production
+    command: bundle exec sidekiq
+    depends_on:
+      db: { condition: service_healthy }
+      redis: { condition: service_healthy }
+    volumes:
+      - system:/mastodon/public/system
+
+  caddy:
+    image: caddy:2-alpine
+    ports:
+      - '127.0.0.1:443:443'
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ../../dist:/srv/old_mastodon:ro
+      - ./generated:/srv/hosted:ro
+      - caddy:/data
+    depends_on:
+      - web
+      - streaming
+
+volumes:
+  postgres:
+  redis:
+  system:
+  caddy:

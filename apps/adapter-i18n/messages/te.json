@@ -18,6 +18,8 @@
   "old_mastodon.notice.poll": "ఈ పోస్ట్‌లో ఒక పోల్ ఉంది.",
   "old_mastodon.notice.quote": "ఈ పోస్ట్ మరో పోస్ట్‌ను ఉటంకిస్తోంది.",
   "old_mastodon.notice.unsupported_media": "ఈ పోస్ట్‌లో ఈ వెర్షన్ చూపించలేని మీడియా ఉంది.",
+  "old_mastodon.notifications.filtered": "{count, plural, one {ఫిల్టర్ చేసిన # నోటిఫికేషన్} other {ఫిల్టర్ చేసిన # నోటిఫికేషన్‌లు}}",
+  "old_mastodon.push.ask": "ఈ బ్రౌజర్‌కు నోటిఫికేషన్‌లు పంపండి",
   "old_mastodon.rate_limited": "అభ్యర్థనల సంఖ్య తగ్గించమని మీ సర్వర్ కోరింది. {seconds, plural, one {# సెకను} other {# సెకన్లు}} వేచి మళ్లీ ప్రయత్నించండి. మీ డ్రాఫ్ట్ ఇంకా ఇక్కడే ఉంది.",
   "old_mastodon.server_link.hint": "మీ సర్వర్‌లో తెరుచుకుంటుంది",
   "old_mastodon.server_link.title": "{title} (మీ సర్వర్‌లో తెరుచుకుంటుంది)",

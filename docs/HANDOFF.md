@@ -62,6 +62,28 @@ smoke test. The owner authorizes commits per batch only (message style
    semver (`apps/v4.3/yarn.lock`), referrer policy, missing loading/oops images,
    SECURITY.md.
 
+## Push notifications + filtered-notifications link (2026-12-03, uncommitted)
+
+apps/adapter-push/push.mjs + site/push-sw.js (copied to dist/push-sw.js): sign-in
+checkbox in v1–v5 asks permission during the click, requests the `push` scope,
+subscribes via /api/v1/push/subscription (one subscription per browser; replaced
+on each new subscribe), removed on sign-out. v1–v4: filtered-notifications.jsx +
+one-line patch in features/notifications/index.js links to the server's
+/notifications/requests when /api/v2/notifications/policy reports some waiting.
+Runbook app scopes now include `push`. Tests: tests/e2e/push-notifications.spec.cjs,
+tests/unit/push.test.mjs, rehearsal check 5 (real 5.0.0 stores the subscription).
+Not tested: delivery of a real push (needs a real browser and push service).
+Two strings translated (owner's 1–2 string allowance).
+
+## Hosted-mode rehearsal (2026-12-03, uncommitted)
+
+docker/hosted-mode (compose: Mastodon 5.0.0 + Caddy HTTPS), scripts/hosted-mode.mjs
+up|test|down, make hosted-*, tests/hosted + playwright.hosted.config.cjs. Uses
+the runbook's own Ruby and JSON blocks. Verified: cold up 34 s (images cached),
+2/2 checks pass; with superapp off they fail (test clears earlier approvals
+first, since Mastodon skips Authorize for an already-approved app). Needs port
+443 on 127.0.0.1.
+
 ## Contract smoke tests (2026-12-03, uncommitted)
 
 tests/unit/contract-{http,react,adapters,toolchain}.test.mjs + helpers/contract.mjs

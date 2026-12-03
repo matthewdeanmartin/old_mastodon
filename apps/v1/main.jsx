@@ -37,6 +37,10 @@ initializeLocale().then(() => {
   if (!session) { showLogin(); return; }
   const account = normalizeResponse(await json(session.origin, '/api/v1/accounts/verify_credentials', {headers:{Authorization:`Bearer ${session.token}`}}));
   sessionStorage.setItem('old-mastodon:v1:session',JSON.stringify({...session,accountId:account.id}));
+  // The account's own preferences, as far as the REST API exposes them
+  // (GET /api/v1/preferences). Errors and older servers keep the defaults.
+  const preferences = account ? await json(session.origin,'/api/v1/preferences',{headers:{Authorization:`Bearer ${session.token}`}}).catch(() => ({})) : {};
+  const pref = (key, fallback, valid = value => value !== undefined && value !== null) => valid(preferences?.[key]) ? preferences[key] : fallback;
   const [{default:UI},{default:configureStore},{connectUserStream}] = await Promise.all([
     import('./frontend/mastodon/features/ui'),
     import('./frontend/mastodon/store/configureStore'),
@@ -46,10 +50,10 @@ initializeLocale().then(() => {
   let settings = {};
   try { settings = JSON.parse(localStorage.getItem(settingsKey()) || '{}'); } catch { /* Invalid local preferences use upstream defaults. */ }
   store.dispatch({type:'STORE_HYDRATE', state:fromJS({
-    meta:{me:account.id,access_token:session.token,locale,streaming_api_base_url:session.origin},
+    meta:{me:account.id,access_token:session.token,locale,streaming_api_base_url:session.origin,auto_play_gif:pref('reading:autoplay:gifs',false)},
     accounts:{[account.id]:account},
     media_attachments:{accept_content_types:['image/jpeg','image/png','image/gif','image/webp','video/mp4','video/webm']},
-    compose:{me:account.id,default_privacy:account.source?.privacy || 'public',default_sensitive:account.source?.sensitive || false},
+    compose:{me:account.id,default_privacy:pref('posting:default:visibility',account.source?.privacy || 'public'),default_sensitive:pref('posting:default:sensitive',account.source?.sensitive || false)},
     settings:{...settings,onboarded:true},
   })});
   store.dispatch({type:'ACCOUNT_FETCH_SUCCESS',account});

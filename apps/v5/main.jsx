@@ -66,6 +66,10 @@ async function start(session) {
   // Guests look around signed out: no account and no token.
   const account = session.guest ? null : await json(session.origin, '/api/v1/accounts/verify_credentials', authorization);
   if (account) sessionStorage.setItem('old-mastodon:v5:session', JSON.stringify({ ...session, accountId: account.id }));
+  // The account's own preferences, as far as the REST API exposes them
+  // (GET /api/v1/preferences). Errors and older servers keep the defaults.
+  const preferences = account ? await json(session.origin, '/api/v1/preferences', authorization).catch(() => ({})) : {};
+  const pref = (key, fallback, valid = value => value !== undefined && value !== null) => (valid(preferences?.[key]) ? preferences[key] : fallback);
 
   const [instance, serverLanguages] = await Promise.all([
     publicJson(session.origin, '/api/v2/instance'),
@@ -85,13 +89,13 @@ async function start(session) {
       access_token: session.token || undefined,
       advanced_layout: advanced,
       activity_api_enabled: true,
-      auto_play_gif: false,
+      auto_play_gif: pref('reading:autoplay:gifs', false),
       boost_modal: false,
       delete_modal: true,
       missing_alt_text_modal: true,
-      display_media: 'default',
+      display_media: pref('reading:expand:media', 'default', value => ['default', 'show_all', 'hide_all'].includes(value)),
       domain: instance?.domain || new URL(session.origin).host,
-      expand_spoilers: false,
+      expand_spoilers: pref('reading:expand:spoilers', false),
       limited_federation_mode: false,
       locale,
       mascot: null,
@@ -126,10 +130,10 @@ async function start(session) {
     compose: {
       text: '',
       me: account?.id,
-      default_privacy: account?.source?.privacy || 'public',
-      default_sensitive: account?.source?.sensitive || false,
-      default_language: account?.source?.language || locale,
-      default_quote_policy: account?.source?.quote_policy,
+      default_privacy: pref('posting:default:visibility', account?.source?.privacy || 'public'),
+      default_sensitive: pref('posting:default:sensitive', account?.source?.sensitive || false),
+      default_language: pref('posting:default:language', account?.source?.language || locale),
+      default_quote_policy: pref('posting:default:quote_policy', account?.source?.quote_policy),
     },
     languages: postingLanguages(serverLanguages),
     role: account?.role,

@@ -62,6 +62,15 @@ smoke test. The owner authorizes commits per batch only (message style
    semver (`apps/v4.3/yarn.lock`), referrer policy, missing loading/oops images,
    SECURITY.md.
 
+## Preferences (2026-12-03, uncommitted)
+
+All seven SPA versions read GET /api/v1/preferences at sign-in (not for guests;
+errors keep defaults): sensitive media, expand CWs, autoplay GIFs, default
+visibility/sensitive/language, quote policy (4.7, v5). Own boosts/posts is
+applied by the server. Column layout and theme have no API (only the
+Rails-rendered page and a session+CSRF-only write endpoint). Tests:
+tests/e2e/preferences.spec.cjs.
+
 ## Verification status
 
 - 2026-12-02, with the hashtag feed: build OK, **33/33 unit**, full browser run

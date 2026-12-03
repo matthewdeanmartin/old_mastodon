@@ -36,6 +36,13 @@ need an account, as they did originally.
 Sign-in lasts for that browser tab, so a new tab or a different version asks you
 to sign in again.
 
+Some of your Mastodon preferences carry over: whether to show sensitive media,
+expand content warnings and autoplay GIFs, and your default post visibility,
+sensitivity, language and quote setting. Your server's column layout and theme
+don't: Mastodon only gives those to its own web app. Each version keeps its own
+layout in your browser instead, and changing it never touches what you saved on
+your server.
+
 To leave, log out from the app's menu. That clears the credentials stored in the
 browser. To revoke the app's access completely, remove it under
 **Preferences → Account → Authorized apps** on your server.

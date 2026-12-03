@@ -34,19 +34,24 @@ initializeLocale().then(() => {
   const account = normalizeResponse(await json(session.origin,'/api/v1/accounts/verify_credentials',{headers:{Authorization:`Bearer ${session.token}`}}));
   sessionStorage.setItem('old-mastodon:v2:session',JSON.stringify({...session,accountId:account.id}));
   sessionStorage.setItem('old-mastodon:v2:cache-scope',session.origin + ':' + account.id);
+  // The account's own preferences, as far as the REST API exposes them
+  // (GET /api/v1/preferences). Errors and older servers keep the defaults.
+  const preferences = account ? await json(session.origin,'/api/v1/preferences',{headers:{Authorization:`Bearer ${session.token}`}}).catch(() => ({})) : {};
+  const pref = (key, fallback, valid = value => value !== undefined && value !== null) => valid(preferences?.[key]) ? preferences[key] : fallback;
+  const displayMedia = pref('reading:expand:media','default',value => ['default','show_all','hide_all'].includes(value));
   let settings = {};
   try { settings = JSON.parse(localStorage.getItem(settingsKey()) || '{}'); } catch { /* Use original defaults. */ }
   const advanced = settings.pagesAdvancedLayout !== false;
   const assetBase = new URL('./',location.href.split('#')[0]).pathname.replace(/\/$/,'');
   const initial = {
     meta:{me:account.id,access_token:session.token,locale,streaming_api_base_url:session.origin,
-      advanced_layout:advanced,reduce_motion:true,auto_play_gif:false,display_media:'default',expand_spoilers:false,
+      advanced_layout:advanced,reduce_motion:true,auto_play_gif:pref('reading:autoplay:gifs',false),display_media:displayMedia,expand_spoilers:pref('reading:expand:spoilers',false),
       unfollow_modal:false,boost_modal:false,delete_modal:true,search_enabled:true,invites_enabled:false,
       repository:'matthewdeanmartin/old_mastodon',source_url:'https://github.com/matthewdeanmartin/old_mastodon',version:'2.9.4',
       mascot:assetBase+'/images/elephant_ui_plane.svg',profile_directory:false,is_staff:false,use_blurhash:false,use_pending_items:false,trends:false,crop_images:true,disable_swiping:false,title:'Old Mastodon v2'},
     accounts:{[account.id]:account},
     media_attachments:{accept_content_types:['image/jpeg','image/png','image/gif','image/webp','video/mp4','video/webm','audio/mpeg']},
-    compose:{default_privacy:account.source?.privacy || 'public',default_sensitive:account.source?.sensitive || false},
+    compose:{default_privacy:pref('posting:default:visibility',account.source?.privacy || 'public'),default_sensitive:pref('posting:default:sensitive',account.source?.sensitive || false)},
     settings:{...settings,onboarded:true,introductionVersion:20181216044202},languages:[['en','English','English']],
   };
   const element=document.createElement('script'); element.type='application/json'; element.id='initial-state'; element.textContent=JSON.stringify(initial); document.head.appendChild(element);

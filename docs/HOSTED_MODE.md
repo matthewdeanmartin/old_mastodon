@@ -194,13 +194,64 @@ in your browser."
 
 ## How it works
 
-Each version loads `../old-mastodon.json` when it starts (code:
-`apps/hosted/hosted.mjs`). Without the file, nothing changes: the public GitHub
-Pages copy has no such file. With it, a sign-in to the configured server uses
-your app instead of registering a new one, and starts right away. It's the same
-OAuth flow with PKCE, so Old Mastodon still never sees a password and talks only
-to your server's public API.
+**Old Mastodon's side.** Each version loads `../old-mastodon.json` when it
+starts. Without the file, nothing changes: the public GitHub Pages copy has no
+such file. With it, a sign-in to the configured server uses your app instead of
+registering a new one (the ordinary sign-in registers a new app each time,
+through `POST /api/v1/apps`), and, with `auto_sign_in`, starts right away.
+The sign-in itself is unchanged: OAuth 2 with PKCE, so Old Mastodon never sees
+a password, and afterwards it talks only to your server's public REST API with
+the access token. Signing out ends the sign-in in that tab (and the shared one,
+if `shared_sign_in` is on) and turns off this browser's notifications.
+
+**Mastodon's side.** Mastodon's OAuth server is the Doorkeeper library.
+Mastodon configures Doorkeeper to skip the Authorize screen for applications
+whose `superapp` column is true; that is the flag its own web app uses, and it
+is a database setting, not part of the public API. Separately, Mastodon skips
+the screen when the user already holds a valid token for the same app and
+scopes, which is why users of an app without `superapp` see the Authorize
+screen only once. The authorized-apps page hides the Revoke button for
+superapps. Cross-origin requests from your Old Mastodon site to `/api/*` and
+`/oauth/token` are allowed by Mastodon's CORS settings, so the site can live on
+its own hostname.
+
+**Notifications.** Ticking the sign-in box adds the `push` scope to the
+sign-in, and Old Mastodon then subscribes this browser through
+`POST /api/v1/push/subscription`, using the VAPID public key your server
+publishes in `/api/v2/instance`. One service worker (`push-sw.js`, at the
+site's root) shows the notifications. Your server needs VAPID keys configured.
 
 This guide is rehearsed against a real Mastodon 5.0.0 server: the repository's
 `docker/hosted-mode` runs steps 2 and 3 exactly as written here, then checks
-step 4 in a browser.
+step 4 (and the notification subscription) in a browser.
+
+## References
+
+Mastodon documentation:
+
+- [OAuth](https://docs.joinmastodon.org/spec/oauth/) and
+  [OAuth scopes](https://docs.joinmastodon.org/api/oauth-scopes/), including `push`
+- [`/oauth` methods](https://docs.joinmastodon.org/methods/oauth/) (authorize, token, revoke)
+- [`/api/v1/apps`](https://docs.joinmastodon.org/methods/apps/) (how the ordinary sign-in registers its app)
+- [`/api/v1/push/subscription`](https://docs.joinmastodon.org/methods/push/)
+- [`/api/v1/preferences`](https://docs.joinmastodon.org/methods/preferences/) and
+  [notifications, including the filtering policy](https://docs.joinmastodon.org/methods/notifications/)
+- [Installing Mastodon](https://docs.joinmastodon.org/admin/setup/)
+
+Mastodon source, v5.0.0:
+
+- [Skip the Authorize screen for superapps](https://github.com/mastodon/mastodon/blob/0406ba23be3de39ca5b0383ce83916e4b8645036/config/initializers/doorkeeper.rb#L175) (`skip_authorization`)
+- [When the Authorize screen is skipped](https://github.com/mastodon/mastodon/blob/0406ba23be3de39ca5b0383ce83916e4b8645036/app/controllers/oauth/authorizations_controller.rb#L32) (`can_authorize_response?`: superapp, or an existing matching token)
+- [Reuse of access tokens](https://github.com/mastodon/mastodon/blob/0406ba23be3de39ca5b0383ce83916e4b8645036/config/initializers/doorkeeper.rb#L50) and [PKCE (S256)](https://github.com/mastodon/mastodon/blob/0406ba23be3de39ca5b0383ce83916e4b8645036/config/initializers/doorkeeper.rb#L56)
+- [The `superapp` column](https://github.com/mastodon/mastodon/blob/0406ba23be3de39ca5b0383ce83916e4b8645036/db/schema.rb#L995) of `oauth_applications`
+- [No Revoke button for superapps](https://github.com/mastodon/mastodon/blob/0406ba23be3de39ca5b0383ce83916e4b8645036/app/views/oauth/authorized_applications/index.html.haml#L30)
+- [CORS for `/api/*`](https://github.com/mastodon/mastodon/blob/0406ba23be3de39ca5b0383ce83916e4b8645036/config/initializers/cors.rb#L21) and [`/oauth/token`](https://github.com/mastodon/mastodon/blob/0406ba23be3de39ca5b0383ce83916e4b8645036/config/initializers/cors.rb#L24)
+- [Doorkeeper's configuration options](https://doorkeeper.gitbook.io/guides/configuration/other-configurations) (`skip_authorization`, `reuse_access_token`)
+
+This project:
+
+- [`apps/hosted/hosted.mjs`](https://github.com/matthewdeanmartin/old_mastodon/blob/main/apps/hosted/hosted.mjs): reads and checks `old-mastodon.json`, shared sign-in
+- [`apps/v4.7/session.js`](https://github.com/matthewdeanmartin/old_mastodon/blob/main/apps/v4.7/session.js): the sign-in (identical in every version)
+- [`apps/adapter-push/push.mjs`](https://github.com/matthewdeanmartin/old_mastodon/blob/main/apps/adapter-push/push.mjs) and [`site/push-sw.js`](https://github.com/matthewdeanmartin/old_mastodon/blob/main/site/push-sw.js): notifications
+- [`docker/hosted-mode/README.md`](https://github.com/matthewdeanmartin/old_mastodon/blob/main/docker/hosted-mode/README.md): the rehearsal against a real Mastodon server
+- [`tests/unit/hosted-config.test.mjs`](https://github.com/matthewdeanmartin/old_mastodon/blob/main/tests/unit/hosted-config.test.mjs), [`tests/e2e/hosted-mode.spec.cjs`](https://github.com/matthewdeanmartin/old_mastodon/blob/main/tests/e2e/hosted-mode.spec.cjs): tests

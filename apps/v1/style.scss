@@ -52,3 +52,7 @@ html.old-mastodon-experimental-light .compose-form textarea,
 html.old-mastodon-experimental-light .compose-form__buttons,
 html.old-mastodon-experimental-light .login input,
 html.old-mastodon-experimental-light [style*="background-image"] { filter: invert(1) hue-rotate(180deg); }
+
+// Mastodon 1.6 fixes the page body in place (the app scrolls inside its columns),
+// so a sign-in screen taller than the window would be cut off: let it scroll.
+#app:has(> .login) { overflow-y: auto; }

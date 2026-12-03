@@ -2,6 +2,9 @@ const { test, expect } = require('@playwright/test');
 const versions = ['v1', 'v2', 'v3', 'v4', 'v4.3', 'v4.7', 'v5'];
 
 test('@smoke landing page explains the site and opens every version', async ({page}, info) => {
+  // A short window, so a sign-in screen too tall to scroll fails here too, not
+  // only where fonts render taller (it once broke v1, whose page body is fixed).
+  await page.setViewportSize({width:1280, height:560});
   await page.goto('./');
   await expect(page.getByRole('heading', {name:'Pick a version'})).toBeVisible();
   await expect(page.getByRole('heading', {name:'Good to know'})).toBeVisible();

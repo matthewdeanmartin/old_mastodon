@@ -74,18 +74,42 @@ select.addEventListener('change', () => {
   location.assign(url.href);
 });
 
-// Show a version's screenshot under the cards while it is pointed at or focused.
+// Show a version's screenshot while its card is pointed at or focused. On wide
+// screens with a mouse it floats beside the card's row, on whichever side has
+// more room, so it is visible however far the page is scrolled. The pointer
+// passes through it, so moving across the cards keeps working. (Small and touch
+// screens show a thumbnail inside each card instead.)
+const preview = document.querySelector('.preview');
 const previewImage = document.querySelector('#preview-image');
 const previewCaption = document.querySelector('#preview-caption');
-const showPreview = version => {
+const floating = matchMedia('(hover:hover) and (min-width:701px)');
+const place = card => {
+  const row = card.getBoundingClientRect();
+  const gap = 12, chrome = 64; // Space for the panel's padding and caption.
+  const above = row.top, below = innerHeight - row.bottom;
+  if (below >= above) {
+    preview.style.top = `${row.bottom + gap}px`;
+    preview.style.bottom = 'auto';
+  } else {
+    preview.style.top = 'auto';
+    preview.style.bottom = `${innerHeight - row.top + gap}px`;
+  }
+  preview.style.setProperty('--preview-max', `${Math.max(160, Math.max(above, below) - gap * 2 - chrome)}px`);
+};
+const showPreview = card => {
+  const version = card.dataset.preview;
   previewImage.src = `./previews/${version}.jpg`;
   previewImage.alt = text('preview_caption').replace('{version}', `Old Mastodon ${version}`);
   previewImage.hidden = false;
   previewCaption.textContent = previewImage.alt;
+  if (floating.matches) { place(card); preview.classList.add('open'); }
 };
-// Start with the classic look rather than an empty frame.
-if (matchMedia('(hover:hover) and (min-width:701px)').matches) showPreview('v1');
+const hidePreview = () => preview.classList.remove('open');
 for (const card of document.querySelectorAll('.card[data-preview]')) {
-  card.addEventListener('mouseenter', () => showPreview(card.dataset.preview));
-  card.addEventListener('focus', () => showPreview(card.dataset.preview));
+  card.addEventListener('mouseenter', () => showPreview(card));
+  card.addEventListener('focus', () => showPreview(card));
+  card.addEventListener('blur', hidePreview);
 }
+document.querySelector('.versions').addEventListener('mouseleave', hidePreview);
+addEventListener('scroll', hidePreview, { passive: true });
+addEventListener('keydown', event => { if (event.key === 'Escape') hidePreview(); });

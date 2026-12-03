@@ -15,8 +15,9 @@ languages. `quotes_count` default added to v4.7 and v5 `server-defaults.js`
 (the mock lacks `quote_approval`, so that test adds it). axios pin moved to 1.21.1 and
 upstream #40884 (emoji request loop) backported; SECURITY.md has both. Landing
 page restyled for desktop: two-column hero with 4.x's waving elephant (copied
-from upstream/v4.7 by the build, shadow darkened), card hover/chevron, v1
-preview shown by default. Open: owner live check on mastodon.social.
+from upstream/v4.7 by the build, shadow darkened), card hover/chevron, and
+the screenshot preview floats beside the hovered row (fixed panel, pointer
+passes through) so it is visible above the fold; phones keep in-card thumbnails. Open: owner live check on mastodon.social.
 
 Items 1–5 below were committed by the owner (`84fd9d2`, `aa45a68` "0.1").
 Uncommitted since then: the v0 hashtag feed (item 2) and a fix for a flaky v0

@@ -9,6 +9,9 @@ import { t } from '../adapter-i18n/intl.mjs';
 import { defaultServer } from '../hosted/hosted.mjs';
 import { askForPush, enablePush, pushSupported } from '../adapter-push/push.mjs';
 import LanguageSelect from './language-select';
+import AppearanceSelect from './appearance-select';
+import LayoutSelect from './layout-select';
+import { startLayout } from '../adapter-layout/layout.mjs';
 import { initializeLocale, locale } from './locale';
 import { startServerLinks } from './server-links';
 import { json, signIn, restore, startGuest } from './session';
@@ -37,7 +40,7 @@ function SignIn({ error: initialError = '' }) {
     catch (failure) { setError(failure.message); }
   };
   return <main className="login"><h1>Old Mastodon v4.3</h1><p>{t('old_mastodon.sign_in.subtitle', { version: VERSION })}</p>
-    <LanguageSelect /><form onSubmit={submit}><label>{t('old_mastodon.sign_in.instance')}<input required value={instance} onChange={e => setInstance(e.target.value)} /></label>{pushSupported() && <label className="old-mastodon-push"><input type="checkbox" checked={push} onChange={e => setPush(e.target.checked)} /> {t('old_mastodon.push.ask')}</label>}<button className="button" disabled={busy}>{t('old_mastodon.sign_in.submit')}</button> <button type="button" className="button button-secondary" onClick={browse}>{t('old_mastodon.sign_in.browse')}</button></form>
+    <LanguageSelect /><AppearanceSelect /><LayoutSelect versionDefault="single" /><form onSubmit={submit}><label>{t('old_mastodon.sign_in.instance')}<input required value={instance} onChange={e => setInstance(e.target.value)} /></label>{pushSupported() && <label className="old-mastodon-push"><input type="checkbox" checked={push} onChange={e => setPush(e.target.checked)} /> {t('old_mastodon.push.ask')}</label>}<button className="button" disabled={busy}>{t('old_mastodon.sign_in.submit')}</button> <button type="button" className="button button-secondary" onClick={browse}>{t('old_mastodon.sign_in.browse')}</button></form>
     {error && <p role="alert">{error}</p>}
     <p>{t('old_mastodon.sign_in.password_note')}</p><a href="../">{t('old_mastodon.sign_in.choose_version')}</a>
   </main>;
@@ -77,7 +80,11 @@ async function start(session) {
   ]);
   let settings = {};
   try { settings = JSON.parse(localStorage.getItem(settingsKey()) || '{}'); } catch { /* Use Mastodon's defaults. */ }
-  const advanced = settings.pagesAdvancedLayout === true;
+  // Layout: the sign-in screen's choice, else this version's footer setting, else
+  // its original default (single column).
+  const layout = startLayout(settings, false);
+  if (layout.changed) { try { localStorage.setItem(settingsKey(), JSON.stringify(settings)); } catch { /* This tab only. */ } }
+  const advanced = layout.advanced;
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Mastodon's own HTTP clients have no base URL; point them at the server.

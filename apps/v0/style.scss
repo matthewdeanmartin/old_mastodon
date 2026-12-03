@@ -23,3 +23,26 @@
 .pages-public-nav .fa { margin-right: 5px; }
 .footer a.domain { color: inherit; text-decoration: none; }
 .card.tag-card { padding: 30px 0 20px; }
+
+// Appearance choice on the sign-in screen (site/appearance.js).
+.old-mastodon-appearance { display: flex; align-items: center; gap: 8px; margin: 8px 0; }
+.old-mastodon-appearance select { display: inline-block; width: auto; margin: 0; }
+// The loud "this is made up" warning (versions that never had a light mode).
+.old-mastodon-experimental { margin: 8px 0 16px; padding: 12px 14px; border: 3px solid #e8a33d; border-radius: 6px; background: rgba(232, 163, 61, 0.15); font-weight: 700; line-height: 1.4; }
+
+// Experimental light mode: 0.1 never had one. Its posts were already white, so
+// only the dark parts (page photo, sidebar panel, sign-in screen) turn light.
+html.old-mastodon-experimental-light {
+  body { background: #eceff4; color: #282c37; }
+  .dashboard-wrapper { background: #d9e1e8; }
+  .dashboard-wrapper .dashboard__sidebar ul a { color: #282c37; }
+  .dashboard-wrapper .dashboard__sidebar ul a:hover { color: #000; background: #cdd6df; }
+  .dashboard-wrapper .dashboard__sidebar ul .active a { background: #c3ced9; }
+  .dashboard-wrapper .dashboard__current-user .dashboard__current-user__display-name { color: #282c37; }
+  .dashboard-wrapper .dashboard__top-bar.alternate { background: #c3ced9; }
+  .logo-container h1, .logo-container h1 small, .logo-container a { color: #282c37; }
+  .form-container .field input { color: #282c37; }
+  .form-container .form-footer, .form-container .form-footer a, .form-container .form-footer p { color: #3f4a5a; }
+  .footer, .footer .domain { color: #282c37; }
+  .pages-public-nav a { color: #3f4a5a; }
+}

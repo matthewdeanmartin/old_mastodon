@@ -56,11 +56,14 @@ export async function buildV43() {
     throw new Error('v4.3 dependencies are missing. Run `npm run install:v4.3` first.');
   }
   mkdirSync(resolve(out, 'styles'), { recursive: true });
-  const css = sass.compile(resolve(app, 'style.scss'), {
+  const sassOptions = {
     loadPaths: [resolve(js, 'styles'), resolve(app, 'node_modules')],
     silenceDeprecations: ['import', 'global-builtin', 'color-functions', 'legacy-js-api', 'slash-div'],
-  }).css;
+  };
+  const css = sass.compile(resolve(app, 'style.scss'), sassOptions).css;
   writeFileSync(resolve(out, 'styles/style.css'), css);
+  // Mastodon 4.3's own light theme (see site/appearance.js).
+  writeFileSync(resolve(out, 'styles/style-light.css'), sass.compile(resolve(app, 'style-light.scss'), sassOptions).css);
   // Stylesheet URLs are relative ("../images/…", "../fonts/…").
   cpSync(resolve(js, 'images'), resolve(out, 'images'), { recursive: true });
   cpSync(resolve(js, 'fonts'), resolve(out, 'fonts'), { recursive: true });

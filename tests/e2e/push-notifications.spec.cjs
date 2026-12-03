@@ -4,6 +4,7 @@
 // screen's checkbox, the permission, the `push` scope in the actual sign-in, the
 // service worker, the subscription sent to the server, and removal on sign-out.
 const { test, expect } = require('@playwright/test');
+const { skipUntilMockLockFixed } = require('./mock-lock.cjs');
 const origin = 'http://127.0.0.1:3199';
 const site = 'http://127.0.0.1:4187';
 
@@ -52,6 +53,7 @@ async function signIn(page, version, { notifications }) {
 
 for (const version of Object.keys(ready)) {
   test(`${version} turns on push notifications when asked on the sign-in screen`, async ({ context, page }) => {
+    skipUntilMockLockFixed(test); // See ./mock-lock.cjs
     await context.grantPermissions(['notifications'], { origin: site });
     await context.addInitScript(fakePushService);
     const seen = watch(page);

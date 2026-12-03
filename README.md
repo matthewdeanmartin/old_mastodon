@@ -36,12 +36,23 @@ need an account, as they did originally.
 Sign-in lasts for that browser tab, so a new tab or a different version asks you
 to sign in again.
 
-Some of your Mastodon preferences carry over: whether to show sensitive media,
-expand content warnings and autoplay GIFs, and your default post visibility,
-sensitivity, language and quote setting. Your server's column layout and theme
-don't: Mastodon only gives those to its own web app. Each version keeps its own
-layout in your browser instead, and changing it never touches what you saved on
-your server.
+### Why it may not look like your usual Mastodon
+
+Old Mastodon is a separate app that signs in to your server, the way a phone
+app does. Mastodon shares only some of your settings with apps like that; the
+rest stay with Mastodon's own website.
+
+- **Carried over:** showing sensitive media, opening content warnings, GIF
+  autoplay, and your default post visibility, language and quote setting.
+- **Not carried over:** light or dark theme, single column or advanced
+  (multi-column) layout, and which columns you had. Pick **Appearance** and
+  **Layout** on the sign-in screen instead; your browser remembers them for every
+  version. The layout can also be switched later from the menu's "Old Mastodon"
+  line.
+- Nothing you change here changes your settings on your server.
+
+v0 and v1 never had a light theme, so theirs is made up and marked
+experimental.
 
 To get notifications when no tab is open, tick **Send notifications to this
 browser** on a version's sign-in screen (v1–v5, in browsers that support it).

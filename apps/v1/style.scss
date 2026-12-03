@@ -33,3 +33,22 @@ html, body, #app, .historical-app { height:100%; }
 .old-mastodon-filtered-notifications { padding: 10px 15px; font-size: 14px; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
 .old-mastodon-filtered-notifications a { color: #2b90d9; text-decoration: none; }
 .old-mastodon-filtered-notifications a:hover { text-decoration: underline; }
+
+// Appearance choice on the sign-in screen (site/appearance.js).
+.old-mastodon-appearance { display: flex; align-items: center; gap: 8px; margin: 8px 0; }
+.old-mastodon-appearance select { display: inline-block; width: auto; margin: 0; }
+// The loud "this is made up" warning (versions that never had a light mode).
+.old-mastodon-experimental { margin: 8px 0 16px; padding: 12px 14px; border: 3px solid #e8a33d; border-radius: 6px; background: rgba(232, 163, 61, 0.15); font-weight: 700; line-height: 1.4; }
+
+// Experimental light mode: this version never had one, so it is the dark theme
+// inverted, with pictures, avatars and video turned back, and the controls
+// that were already light (compose box, sign-in field) left light.
+html.old-mastodon-experimental-light { filter: invert(1) hue-rotate(180deg); background: #fff; }
+html.old-mastodon-experimental-light img,
+html.old-mastodon-experimental-light video,
+html.old-mastodon-experimental-light canvas,
+html.old-mastodon-experimental-light iframe,
+html.old-mastodon-experimental-light .compose-form textarea,
+html.old-mastodon-experimental-light .compose-form__buttons,
+html.old-mastodon-experimental-light .login input,
+html.old-mastodon-experimental-light [style*="background-image"] { filter: invert(1) hue-rotate(180deg); }

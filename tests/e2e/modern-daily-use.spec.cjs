@@ -1,4 +1,5 @@
 const {test, expect} = require('@playwright/test');
+const { skipUntilMockLockFixed } = require('./mock-lock.cjs');
 const origin = 'http://127.0.0.1:3199';
 const headers = {Authorization:'Bearer mock_token'};
 const aliceHeaders = {Authorization:'Bearer alice_mock_token'};
@@ -143,6 +144,7 @@ test('polling refreshes local timeline and notifications without reloading', asy
 });
 
 test('a failed post keeps the draft and original error notice', async ({page}) => {
+  skipUntilMockLockFixed(test); // See ./mock-lock.cjs
   await login(page);
   // Exercise a real mock-server rejection via a revoked token.
   const session = await page.evaluate(version=>JSON.parse(sessionStorage.getItem('old-mastodon:'+version+':session')),version);

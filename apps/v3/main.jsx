@@ -1,4 +1,7 @@
 import LanguageSelect from './language-select';
+import AppearanceSelect from './appearance-select';
+import LayoutSelect from './layout-select';
+import { startLayout } from '../adapter-layout/layout.mjs';
 import {t} from '../adapter-i18n/intl.mjs';
 import { defaultServer } from '../hosted/hosted.mjs';
 import { askForPush, enablePush, pushSupported } from '../adapter-push/push.mjs';
@@ -22,7 +25,7 @@ class SignIn extends React.Component {
   };
   render() {
     return <main className="login"><h1>Old Mastodon v3</h1><p>{t('old_mastodon.sign_in.subtitle',{version:'3.5.19'})}</p>
-      <LanguageSelect/><form onSubmit={this.submit}><label>{t('old_mastodon.sign_in.instance')}<input required value={this.state.instance} onChange={e => this.setState({instance:e.target.value})} /></label>{pushSupported() && <label className="old-mastodon-push"><input type="checkbox" checked={this.state.push} onChange={e => this.setState({push:e.target.checked})} /> {t('old_mastodon.push.ask')}</label>}<button className="button" disabled={this.state.busy}>{t('old_mastodon.sign_in.submit')}</button></form>
+      <LanguageSelect/><AppearanceSelect /><LayoutSelect versionDefault="advanced" /><form onSubmit={this.submit}><label>{t('old_mastodon.sign_in.instance')}<input required value={this.state.instance} onChange={e => this.setState({instance:e.target.value})} /></label>{pushSupported() && <label className="old-mastodon-push"><input type="checkbox" checked={this.state.push} onChange={e => this.setState({push:e.target.checked})} /> {t('old_mastodon.push.ask')}</label>}<button className="button" disabled={this.state.busy}>{t('old_mastodon.sign_in.submit')}</button></form>
       {this.state.error && <p role="alert">{this.state.error}</p>}
       <p>{t('old_mastodon.sign_in.password_note')}</p><p>{t('old_mastodon.sign_in.browse_unavailable')}</p><a href="../">{t('old_mastodon.sign_in.choose_version')}</a>
     </main>;
@@ -48,7 +51,11 @@ initializeLocale().then(() => {
   const displayMedia = pref('reading:expand:media','default',value => ['default','show_all','hide_all'].includes(value));
   let settings = {};
   try { settings = JSON.parse(localStorage.getItem(settingsKey()) || '{}'); } catch { /* Use original defaults. */ }
-  const advanced = settings.pagesAdvancedLayout !== false;
+  // Layout: the sign-in screen's choice, else this version's footer setting, else
+  // its original default (multi-column).
+  const layout = startLayout(settings, true);
+  if (layout.changed) { try { localStorage.setItem(settingsKey(), JSON.stringify(settings)); } catch { /* This tab only. */ } }
+  const advanced = layout.advanced;
   const assetBase = new URL('./',location.href.split('#')[0]).pathname.replace(/\/$/,'');
   const initial = {
     meta:{me:account.id,access_token:session.token,locale,streaming_api_base_url:session.origin,

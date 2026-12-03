@@ -1,4 +1,5 @@
 import LanguageSelect from './language-select';
+import AppearanceSelect from './appearance-select';
 import {t} from '../adapter-i18n/intl.mjs';
 import { defaultServer } from '../hosted/hosted.mjs';
 import { askForPush, enablePush, pushSupported } from '../adapter-push/push.mjs';
@@ -27,7 +28,7 @@ class SignIn extends React.Component {
   };
   render() {
     return <main className="login"><h1>Old Mastodon v1</h1><p>{t('old_mastodon.sign_in.subtitle',{version:'1.6.1'})}</p>
-      <LanguageSelect/><form onSubmit={this.submit}><label>{t('old_mastodon.sign_in.instance')}<input required value={this.state.instance} onChange={e => this.setState({instance:e.target.value})} /></label>{pushSupported() && <label className="old-mastodon-push"><input type="checkbox" checked={this.state.push} onChange={e => this.setState({push:e.target.checked})} /> {t('old_mastodon.push.ask')}</label>}<button className="button" disabled={this.state.busy}>{t('old_mastodon.sign_in.submit')}</button></form>
+      <LanguageSelect/><AppearanceSelect experimentalVersion="1.6" /><form onSubmit={this.submit}><label>{t('old_mastodon.sign_in.instance')}<input required value={this.state.instance} onChange={e => this.setState({instance:e.target.value})} /></label>{pushSupported() && <label className="old-mastodon-push"><input type="checkbox" checked={this.state.push} onChange={e => this.setState({push:e.target.checked})} /> {t('old_mastodon.push.ask')}</label>}<button className="button" disabled={this.state.busy}>{t('old_mastodon.sign_in.submit')}</button></form>
       {this.state.error && <p role="alert">{this.state.error}</p>}
       <p>{t('old_mastodon.sign_in.password_note')}</p><p>{t('old_mastodon.sign_in.browse_unavailable')}</p><a href="../">{t('old_mastodon.sign_in.choose_version')}</a>
     </main>;

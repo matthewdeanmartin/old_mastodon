@@ -130,12 +130,18 @@ for (const version of Object.keys(ready)) {
     // Signing in sees an ordinary server; everything after that is hostile.
     let hostile = false;
     await context.route(url => url.origin === origin && url.pathname.startsWith('/api/'), async route => {
-      const response = await route.fetch();
-      if (!hostile || route.request().method() !== 'GET') return route.fulfill({ response });
-      let body = await response.text();
-      statusCount = 0;
-      try { body = JSON.stringify(makeHostile(JSON.parse(body))); } catch { /* not JSON */ }
-      return route.fulfill({ response, body });
+      // The page may navigate away mid-request (each screen reloads), which
+      // disposes the response; that request no longer matters.
+      try {
+        const response = await route.fetch();
+        if (!hostile || route.request().method() !== 'GET') return await route.fulfill({ response });
+        let body = await response.text();
+        statusCount = 0;
+        try { body = JSON.stringify(makeHostile(JSON.parse(body))); } catch { /* not JSON */ }
+        return await route.fulfill({ response, body });
+      } catch {
+        return route.abort().catch(() => {});
+      }
     });
     await page.goto(`${version}/`);
     await page.getByLabel('Your Mastodon server').fill(origin);

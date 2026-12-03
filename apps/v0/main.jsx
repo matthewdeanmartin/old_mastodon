@@ -7,6 +7,7 @@ import App, { Logo } from './app';
 import { api, session } from './api';
 import { restore, signIn, startGuest } from './session';
 import { initializeLocale } from './locale';
+import AppearanceSelect from './appearance-select';
 import { t } from '../adapter-i18n/intl.mjs';
 import { defaultServer } from '../hosted/hosted.mjs';
 
@@ -37,6 +38,7 @@ function SignIn({ error: initialError = '' }) {
           <div className="actions"><button type="submit" disabled={busy}>{t('old_mastodon.sign_in.submit')}</button></div>
         </form>
         {error && <p className="error" role="alert">{error}</p>}
+        <AppearanceSelect experimentalVersion="0.1" />
         <div className="form-footer">
           <a href="#" onClick={event => { event.preventDefault(); browse(); }}>{t('old_mastodon.sign_in.browse')}</a><br />
           <a href="../">{t('old_mastodon.sign_in.choose_version')}</a>

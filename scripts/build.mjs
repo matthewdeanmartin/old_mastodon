@@ -1,6 +1,6 @@
 import { build } from 'esbuild';
 import * as sass from 'sass';
-import { mkdirSync, writeFileSync, cpSync, readFileSync, readdirSync } from 'node:fs';
+import { mkdirSync, writeFileSync, cpSync, readFileSync, readdirSync, existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { v1Compat } from './v1-compat.mjs';
 import { modernCompat } from './modern-compat.mjs';
@@ -17,6 +17,8 @@ for (const version of Object.keys(versions)) {
   mkdirSync(`${out}/styles`, { recursive: true });
   const css = sass.compile(`${app}/style.scss`, { silenceDeprecations: ['import', 'global-builtin', 'color-functions', 'legacy-js-api', 'slash-div'] }).css;
   writeFileSync(`${out}/styles/style.css`, css);
+  // The version's own light theme, where it had one (see site/appearance.js).
+  if (existsSync(`${app}/style-light.scss`)) writeFileSync(`${out}/styles/style-light.css`, sass.compile(`${app}/style-light.scss`, { silenceDeprecations: ['import', 'global-builtin', 'color-functions', 'legacy-js-api', 'slash-div'] }).css);
   cpSync(`apps/${version}/frontend/images`, `${out}/images`, { recursive: true });
   if (['v2','v3','v4'].includes(version)) {
     cpSync(`apps/${version}/frontend/fonts`, `${out}/fonts`, {recursive:true});
@@ -40,7 +42,7 @@ for (const version of Object.keys(versions)) {
     keepNames: true,
     plugins: [localesPlugin, version === 'v1' ? v1Compat() : modernCompat(version)],
   });
-  writeFileSync(`${out}/index.html`, readFileSync(`${app}/index.html`, 'utf8').replace('./style.css', './styles/style.css'));
+  writeFileSync(`${out}/index.html`, readFileSync(`${app}/index.html`, 'utf8').replaceAll('href="./style', 'href="./styles/style'));
   console.log(`Built ${version} (${versions[version].tag})`);
 }
 await buildV0();
@@ -52,6 +54,8 @@ cpSync('site/index.html', 'dist/index.html');
 cpSync('site/picker.css', 'dist/picker.css');
 // Push notifications: one service worker for the whole site (apps/adapter-push).
 cpSync('site/push-sw.js', 'dist/push-sw.js');
+// Appearance (Auto / Dark / Light), loaded by every version's page.
+cpSync('site/appearance.js', 'dist/appearance.js');
 cpSync('site/previews', 'dist/previews', { recursive: true });
 // The landing page's elephant: the waving one from 4.x's empty screens, with
 // its light-theme ground shadow darkened for the dark page.

@@ -1,0 +1,12 @@
+{
+  "status.favourites": {
+    "source": "{count, plural, one {favorite} other {favorites}}",
+    "message": "{count, plural, other {則最愛}}",
+    "reason": "Translated historical wording."
+  },
+  "status.reblogs": {
+    "source": "{count, plural, one {boost} other {boosts}}",
+    "message": "{count, plural, other {則轉嘟}}",
+    "reason": "Translated historical wording."
+  }
+}

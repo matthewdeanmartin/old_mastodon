@@ -1,0 +1,12 @@
+{
+  "domain_pill.server": {
+    "source": "Server",
+    "message": "Server",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.steps.publish_status.body": {
+    "source": "Say hello to the world with text, photos, videos, or polls {emoji}",
+    "message": "Tervita maailma teksti, fotode, videote või küsitlustega {emoji}",
+    "reason": "Translated historical wording."
+  }
+}

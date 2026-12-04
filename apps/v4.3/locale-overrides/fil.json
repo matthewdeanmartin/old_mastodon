@@ -1,0 +1,452 @@
+{
+  "block_modal.they_cant_see_posts": {
+    "source": "They can't see your posts and you won't see theirs.",
+    "message": "Hindi maaaring makita ang iyong mga post at hindi mo makakita ng kanilang mga post.",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.publish_form": {
+    "source": "New post",
+    "message": "Bagong post",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.edit.message": {
+    "source": "Editing now will overwrite the message you are currently composing. Are you sure you want to proceed?",
+    "message": "Ang pag-edit ngayon ay magpapalit ng mensahe na nasa iyong kasalukuyang pagpapahayag. Sigurado ka bang gusto mong mabuksan?",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.edit.title": {
+    "source": "Overwrite post?",
+    "message": "Palitan ang post?",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.reply.message": {
+    "source": "Replying now will overwrite the message you are currently composing. Are you sure you want to proceed?",
+    "message": "Ang pag-reply ngayon ay magpapalit ng mensahe na nasa iyong kasalukuyang pagpapahayag. Sigurado ka bang gusto mong mabuksan?",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.reply.title": {
+    "source": "Overwrite post?",
+    "message": "Palitan ang post?",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.unfollow.message": {
+    "source": "Are you sure you want to unfollow {name}?",
+    "message": "Sigurado ka bang gusto mong i-unfollow {name}?",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.unfollow.title": {
+    "source": "Unfollow user?",
+    "message": "I-unfollow ng user?",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.activitypub_lets_connect": {
+    "source": "It lets you connect and interact with people not just on Mastodon, but across different social apps too.",
+    "message": "Ito ay nagbibigay sa iyo ng pagkonekta at pag-interakt sa mga tao hindi lamang sa Mastodon, kundi sa iba pang social apps din.",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.activitypub_like_language": {
+    "source": "ActivityPub is like the language Mastodon speaks with other social networks.",
+    "message": "ActivityPub ay tulad ng wika na ginagamit ng Mastodon sa iba pang social networks.",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.their_handle": {
+    "source": "Their handle:",
+    "message": "Ang kanilang handle:",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.their_server": {
+    "source": "Their digital home, where all of their posts live.",
+    "message": "Ang kanilang digital na bahay, kung saan nasa lahat ng kanilang mga post.",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.their_username": {
+    "source": "Their unique identifier on their server. It’s possible to find users with the same username on different servers.",
+    "message": "Ang kanilang unibersal na identifier sa kanilang server. Maaari kang makita ang mga user na may parehong username sa iba't ibang servers.",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.username": {
+    "source": "Username",
+    "message": "Username",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.whats_in_a_handle": {
+    "source": "What's in a handle?",
+    "message": "Ano ang mayroon sa handle?",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.who_they_are": {
+    "source": "Since handles say who someone is and where they are, you can interact with people across the social web of <button>ActivityPub-powered platforms</button>.",
+    "message": "Dahil ang handles ay nagpapakita ng sinasabi ng tao at kung saan sila, maaari kang mag-interakt sa mga tao sa social web ng <button>ActivityPub-powered platforms</button>.",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.who_you_are": {
+    "source": "Because your handle says who you are and where you are, people can interact with you across the social web of <button>ActivityPub-powered platforms</button>.",
+    "message": "Dahil ang iyong handle ay nagpapakita ng sinasabi mo at kung saan mo, maaari kang mag-interakt sa iyo sa social web ng <button>ActivityPub-powered platforms</button>.",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.your_handle": {
+    "source": "Your handle:",
+    "message": "Ang iyong handle:",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.your_server": {
+    "source": "Your digital home, where all of your posts live. Don’t like this one? Transfer servers at any time and bring your followers, too.",
+    "message": "Ang iyong digital na tahanan kung saan nasaan ang lahat ng iyong post. Hindi mo kayang mag-ibig sa isang post? Maaari mong i-transfer ang server sa anumang oras at magbawas ng iyong followers.",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.your_username": {
+    "source": "Your unique identifier on this server. It’s possible to find users with the same username on different servers.",
+    "message": "Ang iyong unibersal na identifier sa server na ito. Maaari mong makita ang mga user na may parehong username sa iba't ibang server.",
+    "reason": "Translated historical wording."
+  },
+  "footer.invite": {
+    "source": "Invite people",
+    "message": "I-invite ang mga tao",
+    "reason": "Translated historical wording."
+  },
+  "hints.threads.replies_may_be_missing": {
+    "source": "Replies from other servers may be missing.",
+    "message": "Maaaring mabawas ang mga reply mula sa iba't ibang server.",
+    "reason": "Translated historical wording."
+  },
+  "hints.threads.see_more": {
+    "source": "See more replies on {domain}",
+    "message": "Tingnan ang higit pang mga reply sa {domain}",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.description.favourite": {
+    "source": "With an account on Mastodon, you can favorite this post to let the author know you appreciate it and save it for later.",
+    "message": "Ang iyong account sa Mastodon, maaari mong mag-favorite ng post na ito upang ipahayag na kawagay mo ito at i-save para sa susunod.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.description.follow": {
+    "source": "With an account on Mastodon, you can follow {name} to receive their posts in your home feed.",
+    "message": "Ang iyong account sa Mastodon, maaari mong mag-follow {name} upang makabuo ng kanilang mga post sa iyong home feed.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.description.reblog": {
+    "source": "With an account on Mastodon, you can boost this post to share it with your own followers.",
+    "message": "Ang iyong account sa Mastodon, maaari mong i-boost ang post na ito upang i-share sa iyong mga followers.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.description.reply": {
+    "source": "With an account on Mastodon, you can respond to this post.",
+    "message": "Ang iyong account sa Mastodon, maaari mong mag-respond sa post na ito.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.login.prompt": {
+    "source": "Domain of your home server, e.g. mastodon.social",
+    "message": "Domain ng iyong home server, e.g. mastodon.social",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.sign_in": {
+    "source": "You are not logged in to this server. Where is your account hosted?",
+    "message": "Hindi mo kayang mag-login sa server na ito. Saan nasaan ang iyong account?",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.sign_in_hint": {
+    "source": "Tip: That's the website where you signed up. If you don't remember, look for the welcome e-mail in your inbox. You can also enter your full username! (e.g. @Mastodon@mastodon.social)",
+    "message": "Tip: Ito ay ang website kung saan mo nagsign-up. Kung hindi mo kayang makuha, tingnan ang welcome e-mail sa iyong inbox. Maaari mo ring i-enter ang iyong full username! (e.g. @Mastodon@mastodon.social)",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.title.favourite": {
+    "source": "Favorite {name}'s post",
+    "message": "Gawin mo ng {name}'s post na ito paborito",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.title.reblog": {
+    "source": "Boost {name}'s post",
+    "message": "I-boost mo {name}'s post na ito",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.title.reply": {
+    "source": "Reply to {name}'s post",
+    "message": "Mag-reply sa {name}'s post na ito",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.direct": {
+    "source": "to open private mentions column",
+    "message": "upang mabuksan ang kolonn ng private mentions",
+    "reason": "Translated historical wording."
+  },
+  "limited_account_hint.title": {
+    "source": "This profile has been hidden by the moderators of {domain}.",
+    "message": "Ang profile na ito ay nasaan ng mga moderator ng {domain}.",
+    "reason": "Translated historical wording."
+  },
+  "lists.exclusive": {
+    "source": "Hide these posts from home",
+    "message": "I-hide ang mga post na ito sa home",
+    "reason": "Translated historical wording."
+  },
+  "lists.search": {
+    "source": "Search among people you follow",
+    "message": "Maghanap sa mga taong fina-follow mo",
+    "reason": "Translated historical wording."
+  },
+  "navigation_bar.community_timeline": {
+    "source": "Local timeline",
+    "message": "Lokal na timeline",
+    "reason": "Translated historical wording."
+  },
+  "navigation_bar.compose": {
+    "source": "Compose new post",
+    "message": "Gumawa ng bagong post",
+    "reason": "Translated historical wording."
+  },
+  "navigation_bar.personal": {
+    "source": "Personal",
+    "message": "Personal",
+    "reason": "Translated historical wording."
+  },
+  "navigation_bar.pins": {
+    "source": "Pinned posts",
+    "message": "Mga naka-pin na post",
+    "reason": "Translated historical wording."
+  },
+  "navigation_bar.security": {
+    "source": "Security",
+    "message": "Seguridad",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.actions.go_to_explore": {
+    "source": "Take me to trending",
+    "message": "Dalhin ako sa mga trending",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.actions.go_to_home": {
+    "source": "Take me to my home feed",
+    "message": "Dalhin ako sa home feed ko",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.compose.template": {
+    "source": "Hello #Mastodon!",
+    "message": "Kumusta, #Mastodon!",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.follows.lead": {
+    "source": "Your home feed is the primary way to experience Mastodon. The more people you follow, the more active and interesting it will be. To get you started, here are some suggestions:",
+    "message": "Ang home feed ang pangunahing paraan ng paggamit ng Mastodon. Habang dumarami ang fina-follow mo, mas dumadami at nagiging mas kawili-wili ang mga post. Narito ang ilang mungkahi para makapagsimula ka:",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.follows.title": {
+    "source": "Personalize your home feed",
+    "message": "I-personalize ang home feed mo",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.profile.lead": {
+    "source": "You can always complete this later in the settings, where even more customization options are available.",
+    "message": "Puwede mo itong tapusin mamaya sa mga setting, kung saan mas marami pang opsyon para i-customize ito.",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.share.lead": {
+    "source": "Let people know how they can find you on Mastodon!",
+    "message": "Sabihin sa iba kung paano ka nila mahahanap sa Mastodon!",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.share.message": {
+    "source": "I'm {username} on #Mastodon! Come follow me at {url}",
+    "message": "Ako si {username} sa #Mastodon! I-follow ako sa {url}",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.share.title": {
+    "source": "Share your profile",
+    "message": "Ibahagi ang profile mo",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.start.lead": {
+    "source": "You're now part of Mastodon, a unique, decentralized social media platform where you—not an algorithm—curate your own experience. Let's get you started on this new social frontier:",
+    "message": "Bahagi ka na ng Mastodon, isang desentralisadong social media platform kung saan ikaw ang pumipili ng makikita mo. Halina’t magsimula:",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.start.skip": {
+    "source": "Don't need help getting started?",
+    "message": "Hindi mo kailangan ng tulong para makapagsimula?",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.start.title": {
+    "source": "You've made it!",
+    "message": "Ayos, tapos na!",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.steps.follow_people.body": {
+    "source": "Following interesting people is what Mastodon is all about.",
+    "message": "Ang pag-follow sa mga taong interesado kang basahin ang sentro ng Mastodon.",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.steps.follow_people.title": {
+    "source": "Personalize your home feed",
+    "message": "I-personalize ang home feed mo",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.steps.publish_status.body": {
+    "source": "Say hello to the world with text, photos, videos, or polls {emoji}",
+    "message": "Batiin ang mundo gamit ang teksto, mga larawan, video, o poll {emoji}",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.steps.publish_status.title": {
+    "source": "Make your first post",
+    "message": "Gawin ang una mong post",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.steps.setup_profile.body": {
+    "source": "Boost your interactions by having a comprehensive profile.",
+    "message": "Mas madaling makipag-ugnayan sa iba kung kumpleto ang profile mo.",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.steps.setup_profile.title": {
+    "source": "Personalize your profile",
+    "message": "I-personalize ang profile mo",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.steps.share_profile.body": {
+    "source": "Let your friends know how to find you on Mastodon",
+    "message": "Ipaalam sa mga kaibigan mo kung paano ka mahahanap sa Mastodon",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.steps.share_profile.title": {
+    "source": "Share your Mastodon profile",
+    "message": "Ibahagi ang Mastodon profile mo",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.tips.2fa": {
+    "source": "<strong>Did you know?</strong> You can secure your account by setting up two-factor authentication in your account settings. It works with any TOTP app of your choice, no phone number necessary!",
+    "message": "<strong>Alam mo ba?</strong> Puwede mong gawing mas ligtas ang account mo sa pamamagitan ng pag-set up ng two-factor authentication sa mga setting ng account. Puwede ang anumang TOTP app na gusto mo. Hindi kailangan ng numero ng telepono!",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.tips.accounts_from_other_servers": {
+    "source": "<strong>Did you know?</strong> Since Mastodon is decentralized, some profiles you come across will be hosted on servers other than yours. And yet you can interact with them seamlessly! Their server is in the second half of their username!",
+    "message": "<strong>Alam mo ba?</strong> Desentralisado ang Mastodon, kaya nasa ibang server ang ilan sa mga profile na makikita mo. Puwede mo pa rin silang makausap gaya ng dati! Nasa ikalawang bahagi ng username nila ang kanilang server!",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.tips.migration": {
+    "source": "<strong>Did you know?</strong> If you feel like {domain} is not a great server choice for you in the future, you can move to another Mastodon server without losing your followers. You can even host your own server!",
+    "message": "<strong>Alam mo ba?</strong> Kung sa kalaunan ay di na bagay sa iyo ang {domain}, puwede kang lumipat sa ibang Mastodon server nang hindi nawawala ang mga follower mo. Puwede ka ring magpatakbo ng sarili mong server!",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.tips.verification": {
+    "source": "<strong>Did you know?</strong> You can verify your account by putting a link to your Mastodon profile on your own website and adding the website to your profile. No fees or documents necessary!",
+    "message": "<strong>Alam mo ba?</strong> Puwede mong i-verify ang account mo sa pamamagitan ng paglalagay ng link sa Mastodon profile mo sa sarili mong website, at pagdagdag ng website sa profile mo. Walang bayad o dokumentong kailangan!",
+    "reason": "Translated historical wording."
+  },
+  "privacy.direct.short": {
+    "source": "Specific people",
+    "message": "Mga partikular na tao",
+    "reason": "Translated historical wording."
+  },
+  "privacy.unlisted.long": {
+    "source": "Fewer algorithmic fanfares",
+    "message": "Mas bihirang irekomenda ng algorithm",
+    "reason": "Translated historical wording."
+  },
+  "regeneration_indicator.sublabel": {
+    "source": "Your home feed is being prepared!",
+    "message": "Inihahanda ang home feed mo!",
+    "reason": "Translated historical wording."
+  },
+  "report.category.title_account": {
+    "source": "profile",
+    "message": "profile",
+    "reason": "Translated historical wording."
+  },
+  "report.category.title_status": {
+    "source": "post",
+    "message": "post",
+    "reason": "Translated historical wording."
+  },
+  "search_results.nothing_found": {
+    "source": "Could not find anything for these search terms",
+    "message": "Walang natagpuan para sa mga hinanap na salitang ito",
+    "reason": "Translated historical wording."
+  },
+  "search_results.title": {
+    "source": "Search for {q}",
+    "message": "Hanapin ang {q}",
+    "reason": "Translated historical wording."
+  },
+  "status.favourites": {
+    "source": "{count, plural, one {favorite} other {favorites}}",
+    "message": "{count, plural, one {paborito} other {mga paborito}}",
+    "reason": "Translated historical wording."
+  },
+  "status.pinned": {
+    "source": "Pinned post",
+    "message": "Naka-pin na post",
+    "reason": "Translated historical wording."
+  },
+  "status.reblog_private": {
+    "source": "Boost with original visibility",
+    "message": "Mag-boost gamit ang orihinal na visibility",
+    "reason": "Translated historical wording."
+  },
+  "status.reblogs": {
+    "source": "{count, plural, one {boost} other {boosts}}",
+    "message": "{count, plural, one {boost} other {mga boost}}",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.audio_description": {
+    "source": "Describe for people who are deaf or hard of hearing",
+    "message": "Ilarawan para sa mga taong bingi o mahina ang pandinig",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.description": {
+    "source": "Describe for people who are blind or have low vision",
+    "message": "Ilarawan para sa mga taong bulag o mahina ang paningin",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.thumbnail": {
+    "source": "Change thumbnail",
+    "message": "Palitan ang thumbnail",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.video_description": {
+    "source": "Describe for people who are deaf, hard of hearing, blind or have low vision",
+    "message": "Ilarawan para sa mga taong bingi, mahina ang pandinig, bulag, o mahina ang paningin",
+    "reason": "Translated historical wording."
+  },
+  "upload_modal.analyzing_picture": {
+    "source": "Analyzing picture…",
+    "message": "Sinusuri ang larawan…",
+    "reason": "Translated historical wording."
+  },
+  "upload_modal.description_placeholder": {
+    "source": "A quick brown fox jumps over the lazy dog",
+    "message": "Tumalon ang mabilis na kayumangging soro sa ibabaw ng tamad na aso",
+    "reason": "Translated historical wording."
+  },
+  "upload_modal.detect_text": {
+    "source": "Detect text from picture",
+    "message": "Kunin ang teksto sa larawan",
+    "reason": "Translated historical wording."
+  },
+  "upload_modal.edit_media": {
+    "source": "Edit media",
+    "message": "I-edit ang media",
+    "reason": "Translated historical wording."
+  },
+  "upload_modal.hint": {
+    "source": "Click or drag the circle on the preview to choose the focal point which will always be in view on all thumbnails.",
+    "message": "I-click o i-drag ang bilog sa preview para piliin ang bahaging laging makikita sa lahat ng thumbnail.",
+    "reason": "Translated historical wording."
+  },
+  "upload_modal.preparing_ocr": {
+    "source": "Preparing OCR…",
+    "message": "Inihahanda ang pagkilala ng teksto…",
+    "reason": "Translated historical wording."
+  },
+  "upload_modal.preview_label": {
+    "source": "Preview ({ratio})",
+    "message": "Preview ({ratio})",
+    "reason": "Translated historical wording."
+  },
+  "video.mute": {
+    "source": "Mute sound",
+    "message": "I-mute ang tunog",
+    "reason": "Translated historical wording."
+  },
+  "video.unmute": {
+    "source": "Unmute sound",
+    "message": "Ibalik ang tunog",
+    "reason": "Translated historical wording."
+  }
+}

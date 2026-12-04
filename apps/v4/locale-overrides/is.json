@@ -1,0 +1,12 @@
+{
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Shared symbol, name, or key label."
+  },
+  "media_gallery.toggle_visible": {
+    "source": "{number, plural, one {Hide image} other {Hide images}}",
+    "message": "{number, plural, one {Fela mynd} other {Fela myndir}}",
+    "reason": "Translated historical wording."
+  }
+}

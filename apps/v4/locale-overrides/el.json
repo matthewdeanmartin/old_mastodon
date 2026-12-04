@@ -1,0 +1,137 @@
+{
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Shared symbol, name, or key label."
+  },
+  "compose_form.sensitive.hide": {
+    "source": "{count, plural, one {Mark media as sensitive} other {Mark media as sensitive}}",
+    "message": "{count, plural, one {Σήμανση του πολυμέσου ως ευαίσθητου} other {Σήμανση των πολυμέσων ως ευαίσθητων}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.marked": {
+    "source": "{count, plural, one {Media is marked as sensitive} other {Media is marked as sensitive}}",
+    "message": "{count, plural, one {Το πολυμέσο έχει επισημανθεί ως ευαίσθητο} other {Τα πολυμέσα έχουν επισημανθεί ως ευαίσθητα}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.unmarked": {
+    "source": "{count, plural, one {Media is not marked as sensitive} other {Media is not marked as sensitive}}",
+    "message": "{count, plural, one {Το πολυμέσο δεν έχει επισημανθεί ως ευαίσθητο} other {Τα πολυμέσα δεν έχουν επισημανθεί ως ευαίσθητα}}",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.cancel_follow_request.message": {
+    "source": "Are you sure you want to withdraw your request to follow {name}?",
+    "message": "Θέλετε σίγουρα να αποσύρετε το αίτημά σας να ακολουθήσετε τον λογαριασμό {name};",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_links": {
+    "source": "These news stories are being talked about by people on this and other servers of the decentralized network right now.",
+    "message": "Αυτές οι ειδήσεις συζητιούνται τώρα από χρήστες αυτού και άλλων διακομιστών του αποκεντρωμένου δικτύου.",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_statuses": {
+    "source": "These posts from this and other servers in the decentralized network are gaining traction on this server right now.",
+    "message": "Αυτές οι δημοσιεύσεις από αυτόν και άλλους διακομιστές του αποκεντρωμένου δικτύου γίνονται δημοφιλείς εδώ αυτή τη στιγμή.",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_tags": {
+    "source": "These hashtags are gaining traction among people on this and other servers of the decentralized network right now.",
+    "message": "Αυτές οι ετικέτες γίνονται δημοφιλείς τώρα μεταξύ χρηστών αυτού και άλλων διακομιστών του αποκεντρωμένου δικτύου.",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.public_timeline": {
+    "source": "These are the most recent public posts from people on this and other servers of the decentralized network that this server knows about.",
+    "message": "Αυτές είναι οι πιο πρόσφατες δημόσιες δημοσιεύσεις από χρήστες αυτού και άλλων διακομιστών του αποκεντρωμένου δικτύου που γνωρίζει ο διακομιστής αυτός.",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.follow_recommendations": {
+    "source": "Looks like no suggestions could be generated for you. You can try using search to look for people you might know or explore trending hashtags.",
+    "message": "Φαίνεται ότι δεν βρέθηκαν προτάσεις για εσάς. Μπορείτε να αναζητήσετε άτομα που ίσως γνωρίζετε ή να εξερευνήσετε δημοφιλείς ετικέτες.",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up. {suggestions}",
+    "message": "Η αρχική ροή σας είναι άδεια! Ακολουθήστε περισσότερα άτομα για να τη γεμίσετε. {suggestions}",
+    "reason": "Translated historical wording."
+  },
+  "explore.search_results": {
+    "source": "Search results",
+    "message": "Αποτελέσματα αναζήτησης",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.favourite": {
+    "source": "With an account on Mastodon, you can favourite this post to let the author know you appreciate it and save it for later.",
+    "message": "Με έναν λογαριασμό στο Mastodon μπορείτε να προσθέσετε αυτή τη δημοσίευση στα αγαπημένα σας, ώστε να δείξετε την εκτίμησή σας στον συντάκτη και να τη διαβάσετε αργότερα.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.description.follow": {
+    "source": "With an account on Mastodon, you can follow {name} to receive their posts in your home feed.",
+    "message": "Με έναν λογαριασμό Mastodon, μπορείς να ακολουθήσεις τον/την {name} ώστε να λαμβάνεις τις αναρτήσεις του/της στη δική σου ροή.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.reblog": {
+    "source": "With an account on Mastodon, you can boost this post to share it with your own followers.",
+    "message": "Με ένα λογαριασμό Mastodon, μπορείς να ενισχύσεις αυτή την ανάρτηση για να την κοινοποιήσεις με τους δικούς σου ακολούθους.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.reply": {
+    "source": "With an account on Mastodon, you can respond to this post.",
+    "message": "Με ένα λογαριασμό Mastodon, μπορείς να απαντήσεις σε αυτή την ανάρτηση.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.preamble": {
+    "source": "Since Mastodon is decentralized, you can use your existing account hosted by another Mastodon server or compatible platform if you don't have an account on this one.",
+    "message": "Το Mastodon είναι αποκεντρωμένο. Αν δεν έχετε λογαριασμό εδώ, μπορείτε να χρησιμοποιήσετε τον λογαριασμό που έχετε σε άλλον διακομιστή Mastodon ή σε συμβατή πλατφόρμα.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.title.favourite": {
+    "source": "Favourite {name}'s post",
+    "message": "Προσθήκη της δημοσίευσης του {name} στα αγαπημένα",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.title.follow": {
+    "source": "Follow {name}",
+    "message": "Ακολούθησε {name}",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.title.reblog": {
+    "source": "Boost {name}'s post",
+    "message": "Ενίσχυσε την ανάρτηση του {name}",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "media_gallery.toggle_visible": {
+    "source": "{number, plural, one {Hide image} other {Hide images}}",
+    "message": "{number, plural, one {Απόκρυψη εικόνας} other {Απόκρυψη εικόνων}}",
+    "reason": "Translated historical wording."
+  },
+  "report.category.title": {
+    "source": "Tell us what's going on with this {type}",
+    "message": "Πείτε μας τι συμβαίνει με {type}",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "search_results.nothing_found": {
+    "source": "Could not find anything for these search terms",
+    "message": "Δεν βρέθηκε τίποτα με αυτούς τους όρους αναζήτησης",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "search_results.title": {
+    "source": "Search for {q}",
+    "message": "Αναζήτηση για {q}",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "server_banner.introduction": {
+    "source": "{domain} is part of the decentralized social network powered by {mastodon}.",
+    "message": "Ο διακομιστής {domain} ανήκει στο αποκεντρωμένο κοινωνικό δίκτυο που λειτουργεί με το {mastodon}.",
+    "reason": "Translated historical wording."
+  },
+  "sign_in_banner.sign_in": {
+    "source": "Sign in",
+    "message": "Σύνδεση",
+    "reason": "Translated historical wording."
+  },
+  "sign_in_banner.text": {
+    "source": "Sign in to follow profiles or hashtags, favourite, share and reply to posts, or interact from your account on a different server.",
+    "message": "Συνδεθείτε για να ακολουθείτε προφίλ ή ετικέτες, να προσθέτετε δημοσιεύσεις στα αγαπημένα, να τις κοινοποιείτε ή να απαντάτε. Μπορείτε επίσης να αλληλεπιδράτε από τον λογαριασμό σας σε άλλον διακομιστή.",
+    "reason": "Translated historical wording."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "account.badges.bot": {
+    "source": "Bot",
+    "message": "Bot",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Shared symbol, name, or key label."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up. {suggestions}",
+    "message": "Kezdőlapod idővonala üres! Kövess több embert, hogy megteljen. {suggestions}",
+    "reason": "Translated historical wording."
+  },
+  "search_popout.tips.hashtag": {
+    "source": "hashtag",
+    "message": "hashtag",
+    "reason": "Translated historical wording."
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Shared symbol, name, or key label."
+  },
+  "confirmations.cancel_follow_request.message": {
+    "source": "Are you sure you want to withdraw your request to follow {name}?",
+    "message": "آیا مطمئنید که می‌خواهید درخواست دنبال کردن {name} را پس بگیرید؟",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_links": {
+    "source": "These news stories are being talked about by people on this and other servers of the decentralized network right now.",
+    "message": "این خبرها اکنون موضوع گفت‌وگوی کاربران این سرور و سرورهای دیگر شبکهٔ غیرمتمرکز هستند.",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_statuses": {
+    "source": "These posts from this and other servers in the decentralized network are gaining traction on this server right now.",
+    "message": "این نوشته‌های کاربران این سرور و سرورهای دیگر شبکهٔ غیرمتمرکز اکنون در این سرور پرطرفدارند.",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_tags": {
+    "source": "These hashtags are gaining traction among people on this and other servers of the decentralized network right now.",
+    "message": "این هشتگ‌ها اکنون میان کاربران این سرور و سرورهای دیگر شبکهٔ غیرمتمرکز پرطرفدارند.",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.public_timeline": {
+    "source": "These are the most recent public posts from people on this and other servers of the decentralized network that this server knows about.",
+    "message": "این‌ها تازه‌ترین نوشته‌های عمومی کاربرانی هستند که این سرور از آن‌ها در اینجا یا دیگر سرورهای شبکهٔ غیرمتمرکز خبر دارد.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.description.favourite": {
+    "source": "With an account on Mastodon, you can favourite this post to let the author know you appreciate it and save it for later.",
+    "message": "با حساب ماستودون می‌توانید این نوشته را به پسندیده‌ها اضافه کنید تا نویسنده از پسند شما آگاه شود و نوشته برای بعد بماند.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.description.follow": {
+    "source": "With an account on Mastodon, you can follow {name} to receive their posts in your home feed.",
+    "message": "با حسابی روی ماستودون می‌توانید {name} را برای دریافت فرسته‌هایش در خوراک خانگیتان دنبال کنید.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.reblog": {
+    "source": "With an account on Mastodon, you can boost this post to share it with your own followers.",
+    "message": "با حسابی روی ماستودون می‌توانید این فرسته را با پی‌گیران خودتان هم‌رسانی کنید.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.reply": {
+    "source": "With an account on Mastodon, you can respond to this post.",
+    "message": "با حسابی روی ماستودون می‌توانید به این فرسته پاسخ دهید.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.other_server_instructions": {
+    "source": "Copy and paste this URL into the search field of your favourite Mastodon app or the web interface of your Mastodon server.",
+    "message": "این نشانی را کپی و در کادر جست‌وجوی برنامهٔ دلخواه ماستودون یا رابط وب سرور ماستودون خود جای‌گذاری کنید.",
+    "reason": "Translated historical wording."
+  },
+  "limited_account_hint.title": {
+    "source": "This profile has been hidden by the moderators of {domain}.",
+    "message": "این نمایه از سوی ناظم‌های {domain} پنهان شده.",
+    "reason": "Reused v4.3 translation for identical English source."
+  }
+}

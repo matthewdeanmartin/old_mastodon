@@ -1,0 +1,242 @@
+{
+  "about.disclaimer": {
+    "source": "Mastodon is free, open-source software, and a trademark of Mastodon gGmbH.",
+    "message": "میسٹادان مفت، اوپن سورس سافٹ ویئر ہے، اور میسٹادان غیر منافع بخش کا ٹریڈ مارک ہے۔",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "account.featured_tags.last_status_at": {
+    "source": "Last post on {date}",
+    "message": "آخری پوسٹ {date} کو",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "account.featured_tags.last_status_never": {
+    "source": "No posts",
+    "message": "کوئی مراسلہ نہیں",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "account.featured_tags.title": {
+    "source": "{name}'s featured hashtags",
+    "message": "{name} کے نمایاں ہیش ٹیگز",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Shared symbol, name, or key label."
+  },
+  "explore.search_results": {
+    "source": "Search results",
+    "message": "تلاش کے نتائج",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "explore.title": {
+    "source": "Explore",
+    "message": "دریافت کریں",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "follow_recommendations.done": {
+    "source": "Done",
+    "message": "ہو گیا",
+    "reason": "Reused v4.7 translation for identical English wording."
+  },
+  "footer.invite": {
+    "source": "Invite people",
+    "message": "لوگوں کو دعوت دیں",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "generic.saved": {
+    "source": "Saved",
+    "message": "محفوظ ہو گیا",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.follow": {
+    "source": "With an account on Mastodon, you can follow {name} to receive their posts in your home feed.",
+    "message": "ماسٹوڈون اکاؤنٹ سے آپ {name} کو فالو کر کے ان کی پوسٹس اپنی ہوم فیڈ میں دیکھ سکتے ہیں۔",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.reblog": {
+    "source": "With an account on Mastodon, you can boost this post to share it with your own followers.",
+    "message": "ماسٹوڈون اکاؤنٹ سے آپ اس پوسٹ کو بوسٹ کر کے اپنے فالوورز کے ساتھ بانٹ سکتے ہیں۔",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.reply": {
+    "source": "With an account on Mastodon, you can respond to this post.",
+    "message": "ماسٹوڈون اکاؤنٹ سے آپ اس پوسٹ کا جواب دے سکتے ہیں۔",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.title.follow": {
+    "source": "Follow {name}",
+    "message": "{name} کو فالو کریں",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.title.reblog": {
+    "source": "Boost {name}'s post",
+    "message": "{name} کی پوسٹ بوسٹ کریں",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.title.reply": {
+    "source": "Reply to {name}'s post",
+    "message": "{name} کی پوسٹ کا جواب دیں",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "limited_account_hint.title": {
+    "source": "This profile has been hidden by the moderators of {domain}.",
+    "message": "اس پروفائل کو {domain} کے نگرانوں نے چھپا دیا ہے۔",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "lists.account.add": {
+    "source": "Add to list",
+    "message": "فہرست میں شامل کریں",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "lists.account.remove": {
+    "source": "Remove from list",
+    "message": "فہرست سے ہٹائیں",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "lists.edit.submit": {
+    "source": "Change title",
+    "message": "عنوان بدلیں",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "lists.new.create": {
+    "source": "Add list",
+    "message": "فہرست بنائیں",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "lists.new.title_placeholder": {
+    "source": "New list title",
+    "message": "نئی فہرست کا عنوان",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "lists.replies_policy.title": {
+    "source": "Show replies to:",
+    "message": "ان کے جوابات دکھائیں:",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "lists.search": {
+    "source": "Search among people you follow",
+    "message": "جنہیں آپ فالو کرتے ہیں ان میں تلاش کریں",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "lists.subheading": {
+    "source": "Your lists",
+    "message": "آپ کی فہرستیں",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "navigation_bar.explore": {
+    "source": "Explore",
+    "message": "دریافت کریں",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "regeneration_indicator.label": {
+    "source": "Loading…",
+    "message": "لوڈ ہو رہا ہے…",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "regeneration_indicator.sublabel": {
+    "source": "Your home feed is being prepared!",
+    "message": "آپ کی ہوم فیڈ تیار ہو رہی ہے!",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "report.category.title": {
+    "source": "Tell us what's going on with this {type}",
+    "message": "ہمیں بتائیں کہ اس {type} میں کیا مسئلہ ہے",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "report.category.title_account": {
+    "source": "profile",
+    "message": "پروفائل",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "report.category.title_status": {
+    "source": "post",
+    "message": "پوسٹ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "search_results.nothing_found": {
+    "source": "Could not find anything for these search terms",
+    "message": "ان تلاش کے الفاظ سے کچھ نہیں ملا",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "search_results.title": {
+    "source": "Search for {q}",
+    "message": "{q} تلاش کریں",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "status.reblog_private": {
+    "source": "Boost with original visibility",
+    "message": "اصل مرئیت کے ساتھ بوسٹ کریں",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_form.thumbnail": {
+    "source": "Change thumbnail",
+    "message": "تھمب نیل بدلیں",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_form.undo": {
+    "source": "Delete",
+    "message": "ڈیلیٹ",
+    "reason": "Reused v4.7 translation for identical English wording."
+  },
+  "upload_modal.analyzing_picture": {
+    "source": "Analyzing picture…",
+    "message": "تصویر کا تجزیہ ہو رہا ہے…",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.apply": {
+    "source": "Apply",
+    "message": "لاگو کریں",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.applying": {
+    "source": "Applying…",
+    "message": "لاگو ہو رہا ہے…",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.choose_image": {
+    "source": "Choose image",
+    "message": "تصویر منتخب کریں",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.description_placeholder": {
+    "source": "A quick brown fox jumps over the lazy dog",
+    "message": "ایک چست بھوری لومڑی سست کتے کے اوپر سے چھلانگ لگاتی ہے",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.detect_text": {
+    "source": "Detect text from picture",
+    "message": "تصویر سے متن پہچانیں",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.edit_media": {
+    "source": "Edit media",
+    "message": "میڈیا میں ترمیم کریں",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.hint": {
+    "source": "Click or drag the circle on the preview to choose the focal point which will always be in view on all thumbnails.",
+    "message": "پیش منظر میں دائرے پر کلک کریں یا اسے کھینچ کر وہ حصہ منتخب کریں جو ہر تھمب نیل میں دکھائی دے گا۔",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.preparing_ocr": {
+    "source": "Preparing OCR…",
+    "message": "متن پہچاننے کی تیاری ہو رہی ہے…",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.preview_label": {
+    "source": "Preview ({ratio})",
+    "message": "پیش منظر ({ratio})",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "video.mute": {
+    "source": "Mute sound",
+    "message": "آواز بند کریں",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "video.unmute": {
+    "source": "Unmute sound",
+    "message": "آواز کھولیں",
+    "reason": "Reused v4.3 translation for identical English source."
+  }
+}

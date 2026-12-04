@@ -1,0 +1,327 @@
+{
+  "account.cancel_follow_request": {
+    "source": "Withdraw follow request",
+    "message": "பின்தொடர்வதற்கான கோரிக்கையைத் திரும்பப்பெறவும்",
+    "reason": "Translated historical wording."
+  },
+  "account.featured_tags.last_status_at": {
+    "source": "Last post on {date}",
+    "message": "கடைசி இடுகை: {date}",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "account.featured_tags.last_status_never": {
+    "source": "No posts",
+    "message": "இடுகைகள் இல்லை",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "account.featured_tags.title": {
+    "source": "{name}'s featured hashtags",
+    "message": "{name} முன்னிலைப்படுத்திய குறிச்சொற்கள்",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Shared symbol, name, or key label."
+  },
+  "compose_form.sensitive.hide": {
+    "source": "{count, plural, one {Mark media as sensitive} other {Mark media as sensitive}}",
+    "message": "{count, plural, other {ஊடகத்தை உணர்வுபூர்வமானதாகக் குறிக்கவும்}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.marked": {
+    "source": "{count, plural, one {Media is marked as sensitive} other {Media is marked as sensitive}}",
+    "message": "{count, plural, other {ஊடகம் உணர்வுபூர்வமானதாகக் குறிக்கப்பட்டுள்ளது}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.unmarked": {
+    "source": "{count, plural, one {Media is not marked as sensitive} other {Media is not marked as sensitive}}",
+    "message": "{count, plural, other {ஊடகம் உணர்வுபூர்வமானதாகக் குறிக்கப்படவில்லை}}",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.cancel_follow_request.confirm": {
+    "source": "Withdraw request",
+    "message": "கோரிக்கையைத் திரும்பப்பெறவும்",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.cancel_follow_request.message": {
+    "source": "Are you sure you want to withdraw your request to follow {name}?",
+    "message": "{name} ஐப் பின்தொடர்வதற்கான உங்கள் கோரிக்கையைத் திரும்பப்பெற விரும்புகிறீர்களா?",
+    "reason": "Translated historical wording."
+  },
+  "copypaste.copy": {
+    "source": "Copy",
+    "message": "நகலெடுக்கவும்",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_links": {
+    "source": "These news stories are being talked about by people on this and other servers of the decentralized network right now.",
+    "message": "இந்தச் செய்திகளைப் பற்றி இந்தச் சேவையகத்திலும் பகிர்ந்தமை வலையின் பிற சேவையகங்களிலும் உள்ளவர்கள் இப்போது பேசிக்கொண்டிருக்கிறார்கள்.",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_statuses": {
+    "source": "These posts from this and other servers in the decentralized network are gaining traction on this server right now.",
+    "message": "இந்தச் சேவையகம் மற்றும் பகிர்ந்தமை வலையின் பிற சேவையகங்களிலிருந்து வந்த இந்த இடுகைகள் இங்கே இப்போது பிரபலமாகி வருகின்றன.",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_tags": {
+    "source": "These hashtags are gaining traction among people on this and other servers of the decentralized network right now.",
+    "message": "இந்தச் சேவையகத்திலும் பகிர்ந்தமை வலையின் பிற சேவையகங்களிலும் உள்ளவர்களிடையே இந்தக் குறிச்சொற்கள் இப்போது பிரபலமாகி வருகின்றன.",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.public_timeline": {
+    "source": "These are the most recent public posts from people on this and other servers of the decentralized network that this server knows about.",
+    "message": "இது அறிந்துள்ள பகிர்ந்தமை வலையின் பிற சேவையகங்களிலும் இந்தச் சேவையகத்திலும் உள்ளவர்களின் அண்மைய பொது இடுகைகள் இவை.",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.follow_recommendations": {
+    "source": "Looks like no suggestions could be generated for you. You can try using search to look for people you might know or explore trending hashtags.",
+    "message": "உங்களுக்கு எந்தப் பரிந்துரைகளும் கிடைக்கவில்லை. உங்களுக்குத் தெரிந்தவர்களைத் தேடலாம் அல்லது பிரபலமான குறிச்சொற்களைப் பார்க்கலாம்.",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up. {suggestions}",
+    "message": "உங்கள் முகப்பு காலவரிசை காலியாக உள்ளது! அதை நிரப்ப மேலும் பலரைப் பின்தொடருங்கள். {suggestions}",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.home.suggestions": {
+    "source": "See some suggestions",
+    "message": "சில பரிந்துரைகளைப் பார்க்கவும்",
+    "reason": "Translated historical wording."
+  },
+  "explore.search_results": {
+    "source": "Search results",
+    "message": "தேடல் முடிவுகள்",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "explore.suggested_follows": {
+    "source": "For you",
+    "message": "உங்களுக்காக",
+    "reason": "Translated historical wording."
+  },
+  "explore.title": {
+    "source": "Explore",
+    "message": "உலாவு",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "follow_recommendations.done": {
+    "source": "Done",
+    "message": "முடிந்தது",
+    "reason": "Reused v4.7 translation for identical English wording."
+  },
+  "follow_recommendations.heading": {
+    "source": "Follow people you'd like to see posts from! Here are some suggestions.",
+    "message": "யாருடைய இடுகைகளைப் பார்க்க விரும்புகிறீர்களோ அவர்களைப் பின்தொடருங்கள்! சில பரிந்துரைகள் இதோ.",
+    "reason": "Translated historical wording."
+  },
+  "follow_recommendations.lead": {
+    "source": "Posts from people you follow will show up in chronological order on your home feed. Don't be afraid to make mistakes, you can unfollow people just as easily any time!",
+    "message": "நீங்கள் பின்தொடர்பவர்களின் இடுகைகள் உங்கள் முகப்பில் காலவரிசைப்படி தெரியும். தவறாகப் பின்தொடர்ந்தாலும் கவலை வேண்டாம். எந்த நேரத்திலும் எளிதாகப் பின்தொடர்வதை நிறுத்தலாம்!",
+    "reason": "Translated historical wording."
+  },
+  "footer.invite": {
+    "source": "Invite people",
+    "message": "மக்களை அழைக்கவும்",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.favourite": {
+    "source": "With an account on Mastodon, you can favourite this post to let the author know you appreciate it and save it for later.",
+    "message": "Mastodon கணக்கு இருந்தால் இந்த இடுகையை விருப்பமாகக் குறிக்கலாம். அது உங்களுக்குப் பிடித்ததை ஆசிரியருக்குத் தெரிவிப்பதுடன் பின்னர் பார்க்கவும் உதவும்.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.description.follow": {
+    "source": "With an account on Mastodon, you can follow {name} to receive their posts in your home feed.",
+    "message": "Mastodon கணக்கு இருந்தால், {name} அவர்களைப் பின்தொடர்ந்து அவர்களின் இடுகைகளை உங்கள் முகப்பில் பெறலாம்.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.reblog": {
+    "source": "With an account on Mastodon, you can boost this post to share it with your own followers.",
+    "message": "Mastodon கணக்கு இருந்தால், இந்த இடுகையை பூஸ்ட் செய்து உங்களைப் பின்தொடர்பவர்களுடன் பகிரலாம்.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.reply": {
+    "source": "With an account on Mastodon, you can respond to this post.",
+    "message": "Mastodon கணக்கு இருந்தால், இந்த இடுகைக்குப் பதிலளிக்கலாம்.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.other_server_instructions": {
+    "source": "Copy and paste this URL into the search field of your favourite Mastodon app or the web interface of your Mastodon server.",
+    "message": "இந்த URL-ஐ நகலெடுத்து உங்களுக்குப் பிடித்த Mastodon செயலியின் தேடல் புலத்தில் அல்லது உங்கள் Mastodon சேவையகத்தின் இணைய இடைமுகத்தில் ஒட்டவும்.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.preamble": {
+    "source": "Since Mastodon is decentralized, you can use your existing account hosted by another Mastodon server or compatible platform if you don't have an account on this one.",
+    "message": "Mastodon பல சேவையகங்களில் இயங்குகிறது. இங்கே கணக்கு இல்லையென்றால் மற்றொரு Mastodon சேவையகத்தில் அல்லது இணக்கமான தளத்தில் உங்களிடம் ஏற்கெனவே உள்ள கணக்கைப் பயன்படுத்தலாம்.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.title.favourite": {
+    "source": "Favourite {name}'s post",
+    "message": "{name} இன் இடுகையை விருப்பமாகக் குறிக்கவும்",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.title.follow": {
+    "source": "Follow {name}",
+    "message": "{name} ஐப் பின்தொடரவும்",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.title.reblog": {
+    "source": "Boost {name}'s post",
+    "message": "{name} இன் இடுகையை பூஸ்ட் செய்யவும்",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.title.reply": {
+    "source": "Reply to {name}'s post",
+    "message": "{name} இன் இடுகைக்குப் பதிலளிக்கவும்",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "keyboard_shortcuts.direct": {
+    "source": "to open direct messages column",
+    "message": "நேரடிச் செய்திகள் நெடுவரிசையைத் திறக்க",
+    "reason": "Translated historical wording."
+  },
+  "lightbox.compress": {
+    "source": "Compress image view box",
+    "message": "படக் காட்சிப் பெட்டியைச் சுருக்கவும்",
+    "reason": "Translated historical wording."
+  },
+  "lightbox.expand": {
+    "source": "Expand image view box",
+    "message": "படக் காட்சிப் பெட்டியை விரிக்கவும்",
+    "reason": "Translated historical wording."
+  },
+  "limited_account_hint.title": {
+    "source": "This profile has been hidden by the moderators of {domain}.",
+    "message": "இந்தச் சுயவிவரத்தை {domain} இன் நிர்வாகிகள் மறைத்துள்ளனர்.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "lists.replies_policy.title": {
+    "source": "Show replies to:",
+    "message": "இவர்களுக்கான பதில்களைக் காட்டவும்:",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "media_gallery.toggle_visible": {
+    "source": "{number, plural, one {Hide image} other {Hide images}}",
+    "message": "{number, plural, one {படத்தை மறைக்கவும்} other {படங்களை மறைக்கவும்}}",
+    "reason": "Translated historical wording."
+  },
+  "mute_modal.duration": {
+    "source": "Duration",
+    "message": "கால அளவு",
+    "reason": "Translated historical wording."
+  },
+  "mute_modal.indefinite": {
+    "source": "Indefinite",
+    "message": "காலவரையற்றது",
+    "reason": "Translated historical wording."
+  },
+  "navigation_bar.direct": {
+    "source": "Direct messages",
+    "message": "நேரடிச் செய்திகள்",
+    "reason": "Translated historical wording."
+  },
+  "navigation_bar.explore": {
+    "source": "Explore",
+    "message": "ஆராய்க",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "not_signed_in_indicator.not_signed_in": {
+    "source": "You need to sign in to access this resource.",
+    "message": "இந்த உள்ளடக்கத்தைப் பார்க்க உள்நுழைய வேண்டும்.",
+    "reason": "Translated historical wording."
+  },
+  "notifications.column_settings.filter_bar.show_bar": {
+    "source": "Show filter bar",
+    "message": "வடிகட்டிப் பட்டியைக் காட்டவும்",
+    "reason": "Translated historical wording."
+  },
+  "privacy.public.long": {
+    "source": "Visible for all",
+    "message": "அனைவருக்கும் தெரியும்",
+    "reason": "Translated historical wording."
+  },
+  "privacy.unlisted.long": {
+    "source": "Visible for all, but opted-out of discovery features",
+    "message": "அனைவருக்கும் தெரியும், ஆனால் கண்டறியும் அம்சங்களில் தோன்றாது",
+    "reason": "Translated historical wording."
+  },
+  "report.category.title": {
+    "source": "Tell us what's going on with this {type}",
+    "message": "இந்த {type} பற்றிய சிக்கலை எங்களுக்குத் தெரிவிக்கவும்",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "report.category.title_account": {
+    "source": "profile",
+    "message": "சுயவிவரம்",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "report.category.title_status": {
+    "source": "post",
+    "message": "இடுகை",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "search_results.nothing_found": {
+    "source": "Could not find anything for these search terms",
+    "message": "இந்தத் தேடல் சொற்களுக்கு முடிவுகள் எதுவும் இல்லை",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "search_results.title": {
+    "source": "Search for {q}",
+    "message": "{q} எனத் தேடவும்",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "search_results.total": {
+    "source": "{count, number} {count, plural, one {result} other {results}}",
+    "message": "{count, number} {count, plural, one {முடிவு} other {முடிவுகள்}}",
+    "reason": "Translated historical wording."
+  },
+  "server_banner.introduction": {
+    "source": "{domain} is part of the decentralized social network powered by {mastodon}.",
+    "message": "{domain} என்பது {mastodon} இயக்கும் பகிர்ந்தமை சமூக வலையின் ஒரு பகுதியாகும்.",
+    "reason": "Translated historical wording."
+  },
+  "server_banner.learn_more": {
+    "source": "Learn more",
+    "message": "மேலும் அறியவும்",
+    "reason": "Translated historical wording."
+  },
+  "sign_in_banner.sign_in": {
+    "source": "Sign in",
+    "message": "உள்நுழைக",
+    "reason": "Translated historical wording."
+  },
+  "sign_in_banner.text": {
+    "source": "Sign in to follow profiles or hashtags, favourite, share and reply to posts, or interact from your account on a different server.",
+    "message": "சுயவிவரங்களையும் குறிச்சொற்களையும் பின்தொடரவும், இடுகைகளை விருப்பமாகக் குறிக்கவும், பகிரவும், பதிலளிக்கவும் உள்நுழையுங்கள். வேறொரு சேவையகத்தில் உள்ள உங்கள் கணக்கிலிருந்தும் தொடர்புகொள்ளலாம்.",
+    "reason": "Translated historical wording."
+  },
+  "status.edited": {
+    "source": "Edited {date}",
+    "message": "திருத்தப்பட்டது: {date}",
+    "reason": "Translated historical wording."
+  },
+  "status.hide": {
+    "source": "Hide toot",
+    "message": "இடுகையை மறைக்கவும்",
+    "reason": "Translated historical wording."
+  },
+  "status.show_filter_reason": {
+    "source": "Show anyway",
+    "message": "எப்படியும் காட்டவும்",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.description_missing": {
+    "source": "No description added",
+    "message": "விளக்கம் சேர்க்கப்படவில்லை",
+    "reason": "Translated historical wording."
+  },
+  "upload_modal.applying": {
+    "source": "Applying…",
+    "message": "பயன்படுத்தப்படுகிறது…",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.preparing_ocr": {
+    "source": "Preparing OCR…",
+    "message": "உரையை அடையாளம் காணத் தயாராகிறது…",
+    "reason": "Reused v4.3 translation for identical English source."
+  }
+}

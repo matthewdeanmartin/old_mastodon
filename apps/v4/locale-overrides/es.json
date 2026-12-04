@@ -1,0 +1,27 @@
+{
+  "account.badges.bot": {
+    "source": "Bot",
+    "message": "Bot",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Shared symbol, name, or key label."
+  },
+  "media_gallery.toggle_visible": {
+    "source": "{number, plural, one {Hide image} other {Hide images}}",
+    "message": "{number, plural, one {Ocultar imagen} other {Ocultar imágenes}}",
+    "reason": "Translated historical wording."
+  },
+  "navigation_bar.personal": {
+    "source": "Personal",
+    "message": "Personal",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "tabs_bar.local_timeline": {
+    "source": "Local",
+    "message": "Local",
+    "reason": "Translated historical wording."
+  }
+}

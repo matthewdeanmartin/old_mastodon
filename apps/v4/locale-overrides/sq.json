@@ -1,0 +1,17 @@
+{
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Shared symbol, name, or key label."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up. {suggestions}",
+    "message": "Rrjedha juaj kryesore është bosh! Ndiqni më shumë njerëz për ta mbushur. {suggestions}",
+    "reason": "Translated historical wording."
+  },
+  "search_popout.tips.hashtag": {
+    "source": "hashtag",
+    "message": "etiketë",
+    "reason": "Translated historical wording."
+  }
+}

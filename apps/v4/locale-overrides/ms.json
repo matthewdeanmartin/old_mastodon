@@ -1,0 +1,272 @@
+{
+  "about.disclaimer": {
+    "source": "Mastodon is free, open-source software, and a trademark of Mastodon gGmbH.",
+    "message": "Mastodon ialah perisian sumber terbuka percuma, dan merupakan tanda dagangan Mastodon gGmbH.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "account.badges.bot": {
+    "source": "Bot",
+    "message": "Bot",
+    "reason": "Translated historical wording."
+  },
+  "account.cancel_follow_request": {
+    "source": "Withdraw follow request",
+    "message": "Tarik balik permintaan mengikuti",
+    "reason": "Translated historical wording."
+  },
+  "account.featured_tags.last_status_at": {
+    "source": "Last post on {date}",
+    "message": "Hantaran terakhir pada {date}",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "account.featured_tags.last_status_never": {
+    "source": "No posts",
+    "message": "Tiada hantaran",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "account.featured_tags.title": {
+    "source": "{name}'s featured hashtags",
+    "message": "Tanda pagar pilihan {name}",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "column.direct": {
+    "source": "Direct messages",
+    "message": "Mesej langsung",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.publish": {
+    "source": "Publish",
+    "message": "Terbitkan",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Shared symbol, name, or key label."
+  },
+  "compose_form.save_changes": {
+    "source": "Save changes",
+    "message": "Simpan perubahan",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.cancel_follow_request.confirm": {
+    "source": "Withdraw request",
+    "message": "Tarik balik permintaan",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.cancel_follow_request.message": {
+    "source": "Are you sure you want to withdraw your request to follow {name}?",
+    "message": "Adakah anda pasti mahu menarik balik permintaan untuk mengikuti {name}?",
+    "reason": "Translated historical wording."
+  },
+  "copypaste.copy": {
+    "source": "Copy",
+    "message": "Salin",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_links": {
+    "source": "These news stories are being talked about by people on this and other servers of the decentralized network right now.",
+    "message": "Orang pada pelayan ini dan pelayan lain dalam rangkaian teragih sedang membincangkan berita ini.",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_statuses": {
+    "source": "These posts from this and other servers in the decentralized network are gaining traction on this server right now.",
+    "message": "Hantaran dari pelayan ini dan pelayan lain dalam rangkaian teragih sedang mendapat perhatian di sini.",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_tags": {
+    "source": "These hashtags are gaining traction among people on this and other servers of the decentralized network right now.",
+    "message": "Tanda pagar ini sedang mendapat perhatian dalam kalangan orang pada pelayan ini dan pelayan lain dalam rangkaian teragih.",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.public_timeline": {
+    "source": "These are the most recent public posts from people on this and other servers of the decentralized network that this server knows about.",
+    "message": "Ini hantaran umum terkini daripada pengguna pada pelayan ini dan pelayan lain dalam rangkaian teragih yang diketahui oleh pelayan ini.",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.direct": {
+    "source": "You don't have any direct messages yet. When you send or receive one, it will show up here.",
+    "message": "Anda belum ada mesej langsung. Mesej akan muncul di sini apabila anda menghantar atau menerimanya.",
+    "reason": "Translated historical wording."
+  },
+  "explore.search_results": {
+    "source": "Search results",
+    "message": "Hasil carian",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "explore.suggested_follows": {
+    "source": "For you",
+    "message": "Untuk anda",
+    "reason": "Translated historical wording."
+  },
+  "explore.title": {
+    "source": "Explore",
+    "message": "Terokai",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "footer.invite": {
+    "source": "Invite people",
+    "message": "Jemput kenalan",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.favourite": {
+    "source": "With an account on Mastodon, you can favourite this post to let the author know you appreciate it and save it for later.",
+    "message": "Dengan akaun Mastodon, anda boleh menandakan hantaran ini sebagai kegemaran untuk memberitahu penulis bahawa anda menyukainya dan menyimpannya untuk kemudian.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.description.follow": {
+    "source": "With an account on Mastodon, you can follow {name} to receive their posts in your home feed.",
+    "message": "Dengan akaun pada Mastodon, anda boleh mengikut {name} untuk menerima hantaran mereka di suapan rumah anda.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.reblog": {
+    "source": "With an account on Mastodon, you can boost this post to share it with your own followers.",
+    "message": "Dengan akaun pada Mastodon, anda boleh menggalakkan hantaran ini untuk dikongsi dengan pengikut anda.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.reply": {
+    "source": "With an account on Mastodon, you can respond to this post.",
+    "message": "Dengan akaun pada Mastodon, anda boleh membalas kepada hantaran ini.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.other_server_instructions": {
+    "source": "Copy and paste this URL into the search field of your favourite Mastodon app or the web interface of your Mastodon server.",
+    "message": "Salin dan tampalkan URL ini ke dalam medan carian aplikasi Mastodon pilihan anda atau antara muka web pelayan Mastodon anda.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.preamble": {
+    "source": "Since Mastodon is decentralized, you can use your existing account hosted by another Mastodon server or compatible platform if you don't have an account on this one.",
+    "message": "Mastodon ialah rangkaian teragih. Jika anda tiada akaun pada pelayan ini, anda boleh menggunakan akaun yang sudah ada pada pelayan Mastodon lain atau platform yang serasi.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.title.favourite": {
+    "source": "Favourite {name}'s post",
+    "message": "Jadikan hantaran {name} sebagai kegemaran",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.title.follow": {
+    "source": "Follow {name}",
+    "message": "Ikuti {name}",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.title.reblog": {
+    "source": "Boost {name}'s post",
+    "message": "Galak hantaran {name}",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.title.reply": {
+    "source": "Reply to {name}'s post",
+    "message": "Balas siaran {name}",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "keyboard_shortcuts.direct": {
+    "source": "to open direct messages column",
+    "message": "buka lajur mesej langsung",
+    "reason": "Translated historical wording."
+  },
+  "limited_account_hint.title": {
+    "source": "This profile has been hidden by the moderators of {domain}.",
+    "message": "Profil ini telah disembunyikan oleh moderator {domain}.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "navigation_bar.direct": {
+    "source": "Direct messages",
+    "message": "Mesej langsung",
+    "reason": "Translated historical wording."
+  },
+  "navigation_bar.explore": {
+    "source": "Explore",
+    "message": "Teroka",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "not_signed_in_indicator.not_signed_in": {
+    "source": "You need to sign in to access this resource.",
+    "message": "Anda perlu mendaftar masuk untuk mengakses sumber ini.",
+    "reason": "Translated historical wording."
+  },
+  "notifications.column_settings.filter_bar.show_bar": {
+    "source": "Show filter bar",
+    "message": "Paparkan bar penapis",
+    "reason": "Translated historical wording."
+  },
+  "privacy.public.long": {
+    "source": "Visible for all",
+    "message": "Boleh dilihat oleh semua orang",
+    "reason": "Translated historical wording."
+  },
+  "privacy.unlisted.long": {
+    "source": "Visible for all, but opted-out of discovery features",
+    "message": "Boleh dilihat oleh semua orang, tetapi dikecualikan daripada ciri penemuan",
+    "reason": "Translated historical wording."
+  },
+  "report.category.title": {
+    "source": "Tell us what's going on with this {type}",
+    "message": "Beritahu kami apa yang berlaku dengan {type} ini",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "report.category.title_account": {
+    "source": "profile",
+    "message": "profil",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "report.category.title_status": {
+    "source": "post",
+    "message": "siaran",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "search_results.nothing_found": {
+    "source": "Could not find anything for these search terms",
+    "message": "Tidak dapat menemui apa-apa untuk istilah carian tersebut",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "search_results.title": {
+    "source": "Search for {q}",
+    "message": "Mencari {q}",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "server_banner.introduction": {
+    "source": "{domain} is part of the decentralized social network powered by {mastodon}.",
+    "message": "{domain} ialah sebahagian daripada rangkaian sosial teragih yang dikuasakan oleh {mastodon}.",
+    "reason": "Translated historical wording."
+  },
+  "server_banner.learn_more": {
+    "source": "Learn more",
+    "message": "Ketahui lebih lanjut",
+    "reason": "Translated historical wording."
+  },
+  "sign_in_banner.sign_in": {
+    "source": "Sign in",
+    "message": "Daftar masuk",
+    "reason": "Translated historical wording."
+  },
+  "sign_in_banner.text": {
+    "source": "Sign in to follow profiles or hashtags, favourite, share and reply to posts, or interact from your account on a different server.",
+    "message": "Daftar masuk untuk mengikuti profil atau tanda pagar, menandakan hantaran sebagai kegemaran, berkongsi atau membalas hantaran. Anda juga boleh berinteraksi daripada akaun anda pada pelayan lain.",
+    "reason": "Translated historical wording."
+  },
+  "status.edited": {
+    "source": "Edited {date}",
+    "message": "Disunting pada {date}",
+    "reason": "Translated historical wording."
+  },
+  "status.hide": {
+    "source": "Hide toot",
+    "message": "Sembunyikan hantaran",
+    "reason": "Translated historical wording."
+  },
+  "status.show_filter_reason": {
+    "source": "Show anyway",
+    "message": "Paparkan juga",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.description_missing": {
+    "source": "No description added",
+    "message": "Tiada penerangan ditambahkan",
+    "reason": "Translated historical wording."
+  },
+  "upload_modal.applying": {
+    "source": "Applying…",
+    "message": "Terapkan…",
+    "reason": "Reused v4.3 translation for identical English source."
+  }
+}

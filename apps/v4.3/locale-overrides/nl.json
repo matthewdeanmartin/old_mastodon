@@ -1,0 +1,12 @@
+{
+  "domain_pill.server": {
+    "source": "Server",
+    "message": "Server",
+    "reason": "Translated historical wording."
+  },
+  "status.reblogs": {
+    "source": "{count, plural, one {boost} other {boosts}}",
+    "message": "{count, plural, one {boost} other {boosts}}",
+    "reason": "Translated historical wording."
+  }
+}

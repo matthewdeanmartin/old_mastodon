@@ -1,0 +1,572 @@
+{
+  "account.account_note_header": {
+    "source": "Note",
+    "message": "За адноўленнем",
+    "reason": "Translated historical wording."
+  },
+  "account.badges.bot": {
+    "source": "Bot",
+    "message": "Бот",
+    "reason": "Translated historical wording."
+  },
+  "account.browse_more_on_origin_server": {
+    "source": "Browse more on the original profile",
+    "message": "Паглядзець больш на арыгінальным профілі",
+    "reason": "Translated historical wording."
+  },
+  "account.cancel_follow_request": {
+    "source": "Withdraw follow request",
+    "message": "Адзыснуць запыт на падпіску",
+    "reason": "Translated historical wording."
+  },
+  "account.direct": {
+    "source": "Direct message @{name}",
+    "message": "Прыватны паведамленне @{name}",
+    "reason": "Translated historical wording."
+  },
+  "account.mute_notifications": {
+    "source": "Mute notifications from @{name}",
+    "message": "Паглушыць апавяшчэнні ад @{name}",
+    "reason": "Translated historical wording."
+  },
+  "account.unmute_notifications": {
+    "source": "Unmute notifications from @{name}",
+    "message": "Адключыць апавяшчэнні ад @{name}",
+    "reason": "Translated historical wording."
+  },
+  "autosuggest_hashtag.per_week": {
+    "source": "{count} per week",
+    "message": "{count} на наступны тыдзень",
+    "reason": "Translated historical wording."
+  },
+  "column.direct": {
+    "source": "Direct messages",
+    "message": "Прыватныя паведамленні",
+    "reason": "Translated historical wording."
+  },
+  "column.favourites": {
+    "source": "Favourites",
+    "message": "Упадабанае",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.hashtag_warning": {
+    "source": "This post won't be listed under any hashtag as it is unlisted. Only public posts can be searched by hashtag.",
+    "message": "Гэты дасład не будзе ўлічаны пад якой ліцэркай, бо ён не публічны. Па шукаванні па ліцэрцы магчыма толькі для публічных даслаўкаў.",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.poll.add_option": {
+    "source": "Add a choice",
+    "message": "Дадаць варыянт",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.poll.option_placeholder": {
+    "source": "Choice {number}",
+    "message": "Варыянт {number}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.poll.remove_option": {
+    "source": "Remove this choice",
+    "message": "Умацаваць гэты варыянт",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.publish": {
+    "source": "Publish",
+    "message": "Апублікаваць",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Shared symbol, name, or key label."
+  },
+  "compose_form.save_changes": {
+    "source": "Save changes",
+    "message": "Захаваць змены",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.hide": {
+    "source": "{count, plural, one {Mark media as sensitive} other {Mark media as sensitive}}",
+    "message": "{count, plural, one {Адзначыць медыя як кантэнкавае} other {Адзначыць медыя як кантэнкавае}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.marked": {
+    "source": "{count, plural, one {Media is marked as sensitive} other {Media is marked as sensitive}}",
+    "message": "{count, plural, one {Медыя адзначена як кантэнкавае} other {Медыя адзначена як кантэнкавае}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.unmarked": {
+    "source": "{count, plural, one {Media is not marked as sensitive} other {Media is not marked as sensitive}}",
+    "message": "{count, plural, one {Медыя не адзначена як кантэнкавае} other {Медыя не адзначена як кантэнкавае}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.spoiler_placeholder": {
+    "source": "Write your warning here",
+    "message": "Напішыце свое папярэджанне тут",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.block.block_and_report": {
+    "source": "Block & Report",
+    "message": "Блокаваць і паведаміць",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.block.message": {
+    "source": "Are you sure you want to block {name}?",
+    "message": "Вы ўпэўнены, што хочаце заблакаваць {name}?",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.cancel_follow_request.confirm": {
+    "source": "Withdraw request",
+    "message": "Адзыснуць запыт",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.cancel_follow_request.message": {
+    "source": "Are you sure you want to withdraw your request to follow {name}?",
+    "message": "Вы ўпэўнены, што хочаце адзыснуць свой запыт падпісацца на {name}?",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.domain_block.confirm": {
+    "source": "Block entire domain",
+    "message": "Блокаваць увесь домен",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.domain_block.message": {
+    "source": "Are you really, really sure you want to block the entire {domain}? In most cases a few targeted blocks or mutes are sufficient and preferable. You will not see content from that domain in any public timelines or your notifications. Your followers from that domain will be removed.",
+    "message": "Вы сапраўды ўпэўнены, што хочаце заблакаваць увесь {domain}? У большасці выпадкаў дастатчна і больш пераважна некалькі мэтанакіраваных блока або заглушкі. Вы не будзеце бачыць кантэнту з гэтага домену ў любыя публічныя стрыжы або вашыя апавяшчэнні. Вашы падпісачы з гэтага домену будуць выдалены.",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.mute.explanation": {
+    "source": "This will hide posts from them and posts mentioning them, but it will still allow them to see your posts and follow you.",
+    "message": "Гэта схавае дасылкі ад іх і дасылкі, якія іх згадваюць, але гэта ўсё ж будзе дазваляць ім бачыць вашыя дасылкі і падпісавацца на вас.",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.mute.message": {
+    "source": "Are you sure you want to mute {name}?",
+    "message": "Вы ўпэўнены, што хочаце заглушыць {name}?",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.redraft.message": {
+    "source": "Are you sure you want to delete this post and re-draft it? Favourites and boosts will be lost, and replies to the original post will be orphaned.",
+    "message": "Вы ўпэўнены, што хочаце выдаліць гэты дазвыл і перапрацаваць яго? Упадабанае і пашырыць будуць страчаныя, а адказы на першапачатковы дазвыл стадуць сиротам.",
+    "reason": "Translated historical wording."
+  },
+  "copypaste.copy": {
+    "source": "Copy",
+    "message": "Капіяваць",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_links": {
+    "source": "These news stories are being talked about by people on this and other servers of the decentralized network right now.",
+    "message": "Паведамленні пра гэтыя навіны зараз абмяркоўваюць людзі на гэтым і іншых сэрверых сеткі.",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_statuses": {
+    "source": "These posts from this and other servers in the decentralized network are gaining traction on this server right now.",
+    "message": "Дасылкі з гэтага і іншых сэрверў у дэканцэнтралізаванай сетцы зараз набираюць папулярнасць на гэтым сэрверзе.",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_tags": {
+    "source": "These hashtags are gaining traction among people on this and other servers of the decentralized network right now.",
+    "message": "Гэштегі, якія набраюць папулярнасць сярод людзей на гэтым і іншых сэрверых сеткі.",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.public_timeline": {
+    "source": "These are the most recent public posts from people on this and other servers of the decentralized network that this server knows about.",
+    "message": "Гэтыя найnowsкія публічныя досылкі ад людзей на гэтым і іншых сервераў дэканцэнтралізаванай сеткі, пра якія ведае гэты сервер.",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.direct": {
+    "source": "You don't have any direct messages yet. When you send or receive one, it will show up here.",
+    "message": "У вас яшко няма асабістых паведамленняў. Калі вы адшлюжыце або атрымаеце такое, гэта ўкажыцца тут.",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.favourited_statuses": {
+    "source": "You don't have any favourite posts yet. When you favourite one, it will show up here.",
+    "message": "У вас яшко няма упадабаных досылкі. Калі вы ўпадабаеце які-не -, гэта ўкажыцца тут.",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.favourites": {
+    "source": "No one has favourited this post yet. When someone does, they will show up here.",
+    "message": "Ніхто яшко не ўпадабаваў гэты досыл. Калі хтосьці ўпадабае, гэта ўкажыцца тут.",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.follow_recommendations": {
+    "source": "Looks like no suggestions could be generated for you. You can try using search to look for people you might know or explore trending hashtags.",
+    "message": "Калі здаецца, што для вас не можна згенэраваць ніякія прапановы. Вы можаце паспрабываць выкарыстоўваць пошук, каб знайсці людзей, якіх вы маглі ведаць, або прагледзець тэндэнцыйныя хештегі.",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up. {suggestions}",
+    "message": "Ваш галоўны стрым пусты! Падпішыце больш людзей, каб напаўніць яго. {suggestions}",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.home.suggestions": {
+    "source": "See some suggestions",
+    "message": "Паглядзіць некаторыя прапановы",
+    "reason": "Translated historical wording."
+  },
+  "explore.suggested_follows": {
+    "source": "For you",
+    "message": "Для вас",
+    "reason": "Translated historical wording."
+  },
+  "follow_recommendations.done": {
+    "source": "Done",
+    "message": "Гатова",
+    "reason": "Reused v4.7 translation for identical English wording."
+  },
+  "follow_recommendations.heading": {
+    "source": "Follow people you'd like to see posts from! Here are some suggestions.",
+    "message": "Падпішыце людзей, ад ад якіх вы хацелі бачыць досылкі! Вось некалькі прапаноў.",
+    "reason": "Translated historical wording."
+  },
+  "follow_recommendations.lead": {
+    "source": "Posts from people you follow will show up in chronological order on your home feed. Don't be afraid to make mistakes, you can unfollow people just as easily any time!",
+    "message": "Досылкі ад людзей, якіх вы падпісвалі, будуць знаходзіцца ў хроналогічным парадку на вашым галоўным стрыме. Не баяцеся памылак, вы можаце адпадпісавацца ад людзей так само лёгка ў любы час!",
+    "reason": "Translated historical wording."
+  },
+  "home.column_settings.basic": {
+    "source": "Basic",
+    "message": "Асноўныя",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.description.favourite": {
+    "source": "With an account on Mastodon, you can favourite this post to let the author know you appreciate it and save it for later.",
+    "message": "З кантам на Mastodon вы можаце ўпадабаць гэты досыл, каб дапусціць аўтару ведаць, што вы гэта цэніце, і захаваць яго на паспешныя.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.other_server_instructions": {
+    "source": "Copy and paste this URL into the search field of your favourite Mastodon app or the web interface of your Mastodon server.",
+    "message": "Скопіруйце і ўстаўце гэты URL у поле пошуку вашых улюбленых праграм Mastodon або ўнтэрфейс вашага сервера Mastodon.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.preamble": {
+    "source": "Since Mastodon is decentralized, you can use your existing account hosted by another Mastodon server or compatible platform if you don't have an account on this one.",
+    "message": "Калі здаецца, што Mastodon дэканцэнтралізаваны, вы можаце выкарыстоўваць свой існуючы кант, хастованы іншым серверам Mastodon або сумяшчальнай платформой, калі ў вас няма канту на гэтым.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.title.favourite": {
+    "source": "Favourite {name}'s post",
+    "message": "Упадабаць досыл {name}",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.direct": {
+    "source": "to open direct messages column",
+    "message": "каб адкрыць слуп асабістых паведамленняў",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.favourite": {
+    "source": "Favourite post",
+    "message": "Упадабаць досыл",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.favourites": {
+    "source": "Open favourites list",
+    "message": "Адкрыць спіс упадабаных",
+    "reason": "Translated historical wording."
+  },
+  "lightbox.compress": {
+    "source": "Compress image view box",
+    "message": "Сціснуць пагляд значэння адбітка",
+    "reason": "Translated historical wording."
+  },
+  "lightbox.expand": {
+    "source": "Expand image view box",
+    "message": "Пашырыць пагляд значэння адбітка",
+    "reason": "Translated historical wording."
+  },
+  "loading_indicator.label": {
+    "source": "Loading...",
+    "message": "Загрузка...",
+    "reason": "Translated historical wording."
+  },
+  "media_gallery.toggle_visible": {
+    "source": "{number, plural, one {Hide image} other {Hide images}}",
+    "message": "{number, plural, one {Схаваць адбітак} other {Схаваць адбіткі}}",
+    "reason": "Translated historical wording."
+  },
+  "missing_indicator.label": {
+    "source": "Not found",
+    "message": "Не знайдзены",
+    "reason": "Translated historical wording."
+  },
+  "missing_indicator.sublabel": {
+    "source": "This resource could not be found",
+    "message": "Гэ ресурс не можна знайсці",
+    "reason": "Translated historical wording."
+  },
+  "mute_modal.hide_notifications": {
+    "source": "Hide notifications from this user?",
+    "message": "Схаваць апавяшчэнні ад гэтага карыстальніка?",
+    "reason": "Translated historical wording."
+  },
+  "mute_modal.indefinite": {
+    "source": "Indefinite",
+    "message": "Назаўжды",
+    "reason": "Translated historical wording."
+  },
+  "navigation_bar.direct": {
+    "source": "Direct messages",
+    "message": "Прыватныя паведамленні",
+    "reason": "Translated historical wording."
+  },
+  "navigation_bar.edit_profile": {
+    "source": "Edit profile",
+    "message": "Рэдагаваць профіль",
+    "reason": "Translated historical wording."
+  },
+  "navigation_bar.favourites": {
+    "source": "Favourites",
+    "message": "Упадабанае",
+    "reason": "Translated historical wording."
+  },
+  "not_signed_in_indicator.not_signed_in": {
+    "source": "You need to sign in to access this resource.",
+    "message": "Вам трэeba ўвайсці, каб атрымаць доступ да гэтага рэсурсу.",
+    "reason": "Translated historical wording."
+  },
+  "notification.favourite": {
+    "source": "{name} favourited your post",
+    "message": "{name} упадабаніў ваш дасład",
+    "reason": "Translated historical wording."
+  },
+  "notification.mention": {
+    "source": "{name} mentioned you",
+    "message": "{name} згадаў вас",
+    "reason": "Translated historical wording."
+  },
+  "notification.poll": {
+    "source": "A poll you have voted in has ended",
+    "message": "Выбар, у які вы яго адгожылі, скінчыўся",
+    "reason": "Translated historical wording."
+  },
+  "notifications.column_settings.favourite": {
+    "source": "Favourites:",
+    "message": "Упадабанае:",
+    "reason": "Translated historical wording."
+  },
+  "notifications.column_settings.filter_bar.show_bar": {
+    "source": "Show filter bar",
+    "message": "Паказаць ш руку фільтрацыі",
+    "reason": "Translated historical wording."
+  },
+  "notifications.filter.favourites": {
+    "source": "Favourites",
+    "message": "Упадабанае",
+    "reason": "Translated historical wording."
+  },
+  "privacy.direct.long": {
+    "source": "Visible for mentioned users only",
+    "message": "Бачна толькі для ўпомянутых карыстальнікаў",
+    "reason": "Translated historical wording."
+  },
+  "privacy.direct.short": {
+    "source": "Mentioned people only",
+    "message": "Толькі ўпомянутыя людзі",
+    "reason": "Translated historical wording."
+  },
+  "privacy.private.long": {
+    "source": "Visible for followers only",
+    "message": "Бачна толькі для падпісаўнікаў",
+    "reason": "Translated historical wording."
+  },
+  "privacy.private.short": {
+    "source": "Followers only",
+    "message": "Толькі падпісаўнікі",
+    "reason": "Translated historical wording."
+  },
+  "privacy.public.long": {
+    "source": "Visible for all",
+    "message": "Бачна для ўсіх",
+    "reason": "Translated historical wording."
+  },
+  "privacy.unlisted.long": {
+    "source": "Visible for all, but opted-out of discovery features",
+    "message": "Бачна для ўсіх, але адключаны ад функцый выяўлення",
+    "reason": "Translated historical wording."
+  },
+  "privacy.unlisted.short": {
+    "source": "Unlisted",
+    "message": "Неапублікавана",
+    "reason": "Translated historical wording."
+  },
+  "search_popout.search_format": {
+    "source": "Advanced search format",
+    "message": "Формат пашыранага пошуку",
+    "reason": "Translated historical wording."
+  },
+  "search_popout.tips.full_text": {
+    "source": "Simple text returns posts you have written, favourited, boosted, or have been mentioned in, as well as matching usernames, display names, and hashtags.",
+    "message": "Просты тэкст знаходзіць дастоўныя досылы, якія вы напісалі, ўпадабавалі, пашырылі або ў якіх вас ўпомянулі, а таксама адпаведныя імя карыстальніка, адказны і хештегі.",
+    "reason": "Translated historical wording."
+  },
+  "search_popout.tips.hashtag": {
+    "source": "hashtag",
+    "message": "хештег",
+    "reason": "Translated historical wording."
+  },
+  "search_popout.tips.status": {
+    "source": "post",
+    "message": "дослы",
+    "reason": "Translated historical wording."
+  },
+  "search_popout.tips.text": {
+    "source": "Simple text returns matching display names, usernames and hashtags",
+    "message": "Просты тэкст знаходзіць адпаведныя адказныя імя, імя карыстальніка і хештегі",
+    "reason": "Translated historical wording."
+  },
+  "search_popout.tips.user": {
+    "source": "user",
+    "message": "карыстальнік",
+    "reason": "Translated historical wording."
+  },
+  "search_results.accounts": {
+    "source": "People",
+    "message": "Людзі",
+    "reason": "Translated historical wording."
+  },
+  "search_results.statuses_fts_disabled": {
+    "source": "Searching posts by their content is not enabled on this Mastodon server.",
+    "message": "Пошук досыла па іх густуры не актыўваны на гэтым серверзе Mastodon.",
+    "reason": "Translated historical wording."
+  },
+  "search_results.total": {
+    "source": "{count, number} {count, plural, one {result} other {results}}",
+    "message": "{count, number} {count, plural, one {результат} other {рэзультаты}}",
+    "reason": "Translated historical wording."
+  },
+  "server_banner.introduction": {
+    "source": "{domain} is part of the decentralized social network powered by {mastodon}.",
+    "message": "{domain} з'яўляецца часткай дэцэнтралізаванай сацыяльнай сеткі, якая працуе на аснове {mastodon}.",
+    "reason": "Translated historical wording."
+  },
+  "server_banner.learn_more": {
+    "source": "Learn more",
+    "message": "Дзебецца больш",
+    "reason": "Translated historical wording."
+  },
+  "sign_in_banner.sign_in": {
+    "source": "Sign in",
+    "message": "Увайсці",
+    "reason": "Translated historical wording."
+  },
+  "sign_in_banner.text": {
+    "source": "Sign in to follow profiles or hashtags, favourite, share and reply to posts, or interact from your account on a different server.",
+    "message": "Увайдзіце, каб падпісацца на профілі або хештегі, упадабаць, дзеліцца і адказваць на дасылкі, або ўзажыраваць з вашага канта ў іншым серверы.",
+    "reason": "Translated historical wording."
+  },
+  "status.direct": {
+    "source": "Direct message @{name}",
+    "message": "Прыватнае паведамленне @{name}",
+    "reason": "Translated historical wording."
+  },
+  "status.edited": {
+    "source": "Edited {date}",
+    "message": "Рэдактавана {date}",
+    "reason": "Translated historical wording."
+  },
+  "status.embed": {
+    "source": "Embed",
+    "message": "Убудаваць",
+    "reason": "Translated historical wording."
+  },
+  "status.favourite": {
+    "source": "Favourite",
+    "message": "Упадабаць",
+    "reason": "Translated historical wording."
+  },
+  "status.filtered": {
+    "source": "Filtered",
+    "message": "Фільтравана",
+    "reason": "Translated historical wording."
+  },
+  "status.hide": {
+    "source": "Hide toot",
+    "message": "Схаваць дасылку",
+    "reason": "Translated historical wording."
+  },
+  "status.show_filter_reason": {
+    "source": "Show anyway",
+    "message": "Паказаць у любым выпадку",
+    "reason": "Translated historical wording."
+  },
+  "status.show_less": {
+    "source": "Show less",
+    "message": "Паказаць менш",
+    "reason": "Translated historical wording."
+  },
+  "status.show_more": {
+    "source": "Show more",
+    "message": "Паказаць больш",
+    "reason": "Translated historical wording."
+  },
+  "status.uncached_media_warning": {
+    "source": "Not available",
+    "message": "Не даступна",
+    "reason": "Translated historical wording."
+  },
+  "suggestions.dismiss": {
+    "source": "Dismiss suggestion",
+    "message": "Адмовіцца ад падказкі",
+    "reason": "Translated historical wording."
+  },
+  "suggestions.header": {
+    "source": "You might be interested in…",
+    "message": "Можа цікавіць…",
+    "reason": "Translated historical wording."
+  },
+  "tabs_bar.federated_timeline": {
+    "source": "Federated",
+    "message": "Федератыўная",
+    "reason": "Translated historical wording."
+  },
+  "tabs_bar.local_timeline": {
+    "source": "Local",
+    "message": "Локальны",
+    "reason": "Translated historical wording."
+  },
+  "timeline_hint.remote_resource_not_displayed": {
+    "source": "{resource} from other servers are not displayed.",
+    "message": "{resource} з іншых сервераў не паказваюцца.",
+    "reason": "Translated historical wording."
+  },
+  "timeline_hint.resources.followers": {
+    "source": "Followers",
+    "message": "Падпіскаўцы",
+    "reason": "Translated historical wording."
+  },
+  "timeline_hint.resources.follows": {
+    "source": "Follows",
+    "message": "Падпіскі",
+    "reason": "Translated historical wording."
+  },
+  "timeline_hint.resources.statuses": {
+    "source": "Older posts",
+    "message": "Старэйшыя дасты",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.audio_description": {
+    "source": "Describe for people with hearing loss",
+    "message": "Апісаць для людзей з пашкоджаннем слуху",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.description": {
+    "source": "Describe for the visually impaired",
+    "message": "Апісаць для людзей з пашкоджаннем бачнага ўспрымання",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.description_missing": {
+    "source": "No description added",
+    "message": "Не дададзена апісанне",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.undo": {
+    "source": "Delete",
+    "message": "Выдаліць",
+    "reason": "Reused v4.7 translation for identical English wording."
+  },
+  "upload_form.video_description": {
+    "source": "Describe for people with hearing loss or visual impairment",
+    "message": "Апісаць для людзей з пашкоджаннем слуху або бачнага ўспрымання",
+    "reason": "Translated historical wording."
+  }
+}

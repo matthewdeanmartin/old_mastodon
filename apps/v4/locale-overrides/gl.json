@@ -1,0 +1,17 @@
+{
+  "account.badges.bot": {
+    "source": "Bot",
+    "message": "Bot",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Shared symbol, name, or key label."
+  },
+  "tabs_bar.local_timeline": {
+    "source": "Local",
+    "message": "Local",
+    "reason": "Translated historical wording."
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "about.disclaimer": {
+    "source": "Mastodon is free, open-source software, and a trademark of Mastodon gGmbH.",
+    "message": "Mastodon സ്വതന്ത്രവും ഓപ്പൺ സോഴ്‌സുമായ സോഫ്റ്റ്‌വെയറും Mastodon gGmbH-യുടെ വ്യാപാരമുദ്രയുമാണ്.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "account.featured_tags.last_status_at": {
+    "source": "Last post on {date}",
+    "message": "അവസാന പോസ്റ്റ്: {date}",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "account.featured_tags.last_status_never": {
+    "source": "No posts",
+    "message": "എഴുത്തുകളില്ല",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "account.featured_tags.title": {
+    "source": "{name}'s featured hashtags",
+    "message": "{name} തിരഞ്ഞെടുത്ത ഹാഷ്‌ടാഗുകൾ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Shared symbol, name, or key label."
+  },
+  "empty_column.lists": {
+    "source": "You don't have any lists yet. When you create one, it will show up here.",
+    "message": "നിങ്ങൾക്ക് ഇതുവരെ ലിസ്റ്റുകളില്ല. ലിസ്റ്റ് സൃഷ്ടിക്കുമ്പോൾ അത് ഇവിടെ കാണാം.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "explore.search_results": {
+    "source": "Search results",
+    "message": "തിരയൽ ഫലങ്ങൾ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "explore.title": {
+    "source": "Explore",
+    "message": "പര്യവേക്ഷണം നടത്തുക",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "footer.invite": {
+    "source": "Invite people",
+    "message": "ആളുകളെ ക്ഷണിക്കുക",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.follow": {
+    "source": "With an account on Mastodon, you can follow {name} to receive their posts in your home feed.",
+    "message": "Mastodon അക്കൗണ്ട് ഉപയോഗിച്ച് {name}-നെ പിന്തുടരാം. അവരുടെ പോസ്റ്റുകൾ നിങ്ങളുടെ ഹോം ഫീഡിൽ ലഭിക്കും.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.reblog": {
+    "source": "With an account on Mastodon, you can boost this post to share it with your own followers.",
+    "message": "Mastodon അക്കൗണ്ട് ഉപയോഗിച്ച് ഈ പോസ്റ്റ് ബൂസ്റ്റ് ചെയ്ത് നിങ്ങളെ പിന്തുടരുന്നവരുമായി പങ്കിടാം.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.reply": {
+    "source": "With an account on Mastodon, you can respond to this post.",
+    "message": "Mastodon അക്കൗണ്ട് ഉപയോഗിച്ച് ഈ പോസ്റ്റിന് മറുപടി നൽകാം.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.title.follow": {
+    "source": "Follow {name}",
+    "message": "{name}-െ പിന്തുടരുക",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.title.reblog": {
+    "source": "Boost {name}'s post",
+    "message": "{name}-യുടെ പോസ്റ്റ് ബൂസ്റ്റ് ചെയ്യുക",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.title.reply": {
+    "source": "Reply to {name}'s post",
+    "message": "{name}-യുടെ പോസ്റ്റിന് മറുപടി നൽകുക",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "limited_account_hint.title": {
+    "source": "This profile has been hidden by the moderators of {domain}.",
+    "message": "{domain}-ലെ മോഡറേറ്റർമാർ ഈ പ്രൊഫൈൽ മറച്ചിരിക്കുന്നു.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "lists.new.title_placeholder": {
+    "source": "New list title",
+    "message": "പുതിയ പട്ടിക തലക്കെട്ടു്",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "lists.search": {
+    "source": "Search among people you follow",
+    "message": "നിങ്ങൾ പിന്തുടരുന്നവർക്കിടയിൽ തിരയുക",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "navigation_bar.explore": {
+    "source": "Explore",
+    "message": "ആരായുക",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "navigation_bar.personal": {
+    "source": "Personal",
+    "message": "സ്വകാര്യ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "navigation_bar.public_timeline": {
+    "source": "Federated timeline",
+    "message": "ഫെഡറേറ്റഡ് ടൈംലൈൻ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "report.category.title": {
+    "source": "Tell us what's going on with this {type}",
+    "message": "ഈ {type} സംബന്ധിച്ച പ്രശ്നം ഞങ്ങളോട് പറയൂ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "report.category.title_account": {
+    "source": "profile",
+    "message": "രൂപരേഖ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "report.category.title_status": {
+    "source": "post",
+    "message": "പോസ്റ്റ്",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "search_results.nothing_found": {
+    "source": "Could not find anything for these search terms",
+    "message": "ഈ തിരച്ചിൽ വാക്കുകൾക്ക് ഫലമൊന്നും കണ്ടെത്തിയില്ല",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "search_results.title": {
+    "source": "Search for {q}",
+    "message": "{q} തിരയുക",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "status.reblog_private": {
+    "source": "Boost with original visibility",
+    "message": "ആദ്യത്തെ ദൃശ്യതയോടെ ബൂസ്റ്റ് ചെയ്യുക",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.applying": {
+    "source": "Applying…",
+    "message": "പ്രയോഗിക്കുന്നു…",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.description_placeholder": {
+    "source": "A quick brown fox jumps over the lazy dog",
+    "message": "ചുറുചുറുക്കുള്ള ഒരു തവിട്ടു കുറുക്കൻ മടിയൻ നായയുടെ മുകളിലൂടെ ചാടുന്നു",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.hint": {
+    "source": "Click or drag the circle on the preview to choose the focal point which will always be in view on all thumbnails.",
+    "message": "എല്ലാ ലഘുചിത്രങ്ങളിലും കാണേണ്ട ഭാഗം തിരഞ്ഞെടുക്കാൻ പ്രിവ്യൂവിലെ വൃത്തത്തിൽ ക്ലിക്ക് ചെയ്യുകയോ വലിക്കുകയോ ചെയ്യുക.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "video.unmute": {
+    "source": "Unmute sound",
+    "message": "ശബ്ദം ഓണാക്കുക",
+    "reason": "Reused v4.3 translation for identical English source."
+  }
+}

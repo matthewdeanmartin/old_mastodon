@@ -1,0 +1,52 @@
+{
+  "account.account_note_header": {
+    "source": "Note",
+    "message": "Nota",
+    "reason": "Translated historical wording."
+  },
+  "account.badges.bot": {
+    "source": "Bot",
+    "message": "Bot",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Shared symbol, name, or key label."
+  },
+  "compose_form.sensitive.hide": {
+    "source": "{count, plural, one {Mark media as sensitive} other {Mark media as sensitive}}",
+    "message": "{count, plural, one {Contrassegna il contenuto multimediale come sensibile} other {Contrassegna i contenuti multimediali come sensibili}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.marked": {
+    "source": "{count, plural, one {Media is marked as sensitive} other {Media is marked as sensitive}}",
+    "message": "{count, plural, one {Il contenuto multimediale è contrassegnato come sensibile} other {I contenuti multimediali sono contrassegnati come sensibili}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.unmarked": {
+    "source": "{count, plural, one {Media is not marked as sensitive} other {Media is not marked as sensitive}}",
+    "message": "{count, plural, one {Il contenuto multimediale non è contrassegnato come sensibile} other {I contenuti multimediali non sono contrassegnati come sensibili}}",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up. {suggestions}",
+    "message": "La tua timeline principale è vuota! Segui altre persone per popolarla. {suggestions}",
+    "reason": "Translated historical wording."
+  },
+  "media_gallery.toggle_visible": {
+    "source": "{number, plural, one {Hide image} other {Hide images}}",
+    "message": "{number, plural, one {Nascondi immagine} other {Nascondi immagini}}",
+    "reason": "Translated historical wording."
+  },
+  "report.category.title_status": {
+    "source": "post",
+    "message": "post",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "search_popout.tips.status": {
+    "source": "post",
+    "message": "post",
+    "reason": "Translated historical wording."
+  }
+}

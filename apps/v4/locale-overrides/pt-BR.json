@@ -1,0 +1,12 @@
+{
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Shared symbol, name, or key label."
+  },
+  "search_popout.tips.hashtag": {
+    "source": "hashtag",
+    "message": "hashtag",
+    "reason": "Translated historical wording."
+  }
+}

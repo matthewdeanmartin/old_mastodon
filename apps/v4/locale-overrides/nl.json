@@ -1,0 +1,22 @@
+{
+  "account.badges.bot": {
+    "source": "Bot",
+    "message": "Bot",
+    "reason": "Translated historical wording."
+  },
+  "autosuggest_hashtag.per_week": {
+    "source": "{count} per week",
+    "message": "{count} per week",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Shared symbol, name, or key label."
+  },
+  "search_popout.tips.hashtag": {
+    "source": "hashtag",
+    "message": "hashtag",
+    "reason": "Translated historical wording."
+  }
+}

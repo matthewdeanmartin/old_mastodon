@@ -1,0 +1,307 @@
+{
+  "about.disclaimer": {
+    "source": "Mastodon is free, open-source software, and a trademark of Mastodon gGmbH.",
+    "message": "Mastodon သည် အခမဲ့ဖြစ်ပြီး open-source software နှင့် Mastodon gGmbH ၏ ကုန်အမှတ်တံဆိပ်တစ်ခုဖြစ်သည်။.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "account.domain_blocked": {
+    "source": "Domain blocked",
+    "message": "ဒိုမိန်း ပိတ်ပင်ထားခဲ့သည်",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "account.featured_tags.last_status_at": {
+    "source": "Last post on {date}",
+    "message": "နောက်ဆုံးပို့စ်ကို {date} တွင် တင်ခဲ့သည်။",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "account.featured_tags.last_status_never": {
+    "source": "No posts",
+    "message": "ပို့စ်တင်ထားခြင်းမရှိပါ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "account.featured_tags.title": {
+    "source": "{name}'s featured hashtags",
+    "message": "{name} ၏ အထူးဖော်ပြထားသော ဟက်ရှ်တက်ဂ်များ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "account.posts_with_replies": {
+    "source": "Posts and replies",
+    "message": "ပို့စ်နှင့် ရီပလိုင်းများ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "account.requested": {
+    "source": "Awaiting approval. Click to cancel follow request",
+    "message": "ခွင့်ပြုချက်စောင့်နေသည်။ ဖော်လိုးပယ်ဖျက်ရန်နှိပ်ပါ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "bundle_modal_error.message": {
+    "source": "Something went wrong while loading this component.",
+    "message": "ဤဝက်ဘ်စာမျက်နှာအား ဖွင့်နေစဥ် အမှားတစ်ခု ဖြစ်ပေါ်ခဲ့သည်။",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Shared symbol, name, or key label."
+  },
+  "confirmations.reply.message": {
+    "source": "Replying now will overwrite the message you are currently composing. Are you sure you want to proceed?",
+    "message": "စာပြန်လျှင်ယခင်စာများကိုအလိုအလျောက်ပျက်သွားစေမည်။ ဆက်လက်လုပ်ဆောင်မည်လား?",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "confirmations.unfollow.message": {
+    "source": "Are you sure you want to unfollow {name}?",
+    "message": "{name} ကို စောင်ကြည့်ခြင်းအား ပယ်ဖျက်မည်မှာသေချာပါသလား။",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "empty_column.lists": {
+    "source": "You don't have any lists yet. When you create one, it will show up here.",
+    "message": "သင့်တွင် List မရှိသေးပါ။ List အသစ်ဖွင့်လျှင် ဤနေရာတွင်ကြည့်ရှုနိုင်မည်",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "explore.search_results": {
+    "source": "Search results",
+    "message": "ရှာဖွေမှုရလဒ်များ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "explore.title": {
+    "source": "Explore",
+    "message": "စူးစမ်းရန်",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "follow_recommendations.done": {
+    "source": "Done",
+    "message": "ပြီးပြီ",
+    "reason": "Reused v4.7 translation for identical English wording."
+  },
+  "footer.invite": {
+    "source": "Invite people",
+    "message": "လူများကို ဖိတ်ပါ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "generic.saved": {
+    "source": "Saved",
+    "message": "သိမ်းဆည်းထားပြီး",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.follow": {
+    "source": "With an account on Mastodon, you can follow {name} to receive their posts in your home feed.",
+    "message": "Mastodon အကောင့်ဖြင့် သင်၏ ပင်မစာမျက်နှာတွင် ၎င်းတို့၏ ပို့စ်များကို ရရှိရန်အတွက် {name} ကို စောင့်ကြည့်နိုင်ပါသည်။",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.reblog": {
+    "source": "With an account on Mastodon, you can boost this post to share it with your own followers.",
+    "message": "Mastodon အကောင့်တစ်ခုဖြင့် သင်၏စောင့်ကြည့်သူများကို မျှဝေရန်အတွက် ဤပို့စ်ကို Boost လုပ်ပါ။",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.reply": {
+    "source": "With an account on Mastodon, you can respond to this post.",
+    "message": "Mastodon အကောင့်တစ်ခုဖြင့် သင် ဤပို့စ်ကို တုံ့ပြန်နိုင်ပါသည်။",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.title.follow": {
+    "source": "Follow {name}",
+    "message": "{name} ကို စောင့်ကြည့်မယ်",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.title.reblog": {
+    "source": "Boost {name}'s post",
+    "message": "{name} ၏ ပို့စ်ကို Boost လုပ်ပါ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.title.reply": {
+    "source": "Reply to {name}'s post",
+    "message": "{name} ၏ ပို့စ်ကို စာပြန်မယ်",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "limited_account_hint.title": {
+    "source": "This profile has been hidden by the moderators of {domain}.",
+    "message": "ဤပရိုဖိုင်ကို {domain} ၏ စိစစ်သူများမှ ဖျောက်ထားသည်။",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "lists.account.add": {
+    "source": "Add to list",
+    "message": "စာရင်းထဲသို့ထည့်ပါ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "lists.account.remove": {
+    "source": "Remove from list",
+    "message": "စာရင်းမှ ဖယ်ရှားလိုက်ပါ။",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "lists.edit.submit": {
+    "source": "Change title",
+    "message": "ခေါင်းစဥ် ပြောင်းလဲရန်",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "lists.new.create": {
+    "source": "Add list",
+    "message": "စာရင်းသွင်းပါ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "lists.new.title_placeholder": {
+    "source": "New list title",
+    "message": "စာရင်းသစ်ခေါင်းစဥ်",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "lists.replies_policy.title": {
+    "source": "Show replies to:",
+    "message": "ပြန်စာများကို ပြရန် -",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "lists.search": {
+    "source": "Search among people you follow",
+    "message": "မိမိဖောလိုးထားသူများမှရှာဖွေမည်",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "lists.subheading": {
+    "source": "Your lists",
+    "message": "သင့်၏စာရင်းများ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "navigation_bar.community_timeline": {
+    "source": "Local timeline",
+    "message": "ဒေသစံတော်ချိန်",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "navigation_bar.compose": {
+    "source": "Compose new post",
+    "message": "ပို့စ်အသစ်ရေးပါ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "navigation_bar.discover": {
+    "source": "Discover",
+    "message": "ရှာဖွေပါ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "navigation_bar.explore": {
+    "source": "Explore",
+    "message": "စူးစမ်းရန်",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "navigation_bar.personal": {
+    "source": "Personal",
+    "message": "ကိုယ်ရေးကိုယ်တာ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "navigation_bar.pins": {
+    "source": "Pinned posts",
+    "message": "ပင်တွဲထားသောပို့စ်များ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "navigation_bar.public_timeline": {
+    "source": "Federated timeline",
+    "message": "ဖက်ဒီစာမျက်နှာ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "navigation_bar.security": {
+    "source": "Security",
+    "message": "လုံခြုံရေး",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "regeneration_indicator.label": {
+    "source": "Loading…",
+    "message": "လုပ်ဆောင်နေသည်…",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "regeneration_indicator.sublabel": {
+    "source": "Your home feed is being prepared!",
+    "message": "သင့်ပင်မစာမျက်နှာကို ပြင်ဆင်နေပါသည်။",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "report.category.title": {
+    "source": "Tell us what's going on with this {type}",
+    "message": "ဤ {type} တွင် ဘာဖြစ်နေသည်ကို ပြောပြပါ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "report.category.title_status": {
+    "source": "post",
+    "message": "ပို့စ်",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "search_results.nothing_found": {
+    "source": "Could not find anything for these search terms",
+    "message": "ရှာဖွေလိုသောအရာမရှိပါ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "search_results.title": {
+    "source": "Search for {q}",
+    "message": "{q} ကို ရှာပါ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "status.pinned": {
+    "source": "Pinned post",
+    "message": "ပင်တွဲထားသောပို့စ်",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "status.reblog_private": {
+    "source": "Boost with original visibility",
+    "message": "မူရင်းပုံစံဖြင့် Boost လုပ်ပါ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_form.thumbnail": {
+    "source": "Change thumbnail",
+    "message": "ပုံသေးကို ပြောင်းပါ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.analyzing_picture": {
+    "source": "Analyzing picture…",
+    "message": "ပုံအား ပိုင်းခြားစိတ်ဖြာနေသည်...",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.apply": {
+    "source": "Apply",
+    "message": "သုံးပါ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.applying": {
+    "source": "Applying…",
+    "message": "အသုံးချနေသည်...",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.choose_image": {
+    "source": "Choose image",
+    "message": "ပုံရွေးပါ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.description_placeholder": {
+    "source": "A quick brown fox jumps over the lazy dog",
+    "message": "သီဟိုဠ်မှ ဉာဏ်ကြီးရှင်သည် အာယုဝဍ္ဎနဆေးညွှန်းစာကို ဇလွန်ဈေးဘေး ဗာဒံပင်ထက် အဓိဋ္ဌာန်လျက် ဂဃနဏဖတ်ခဲ့သည်",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.detect_text": {
+    "source": "Detect text from picture",
+    "message": "ပုံမှစာသားကို ရှာဖွေပါ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.edit_media": {
+    "source": "Edit media",
+    "message": "မီဒီယာကို ပြင်ဆင်ရန်",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.hint": {
+    "source": "Click or drag the circle on the preview to choose the focal point which will always be in view on all thumbnails.",
+    "message": "ပုံသေးအားလုံးတွင် အမြဲတမ်းကြည့်ရှုနိုင်သည့် focal point ကို ရွေးချယ်ရန် Preview ပေါ်ရှိ စက်ဝိုင်းကို နှိပ်ပါ သို့မဟုတ် ဖိဆွဲပါ။",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.preparing_ocr": {
+    "source": "Preparing OCR…",
+    "message": "OCR ပြင်ဆင်နေသည်…",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.preview_label": {
+    "source": "Preview ({ratio})",
+    "message": "({ratio}) အစမ်းကြည့်ရှုရန်",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "video.mute": {
+    "source": "Mute sound",
+    "message": "အသံပိတ်ထားပါ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "video.unmute": {
+    "source": "Unmute sound",
+    "message": "အသံပြန်ဖွင့်ပါ",
+    "reason": "Reused v4.3 translation for identical English source."
+  }
+}

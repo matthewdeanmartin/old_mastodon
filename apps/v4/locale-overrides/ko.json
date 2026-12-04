@@ -1,0 +1,47 @@
+{
+  "account.followers_counter": {
+    "source": "{count, plural, one {{counter} Follower} other {{counter} Followers}}",
+    "message": "{count, plural, other {팔로워 {counter}명}}",
+    "reason": "Translated historical wording."
+  },
+  "account.following_counter": {
+    "source": "{count, plural, one {{counter} Following} other {{counter} Following}}",
+    "message": "{count, plural, other {팔로잉 {counter}명}}",
+    "reason": "Translated historical wording."
+  },
+  "account.statuses_counter": {
+    "source": "{count, plural, one {{counter} Post} other {{counter} Posts}}",
+    "message": "{count, plural, other {게시물 {counter}개}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Shared symbol, name, or key label."
+  },
+  "compose_form.sensitive.hide": {
+    "source": "{count, plural, one {Mark media as sensitive} other {Mark media as sensitive}}",
+    "message": "{count, plural, other {미디어를 민감한 콘텐츠로 표시}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.marked": {
+    "source": "{count, plural, one {Media is marked as sensitive} other {Media is marked as sensitive}}",
+    "message": "{count, plural, other {미디어가 민감한 콘텐츠로 표시됨}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.unmarked": {
+    "source": "{count, plural, one {Media is not marked as sensitive} other {Media is not marked as sensitive}}",
+    "message": "{count, plural, other {미디어가 민감한 콘텐츠로 표시되지 않음}}",
+    "reason": "Translated historical wording."
+  },
+  "media_gallery.toggle_visible": {
+    "source": "{number, plural, one {Hide image} other {Hide images}}",
+    "message": "{number, plural, other {이미지 숨기기}}",
+    "reason": "Translated historical wording."
+  },
+  "server_banner.introduction": {
+    "source": "{domain} is part of the decentralized social network powered by {mastodon}.",
+    "message": "{domain}은(는) {mastodon}(으)로 구동되는 분산형 소셜 네트워크의 일부입니다.",
+    "reason": "Translated historical wording."
+  }
+}

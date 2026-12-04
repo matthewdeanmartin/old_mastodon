@@ -1,0 +1,297 @@
+{
+  "compose_form.hashtag_warning": {
+    "source": "This post won't be listed under any hashtag as it is unlisted. Only public posts can be searched by hashtag.",
+    "message": "Ní liostófar an postáil seo faoi aon haischlib toisc go bhfuil sí neamhliostaithe. Ní féidir ach postálacha poiblí a aimsiú le haischlib.",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Shared symbol, name, or key label."
+  },
+  "compose_form.sensitive.hide": {
+    "source": "{count, plural, one {Mark media as sensitive} other {Mark media as sensitive}}",
+    "message": "{count, plural, other {Marcáil na meáin mar íogair}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.marked": {
+    "source": "{count, plural, one {Media is marked as sensitive} other {Media is marked as sensitive}}",
+    "message": "{count, plural, other {Tá na meáin marcáilte mar íogair}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.unmarked": {
+    "source": "{count, plural, one {Media is not marked as sensitive} other {Media is not marked as sensitive}}",
+    "message": "{count, plural, other {Níl na meáin marcáilte mar íogair}}",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.mute.explanation": {
+    "source": "This will hide posts from them and posts mentioning them, but it will still allow them to see your posts and follow you.",
+    "message": "Cuirfear a gcuid postálacha agus postálacha ina luaitear iad i bhfolach. Beidh siad fós ábalta do chuid postálacha a fheiceáil agus tú a leanúint.",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.reply.message": {
+    "source": "Replying now will overwrite the message you are currently composing. Are you sure you want to proceed?",
+    "message": "Scriosfaidh freagra láithreach an teachtaireacht atá a chumadh anois agat. An bhfuil tú cinnte gur mhaith leat leanúint leat?",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "dismissable_banner.explore_links": {
+    "source": "These news stories are being talked about by people on this and other servers of the decentralized network right now.",
+    "message": "Tá daoine ar an bhfreastalaí seo agus ar fhreastalaithe eile sa líonra díláraithe ag caint ar na scéalta nuachta seo faoi láthair.",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_statuses": {
+    "source": "These posts from this and other servers in the decentralized network are gaining traction on this server right now.",
+    "message": "Tá na postálacha seo ón bhfreastalaí seo agus ó fhreastalaithe eile sa líonra díláraithe ag éirí coitianta anseo faoi láthair.",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_tags": {
+    "source": "These hashtags are gaining traction among people on this and other servers of the decentralized network right now.",
+    "message": "Tá na haischlibeanna seo ag éirí coitianta faoi láthair i measc daoine ar an bhfreastalaí seo agus ar fhreastalaithe eile sa líonra díláraithe.",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.public_timeline": {
+    "source": "These are the most recent public posts from people on this and other servers of the decentralized network that this server knows about.",
+    "message": "Seo iad na postálacha poiblí is déanaí ó dhaoine ar an bhfreastalaí seo agus ar fhreastalaithe eile sa líonra díláraithe atá ar eolas ag an bhfreastalaí seo.",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.direct": {
+    "source": "You don't have any direct messages yet. When you send or receive one, it will show up here.",
+    "message": "Níl aon teachtaireachtaí díreacha agat fós. Nuair a sheolfaidh tú nó a gheobhaidh tú ceann, taispeánfar anseo í.",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.follow_recommendations": {
+    "source": "Looks like no suggestions could be generated for you. You can try using search to look for people you might know or explore trending hashtags.",
+    "message": "Níor aimsíodh aon mholtaí duit. Bain triail as an gcuardach le daoine a bhféadfadh aithne a bheith agat orthu a aimsiú, nó féach ar na haischlibeanna atá i mbéal an phobail.",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.lists": {
+    "source": "You don't have any lists yet. When you create one, it will show up here.",
+    "message": "Níl aon liostaí fós agat. Nuair a chruthaíonn tú ceann, feicfear anseo é.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "follow_recommendations.heading": {
+    "source": "Follow people you'd like to see posts from! Here are some suggestions.",
+    "message": "Lean na daoine ar mhaith leat a gcuid postálacha a fheiceáil! Seo roinnt moltaí.",
+    "reason": "Translated historical wording."
+  },
+  "follow_recommendations.lead": {
+    "source": "Posts from people you follow will show up in chronological order on your home feed. Don't be afraid to make mistakes, you can unfollow people just as easily any time!",
+    "message": "Beidh postálacha ó na daoine a leanann tú le feiceáil in ord ama ar do fhotha baile. Ná bíodh imní ort má athraíonn tú d’intinn. Is féidir éirí as duine a leanúint am ar bith!",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.description.favourite": {
+    "source": "With an account on Mastodon, you can favourite this post to let the author know you appreciate it and save it for later.",
+    "message": "Le cuntas Mastodon is féidir leat an phostáil seo a chur le do cheanáin lena chur in iúl don údar gur thaitin sí leat agus lena sábháil don chéad uair eile.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.description.follow": {
+    "source": "With an account on Mastodon, you can follow {name} to receive their posts in your home feed.",
+    "message": "Le cuntas ar Mastodon, is féidir leat {name} a leanúint chun a gcuid postálacha a fháil i do fhotha baile.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.reblog": {
+    "source": "With an account on Mastodon, you can boost this post to share it with your own followers.",
+    "message": "Le cuntas ar Mastodon, is féidir leat an postáil seo a threisiú chun é a roinnt le do leantóirí féin.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.reply": {
+    "source": "With an account on Mastodon, you can respond to this post.",
+    "message": "Le cuntas ar Mastodon, is féidir leat freagra a thabhairt ar an bpostáil seo.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.other_server_instructions": {
+    "source": "Copy and paste this URL into the search field of your favourite Mastodon app or the web interface of your Mastodon server.",
+    "message": "Cóipeáil an URL seo agus greamaigh é sa réimse cuardaigh san aip Mastodon is fearr leat nó i gcomhéadan gréasáin do fhreastalaí Mastodon.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.preamble": {
+    "source": "Since Mastodon is decentralized, you can use your existing account hosted by another Mastodon server or compatible platform if you don't have an account on this one.",
+    "message": "Tá Mastodon díláraithe. Mura bhfuil cuntas agat anseo, is féidir leat an cuntas atá agat ar fhreastalaí Mastodon eile nó ar ardán comhoiriúnach a úsáid.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.title.favourite": {
+    "source": "Favourite {name}'s post",
+    "message": "Cuir postáil {name} le do cheanáin",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.direct": {
+    "source": "to open direct messages column",
+    "message": "oscail colún na dteachtaireachtaí díreacha",
+    "reason": "Translated historical wording."
+  },
+  "lightbox.compress": {
+    "source": "Compress image view box",
+    "message": "Laghdaigh an bosca amhairc íomhá",
+    "reason": "Translated historical wording."
+  },
+  "lightbox.expand": {
+    "source": "Expand image view box",
+    "message": "Méadaigh an bosca amhairc íomhá",
+    "reason": "Translated historical wording."
+  },
+  "lists.new.title_placeholder": {
+    "source": "New list title",
+    "message": "Teideal liosta nua",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "media_gallery.toggle_visible": {
+    "source": "{number, plural, one {Hide image} other {Hide images}}",
+    "message": "{number, plural, one {Cuir an íomhá i bhfolach} other {Cuir na híomhánna i bhfolach}}",
+    "reason": "Translated historical wording."
+  },
+  "missing_indicator.sublabel": {
+    "source": "This resource could not be found",
+    "message": "Níorbh fhéidir an acmhainn seo a aimsiú",
+    "reason": "Translated historical wording."
+  },
+  "not_signed_in_indicator.not_signed_in": {
+    "source": "You need to sign in to access this resource.",
+    "message": "Caithfidh tú síniú isteach chun an acmhainn seo a rochtain.",
+    "reason": "Translated historical wording."
+  },
+  "notification.poll": {
+    "source": "A poll you have voted in has ended",
+    "message": "Tá deireadh le vótaíocht ar chaith tú vóta inti",
+    "reason": "Translated historical wording."
+  },
+  "privacy.direct.long": {
+    "source": "Visible for mentioned users only",
+    "message": "Le feiceáil ag na húsáideoirí a luaitear amháin",
+    "reason": "Translated historical wording."
+  },
+  "privacy.unlisted.long": {
+    "source": "Visible for all, but opted-out of discovery features",
+    "message": "Le feiceáil ag cách ach fágtha amach as gnéithe aimsithe",
+    "reason": "Translated historical wording."
+  },
+  "regeneration_indicator.sublabel": {
+    "source": "Your home feed is being prepared!",
+    "message": "Tá do bheathú baile á ullmhú!",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "report.category.title": {
+    "source": "Tell us what's going on with this {type}",
+    "message": "Inis dúinn cad atá ar siúl leis an {type} seo",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "search_popout.search_format": {
+    "source": "Advanced search format",
+    "message": "Formáid ardchuardaigh",
+    "reason": "Translated historical wording."
+  },
+  "search_popout.tips.text": {
+    "source": "Simple text returns matching display names, usernames and hashtags",
+    "message": "Aimsíonn cuardach gnáth-théacs ainmneacha taispeána, ainmneacha úsáideora agus haischlibeanna a mheaitseálann",
+    "reason": "Translated historical wording."
+  },
+  "search_results.nothing_found": {
+    "source": "Could not find anything for these search terms",
+    "message": "Níorbh fhéidir aon rud a aimsiú do na téarmaí cuardaigh seo",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "search_results.statuses_fts_disabled": {
+    "source": "Searching posts by their content is not enabled on this Mastodon server.",
+    "message": "Níl cuardach de réir ábhar postálacha cumasaithe ar an bhfreastalaí Mastodon seo.",
+    "reason": "Translated historical wording."
+  },
+  "search_results.title": {
+    "source": "Search for {q}",
+    "message": "Cuardaigh ar thóir {q}",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "search_results.total": {
+    "source": "{count, number} {count, plural, one {result} other {results}}",
+    "message": "{count, number} {count, plural, one {toradh} two {thoradh} few {thoradh} many {dtoradh} other {toradh}}",
+    "reason": "Translated historical wording."
+  },
+  "server_banner.introduction": {
+    "source": "{domain} is part of the decentralized social network powered by {mastodon}.",
+    "message": "Tá {domain} mar chuid den líonra sóisialta díláraithe a ritheann ar {mastodon}.",
+    "reason": "Translated historical wording."
+  },
+  "sign_in_banner.text": {
+    "source": "Sign in to follow profiles or hashtags, favourite, share and reply to posts, or interact from your account on a different server.",
+    "message": "Sínigh isteach chun próifílí nó haischlibeanna a leanúint, postálacha a chur le ceanáin, a roinnt agus freagra a thabhairt orthu. Is féidir idirghníomhú freisin ó do chuntas ar fhreastalaí eile.",
+    "reason": "Translated historical wording."
+  },
+  "status.filtered": {
+    "source": "Filtered",
+    "message": "Scagtha",
+    "reason": "Translated historical wording."
+  },
+  "status.pinned": {
+    "source": "Pinned post",
+    "message": "Postáil pionnáilte",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "suggestions.dismiss": {
+    "source": "Dismiss suggestion",
+    "message": "Dún an moladh",
+    "reason": "Translated historical wording."
+  },
+  "suggestions.header": {
+    "source": "You might be interested in…",
+    "message": "B’fhéidir go mbeadh suim agat i…",
+    "reason": "Translated historical wording."
+  },
+  "timeline_hint.remote_resource_not_displayed": {
+    "source": "{resource} from other servers are not displayed.",
+    "message": "Ní thaispeántar {resource} ó fhreastalaithe eile.",
+    "reason": "Translated historical wording."
+  },
+  "timeline_hint.resources.follows": {
+    "source": "Follows",
+    "message": "Á leanúint",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.audio_description": {
+    "source": "Describe for people with hearing loss",
+    "message": "Cuir síos air do dhaoine atá bodhar nó lagéisteachta",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.description": {
+    "source": "Describe for the visually impaired",
+    "message": "Cuir síos air do dhaoine atá dall nó lagamhairc",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.description_missing": {
+    "source": "No description added",
+    "message": "Níor cuireadh cur síos leis",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.thumbnail": {
+    "source": "Change thumbnail",
+    "message": "Athraigh mionsamhail",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_form.video_description": {
+    "source": "Describe for people with hearing loss or visual impairment",
+    "message": "Cuir síos air do dhaoine atá bodhar, lagéisteachta, dall nó lagamhairc",
+    "reason": "Translated historical wording."
+  },
+  "upload_modal.applying": {
+    "source": "Applying…",
+    "message": "Á gcur i bhfeidhm…",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.detect_text": {
+    "source": "Detect text from picture",
+    "message": "Braith téacs ó phictiúr",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.hint": {
+    "source": "Click or drag the circle on the preview to choose the focal point which will always be in view on all thumbnails.",
+    "message": "Cliceáil nó tarraing an ciorcal ar an réamhamharc chun an pointe fócasach a roghnú a bheidh le feiceáil i gcónaí ar na mionsamhlacha go léir.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.preparing_ocr": {
+    "source": "Preparing OCR…",
+    "message": "OCR á ullmhú…",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.preview_label": {
+    "source": "Preview ({ratio})",
+    "message": "Réamhamharc ({ratio})",
+    "reason": "Reused v4.3 translation for identical English source."
+  }
+}

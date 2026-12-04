@@ -1,0 +1,32 @@
+{
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Shared symbol, name, or key label."
+  },
+  "compose_form.sensitive.hide": {
+    "source": "{count, plural, one {Mark media as sensitive} other {Mark media as sensitive}}",
+    "message": "{count, plural, one {Markatu fitxategia eduki hunkigarri gisa} other {Markatu fitxategiak eduki hunkigarri gisa}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.marked": {
+    "source": "{count, plural, one {Media is marked as sensitive} other {Media is marked as sensitive}}",
+    "message": "{count, plural, one {Fitxategia eduki hunkigarri gisa markatuta dago} other {Fitxategiak eduki hunkigarri gisa markatuta daude}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.unmarked": {
+    "source": "{count, plural, one {Media is not marked as sensitive} other {Media is not marked as sensitive}}",
+    "message": "{count, plural, one {Fitxategia ez dago eduki hunkigarri gisa markatuta} other {Fitxategiak ez daude eduki hunkigarri gisa markatuta}}",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up. {suggestions}",
+    "message": "Hasierako denbora-lerroa hutsik dago! Jarraitu jende gehiagori hura betetzeko. {suggestions}",
+    "reason": "Translated historical wording."
+  },
+  "media_gallery.toggle_visible": {
+    "source": "{number, plural, one {Hide image} other {Hide images}}",
+    "message": "{number, plural, one {Ezkutatu irudia} other {Ezkutatu irudiak}}",
+    "reason": "Translated historical wording."
+  }
+}

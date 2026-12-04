@@ -1,0 +1,12 @@
+{
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Shared symbol, name, or key label."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up. {suggestions}",
+    "message": "خطك الزمني في الصفحة الرئيسية فارغ! تابع المزيد من الأشخاص لملئه. {suggestions}",
+    "reason": "Translated historical wording."
+  }
+}

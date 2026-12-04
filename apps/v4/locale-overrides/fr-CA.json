@@ -1,0 +1,32 @@
+{
+  "account.account_note_header": {
+    "source": "Note",
+    "message": "Note",
+    "reason": "Translated historical wording."
+  },
+  "account.badges.bot": {
+    "source": "Bot",
+    "message": "Robot",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.hide": {
+    "source": "{count, plural, one {Mark media as sensitive} other {Mark media as sensitive}}",
+    "message": "{count, plural, one {Signaler le média comme sensible} other {Signaler les médias comme sensibles}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.unmarked": {
+    "source": "{count, plural, one {Media is not marked as sensitive} other {Media is not marked as sensitive}}",
+    "message": "{count, plural, one {Le média n’est pas signalé comme sensible} other {Les médias ne sont pas signalés comme sensibles}}",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up. {suggestions}",
+    "message": "Votre fil d’accueil est vide ! Suivez plus de personnes pour le remplir. {suggestions}",
+    "reason": "Translated historical wording."
+  },
+  "search_popout.tips.hashtag": {
+    "source": "hashtag",
+    "message": "mot-clic",
+    "reason": "Translated historical wording."
+  }
+}

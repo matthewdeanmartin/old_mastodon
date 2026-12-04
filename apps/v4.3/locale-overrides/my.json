@@ -1,0 +1,157 @@
+{
+  "account.featured_tags.title": {
+    "source": "{name}'s featured hashtags",
+    "message": "{name} ၏ အထူးဖော်ပြထားသော ဟက်ရှ်တက်ဂ်များ",
+    "reason": "Translated historical wording."
+  },
+  "account.mutual": {
+    "source": "Mutual",
+    "message": "အပြန်အလှန် လိုက်ကြည့်နေသည်",
+    "reason": "Translated historical wording."
+  },
+  "block_modal.they_cant_mention": {
+    "source": "They can't mention or follow you.",
+    "message": "သူတို့က သင့်ကို ဖော်ပြတာ၊ လိုက်ကြည့်တာ မလုပ်နိုင်ပါဘူး။",
+    "reason": "Translated historical wording."
+  },
+  "block_modal.they_cant_see_posts": {
+    "source": "They can't see your posts and you won't see theirs.",
+    "message": "သူတို့က သင့်ပို့စ်တွေကို မမြင်ရသလို သင်လည်း သူတို့ပို့စ်တွေကို မမြင်ရပါဘူး။",
+    "reason": "Translated historical wording."
+  },
+  "block_modal.you_wont_see_mentions": {
+    "source": "You won't see posts that mention them.",
+    "message": "၎င်းတို့ကို ဖော်ပြထားသည့် ပို့စ်များကို သင် မမြင်ရပါ။",
+    "reason": "Reused v4.7 translation for identical English wording."
+  },
+  "compose_form.poll.single": {
+    "source": "Pick one",
+    "message": "တစ်ခုရွေးပါ",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.edit.title": {
+    "source": "Overwrite post?",
+    "message": "ပို့စ်ကို အစားထိုးမလား။",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.reply.title": {
+    "source": "Overwrite post?",
+    "message": "ပို့စ်ကို အစားထိုးမလား။",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.unfollow.title": {
+    "source": "Unfollow user?",
+    "message": "ဒီအသုံးပြုသူကို မလိုက်ကြည့်တော့ဘူးလား။",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.activitypub_lets_connect": {
+    "source": "It lets you connect and interact with people not just on Mastodon, but across different social apps too.",
+    "message": "Mastodon မှာသာမက တခြားလူမှုကွန်ရက်အက်ပ်တွေမှာပါ လူတွေနဲ့ ဆက်သွယ်ပြောဆိုနိုင်ပါတယ်။",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.activitypub_like_language": {
+    "source": "ActivityPub is like the language Mastodon speaks with other social networks.",
+    "message": "ActivityPub ဟာ Mastodon က တခြားလူမှုကွန်ရက်တွေနဲ့ ဆက်သွယ်ရာမှာ သုံးတဲ့ ဘာသာစကားနဲ့ ဆင်တူပါတယ်။",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.server": {
+    "source": "Server",
+    "message": "ဆာဗာ",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.their_handle": {
+    "source": "Their handle:",
+    "message": "သူတို့ရဲ့ အကောင့်လိပ်စာ:",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.their_server": {
+    "source": "Their digital home, where all of their posts live.",
+    "message": "သူတို့ရဲ့ ပို့စ်အားလုံး ရှိတဲ့ ဒစ်ဂျစ်တယ်အိမ်။",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.their_username": {
+    "source": "Their unique identifier on their server. It’s possible to find users with the same username on different servers.",
+    "message": "သူတို့ရဲ့ ဆာဗာမှာ သူတို့ကို သီးသန့်ခွဲခြားနိုင်တဲ့ နာမည်ပါ။ ဆာဗာမတူရင် နာမည်တူတဲ့ အသုံးပြုသူတွေ ရှိနိုင်ပါတယ်။",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.username": {
+    "source": "Username",
+    "message": "အသုံးပြုသူအမည်",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.whats_in_a_handle": {
+    "source": "What's in a handle?",
+    "message": "အကောင့်လိပ်စာမှာ ဘာတွေပါလဲ။",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.who_they_are": {
+    "source": "Since handles say who someone is and where they are, you can interact with people across the social web of <button>ActivityPub-powered platforms</button>.",
+    "message": "အကောင့်လိပ်စာက ဘယ်သူလဲ၊ ဘယ်ဆာဗာမှာလဲ ဆိုတာ ဖော်ပြပေးပါတယ်။ ဒါကြောင့် <button>ActivityPub သုံး ပလက်ဖောင်းတွေ</button> တစ်လျှောက် လူတွေနဲ့ ဆက်သွယ်နိုင်ပါတယ်။",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.who_you_are": {
+    "source": "Because your handle says who you are and where you are, people can interact with you across the social web of <button>ActivityPub-powered platforms</button>.",
+    "message": "သင့်အကောင့်လိပ်စာက သင်ဘယ်သူလဲ၊ ဘယ်ဆာဗာမှာလဲ ဆိုတာ ဖော်ပြပေးပါတယ်။ ဒါကြောင့် <button>ActivityPub သုံး ပလက်ဖောင်းတွေ</button> တစ်လျှောက် လူတွေက သင်နဲ့ ဆက်သွယ်နိုင်ပါတယ်။",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.your_handle": {
+    "source": "Your handle:",
+    "message": "သင့်အကောင့်လိပ်စာ:",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.your_server": {
+    "source": "Your digital home, where all of your posts live. Don’t like this one? Transfer servers at any time and bring your followers, too.",
+    "message": "သင့်ပို့စ်အားလုံး ရှိတဲ့ ဒစ်ဂျစ်တယ်အိမ်ပါ။ ဒီဆာဗာကို မကြိုက်ဘူးလား။ သင့်နောက်လိုက်တွေနဲ့အတူ အချိန်မရွေး ဆာဗာပြောင်းနိုင်ပါတယ်။",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.your_username": {
+    "source": "Your unique identifier on this server. It’s possible to find users with the same username on different servers.",
+    "message": "ဒီဆာဗာမှာ သင့်ကို သီးသန့်ခွဲခြားနိုင်တဲ့ နာမည်ပါ။ ဆာဗာမတူရင် နာမည်တူတဲ့ အသုံးပြုသူတွေ ရှိနိုင်ပါတယ်။",
+    "reason": "Translated historical wording."
+  },
+  "hints.threads.replies_may_be_missing": {
+    "source": "Replies from other servers may be missing.",
+    "message": "တခြားဆာဗာက ပြန်စာအချို့ မပေါ်နိုင်ပါဘူး။",
+    "reason": "Translated historical wording."
+  },
+  "hints.threads.see_more": {
+    "source": "See more replies on {domain}",
+    "message": "{domain} မှာ နောက်ထပ်ပြန်စာတွေ ကြည့်ပါ",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.profile.lead": {
+    "source": "You can always complete this later in the settings, where even more customization options are available.",
+    "message": "နောက်မှ ဆက်တင်တွေမှာ ဆက်ဖြည့်နိုင်ပြီး စိတ်ကြိုက်ပြင်ဆင်ဖို့ ရွေးချယ်စရာ ပိုများပါတယ်။",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.steps.follow_people.title": {
+    "source": "Personalize your home feed",
+    "message": "ပင်မပို့စ်စီးကြောင်းကို စိတ်ကြိုက်ပြင်ပါ",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.steps.publish_status.body": {
+    "source": "Say hello to the world with text, photos, videos, or polls {emoji}",
+    "message": "စာသား၊ ဓာတ်ပုံ၊ ဗီဒီယို သို့မဟုတ် မဲစစ်တမ်းနဲ့ အားလုံးကို နှုတ်ဆက်လိုက်ပါ {emoji}",
+    "reason": "Translated historical wording."
+  },
+  "privacy.direct.short": {
+    "source": "Specific people",
+    "message": "သတ်မှတ်ထားသော လူများ",
+    "reason": "Translated historical wording."
+  },
+  "privacy.unlisted.long": {
+    "source": "Fewer algorithmic fanfares",
+    "message": "အယ်လဂိုရီသမ်၏ အကြံပြုမှု နည်းပါမည်",
+    "reason": "Translated historical wording."
+  },
+  "status.favourites": {
+    "source": "{count, plural, one {favorite} other {favorites}}",
+    "message": "{count, plural, other {အကြိုက်ဆုံး}}",
+    "reason": "Translated historical wording."
+  },
+  "status.reblogs": {
+    "source": "{count, plural, one {boost} other {boosts}}",
+    "message": "{count, plural, other {ပြန်လည်မျှဝေမှု}}",
+    "reason": "Translated historical wording."
+  }
+}

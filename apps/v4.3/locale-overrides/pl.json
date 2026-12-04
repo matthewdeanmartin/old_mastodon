@@ -1,0 +1,12 @@
+{
+  "onboarding.steps.follow_people.title": {
+    "source": "Personalize your home feed",
+    "message": "Dostosuj główną oś czasu",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.steps.publish_status.body": {
+    "source": "Say hello to the world with text, photos, videos, or polls {emoji}",
+    "message": "Przywitaj się ze światem za pomocą tekstu, zdjęć, filmów lub ankiet {emoji}",
+    "reason": "Translated historical wording."
+  }
+}

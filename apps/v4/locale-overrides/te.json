@@ -1,0 +1,177 @@
+{
+  "about.disclaimer": {
+    "source": "Mastodon is free, open-source software, and a trademark of Mastodon gGmbH.",
+    "message": "Mastodon స్వేచ్ఛా, ఓపెన్ సోర్స్ సాఫ్ట్‌వేర్. ఇది Mastodon gGmbH ట్రేడ్‌మార్క్.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "account.featured_tags.last_status_at": {
+    "source": "Last post on {date}",
+    "message": "చివరి పోస్ట్: {date}",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "account.featured_tags.last_status_never": {
+    "source": "No posts",
+    "message": "పోస్టులు లేవు",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "account.featured_tags.title": {
+    "source": "{name}'s featured hashtags",
+    "message": "{name} ప్రత్యేకంగా చూపిస్తున్న హ్యాష్‌ట్యాగ్‌లు",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Shared symbol, name, or key label."
+  },
+  "explore.search_results": {
+    "source": "Search results",
+    "message": "శోధన ఫలితాలు",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "explore.title": {
+    "source": "Explore",
+    "message": "అన్వేషించండి",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "follow_recommendations.done": {
+    "source": "Done",
+    "message": "పూర్తయింది",
+    "reason": "Reused v4.7 translation for identical English wording."
+  },
+  "footer.invite": {
+    "source": "Invite people",
+    "message": "వ్యక్తులను ఆహ్వానించండి",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "generic.saved": {
+    "source": "Saved",
+    "message": "భద్రపరిచాం",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.follow": {
+    "source": "With an account on Mastodon, you can follow {name} to receive their posts in your home feed.",
+    "message": "Mastodon ఖాతాతో {name} ను అనుసరించి, వారి పోస్టులను మీ హోమ్ ఫీడ్‌లో చూడవచ్చు.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.reblog": {
+    "source": "With an account on Mastodon, you can boost this post to share it with your own followers.",
+    "message": "Mastodon ఖాతాతో ఈ పోస్టును బూస్ట్ చేసి మీ అనుచరులతో పంచుకోవచ్చు.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.reply": {
+    "source": "With an account on Mastodon, you can respond to this post.",
+    "message": "Mastodon ఖాతాతో ఈ పోస్టుకు జవాబివ్వవచ్చు.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.title.follow": {
+    "source": "Follow {name}",
+    "message": "{name} ను అనుసరించండి",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.title.reblog": {
+    "source": "Boost {name}'s post",
+    "message": "{name} పోస్టును బూస్ట్ చేయండి",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.title.reply": {
+    "source": "Reply to {name}'s post",
+    "message": "{name} పోస్టుకు జవాబివ్వండి",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "limited_account_hint.title": {
+    "source": "This profile has been hidden by the moderators of {domain}.",
+    "message": "ఈ ప్రొఫైల్‌ను {domain} మోడరేటర్లు దాచారు.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "lists.replies_policy.title": {
+    "source": "Show replies to:",
+    "message": "వీరికి ఇచ్చిన జవాబులను చూపించండి:",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "navigation_bar.explore": {
+    "source": "Explore",
+    "message": "అన్వేషించండి",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "report.category.title": {
+    "source": "Tell us what's going on with this {type}",
+    "message": "ఈ {type} లో ఏ సమస్య ఉందో మాకు చెప్పండి",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "report.category.title_account": {
+    "source": "profile",
+    "message": "ప్రొఫైల్",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "report.category.title_status": {
+    "source": "post",
+    "message": "పోస్ట్",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "search_results.nothing_found": {
+    "source": "Could not find anything for these search terms",
+    "message": "ఈ శోధన పదాలకు ఏదీ దొరకలేదు",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "search_results.title": {
+    "source": "Search for {q}",
+    "message": "{q}",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_form.thumbnail": {
+    "source": "Change thumbnail",
+    "message": "సూక్ష్మచిత్రాన్ని మార్చండి",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.analyzing_picture": {
+    "source": "Analyzing picture…",
+    "message": "చిత్రాన్ని విశ్లేషిస్తున్నాం…",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.apply": {
+    "source": "Apply",
+    "message": "వర్తింపజేయండి",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.applying": {
+    "source": "Applying…",
+    "message": "వర్తింపజేస్తున్నాం…",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.choose_image": {
+    "source": "Choose image",
+    "message": "చిత్రాన్ని ఎంచుకోండి",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.description_placeholder": {
+    "source": "A quick brown fox jumps over the lazy dog",
+    "message": "ఒక చురుకైన గోధుమరంగు నక్క బద్ధకంగా ఉన్న కుక్కపై నుంచి దూకింది",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.detect_text": {
+    "source": "Detect text from picture",
+    "message": "చిత్రంలోని వచనాన్ని గుర్తించండి",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.edit_media": {
+    "source": "Edit media",
+    "message": "మీడియాను సవరించండి",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.hint": {
+    "source": "Click or drag the circle on the preview to choose the focal point which will always be in view on all thumbnails.",
+    "message": "అన్ని సూక్ష్మచిత్రాల్లో కనిపించాల్సిన భాగాన్ని ఎంచుకోవడానికి ప్రివ్యూలోని వృత్తాన్ని క్లిక్ చేయండి లేదా లాగండి.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.preparing_ocr": {
+    "source": "Preparing OCR…",
+    "message": "వచనాన్ని గుర్తించడానికి సిద్ధమవుతున్నాం…",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.preview_label": {
+    "source": "Preview ({ratio})",
+    "message": "ప్రివ్యూ ({ratio})",
+    "reason": "Reused v4.3 translation for identical English source."
+  }
+}

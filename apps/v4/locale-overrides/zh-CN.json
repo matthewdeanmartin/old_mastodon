@@ -1,0 +1,37 @@
+{
+  "account.followers_counter": {
+    "source": "{count, plural, one {{counter} Follower} other {{counter} Followers}}",
+    "message": "{count, plural, other {{counter} 位关注者}}",
+    "reason": "Translated historical wording."
+  },
+  "account.following_counter": {
+    "source": "{count, plural, one {{counter} Following} other {{counter} Following}}",
+    "message": "{count, plural, other {正在关注 {counter} 人}}",
+    "reason": "Translated historical wording."
+  },
+  "account.statuses_counter": {
+    "source": "{count, plural, one {{counter} Post} other {{counter} Posts}}",
+    "message": "{count, plural, other {{counter} 条帖子}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.hide": {
+    "source": "{count, plural, one {Mark media as sensitive} other {Mark media as sensitive}}",
+    "message": "{count, plural, other {将媒体标记为敏感内容}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.marked": {
+    "source": "{count, plural, one {Media is marked as sensitive} other {Media is marked as sensitive}}",
+    "message": "{count, plural, other {媒体已标记为敏感内容}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.unmarked": {
+    "source": "{count, plural, one {Media is not marked as sensitive} other {Media is not marked as sensitive}}",
+    "message": "{count, plural, other {媒体未标记为敏感内容}}",
+    "reason": "Translated historical wording."
+  },
+  "media_gallery.toggle_visible": {
+    "source": "{number, plural, one {Hide image} other {Hide images}}",
+    "message": "{number, plural, other {隐藏图片}}",
+    "reason": "Translated historical wording."
+  }
+}

@@ -1,0 +1,442 @@
+{
+  "about.disclaimer": {
+    "source": "Mastodon is free, open-source software, and a trademark of Mastodon gGmbH.",
+    "message": "Mastodon స్వేచ్ఛా, ఓపెన్ సోర్స్ సాఫ్ట్‌వేర్. ఇది Mastodon gGmbH ట్రేడ్‌మార్క్.",
+    "reason": "Translated historical wording."
+  },
+  "account.featured_tags.last_status_at": {
+    "source": "Last post on {date}",
+    "message": "చివరి పోస్ట్: {date}",
+    "reason": "Translated historical wording."
+  },
+  "account.featured_tags.last_status_never": {
+    "source": "No posts",
+    "message": "పోస్టులు లేవు",
+    "reason": "Translated historical wording."
+  },
+  "account.featured_tags.title": {
+    "source": "{name}'s featured hashtags",
+    "message": "{name} ప్రత్యేకంగా చూపిస్తున్న హ్యాష్‌ట్యాగ్‌లు",
+    "reason": "Translated historical wording."
+  },
+  "account.mutual": {
+    "source": "Mutual",
+    "message": "పరస్పరం అనుసరిస్తున్నారు",
+    "reason": "Translated historical wording."
+  },
+  "block_modal.they_cant_mention": {
+    "source": "They can't mention or follow you.",
+    "message": "వారు మిమ్మల్ని ప్రస్తావించలేరు, అనుసరించలేరు.",
+    "reason": "Translated historical wording."
+  },
+  "block_modal.they_cant_see_posts": {
+    "source": "They can't see your posts and you won't see theirs.",
+    "message": "వారికి మీ పోస్టులు కనిపించవు. మీకూ వారి పోస్టులు కనిపించవు.",
+    "reason": "Translated historical wording."
+  },
+  "block_modal.you_wont_see_mentions": {
+    "source": "You won't see posts that mention them.",
+    "message": "వారిని పేర్కొనే పోస్టులు మీకు కనిపించవు.",
+    "reason": "Reused v4.7 translation for identical English wording."
+  },
+  "compose_form.poll.single": {
+    "source": "Pick one",
+    "message": "ఒకటి ఎంచుకోండి",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.edit.confirm": {
+    "source": "Edit",
+    "message": "సవరించు",
+    "reason": "Reused v4.7 translation for identical English wording."
+  },
+  "confirmations.edit.message": {
+    "source": "Editing now will overwrite the message you are currently composing. Are you sure you want to proceed?",
+    "message": "ఇప్పుడు సవరించడం మొదలుపెడితే మీరు రాస్తున్న సందేశం భర్తీ అవుతుంది. కొనసాగించాలా?",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.edit.title": {
+    "source": "Overwrite post?",
+    "message": "ప్రస్తుత పోస్టును భర్తీ చేయాలా?",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.reply.title": {
+    "source": "Overwrite post?",
+    "message": "ప్రస్తుత పోస్టును భర్తీ చేయాలా?",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.unfollow.title": {
+    "source": "Unfollow user?",
+    "message": "ఈ వాడుకరిని అనుసరించడం ఆపాలా?",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_statuses": {
+    "source": "These are posts from across the social web that are gaining traction today. Newer posts with more boosts and favorites are ranked higher.",
+    "message": "ఈ రోజు సోషల్ వెబ్‌లో ఆదరణ పొందుతున్న పోస్టులు ఇవి. ఎక్కువ బూస్ట్‌లు, ఇష్టాలు పొందిన కొత్త పోస్టులు ఎగువన కనిపిస్తాయి.",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.public_timeline": {
+    "source": "These are the most recent public posts from people on the social web that people on {domain} follow.",
+    "message": "{domain} లోని వ్యక్తులు అనుసరించే సోషల్ వెబ్ వాడుకరుల తాజా బహిరంగ పోస్టులు ఇవి.",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.activitypub_lets_connect": {
+    "source": "It lets you connect and interact with people not just on Mastodon, but across different social apps too.",
+    "message": "Mastodon లోనే కాకుండా ఇతర సామాజిక యాప్‌లలోని వ్యక్తులతోనూ కలవడానికి, సంభాషించడానికి ఇది వీలు కల్పిస్తుంది.",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.activitypub_like_language": {
+    "source": "ActivityPub is like the language Mastodon speaks with other social networks.",
+    "message": "ActivityPub అనేది ఇతర సామాజిక నెట్‌వర్క్‌లతో Mastodon మాట్లాడే భాష లాంటిది.",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.server": {
+    "source": "Server",
+    "message": "సర్వర్",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.their_handle": {
+    "source": "Their handle:",
+    "message": "వారి పూర్తి ఖాతా చిరునామా:",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.their_server": {
+    "source": "Their digital home, where all of their posts live.",
+    "message": "వారి పోస్టులన్నీ ఉండే డిజిటల్ ఇల్లు.",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.their_username": {
+    "source": "Their unique identifier on their server. It’s possible to find users with the same username on different servers.",
+    "message": "వారి సర్వర్‌లో వారిని ప్రత్యేకంగా గుర్తించే పేరు. వేర్వేరు సర్వర్లలో ఒకే వాడుకరి పేరు ఉండవచ్చు.",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.username": {
+    "source": "Username",
+    "message": "వాడుకరి పేరు",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.whats_in_a_handle": {
+    "source": "What's in a handle?",
+    "message": "పూర్తి ఖాతా చిరునామాలో ఏముంటుంది?",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.who_they_are": {
+    "source": "Since handles say who someone is and where they are, you can interact with people across the social web of <button>ActivityPub-powered platforms</button>.",
+    "message": "ఖాతా చిరునామా వ్యక్తి ఎవరో, ఏ సర్వర్‌లో ఉన్నారో చెబుతుంది. అందువల్ల <button>ActivityPub ఆధారిత వేదికల</button> సోషల్ వెబ్‌లోని వారితో మీరు సంభాషించవచ్చు.",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.who_you_are": {
+    "source": "Because your handle says who you are and where you are, people can interact with you across the social web of <button>ActivityPub-powered platforms</button>.",
+    "message": "మీ ఖాతా చిరునామా మీరు ఎవరో, ఏ సర్వర్‌లో ఉన్నారో చెబుతుంది. అందువల్ల <button>ActivityPub ఆధారిత వేదికల</button> సోషల్ వెబ్‌లోని వారు మీతో సంభాషించవచ్చు.",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.your_handle": {
+    "source": "Your handle:",
+    "message": "మీ పూర్తి ఖాతా చిరునామా:",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.your_server": {
+    "source": "Your digital home, where all of your posts live. Don’t like this one? Transfer servers at any time and bring your followers, too.",
+    "message": "మీ పోస్టులన్నీ ఉండే మీ డిజిటల్ ఇల్లు. ఈ సర్వర్ నచ్చలేదా? మీ అనుచరులను వెంట తీసుకుని ఎప్పుడైనా సర్వర్ మారవచ్చు.",
+    "reason": "Translated historical wording."
+  },
+  "domain_pill.your_username": {
+    "source": "Your unique identifier on this server. It’s possible to find users with the same username on different servers.",
+    "message": "ఈ సర్వర్‌లో మిమ్మల్ని ప్రత్యేకంగా గుర్తించే పేరు. వేర్వేరు సర్వర్లలో ఒకే వాడుకరి పేరు ఉండవచ్చు.",
+    "reason": "Translated historical wording."
+  },
+  "explore.search_results": {
+    "source": "Search results",
+    "message": "శోధన ఫలితాలు",
+    "reason": "Translated historical wording."
+  },
+  "explore.title": {
+    "source": "Explore",
+    "message": "అన్వేషించండి",
+    "reason": "Translated historical wording."
+  },
+  "footer.invite": {
+    "source": "Invite people",
+    "message": "వ్యక్తులను ఆహ్వానించండి",
+    "reason": "Translated historical wording."
+  },
+  "generic.saved": {
+    "source": "Saved",
+    "message": "భద్రపరిచాం",
+    "reason": "Translated historical wording."
+  },
+  "hints.threads.replies_may_be_missing": {
+    "source": "Replies from other servers may be missing.",
+    "message": "ఇతర సర్వర్ల నుంచి వచ్చిన కొన్ని జవాబులు ఇక్కడ కనిపించకపోవచ్చు.",
+    "reason": "Translated historical wording."
+  },
+  "hints.threads.see_more": {
+    "source": "See more replies on {domain}",
+    "message": "{domain} లో మరిన్ని జవాబులు చూడండి",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.description.favourite": {
+    "source": "With an account on Mastodon, you can favorite this post to let the author know you appreciate it and save it for later.",
+    "message": "Mastodon ఖాతా ఉంటే ఈ పోస్టును ఇష్టమైనదిగా గుర్తించి, రచయితకు మీ మెప్పును తెలియజేయవచ్చు. తర్వాత చూడటానికి కూడా దాచుకోవచ్చు.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.description.follow": {
+    "source": "With an account on Mastodon, you can follow {name} to receive their posts in your home feed.",
+    "message": "Mastodon ఖాతాతో {name} ను అనుసరించి, వారి పోస్టులను మీ హోమ్ ఫీడ్‌లో చూడవచ్చు.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.description.reblog": {
+    "source": "With an account on Mastodon, you can boost this post to share it with your own followers.",
+    "message": "Mastodon ఖాతాతో ఈ పోస్టును బూస్ట్ చేసి మీ అనుచరులతో పంచుకోవచ్చు.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.description.reply": {
+    "source": "With an account on Mastodon, you can respond to this post.",
+    "message": "Mastodon ఖాతాతో ఈ పోస్టుకు జవాబివ్వవచ్చు.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.login.action": {
+    "source": "Take me home",
+    "message": "నా సర్వర్‌కు తీసుకెళ్లండి",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.login.prompt": {
+    "source": "Domain of your home server, e.g. mastodon.social",
+    "message": "మీ ప్రధాన సర్వర్ డొమైన్. ఉదాహరణకు mastodon.social",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.no_account_yet": {
+    "source": "Not on Mastodon?",
+    "message": "Mastodon ఖాతా లేదా?",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.sign_in": {
+    "source": "You are not logged in to this server. Where is your account hosted?",
+    "message": "మీరు ఈ సర్వర్‌లో సైన్ ఇన్ కాలేదు. మీ ఖాతా ఏ సర్వర్‌లో ఉంది?",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.sign_in_hint": {
+    "source": "Tip: That's the website where you signed up. If you don't remember, look for the welcome e-mail in your inbox. You can also enter your full username! (e.g. @Mastodon@mastodon.social)",
+    "message": "చిట్కా: మీరు నమోదు చేసుకున్న వెబ్‌సైట్ అదే. గుర్తు లేకపోతే, ఇన్‌బాక్స్‌లో స్వాగత ఈమెయిల్ కోసం చూడండి. @Mastodon@mastodon.social వంటి పూర్తి వాడుకరి పేరునూ ఇవ్వవచ్చు.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.title.favourite": {
+    "source": "Favorite {name}'s post",
+    "message": "{name} పోస్టును ఇష్టమైనదిగా గుర్తించండి",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.title.follow": {
+    "source": "Follow {name}",
+    "message": "{name} ను అనుసరించండి",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.title.reblog": {
+    "source": "Boost {name}'s post",
+    "message": "{name} పోస్టును బూస్ట్ చేయండి",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.title.reply": {
+    "source": "Reply to {name}'s post",
+    "message": "{name} పోస్టుకు జవాబివ్వండి",
+    "reason": "Translated historical wording."
+  },
+  "limited_account_hint.title": {
+    "source": "This profile has been hidden by the moderators of {domain}.",
+    "message": "ఈ ప్రొఫైల్‌ను {domain} మోడరేటర్లు దాచారు.",
+    "reason": "Translated historical wording."
+  },
+  "lists.exclusive": {
+    "source": "Hide these posts from home",
+    "message": "ఈ పోస్టులను హోమ్ ఫీడ్‌లో దాచండి",
+    "reason": "Translated historical wording."
+  },
+  "lists.replies_policy.title": {
+    "source": "Show replies to:",
+    "message": "వీరికి ఇచ్చిన జవాబులను చూపించండి:",
+    "reason": "Translated historical wording."
+  },
+  "navigation_bar.explore": {
+    "source": "Explore",
+    "message": "అన్వేషించండి",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.action.back": {
+    "source": "Take me back",
+    "message": "వెనక్కి వెళ్లండి",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.actions.back": {
+    "source": "Take me back",
+    "message": "వెనక్కి వెళ్లండి",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.compose.template": {
+    "source": "Hello #Mastodon!",
+    "message": "నమస్కారం #Mastodon!",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.profile.lead": {
+    "source": "You can always complete this later in the settings, where even more customization options are available.",
+    "message": "దీన్ని తర్వాత సెట్టింగ్స్‌లో పూర్తి చేయవచ్చు. అక్కడ మీకు అనుకూలంగా మార్చుకునే మరిన్ని ఎంపికలు ఉన్నాయి.",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.profile.save_and_continue": {
+    "source": "Save and continue",
+    "message": "భద్రపరిచి కొనసాగించండి",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.share.lead": {
+    "source": "Let people know how they can find you on Mastodon!",
+    "message": "Mastodon లో మిమ్మల్ని ఎలా కనుగొనాలో ఇతరులకు తెలియజేయండి!",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.share.message": {
+    "source": "I'm {username} on #Mastodon! Come follow me at {url}",
+    "message": "నేను #Mastodon లో {username}! {url} వద్ద నన్ను అనుసరించండి",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.share.next_steps": {
+    "source": "Possible next steps:",
+    "message": "ఇకపై మీరు చేయగల పనులు:",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.share.title": {
+    "source": "Share your profile",
+    "message": "మీ ప్రొఫైల్‌ను పంచుకోండి",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.start.title": {
+    "source": "You've made it!",
+    "message": "మీరు పూర్తి చేశారు!",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.steps.follow_people.title": {
+    "source": "Personalize your home feed",
+    "message": "మీ హోమ్ ఫీడ్‌ను మీకు నచ్చినట్లు మార్చుకోండి",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.steps.publish_status.body": {
+    "source": "Say hello to the world with text, photos, videos, or polls {emoji}",
+    "message": "వచనం, ఫొటోలు, వీడియోలు లేదా పోల్స్‌తో ప్రపంచానికి నమస్కారం చెప్పండి {emoji}",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.steps.publish_status.title": {
+    "source": "Make your first post",
+    "message": "మీ తొలి పోస్ట్ రాయండి",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.tips.2fa": {
+    "source": "<strong>Did you know?</strong> You can secure your account by setting up two-factor authentication in your account settings. It works with any TOTP app of your choice, no phone number necessary!",
+    "message": "<strong>మీకు తెలుసా?</strong> ఖాతా సెట్టింగ్స్‌లో రెండు-దశల ధృవీకరణను అమర్చి మీ ఖాతాను సురక్షితంగా ఉంచవచ్చు. మీకు నచ్చిన TOTP యాప్‌ను వాడవచ్చు. ఫోన్ నంబరు అవసరం లేదు!",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.tips.accounts_from_other_servers": {
+    "source": "<strong>Did you know?</strong> Since Mastodon is decentralized, some profiles you come across will be hosted on servers other than yours. And yet you can interact with them seamlessly! Their server is in the second half of their username!",
+    "message": "<strong>మీకు తెలుసా?</strong> Mastodon అనేక స్వతంత్ర సర్వర్లపై నడుస్తుంది. కనుక కొన్ని ప్రొఫైళ్లు వేరే సర్వర్లలో ఉంటాయి. అయినా వారితో సులభంగా సంభాషించవచ్చు! వారి వాడుకరి పేరులో రెండో భాగమే వారి సర్వర్!",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.tips.migration": {
+    "source": "<strong>Did you know?</strong> If you feel like {domain} is not a great server choice for you in the future, you can move to another Mastodon server without losing your followers. You can even host your own server!",
+    "message": "<strong>మీకు తెలుసా?</strong> భవిష్యత్తులో {domain} మీకు సరిపోదనిపిస్తే, అనుచరులను కోల్పోకుండా మరో Mastodon సర్వర్‌కు మారవచ్చు. సొంత సర్వర్‌ను కూడా నడపవచ్చు!",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.tips.verification": {
+    "source": "<strong>Did you know?</strong> You can verify your account by putting a link to your Mastodon profile on your own website and adding the website to your profile. No fees or documents necessary!",
+    "message": "<strong>మీకు తెలుసా?</strong> మీ వెబ్‌సైట్‌లో Mastodon ప్రొఫైల్‌కు లింక్ పెట్టి, ఆ వెబ్‌సైట్‌ను మీ ప్రొఫైల్‌లో చేర్చి ఖాతాను ధృవీకరించవచ్చు. ఫీజులు లేదా పత్రాలు అవసరం లేదు!",
+    "reason": "Translated historical wording."
+  },
+  "privacy.direct.short": {
+    "source": "Specific people",
+    "message": "నిర్దిష్ట వ్యక్తులు",
+    "reason": "Translated historical wording."
+  },
+  "privacy.unlisted.long": {
+    "source": "Fewer algorithmic fanfares",
+    "message": "అల్గోరిథమ్ సిఫార్సుల్లో తక్కువగా కనిపిస్తుంది",
+    "reason": "Translated historical wording."
+  },
+  "report.category.title": {
+    "source": "Tell us what's going on with this {type}",
+    "message": "ఈ {type} లో ఏ సమస్య ఉందో మాకు చెప్పండి",
+    "reason": "Translated historical wording."
+  },
+  "report.category.title_account": {
+    "source": "profile",
+    "message": "ప్రొఫైల్",
+    "reason": "Translated historical wording."
+  },
+  "report.category.title_status": {
+    "source": "post",
+    "message": "పోస్ట్",
+    "reason": "Translated historical wording."
+  },
+  "search_results.nothing_found": {
+    "source": "Could not find anything for these search terms",
+    "message": "ఈ శోధన పదాలకు ఏదీ దొరకలేదు",
+    "reason": "Translated historical wording."
+  },
+  "status.favourites": {
+    "source": "{count, plural, one {favorite} other {favorites}}",
+    "message": "{count, plural, one {ఇష్టం} other {ఇష్టాలు}}",
+    "reason": "Translated historical wording."
+  },
+  "status.reblogs": {
+    "source": "{count, plural, one {boost} other {boosts}}",
+    "message": "{count, plural, one {బూస్ట్} other {బూస్ట్‌లు}}",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.thumbnail": {
+    "source": "Change thumbnail",
+    "message": "సూక్ష్మచిత్రాన్ని మార్చండి",
+    "reason": "Translated historical wording."
+  },
+  "upload_modal.analyzing_picture": {
+    "source": "Analyzing picture…",
+    "message": "చిత్రాన్ని విశ్లేషిస్తున్నాం…",
+    "reason": "Translated historical wording."
+  },
+  "upload_modal.apply": {
+    "source": "Apply",
+    "message": "వర్తింపజేయండి",
+    "reason": "Translated historical wording."
+  },
+  "upload_modal.applying": {
+    "source": "Applying…",
+    "message": "వర్తింపజేస్తున్నాం…",
+    "reason": "Translated historical wording."
+  },
+  "upload_modal.choose_image": {
+    "source": "Choose image",
+    "message": "చిత్రాన్ని ఎంచుకోండి",
+    "reason": "Translated historical wording."
+  },
+  "upload_modal.description_placeholder": {
+    "source": "A quick brown fox jumps over the lazy dog",
+    "message": "ఒక చురుకైన గోధుమరంగు నక్క బద్ధకంగా ఉన్న కుక్కపై నుంచి దూకింది",
+    "reason": "Translated historical wording."
+  },
+  "upload_modal.detect_text": {
+    "source": "Detect text from picture",
+    "message": "చిత్రంలోని వచనాన్ని గుర్తించండి",
+    "reason": "Translated historical wording."
+  },
+  "upload_modal.edit_media": {
+    "source": "Edit media",
+    "message": "మీడియాను సవరించండి",
+    "reason": "Translated historical wording."
+  },
+  "upload_modal.hint": {
+    "source": "Click or drag the circle on the preview to choose the focal point which will always be in view on all thumbnails.",
+    "message": "అన్ని సూక్ష్మచిత్రాల్లో కనిపించాల్సిన భాగాన్ని ఎంచుకోవడానికి ప్రివ్యూలోని వృత్తాన్ని క్లిక్ చేయండి లేదా లాగండి.",
+    "reason": "Translated historical wording."
+  },
+  "upload_modal.preparing_ocr": {
+    "source": "Preparing OCR…",
+    "message": "వచనాన్ని గుర్తించడానికి సిద్ధమవుతున్నాం…",
+    "reason": "Translated historical wording."
+  },
+  "upload_modal.preview_label": {
+    "source": "Preview ({ratio})",
+    "message": "ప్రివ్యూ ({ratio})",
+    "reason": "Translated historical wording."
+  }
+}

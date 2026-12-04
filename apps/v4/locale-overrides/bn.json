@@ -1,0 +1,217 @@
+{
+  "about.disclaimer": {
+    "source": "Mastodon is free, open-source software, and a trademark of Mastodon gGmbH.",
+    "message": "ম্যাস্টোডন একটি ফ্রি, ওপেন সোর্স সফটওয়্যার এবং ম্যাস্টোডন জিজিএমবিএইচ এর একটি ট্রেডমার্ক।",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "account.cancel_follow_request": {
+    "source": "Withdraw follow request",
+    "message": "অনুসরণের অনুরোধ প্রত্যাহার করুন",
+    "reason": "Translated historical wording."
+  },
+  "account.featured_tags.last_status_at": {
+    "source": "Last post on {date}",
+    "message": "{date} এ সর্বশেষ পোস্ট",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "account.featured_tags.last_status_never": {
+    "source": "No posts",
+    "message": "কোনো পোস্ট নেই",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "account.featured_tags.title": {
+    "source": "{name}'s featured hashtags",
+    "message": "{name} এর ফিচার করা Hashtag সমূহ",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "column.direct": {
+    "source": "Direct messages",
+    "message": "সরাসরি বার্তা",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.publish": {
+    "source": "Publish",
+    "message": "প্রকাশ করুন",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Shared symbol, name, or key label."
+  },
+  "compose_form.save_changes": {
+    "source": "Save changes",
+    "message": "পরিবর্তনগুলি সংরক্ষণ করুন",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.hide": {
+    "source": "{count, plural, one {Mark media as sensitive} other {Mark media as sensitive}}",
+    "message": "{count, plural, one {মিডিয়াকে সংবেদনশীল হিসাবে চিহ্নিত করুন} other {মিডিয়াকে সংবেদনশীল হিসাবে চিহ্নিত করুন}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.marked": {
+    "source": "{count, plural, one {Media is marked as sensitive} other {Media is marked as sensitive}}",
+    "message": "{count, plural, one {মিডিয়াটি সংবেদনশীল হিসাবে চিহ্নিত} other {মিডিয়াটি সংবেদনশীল হিসাবে চিহ্নিত}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.unmarked": {
+    "source": "{count, plural, one {Media is not marked as sensitive} other {Media is not marked as sensitive}}",
+    "message": "{count, plural, one {মিডিয়াটি সংবেদনশীল হিসাবে চিহ্নিত নয়} other {মিডিয়াটি সংবেদনশীল হিসাবে চিহ্নিত নয়}}",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.cancel_follow_request.confirm": {
+    "source": "Withdraw request",
+    "message": "অনুরোধ প্রত্যাহার করুন",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.cancel_follow_request.message": {
+    "source": "Are you sure you want to withdraw your request to follow {name}?",
+    "message": "আপনি কি নিশ্চিত যে আপনি {name}-কে অনুসরণ করার অনুরোধ প্রত্যাহার করতে চান?",
+    "reason": "Translated historical wording."
+  },
+  "copypaste.copy": {
+    "source": "Copy",
+    "message": "কপি করুন",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_links": {
+    "source": "These news stories are being talked about by people on this and other servers of the decentralized network right now.",
+    "message": "এই সংবাদগুলি এই এবং বিকেন্দ্রীভূত নেটওয়ার্কের অন্যান্য সার্ভারের লোকজনের দ্বারা বর্তমানে আলোচনা করা হচ্ছে।",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_statuses": {
+    "source": "These posts from this and other servers in the decentralized network are gaining traction on this server right now.",
+    "message": "বিকেন্দ্রীভূত নেটওয়ার্কের এই এবং অন্যান্য সার্ভার থেকে এই পোস্টগুলি এই সার্ভারে বর্তমানে জনপ্রিয়তা পাচ্ছে।",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_tags": {
+    "source": "These hashtags are gaining traction among people on this and other servers of the decentralized network right now.",
+    "message": "এই হ্যাশট্যাগগুলি এই এবং বিকেন্দ্রীভূত নেটওয়ার্কের অন্যান্য সার্ভারের লোকজনের মধ্যে বর্তমানে জনপ্রিয়তা পাচ্ছে।",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.public_timeline": {
+    "source": "These are the most recent public posts from people on this and other servers of the decentralized network that this server knows about.",
+    "message": "এগুলি হল এই এবং বিকেন্দ্রীভূত নেটওয়ার্কের অন্যান্য সার্ভারের লোকজনের সবচেয়ে সাম্প্রতিক পাবলিক পোস্ট যা এই সার্ভার জানে।",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.direct": {
+    "source": "You don't have any direct messages yet. When you send or receive one, it will show up here.",
+    "message": "আপনার কাছে এখনও কোনো সরাসরি বার্তা নেই। আপনি যখন একটি পাঠাবেন বা গ্রহণ করবেন, তখন এটি এখানে দেখা যাবে।",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.follow_recommendations": {
+    "source": "Looks like no suggestions could be generated for you. You can try using search to look for people you might know or explore trending hashtags.",
+    "message": "মনে হচ্ছে আপনার জন্য কোনো পরামর্শ তৈরি করা যায়নি। আপনি পরিচিত কাউকে খুঁজতে অনুসন্ধান ব্যবহার করতে পারেন অথবা ট্রেন্ডিং হ্যাশট্যাগগুলি অন্বেষণ করতে পারেন।",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up. {suggestions}",
+    "message": "আপনার হোম টাইমলাইন খালি! এটিকে পূর্ণ করতে আরও লোক অনুসরণ করুন। {suggestions}",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.home.suggestions": {
+    "source": "See some suggestions",
+    "message": "কিছু পরামর্শ দেখুন",
+    "reason": "Translated historical wording."
+  },
+  "explore.search_results": {
+    "source": "Search results",
+    "message": "অনুসন্ধানের ফলাফল",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "explore.title": {
+    "source": "Explore",
+    "message": "পরিব্রাজন",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "footer.invite": {
+    "source": "Invite people",
+    "message": "কাউকে আমন্ত্রণ জানান",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.follow": {
+    "source": "With an account on Mastodon, you can follow {name} to receive their posts in your home feed.",
+    "message": "মাস্টোডনে অ্যাকাউন্ট থাকলে, আপনি {name}-কে ফলো করতে পারেন যাতে তাদের পোস্টগুলি আপনার হোম ফিডে পাওয়া যায়।",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.reblog": {
+    "source": "With an account on Mastodon, you can boost this post to share it with your own followers.",
+    "message": "মাস্টোডনে অ্যাকাউন্ট থাকলে, আপনি এই পোস্টটি সমর্থন দিতে পারেন যাতে এটি আপনার নিজস্ব ফলোয়ারদের সাথে শেয়ার করা যায়।",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.reply": {
+    "source": "With an account on Mastodon, you can respond to this post.",
+    "message": "মাস্টোডনে অ্যাকাউন্ট থাকলে, আপনি এই পোস্টে উত্তর দিতে পারেন।",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.title.follow": {
+    "source": "Follow {name}",
+    "message": "{name}-কে অনুসরণ করুন",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.title.reblog": {
+    "source": "Boost {name}'s post",
+    "message": "{name}-এর পোস্টটি সমর্থন দিন",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.title.reply": {
+    "source": "Reply to {name}'s post",
+    "message": "{name}-এর পোস্টে উত্তর দিন",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "limited_account_hint.title": {
+    "source": "This profile has been hidden by the moderators of {domain}.",
+    "message": "{domain}-এর মডারেটররা এই প্রোফাইলটি লুকিয়ে রেখেছেন।",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "lists.replies_policy.title": {
+    "source": "Show replies to:",
+    "message": "উত্তর দেখান:",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "navigation_bar.explore": {
+    "source": "Explore",
+    "message": "পরিব্রাজন",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "report.category.title": {
+    "source": "Tell us what's going on with this {type}",
+    "message": "{type} নিয়ে কী ঘটছে তা আমাদের জানান",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "report.category.title_account": {
+    "source": "profile",
+    "message": "প্রোফাইল",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "report.category.title_status": {
+    "source": "post",
+    "message": "পোস্ট",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "search_results.nothing_found": {
+    "source": "Could not find anything for these search terms",
+    "message": "এই অনুসন্ধান শব্দগুলির জন্য কিছু খুঁজে পাওয়া যায়নি",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "search_results.title": {
+    "source": "Search for {q}",
+    "message": "{q} অনুসন্ধান করুন",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.applying": {
+    "source": "Applying…",
+    "message": "প্রয়োগ করা হচ্ছে…",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.description_placeholder": {
+    "source": "A quick brown fox jumps over the lazy dog",
+    "message": "একটি দ্রুত বাদামী শিয়াল অলস কুকুরের উপর লাফ দেয়",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.preparing_ocr": {
+    "source": "Preparing OCR…",
+    "message": "OCR প্রস্তুত করা হচ্ছে...",
+    "reason": "Reused v4.3 translation for identical English source."
+  }
+}

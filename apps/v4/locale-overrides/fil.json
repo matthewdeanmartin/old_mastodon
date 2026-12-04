@@ -1,0 +1,177 @@
+{
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Shared symbol, name, or key label."
+  },
+  "confirmations.reply.message": {
+    "source": "Replying now will overwrite the message you are currently composing. Are you sure you want to proceed?",
+    "message": "Ang pag-reply ngayon ay magpapalit ng mensahe na nasa iyong kasalukuyang pagpapahayag. Sigurado ka bang gusto mong mabuksan?",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "confirmations.unfollow.message": {
+    "source": "Are you sure you want to unfollow {name}?",
+    "message": "Sigurado ka bang gusto mong i-unfollow {name}?",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "follow_recommendations.done": {
+    "source": "Done",
+    "message": "Tapos na",
+    "reason": "Reused v4.7 translation for identical English wording."
+  },
+  "footer.invite": {
+    "source": "Invite people",
+    "message": "I-invite ang mga tao",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.follow": {
+    "source": "With an account on Mastodon, you can follow {name} to receive their posts in your home feed.",
+    "message": "Ang iyong account sa Mastodon, maaari mong mag-follow {name} upang makabuo ng kanilang mga post sa iyong home feed.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.reblog": {
+    "source": "With an account on Mastodon, you can boost this post to share it with your own followers.",
+    "message": "Ang iyong account sa Mastodon, maaari mong i-boost ang post na ito upang i-share sa iyong mga followers.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.reply": {
+    "source": "With an account on Mastodon, you can respond to this post.",
+    "message": "Ang iyong account sa Mastodon, maaari mong mag-respond sa post na ito.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.title.reblog": {
+    "source": "Boost {name}'s post",
+    "message": "I-boost mo {name}'s post na ito",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.title.reply": {
+    "source": "Reply to {name}'s post",
+    "message": "Mag-reply sa {name}'s post na ito",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "limited_account_hint.title": {
+    "source": "This profile has been hidden by the moderators of {domain}.",
+    "message": "Ang profile na ito ay nasaan ng mga moderator ng {domain}.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "lists.search": {
+    "source": "Search among people you follow",
+    "message": "Maghanap sa mga taong fina-follow mo",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "navigation_bar.community_timeline": {
+    "source": "Local timeline",
+    "message": "Lokal na timeline",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "navigation_bar.compose": {
+    "source": "Compose new post",
+    "message": "Gumawa ng bagong post",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "navigation_bar.personal": {
+    "source": "Personal",
+    "message": "Personal",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "navigation_bar.pins": {
+    "source": "Pinned posts",
+    "message": "Mga naka-pin na post",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "navigation_bar.security": {
+    "source": "Security",
+    "message": "Seguridad",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "regeneration_indicator.sublabel": {
+    "source": "Your home feed is being prepared!",
+    "message": "Inihahanda ang home feed mo!",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "report.category.title_account": {
+    "source": "profile",
+    "message": "profile",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "report.category.title_status": {
+    "source": "post",
+    "message": "post",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "search_results.nothing_found": {
+    "source": "Could not find anything for these search terms",
+    "message": "Walang natagpuan para sa mga hinanap na salitang ito",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "search_results.title": {
+    "source": "Search for {q}",
+    "message": "Hanapin ang {q}",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "status.pinned": {
+    "source": "Pinned post",
+    "message": "Naka-pin na post",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "status.reblog_private": {
+    "source": "Boost with original visibility",
+    "message": "Mag-boost gamit ang orihinal na visibility",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_form.thumbnail": {
+    "source": "Change thumbnail",
+    "message": "Palitan ang thumbnail",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_form.undo": {
+    "source": "Delete",
+    "message": "Tanggalin",
+    "reason": "Reused v4.7 translation for identical English wording."
+  },
+  "upload_modal.analyzing_picture": {
+    "source": "Analyzing picture…",
+    "message": "Sinusuri ang larawan…",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.description_placeholder": {
+    "source": "A quick brown fox jumps over the lazy dog",
+    "message": "Tumalon ang mabilis na kayumangging soro sa ibabaw ng tamad na aso",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.detect_text": {
+    "source": "Detect text from picture",
+    "message": "Kunin ang teksto sa larawan",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.edit_media": {
+    "source": "Edit media",
+    "message": "I-edit ang media",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.hint": {
+    "source": "Click or drag the circle on the preview to choose the focal point which will always be in view on all thumbnails.",
+    "message": "I-click o i-drag ang bilog sa preview para piliin ang bahaging laging makikita sa lahat ng thumbnail.",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.preparing_ocr": {
+    "source": "Preparing OCR…",
+    "message": "Inihahanda ang pagkilala ng teksto…",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_modal.preview_label": {
+    "source": "Preview ({ratio})",
+    "message": "Preview ({ratio})",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "video.mute": {
+    "source": "Mute sound",
+    "message": "I-mute ang tunog",
+    "reason": "Reused v4.3 translation for identical English source."
+  },
+  "video.unmute": {
+    "source": "Unmute sound",
+    "message": "Ibalik ang tunog",
+    "reason": "Reused v4.3 translation for identical English source."
+  }
+}

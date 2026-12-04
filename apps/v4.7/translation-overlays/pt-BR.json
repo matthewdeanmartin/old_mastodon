@@ -1,0 +1,114 @@
+{
+  "account.badges.admin": {
+    "source": "Admin",
+    "message": "Admin"
+  },
+  "account.in_memoriam": {
+    "source": "In Memoriam.",
+    "message": "Em memória."
+  },
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "Erro 404"
+  },
+  "carousel.current": {
+    "source": "<sr>Slide</sr> {current, number} / {max, number}",
+    "message": "<sr>Slide</sr> {current, number} de {max, number}"
+  },
+  "email_subscriptions.email": {
+    "source": "Email",
+    "message": "E-mail"
+  },
+  "explore.trending_tags": {
+    "source": "Hashtags",
+    "message": "Hashtags"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "footer.status": {
+    "source": "Status",
+    "message": "Status"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.backspace": {
+    "source": "Backspace",
+    "message": "Backspace"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Enter"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "keyboard_shortcuts.keys.page_down": {
+    "source": "Page Down",
+    "message": "Page Down"
+  },
+  "keyboard_shortcuts.keys.page_up": {
+    "source": "Page Up",
+    "message": "Page Up"
+  },
+  "notifications.policy.filter_new_accounts.hint": {
+    "source": "Created within the past {days, plural, one {one day} other {# days}}",
+    "message": "Criadas {days, plural, one {no último dia} other {nos últimos # dias}}"
+  },
+  "notifications.policy.filter_not_followers_hint": {
+    "source": "Including people who have been following you fewer than {days, plural, one {one day} other {# days}}",
+    "message": "Inclui pessoas que seguem você há menos de {days, plural, one {um dia} other {# dias}}"
+  },
+  "relative_time.days": {
+    "source": "{number}d",
+    "message": "{number} d"
+  },
+  "relative_time.hours": {
+    "source": "{number}h",
+    "message": "{number} h"
+  },
+  "relative_time.minutes": {
+    "source": "{number}m",
+    "message": "{number} min"
+  },
+  "relative_time.seconds": {
+    "source": "{number}s",
+    "message": "{number} s"
+  },
+  "reply_indicator.attachments": {
+    "source": "{count, plural, one {# attachment} other {# attachments}}",
+    "message": "{count, plural, one {# anexo} other {# anexos}}"
+  },
+  "report_notification.categories.legal": {
+    "source": "Legal",
+    "message": "Legal"
+  },
+  "report_notification.categories.spam": {
+    "source": "Spam",
+    "message": "Spam"
+  },
+  "report_notification.categories.spam_sentence": {
+    "source": "spam",
+    "message": "spam"
+  },
+  "report.categories.spam": {
+    "source": "Spam",
+    "message": "Spam"
+  },
+  "search_results.hashtags": {
+    "source": "Hashtags",
+    "message": "Hashtags"
+  },
+  "tabs_bar.menu": {
+    "source": "Menu",
+    "message": "Menu"
+  }
+}

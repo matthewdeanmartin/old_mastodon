@@ -1,0 +1,22 @@
+{
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Shared name, symbol, or key label."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up. {suggestions}",
+    "message": "Linimasa beranda Anda kosong! Ikuti lebih banyak orang agar kiriman mereka muncul di sini. {suggestions}",
+    "reason": "Translated historical wording."
+  },
+  "media_gallery.toggle_visible": {
+    "source": "{number, plural, one {Hide image} other {Hide images}}",
+    "message": "{number, plural, other {Sembunyikan gambar}}",
+    "reason": "Translated historical wording."
+  },
+  "navigation_bar.personal": {
+    "source": "Personal",
+    "message": "Pribadi",
+    "reason": "Reused v4.3 translation for identical English text."
+  }
+}

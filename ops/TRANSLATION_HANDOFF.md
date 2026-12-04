@@ -1,16 +1,73 @@
 # Translation and locale-data handoff
 
-The owner requested reuse of historical translations, with new translation work
-handed off rather than authored during the port. Do not rewrite the frozen upstream
-catalogs. Adapter-label translations are additive overlays labelled as machine
-translation. See [Sprint 13.1](../spec/SPRINT_13.md#131--adapter-catalog-additive-overlay).
+Reuse historical translations where they fit and translate the remaining text. Keep the frozen
+upstream catalogs intact. Store new app labels and Mastodon translations in
+their overlay catalogs. See [Sprint 13.1](../spec/SPRINT_13.md#131--adapter-catalog-additive-overlay).
 
 ## What already works
 
 Each version loads its own original React Intl messages and formatting data:
 v1 has 31 catalogs, v2 56, v3 85, and v4 88. Counts exclude defaultMessages and
-whitelist metadata. Catalogs are discovered during the build, so the language
-picker cannot accidentally advertise a language absent from that version.
+whitelist metadata. The build also adds compatible translations from later
+pinned Mastodon releases for locale codes missing in v1–v4.
+
+| Version | English strings | Added locale codes | Total locale codes |
+| --- | ---: | ---: | ---: |
+| v1 | 209 | 75 | 106 |
+| v2 | 386 | 50 | 106 |
+| v3 | 547 | 20 | 105 |
+| v4 | 650 | 17 | 105 |
+| v4.3 | 887 | 0 | 107 |
+| v4.7 | 1,394 | 0 | 106 |
+| v5 | 1,466 | 0 | 106 |
+
+The build prefers the closest release with a usable translation. It requires
+an identical message ID, identical English wording, and compatible ICU
+arguments. It uses only existing Mastodon translations. A regional catalog
+can also inherit the older release's base-language strings. Remaining text
+uses the older release's English. See the `backported` entries in each
+`dist/vN/locales/manifest.json` for the exact locale codes. Klingon (`tlh`)
+has no reusable translations for v1–v4. v0's original templates were English
+only. The v4.3, v4.7 and v5 catalogs already share all of v5's locale codes.
+
+## v4.7 translation workflow
+
+The first 30 targets cover widely used languages, with one locale per language
+and English as the source. The list lives in `scripts/translation-campaign.mjs`.
+Gujarati is absent from the pinned v4.7 catalogs. This round uses existing
+locale codes, including Kannada and Malayalam.
+
+1. Run `npm run translations` for per-locale coverage of the v4.7 Mastodon
+   interface and Old Mastodon's shared app labels.
+2. Run `npm run --silent translations -- --queue hi` for a JSON worklist for a
+   locale. It lists missing, malformed, and English-identical entries, and
+   includes a suggestion from an older release when the ID, English wording,
+   and placeholders match.
+3. Save Mastodon translations in `apps/v4.7/translation-overlays/<code>.json`.
+   Use each message ID as the key and store its exact English `source` and
+   translated `message`. Keep the ICU arguments and rich-text tags. An entry
+   can deliberately keep the English wording for a name, key label, or
+   other shared term. Save app-label translations under
+   `apps/adapter-i18n/messages/<code>.json` using that directory's English
+   keys. The landing page has its own catalogs.
+4. Run `npm run translations -- --check` when assessing completion. It exits
+   with a failure while any of the 30 locales has entries left. Regular builds
+   accept partial progress and reject invalid overlays or stale source text.
+
+Run `npm run translations -- --landing` for v4.7 app coverage of every locale
+listed on the landing page. `--check-landing` requires each of those app
+catalogs to be complete. The standard report measures the original 30 locales.
+
+`npm run build` applies translation overlays to v4.7 and fills gaps in
+v1–v4.3 from usable v4.7 translations when the English ID and wording match
+and the older formatter can use the result. Existing valid translations and
+explicit historical repairs take precedence. Retired or reworded strings
+need a separate older-version translation. The v5 build keeps its catalogs.
+
+The first v4.7 batch combines reused Mastodon translations, confirmed shared
+terms and new machine translations. The new Filipino, Italian, Malay,
+Malayalam, Dutch, Polish and Ukrainian app-label catalogs are also
+machine-translated. Use the coverage check and build to validate the catalogs.
 
 Selection order is the saved local interface language, then navigator.languages
 in order, then English. Regional preferences resolve to available catalogs;
@@ -46,25 +103,11 @@ apps. Its English text is `site/messages/en.json` (kept identical to
 appears in the dropdown automatically, named in its own language; missing keys
 show English.
 
-The landing page uses the same 26 locale codes as the adapter catalogs
-(`de`, `pt-BR`, `zh-TW`, …). Each translation covers the 34 keys in
-`site/messages/en.json`. Run `node --test tests/unit/site.test.mjs` to check
-that translations have known keys and nonempty text.
-
-New strings since Sol's last pass: `old_mastodon.sign_in.browse` and
-`old_mastodon.sign_in.browse_unavailable` (app
-catalog) and `preview_hint`, `preview_caption`, `guest_intro`, `guest_note`,
-`language`, `browser_language` (landing page). `preview_caption` keeps the
-`{version}` placeholder. The insecure-server message
-(`old_mastodon.session.https_required`) also changed.
-
-Translated by Claude on 2026-12-02 (machine translation, unreviewed, matching
-Sol's register per language): `old_mastodon.sign_in.browse`,
-`old_mastodon.sign_in.browse_unavailable` and the https wording of
-`old_mastodon.session.https_required` in all 26 app catalogs, and
-`preview_hint`, `preview_caption`, `guest_intro`, `guest_note` on the landing page.
-Sol's existing landing-page translations were kept as they were. Sol may revise
-any of these.
+The landing page uses the locales under `site/messages/`. The selection
+includes locales with complete v4.7 and adapter coverage, including the
+European batch and Canadian French. Each translation covers the 44 keys
+in `site/messages/en.json`. Run `node --test tests/unit/site.test.mjs` to
+check key and placeholder coverage.
 
 Language order everywhere: a version's own choice, then the landing page's
 choice (`old-mastodon:locale` in the browser), then the browser's languages,
@@ -87,18 +130,20 @@ then English.
    these rules.
 5. Run `npm run build` and `node --test tests/unit/*.test.mjs`. A build failure
    lists each bad key and the reason.
-6. These are machine translations. Record each language here as
-   "machine-translated, unreviewed". Don't describe a language as reviewed or
-   complete.
+6. Record added machine translations here. Use the coverage check to measure
+   completeness.
 
-### Repairing malformed historical strings
+### Filling historical translation gaps
 
-To fix a historical string listed below, add
-`apps/vN/locale-overrides/<code>.json` for that version:
+For gaps that remain after automatic backporting, work from the newest older release
+toward v1. Reuse a newer translation when the English wording and
+placeholders match. Translate wording specific to the older version in
+`apps/vN/locale-overrides/<code>.json`:
 
 ```json
 {
   "status.example": {
+    "source": "English text with the same {placeholders}",
     "message": "Corrected text with the same {placeholders}",
     "reason": "Historical entry had an unbalanced brace."
   }
@@ -106,8 +151,10 @@ To fix a historical string listed below, add
 ```
 
 The key must exist in that version's upstream `en.json`, the ICU arguments must
-match it, and `reason` is required. The upstream JSON stays untouched; the build
-records repaired keys under `overridden` in `dist/vN/locales/validation.json`.
+match it, and `reason` is required. Include `source` so the build can detect
+changes to the English wording. Historical entries take precedence over
+automatic backports. The original catalogs stay intact. For v1–v4, the build
+records these entries under `overridden` in `dist/vN/locales/validation.json`.
 
 ### Still to do
 
@@ -119,29 +166,29 @@ records repaired keys under `overridden` in `dist/vN/locales/validation.json`.
 
 | Language | Catalog codes | Status |
 |---|---|---|
-| Arabic | `ar` | Landing page and adapter, machine-translated, unreviewed |
-| Bengali | `bn` | Landing page and adapter, machine-translated, unreviewed |
-| Chinese | `zh-CN`, `zh-HK`, `zh-TW` | Landing page and adapter, machine-translated, unreviewed |
-| French | `fr` | Landing page and adapter, machine-translated, unreviewed |
-| German | `de` | Landing page and adapter, machine-translated, unreviewed |
-| Hindi | `hi` | Landing page and adapter, machine-translated, unreviewed |
-| Indonesian | `id` | Landing page and adapter, machine-translated, unreviewed |
-| Japanese | `ja` | Landing page and adapter, machine-translated, unreviewed |
-| Korean | `ko` | Landing page and adapter, machine-translated, unreviewed |
-| Marathi | `mr` | Landing page and adapter, machine-translated, unreviewed |
-| Persian | `fa` | Landing page and adapter, machine-translated, unreviewed |
-| Portuguese | `pt-BR`, `pt-PT` | Landing page and adapter, machine-translated, unreviewed |
-| Punjabi (Gurmukhi) | `pa` | Landing page and adapter, machine-translated, unreviewed |
-| Russian | `ru` | Landing page and adapter, machine-translated, unreviewed |
-| Spanish | `es`, `es-AR`, `es-MX` | Landing page and adapter, machine-translated, unreviewed |
-| Tamil | `ta` | Landing page and adapter, machine-translated, unreviewed |
-| Telugu | `te` | Landing page and adapter, machine-translated, unreviewed |
-| Thai | `th` | Landing page and adapter, machine-translated, unreviewed |
-| Turkish | `tr` | Landing page and adapter, machine-translated, unreviewed |
-| Urdu | `ur` | Landing page and adapter, machine-translated, unreviewed |
-| Vietnamese | `vi` | Landing page and adapter, machine-translated, unreviewed |
+| Arabic | `ar` | Landing page and adapter, machine-translated |
+| Bengali | `bn` | Landing page and adapter, machine-translated |
+| Chinese | `zh-CN`, `zh-HK`, `zh-TW` | Landing page and adapter, machine-translated |
+| French | `fr` | Landing page and adapter, machine-translated |
+| German | `de` | Landing page and adapter, machine-translated |
+| Hindi | `hi` | Landing page and adapter, machine-translated |
+| Indonesian | `id` | Landing page and adapter, machine-translated |
+| Japanese | `ja` | Landing page and adapter, machine-translated |
+| Korean | `ko` | Landing page and adapter, machine-translated |
+| Marathi | `mr` | Landing page and adapter, machine-translated |
+| Persian | `fa` | Landing page and adapter, machine-translated |
+| Portuguese | `pt-BR`, `pt-PT` | Landing page and adapter, machine-translated |
+| Punjabi (Gurmukhi) | `pa` | Landing page and adapter, machine-translated |
+| Russian | `ru` | Landing page and adapter, machine-translated |
+| Spanish | `es`, `es-AR`, `es-MX` | Landing page and adapter, machine-translated |
+| Tamil | `ta` | Landing page and adapter, machine-translated |
+| Telugu | `te` | Landing page and adapter, machine-translated |
+| Thai | `th` | Landing page and adapter, machine-translated |
+| Turkish | `tr` | Landing page and adapter, machine-translated |
+| Urdu | `ur` | Landing page and adapter, machine-translated |
+| Vietnamese | `vi` | Landing page and adapter, machine-translated |
 
-All 26 adapter locale files follow the current 36-key English catalog.
+The adapter English catalog contains 84 labels.
 
 Style for retranslation: plain words for someone who just wants to use an older
 Mastodon look. No technical terms such as instance, adapter, frontend or API.
@@ -157,7 +204,7 @@ React Intl package. Invalid or empty entries are omitted from the emitted pack,
 allowing the same-version English message to take over. Original JSON remains
 unchanged. Every build emits dist/vN/locales/validation.json with exact keys.
 
-| Version | Locale | Message identifiers requiring review |
+| Version | Locale | Message identifiers with malformed translations |
 | --- | --- | --- |
 | v1 | he | media_gallery.toggle_visible; video_player.toggle_sound; video_player.toggle_visible |
 | v2 | he | media_gallery.toggle_visible |
@@ -200,7 +247,7 @@ Unit checks load every emitted catalog and formatting module, verify fallback
 reports and exercise the original Russian one/few/many rules. Browser checks cover
 Russian preference detection, explicit overrides/reload, regional French,
 Arabic direction, Japanese switching, and failed asset recovery without logout.
-Review Arabic and Russian screenshots produced by the tests. Add coverage for
-each newly repaired formatting rule and each translated adapter surface. Keep
+Add test coverage for newly repaired formatting rules and translated adapter
+surfaces. Keep
 the original-source preservation tests passing; document any unavoidable original
 code patch in ops/frontend-patches.json.

@@ -1,0 +1,490 @@
+{
+  "account.hame.invalid_handle": {
+    "source": "Handle unavailable",
+    "message": "اسم الحساب غير متاح"
+  },
+  "account.menu.open_original_page_no_domain": {
+    "source": "View on original server",
+    "message": "عرض على الخادم الأصلي"
+  },
+  "account.name.help.invalid_explanation": {
+    "source": "This can happen when a user changes username, and is generally temporary. If this persists, it may be because of an unavailable server or some misconfiguration on their end.",
+    "message": "قد يحدث هذا عند تغيير اسم المستخدم، وعادةً ما يكون مؤقتًا. إذا استمر، فقد يكون الخادم غير متاح أو هناك مشكلة في إعداداته."
+  },
+  "account.name.help.invalid_header": {
+    "source": "This user's handle is being updated",
+    "message": "يجري تحديث اسم هذا الحساب"
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "collections.create_new_collection": {
+    "source": "Create new collection",
+    "message": "إنشاء مجموعة جديدة"
+  },
+  "collections.suggestions.must_follow": {
+    "source": "Must follow first",
+    "message": "تجب المتابعة أولًا"
+  },
+  "collections.suggestions.must_follow_desc": {
+    "source": "These accounts review all follow requests. Followers can add them to collections.",
+    "message": "تراجع هذه الحسابات جميع طلبات المتابعة. يمكن لمتابعيها إضافتها إلى المجموعات."
+  },
+  "collections.topic_hint": {
+    "source": "Add a hashtag that helps others understand the main topic of this collection.",
+    "message": "أضف وسمًا يساعد الآخرين على فهم الموضوع الرئيسي لهذه المجموعة."
+  },
+  "collections.topic_special_chars_hint": {
+    "source": "Special characters will be removed when saving",
+    "message": "ستُزال الرموز الخاصة عند الحفظ"
+  },
+  "collections.unlisted_collections_description": {
+    "source": "These don’t appear on your profile to others. Anyone with the link can discover them.",
+    "message": "لا تظهر هذه المجموعات للآخرين على ملفك الشخصي. يمكن لأي شخص لديه الرابط العثور عليها."
+  },
+  "collections.unlisted_collections_with_count": {
+    "source": "Unlisted collections ({count})",
+    "message": "المجموعات غير المدرجة ({count})"
+  },
+  "collections.view_collection": {
+    "source": "View collection",
+    "message": "عرض المجموعة"
+  },
+  "collections.visibility_public_hint": {
+    "source": "Discoverable in search results and other areas where recommendations appear.",
+    "message": "يمكن العثور عليها في نتائج البحث والأماكن الأخرى التي تعرض التوصيات."
+  },
+  "collections.visibility_unlisted_hint": {
+    "source": "Visible to anyone with a link. Hidden from search results and recommendations.",
+    "message": "تظهر لمن لديه الرابط. لا تظهر في نتائج البحث أو التوصيات."
+  },
+  "column.firehose_local": {
+    "source": "Live feed for this server",
+    "message": "الموجز المباشر لهذا الخادم"
+  },
+  "column.firehose_singular": {
+    "source": "Live feed",
+    "message": "الموجز المباشر"
+  },
+  "column.other_collections": {
+    "source": "Collections by {name}",
+    "message": "مجموعات {name}"
+  },
+  "column.your_collections": {
+    "source": "Your Collections",
+    "message": "مجموعاتك"
+  },
+  "combobox.no_results_found": {
+    "source": "No results for this search",
+    "message": "لا توجد نتائج لهذا البحث"
+  },
+  "combobox.results_available": {
+    "source": "{count, plural, one {# suggestion} other {# suggestions}} available. Use up and down arrow keys to navigate. Press Enter key to select.",
+    "message": "{count, plural, zero {لا توجد اقتراحات} one {يتوفر اقتراح واحد} two {يتوفر اقتراحان} few {تتوفر # اقتراحات} many {يتوفر # اقتراحًا} other {يتوفر # اقتراح}}. استخدم مفتاحي السهم لأعلى ولأسفل للتنقل. اضغط على Enter للاختيار."
+  },
+  "compose.error.blank_post": {
+    "source": "Post can't be blank.",
+    "message": "لا يمكن أن يكون المنشور فارغًا."
+  },
+  "confirmations.delete_collection.message": {
+    "source": "This action cannot be undone.",
+    "message": "لا يمكن التراجع عن هذا الإجراء."
+  },
+  "confirmations.hide_featured_tab.confirm": {
+    "source": "Hide tab",
+    "message": "إخفاء علامة التبويب"
+  },
+  "confirmations.hide_featured_tab.intro": {
+    "source": "You can change this at any time under <i>Edit profile > Profile tab settings</i>.",
+    "message": "يمكنك تغيير هذا في أي وقت من <i>تعديل الملف الشخصي ← إعدادات علامات تبويب الملف الشخصي</i>."
+  },
+  "confirmations.hide_featured_tab.message": {
+    "source": "This will hide the tab for users on {serverName} and other servers running the latest version of Mastodon. Other displays may vary.",
+    "message": "سيؤدي هذا إلى إخفاء علامة التبويب عن مستخدمي {serverName} والخوادم الأخرى التي تشغّل أحدث إصدار من ماستودون. قد يختلف العرض على الخوادم الأخرى."
+  },
+  "confirmations.hide_featured_tab.title": {
+    "source": "Hide \"Featured\" tab?",
+    "message": "هل تريد إخفاء علامة تبويب «المميّز»؟"
+  },
+  "confirmations.private_quote_notify.message": {
+    "source": "The person you are quoting and other mentions will be notified and will be able to view your post, even if they're not following you.",
+    "message": "سيتلقى الشخص الذي تقتبس منشوره والأشخاص المشار إليهم إشعارًا، وسيتمكنون من رؤية منشورك حتى إن لم يتابعوك."
+  },
+  "confirmations.private_quote_notify.title": {
+    "source": "Share with followers and mentioned users?",
+    "message": "هل تريد المشاركة مع المتابعين والمستخدمين المشار إليهم؟"
+  },
+  "confirmations.revoke_collection_inclusion.message": {
+    "source": "The curator won't be able to re-add you to this collection for 24 hours. To prevent them from adding you to collections permanently, you can block them.",
+    "message": "لن يتمكن منسّق المجموعة من إضافتك إليها مجددًا لمدة 24 ساعة. لمنعه من إضافتك إلى المجموعات نهائيًا، يمكنك حظره."
+  },
+  "confirmations.revoke_collection_inclusion.title": {
+    "source": "Remove yourself from this collection?",
+    "message": "هل تريد إزالة نفسك من هذه المجموعة؟"
+  },
+  "confirmations.unblock.confirm": {
+    "source": "Unblock",
+    "message": "إلغاء الحظر"
+  },
+  "confirmations.unblock.title": {
+    "source": "Unblock {name}?",
+    "message": "هل تريد إلغاء حظر {name}؟"
+  },
+  "confirmations.unfollow.title": {
+    "source": "Unfollow {name}?",
+    "message": "هل تريد إلغاء متابعة {name}؟"
+  },
+  "confirmations.withdraw_request.confirm": {
+    "source": "Withdraw request",
+    "message": "سحب الطلب"
+  },
+  "confirmations.withdraw_request.title": {
+    "source": "Withdraw request to follow {name}?",
+    "message": "هل تريد سحب طلب متابعة {name}؟"
+  },
+  "custom_homepage.about": {
+    "source": "About",
+    "message": "نبذة"
+  },
+  "custom_homepage.about_this_server": {
+    "source": "About this server",
+    "message": "نبذة عن هذا الخادم"
+  },
+  "custom_homepage.administered_by": {
+    "source": "Administered by",
+    "message": "يديره"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "التواصل:"
+  },
+  "custom_homepage.latest_activity": {
+    "source": "Latest activity",
+    "message": "أحدث النشاطات"
+  },
+  "custom_homepage.these_are_the_latest_posts": {
+    "source": "These are the latest 40 posts from accounts on this server.",
+    "message": "هذه أحدث 40 منشورًا من حسابات على هذا الخادم."
+  },
+  "email_subscriptions.form.bottom": {
+    "source": "Get posts in your inbox without creating a Mastodon account. Unsubscribe at any time. For more information, refer to the <a>Privacy Policy</a>.",
+    "message": "تلقَّ المنشورات في بريدك الإلكتروني دون إنشاء حساب ماستودون. يمكنك إلغاء الاشتراك في أي وقت. لمزيد من المعلومات، راجع <a>سياسة الخصوصية</a>."
+  },
+  "email_subscriptions.form.title": {
+    "source": "Sign up for email updates from {name}",
+    "message": "اشترك لتلقي تحديثات {name} بالبريد الإلكتروني"
+  },
+  "email_subscriptions.submitted.lead": {
+    "source": "Check your inbox for an email to finish signing up for email updates.",
+    "message": "تحقق من بريدك الوارد لإكمال الاشتراك في التحديثات عبر البريد الإلكتروني."
+  },
+  "email_subscriptions.validation.email.blocked": {
+    "source": "Blocked email provider",
+    "message": "مزود البريد الإلكتروني محظور"
+  },
+  "empty_column.account_featured_self.no_collections_button": {
+    "source": "Create a collection",
+    "message": "إنشاء مجموعة"
+  },
+  "empty_column.account_featured_self.no_collections_hide_tab": {
+    "source": "Hide this tab instead",
+    "message": "إخفاء علامة التبويب هذه بدلًا من ذلك"
+  },
+  "empty_column.account_featured_self.showcase_accounts": {
+    "source": "Showcase your favorite accounts",
+    "message": "اعرض حساباتك المفضّلة"
+  },
+  "empty_column.account_featured_self.showcase_accounts_desc": {
+    "source": "Collections are curated lists of accounts to help others discover more of the Fediverse.",
+    "message": "المجموعات قوائم حسابات منتقاة تساعد الآخرين على اكتشاف المزيد من الفيديفرس."
+  },
+  "empty_column.account_featured_unknown.other": {
+    "source": "This account hasn’t featured anything yet.",
+    "message": "لم يميّز هذا الحساب أي شيء بعد."
+  },
+  "empty_column.account_featured.other": {
+    "source": "{acct} has not featured anything yet.",
+    "message": "لم يميّز {acct} أي شيء بعد."
+  },
+  "empty_column.collections": {
+    "source": "{acct} has not created any collections yet.",
+    "message": "لم ينشئ {acct} أي مجموعة بعد."
+  },
+  "empty_column.collections_self": {
+    "source": "You have not created any collections yet.",
+    "message": "لم تنشئ أي مجموعة بعد."
+  },
+  "empty_column.collections.featured_in": {
+    "source": "You have not been added to any collections yet.",
+    "message": "لم تُضف إلى أي مجموعة بعد."
+  },
+  "empty_column.collections.featured_in_undiscoverable": {
+    "source": "In order for people to add you to collections, you need to allow featuring in discovery experiences from <link>Preferences > Privacy and reach</link>",
+    "message": "كي يتمكن الآخرون من إضافتك إلى المجموعات، اسمح بإبراز حسابك في ميزات الاكتشاف من <link>التفضيلات ← الخصوصية والوصول</link>."
+  },
+  "empty_column.disabled_feed": {
+    "source": "This feed has been disabled by your server administrators.",
+    "message": "عطّل مسؤولو خادمك هذا الموجز."
+  },
+  "error.no_hashtag_feed_access": {
+    "source": "Join or log in to view and follow this hashtag.",
+    "message": "انضم أو سجّل الدخول لعرض هذا الوسم ومتابعته."
+  },
+  "featured_carousel.current": {
+    "source": "<sr>Post</sr> {current, number} / {max, number}",
+    "message": "<sr>المنشور</sr> {current, number} من {max, number}"
+  },
+  "featured_carousel.slide": {
+    "source": "Post {current, number} of {max, number}",
+    "message": "المنشور {current, number} من {max, number}"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "featured_tags.suggestions": {
+    "source": "Lately you’ve posted about {items}. Add these as featured hashtags?",
+    "message": "نشرت مؤخرًا عن {items}. هل تريد إضافتها إلى وسومك المميّزة؟"
+  },
+  "featured_tags.suggestions.added": {
+    "source": "Manage your featured hashtags at any time under <link>Edit Profile > Featured hashtags</link>.",
+    "message": "يمكنك إدارة وسومك المميّزة في أي وقت من <link>تعديل الملف الشخصي ← الوسوم المميّزة</link>."
+  },
+  "followers.hide_other_followers": {
+    "source": "This user has chosen to not make their other followers visible",
+    "message": "اختار هذا المستخدم إخفاء بقية متابعيه."
+  },
+  "followers.title": {
+    "source": "Following {name}",
+    "message": "متابعو {name}"
+  },
+  "following.hide_other_following": {
+    "source": "This user has chosen to not make the rest of who they follow visible",
+    "message": "اختار هذا المستخدم إخفاء بقية الحسابات التي يتابعها."
+  },
+  "form_error.blank": {
+    "source": "Field cannot be blank.",
+    "message": "لا يمكن أن يكون الحقل فارغًا."
+  },
+  "ignore_notifications_modal.bots_title": {
+    "source": "Ignore notifications from bots?",
+    "message": "هل تريد تجاهل إشعارات الحسابات الآلية؟"
+  },
+  "interaction_modal.action_follow": {
+    "source": "To follow {name}, you need to sign into your account on whatever Mastodon server you use.",
+    "message": "لمتابعة {name}، سجّل الدخول إلى حسابك على خادم ماستودون الذي تستخدمه."
+  },
+  "keyboard_shortcuts.explore": {
+    "source": "Open trending timeline",
+    "message": "فتح الموجز الرائج"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.backspace": {
+    "source": "Backspace",
+    "message": "حذف للخلف"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Enter"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "keyboard_shortcuts.keys.page_down": {
+    "source": "Page Down",
+    "message": "صفحة لأسفل"
+  },
+  "keyboard_shortcuts.keys.page_up": {
+    "source": "Page Up",
+    "message": "صفحة لأعلى"
+  },
+  "keyboard_shortcuts.top": {
+    "source": "Move to top of list",
+    "message": "الانتقال إلى أعلى القائمة"
+  },
+  "keyboard_shortcuts.translate": {
+    "source": "Translate a post",
+    "message": "ترجمة منشور"
+  },
+  "limited_account_hint.title": {
+    "source": "This profile or server has been hidden by the moderators of {domain}.",
+    "message": "أخفى مشرفو {domain} هذا الملف الشخصي أو الخادم."
+  },
+  "navigation_bar.collections": {
+    "source": "Collections",
+    "message": "المجموعات"
+  },
+  "navigation_bar.main": {
+    "source": "Main",
+    "message": "الرئيسية"
+  },
+  "notification.added_to_collection": {
+    "source": "{name} added you to a collection",
+    "message": "أضافك {name} إلى مجموعة"
+  },
+  "notification.collection_update": {
+    "source": "{name} edited a collection you’re in",
+    "message": "عدّل {name} مجموعة أنت فيها"
+  },
+  "notifications.column_settings.collections": {
+    "source": "Collections:",
+    "message": "المجموعات:"
+  },
+  "notifications.filter.collections": {
+    "source": "Collections",
+    "message": "المجموعات"
+  },
+  "notifications.policy.filter_bots_hint": {
+    "source": "Accounts marked as automated",
+    "message": "الحسابات المحددة باعتبارها آلية"
+  },
+  "notifications.policy.filter_bots_title": {
+    "source": "Bots",
+    "message": "الحسابات الآلية"
+  },
+  "privacy.quote.anyone": {
+    "source": "{visibility}, quotes allowed",
+    "message": "{visibility}، مع السماح بالاقتباس"
+  },
+  "privacy.unlisted.long": {
+    "source": "Hidden from Mastodon search results, trending, and public timelines",
+    "message": "مخفي من نتائج البحث والمواضيع الرائجة والموجزات العامة في ماستودون"
+  },
+  "quote_error.edit": {
+    "source": "Quotes cannot be added when editing a post.",
+    "message": "لا يمكن إضافة اقتباس أثناء تعديل المنشور."
+  },
+  "quote_error.private_mentions": {
+    "source": "Quoting is not allowed with direct mentions.",
+    "message": "لا يمكن الاقتباس عند استخدام الإشارات المباشرة."
+  },
+  "quote_error.upload": {
+    "source": "Quoting is not allowed with media attachments.",
+    "message": "لا يمكن الاقتباس مع مرفقات الوسائط."
+  },
+  "report.category.title_account": {
+    "source": "Tell us what's going on with this profile",
+    "message": "أخبرنا بالمشكلة في هذا الملف الشخصي"
+  },
+  "report.category.title_collection": {
+    "source": "Tell us what's going on with this collection",
+    "message": "أخبرنا بالمشكلة في هذه المجموعة"
+  },
+  "report.category.title_status": {
+    "source": "Tell us what's going on with this post",
+    "message": "أخبرنا بالمشكلة في هذا المنشور"
+  },
+  "report.submission_error": {
+    "source": "Report could not be submitted",
+    "message": "تعذّر إرسال البلاغ"
+  },
+  "report.submission_error_details": {
+    "source": "Please check your network connection and try again later.",
+    "message": "تحقق من اتصالك بالشبكة وحاول مجددًا لاحقًا."
+  },
+  "search_results.collections": {
+    "source": "Collections",
+    "message": "المجموعات"
+  },
+  "server_banner.more_about_this_server": {
+    "source": "More about this server",
+    "message": "المزيد عن هذا الخادم"
+  },
+  "skip_links.hotkey": {
+    "source": "<span>Hotkey</span> {hotkey}",
+    "message": "<span>اختصار لوحة المفاتيح</span> {hotkey}"
+  },
+  "skip_links.skip_to_navigation": {
+    "source": "Skip to main navigation",
+    "message": "الانتقال إلى التنقل الرئيسي"
+  },
+  "status.cannot_edit": {
+    "source": "You are not allowed to edit this post",
+    "message": "لا يُسمح لك بتعديل هذا المنشور"
+  },
+  "status.context.loading_error": {
+    "source": "Couldn't load new replies",
+    "message": "تعذّر تحميل الردود الجديدة"
+  },
+  "status.favourites_count": {
+    "source": "{count, plural, one {{counter} favorite} other {{counter} favorites}}",
+    "message": "{count, plural, zero {{counter} من الإعجابات} one {{counter} إعجاب} two {{counter} من الإعجابات} few {{counter} إعجابات} many {{counter} إعجابًا} other {{counter} إعجاب} }"
+  },
+  "status.not_quoted": {
+    "source": "You are not quoted in this post",
+    "message": "لم يُقتبس منك في هذا المنشور"
+  },
+  "status.public_only": {
+    "source": "This post is private",
+    "message": "هذا المنشور خاص"
+  },
+  "status.quote_error.blocked_account_hint.title": {
+    "source": "This post is hidden because you've blocked @{name}.",
+    "message": "هذا المنشور مخفي لأنك حظرت @{name}."
+  },
+  "status.quote_error.blocked_domain_hint.title": {
+    "source": "This post is hidden because you've blocked {domain}.",
+    "message": "هذا المنشور مخفي لأنك حظرت {domain}."
+  },
+  "status.quote_error.limited_account_hint.title": {
+    "source": "This account has been hidden by the moderators of {domain}.",
+    "message": "أخفى مشرفو {domain} هذا الحساب."
+  },
+  "status.quote_error.muted_account_hint.title": {
+    "source": "This post is hidden because you've muted @{name}.",
+    "message": "هذا المنشور مخفي لأنك كتمت @{name}."
+  },
+  "status.quotes_count": {
+    "source": "{count, plural, one {{counter} quote} other {{counter} quotes}}",
+    "message": "{count, plural, zero {{counter} من الاقتباسات} one {{counter} اقتباس} two {{counter} من الاقتباسات} few {{counter} اقتباسات} many {{counter} اقتباسًا} other {{counter} اقتباس}}"
+  },
+  "status.quotes.local_other_disclaimer": {
+    "source": "Quotes rejected by the author will not be shown.",
+    "message": "لن تظهر الاقتباسات التي رفضها المؤلف."
+  },
+  "status.quotes.remote_other_disclaimer": {
+    "source": "Only quotes from {domain} are guaranteed to be shown here. Quotes rejected by the author will not be shown.",
+    "message": "لا يُضمن ظهور سوى الاقتباسات من {domain} هنا. لن تظهر الاقتباسات التي رفضها المؤلف."
+  },
+  "status.reblogs_count": {
+    "source": "{count, plural, one {{counter} boost} other {{counter} boosts}}",
+    "message": "{count, plural, zero {{counter} من التعزيزات} one {{counter} تعزيز} two {{counter} من التعزيزات} few {{counter} تعزيزات} many {{counter} تعزيزًا} other {{counter} تعزيز}}"
+  },
+  "tabs_bar.quick_links": {
+    "source": "Quick links",
+    "message": "روابط سريعة"
+  },
+  "visibility_modal.direct_quote_warning.text": {
+    "source": "If you save the current settings, the embedded quote will be converted to a link.",
+    "message": "إذا حفظت الإعدادات الحالية، فسيتحول الاقتباس المضمّن إلى رابط."
+  },
+  "visibility_modal.direct_quote_warning.title": {
+    "source": "Quotes can't be embedded in private mentions",
+    "message": "لا يمكن تضمين الاقتباسات في الإشارات الخاصة"
+  },
+  "visibility_modal.helper.direct_quoting": {
+    "source": "Private mentions authored on Mastodon can't be quoted by others.",
+    "message": "لا يمكن للآخرين اقتباس الإشارات الخاصة المنشورة على ماستودون."
+  },
+  "visibility_modal.helper.privacy_editing": {
+    "source": "Visibility can't be changed after a post is published.",
+    "message": "لا يمكن تغيير مستوى الظهور بعد نشر المنشور."
+  },
+  "visibility_modal.helper.privacy_private_self_quote": {
+    "source": "Self-quotes of private posts cannot be made public.",
+    "message": "لا يمكن إتاحة اقتباسك من منشور خاص نشرته سابقًا للعامة."
+  },
+  "visibility_modal.helper.private_quoting": {
+    "source": "Follower-only posts authored on Mastodon can't be quoted by others.",
+    "message": "لا يمكن للآخرين اقتباس المنشورات المخصصة للمتابعين فقط على ماستودون."
+  },
+  "visibility_modal.instructions": {
+    "source": "Control who can interact with this post. You can also apply settings to all future posts by navigating to <link>Preferences > Posting defaults</link>.",
+    "message": "حدّد من يمكنه التفاعل مع هذا المنشور. يمكنك أيضًا تطبيق الإعدادات على كل المنشورات المستقبلية من <link>التفضيلات ← إعدادات النشر الافتراضية</link>."
+  }
+}

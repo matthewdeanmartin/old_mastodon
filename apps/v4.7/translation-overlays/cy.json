@@ -1,0 +1,50 @@
+{
+  "account_edit.field_edit_modal.name_label": {
+    "source": "Label",
+    "message": "Label"
+  },
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "collection.share_template_other": {
+    "source": "Check out this cool collection:",
+    "message": "Edrychwch ar y casgliad trawiadol hwn:"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.backspace": {
+    "source": "Backspace",
+    "message": "Backspace"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Enter"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "keyboard_shortcuts.keys.page_down": {
+    "source": "Page Down",
+    "message": "Page Down"
+  },
+  "keyboard_shortcuts.keys.page_up": {
+    "source": "Page Up",
+    "message": "Page Up"
+  },
+  "relative_time.days": {
+    "source": "{number}d",
+    "message": "{number}d"
+  }
+}

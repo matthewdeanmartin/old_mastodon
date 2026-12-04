@@ -77,3 +77,8 @@ apps/v4.7/.yarn/*
 # Hosted-mode rehearsal (scripts/hosted-mode.mjs): generated secrets and config
 docker/hosted-mode/.env.production
 docker/hosted-mode/generated/
+
+/.desktop-assets/
+/.desktop-stage-*/
+/src-tauri/target/
+/src-tauri/gen/

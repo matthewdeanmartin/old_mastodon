@@ -1,0 +1,158 @@
+{
+  "account.badges.admin": {
+    "source": "Admin",
+    "message": "Admin"
+  },
+  "account.featured.collections": {
+    "source": "Collections",
+    "message": "Collections"
+  },
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "collections.collection_description": {
+    "source": "Description",
+    "message": "Description"
+  },
+  "column.notifications": {
+    "source": "Notifications",
+    "message": "Notifications"
+  },
+  "compose_form.poll.option_placeholder": {
+    "source": "Option {number}",
+    "message": "Option {number}"
+  },
+  "compose_form.poll.type": {
+    "source": "Style",
+    "message": "Style"
+  },
+  "emoji_button.nature": {
+    "source": "Nature",
+    "message": "Nature"
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up.",
+    "message": "Votre fil d’accueil est vide! Abonnez-vous à d’autres personnes pour le remplir."
+  },
+  "explore.trending_tags": {
+    "source": "Hashtags",
+    "message": "Hashtags"
+  },
+  "featured_carousel.header": {
+    "source": "{count, plural, one {Pinned Post} other {Pinned Posts}}",
+    "message": "{count, plural, one {Publication épinglée} other {Publications épinglées}}"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "hashtag.counter_by_accounts": {
+    "source": "{count, plural, one {{counter} participant} other {{counter} participants}}",
+    "message": "{count, plural, one {{counter} participant} other {{counter} participants}}"
+  },
+  "intervals.full.minutes": {
+    "source": "{number, plural, one {# minute} other {# minutes}}",
+    "message": "{number, plural, one {# minute} other {# minutes}}"
+  },
+  "keyboard_shortcuts.description": {
+    "source": "Description",
+    "message": "Description"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "navigation_bar.administration": {
+    "source": "Administration",
+    "message": "Administration"
+  },
+  "navigation_bar.collections": {
+    "source": "Collections",
+    "message": "Collections"
+  },
+  "notification.label.mention": {
+    "source": "Mention",
+    "message": "Mention"
+  },
+  "notification.mention": {
+    "source": "Mention",
+    "message": "Mention"
+  },
+  "notifications.column_settings.mention": {
+    "source": "Mentions:",
+    "message": "Mentions :"
+  },
+  "notifications.column_settings.reblog": {
+    "source": "Boosts:",
+    "message": "Republications :"
+  },
+  "notifications.filter.boosts": {
+    "source": "Boosts",
+    "message": "Republications"
+  },
+  "notifications.filter.collections": {
+    "source": "Collections",
+    "message": "Collections"
+  },
+  "notifications.filter.mentions": {
+    "source": "Mentions",
+    "message": "Mentions"
+  },
+  "notifications.group": {
+    "source": "{count} notifications",
+    "message": "{count} notifications"
+  },
+  "notifications.policy.filter_bots_title": {
+    "source": "Bots",
+    "message": "Robots"
+  },
+  "onboarding.profile.note": {
+    "source": "Bio",
+    "message": "Biographie"
+  },
+  "poll.total_votes": {
+    "source": "{count, plural, one {# vote} other {# votes}}",
+    "message": "{count, plural, one {# vote} other {# votes}}"
+  },
+  "poll.votes": {
+    "source": "{votes, plural, one {# vote} other {# votes}}",
+    "message": "{votes, plural, one {# vote} other {# votes}}"
+  },
+  "privacy.public.short": {
+    "source": "Public",
+    "message": "Public"
+  },
+  "report.categories.spam": {
+    "source": "Spam",
+    "message": "Spam"
+  },
+  "report_notification.categories.spam": {
+    "source": "Spam",
+    "message": "Spam"
+  },
+  "search_results.collections": {
+    "source": "Collections",
+    "message": "Collections"
+  },
+  "search_results.hashtags": {
+    "source": "Hashtags",
+    "message": "Hashtags"
+  },
+  "tabs_bar.menu": {
+    "source": "Menu",
+    "message": "Menu"
+  },
+  "tabs_bar.notifications": {
+    "source": "Notifications",
+    "message": "Notifications"
+  },
+  "video.pause": {
+    "source": "Pause",
+    "message": "Pause"
+  }
+}

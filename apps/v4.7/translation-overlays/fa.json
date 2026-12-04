@@ -1,0 +1,18 @@
+{
+  "account.name.help.invalid_explanation": {
+    "source": "This can happen when a user changes username, and is generally temporary. If this persists, it may be because of an unavailable server or some misconfiguration on their end.",
+    "message": "وقتی کاربری نام کاربریش را عوض می‌کند رخ داده و موقّتی است. اگر ادامه داشت ممکن است به دلیل در دسترس نبودن کارساز یا پیکربندی اشتباه در آن سمت باشد."
+  },
+  "confirmations.revoke_collection_inclusion.message": {
+    "source": "The curator won't be able to re-add you to this collection for 24 hours. To prevent them from adding you to collections permanently, you can block them.",
+    "message": "مجموعه‌دار تا ۲۴ ساعت نمی‌تواند دوباره به این محموعه بیفزایدتان. برای جلوگیری همیشگی از افزودتان به مجموعه‌ها می‌توانید مسدودش کنید."
+  },
+  "empty_column.collections.featured_in_undiscoverable": {
+    "source": "In order for people to add you to collections, you need to allow featuring in discovery experiences from <link>Preferences > Privacy and reach</link>",
+    "message": "به منظور افزودن افراد به مجموعه‌هایتان باید معرّفی شدن در تجربه‌های کشف را در <link>ترجیحات > محرمانگی و دسترسی</link> مجاز کنید"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  }
+}

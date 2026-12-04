@@ -2,7 +2,7 @@
 // language: the landing page's choice, then the browser, then English.
 import { setAdapterLocale } from '../adapter-i18n/intl.mjs';
 
-const CODES = ['ar', 'bn', 'de', 'es', 'es-AR', 'es-MX', 'fa', 'fr', 'hi', 'id', 'ja', 'ko', 'mr', 'pa', 'pt-BR', 'pt-PT', 'ru', 'ta', 'te', 'th', 'tr', 'ur', 'vi', 'zh-CN', 'zh-HK', 'zh-TW'];
+const CODES = __OLD_MASTODON_ADAPTER_LANGUAGES__;
 
 function match(preference) {
   if (!preference) return null;

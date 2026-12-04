@@ -1,0 +1,74 @@
+{
+  "account.badges.admin": {
+    "source": "Admin",
+    "message": "Správce"
+  },
+  "account.followers_you_know_counter": {
+    "source": "{counter} you know",
+    "message": "Známí: {counter}"
+  },
+  "account.in_memoriam": {
+    "source": "In Memoriam.",
+    "message": "In Memoriam."
+  },
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "featured_carousel.header": {
+    "source": "{count, plural, one {Pinned Post} other {Pinned Posts}}",
+    "message": "{count, plural, one {Připnutý příspěvek} few {Připnuté příspěvky} other {Připnuté příspěvky}}"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.backspace": {
+    "source": "Backspace",
+    "message": "Backspace"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Enter"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "keyboard_shortcuts.keys.page_down": {
+    "source": "Page Down",
+    "message": "Page Down"
+  },
+  "keyboard_shortcuts.keys.page_up": {
+    "source": "Page Up",
+    "message": "Page Up"
+  },
+  "reply_indicator.attachments": {
+    "source": "{count, plural, one {# attachment} other {# attachments}}",
+    "message": "{count, plural, one {# příloha} few {# přílohy} many {# přílohy} other {# příloh}}"
+  },
+  "report.categories.spam": {
+    "source": "Spam",
+    "message": "Spam"
+  },
+  "report_notification.categories.spam": {
+    "source": "Spam",
+    "message": "Spam"
+  },
+  "report_notification.categories.spam_sentence": {
+    "source": "spam",
+    "message": "spam"
+  },
+  "tabs_bar.menu": {
+    "source": "Menu",
+    "message": "Nabídka"
+  }
+}

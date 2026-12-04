@@ -10,7 +10,7 @@ import { disablePush, pushSupported } from '../../apps/adapter-push/push.mjs';
 import { WEB_SETTINGS, chooseWebSetting, versionRange, webSettingChoice } from '../../apps/adapter-settings/web-settings.mjs';
 
 const VERSIONS = ['v0', 'v1', 'v2', 'v3', 'v4', 'v4.3', 'v4.7', 'v5'];
-const CATALOGS = ['ar', 'bn', 'de', 'en', 'es', 'es-AR', 'es-MX', 'fa', 'fr', 'hi', 'id', 'ja', 'ko', 'mr', 'pa', 'pt-BR', 'pt-PT', 'ru', 'ta', 'te', 'th', 'tr', 'ur', 'vi', 'zh-CN', 'zh-HK', 'zh-TW'];
+const CATALOGS = __OLD_MASTODON_ADAPTER_LANGUAGES__;
 const RTL = ['ar', 'fa', 'ur'];
 // Every interface language any version has (collected by scripts/build.mjs).
 const LANGUAGES = typeof __OLD_MASTODON_LANGUAGES__ === 'undefined' ? [] : __OLD_MASTODON_LANGUAGES__;

@@ -3,10 +3,11 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createRequire} from 'node:module';
 import {build} from 'esbuild';
-import {frontendRoot,loadAdapterCatalogs,validateAdapterCatalogs,validateOverrides,messageArguments,localeInventory} from '../../scripts/locales.mjs';
+import {frontendRoot,loadAdapterCatalogs,validateAdapterCatalogs,validateOverrides,messageArguments} from '../../scripts/locales.mjs';
 
 const require=createRequire(import.meta.url);
-const versions=['v1','v2','v3','v4'];
+const legacyVersions=['v1','v2','v3','v4'];
+const versions=[...legacyVersions,'v4.3','v4.7','v5'];
 const english={'old_mastodon.a':'Hello {name}','old_mastodon.b':'{n, plural, one {# day} other {# days}}'};
 const base={english,upstreamKeys:new Set(['upstream.key']),codes:new Set(['ru'])};
 
@@ -49,6 +50,7 @@ test('overrides must repair an existing upstream key, keep its arguments and giv
   assert.match(validateOverrides({code:'ru',upstreamEnglish,overrides:{'status.y':{message:'x',reason:'r'}}})[0],/not an upstream message/);
   assert.match(validateOverrides({code:'ru',upstreamEnglish,overrides:{'status.x':{message:'{count} ответов'}}})[0],/no reason/);
   assert.match(validateOverrides({code:'ru',upstreamEnglish,overrides:{'status.x':{message:'{n} ответов',reason:'r'}}})[0],/arguments/);
+  assert.match(validateOverrides({code:'ru',upstreamEnglish,overrides:{'status.x':{source:'{count} comments',message:'{count} ответов',reason:'r'}}})[0],/English source changed/);
 });
 
 test('ICU arguments are collected from nested plural branches',()=>{
@@ -59,8 +61,9 @@ test('built locale packs carry adapter labels separately from upstream messages'
   const {english,translations}=loadAdapterCatalogs(versions);
   // Translations may be partial; missing keys fall back to English.
   assert.ok(Object.keys(translations.ru).every(key=>key in english));
-  for(const version of versions) {
-    for(const {code} of localeInventory(version)) {
+  for(const version of legacyVersions) {
+    const manifest=JSON.parse(readFileSync(`dist/${version}/locales/manifest.json`,'utf8'));
+    for(const {code} of manifest) {
       if(!translations[code]) continue;
       const label=`${version}/${code}`;
       const source=readFileSync(`dist/${version}/locales/${code}.js`,'utf8');

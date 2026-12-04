@@ -1,0 +1,122 @@
+{
+  "account.hame.invalid_handle": {
+    "source": "Handle unavailable",
+    "message": "Identifikuesi s’është i disponueshëm"
+  },
+  "account.in_memoriam": {
+    "source": "In Memoriam.",
+    "message": "Në kujtim."
+  },
+  "account.media": {
+    "source": "Media",
+    "message": "Media"
+  },
+  "account.menu.open_original_page_no_domain": {
+    "source": "View on original server",
+    "message": "Shiheni në shërbyesin origjinal"
+  },
+  "account.name.copy": {
+    "source": "Copy handle",
+    "message": "Kopjo identifikuesin"
+  },
+  "account.name.help.invalid_explanation": {
+    "source": "This can happen when a user changes username, and is generally temporary. If this persists, it may be because of an unavailable server or some misconfiguration on their end.",
+    "message": "Kjo mund të ndodhë kur një përdorues ndryshon emrin e përdoruesit dhe zakonisht është e përkohshme. Nëse vazhdon, shërbyesi mund të mos jetë i arritshëm ose të ketë një problem me konfigurimin e tij."
+  },
+  "account.name.help.invalid_header": {
+    "source": "This user's handle is being updated",
+    "message": "Identifikuesi i këtij përdoruesi po përditësohet"
+  },
+  "account_edit.field_reorder_modal.drag_end": {
+    "source": "Field \"{item}\" was dropped.",
+    "message": "U la fusha «{item}»."
+  },
+  "account_edit.upload_modal.step_crop.zoom": {
+    "source": "Zoom",
+    "message": "Zmadhim"
+  },
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "annual_report.summary.archetype.pollster.name": {
+    "source": "The Wonderer",
+    "message": "Kureshtari"
+  },
+  "annual_report.summary.share_message": {
+    "source": "I got the {archetype} archetype!",
+    "message": "Arketipi im doli të ishte {archetype}!"
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "collection.share_modal.share_link_label": {
+    "source": "Share link",
+    "message": "Lidhje për ndarje"
+  },
+  "collections.create_new_collection": {
+    "source": "Create new collection",
+    "message": "Krijoni koleksion të ri"
+  },
+  "email_subscriptions.email": {
+    "source": "Email",
+    "message": "Email"
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up.",
+    "message": "Rrjedha juaj kryesore është e zbrazët! Ndiqni më shumë njerëz që ta mbushni."
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.backspace": {
+    "source": "Backspace",
+    "message": "Backspace"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Enter"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "keyboard_shortcuts.keys.page_down": {
+    "source": "Page Down",
+    "message": "Page Down"
+  },
+  "keyboard_shortcuts.keys.page_up": {
+    "source": "Page Up",
+    "message": "Page Up"
+  },
+  "relative_time.days": {
+    "source": "{number}d",
+    "message": "{number} d"
+  },
+  "relative_time.minutes": {
+    "source": "{number}m",
+    "message": "{number} min"
+  },
+  "relative_time.seconds": {
+    "source": "{number}s",
+    "message": "{number} s"
+  },
+  "skip_links.hotkey": {
+    "source": "<span>Hotkey</span> {hotkey}",
+    "message": "<span>Shkurtore tastiere</span> {hotkey}"
+  },
+  "tabs_bar.menu": {
+    "source": "Menu",
+    "message": "Menuja"
+  },
+  "units.short.thousand": {
+    "source": "{count}K",
+    "message": "{count} mijë"
+  }
+}

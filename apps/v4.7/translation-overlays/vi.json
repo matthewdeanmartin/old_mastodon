@@ -1,0 +1,86 @@
+{
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "carousel.current": {
+    "source": "<sr>Slide</sr> {current, number} / {max, number}",
+    "message": "<sr>Trang chiếu</sr> {current, number} / {max, number}"
+  },
+  "email_subscriptions.email": {
+    "source": "Email",
+    "message": "Email"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.backspace": {
+    "source": "Backspace",
+    "message": "Backspace"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Enter"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "keyboard_shortcuts.keys.page_down": {
+    "source": "Page Down",
+    "message": "Page Down"
+  },
+  "keyboard_shortcuts.keys.page_up": {
+    "source": "Page Up",
+    "message": "Page Up"
+  },
+  "relative_time.hours": {
+    "source": "{number}h",
+    "message": "{number} giờ"
+  },
+  "relative_time.seconds": {
+    "source": "{number}s",
+    "message": "{number} giây"
+  },
+  "report_notification.categories.spam": {
+    "source": "Spam",
+    "message": "Thư rác"
+  },
+  "report_notification.categories.spam_sentence": {
+    "source": "spam",
+    "message": "thư rác"
+  },
+  "report.categories.spam": {
+    "source": "Spam",
+    "message": "Thư rác"
+  },
+  "tabs_bar.menu": {
+    "source": "Menu",
+    "message": "Menu"
+  },
+  "trends.counter_by_accounts": {
+    "source": "{count, plural, one {{counter} person} other {{counter} people}} in the past {days, plural, one {day} other {{days} days}}",
+    "message": "Trong {days, plural, other {# ngày qua}}, có {count, plural, other {{counter} người}} tham gia"
+  },
+  "units.short.billion": {
+    "source": "{count}B",
+    "message": "{count} tỷ"
+  },
+  "units.short.million": {
+    "source": "{count}M",
+    "message": "{count} triệu"
+  },
+  "units.short.thousand": {
+    "source": "{count}K",
+    "message": "{count} nghìn"
+  }
+}

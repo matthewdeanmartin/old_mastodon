@@ -1,0 +1,34 @@
+{
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "featured_carousel.header": {
+    "source": "{count, plural, one {Pinned Post} other {Pinned Posts}}",
+    "message": "{count, plural, one {Sabitlenmiş gönderi} other {Sabitlenmiş gönderiler}}"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Enter"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "units.short.million": {
+    "source": "{count}M",
+    "message": "{count} Mn"
+  }
+}

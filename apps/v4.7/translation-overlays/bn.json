@@ -1,0 +1,3762 @@
+{
+  "about.default_locale": {
+    "source": "Default",
+    "message": "ডিফল্ট"
+  },
+  "about.disclaimer": {
+    "source": "Mastodon is free, open-source software, and a trademark of Mastodon GmbH.",
+    "message": "Mastodon একটি মুক্ত ও ওপেন-সোর্স সফটওয়্যার এবং Mastodon GmbH-এর ট্রেডমার্ক।"
+  },
+  "account_edit_tags.add_tag": {
+    "source": "Add #{tagName}",
+    "message": "#{tagName} যোগ করুন"
+  },
+  "account_edit_tags.column_title": {
+    "source": "Edit Tags",
+    "message": "ট্যাগ সম্পাদনা করুন"
+  },
+  "account_edit_tags.help_text": {
+    "source": "Featured hashtags help users discover and interact with your profile. They appear as filters on your Profile page’s Activity view.",
+    "message": "বাছাই করা হ্যাশট্যাগ অন্যদের আপনার প্রোফাইল খুঁজতে ও তার সঙ্গে যোগাযোগ করতে সাহায্য করে। এগুলো প্রোফাইলের কার্যকলাপ দৃশ্যে ফিল্টার হিসেবে দেখা যায়।"
+  },
+  "account_edit_tags.max_tags_reached": {
+    "source": "You have reached the maximum number of featured hashtags.",
+    "message": "আপনি সর্বাধিক সংখ্যক বাছাই করা হ্যাশট্যাগে পৌঁছেছেন।"
+  },
+  "account_edit_tags.search_placeholder": {
+    "source": "Enter a hashtag…",
+    "message": "হ্যাশট্যাগ লিখুন…"
+  },
+  "account_edit_tags.suggestions": {
+    "source": "Suggestions:",
+    "message": "পরামর্শ:"
+  },
+  "account_edit_tags.tag_status_count": {
+    "source": "{count, plural, one {# post} other {# posts}}",
+    "message": "{count, plural, other {#টি পোস্ট}}"
+  },
+  "account_edit.advanced_settings.bot_hint": {
+    "source": "Signal to others that the account mainly performs automated actions and might not be monitored",
+    "message": "অন্যদের জানান যে এই অ্যাকাউন্টটি মূলত স্বয়ংক্রিয়ভাবে কাজ করে এবং কেউ হয়তো নিয়মিত এটি দেখেন না।"
+  },
+  "account_edit.advanced_settings.bot_label": {
+    "source": "Automated account",
+    "message": "স্বয়ংক্রিয় অ্যাকাউন্ট"
+  },
+  "account_edit.advanced_settings.title": {
+    "source": "Advanced settings",
+    "message": "উন্নত সেটিংস"
+  },
+  "account_edit.bio_modal.add_title": {
+    "source": "Add bio",
+    "message": "পরিচিতি যোগ করুন"
+  },
+  "account_edit.bio_modal.edit_title": {
+    "source": "Edit bio",
+    "message": "পরিচিতি সম্পাদনা করুন"
+  },
+  "account_edit.bio.add_label": {
+    "source": "Add bio",
+    "message": "পরিচিতি যোগ করুন"
+  },
+  "account_edit.bio.edit_label": {
+    "source": "Edit bio",
+    "message": "পরিচিতি সম্পাদনা করুন"
+  },
+  "account_edit.bio.placeholder": {
+    "source": "Add a short introduction to help others identify you.",
+    "message": "নিজের সম্পর্কে সংক্ষেপে লিখুন, যাতে অন্যরা আপনাকে চিনতে পারেন।"
+  },
+  "account_edit.bio.title": {
+    "source": "Bio",
+    "message": "পরিচিতি"
+  },
+  "account_edit.column_button": {
+    "source": "Done",
+    "message": "সম্পন্ন"
+  },
+  "account_edit.column_title": {
+    "source": "Edit Profile",
+    "message": "প্রোফাইল সম্পাদনা করুন"
+  },
+  "account_edit.custom_fields.add_label": {
+    "source": "Add field",
+    "message": "ঘর যোগ করুন"
+  },
+  "account_edit.custom_fields.edit_label": {
+    "source": "Edit field",
+    "message": "ঘর সম্পাদনা করুন"
+  },
+  "account_edit.custom_fields.placeholder": {
+    "source": "Add your pronouns, external links, or anything else you’d like to share.",
+    "message": "আপনার সর্বনাম, বাইরের লিংক বা শেয়ার করতে চান এমন অন্য কিছু যোগ করুন।"
+  },
+  "account_edit.custom_fields.reorder_button": {
+    "source": "Reorder fields",
+    "message": "ঘরগুলোর ক্রম বদলান"
+  },
+  "account_edit.custom_fields.tip_content": {
+    "source": "You can easily add credibility to your Mastodon account by verifying links to any websites you own.",
+    "message": "নিজের ওয়েবসাইটের লিংক যাচাই করে আপনার Mastodon অ্যাকাউন্টকে আরও বিশ্বাসযোগ্য করে তুলতে পারেন।"
+  },
+  "account_edit.custom_fields.tip_title": {
+    "source": "Tip: Adding verified links",
+    "message": "যাচাই করা লিংক যোগ করার পরামর্শ"
+  },
+  "account_edit.custom_fields.title": {
+    "source": "Custom fields",
+    "message": "নিজস্ব ঘর"
+  },
+  "account_edit.custom_fields.verified_hint": {
+    "source": "How do I add a verified link?",
+    "message": "যাচাই করা লিংক কীভাবে যোগ করব?"
+  },
+  "account_edit.display_name.add_label": {
+    "source": "Add display name",
+    "message": "প্রদর্শিত নাম যোগ করুন"
+  },
+  "account_edit.display_name.edit_label": {
+    "source": "Edit display name",
+    "message": "প্রদর্শিত নাম সম্পাদনা করুন"
+  },
+  "account_edit.display_name.placeholder": {
+    "source": "Your display name is how your name appears on your profile and in timelines.",
+    "message": "আপনার প্রোফাইল ও টাইমলাইনে এই নামটি দেখানো হয়।"
+  },
+  "account_edit.display_name.title": {
+    "source": "Display name",
+    "message": "প্রদর্শিত নাম"
+  },
+  "account_edit.featured_hashtags.edit_label": {
+    "source": "Add hashtags",
+    "message": "হ্যাশট্যাগ যোগ করুন"
+  },
+  "account_edit.featured_hashtags.placeholder": {
+    "source": "Help others identify, and have quick access to, your favorite topics.",
+    "message": "অন্যদের আপনার প্রিয় বিষয়গুলো চিনতে ও দ্রুত খুঁজে পেতে সাহায্য করুন।"
+  },
+  "account_edit.featured_hashtags.title": {
+    "source": "Featured hashtags",
+    "message": "বাছাই করা হ্যাশট্যাগ"
+  },
+  "account_edit.field_actions.delete": {
+    "source": "Delete field",
+    "message": "ঘর মুছে ফেলুন"
+  },
+  "account_edit.field_actions.edit": {
+    "source": "Edit field",
+    "message": "ঘর সম্পাদনা করুন"
+  },
+  "account_edit.field_delete_modal.confirm": {
+    "source": "Are you sure you want to delete this custom field? This action can’t be undone.",
+    "message": "আপনি কি নিশ্চিত যে এই নিজস্ব ঘরটি মুছে ফেলতে চান? এই কাজটি পূর্বাবস্থায় ফেরানো যাবে না।"
+  },
+  "account_edit.field_delete_modal.delete_button": {
+    "source": "Delete",
+    "message": "মুছে ফেলুন"
+  },
+  "account_edit.field_delete_modal.title": {
+    "source": "Delete custom field?",
+    "message": "নিজস্ব ঘর মুছে ফেলবেন?"
+  },
+  "account_edit.field_edit_modal.add_title": {
+    "source": "Add custom field",
+    "message": "নিজস্ব ঘর যোগ করুন"
+  },
+  "account_edit.field_edit_modal.discard_confirm": {
+    "source": "Discard",
+    "message": "বাতিল করুন"
+  },
+  "account_edit.field_edit_modal.discard_message": {
+    "source": "You have unsaved changes. Are you sure you want to discard them?",
+    "message": "আপনার কিছু পরিবর্তন সংরক্ষণ করা হয়নি। আপনি কি নিশ্চিত যে সেগুলো বাতিল করতে চান?"
+  },
+  "account_edit.field_edit_modal.edit_title": {
+    "source": "Edit custom field",
+    "message": "নিজস্ব ঘর সম্পাদনা করুন"
+  },
+  "account_edit.field_edit_modal.length_warning": {
+    "source": "Recommended character limit exceeded. Mobile users might not see your field in full.",
+    "message": "প্রস্তাবিত অক্ষরসীমা পেরিয়ে গেছে। মোবাইলে পুরো ঘরটি দেখা নাও যেতে পারে।"
+  },
+  "account_edit.field_edit_modal.link_emoji_warning": {
+    "source": "We recommend against the use of custom emoji in combination with urls. Custom fields containing both will display as text only instead of as a link, in order to prevent user confusion.",
+    "message": "ওয়েব ঠিকানার সঙ্গে নিজস্ব ইমোজি ব্যবহার না করার পরামর্শ দিই। বিভ্রান্তি এড়াতে, দুটোই আছে এমন ঘর লিংকের বদলে সাধারণ লেখা হিসেবে দেখানো হবে।"
+  },
+  "account_edit.field_edit_modal.name_hint": {
+    "source": "E.g. “Personal website”",
+    "message": "যেমন, “ব্যক্তিগত ওয়েবসাইট”"
+  },
+  "account_edit.field_edit_modal.name_label": {
+    "source": "Label",
+    "message": "লেবেল"
+  },
+  "account_edit.field_edit_modal.url_warning": {
+    "source": "To add a link, please include {protocol} at the beginning.",
+    "message": "লিংক যোগ করতে শুরুতে {protocol} লিখুন।"
+  },
+  "account_edit.field_edit_modal.value_hint": {
+    "source": "E.g. “https://example.me”",
+    "message": "যেমন, “https://example.me”"
+  },
+  "account_edit.field_edit_modal.value_label": {
+    "source": "Value",
+    "message": "মান"
+  },
+  "account_edit.field_reorder_modal.drag_cancel": {
+    "source": "Dragging was cancelled. Field \"{item}\" was dropped.",
+    "message": "টেনে নেওয়া বাতিল হয়েছে। “{item}” ঘরটি ছেড়ে দেওয়া হয়েছে।"
+  },
+  "account_edit.field_reorder_modal.drag_end": {
+    "source": "Field \"{item}\" was dropped.",
+    "message": "“{item}” ঘরটি ছেড়ে দেওয়া হয়েছে।"
+  },
+  "account_edit.field_reorder_modal.drag_instructions": {
+    "source": "To rearrange custom fields, press space or enter. While dragging, use the arrow keys to move the field up or down. Press space or enter again to drop the field in its new position, or press escape to cancel.",
+    "message": "ঘরগুলোর ক্রম বদলাতে Space বা Enter চাপুন। টেনে নেওয়ার সময় তিরচিহ্নের কী দিয়ে ঘরটি ওপরে বা নিচে নিন। নতুন জায়গায় রাখতে আবার Space বা Enter চাপুন। বাতিল করতে Esc চাপুন।"
+  },
+  "account_edit.field_reorder_modal.drag_move": {
+    "source": "Field \"{item}\" was moved.",
+    "message": "“{item}” ঘরটি সরানো হয়েছে।"
+  },
+  "account_edit.field_reorder_modal.drag_over": {
+    "source": "Field \"{item}\" was moved over \"{over}\".",
+    "message": "“{item}” ঘরটি “{over}” ঘরের জায়গায় সরানো হয়েছে।"
+  },
+  "account_edit.field_reorder_modal.drag_start": {
+    "source": "Picked up field \"{item}\".",
+    "message": "“{item}” ঘরটি তোলা হয়েছে।"
+  },
+  "account_edit.field_reorder_modal.handle_label": {
+    "source": "Drag field \"{item}\"",
+    "message": "“{item}” ঘরটি টানুন"
+  },
+  "account_edit.field_reorder_modal.title": {
+    "source": "Rearrange fields",
+    "message": "ঘরগুলোর ক্রম বদলান"
+  },
+  "account_edit.image_alt_modal.add_title": {
+    "source": "Add alt text",
+    "message": "বিকল্প লেখা যোগ করুন"
+  },
+  "account_edit.image_alt_modal.details_content": {
+    "source": "DO: <ul> <li>Describe yourself as pictured</li> <li>Use third person language (e.g. “Alex” instead of “me”)</li> <li>Be succinct – a few words is often enough</li> </ul> DON’T: <ul> <li>Start with “Photo of” – it’s redundant for screen readers</li> </ul> EXAMPLE: <ul> <li>“Alex wearing a green shirt and glasses”</li> </ul>",
+    "message": "যা করবেন: <ul><li>ছবিতে আপনাকে যেমন দেখায়, তেমন বর্ণনা করুন</li><li>তৃতীয় পুরুষে লিখুন, যেমন “আমি”-এর বদলে “অ্যালেক্স”</li><li>সংক্ষেপে লিখুন। প্রায়ই কয়েকটি শব্দই যথেষ্ট</li></ul> যা করবেন না: <ul><li>“এটি একটি ছবি” দিয়ে শুরু করবেন না। স্ক্রিন রিডার আগেই জানায় যে এটি ছবি</li></ul> উদাহরণ: <ul><li>“অ্যালেক্সের পরনে সবুজ শার্ট, চোখে চশমা”</li></ul>"
+  },
+  "account_edit.image_alt_modal.details_title": {
+    "source": "Tips: Alt text for profile photos",
+    "message": "প্রোফাইল ছবির বিকল্প লেখার পরামর্শ"
+  },
+  "account_edit.image_alt_modal.edit_title": {
+    "source": "Edit alt text",
+    "message": "বিকল্প লেখা সম্পাদনা করুন"
+  },
+  "account_edit.image_alt_modal.text_hint": {
+    "source": "Alt text helps screen reader users to understand your content.",
+    "message": "বিকল্প লেখা স্ক্রিন রিডার ব্যবহারকারীদের আপনার বিষয়বস্তু বুঝতে সাহায্য করে।"
+  },
+  "account_edit.image_alt_modal.text_label": {
+    "source": "Alt text",
+    "message": "বিকল্প লেখা"
+  },
+  "account_edit.image_delete_modal.confirm": {
+    "source": "Are you sure you want to delete this image? This action can’t be undone.",
+    "message": "আপনি কি নিশ্চিত যে ছবিটি মুছে ফেলতে চান? এই কাজটি পূর্বাবস্থায় ফেরানো যাবে না।"
+  },
+  "account_edit.image_delete_modal.delete_button": {
+    "source": "Delete",
+    "message": "মুছে ফেলুন"
+  },
+  "account_edit.image_delete_modal.title": {
+    "source": "Delete image?",
+    "message": "ছবি মুছে ফেলবেন?"
+  },
+  "account_edit.image_edit.add_button": {
+    "source": "Add image",
+    "message": "ছবি যোগ করুন"
+  },
+  "account_edit.image_edit.alt_add_button": {
+    "source": "Add alt text",
+    "message": "বিকল্প লেখা যোগ করুন"
+  },
+  "account_edit.image_edit.alt_edit_button": {
+    "source": "Edit alt text",
+    "message": "বিকল্প লেখা সম্পাদনা করুন"
+  },
+  "account_edit.image_edit.remove_button": {
+    "source": "Remove image",
+    "message": "ছবি সরান"
+  },
+  "account_edit.image_edit.replace_button": {
+    "source": "Replace image",
+    "message": "ছবি বদলান"
+  },
+  "account_edit.item_list.delete": {
+    "source": "Delete {name}",
+    "message": "{name} মুছে ফেলুন"
+  },
+  "account_edit.item_list.edit": {
+    "source": "Edit {name}",
+    "message": "{name} সম্পাদনা করুন"
+  },
+  "account_edit.name_modal.add_title": {
+    "source": "Add display name",
+    "message": "প্রদর্শিত নাম যোগ করুন"
+  },
+  "account_edit.name_modal.edit_title": {
+    "source": "Edit display name",
+    "message": "প্রদর্শিত নাম সম্পাদনা করুন"
+  },
+  "account_edit.profile_tab.button_label": {
+    "source": "Customize",
+    "message": "নিজের মতো সাজান"
+  },
+  "account_edit.profile_tab.hint.description": {
+    "source": "These settings customize what users see on {server} in the official apps, but they may not apply to users on other servers and 3rd party apps.",
+    "message": "{server}-এর ব্যবহারকারীরা অফিসিয়াল অ্যাপে কী দেখবেন, তা এই সেটিংস দিয়ে বদলাতে পারেন। অন্য সার্ভার বা তৃতীয় পক্ষের অ্যাপে এগুলো প্রযোজ্য নাও হতে পারে।"
+  },
+  "account_edit.profile_tab.hint.title": {
+    "source": "Displays still vary",
+    "message": "দেখানোর ধরন আলাদা হতে পারে"
+  },
+  "account_edit.profile_tab.show_featured.description": {
+    "source": "‘Featured’ is an optional tab where you can showcase other accounts.",
+    "message": "“বাছাই করা” একটি ঐচ্ছিক ট্যাব, যেখানে আপনি অন্য অ্যাকাউন্টগুলো তুলে ধরতে পারেন।"
+  },
+  "account_edit.profile_tab.show_featured.title": {
+    "source": "Show ‘Featured’ tab",
+    "message": "“বাছাই করা” ট্যাব দেখান"
+  },
+  "account_edit.profile_tab.show_media_replies.description": {
+    "source": "When enabled, Media tab shows both your posts and replies to other people’s posts.",
+    "message": "চালু থাকলে মিডিয়া ট্যাবে আপনার পোস্ট এবং অন্যদের পোস্টে আপনার উত্তর, দুটোই দেখানো হবে।"
+  },
+  "account_edit.profile_tab.show_media_replies.title": {
+    "source": "Include replies on ‘Media’ tab",
+    "message": "“মিডিয়া” ট্যাবে উত্তরও দেখান"
+  },
+  "account_edit.profile_tab.show_media.description": {
+    "source": "‘Media’ is an optional tab that shows your posts containing images or videos.",
+    "message": "“মিডিয়া” একটি ঐচ্ছিক ট্যাব, যেখানে ছবি বা ভিডিও আছে এমন আপনার পোস্টগুলো দেখানো হয়।"
+  },
+  "account_edit.profile_tab.show_media.title": {
+    "source": "Show ‘Media’ tab",
+    "message": "“মিডিয়া” ট্যাব দেখান"
+  },
+  "account_edit.profile_tab.show_relations.description": {
+    "source": "Shows accounts you follow and followers to other users in your profile. People will still be able to see if you are following them.",
+    "message": "অন্য ব্যবহারকারীরা আপনার প্রোফাইলে দেখতে পাবেন আপনি কাদের অনুসরণ করেন এবং কারা আপনাকে অনুসরণ করেন। আপনি কাউকে অনুসরণ করলে তিনি আগের মতোই তা দেখতে পাবেন।"
+  },
+  "account_edit.profile_tab.show_relations.title": {
+    "source": "Show ‘Followers’ and ‘Following’",
+    "message": "“অনুসারী” ও “অনুসরণ করছেন” দেখান"
+  },
+  "account_edit.profile_tab.subtitle": {
+    "source": "Customize how your profile is displayed.",
+    "message": "আপনার প্রোফাইল কেমন দেখাবে তা ঠিক করুন।"
+  },
+  "account_edit.profile_tab.title": {
+    "source": "Profile display settings",
+    "message": "প্রোফাইল দেখানোর সেটিংস"
+  },
+  "account_edit.save": {
+    "source": "Save",
+    "message": "সংরক্ষণ করুন"
+  },
+  "account_edit.upload_modal.back": {
+    "source": "Back",
+    "message": "পেছনে"
+  },
+  "account_edit.upload_modal.done": {
+    "source": "Done",
+    "message": "সম্পন্ন"
+  },
+  "account_edit.upload_modal.next": {
+    "source": "Next",
+    "message": "পরবর্তী"
+  },
+  "account_edit.upload_modal.step_crop.zoom": {
+    "source": "Zoom",
+    "message": "জুম"
+  },
+  "account_edit.upload_modal.step_upload.button": {
+    "source": "Browse files",
+    "message": "ফাইল বেছে নিন"
+  },
+  "account_edit.upload_modal.step_upload.dragging": {
+    "source": "Drop to upload",
+    "message": "আপলোড করতে ছেড়ে দিন"
+  },
+  "account_edit.upload_modal.step_upload.header": {
+    "source": "Choose an image",
+    "message": "একটি ছবি বেছে নিন"
+  },
+  "account_edit.upload_modal.step_upload.hint": {
+    "source": "WEBP, PNG, GIF or JPG format, up to {limit}MB.{br}Image will be scaled to {width}x{height}px.",
+    "message": "WEBP, PNG, GIF বা JPG ফরম্যাট, সর্বোচ্চ {limit} MB।{br}ছবির আকার {width} × {height} পিক্সেল করা হবে।"
+  },
+  "account_edit.upload_modal.title_add.avatar": {
+    "source": "Add profile photo",
+    "message": "প্রোফাইলের ছবি যোগ করুন"
+  },
+  "account_edit.upload_modal.title_add.header": {
+    "source": "Add cover photo",
+    "message": "প্রচ্ছদের ছবি যোগ করুন"
+  },
+  "account_edit.upload_modal.title_replace.avatar": {
+    "source": "Replace profile photo",
+    "message": "প্রোফাইলের ছবি বদলান"
+  },
+  "account_edit.upload_modal.title_replace.header": {
+    "source": "Replace cover photo",
+    "message": "প্রচ্ছদের ছবি বদলান"
+  },
+  "account_edit.verified_modal.details": {
+    "source": "Add credibility to your Mastodon profile by verifying links to personal websites. Here’s how it works:",
+    "message": "নিজের ওয়েবসাইটের লিংক যাচাই করে Mastodon প্রোফাইলকে আরও বিশ্বাসযোগ্য করুন। যেভাবে কাজ করে:"
+  },
+  "account_edit.verified_modal.invisible_link.details": {
+    "source": "Add the link to your header. The important part is rel=\"me\" which prevents impersonation on websites with user-generated content. You can even use a link tag in the header of the page instead of {tag}, but the HTML must be accessible without executing JavaScript.",
+    "message": "আপনার ওয়েবসাইটের হেডারে লিংকটি যোগ করুন। গুরুত্বপূর্ণ অংশটি rel=\"me\", যা ব্যবহারকারীদের তৈরি বিষয়বস্তু থাকা ওয়েবসাইটে অন্যের পরিচয়ে ছদ্মবেশ নেওয়া ঠেকায়। {tag}-এর বদলে পেজের হেডারে একটি লিংক ট্যাগ দিতে পারেন। তবে JavaScript না চালিয়েও HTML দেখতে পাওয়া চাই।"
+  },
+  "account_edit.verified_modal.invisible_link.summary": {
+    "source": "How do I make the link invisible?",
+    "message": "কীভাবে লিংকটি অদৃশ্য করব?"
+  },
+  "account_edit.verified_modal.step1.header": {
+    "source": "Copy the HTML code below and paste into the header of your website",
+    "message": "নিচের HTML কোড কপি করে আপনার ওয়েবসাইটের হেডারে পেস্ট করুন"
+  },
+  "account_edit.verified_modal.step2.details": {
+    "source": "If you’ve already added your website as a custom field, you’ll need to delete and re-add it to trigger verification.",
+    "message": "ওয়েবসাইটটি আগে নিজস্ব ঘর হিসেবে যোগ করে থাকলে যাচাই শুরু করতে সেটি মুছে আবার যোগ করুন।"
+  },
+  "account_edit.verified_modal.step2.header": {
+    "source": "Add your website as a custom field",
+    "message": "নিজের ওয়েবসাইটটি নিজস্ব ঘর হিসেবে যোগ করুন"
+  },
+  "account_edit.verified_modal.title": {
+    "source": "How to add a verified link",
+    "message": "যাচাই করা লিংক যোগ করার পদ্ধতি"
+  },
+  "account_list.hidden_notice": {
+    "source": "This is only visible to you. To show this list to others, go to <link>{page} > {modal} > {field}</link>.",
+    "message": "এটি শুধু আপনি দেখতে পান। অন্যদের তালিকাটি দেখাতে <link>{page} > {modal} > {field}</link> খুলুন।"
+  },
+  "account_list.total": {
+    "source": "{total, plural, one {# account} other {# accounts}}",
+    "message": "{total, plural, other {#টি অ্যাকাউন্ট}}"
+  },
+  "account.menu.block": {
+    "source": "Block account",
+    "message": "অ্যাকাউন্ট ব্লক করুন"
+  },
+  "account.menu.block_domain": {
+    "source": "Block {domain}",
+    "message": "{domain} ব্লক করুন"
+  },
+  "account.menu.copied": {
+    "source": "Copied account link to clipboard",
+    "message": "অ্যাকাউন্টের লিংক ক্লিপবোর্ডে কপি করা হয়েছে"
+  },
+  "account.menu.copy": {
+    "source": "Copy link",
+    "message": "লিংক কপি করুন"
+  },
+  "account.menu.direct": {
+    "source": "Privately mention",
+    "message": "ব্যক্তিগতভাবে উল্লেখ করুন"
+  },
+  "account.menu.hide_reblogs": {
+    "source": "Hide boosts in timeline",
+    "message": "টাইমলাইনে বুস্ট লুকান"
+  },
+  "account.menu.mention": {
+    "source": "Mention",
+    "message": "উল্লেখ করুন"
+  },
+  "account.menu.mute": {
+    "source": "Mute account",
+    "message": "অ্যাকাউন্ট মিউট করুন"
+  },
+  "account.menu.note.description": {
+    "source": "Visible only to you",
+    "message": "শুধু আপনি দেখতে পাবেন"
+  },
+  "account.menu.open_original_page": {
+    "source": "View on {domain}",
+    "message": "{domain} সার্ভারে দেখুন"
+  },
+  "account.menu.open_original_page_no_domain": {
+    "source": "View on original server",
+    "message": "মূল সার্ভারে দেখুন"
+  },
+  "account.menu.remove_follower": {
+    "source": "Remove follower",
+    "message": "অনুসারী সরান"
+  },
+  "account.menu.report": {
+    "source": "Report account",
+    "message": "অ্যাকাউন্টের বিরুদ্ধে প্রতিবেদন দিন"
+  },
+  "account.menu.share": {
+    "source": "Share…",
+    "message": "শেয়ার করুন…"
+  },
+  "account.menu.show_reblogs": {
+    "source": "Show boosts in timeline",
+    "message": "টাইমলাইনে বুস্ট দেখান"
+  },
+  "account.menu.unblock": {
+    "source": "Unblock account",
+    "message": "অ্যাকাউন্ট আনব্লক করুন"
+  },
+  "account.menu.unblock_domain": {
+    "source": "Unblock {domain}",
+    "message": "{domain} আনব্লক করুন"
+  },
+  "account.menu.unmute": {
+    "source": "Unmute account",
+    "message": "অ্যাকাউন্টের মিউট তুলে নিন"
+  },
+  "account.mutual": {
+    "source": "You follow each other",
+    "message": "আপনারা একে অপরকে অনুসরণ করেন"
+  },
+  "account.name_info": {
+    "source": "What does this mean?",
+    "message": "এর অর্থ কী?"
+  },
+  "account.name.copy": {
+    "source": "Copy handle",
+    "message": "অ্যাকাউন্টের পূর্ণ নাম কপি করুন"
+  },
+  "account.name.help.domain": {
+    "source": "{domain} is the server that hosts the user’s profile and posts.",
+    "message": "{domain} হলো সেই সার্ভার যেখানে এই ব্যবহারকারীর প্রোফাইল ও পোস্ট রাখা হয়।"
+  },
+  "account.name.help.domain_self": {
+    "source": "{domain} is your server that hosts your profile and posts.",
+    "message": "{domain} আপনার সার্ভার, যেখানে আপনার প্রোফাইল ও পোস্ট রাখা হয়।"
+  },
+  "account.name.help.footer": {
+    "source": "Just like you can send emails to people using different email providers, you can interact with people on other Mastodon servers, and with anyone on other Fediverse apps.",
+    "message": "যেমন অন্য ইমেইল সেবা ব্যবহার করেন এমন কাউকে ইমেইল পাঠাতে পারেন, তেমনি অন্য Mastodon সার্ভার ও অন্যান্য ফেডিভার্স অ্যাপের ব্যবহারকারীদের সঙ্গেও যোগাযোগ করতে পারেন।"
+  },
+  "account.name.help.header": {
+    "source": "A handle is like an email address",
+    "message": "অ্যাকাউন্টের পূর্ণ নাম ইমেইল ঠিকানার মতো"
+  },
+  "account.name.help.invalid_explanation": {
+    "source": "This can happen when a user changes username, and is generally temporary. If this persists, it may be because of an unavailable server or some misconfiguration on their end.",
+    "message": "কোনো ব্যবহারকারী নাম বদলালে এমনটা হতে পারে। সাধারণত এটি সাময়িক। সমস্যা থেকে গেলে সার্ভারটি অচল থাকতে পারে বা এর সেটিংসে সমস্যা থাকতে পারে।"
+  },
+  "account.name.help.invalid_header": {
+    "source": "This user's handle is being updated",
+    "message": "এই ব্যবহারকারীর অ্যাকাউন্টের পূর্ণ নাম হালনাগাদ হচ্ছে"
+  },
+  "account.name.help.username": {
+    "source": "{username} is this account’s username on their server. Someone on another server might have the same username.",
+    "message": "{username} হলো এই অ্যাকাউন্টের নিজ সার্ভারে ব্যবহারকারী নাম। অন্য সার্ভারে অন্য কারও একই ব্যবহারকারী নাম থাকতে পারে।"
+  },
+  "account.name.help.username_self": {
+    "source": "{username} is your username on this server. Someone on another server might have the same username.",
+    "message": "{username} এই সার্ভারে আপনার ব্যবহারকারী নাম। অন্য সার্ভারে অন্য কারও একই ব্যবহারকারী নাম থাকতে পারে।"
+  },
+  "account.node_modal.callout": {
+    "source": "Personal notes are visible only to you.",
+    "message": "ব্যক্তিগত নোট শুধু আপনি দেখতে পাবেন।"
+  },
+  "account.node_modal.edit_title": {
+    "source": "Edit personal note",
+    "message": "ব্যক্তিগত নোট সম্পাদনা করুন"
+  },
+  "account.node_modal.error_unknown": {
+    "source": "Could not save the note",
+    "message": "নোট সংরক্ষণ করা যায়নি"
+  },
+  "account.node_modal.field_label": {
+    "source": "Personal Note",
+    "message": "ব্যক্তিগত নোট"
+  },
+  "account.node_modal.save": {
+    "source": "Save",
+    "message": "সংরক্ষণ করুন"
+  },
+  "account.node_modal.title": {
+    "source": "Add a personal note",
+    "message": "ব্যক্তিগত নোট যোগ করুন"
+  },
+  "account.note.edit_button": {
+    "source": "Edit",
+    "message": "সম্পাদনা করুন"
+  },
+  "account.note.title": {
+    "source": "Personal note (visible only to you)",
+    "message": "ব্যক্তিগত নোট (শুধু আপনি দেখতে পাবেন)"
+  },
+  "account.pending": {
+    "source": "Pending",
+    "message": "অপেক্ষমাণ"
+  },
+  "account.remove_from_followers": {
+    "source": "Remove {name} from followers",
+    "message": "অনুসারীদের তালিকা থেকে {name}-কে সরান"
+  },
+  "account.statuses_counter": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}}",
+    "message": "{count, plural, one {{counter}টি পোস্ট} other {{counter}টি পোস্ট}}"
+  },
+  "account.timeline.pinned": {
+    "source": "Pinned",
+    "message": "পিন করা হয়েছে"
+  },
+  "account.timeline.pinned.view_all": {
+    "source": "View all pinned posts",
+    "message": "পিন করা সব পোস্ট দেখুন"
+  },
+  "account.unblock_domain_short": {
+    "source": "Unblock",
+    "message": "আনব্লক করুন"
+  },
+  "admin.impact_report.title": {
+    "source": "Impact summary",
+    "message": "প্রভাবের সারাংশ"
+  },
+  "alert.need_reload.message": {
+    "source": "Mastodon has been updated. Some things may not work correctly until you reload the page.",
+    "message": "Mastodon হালনাগাদ হয়েছে। পৃষ্ঠাটি আবার লোড না করা পর্যন্ত কিছু ঠিকমতো কাজ না-ও করতে পারে।"
+  },
+  "alt_text_badge.title": {
+    "source": "Alt text",
+    "message": "বিকল্প লেখা"
+  },
+  "alt_text_modal.add_alt_text": {
+    "source": "Add alt text",
+    "message": "বিকল্প লেখা যোগ করুন"
+  },
+  "alt_text_modal.add_text_from_image": {
+    "source": "Add text from image",
+    "message": "ছবি থেকে লেখা যোগ করুন"
+  },
+  "alt_text_modal.cancel": {
+    "source": "Cancel",
+    "message": "বাতিল"
+  },
+  "alt_text_modal.change_thumbnail": {
+    "source": "Change thumbnail",
+    "message": "থাম্বনেইল বদলান"
+  },
+  "alt_text_modal.describe_for_people_with_hearing_impairments": {
+    "source": "Describe this for people with hearing impairments…",
+    "message": "যাঁদের শুনতে অসুবিধা হয় তাঁদের জন্য এটি বর্ণনা করুন…"
+  },
+  "alt_text_modal.describe_for_people_with_visual_impairments": {
+    "source": "Describe this for people with visual impairments…",
+    "message": "যাঁদের দেখতে অসুবিধা হয় তাঁদের জন্য এটি বর্ণনা করুন…"
+  },
+  "alt_text_modal.done": {
+    "source": "Done",
+    "message": "সম্পন্ন"
+  },
+  "annual_report.announcement.action_build": {
+    "source": "Build my Wrapstodon",
+    "message": "আমার Wrapstodon তৈরি করুন"
+  },
+  "annual_report.announcement.action_dismiss": {
+    "source": "No thanks",
+    "message": "না, ধন্যবাদ"
+  },
+  "annual_report.announcement.action_view": {
+    "source": "View my Wrapstodon",
+    "message": "আমার Wrapstodon দেখুন"
+  },
+  "annual_report.announcement.description": {
+    "source": "Discover more about your engagement on Mastodon over the past year.",
+    "message": "গত বছরে Mastodon-এ আপনার কার্যকলাপ সম্পর্কে আরও জানুন।"
+  },
+  "annual_report.announcement.title": {
+    "source": "Wrapstodon {year} has arrived",
+    "message": "Wrapstodon {year} চলে এসেছে"
+  },
+  "annual_report.nav_item.badge": {
+    "source": "New",
+    "message": "নতুন"
+  },
+  "annual_report.shared_page.donate": {
+    "source": "Donate",
+    "message": "অনুদান দিন"
+  },
+  "annual_report.shared_page.footer": {
+    "source": "Generated with {heart} by the Mastodon team",
+    "message": "Mastodon দল {heart} দিয়ে তৈরি করেছে"
+  },
+  "annual_report.shared_page.footer_server_info": {
+    "source": "{username} uses {domain}, one of many communities powered by Mastodon.",
+    "message": "{username} {domain} ব্যবহার করেন। এটি Mastodon-চালিত বহু কমিউনিটির একটি।"
+  },
+  "annual_report.summary.archetype.booster.desc_public": {
+    "source": "{name} stayed on the hunt for posts to boost, amplifying other creators with perfect aim.",
+    "message": "{name} সব সময় বুস্ট করার মতো পোস্ট খুঁজেছেন, ঠিক নিশানায় অন্য নির্মাতাদের কাজ ছড়িয়ে দিয়েছেন।"
+  },
+  "annual_report.summary.archetype.booster.desc_self": {
+    "source": "You stayed on the hunt for posts to boost, amplifying other creators with perfect aim.",
+    "message": "আপনি সব সময় বুস্ট করার মতো পোস্ট খুঁজেছেন, ঠিক নিশানায় অন্য নির্মাতাদের কাজ ছড়িয়ে দিয়েছেন।"
+  },
+  "annual_report.summary.archetype.booster.name": {
+    "source": "The Archer",
+    "message": "তীরন্দাজ"
+  },
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "annual_report.summary.archetype.lurker.desc_public": {
+    "source": "We know {name} was out there, somewhere, enjoying Mastodon in their own quiet way.",
+    "message": "আমরা জানি, {name} কোথাও না কোথাও চুপচাপ নিজের মতো করে Mastodon উপভোগ করেছেন।"
+  },
+  "annual_report.summary.archetype.lurker.desc_self": {
+    "source": "We know you were out there, somewhere, enjoying Mastodon in your own quiet way.",
+    "message": "আমরা জানি, আপনি কোথাও না কোথাও চুপচাপ নিজের মতো করে Mastodon উপভোগ করেছেন।"
+  },
+  "annual_report.summary.archetype.lurker.name": {
+    "source": "The Stoic",
+    "message": "নীরব দর্শক"
+  },
+  "annual_report.summary.archetype.oracle.desc_public": {
+    "source": "{name} created new posts more than replies, keeping Mastodon fresh and future-facing.",
+    "message": "{name} উত্তরের চেয়ে বেশি নতুন পোস্ট লিখে Mastodon-এ নতুন চিন্তা ও আগামীর ভাবনা এনেছেন।"
+  },
+  "annual_report.summary.archetype.oracle.desc_self": {
+    "source": "You created new posts more than replies, keeping Mastodon fresh and future-facing.",
+    "message": "আপনি উত্তরের চেয়ে বেশি নতুন পোস্ট লিখে Mastodon-এ নতুন চিন্তা ও আগামীর ভাবনা এনেছেন।"
+  },
+  "annual_report.summary.archetype.oracle.name": {
+    "source": "The Oracle",
+    "message": "দূরদর্শী"
+  },
+  "annual_report.summary.archetype.pollster.desc_public": {
+    "source": "{name} created more polls than other post types, cultivating curiosity on Mastodon.",
+    "message": "{name} অন্য ধরনের পোস্টের চেয়ে বেশি জরিপ তৈরি করে Mastodon-এ কৌতূহল ছড়িয়েছেন।"
+  },
+  "annual_report.summary.archetype.pollster.desc_self": {
+    "source": "You created more polls than other post types, cultivating curiosity on Mastodon.",
+    "message": "আপনি অন্য ধরনের পোস্টের চেয়ে বেশি জরিপ তৈরি করে Mastodon-এ কৌতূহল ছড়িয়েছেন।"
+  },
+  "annual_report.summary.archetype.pollster.name": {
+    "source": "The Wonderer",
+    "message": "কৌতূহলী"
+  },
+  "annual_report.summary.archetype.replier.desc_public": {
+    "source": "{name} frequently replied to other people’s posts, pollinating Mastodon with new discussions.",
+    "message": "{name} প্রায়ই অন্যদের পোস্টের উত্তর দিয়ে Mastodon-এ নতুন আলোচনা ছড়িয়ে দিয়েছেন।"
+  },
+  "annual_report.summary.archetype.replier.desc_self": {
+    "source": "You frequently replied to other people’s posts, pollinating Mastodon with new discussions.",
+    "message": "আপনি প্রায়ই অন্যদের পোস্টের উত্তর দিয়ে Mastodon-এ নতুন আলোচনা ছড়িয়ে দিয়েছেন।"
+  },
+  "annual_report.summary.archetype.replier.name": {
+    "source": "The Butterfly",
+    "message": "প্রজাপতি"
+  },
+  "annual_report.summary.archetype.reveal": {
+    "source": "Reveal my archetype",
+    "message": "আমার ধরন দেখুন"
+  },
+  "annual_report.summary.archetype.reveal_description": {
+    "source": "Thanks for being part of Mastodon! Time to find out which archetype you embodied in {year}.",
+    "message": "Mastodon-এর অংশ হওয়ার জন্য ধন্যবাদ! {year} সালে আপনি কোন ধরনের ছিলেন, এবার দেখে নিন।"
+  },
+  "annual_report.summary.archetype.title_public": {
+    "source": "{name}'s archetype",
+    "message": "{name}-এর ধরন"
+  },
+  "annual_report.summary.archetype.title_self": {
+    "source": "Your archetype",
+    "message": "আপনার ধরন"
+  },
+  "annual_report.summary.close": {
+    "source": "Close",
+    "message": "বন্ধ করুন"
+  },
+  "annual_report.summary.copy_link": {
+    "source": "Copy link",
+    "message": "লিংক কপি করুন"
+  },
+  "annual_report.summary.followers.new_followers": {
+    "source": "{count, plural, one {new follower} other {new followers}}",
+    "message": "{count, plural, one {নতুন অনুসারী} other {নতুন অনুসারী}}"
+  },
+  "annual_report.summary.highlighted_post.boost_count": {
+    "source": "This post was boosted {count, plural, one {once} other {# times}}.",
+    "message": "এই পোস্টটি {count, plural, one {একবার} other {# বার}} বুস্ট হয়েছে।"
+  },
+  "annual_report.summary.highlighted_post.favourite_count": {
+    "source": "This post was favorited {count, plural, one {once} other {# times}}.",
+    "message": "এই পোস্টটি {count, plural, one {একবার} other {# বার}} পছন্দ করা হয়েছে।"
+  },
+  "annual_report.summary.highlighted_post.reply_count": {
+    "source": "This post got {count, plural, one {one reply} other {# replies}}.",
+    "message": "এই পোস্টে {count, plural, one {একটি উত্তর} other {#টি উত্তর}} এসেছে।"
+  },
+  "annual_report.summary.highlighted_post.title": {
+    "source": "Most popular post",
+    "message": "সবচেয়ে জনপ্রিয় পোস্ট"
+  },
+  "annual_report.summary.most_used_app.most_used_app": {
+    "source": "most used app",
+    "message": "সবচেয়ে বেশি ব্যবহৃত অ্যাপ"
+  },
+  "annual_report.summary.most_used_hashtag.most_used_hashtag": {
+    "source": "most used hashtag",
+    "message": "সবচেয়ে বেশি ব্যবহৃত হ্যাশট্যাগ"
+  },
+  "annual_report.summary.most_used_hashtag.used_count": {
+    "source": "You included this hashtag in {count, plural, one {one post} other {# posts}}.",
+    "message": "আপনি {count, plural, one {একটি পোস্টে} other {#টি পোস্টে}} এই হ্যাশট্যাগ ব্যবহার করেছেন।"
+  },
+  "annual_report.summary.most_used_hashtag.used_count_public": {
+    "source": "{name} included this hashtag in {count, plural, one {one post} other {# posts}}.",
+    "message": "{name} {count, plural, one {একটি পোস্টে} other {#টি পোস্টে}} এই হ্যাশট্যাগ ব্যবহার করেছেন।"
+  },
+  "annual_report.summary.new_posts.new_posts": {
+    "source": "new posts",
+    "message": "নতুন পোস্ট"
+  },
+  "annual_report.summary.percentile.text": {
+    "source": "<topLabel>That puts you in the top</topLabel><percentage></percentage><bottomLabel>of {domain} users.</bottomLabel>",
+    "message": "<topLabel>তাই আপনি শীর্ষ</topLabel><percentage></percentage><bottomLabel>{domain}-এর ব্যবহারকারীদের মধ্যে রয়েছেন।</bottomLabel>"
+  },
+  "annual_report.summary.percentile.we_wont_tell_bernie": {
+    "source": "We won't tell Bernie.",
+    "message": "আমরা বার্নিকে বলব না।"
+  },
+  "annual_report.summary.share_elsewhere": {
+    "source": "Share elsewhere",
+    "message": "অন্যত্র শেয়ার করুন"
+  },
+  "annual_report.summary.share_message": {
+    "source": "I got the {archetype} archetype!",
+    "message": "আমার ধরন হলো {archetype}!"
+  },
+  "annual_report.summary.share_on_mastodon": {
+    "source": "Share on Mastodon",
+    "message": "Mastodon-এ শেয়ার করুন"
+  },
+  "block_modal.no_collections": {
+    "source": "Neither of you can add each other to collections. You'll be automatically removed from each others' existing collections, if applicable.",
+    "message": "আপনারা একে অন্যকে সংগ্রহে যোগ করতে পারবেন না। প্রযোজ্য হলে আপনাদের স্বয়ংক্রিয়ভাবে একে অন্যের বর্তমান সংগ্রহ থেকে সরিয়ে দেওয়া হবে।"
+  },
+  "block_modal.remote_users_caveat": {
+    "source": "We will ask the server {domain} to respect your decision. However, compliance is not guaranteed since some servers may handle blocks differently. Public posts may still be visible to non-logged-in users.",
+    "message": "আমরা {domain} সার্ভারকে আপনার সিদ্ধান্ত মেনে চলতে বলব। কিছু সার্ভার ব্লক ভিন্নভাবে কার্যকর করে, তাই তা মেনে চলবে কি না নিশ্চিত নয়। লগ ইন না করেও কেউ আপনার সর্বজনীন পোস্ট দেখতে পারেন।"
+  },
+  "block_modal.show_less": {
+    "source": "Show less",
+    "message": "কম দেখান"
+  },
+  "block_modal.show_more": {
+    "source": "Show more",
+    "message": "আরও দেখান"
+  },
+  "block_modal.they_cant_mention": {
+    "source": "You can't mention, follow, or quote each other.",
+    "message": "আপনারা একে অন্যকে উল্লেখ, অনুসরণ বা উদ্ধৃত করতে পারবেন না।"
+  },
+  "block_modal.they_cant_see_posts": {
+    "source": "They can't see your content and you won't see theirs.",
+    "message": "তাঁরা আপনার বিষয়বস্তু দেখতে পারবেন না, আপনিও তাঁদের বিষয়বস্তু দেখতে পাবেন না।"
+  },
+  "block_modal.they_will_know": {
+    "source": "They can see that they're blocked.",
+    "message": "তাঁরা বুঝতে পারবেন যে তাঁদের ব্লক করা হয়েছে।"
+  },
+  "block_modal.title": {
+    "source": "Block user?",
+    "message": "ব্যবহারকারীকে ব্লক করবেন?"
+  },
+  "block_modal.you_wont_see_mentions": {
+    "source": "You won't see posts from others that mention them.",
+    "message": "অন্যদের যে পোস্টে তাঁদের উল্লেখ থাকবে সেগুলো আপনি দেখতে পাবেন না।"
+  },
+  "boost_modal.reblog": {
+    "source": "Boost post?",
+    "message": "পোস্টটি বুস্ট করবেন?"
+  },
+  "boost_modal.undo_reblog": {
+    "source": "Unboost post?",
+    "message": "পোস্টের বুস্ট তুলে নেবেন?"
+  },
+  "bundle_modal_error.message": {
+    "source": "Something went wrong while loading this screen.",
+    "message": "এই পর্দাটি লোড করার সময় সমস্যা হয়েছে।"
+  },
+  "callout.dismiss": {
+    "source": "Dismiss",
+    "message": "সরাও"
+  },
+  "carousel.current": {
+    "source": "<sr>Slide</sr> {current, number} / {max, number}",
+    "message": "<sr>স্লাইড</sr> {current, number} / {max, number}"
+  },
+  "carousel.slide": {
+    "source": "Slide {current, number} of {max, number}",
+    "message": "স্লাইড {current, number} / {max, number}"
+  },
+  "character_counter.recommended": {
+    "source": "{currentLength}/{maxLength} recommended characters",
+    "message": "{currentLength}/{maxLength} প্রস্তাবিত অক্ষর"
+  },
+  "character_counter.required": {
+    "source": "{currentLength}/{maxLength} characters",
+    "message": "{currentLength}/{maxLength} অক্ষর"
+  },
+  "collection.share_modal.share_link_label": {
+    "source": "Share link",
+    "message": "শেয়ার করার লিংক"
+  },
+  "collection.share_modal.share_via_post": {
+    "source": "Post on Mastodon",
+    "message": "Mastodon-এ পোস্ট করুন"
+  },
+  "collection.share_modal.share_via_system": {
+    "source": "Share to…",
+    "message": "এখানে শেয়ার করুন…"
+  },
+  "collection.share_modal.title": {
+    "source": "Share collection",
+    "message": "সংগ্রহ শেয়ার করুন"
+  },
+  "collection.share_modal.title_new": {
+    "source": "Share your new collection!",
+    "message": "আপনার নতুন সংগ্রহ শেয়ার করুন!"
+  },
+  "collection.share_template_other": {
+    "source": "Check out this cool collection:",
+    "message": "এই চমৎকার সংগ্রহটি দেখুন:"
+  },
+  "collection.share_template_own": {
+    "source": "Check out my new collection:",
+    "message": "আমার নতুন সংগ্রহটি দেখুন:"
+  },
+  "collections.account_count": {
+    "source": "{count, plural, one {# account} other {# accounts}}",
+    "message": "{count, plural, other {#টি অ্যাকাউন্ট}}"
+  },
+  "collections.accounts.empty_description": {
+    "source": "Add up to {count} accounts",
+    "message": "সর্বোচ্চ {count}টি অ্যাকাউন্ট যোগ করুন"
+  },
+  "collections.accounts.empty_editor_title": {
+    "source": "No one is in this collection yet",
+    "message": "এই সংগ্রহে এখনও কেউ নেই"
+  },
+  "collections.accounts.empty_title": {
+    "source": "This collection is empty",
+    "message": "এই সংগ্রহটি খালি"
+  },
+  "collections.add_to_collection": {
+    "source": "Add {name} to collections",
+    "message": "{name}-কে সংগ্রহে যোগ করুন"
+  },
+  "collections.block_collection_owner": {
+    "source": "Block account",
+    "message": "অ্যাকাউন্ট ব্লক করুন"
+  },
+  "collections.by_account": {
+    "source": "by {account_handle}",
+    "message": "{account_handle}-এর"
+  },
+  "collections.collection_description": {
+    "source": "Description",
+    "message": "বিবরণ"
+  },
+  "collections.collection_language": {
+    "source": "Language",
+    "message": "ভাষা"
+  },
+  "collections.collection_language_none": {
+    "source": "None",
+    "message": "কোনোটিই নয়"
+  },
+  "collections.collection_name": {
+    "source": "Name",
+    "message": "নাম"
+  },
+  "collections.collection_topic": {
+    "source": "Topic",
+    "message": "বিষয়"
+  },
+  "collections.confirm_account_removal": {
+    "source": "Are you sure you want to remove this account from this collection?",
+    "message": "আপনি কি নিশ্চিত যে এই অ্যাকাউন্টটিকে সংগ্রহ থেকে সরাতে চান?"
+  },
+  "collections.content_warning": {
+    "source": "Content warning",
+    "message": "বিষয়বস্তুর সতর্কতা"
+  },
+  "collections.continue": {
+    "source": "Continue",
+    "message": "এগিয়ে যান"
+  },
+  "collections.copy_link": {
+    "source": "Copy link",
+    "message": "লিংক কপি করুন"
+  },
+  "collections.copy_link_confirmation": {
+    "source": "Copied collection link to clipboard",
+    "message": "সংগ্রহের লিংক ক্লিপবোর্ডে কপি করা হয়েছে"
+  },
+  "collections.create_collection": {
+    "source": "Create collection",
+    "message": "সংগ্রহ তৈরি করুন"
+  },
+  "collections.create_new_collection": {
+    "source": "Create new collection",
+    "message": "নতুন সংগ্রহ তৈরি করুন"
+  },
+  "collections.create.accounts_title": {
+    "source": "Who will you feature in this collection?",
+    "message": "এই সংগ্রহে কাকে তুলে ধরবেন?"
+  },
+  "collections.create.basic_details_title": {
+    "source": "Basic details",
+    "message": "প্রাথমিক বিবরণ"
+  },
+  "collections.create.steps": {
+    "source": "Step {step}/{total}",
+    "message": "ধাপ {step}/{total}"
+  },
+  "collections.delete_collection": {
+    "source": "Delete collection",
+    "message": "সংগ্রহ মুছে ফেলুন"
+  },
+  "collections.description_length_hint": {
+    "source": "100 characters limit",
+    "message": "১০০ অক্ষরের সীমা"
+  },
+  "collections.detail.author_added_you_on_date": {
+    "source": "{author} added you on {date}",
+    "message": "{author} আপনাকে {date}-এ যোগ করেছেন"
+  },
+  "collections.detail.loading": {
+    "source": "Loading collection…",
+    "message": "সংগ্রহ লোড হচ্ছে…"
+  },
+  "collections.detail.revoke_inclusion": {
+    "source": "Remove me",
+    "message": "আমাকে সরান"
+  },
+  "collections.detail.sensitive_content": {
+    "source": "Sensitive content",
+    "message": "সংবেদনশীল বিষয়বস্তু"
+  },
+  "collections.detail.sensitive_note": {
+    "source": "The description and accounts may not be suitable for all viewers.",
+    "message": "বিবরণ ও অ্যাকাউন্টগুলো সব দর্শকের জন্য উপযুক্ত না-ও হতে পারে।"
+  },
+  "collections.detail.share": {
+    "source": "Share this collection",
+    "message": "এই সংগ্রহ শেয়ার করুন"
+  },
+  "collections.detail.you_are_in_this_collection": {
+    "source": "You're featured in this collection",
+    "message": "এই সংগ্রহে আপনাকে তুলে ধরা হয়েছে"
+  },
+  "collections.edit_details": {
+    "source": "Edit details",
+    "message": "বিবরণ সম্পাদনা করুন"
+  },
+  "collections.error_loading_collections": {
+    "source": "There was an error when trying to load these collections.",
+    "message": "এই সংগ্রহগুলো লোড করার সময় সমস্যা হয়েছে।"
+  },
+  "collections.hidden_accounts_description": {
+    "source": "You’ve blocked or muted {count, plural, one {this user} other {these users}}",
+    "message": "{count, plural, one {আপনি এই ব্যবহারকারীকে ব্লক বা মিউট করেছেন} other {আপনি এই ব্যবহারকারীদের ব্লক বা মিউট করেছেন}}"
+  },
+  "collections.hidden_accounts_link": {
+    "source": "{count, plural, one {# hidden account} other {# hidden accounts}}",
+    "message": "{count, plural, other {#টি লুকানো অ্যাকাউন্ট}}"
+  },
+  "collections.hints.accounts_counter": {
+    "source": "{count}/{max} accounts",
+    "message": "{count}/{max}টি অ্যাকাউন্ট"
+  },
+  "collections.last_updated_at": {
+    "source": "Last updated: {date}",
+    "message": "শেষ হালনাগাদ: {date}"
+  },
+  "collections.list.collections_with_count": {
+    "source": "{count, plural, one {# Collection} other {# Collections}}",
+    "message": "{count, plural, other {#টি সংগ্রহ}}"
+  },
+  "collections.list.created_by_author": {
+    "source": "Created by {name}",
+    "message": "{name} তৈরি করেছেন"
+  },
+  "collections.list.created_by_you": {
+    "source": "Created by you",
+    "message": "আপনি তৈরি করেছেন"
+  },
+  "collections.list.featuring_you": {
+    "source": "Featuring you",
+    "message": "আপনাকে তুলে ধরা হয়েছে"
+  },
+  "collections.manage_accounts": {
+    "source": "Manage accounts",
+    "message": "অ্যাকাউন্ট পরিচালনা করুন"
+  },
+  "collections.mark_as_sensitive": {
+    "source": "Mark as sensitive",
+    "message": "সংবেদনশীল হিসেবে চিহ্নিত করুন"
+  },
+  "collections.mark_as_sensitive_hint": {
+    "source": "Hides the collection's description and accounts behind a content warning. The collection name will still be visible.",
+    "message": "সংগ্রহের বিবরণ ও অ্যাকাউন্ট বিষয়বস্তুর সতর্কতার আড়ালে যাবে। সংগ্রহের নাম তবুও দেখা যাবে।"
+  },
+  "collections.maximum_collection_count_description": {
+    "source": "Your server allows creation of up to {count} collections.",
+    "message": "আপনার সার্ভারে সর্বোচ্চ {count}টি সংগ্রহ তৈরি করা যায়।"
+  },
+  "collections.maximum_collection_count_reached": {
+    "source": "You have created the maximum number of collections",
+    "message": "আপনি সর্বাধিক সংখ্যক সংগ্রহ তৈরি করেছেন"
+  },
+  "collections.name_length_hint": {
+    "source": "40 characters limit",
+    "message": "৪০ অক্ষরের সীমা"
+  },
+  "collections.new_collection": {
+    "source": "New collection",
+    "message": "নতুন সংগ্রহ"
+  },
+  "collections.pending_accounts.message": {
+    "source": "Accounts may appear as pending when we’re awaiting a response from the user or their server. Only you can see pending accounts.",
+    "message": "ব্যবহারকারী বা তাঁর সার্ভারের জবাবের অপেক্ষায় থাকলে অ্যাকাউন্টগুলো অপেক্ষমাণ দেখাতে পারে। শুধু আপনি অপেক্ষমাণ অ্যাকাউন্ট দেখতে পাবেন।"
+  },
+  "collections.pending_accounts.title": {
+    "source": "Why am I seeing pending accounts?",
+    "message": "আমি কেন অপেক্ষমাণ অ্যাকাউন্ট দেখছি?"
+  },
+  "collections.remove_account": {
+    "source": "Remove",
+    "message": "সরান"
+  },
+  "collections.report_collection": {
+    "source": "Report this collection",
+    "message": "এই সংগ্রহের বিরুদ্ধে প্রতিবেদন দিন"
+  },
+  "collections.revoke_collection_inclusion": {
+    "source": "Remove myself from this collection",
+    "message": "এই সংগ্রহ থেকে নিজেকে সরান"
+  },
+  "collections.revoke_inclusion.confirmation": {
+    "source": "You've been removed from \"{collection}\"",
+    "message": "আপনাকে “{collection}” থেকে সরানো হয়েছে"
+  },
+  "collections.revoke_inclusion.error": {
+    "source": "There was an error, please try again later.",
+    "message": "একটি সমস্যা হয়েছে। পরে আবার চেষ্টা করুন।"
+  },
+  "collections.search_accounts_label": {
+    "source": "Search for an account to add",
+    "message": "যোগ করার জন্য অ্যাকাউন্ট খুঁজুন"
+  },
+  "collections.search_accounts_max_reached": {
+    "source": "You have added the maximum number of accounts",
+    "message": "আপনি সর্বাধিক সংখ্যক অ্যাকাউন্ট যোগ করেছেন"
+  },
+  "collections.sensitive": {
+    "source": "Sensitive",
+    "message": "সংবেদনশীল"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "অন্যদের জানান"
+  },
+  "collections.sort_alphabetical": {
+    "source": "Alphabetical",
+    "message": "বর্ণানুক্রমে"
+  },
+  "collections.sort_by": {
+    "source": "Sort by:",
+    "message": "যেভাবে সাজাবেন:"
+  },
+  "collections.sort_date_added": {
+    "source": "Date added",
+    "message": "যোগ করার তারিখ"
+  },
+  "collections.sort_last_active": {
+    "source": "Last active",
+    "message": "সর্বশেষ সক্রিয়"
+  },
+  "collections.sort_most_followers": {
+    "source": "Most followers",
+    "message": "সবচেয়ে বেশি অনুসারী"
+  },
+  "collections.suggestions.can_not_add": {
+    "source": "Can’t be added",
+    "message": "যোগ করা যাবে না"
+  },
+  "collections.suggestions.can_not_add_desc": {
+    "source": "These accounts may have opted out of discovery, or they might be on a server that doesn’t support collections.",
+    "message": "এই অ্যাকাউন্টগুলোর মালিক হয়তো পরামর্শে দেখতে না দেওয়ার সিদ্ধান্ত নিয়েছেন, অথবা তাঁদের সার্ভারে সংগ্রহ সমর্থিত নয়।"
+  },
+  "collections.suggestions.must_follow": {
+    "source": "Must follow first",
+    "message": "আগে অনুসরণ করতে হবে"
+  },
+  "collections.suggestions.must_follow_desc": {
+    "source": "These accounts review all follow requests. Followers can add them to collections.",
+    "message": "এই অ্যাকাউন্টগুলোর মালিক সব অনুসরণ অনুরোধ যাচাই করেন। অনুসারীরা তাঁদের সংগ্রহে যোগ করতে পারেন।"
+  },
+  "collections.topic_hint": {
+    "source": "Add a hashtag that helps others understand the main topic of this collection.",
+    "message": "এমন একটি হ্যাশট্যাগ যোগ করুন, যাতে অন্যরা এই সংগ্রহের মূল বিষয় বুঝতে পারেন।"
+  },
+  "collections.topic_special_chars_hint": {
+    "source": "Special characters will be removed when saving",
+    "message": "সংরক্ষণের সময় বিশেষ অক্ষর মুছে ফেলা হবে"
+  },
+  "collections.unlisted_collections_description": {
+    "source": "These don’t appear on your profile to others. Anyone with the link can discover them.",
+    "message": "অন্যদের কাছে এগুলো আপনার প্রোফাইলে দেখা যাবে না। লিংক থাকলে যে কেউ খুঁজে পাবেন।"
+  },
+  "collections.unlisted_collections_with_count": {
+    "source": "Unlisted collections ({count})",
+    "message": "তালিকাবহির্ভূত সংগ্রহ ({count})"
+  },
+  "collections.view_collection": {
+    "source": "View collection",
+    "message": "সংগ্রহ দেখুন"
+  },
+  "collections.visibility_public": {
+    "source": "Public",
+    "message": "সর্বজনীন"
+  },
+  "collections.visibility_public_hint": {
+    "source": "Discoverable in search results and other areas where recommendations appear.",
+    "message": "অনুসন্ধানের ফলাফল এবং পরামর্শ দেখানো হয় এমন অন্যান্য জায়গায় খুঁজে পাওয়া যায়।"
+  },
+  "collections.visibility_title": {
+    "source": "Visibility",
+    "message": "দৃশ্যমানতা"
+  },
+  "collections.visibility_unlisted": {
+    "source": "Unlisted",
+    "message": "তালিকাবহির্ভূত"
+  },
+  "collections.visibility_unlisted_hint": {
+    "source": "Visible to anyone with a link. Hidden from search results and recommendations.",
+    "message": "লিংক থাকলে যে কেউ দেখতে পারেন। অনুসন্ধানের ফলাফল ও পরামর্শে দেখা যায় না।"
+  },
+  "column_search.cancel": {
+    "source": "Cancel",
+    "message": "বাতিল"
+  },
+  "column.create_list": {
+    "source": "Create list",
+    "message": "তালিকা তৈরি করুন"
+  },
+  "column.edit_list": {
+    "source": "Edit list",
+    "message": "তালিকা সম্পাদনা করুন"
+  },
+  "column.firehose_local": {
+    "source": "Live feed for this server",
+    "message": "এই সার্ভারের লাইভ ফিড"
+  },
+  "column.firehose_singular": {
+    "source": "Live feed",
+    "message": "লাইভ ফিড"
+  },
+  "column.list_members": {
+    "source": "Manage list members",
+    "message": "তালিকার সদস্য পরিচালনা করুন"
+  },
+  "column.other_collections": {
+    "source": "Collections by {name}",
+    "message": "{name}-এর সংগ্রহ"
+  },
+  "column.your_collections": {
+    "source": "Your Collections",
+    "message": "আপনার সংগ্রহ"
+  },
+  "combobox.close_results": {
+    "source": "Close results",
+    "message": "ফলাফল বন্ধ করুন"
+  },
+  "combobox.loading": {
+    "source": "Loading",
+    "message": "লোড হচ্ছে"
+  },
+  "combobox.no_results_found": {
+    "source": "No results for this search",
+    "message": "এই অনুসন্ধানে কোনো ফল পাওয়া যায়নি"
+  },
+  "combobox.open_results": {
+    "source": "Open results",
+    "message": "ফলাফল খুলুন"
+  },
+  "combobox.results_available": {
+    "source": "{count, plural, one {# suggestion} other {# suggestions}} available. Use up and down arrow keys to navigate. Press Enter key to select.",
+    "message": "{count, plural, other {#টি পরামর্শ}} আছে। ওপর ও নিচের তীরচিহ্ন দিয়ে এগোন। বেছে নিতে Enter চাপুন।"
+  },
+  "compose_form.lock_disclaimer": {
+    "source": "Your account is not {locked}. Anyone can follow you to view your follower-only posts.",
+    "message": "আপনার অ্যাকাউন্ট {locked} নয়। যে কেউ আপনাকে অনুসরণ করে শুধু অনুসারীদের জন্য দেওয়া পোস্ট দেখতে পারবেন।"
+  },
+  "compose_form.poll.multiple": {
+    "source": "Multiple choice",
+    "message": "একাধিক বিকল্প"
+  },
+  "compose_form.poll.option_placeholder": {
+    "source": "Option {number}",
+    "message": "বিকল্প {number}"
+  },
+  "compose_form.poll.single": {
+    "source": "Single choice",
+    "message": "একটি বিকল্প"
+  },
+  "compose_form.poll.type": {
+    "source": "Style",
+    "message": "ধরন"
+  },
+  "compose_form.publish": {
+    "source": "Post",
+    "message": "পোস্ট করুন"
+  },
+  "compose_form.reply": {
+    "source": "Reply",
+    "message": "উত্তর দিন"
+  },
+  "compose_form.save_changes": {
+    "source": "Update",
+    "message": "হালনাগাদ করুন"
+  },
+  "compose_form.spoiler_placeholder": {
+    "source": "Content warning (optional)",
+    "message": "বিষয়বস্তুর সতর্কতা (ঐচ্ছিক)"
+  },
+  "compose.error.blank_post": {
+    "source": "Post can't be blank.",
+    "message": "পোস্ট খালি রাখা যাবে না।"
+  },
+  "confirmations.delete_collection.confirm": {
+    "source": "Delete",
+    "message": "মুছে ফেলুন"
+  },
+  "confirmations.delete_collection.message": {
+    "source": "This action cannot be undone.",
+    "message": "এই কাজটি পূর্বাবস্থায় ফেরানো যাবে না।"
+  },
+  "confirmations.delete_collection.title": {
+    "source": "Delete \"{name}\"?",
+    "message": "“{name}” মুছে ফেলবেন?"
+  },
+  "confirmations.delete_list.title": {
+    "source": "Delete list?",
+    "message": "তালিকা মুছে ফেলবেন?"
+  },
+  "confirmations.delete.title": {
+    "source": "Delete post?",
+    "message": "পোস্ট মুছে ফেলবেন?"
+  },
+  "confirmations.discard_draft.confirm": {
+    "source": "Discard and continue",
+    "message": "বাতিল করে এগিয়ে যান"
+  },
+  "confirmations.discard_draft.edit.cancel": {
+    "source": "Resume editing",
+    "message": "সম্পাদনা চালিয়ে যান"
+  },
+  "confirmations.discard_draft.edit.message": {
+    "source": "Continuing will discard any changes you have made to the post you are currently editing.",
+    "message": "এগিয়ে গেলে বর্তমানে সম্পাদনা করা পোস্টের পরিবর্তনগুলো বাদ যাবে।"
+  },
+  "confirmations.discard_draft.edit.title": {
+    "source": "Discard changes to your post?",
+    "message": "পোস্টের পরিবর্তনগুলো বাদ দেবেন?"
+  },
+  "confirmations.discard_draft.post.cancel": {
+    "source": "Resume draft",
+    "message": "খসড়ায় ফিরে যান"
+  },
+  "confirmations.discard_draft.post.message": {
+    "source": "Continuing will discard the post you are currently composing.",
+    "message": "এগিয়ে গেলে বর্তমানে লেখা পোস্টটি বাদ যাবে।"
+  },
+  "confirmations.discard_draft.post.title": {
+    "source": "Discard your draft post?",
+    "message": "পোস্টের খসড়া বাতিল করবেন?"
+  },
+  "confirmations.follow_to_list.confirm": {
+    "source": "Follow and add to list",
+    "message": "অনুসরণ করে তালিকায় যোগ করুন"
+  },
+  "confirmations.follow_to_list.message": {
+    "source": "You need to be following {name} to add them to a list.",
+    "message": "{name}-কে তালিকায় যোগ করতে আগে তাঁকে অনুসরণ করতে হবে।"
+  },
+  "confirmations.follow_to_list.title": {
+    "source": "Follow user?",
+    "message": "ব্যবহারকারীকে অনুসরণ করবেন?"
+  },
+  "confirmations.hide_featured_tab.confirm": {
+    "source": "Hide tab",
+    "message": "ট্যাব লুকান"
+  },
+  "confirmations.hide_featured_tab.intro": {
+    "source": "You can change this at any time under <i>Edit profile > Profile tab settings</i>.",
+    "message": "<i>প্রোফাইল সম্পাদনা > প্রোফাইল ট্যাবের সেটিংস</i> থেকে এটি যেকোনো সময় বদলাতে পারবেন।"
+  },
+  "confirmations.hide_featured_tab.message": {
+    "source": "This will hide the tab for users on {serverName} and other servers running the latest version of Mastodon. Other displays may vary.",
+    "message": "{serverName} এবং Mastodon-এর সর্বশেষ সংস্করণ চালানো অন্যান্য সার্ভারের ব্যবহারকারীদের কাছ থেকে ট্যাবটি লুকানো হবে। অন্য সার্ভারে ভিন্নভাবে দেখা যেতে পারে।"
+  },
+  "confirmations.hide_featured_tab.title": {
+    "source": "Hide \"Featured\" tab?",
+    "message": "“বাছাই করা” ট্যাব লুকাবেন?"
+  },
+  "confirmations.logout.title": {
+    "source": "Log out?",
+    "message": "লগ আউট করবেন?"
+  },
+  "confirmations.missing_alt_text.confirm": {
+    "source": "Add alt text",
+    "message": "বিকল্প লেখা যোগ করুন"
+  },
+  "confirmations.missing_alt_text.message": {
+    "source": "Your post contains media without alt text. Adding descriptions helps make your content accessible to more people.",
+    "message": "আপনার পোস্টের মিডিয়ায় বিকল্প লেখা নেই। বর্ণনা যোগ করলে আরও বেশি মানুষ আপনার পোস্টের বিষয়বস্তু বুঝতে পারবেন।"
+  },
+  "confirmations.missing_alt_text.secondary": {
+    "source": "Post anyway",
+    "message": "তবুও পোস্ট করুন"
+  },
+  "confirmations.missing_alt_text.title": {
+    "source": "Add alt text?",
+    "message": "বিকল্প লেখা যোগ করবেন?"
+  },
+  "confirmations.private_quote_notify.cancel": {
+    "source": "Back to editing",
+    "message": "সম্পাদনায় ফিরে যান"
+  },
+  "confirmations.private_quote_notify.confirm": {
+    "source": "Publish post",
+    "message": "পোস্ট প্রকাশ করুন"
+  },
+  "confirmations.private_quote_notify.do_not_show_again": {
+    "source": "Don't show me this message again",
+    "message": "এই বার্তাটি আবার দেখাবেন না"
+  },
+  "confirmations.private_quote_notify.message": {
+    "source": "The person you are quoting and other mentions will be notified and will be able to view your post, even if they're not following you.",
+    "message": "যাঁর পোস্ট উদ্ধৃত করছেন ও যাঁদের উল্লেখ করেছেন, সবাই বিজ্ঞপ্তি পাবেন এবং তাঁরা আপনাকে অনুসরণ না করলেও পোস্টটি দেখতে পারবেন।"
+  },
+  "confirmations.private_quote_notify.title": {
+    "source": "Share with followers and mentioned users?",
+    "message": "অনুসারী ও উল্লেখ করা ব্যবহারকারীদের সঙ্গে শেয়ার করবেন?"
+  },
+  "confirmations.quiet_post_quote_info.dismiss": {
+    "source": "Don't remind me again",
+    "message": "আবার মনে করিয়ে দেবেন না"
+  },
+  "confirmations.quiet_post_quote_info.got_it": {
+    "source": "Got it",
+    "message": "বুঝেছি"
+  },
+  "confirmations.quiet_post_quote_info.message": {
+    "source": "When quoting a quiet public post, your post will be hidden from trending timelines.",
+    "message": "আপনি কম দৃশ্যমান কোনো সর্বজনীন পোস্ট উদ্ধৃত করলে আপনার পোস্টটিও ট্রেন্ডিং টাইমলাইনে দেখা যাবে না।"
+  },
+  "confirmations.quiet_post_quote_info.title": {
+    "source": "Quoting quiet public posts",
+    "message": "কম দৃশ্যমান সর্বজনীন পোস্ট উদ্ধৃত করা"
+  },
+  "confirmations.redraft.message": {
+    "source": "Are you sure you want to delete this post and re-draft it? Favorites and boosts will be lost, and replies to the original post will be orphaned.",
+    "message": "আপনি কি নিশ্চিত যে পোস্টটি মুছে আবার খসড়া বানাতে চান? আগের পছন্দ ও বুস্ট হারিয়ে যাবে। মূল পোস্টের জবাবগুলোও নতুন পোস্টের সঙ্গে যুক্ত থাকবে না।"
+  },
+  "confirmations.redraft.title": {
+    "source": "Delete & redraft post?",
+    "message": "পোস্ট মুছে আবার খসড়া বানাবেন?"
+  },
+  "confirmations.remove_from_followers.confirm": {
+    "source": "Remove follower",
+    "message": "অনুসারী সরান"
+  },
+  "confirmations.remove_from_followers.message": {
+    "source": "{name} will stop following you. Are you sure you want to proceed?",
+    "message": "{name} আর আপনাকে অনুসরণ করবেন না। আপনি কি নিশ্চিত যে এগিয়ে যেতে চান?"
+  },
+  "confirmations.remove_from_followers.title": {
+    "source": "Remove follower?",
+    "message": "অনুসারী সরাবেন?"
+  },
+  "confirmations.revoke_collection_inclusion.confirm": {
+    "source": "Remove me",
+    "message": "আমাকে সরান"
+  },
+  "confirmations.revoke_collection_inclusion.message": {
+    "source": "The curator won't be able to re-add you to this collection for 24 hours. To prevent them from adding you to collections permanently, you can block them.",
+    "message": "সংগ্রহের পরিচালনাকারী ২৪ ঘণ্টার জন্য আপনাকে এই সংগ্রহে আবার যোগ করতে পারবেন না। তিনি যেন আর কখনো আপনাকে কোনো সংগ্রহে যোগ করতে না পারেন, তার জন্য তাঁকে ব্লক করতে পারেন।"
+  },
+  "confirmations.revoke_collection_inclusion.title": {
+    "source": "Remove yourself from this collection?",
+    "message": "এই সংগ্রহ থেকে নিজেকে সরাবেন?"
+  },
+  "confirmations.revoke_quote.confirm": {
+    "source": "Remove post",
+    "message": "পোস্ট সরান"
+  },
+  "confirmations.revoke_quote.message": {
+    "source": "This action cannot be undone.",
+    "message": "এই কাজটি পূর্বাবস্থায় ফেরানো যাবে না।"
+  },
+  "confirmations.revoke_quote.title": {
+    "source": "Remove post?",
+    "message": "পোস্ট সরাবেন?"
+  },
+  "confirmations.unblock.confirm": {
+    "source": "Unblock",
+    "message": "আনব্লক করুন"
+  },
+  "confirmations.unblock.title": {
+    "source": "Unblock {name}?",
+    "message": "{name}-এর ব্লক খুলবেন?"
+  },
+  "confirmations.unfollow.title": {
+    "source": "Unfollow {name}?",
+    "message": "{name}-কে অনুসরণ করা বন্ধ করবেন?"
+  },
+  "confirmations.withdraw_request.confirm": {
+    "source": "Withdraw request",
+    "message": "অনুরোধ প্রত্যাহার করুন"
+  },
+  "confirmations.withdraw_request.title": {
+    "source": "Withdraw request to follow {name}?",
+    "message": "{name}-কে অনুসরণের অনুরোধ প্রত্যাহার করবেন?"
+  },
+  "content_warning.hide": {
+    "source": "Hide post",
+    "message": "পোস্ট লুকান"
+  },
+  "content_warning.show": {
+    "source": "Show anyway",
+    "message": "তবুও দেখান"
+  },
+  "content_warning.show_more": {
+    "source": "Show more",
+    "message": "আরও দেখান"
+  },
+  "content_warning.show_short": {
+    "source": "Show",
+    "message": "দেখান"
+  },
+  "copy_icon_button.copied": {
+    "source": "Copied to clipboard",
+    "message": "ক্লিপবোর্ডে কপি করা হয়েছে"
+  },
+  "copy_icon_button.copy_this_text": {
+    "source": "Copy link to clipboard",
+    "message": "লিংক ক্লিপবোর্ডে কপি করুন"
+  },
+  "custom_homepage.about": {
+    "source": "About",
+    "message": "সম্পর্কে"
+  },
+  "custom_homepage.about_this_server": {
+    "source": "About this server",
+    "message": "এই সার্ভারের পরিচয়"
+  },
+  "custom_homepage.administered_by": {
+    "source": "Administered by",
+    "message": "পরিচালনায়"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "যোগাযোগ:"
+  },
+  "custom_homepage.latest_activity": {
+    "source": "Latest activity",
+    "message": "সাম্প্রতিক কার্যকলাপ"
+  },
+  "custom_homepage.these_are_the_latest_posts": {
+    "source": "These are the latest 40 posts from accounts on this server.",
+    "message": "এগুলো এই সার্ভারের অ্যাকাউন্টগুলোর সর্বশেষ ৪০টি পোস্ট।"
+  },
+  "dismissable_banner.community_timeline": {
+    "source": "These are the most recent public posts from people whose accounts are hosted by {domain}.",
+    "message": "এগুলো {domain}-এ থাকা অ্যাকাউন্টগুলোর সর্বশেষ সর্বজনীন পোস্ট।"
+  },
+  "dismissable_banner.public_timeline": {
+    "source": "These are the most recent public posts from people on the fediverse that people on {domain} follow.",
+    "message": "এগুলো ফেডিভার্সের সেই ব্যবহারকারীদের সর্বশেষ সর্বজনীন পোস্ট, যাঁদের {domain}-এর ব্যবহারকারীরা অনুসরণ করেন।"
+  },
+  "domain_block_modal.block": {
+    "source": "Block server",
+    "message": "সার্ভার ব্লক করুন"
+  },
+  "domain_block_modal.block_account_instead": {
+    "source": "Block @{name} instead",
+    "message": "তার বদলে @{name}-কে ব্লক করুন"
+  },
+  "domain_block_modal.they_can_interact_with_old_posts": {
+    "source": "People from this server can interact with your old posts.",
+    "message": "এই সার্ভারের লোকজন আপনার পুরোনো পোস্টের সঙ্গে যোগাযোগ করতে পারবেন।"
+  },
+  "domain_block_modal.they_cant_follow": {
+    "source": "Nobody from this server can follow you.",
+    "message": "এই সার্ভারের কেউ আপনাকে অনুসরণ করতে পারবেন না।"
+  },
+  "domain_block_modal.they_wont_know": {
+    "source": "They won't know they've been blocked.",
+    "message": "তাঁরা জানতে পারবেন না যে তাঁদের ব্লক করা হয়েছে।"
+  },
+  "domain_block_modal.title": {
+    "source": "Block domain?",
+    "message": "ডোমেইন ব্লক করবেন?"
+  },
+  "domain_block_modal.you_will_lose_num_followers": {
+    "source": "You will lose {followersCount, plural, one {{followersCountDisplay} follower} other {{followersCountDisplay} followers}} and {followingCount, plural, one {{followingCountDisplay} person you follow} other {{followingCountDisplay} people you follow}}.",
+    "message": "আপনি {followersCount, plural, other {{followersCountDisplay} জন অনুসারী}} এবং আপনার অনুসরণ করা {followingCount, plural, other {{followingCountDisplay} জনকে}} হারাবেন।"
+  },
+  "domain_block_modal.you_will_lose_relationships": {
+    "source": "You will lose all followers and people you follow from this server.",
+    "message": "এই সার্ভারে থাকা আপনার সব অনুসারী ও আপনার অনুসরণ করা সব ব্যবহারকারী তালিকা থেকে সরে যাবেন।"
+  },
+  "domain_block_modal.you_wont_see_posts": {
+    "source": "You won't see posts or notifications from users on this server.",
+    "message": "এই সার্ভারের ব্যবহারকারীদের পোস্ট বা বিজ্ঞপ্তি দেখতে পাবেন না।"
+  },
+  "dropdown.empty": {
+    "source": "Select an option",
+    "message": "একটি বিকল্প বেছে নিন"
+  },
+  "email_subscriptions.email": {
+    "source": "Email",
+    "message": "ইমেইল"
+  },
+  "email_subscriptions.form.action": {
+    "source": "Subscribe",
+    "message": "সাবস্ক্রাইব করুন"
+  },
+  "email_subscriptions.form.bottom": {
+    "source": "Get posts in your inbox without creating a Mastodon account. Unsubscribe at any time. For more information, refer to the <a>Privacy Policy</a>.",
+    "message": "Mastodon অ্যাকাউন্ট না খুলেই ইনবক্সে পোস্ট পান। যেকোনো সময় সাবস্ক্রিপশন বাতিল করুন। বিস্তারিত জানতে <a>গোপনীয়তা নীতি</a> দেখুন।"
+  },
+  "email_subscriptions.form.title": {
+    "source": "Sign up for email updates from {name}",
+    "message": "{name}-এর খবর ইমেইলে পেতে নিবন্ধন করুন"
+  },
+  "email_subscriptions.submitted.lead": {
+    "source": "Check your inbox for an email to finish signing up for email updates.",
+    "message": "ইমেইল পাওয়ার নিবন্ধন শেষ করতে ইনবক্সে পাঠানো ইমেইলটি দেখুন।"
+  },
+  "email_subscriptions.submitted.title": {
+    "source": "One more step",
+    "message": "আর একটি ধাপ"
+  },
+  "email_subscriptions.validation.email.blocked": {
+    "source": "Blocked email provider",
+    "message": "ইমেইল প্রদানকারীকে ব্লক করা হয়েছে"
+  },
+  "email_subscriptions.validation.email.invalid": {
+    "source": "Invalid email address",
+    "message": "ইমেইল ঠিকানা সঠিক নয়"
+  },
+  "empty_column.account_featured_self.no_collections_button": {
+    "source": "Create a collection",
+    "message": "একটি সংগ্রহ তৈরি করুন"
+  },
+  "empty_column.account_featured_self.no_collections_hide_tab": {
+    "source": "Hide this tab instead",
+    "message": "তার বদলে এই ট্যাবটি লুকান"
+  },
+  "empty_column.account_featured_self.showcase_accounts": {
+    "source": "Showcase your favorite accounts",
+    "message": "আপনার প্রিয় অ্যাকাউন্টগুলো তুলে ধরুন"
+  },
+  "empty_column.account_featured_self.showcase_accounts_desc": {
+    "source": "Collections are curated lists of accounts to help others discover more of the Fediverse.",
+    "message": "সংগ্রহ হলো হাতে বেছে নেওয়া অ্যাকাউন্টের তালিকা, যা অন্যদের আরও ফেডিভার্স অ্যাকাউন্ট খুঁজে পেতে সাহায্য করে।"
+  },
+  "empty_column.account_featured_unknown.other": {
+    "source": "This account hasn’t featured anything yet.",
+    "message": "এই অ্যাকাউন্টটি এখনো কিছু তুলে ধরেনি।"
+  },
+  "empty_column.account_featured.other": {
+    "source": "{acct} has not featured anything yet.",
+    "message": "{acct} এখনো কিছু তুলে ধরেননি।"
+  },
+  "empty_column.account_hides_collections": {
+    "source": "This user has chosen to not make this information available",
+    "message": "এই ব্যবহারকারী এই তথ্য দেখাতে চান না"
+  },
+  "empty_column.account_suspended": {
+    "source": "Account suspended",
+    "message": "অ্যাকাউন্ট স্থগিত"
+  },
+  "empty_column.collections": {
+    "source": "{acct} has not created any collections yet.",
+    "message": "{acct} এখনো কোনো সংগ্রহ তৈরি করেননি।"
+  },
+  "empty_column.collections_self": {
+    "source": "You have not created any collections yet.",
+    "message": "আপনি এখনো কোনো সংগ্রহ তৈরি করেননি।"
+  },
+  "empty_column.collections.featured_in": {
+    "source": "You have not been added to any collections yet.",
+    "message": "আপনাকে এখনো কোনো সংগ্রহে যোগ করা হয়নি।"
+  },
+  "empty_column.collections.featured_in_undiscoverable": {
+    "source": "In order for people to add you to collections, you need to allow featuring in discovery experiences from <link>Preferences > Privacy and reach</link>",
+    "message": "অন্যরা যেন আপনাকে সংগ্রহে যোগ করতে পারেন, তার জন্য <link>পছন্দসমূহ > গোপনীয়তা ও পৌঁছ</link>-এ পরামর্শে তুলে ধরার অনুমতি দিন।"
+  },
+  "empty_column.direct": {
+    "source": "You don't have any private mentions yet. When you send or receive one, it will show up here.",
+    "message": "এখনো আপনার কোনো ব্যক্তিগত উল্লেখ নেই। কোনো ব্যক্তিগত উল্লেখ পাঠালে বা পেলে তা এখানে দেখা যাবে।"
+  },
+  "empty_column.disabled_feed": {
+    "source": "This feed has been disabled by your server administrators.",
+    "message": "আপনার সার্ভারের প্রশাসকেরা এই ফিডটি বন্ধ করেছেন।"
+  },
+  "empty_column.explore_statuses": {
+    "source": "Nothing is trending right now. Check back later!",
+    "message": "এখন ট্রেন্ডিং কিছু নেই। পরে আবার দেখুন!"
+  },
+  "empty_column.favourited_statuses": {
+    "source": "You don't have any favorite posts yet. When you favorite one, it will show up here.",
+    "message": "আপনার কোনো পছন্দের পোস্ট নেই। কোনো পোস্ট পছন্দ করলে তা এখানে দেখা যাবে।"
+  },
+  "empty_column.favourites": {
+    "source": "No one has favorited this post yet. When someone does, they will show up here.",
+    "message": "কেউ এখনো এই পোস্টটি পছন্দ করেননি। কেউ পছন্দ করলে তাঁকে এখানে দেখা যাবে।"
+  },
+  "empty_column.followed_tags": {
+    "source": "You have not followed any hashtags yet. When you do, they will show up here.",
+    "message": "আপনি এখনো কোনো হ্যাশট্যাগ অনুসরণ করেননি। অনুসরণ করলে সেগুলো এখানে দেখা যাবে।"
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up.",
+    "message": "আপনার হোম টাইমলাইন খালি! এটি ভরতে আরও মানুষকে অনুসরণ করুন।"
+  },
+  "empty_column.notification_requests": {
+    "source": "All clear! There is nothing here. When you receive new notifications, they will appear here according to your settings.",
+    "message": "সব পরিষ্কার! এখানে এখন কিছু নেই। নতুন বিজ্ঞপ্তি এলে আপনার সেটিংস অনুযায়ী এখানে দেখা যাবে।"
+  },
+  "empty_state.no_results": {
+    "source": "No results",
+    "message": "কোনো ফলাফল নেই"
+  },
+  "error.no_hashtag_feed_access": {
+    "source": "Join or log in to view and follow this hashtag.",
+    "message": "হ্যাশট্যাগটি দেখতে ও অনুসরণ করতে নিবন্ধন করুন বা লগ ইন করুন।"
+  },
+  "error.unexpected_crash.explanation_addons": {
+    "source": "This page could not be displayed correctly. This error is likely caused by a browser add-on or automatic translation tools.",
+    "message": "এই পৃষ্ঠাটি ঠিকমতো দেখানো যাচ্ছে না। ব্রাউজারের কোনো অ্যাড-অন বা স্বয়ংক্রিয় অনুবাদ টুল থেকে এই সমস্যা হয়ে থাকতে পারে।"
+  },
+  "error.unexpected_crash.next_steps_addons": {
+    "source": "Try disabling them and refreshing the page. If that does not help, you may still be able to use Mastodon through a different browser or native app.",
+    "message": "সেগুলো বন্ধ করে পৃষ্ঠাটি আবার লোড করুন। তাতেও কাজ না হলে অন্য ব্রাউজার বা নিজস্ব অ্যাপ দিয়ে Mastodon ব্যবহার করতে পারেন।"
+  },
+  "explore.title": {
+    "source": "Trending",
+    "message": "ট্রেন্ডিং"
+  },
+  "featured_carousel.current": {
+    "source": "<sr>Post</sr> {current, number} / {max, number}",
+    "message": "<sr>পোস্ট</sr> {current, number} / {max, number}"
+  },
+  "featured_carousel.header": {
+    "source": "{count, plural, one {Pinned Post} other {Pinned Posts}}",
+    "message": "{count, plural, one {পিন করা পোস্ট} other {পিন করা পোস্টগুলো}}"
+  },
+  "featured_carousel.slide": {
+    "source": "Post {current, number} of {max, number}",
+    "message": "পোস্ট {current, number} / {max, number}"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "featured_tags.suggestions": {
+    "source": "Lately you’ve posted about {items}. Add these as featured hashtags?",
+    "message": "ইদানীং আপনি {items} নিয়ে পোস্ট করেছেন। এগুলো বাছাই করা হ্যাশট্যাগে যোগ করবেন?"
+  },
+  "featured_tags.suggestions.add": {
+    "source": "Add",
+    "message": "যোগ করুন"
+  },
+  "featured_tags.suggestions.added": {
+    "source": "Manage your featured hashtags at any time under <link>Edit Profile > Featured hashtags</link>.",
+    "message": "<link>প্রোফাইল সম্পাদনা > বাছাই করা হ্যাশট্যাগ</link>-এ যেকোনো সময় আপনার বাছাই করা হ্যাশট্যাগ পরিচালনা করুন।"
+  },
+  "featured_tags.suggestions.dismiss": {
+    "source": "No thanks",
+    "message": "না, ধন্যবাদ"
+  },
+  "filter_modal.added.context_mismatch_explanation": {
+    "source": "This filter category does not apply to the context in which you have accessed this post. If you want the post to be filtered in this context too, you will have to edit the filter.",
+    "message": "আপনি যেখান থেকে এই পোস্টটি খুলেছেন, সেই ক্ষেত্রে এই ফিল্টারের বিভাগ প্রযোজ্য নয়। সেখানেও পোস্টটি ফিল্টার করতে চাইলে ফিল্টারটি সম্পাদনা করতে হবে।"
+  },
+  "filter_modal.added.context_mismatch_title": {
+    "source": "Context mismatch!",
+    "message": "ফিল্টারের ক্ষেত্র মিলছে না!"
+  },
+  "filter_modal.added.expired_explanation": {
+    "source": "This filter category has expired, you will need to change the expiration date for it to apply.",
+    "message": "এই ফিল্টার বিভাগের মেয়াদ শেষ হয়ে গেছে। এটি আবার প্রয়োগ করতে মেয়াদ শেষের তারিখ বদলাতে হবে।"
+  },
+  "filter_modal.added.expired_title": {
+    "source": "Expired filter!",
+    "message": "ফিল্টারের মেয়াদ শেষ!"
+  },
+  "filter_modal.added.review_and_configure": {
+    "source": "To review and further configure this filter category, go to the {settings_link}.",
+    "message": "এই ফিল্টারের বিভাগ দেখতে ও আরও সেটিংস বদলাতে {settings_link} খুলুন।"
+  },
+  "filter_modal.added.review_and_configure_title": {
+    "source": "Filter settings",
+    "message": "ফিল্টার সেটিংস"
+  },
+  "filter_modal.added.settings_link": {
+    "source": "settings page",
+    "message": "সেটিংস পৃষ্ঠা"
+  },
+  "filter_modal.added.short_explanation": {
+    "source": "This post has been added to the following filter category: {title}.",
+    "message": "পোস্টটি এই ফিল্টারের বিভাগে যোগ করা হয়েছে: {title}।"
+  },
+  "filter_modal.added.title": {
+    "source": "Filter added!",
+    "message": "ফিল্টার যোগ করা হয়েছে!"
+  },
+  "filter_modal.select_filter.context_mismatch": {
+    "source": "does not apply to this context",
+    "message": "এই ক্ষেত্রে প্রযোজ্য নয়"
+  },
+  "filter_modal.select_filter.prompt_new": {
+    "source": "New category: {name}",
+    "message": "নতুন বিভাগ: {name}"
+  },
+  "filter_modal.select_filter.search": {
+    "source": "Search or create",
+    "message": "খুঁজুন বা তৈরি করুন"
+  },
+  "filter_modal.select_filter.subtitle": {
+    "source": "Use an existing category or create a new one",
+    "message": "পুরোনো বিভাগ ব্যবহার করুন বা নতুন বিভাগ তৈরি করুন"
+  },
+  "filter_modal.select_filter.title": {
+    "source": "Filter this post",
+    "message": "এই পোস্ট ফিল্টার করুন"
+  },
+  "filter_modal.title.status": {
+    "source": "Filter a post",
+    "message": "পোস্ট ফিল্টার করুন"
+  },
+  "filter_warning.matches_filter": {
+    "source": "Matches filter “<span>{title}</span>”",
+    "message": "“<span>{title}</span>” ফিল্টারের সঙ্গে মেলে"
+  },
+  "filtered_notifications_banner.pending_requests": {
+    "source": "From {count, plural, =0 {no one} one {one person} other {# people}} you may know",
+    "message": "আপনার পরিচিত হতে পারেন এমন {count, plural, =0 {কারও কাছ থেকে নয়} one {একজনের কাছ থেকে} other {# জনের কাছ থেকে}}"
+  },
+  "filtered_notifications_banner.title": {
+    "source": "Filtered notifications",
+    "message": "ফিল্টার করা বিজ্ঞপ্তি"
+  },
+  "firehose.remote": {
+    "source": "Other servers",
+    "message": "অন্য সার্ভার"
+  },
+  "follow_suggestions.curated_suggestion": {
+    "source": "Staff pick",
+    "message": "কর্মীদের পছন্দ"
+  },
+  "follow_suggestions.dismiss": {
+    "source": "Don't show again",
+    "message": "আবার দেখাবেন না"
+  },
+  "follow_suggestions.featured_longer": {
+    "source": "Hand-picked by the {domain} team",
+    "message": "{domain}-এর দলের বেছে নেওয়া"
+  },
+  "follow_suggestions.friends_of_friends_longer": {
+    "source": "Popular among people you follow",
+    "message": "আপনি যাঁদের অনুসরণ করেন তাঁদের মধ্যে জনপ্রিয়"
+  },
+  "follow_suggestions.hints.featured": {
+    "source": "This profile has been hand-picked by the {domain} team.",
+    "message": "{domain}-এর দল এই প্রোফাইলটি বেছে নিয়েছে।"
+  },
+  "follow_suggestions.hints.friends_of_friends": {
+    "source": "This profile is popular among the people you follow.",
+    "message": "এই প্রোফাইলটি আপনি যাঁদের অনুসরণ করেন তাঁদের মধ্যে জনপ্রিয়।"
+  },
+  "follow_suggestions.hints.most_followed": {
+    "source": "This profile is one of the most followed on {domain}.",
+    "message": "{domain}-এ সবচেয়ে বেশি অনুসারী রয়েছে এমন প্রোফাইলগুলোর একটি।"
+  },
+  "follow_suggestions.hints.most_interactions": {
+    "source": "This profile has been recently getting a lot of attention on {domain}.",
+    "message": "সম্প্রতি {domain}-এ এই প্রোফাইলটি অনেকের নজর কেড়েছে।"
+  },
+  "follow_suggestions.hints.similar_to_recently_followed": {
+    "source": "This profile is similar to the profiles you have most recently followed.",
+    "message": "আপনি সম্প্রতি যেসব প্রোফাইল অনুসরণ করেছেন, এটি সেগুলোর মতো।"
+  },
+  "follow_suggestions.personalized_suggestion": {
+    "source": "Personalized suggestion",
+    "message": "আপনার জন্য পরামর্শ"
+  },
+  "follow_suggestions.popular_suggestion": {
+    "source": "Popular suggestion",
+    "message": "জনপ্রিয় পরামর্শ"
+  },
+  "follow_suggestions.popular_suggestion_longer": {
+    "source": "Popular on {domain}",
+    "message": "{domain}-এ জনপ্রিয়"
+  },
+  "follow_suggestions.similar_to_recently_followed_longer": {
+    "source": "Similar to profiles you recently followed",
+    "message": "সম্প্রতি অনুসরণ করা প্রোফাইলের মতো"
+  },
+  "follow_suggestions.view_all": {
+    "source": "View all",
+    "message": "সব দেখুন"
+  },
+  "follow_suggestions.who_to_follow": {
+    "source": "Who to follow",
+    "message": "কাদের অনুসরণ করবেন"
+  },
+  "followed_tags": {
+    "source": "Followed hashtags",
+    "message": "অনুসরণ করা হ্যাশট্যাগ"
+  },
+  "followers.hide_other_followers": {
+    "source": "This user has chosen to not make their other followers visible",
+    "message": "এই ব্যবহারকারী অন্য অনুসারীদের দেখাতে চান না"
+  },
+  "followers.title": {
+    "source": "Following {name}",
+    "message": "{name}-এর অনুসারীরা"
+  },
+  "following.hide_other_following": {
+    "source": "This user has chosen to not make the rest of who they follow visible",
+    "message": "এই ব্যবহারকারী আর কাদের অনুসরণ করেন তা দেখাতে চান না"
+  },
+  "following.title": {
+    "source": "Followed by {name}",
+    "message": "{name} যাঁদের অনুসরণ করেন"
+  },
+  "footer.about_mastodon": {
+    "source": "About Mastodon",
+    "message": "Mastodon সম্পর্কে"
+  },
+  "footer.about_server": {
+    "source": "About {domain}",
+    "message": "{domain} সম্পর্কে"
+  },
+  "footer.about_this_server": {
+    "source": "About",
+    "message": "সম্পর্কে"
+  },
+  "footer.directory": {
+    "source": "Profiles directory",
+    "message": "প্রোফাইল নির্দেশিকা"
+  },
+  "footer.keyboard_shortcuts": {
+    "source": "Keyboard shortcuts",
+    "message": "কীবোর্ড শর্টকাট"
+  },
+  "footer.privacy_policy": {
+    "source": "Privacy policy",
+    "message": "গোপনীয়তা নীতি"
+  },
+  "footer.source_code": {
+    "source": "View source code",
+    "message": "সোর্স কোড দেখুন"
+  },
+  "footer.terms_of_service": {
+    "source": "Terms of service",
+    "message": "পরিষেবার শর্তাবলি"
+  },
+  "form_error.blank": {
+    "source": "Field cannot be blank.",
+    "message": "ঘর খালি রাখা যাবে না।"
+  },
+  "form_field.optional": {
+    "source": "(optional)",
+    "message": "(ঐচ্ছিক)"
+  },
+  "hashtag.admin_moderation": {
+    "source": "Open moderation interface for #{name}",
+    "message": "#{name}-এর নিয়ন্ত্রণ প্যানেল খুলুন"
+  },
+  "hashtag.browse": {
+    "source": "Browse posts in #{hashtag}",
+    "message": "#{hashtag} হ্যাশট্যাগের পোস্ট দেখুন"
+  },
+  "hashtag.browse_from_account": {
+    "source": "Browse posts from @{name} in #{hashtag}",
+    "message": "#{hashtag} হ্যাশট্যাগে @{name}-এর পোস্ট দেখুন"
+  },
+  "hashtag.counter_by_accounts": {
+    "source": "{count, plural, one {{counter} participant} other {{counter} participants}}",
+    "message": "{count, plural, other {{counter} জন অংশগ্রহণকারী}}"
+  },
+  "hashtag.counter_by_uses": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}}",
+    "message": "{count, plural, one {{counter}টি পোস্ট} other {{counter}টি পোস্ট}}"
+  },
+  "hashtag.counter_by_uses_today": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}} today",
+    "message": "আজ {count, plural, other {{counter}টি পোস্ট}}"
+  },
+  "hashtag.feature": {
+    "source": "Feature on profile",
+    "message": "প্রোফাইলে তুলে ধরুন"
+  },
+  "hashtag.follow": {
+    "source": "Follow hashtag",
+    "message": "হ্যাশট্যাগ অনুসরণ করুন"
+  },
+  "hashtag.mute": {
+    "source": "Mute #{hashtag}",
+    "message": "#{hashtag} মিউট করুন"
+  },
+  "hashtag.unfeature": {
+    "source": "Don't feature on profile",
+    "message": "প্রোফাইলে তুলে ধরবেন না"
+  },
+  "hashtag.unfollow": {
+    "source": "Unfollow hashtag",
+    "message": "হ্যাশট্যাগ অনুসরণ বন্ধ করুন"
+  },
+  "hashtags.and_other": {
+    "source": "…and {count, plural, other {# more}}",
+    "message": "…এবং আরও {count, plural, other {#টি}}"
+  },
+  "hints.profiles.followers_may_be_missing": {
+    "source": "Followers for this profile may be missing.",
+    "message": "এই প্রোফাইলের কিছু অনুসারী হয়তো এখানে দেখা যাচ্ছে না।"
+  },
+  "hints.profiles.follows_may_be_missing": {
+    "source": "Follows for this profile may be missing.",
+    "message": "এই প্রোফাইল যেসব অ্যাকাউন্ট অনুসরণ করে, তার কিছু হয়তো এখানে দেখা যাচ্ছে না।"
+  },
+  "hints.profiles.posts_may_be_missing": {
+    "source": "Some posts from this profile may be missing.",
+    "message": "এই প্রোফাইলের কিছু পোস্ট হয়তো এখানে দেখা যাচ্ছে না।"
+  },
+  "hints.profiles.see_more_followers": {
+    "source": "See more followers on {domain}",
+    "message": "{domain}-এ আরও অনুসারী দেখুন"
+  },
+  "hints.profiles.see_more_follows": {
+    "source": "See more follows on {domain}",
+    "message": "{domain}-এ অনুসরণ করা আরও অ্যাকাউন্ট দেখুন"
+  },
+  "hints.profiles.see_more_posts": {
+    "source": "See more posts on {domain}",
+    "message": "{domain}-এ আরও পোস্ট দেখুন"
+  },
+  "home.column_settings.show_quotes": {
+    "source": "Show quotes",
+    "message": "উদ্ধৃতি দেখান"
+  },
+  "home.pending_critical_update.body": {
+    "source": "Please update your Mastodon server as soon as possible!",
+    "message": "যত দ্রুত সম্ভব আপনার Mastodon সার্ভার হালনাগাদ করুন!"
+  },
+  "home.pending_critical_update.link": {
+    "source": "See updates",
+    "message": "হালনাগাদ দেখুন"
+  },
+  "home.pending_critical_update.title": {
+    "source": "Critical security update available!",
+    "message": "জরুরি নিরাপত্তা হালনাগাদ এসেছে!"
+  },
+  "ignore_notifications_modal.bots_title": {
+    "source": "Ignore notifications from bots?",
+    "message": "বটের বিজ্ঞপ্তি উপেক্ষা করবেন?"
+  },
+  "ignore_notifications_modal.disclaimer": {
+    "source": "Mastodon cannot inform users that you've ignored their notifications. Ignoring notifications will not stop the messages themselves from being sent.",
+    "message": "আপনি ব্যবহারকারীদের বিজ্ঞপ্তি উপেক্ষা করেছেন, Mastodon তাঁদের সেটা জানাতে পারে না। বিজ্ঞপ্তি উপেক্ষা করলেও বার্তা পাঠানো বন্ধ হবে না।"
+  },
+  "ignore_notifications_modal.filter_instead": {
+    "source": "Filter instead",
+    "message": "তার বদলে ফিল্টার করুন"
+  },
+  "ignore_notifications_modal.filter_to_act_users": {
+    "source": "You'll still be able to accept, reject, or report users",
+    "message": "আপনি তখনো ব্যবহারকারীদের গ্রহণ, প্রত্যাখ্যান বা প্রতিবেদন করতে পারবেন"
+  },
+  "ignore_notifications_modal.filter_to_avoid_confusion": {
+    "source": "Filtering helps avoid potential confusion",
+    "message": "ফিল্টার করলে বিভ্রান্তি কমে"
+  },
+  "ignore_notifications_modal.filter_to_review_separately": {
+    "source": "You can review filtered notifications separately",
+    "message": "ফিল্টার করা বিজ্ঞপ্তি আলাদাভাবে দেখতে পারবেন"
+  },
+  "ignore_notifications_modal.ignore": {
+    "source": "Ignore notifications",
+    "message": "বিজ্ঞপ্তি উপেক্ষা করুন"
+  },
+  "ignore_notifications_modal.limited_accounts_title": {
+    "source": "Ignore notifications from moderated accounts?",
+    "message": "নিয়ন্ত্রণে থাকা অ্যাকাউন্টগুলোর বিজ্ঞপ্তি উপেক্ষা করবেন?"
+  },
+  "ignore_notifications_modal.new_accounts_title": {
+    "source": "Ignore notifications from new accounts?",
+    "message": "নতুন অ্যাকাউন্টের বিজ্ঞপ্তি উপেক্ষা করবেন?"
+  },
+  "ignore_notifications_modal.not_followers_title": {
+    "source": "Ignore notifications from people not following you?",
+    "message": "যাঁরা আপনাকে অনুসরণ করেন না তাঁদের বিজ্ঞপ্তি উপেক্ষা করবেন?"
+  },
+  "ignore_notifications_modal.not_following_title": {
+    "source": "Ignore notifications from people you don't follow?",
+    "message": "আপনি যাঁদের অনুসরণ করেন না তাঁদের বিজ্ঞপ্তি উপেক্ষা করবেন?"
+  },
+  "ignore_notifications_modal.private_mentions_title": {
+    "source": "Ignore notifications from unsolicited Private Mentions?",
+    "message": "অনাকাঙ্ক্ষিত ব্যক্তিগত উল্লেখের বিজ্ঞপ্তি উপেক্ষা করবেন?"
+  },
+  "info_button.label": {
+    "source": "Help",
+    "message": "সাহায্য"
+  },
+  "info_button.what_is_alt_text": {
+    "source": "<h1>What is alt text?</h1> <p>Alt text provides image descriptions for people with vision impairments, low-bandwidth connections, or those seeking extra context.</p> <p>You can improve accessibility and understanding for everyone by writing clear, concise, and objective alt text.</p> <ul> <li>Capture important elements</li> <li>Summarize text in images</li> <li>Use regular sentence structure</li> <li>Avoid redundant information</li> <li>Focus on trends and key findings in complex visuals (like diagrams or maps)</li> </ul>",
+    "message": "<h1>বিকল্প লেখা কী?</h1><p>দৃষ্টিপ্রতিবন্ধী মানুষ, ধীর ইন্টারনেট ব্যবহারকারী, বা আরও প্রসঙ্গ জানতে চান এমন মানুষদের জন্য বিকল্প লেখায় ছবির বর্ণনা থাকে।</p><p>স্পষ্ট, সংক্ষিপ্ত ও নিরপেক্ষ বিকল্প লেখা ছবি সবার কাছে সহজে বুঝতে ও ব্যবহার করতে সাহায্য করে।</p><ul><li>গুরুত্বপূর্ণ বিষয়গুলো বর্ণনা করুন</li><li>ছবিতে থাকা লেখার সারাংশ দিন</li><li>স্বাভাবিক বাক্য গঠন ব্যবহার করুন</li><li>একই তথ্য বারবার দেবেন না</li><li>নকশা বা মানচিত্রের মতো জটিল ছবিতে প্রবণতা ও মূল বিষয়গুলো তুলে ধরুন</li></ul>"
+  },
+  "interaction_modal.action": {
+    "source": "To interact with {name}'s post, you need to sign into your account on whatever Mastodon server you use.",
+    "message": "{name}-এর পোস্টের সঙ্গে যোগাযোগ করতে আপনার নিজের Mastodon সার্ভারে লগ ইন করুন।"
+  },
+  "interaction_modal.action_follow": {
+    "source": "To follow {name}, you need to sign into your account on whatever Mastodon server you use.",
+    "message": "{name}-কে অনুসরণ করতে আপনার নিজের Mastodon সার্ভারে লগ ইন করুন।"
+  },
+  "interaction_modal.go": {
+    "source": "Go",
+    "message": "যান"
+  },
+  "interaction_modal.no_account_yet": {
+    "source": "Don't have an account yet?",
+    "message": "এখনো অ্যাকাউন্ট নেই?"
+  },
+  "interaction_modal.on_another_server": {
+    "source": "On a different server",
+    "message": "অন্য একটি সার্ভারে"
+  },
+  "interaction_modal.on_this_server": {
+    "source": "On this server",
+    "message": "এই সার্ভারে"
+  },
+  "interaction_modal.title": {
+    "source": "Sign in to continue",
+    "message": "এগিয়ে যেতে লগ ইন করুন"
+  },
+  "interaction_modal.username_prompt": {
+    "source": "E.g. {example}",
+    "message": "যেমন, {example}"
+  },
+  "intervals.full.days": {
+    "source": "{number, plural, one {# day} other {# days}}",
+    "message": "{number, plural, other {# দিন}}"
+  },
+  "keyboard_shortcuts.direct": {
+    "source": "Open private mentions column",
+    "message": "ব্যক্তিগত উল্লেখের কলাম খুলুন"
+  },
+  "keyboard_shortcuts.explore": {
+    "source": "Open trending timeline",
+    "message": "ট্রেন্ডিং টাইমলাইন খুলুন"
+  },
+  "keyboard_shortcuts.favourite": {
+    "source": "Favorite post",
+    "message": "পোস্টটি পছন্দ করুন"
+  },
+  "keyboard_shortcuts.favourites": {
+    "source": "Open favorites list",
+    "message": "পছন্দের তালিকা খুলুন"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.backspace": {
+    "source": "Backspace",
+    "message": "Backspace"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Enter"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "keyboard_shortcuts.keys.page_down": {
+    "source": "Page Down",
+    "message": "Page Down"
+  },
+  "keyboard_shortcuts.keys.page_up": {
+    "source": "Page Up",
+    "message": "Page Up"
+  },
+  "keyboard_shortcuts.load_more": {
+    "source": "Focus \"Load more\" button",
+    "message": "“আরও লোড করুন” বোতামে ফোকাস করুন"
+  },
+  "keyboard_shortcuts.quote": {
+    "source": "Quote post",
+    "message": "পোস্ট উদ্ধৃত করুন"
+  },
+  "keyboard_shortcuts.top": {
+    "source": "Move to top of list",
+    "message": "তালিকার প্রথমে যান"
+  },
+  "keyboard_shortcuts.translate": {
+    "source": "Translate a post",
+    "message": "একটি পোস্ট অনুবাদ করুন"
+  },
+  "learn_more_link.got_it": {
+    "source": "Got it",
+    "message": "বুঝেছি"
+  },
+  "learn_more_link.learn_more": {
+    "source": "Learn more",
+    "message": "আরও জানুন"
+  },
+  "lightbox.zoom_in": {
+    "source": "Zoom to actual size",
+    "message": "আসল আকারে বড় করুন"
+  },
+  "lightbox.zoom_out": {
+    "source": "Zoom to fit",
+    "message": "পর্দায় আঁটসাঁট করে দেখান"
+  },
+  "limited_account_hint.action": {
+    "source": "Show profile anyway",
+    "message": "তবুও প্রোফাইল দেখান"
+  },
+  "limited_account_hint.title": {
+    "source": "This profile or server has been hidden by the moderators of {domain}.",
+    "message": "{domain}-এর নিয়ন্ত্রণকারীরা এই প্রোফাইল বা সার্ভারটি লুকিয়েছেন।"
+  },
+  "link_preview.more_from_author": {
+    "source": "More from {name}",
+    "message": "{name}-এর আরও লেখা"
+  },
+  "link_preview.shares": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}}",
+    "message": "{count, plural, one {{counter}টি পোস্ট} other {{counter}টি পোস্ট}}"
+  },
+  "lists.add_member": {
+    "source": "Add",
+    "message": "যোগ করুন"
+  },
+  "lists.add_to_list": {
+    "source": "Add to list",
+    "message": "তালিকায় যোগ করুন"
+  },
+  "lists.add_to_lists": {
+    "source": "Add {name} to lists",
+    "message": "{name}-কে তালিকায় যোগ করুন"
+  },
+  "lists.create": {
+    "source": "Create",
+    "message": "তৈরি করুন"
+  },
+  "lists.create_a_list_to_organize": {
+    "source": "Create a new list to organize your Home feed",
+    "message": "আপনার হোম ফিড সাজাতে নতুন তালিকা তৈরি করুন"
+  },
+  "lists.create_list": {
+    "source": "Create list",
+    "message": "তালিকা তৈরি করুন"
+  },
+  "lists.done": {
+    "source": "Done",
+    "message": "সম্পন্ন"
+  },
+  "lists.exclusive": {
+    "source": "Hide members in Home",
+    "message": "হোমে সদস্যদের লুকান"
+  },
+  "lists.exclusive_hint": {
+    "source": "If someone is on this list, hide them in your Home feed to avoid seeing their posts twice.",
+    "message": "এই তালিকার সদস্যদের হোম ফিড থেকে লুকান, যাতে তাঁদের পোস্ট দুবার দেখতে না হয়।"
+  },
+  "lists.find_users_to_add": {
+    "source": "Find users to add",
+    "message": "যোগ করার জন্য ব্যবহারকারী খুঁজুন"
+  },
+  "lists.list_members_count": {
+    "source": "{count, plural, one {# member} other {# members}}",
+    "message": "{count, plural, other {# জন সদস্য}}"
+  },
+  "lists.list_name": {
+    "source": "List name",
+    "message": "তালিকার নাম"
+  },
+  "lists.new_list_name": {
+    "source": "New list name",
+    "message": "নতুন তালিকার নাম"
+  },
+  "lists.no_lists_yet": {
+    "source": "No lists yet.",
+    "message": "এখনো কোনো তালিকা নেই।"
+  },
+  "lists.no_members_yet": {
+    "source": "No members yet.",
+    "message": "এখনো কোনো সদস্য নেই।"
+  },
+  "lists.no_results_found": {
+    "source": "No results found.",
+    "message": "কোনো ফলাফল পাওয়া যায়নি।"
+  },
+  "lists.remove_member": {
+    "source": "Remove",
+    "message": "সরান"
+  },
+  "lists.replies_policy.followed": {
+    "source": "Any followed user",
+    "message": "অনুসরণ করা যেকোনো ব্যবহারকারী"
+  },
+  "lists.replies_policy.list": {
+    "source": "Members of the list",
+    "message": "এই তালিকার সদস্যরা"
+  },
+  "lists.save": {
+    "source": "Save",
+    "message": "সংরক্ষণ করুন"
+  },
+  "lists.search": {
+    "source": "Search",
+    "message": "অনুসন্ধান"
+  },
+  "lists.show_replies_to": {
+    "source": "Include replies from list members to",
+    "message": "তালিকার সদস্যদের উত্তর দেখান, যখন তাঁরা এই ব্যবহারকারীদের উত্তর দেন:"
+  },
+  "loading_indicator.label": {
+    "source": "Loading…",
+    "message": "লোড হচ্ছে…"
+  },
+  "media_gallery.hide": {
+    "source": "Hide",
+    "message": "লুকান"
+  },
+  "moved_to_account_banner.text": {
+    "source": "Your account {disabledAccount} is currently disabled because you moved to {movedToAccount}.",
+    "message": "আপনার অ্যাকাউন্ট {disabledAccount} এখন নিষ্ক্রিয়, কারণ আপনি {movedToAccount}-এ চলে গেছেন।"
+  },
+  "mute_modal.hide_from_notifications": {
+    "source": "Hide from notifications",
+    "message": "বিজ্ঞপ্তি থেকে লুকান"
+  },
+  "mute_modal.hide_options": {
+    "source": "Hide options",
+    "message": "বিকল্প লুকান"
+  },
+  "mute_modal.indefinite": {
+    "source": "Until I unmute them",
+    "message": "যতক্ষণ না মিউট তুলে নিচ্ছি"
+  },
+  "mute_modal.show_options": {
+    "source": "Show options",
+    "message": "বিকল্প দেখান"
+  },
+  "mute_modal.they_can_mention_and_follow": {
+    "source": "They can mention and follow you, but you won't see them.",
+    "message": "তাঁরা আপনাকে উল্লেখ ও অনুসরণ করতে পারবেন, তবে আপনি তাঁদের দেখতে পাবেন না।"
+  },
+  "mute_modal.they_wont_know": {
+    "source": "They won't know they've been muted.",
+    "message": "তাঁরা জানতে পারবেন না যে তাঁদের মিউট করা হয়েছে।"
+  },
+  "mute_modal.title": {
+    "source": "Mute user?",
+    "message": "এই ব্যবহারকারীকে মিউট করবেন?"
+  },
+  "mute_modal.you_wont_see_mentions": {
+    "source": "You won't see posts that mention them.",
+    "message": "যে পোস্টে তাঁদের উল্লেখ থাকবে, তা আপনি দেখতে পাবেন না।"
+  },
+  "mute_modal.you_wont_see_posts": {
+    "source": "They can still see your posts, but you won't see theirs.",
+    "message": "তাঁরা আপনার পোস্ট দেখতে পারবেন, কিন্তু আপনি তাঁদের পোস্ট দেখতে পাবেন না।"
+  },
+  "navigation_bar.account_settings": {
+    "source": "Password and security",
+    "message": "পাসওয়ার্ড ও নিরাপত্তা"
+  },
+  "navigation_bar.administration": {
+    "source": "Administration",
+    "message": "প্রশাসন"
+  },
+  "navigation_bar.advanced_interface": {
+    "source": "Open in advanced web interface",
+    "message": "উন্নত ওয়েব ইন্টারফেসে খুলুন"
+  },
+  "navigation_bar.automated_deletion": {
+    "source": "Automated post deletion",
+    "message": "পোস্ট স্বয়ংক্রিয়ভাবে মুছে ফেলা"
+  },
+  "navigation_bar.collections": {
+    "source": "Collections",
+    "message": "সংগ্রহ"
+  },
+  "navigation_bar.direct": {
+    "source": "Private mentions",
+    "message": "ব্যক্তিগত উল্লেখ"
+  },
+  "navigation_bar.followed_tags": {
+    "source": "Followed hashtags",
+    "message": "অনুসরণ করা হ্যাশট্যাগ"
+  },
+  "navigation_bar.import_export": {
+    "source": "Import and export",
+    "message": "আমদানি ও রপ্তানি"
+  },
+  "navigation_bar.live_feed_local": {
+    "source": "Live feed (local)",
+    "message": "লাইভ ফিড (স্থানীয়)"
+  },
+  "navigation_bar.live_feed_public": {
+    "source": "Live feed (public)",
+    "message": "লাইভ ফিড (সর্বজনীন)"
+  },
+  "navigation_bar.main": {
+    "source": "Main",
+    "message": "প্রধান"
+  },
+  "navigation_bar.moderation": {
+    "source": "Moderation",
+    "message": "নিয়ন্ত্রণ"
+  },
+  "navigation_bar.more": {
+    "source": "More",
+    "message": "আরও"
+  },
+  "navigation_bar.opened_in_classic_interface": {
+    "source": "Posts, accounts, and other specific pages are opened by default in the classic web interface.",
+    "message": "পোস্ট, অ্যাকাউন্ট ও বিশেষ কিছু পৃষ্ঠা ডিফল্টভাবে ক্লাসিক ওয়েব ইন্টারফেসে খোলে।"
+  },
+  "navigation_bar.privacy_and_reach": {
+    "source": "Privacy and reach",
+    "message": "গোপনীয়তা ও পৌঁছ"
+  },
+  "navigation_bar.search_trends": {
+    "source": "Search / Trending",
+    "message": "অনুসন্ধান / ট্রেন্ডিং"
+  },
+  "navigation_panel.collapse_followed_tags": {
+    "source": "Collapse followed hashtags menu",
+    "message": "অনুসরণ করা হ্যাশট্যাগের মেনু গুটিয়ে নিন"
+  },
+  "navigation_panel.collapse_lists": {
+    "source": "Collapse list menu",
+    "message": "তালিকার মেনু গুটিয়ে নিন"
+  },
+  "navigation_panel.expand_followed_tags": {
+    "source": "Expand followed hashtags menu",
+    "message": "অনুসরণ করা হ্যাশট্যাগের মেনু প্রসারিত করুন"
+  },
+  "navigation_panel.expand_lists": {
+    "source": "Expand list menu",
+    "message": "তালিকার মেনু প্রসারিত করুন"
+  },
+  "notification_requests.accept": {
+    "source": "Accept",
+    "message": "গ্রহণ করুন"
+  },
+  "notification_requests.accept_multiple": {
+    "source": "{count, plural, one {Accept # request…} other {Accept # requests…}}",
+    "message": "{count, plural, one {#টি অনুরোধ গ্রহণ করুন…} other {#টি অনুরোধ গ্রহণ করুন…}}"
+  },
+  "notification_requests.confirm_accept_multiple.button": {
+    "source": "{count, plural, one {Accept request} other {Accept requests}}",
+    "message": "{count, plural, one {এই অনুরোধ গ্রহণ করুন} other {এই অনুরোধগুলো গ্রহণ করুন}}"
+  },
+  "notification_requests.confirm_accept_multiple.message": {
+    "source": "You are about to accept {count, plural, one {one notification request} other {# notification requests}}. Are you sure you want to proceed?",
+    "message": "আপনি {count, plural, one {একটি বিজ্ঞপ্তির অনুরোধ} other {#টি বিজ্ঞপ্তির অনুরোধ}} গ্রহণ করতে যাচ্ছেন। আপনি কি নিশ্চিত যে এগিয়ে যেতে চান?"
+  },
+  "notification_requests.confirm_accept_multiple.title": {
+    "source": "Accept notification requests?",
+    "message": "বিজ্ঞপ্তির অনুরোধ গ্রহণ করবেন?"
+  },
+  "notification_requests.confirm_dismiss_multiple.button": {
+    "source": "{count, plural, one {Dismiss request} other {Dismiss requests}}",
+    "message": "{count, plural, one {এই অনুরোধ খারিজ করুন} other {এই অনুরোধগুলো খারিজ করুন}}"
+  },
+  "notification_requests.confirm_dismiss_multiple.message": {
+    "source": "You are about to dismiss {count, plural, one {one notification request} other {# notification requests}}. You won't be able to easily access {count, plural, one {it} other {them}} again. Are you sure you want to proceed?",
+    "message": "আপনি {count, plural, one {একটি বিজ্ঞপ্তির অনুরোধ} other {#টি বিজ্ঞপ্তির অনুরোধ}} খারিজ করতে যাচ্ছেন। {count, plural, one {সেটি} other {সেগুলো}} পরে সহজে খুঁজে পাবেন না। আপনি কি নিশ্চিত যে এগিয়ে যেতে চান?"
+  },
+  "notification_requests.confirm_dismiss_multiple.title": {
+    "source": "Dismiss notification requests?",
+    "message": "বিজ্ঞপ্তির অনুরোধ খারিজ করবেন?"
+  },
+  "notification_requests.dismiss": {
+    "source": "Dismiss",
+    "message": "সরাও"
+  },
+  "notification_requests.dismiss_multiple": {
+    "source": "{count, plural, one {Dismiss # request…} other {Dismiss # requests…}}",
+    "message": "{count, plural, one {#টি অনুরোধ খারিজ করুন…} other {#টি অনুরোধ খারিজ করুন…}}"
+  },
+  "notification_requests.edit_selection": {
+    "source": "Edit",
+    "message": "সম্পাদনা করুন"
+  },
+  "notification_requests.exit_selection": {
+    "source": "Done",
+    "message": "সম্পন্ন"
+  },
+  "notification_requests.explainer_for_limited_account": {
+    "source": "Notifications from this account have been filtered because the account has been limited by a moderator.",
+    "message": "একজন নিয়ন্ত্রণকারী এই অ্যাকাউন্টটি সীমিত করায় এর বিজ্ঞপ্তি ফিল্টার করা হয়েছে।"
+  },
+  "notification_requests.explainer_for_limited_remote_account": {
+    "source": "Notifications from this account have been filtered because the account or its server has been limited by a moderator.",
+    "message": "একজন নিয়ন্ত্রণকারী এই অ্যাকাউন্ট বা তার সার্ভার সীমিত করায় এর বিজ্ঞপ্তি ফিল্টার করা হয়েছে।"
+  },
+  "notification_requests.maximize": {
+    "source": "Maximize",
+    "message": "বড় করুন"
+  },
+  "notification_requests.minimize_banner": {
+    "source": "Minimize filtered notifications banner",
+    "message": "ফিল্টার করা বিজ্ঞপ্তির ব্যানার ছোট করুন"
+  },
+  "notification_requests.notifications_from": {
+    "source": "Notifications from {name}",
+    "message": "{name}-এর কাছ থেকে বিজ্ঞপ্তি"
+  },
+  "notification_requests.title": {
+    "source": "Filtered notifications",
+    "message": "ফিল্টার করা বিজ্ঞপ্তি"
+  },
+  "notification_requests.view": {
+    "source": "View notifications",
+    "message": "বিজ্ঞপ্তি দেখুন"
+  },
+  "notification.added_to_collection": {
+    "source": "{name} added you to a collection",
+    "message": "{name} আপনাকে একটি সংগ্রহে যোগ করেছেন"
+  },
+  "notification.admin.report": {
+    "source": "{name} reported {target}",
+    "message": "{name} {target}-এর বিরুদ্ধে প্রতিবেদন দিয়েছেন"
+  },
+  "notification.admin.report_account": {
+    "source": "{name} reported {count, plural, one {one post} other {# posts}} from {target} for {category}",
+    "message": "{category} কারণে {name}, {target}-এর {count, plural, one {একটি পোস্ট} other {#টি পোস্ট}} সম্পর্কে প্রতিবেদন দিয়েছেন"
+  },
+  "notification.admin.report_account_other": {
+    "source": "{name} reported {count, plural, one {one post} other {# posts}} from {target}",
+    "message": "{name}, {target}-এর {count, plural, one {একটি পোস্ট} other {#টি পোস্ট}} সম্পর্কে প্রতিবেদন দিয়েছেন"
+  },
+  "notification.admin.report_statuses": {
+    "source": "{name} reported {target} for {category}",
+    "message": "{category} কারণে {name}, {target}-এর বিরুদ্ধে প্রতিবেদন দিয়েছেন"
+  },
+  "notification.admin.report_statuses_other": {
+    "source": "{name} reported {target}",
+    "message": "{name} {target}-এর বিরুদ্ধে প্রতিবেদন দিয়েছেন"
+  },
+  "notification.admin.sign_up": {
+    "source": "{name} signed up",
+    "message": "{name} নিবন্ধন করেছেন"
+  },
+  "notification.admin.sign_up.name_and_others": {
+    "source": "{name} and {count, plural, one {# other} other {# others}} signed up",
+    "message": "{name} ও {count, plural, one {আরও # জন} other {আরও # জন}} নিবন্ধন করেছেন"
+  },
+  "notification.annual_report.message": {
+    "source": "Your {year} #Wrapstodon awaits! Unveil your year's highlights and memorable moments on Mastodon!",
+    "message": "{year} সালের #Wrapstodon আপনার অপেক্ষায়! Mastodon-এ এ বছরের উল্লেখযোগ্য ঘটনা ও স্মরণীয় মুহূর্তগুলো দেখে নিন!"
+  },
+  "notification.annual_report.view": {
+    "source": "View #Wrapstodon",
+    "message": "#Wrapstodon দেখুন"
+  },
+  "notification.collection_update": {
+    "source": "{name} edited a collection you’re in",
+    "message": "{name} আপনাকে অন্তর্ভুক্ত করা একটি সংগ্রহ সম্পাদনা করেছেন"
+  },
+  "notification.favourite": {
+    "source": "{name} favorited your post",
+    "message": "{name} আপনার পোস্ট পছন্দ করেছেন"
+  },
+  "notification.favourite_pm": {
+    "source": "{name} favorited your private mention",
+    "message": "{name} আপনার ব্যক্তিগত উল্লেখ পছন্দ করেছেন"
+  },
+  "notification.favourite_pm.name_and_others_with_link": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> favorited your private mention",
+    "message": "{name} এবং <a>{count, plural, one {আরও # জন} other {আরও # জন}}</a> আপনার ব্যক্তিগত উল্লেখ পছন্দ করেছেন"
+  },
+  "notification.favourite.name_and_others_with_link": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> favorited your post",
+    "message": "{name} এবং <a>{count, plural, one {আরও # জন} other {আরও # জন}}</a> আপনার পোস্ট পছন্দ করেছেন"
+  },
+  "notification.follow_request.name_and_others": {
+    "source": "{name} and {count, plural, one {# other} other {# others}} has requested to follow you",
+    "message": "{name} এবং {count, plural, one {আরও # জন} other {আরও # জন}} আপনাকে অনুসরণের অনুরোধ করেছেন"
+  },
+  "notification.follow.name_and_others": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> followed you",
+    "message": "{name} এবং <a>{count, plural, one {আরও # জন} other {আরও # জন}}</a> আপনাকে অনুসরণ করেছেন"
+  },
+  "notification.label.mention": {
+    "source": "Mention",
+    "message": "উল্লেখ"
+  },
+  "notification.label.private_mention": {
+    "source": "Private mention",
+    "message": "ব্যক্তিগত উল্লেখ"
+  },
+  "notification.label.private_reply": {
+    "source": "Private reply",
+    "message": "ব্যক্তিগত উত্তর"
+  },
+  "notification.label.quote": {
+    "source": "{name} quoted your post",
+    "message": "{name} আপনার পোস্ট উদ্ধৃত করেছেন"
+  },
+  "notification.label.reply": {
+    "source": "Reply",
+    "message": "উত্তর"
+  },
+  "notification.mention": {
+    "source": "Mention",
+    "message": "উল্লেখ"
+  },
+  "notification.mentioned_you": {
+    "source": "{name} mentioned you",
+    "message": "{name} আপনাকে উল্লেখ করেছেন"
+  },
+  "notification.moderation_warning": {
+    "source": "You have received a moderation warning",
+    "message": "আপনি নিয়ন্ত্রণসংক্রান্ত একটি সতর্কতা পেয়েছেন"
+  },
+  "notification.moderation_warning.action_delete_statuses": {
+    "source": "Some of your posts have been removed.",
+    "message": "আপনার কিছু পোস্ট সরানো হয়েছে।"
+  },
+  "notification.moderation_warning.action_disable": {
+    "source": "Your account has been disabled.",
+    "message": "আপনার অ্যাকাউন্ট নিষ্ক্রিয় করা হয়েছে।"
+  },
+  "notification.moderation_warning.action_mark_statuses_as_sensitive": {
+    "source": "Some of your posts have been marked as sensitive.",
+    "message": "আপনার কিছু পোস্ট সংবেদনশীল হিসেবে চিহ্নিত করা হয়েছে।"
+  },
+  "notification.moderation_warning.action_none": {
+    "source": "Your account has received a moderation warning.",
+    "message": "আপনার অ্যাকাউন্ট একটি নিয়ন্ত্রণসংক্রান্ত সতর্কতা পেয়েছে।"
+  },
+  "notification.moderation_warning.action_sensitive": {
+    "source": "Your posts will be marked as sensitive from now on.",
+    "message": "এখন থেকে আপনার পোস্ট সংবেদনশীল হিসেবে চিহ্নিত থাকবে।"
+  },
+  "notification.moderation_warning.action_silence": {
+    "source": "Your account has been limited.",
+    "message": "আপনার অ্যাকাউন্টে বিধিনিষেধ আরোপ করা হয়েছে।"
+  },
+  "notification.moderation_warning.action_suspend": {
+    "source": "Your account has been suspended.",
+    "message": "আপনার অ্যাকাউন্ট স্থগিত করা হয়েছে।"
+  },
+  "notification.moderation-warning.learn_more": {
+    "source": "Learn more",
+    "message": "আরও জানুন"
+  },
+  "notification.poll": {
+    "source": "A poll you voted in has ended",
+    "message": "আপনি যে জরিপে ভোট দিয়েছিলেন, সেটি শেষ হয়েছে"
+  },
+  "notification.quoted_update": {
+    "source": "{name} edited a post you have quoted",
+    "message": "আপনি উদ্ধৃত করেছেন এমন একটি পোস্ট {name} সম্পাদনা করেছেন"
+  },
+  "notification.reblog.name_and_others_with_link": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> boosted your post",
+    "message": "{name} এবং <a>{count, plural, one {আরও # জন} other {আরও # জন}}</a> আপনার পোস্ট বুস্ট করেছেন"
+  },
+  "notification.relationships_severance_event": {
+    "source": "Lost connections with {name}",
+    "message": "{name}-এর সঙ্গে সংযোগ বিচ্ছিন্ন হয়েছে"
+  },
+  "notification.relationships_severance_event.account_suspension": {
+    "source": "An admin from {from} has suspended {target}, which means you can no longer receive updates from them or interact with them.",
+    "message": "{from}-এর একজন প্রশাসক {target}-কে স্থগিত করেছেন। তাই আপনি আর তাঁদের কাছ থেকে কোনো হালনাগাদ পাবেন না বা তাঁদের সঙ্গে যোগাযোগ করতে পারবেন না।"
+  },
+  "notification.relationships_severance_event.domain_block": {
+    "source": "An admin from {from} has blocked {target}, including {followersCount} of your followers and {followingCount, plural, one {# account} other {# accounts}} you follow.",
+    "message": "{from}-এর একজন প্রশাসক {target}-কে ব্লক করেছেন। এর মধ্যে আপনার {followersCount} জন অনুসারী এবং আপনি অনুসরণ করেন এমন {followingCount, plural, other {#টি অ্যাকাউন্ট}} পড়ে।"
+  },
+  "notification.relationships_severance_event.learn_more": {
+    "source": "Learn more",
+    "message": "আরও জানুন"
+  },
+  "notification.relationships_severance_event.user_domain_block": {
+    "source": "You have blocked {target}, removing {followersCount} of your followers and {followingCount, plural, one {# account} other {# accounts}} you follow.",
+    "message": "আপনি {target}-কে ব্লক করায় আপনার {followersCount} জন অনুসারী এবং আপনি অনুসরণ করেন এমন {followingCount, plural, other {#টি অ্যাকাউন্ট}} সরানো হয়েছে।"
+  },
+  "notification.status": {
+    "source": "{name} just posted",
+    "message": "{name} এইমাত্র পোস্ট করেছেন"
+  },
+  "notification.update": {
+    "source": "{name} edited a post",
+    "message": "{name} একটি পোস্ট সম্পাদনা করেছেন"
+  },
+  "notifications_permission_banner.enable": {
+    "source": "Enable desktop notifications",
+    "message": "ডেস্কটপ বিজ্ঞপ্তি চালু করুন"
+  },
+  "notifications_permission_banner.how_to_control": {
+    "source": "To receive notifications when Mastodon isn't open, enable desktop notifications. You can control precisely which types of interactions generate desktop notifications through the {icon} button above once they're enabled.",
+    "message": "Mastodon খোলা না থাকলেও বিজ্ঞপ্তি পেতে ডেস্কটপ বিজ্ঞপ্তি চালু করুন। চালু করলে ওপরের {icon} বোতাম থেকে কোন ধরনের কাজে ডেস্কটপ বিজ্ঞপ্তি আসবে তা বেছে নিতে পারবেন।"
+  },
+  "notifications_permission_banner.title": {
+    "source": "Never miss a thing",
+    "message": "কিছুই ফসকে যাবে না"
+  },
+  "notifications.clear_title": {
+    "source": "Clear notifications?",
+    "message": "বিজ্ঞপ্তি মুছে ফেলবেন?"
+  },
+  "notifications.column_settings.admin.report": {
+    "source": "New reports:",
+    "message": "নতুন প্রতিবেদন:"
+  },
+  "notifications.column_settings.admin.sign_up": {
+    "source": "New sign-ups:",
+    "message": "নতুন নিবন্ধন:"
+  },
+  "notifications.column_settings.collections": {
+    "source": "Collections:",
+    "message": "সংগ্রহ:"
+  },
+  "notifications.column_settings.filter_bar.advanced": {
+    "source": "Display all categories",
+    "message": "সব শ্রেণীগুলো দেখানো"
+  },
+  "notifications.column_settings.filter_bar.category": {
+    "source": "Quick filter bar",
+    "message": "সংক্ষিপ্ত ছাঁকনি অংশ"
+  },
+  "notifications.column_settings.group": {
+    "source": "Group",
+    "message": "একত্র করুন"
+  },
+  "notifications.column_settings.quote": {
+    "source": "Quotes:",
+    "message": "উদ্ধৃতি:"
+  },
+  "notifications.column_settings.unread_notifications.category": {
+    "source": "Unread notifications",
+    "message": "না পড়া বিজ্ঞপ্তি"
+  },
+  "notifications.column_settings.unread_notifications.highlight": {
+    "source": "Highlight unread notifications",
+    "message": "না পড়া বিজ্ঞপ্তি আলাদা করে দেখান"
+  },
+  "notifications.filter.collections": {
+    "source": "Collections",
+    "message": "সংগ্রহ"
+  },
+  "notifications.filter.statuses": {
+    "source": "Updates from people you follow",
+    "message": "আপনি যাঁদের অনুসরণ করেন, তাঁদের হালনাগাদ"
+  },
+  "notifications.grant_permission": {
+    "source": "Grant permission.",
+    "message": "অনুমতি দিন।"
+  },
+  "notifications.mark_as_read": {
+    "source": "Mark every notification as read",
+    "message": "সব বিজ্ঞপ্তি পড়া হয়েছে বলে চিহ্নিত করুন"
+  },
+  "notifications.permission_denied": {
+    "source": "Desktop notifications are unavailable due to previously denied browser permissions request",
+    "message": "আগে ব্রাউজারের অনুমতি প্রত্যাখ্যান করায় ডেস্কটপ বিজ্ঞপ্তি পাওয়া যাচ্ছে না"
+  },
+  "notifications.permission_denied_alert": {
+    "source": "Desktop notifications can't be enabled, as browser permission has been denied before",
+    "message": "ব্রাউজারের অনুমতি আগে প্রত্যাখ্যান করা হয়েছিল, তাই ডেস্কটপ বিজ্ঞপ্তি চালু করা যাচ্ছে না"
+  },
+  "notifications.permission_required": {
+    "source": "Desktop notifications are unavailable because the required permission has not been granted.",
+    "message": "প্রয়োজনীয় অনুমতি দেওয়া হয়নি, তাই ডেস্কটপ বিজ্ঞপ্তি পাওয়া যাচ্ছে না।"
+  },
+  "notifications.policy.accept": {
+    "source": "Accept",
+    "message": "গ্রহণ করুন"
+  },
+  "notifications.policy.accept_hint": {
+    "source": "Show in notifications",
+    "message": "বিজ্ঞপ্তিতে দেখান"
+  },
+  "notifications.policy.drop": {
+    "source": "Ignore",
+    "message": "উপেক্ষা করুন"
+  },
+  "notifications.policy.drop_hint": {
+    "source": "Send to the void, never to be seen again",
+    "message": "স্থায়ীভাবে সরিয়ে দিন, যাতে আর দেখা না যায়"
+  },
+  "notifications.policy.filter": {
+    "source": "Filter",
+    "message": "ফিল্টার করুন"
+  },
+  "notifications.policy.filter_bots_hint": {
+    "source": "Accounts marked as automated",
+    "message": "স্বয়ংক্রিয় হিসেবে চিহ্নিত অ্যাকাউন্ট"
+  },
+  "notifications.policy.filter_bots_title": {
+    "source": "Bots",
+    "message": "বট"
+  },
+  "notifications.policy.filter_hint": {
+    "source": "Send to filtered notifications inbox",
+    "message": "ফিল্টার করা বিজ্ঞপ্তির ইনবক্সে পাঠান"
+  },
+  "notifications.policy.filter_limited_accounts_hint": {
+    "source": "Limited by server moderators",
+    "message": "সার্ভারের নিয়ন্ত্রণকারীরা সীমিত করেছেন"
+  },
+  "notifications.policy.filter_limited_accounts_title": {
+    "source": "Moderated accounts",
+    "message": "নিয়ন্ত্রণে থাকা অ্যাকাউন্ট"
+  },
+  "notifications.policy.filter_new_accounts_title": {
+    "source": "New accounts",
+    "message": "নতুন অ্যাকাউন্ট"
+  },
+  "notifications.policy.filter_new_accounts.hint": {
+    "source": "Created within the past {days, plural, one {one day} other {# days}}",
+    "message": "গত {days, plural, one {এক দিনের} other {# দিনের}} মধ্যে তৈরি"
+  },
+  "notifications.policy.filter_not_followers_hint": {
+    "source": "Including people who have been following you fewer than {days, plural, one {one day} other {# days}}",
+    "message": "এর মধ্যে এমন মানুষও আছেন যাঁরা আপনাকে {days, plural, one {এক দিনের} other {# দিনের}} কম সময় ধরে অনুসরণ করছেন"
+  },
+  "notifications.policy.filter_not_followers_title": {
+    "source": "People not following you",
+    "message": "যাঁরা আপনাকে অনুসরণ করেন না"
+  },
+  "notifications.policy.filter_not_following_hint": {
+    "source": "Until you manually approve them",
+    "message": "আপনি নিজে অনুমোদন না করা পর্যন্ত"
+  },
+  "notifications.policy.filter_not_following_title": {
+    "source": "People you don't follow",
+    "message": "যাঁদের আপনি অনুসরণ করেন না"
+  },
+  "notifications.policy.filter_private_mentions_hint": {
+    "source": "Filtered unless it's in reply to your own mention or if you follow the sender",
+    "message": "আপনার নিজের উল্লেখের জবাব না হলে বা আপনি প্রেরককে অনুসরণ না করলে ফিল্টার করা হবে"
+  },
+  "notifications.policy.filter_private_mentions_title": {
+    "source": "Unsolicited private mentions",
+    "message": "অনাকাঙ্ক্ষিত ব্যক্তিগত উল্লেখ"
+  },
+  "notifications.policy.title": {
+    "source": "Manage notifications from…",
+    "message": "এদের কাছ থেকে আসা বিজ্ঞপ্তি পরিচালনা করুন…"
+  },
+  "onboarding.follows.back": {
+    "source": "Back",
+    "message": "পেছনে"
+  },
+  "onboarding.follows.empty": {
+    "source": "Unfortunately, no results can be shown right now. You can try using search or browsing the explore page to find people to follow, or try again later.",
+    "message": "দুঃখিত, এখন কোনো ফল দেখানো যাচ্ছে না। অনুসরণ করার মতো মানুষ খুঁজতে অনুসন্ধান করুন, ঘুরে দেখার পৃষ্ঠা খুলুন অথবা পরে চেষ্টা করুন।"
+  },
+  "onboarding.follows.next": {
+    "source": "Next: Setup your profile",
+    "message": "পরবর্তী ধাপ: প্রোফাইল সেট করুন"
+  },
+  "onboarding.follows.search": {
+    "source": "Search",
+    "message": "অনুসন্ধান"
+  },
+  "onboarding.follows.title": {
+    "source": "Follow people to get started",
+    "message": "শুরু করতে কয়েকজনকে অনুসরণ করুন"
+  },
+  "onboarding.profile.discoverable": {
+    "source": "Make my profile discoverable",
+    "message": "আমার প্রোফাইল খুঁজে পাওয়ার অনুমতি দিন"
+  },
+  "onboarding.profile.discoverable_hint": {
+    "source": "When you opt in to discoverability on Mastodon, your posts may appear in search results and trending, and your profile may be suggested to people with similar interests to you.",
+    "message": "Mastodon-এ আপনার প্রোফাইল খুঁজে পাওয়ার অনুমতি দিলে আপনার পোস্ট অনুসন্ধান ও ট্রেন্ডিং ফলাফলে দেখা যেতে পারে। একই ধরনের আগ্রহ রয়েছে এমন ব্যক্তিদের কাছে আপনার প্রোফাইলের পরামর্শও দেওয়া হতে পারে।"
+  },
+  "onboarding.profile.display_name": {
+    "source": "Display name",
+    "message": "প্রদর্শিত নাম"
+  },
+  "onboarding.profile.display_name_hint": {
+    "source": "Your full name or your fun name…",
+    "message": "আপনার পুরো নাম বা পছন্দের ডাকনাম…"
+  },
+  "onboarding.profile.finish": {
+    "source": "Finish",
+    "message": "শেষ করুন"
+  },
+  "onboarding.profile.note": {
+    "source": "Bio",
+    "message": "পরিচিতি"
+  },
+  "onboarding.profile.note_hint": {
+    "source": "You can @mention other people or #hashtags…",
+    "message": "আপনি অন্যদের @উল্লেখ বা #হ্যাশট্যাগ ব্যবহার করতে পারেন…"
+  },
+  "onboarding.profile.title": {
+    "source": "Profile setup",
+    "message": "প্রোফাইল সেটআপ"
+  },
+  "onboarding.profile.upload_avatar": {
+    "source": "Upload profile picture",
+    "message": "প্রোফাইল ছবি আপলোড করুন"
+  },
+  "onboarding.profile.upload_header": {
+    "source": "Upload profile header",
+    "message": "প্রচ্ছদের ছবি আপলোড করুন"
+  },
+  "password_confirmation.exceeds_maxlength": {
+    "source": "Password confirmation exceeds the maximum password length",
+    "message": "নিশ্চিতকরণের পাসওয়ার্ড সর্বোচ্চ দৈর্ঘ্য ছাড়িয়েছে"
+  },
+  "password_confirmation.mismatching": {
+    "source": "Password confirmation does not match",
+    "message": "নিশ্চিতকরণের পাসওয়ার্ড মিলছে না"
+  },
+  "poll.votes": {
+    "source": "{votes, plural, one {# vote} other {# votes}}",
+    "message": "{votes, plural, other {# ভোট}}"
+  },
+  "privacy_policy.last_updated": {
+    "source": "Last updated {date}",
+    "message": "শেষ হালনাগাদ {date}"
+  },
+  "privacy_policy.title": {
+    "source": "Privacy Policy",
+    "message": "গোপনীয়তা নীতি"
+  },
+  "privacy.direct.long": {
+    "source": "Everyone mentioned in the post",
+    "message": "পোস্টে উল্লেখ করা সবাই"
+  },
+  "privacy.direct.short": {
+    "source": "Private mention",
+    "message": "ব্যক্তিগত উল্লেখ"
+  },
+  "privacy.private.long": {
+    "source": "Only your followers",
+    "message": "শুধু আপনার অনুসারীরা"
+  },
+  "privacy.private.short": {
+    "source": "Followers",
+    "message": "অনুসরণকারী"
+  },
+  "privacy.public.long": {
+    "source": "Anyone on and off Mastodon",
+    "message": "Mastodon-এর ভেতরে ও বাইরে যে কেউ"
+  },
+  "privacy.quote.anyone": {
+    "source": "{visibility}, quotes allowed",
+    "message": "{visibility}, উদ্ধৃতির অনুমতি আছে"
+  },
+  "privacy.quote.disabled": {
+    "source": "{visibility}, quotes disabled",
+    "message": "{visibility}, উদ্ধৃতি বন্ধ"
+  },
+  "privacy.quote.limited": {
+    "source": "{visibility}, quotes limited",
+    "message": "{visibility}, উদ্ধৃতি সীমিত"
+  },
+  "privacy.unlisted.additional": {
+    "source": "This behaves exactly like public, except the post will not appear in live feeds or hashtags, explore, or Mastodon search, even if you are opted-in account-wide.",
+    "message": "সর্বজনীন পোস্টের মতোই, তবে পোস্টটি লাইভ ফিড, হ্যাশট্যাগ, ঘুরে দেখার পৃষ্ঠা কিংবা Mastodon অনুসন্ধানে দেখা যাবে না, এমনকি অ্যাকাউন্টে খুঁজে পাওয়ার অনুমতি দিয়েও নয়।"
+  },
+  "privacy.unlisted.long": {
+    "source": "Hidden from Mastodon search results, trending, and public timelines",
+    "message": "Mastodon অনুসন্ধান, ট্রেন্ডিং এবং সর্বজনীন টাইমলাইনে লুকানো থাকবে"
+  },
+  "privacy.unlisted.short": {
+    "source": "Quiet public",
+    "message": "কম দৃশ্যমান সর্বজনীন"
+  },
+  "quote_error.edit": {
+    "source": "Quotes cannot be added when editing a post.",
+    "message": "পোস্ট সম্পাদনার সময় উদ্ধৃতি যোগ করা যায় না।"
+  },
+  "quote_error.poll": {
+    "source": "Quoting is not allowed with polls.",
+    "message": "জরিপের সঙ্গে উদ্ধৃতি দেওয়া যায় না।"
+  },
+  "quote_error.private_mentions": {
+    "source": "Quoting is not allowed with direct mentions.",
+    "message": "ব্যক্তিগত উল্লেখে উদ্ধৃতি দেওয়া যায় না।"
+  },
+  "quote_error.quote": {
+    "source": "Only one quote at a time is allowed.",
+    "message": "একবারে একটি উদ্ধৃতির অনুমতি আছে।"
+  },
+  "quote_error.unauthorized": {
+    "source": "You are not authorized to quote this post.",
+    "message": "এই পোস্ট উদ্ধৃত করার অনুমতি আপনার নেই।"
+  },
+  "quote_error.upload": {
+    "source": "Quoting is not allowed with media attachments.",
+    "message": "মিডিয়া সংযুক্তির সঙ্গে উদ্ধৃতি দেওয়া যায় না।"
+  },
+  "recommended": {
+    "source": "Recommended",
+    "message": "সুপারিশকৃত"
+  },
+  "regeneration_indicator.please_stand_by": {
+    "source": "Please stand by.",
+    "message": "অনুগ্রহ করে অপেক্ষা করুন।"
+  },
+  "regeneration_indicator.preparing_your_home_feed": {
+    "source": "Preparing your home feed…",
+    "message": "আপনার হোম ফিড তৈরি হচ্ছে…"
+  },
+  "relative_time.full.days": {
+    "source": "{number, plural, one {# day} other {# days}} ago",
+    "message": "{number, plural, other {# দিন}} আগে"
+  },
+  "relative_time.full.hours": {
+    "source": "{number, plural, one {# hour} other {# hours}} ago",
+    "message": "{number, plural, other {# ঘণ্টা}} আগে"
+  },
+  "relative_time.full.minutes": {
+    "source": "{number, plural, one {# minute} other {# minutes}} ago",
+    "message": "{number, plural, other {# মিনিট}} আগে"
+  },
+  "relative_time.full.seconds": {
+    "source": "{number, plural, one {# second} other {# seconds}} ago",
+    "message": "{number, plural, other {# সেকেন্ড}} আগে"
+  },
+  "remove_quote_hint.button_label": {
+    "source": "Got it",
+    "message": "বুঝেছি"
+  },
+  "remove_quote_hint.message": {
+    "source": "You can do so from the {icon} options menu.",
+    "message": "{icon} বিকল্প মেনু থেকে এটি করতে পারেন।"
+  },
+  "remove_quote_hint.title": {
+    "source": "Want to remove your quoted post?",
+    "message": "উদ্ধৃতি থেকে নিজের পোস্ট সরাতে চান?"
+  },
+  "reply_indicator.attachments": {
+    "source": "{count, plural, one {# attachment} other {# attachments}}",
+    "message": "{count, plural, other {#টি সংযুক্তি}}"
+  },
+  "reply_indicator.poll": {
+    "source": "Poll",
+    "message": "জরিপ"
+  },
+  "report_notification.categories.legal_sentence": {
+    "source": "illegal content",
+    "message": "বেআইনি বিষয়বস্তু"
+  },
+  "report_notification.categories.other_sentence": {
+    "source": "other",
+    "message": "অন্যান্য"
+  },
+  "report_notification.categories.spam_sentence": {
+    "source": "spam",
+    "message": "স্প্যাম"
+  },
+  "report_notification.categories.violation": {
+    "source": "Rule violation",
+    "message": "নিয়ম ভঙ্গ"
+  },
+  "report_notification.categories.violation_sentence": {
+    "source": "rule violation",
+    "message": "নিয়ম ভঙ্গ"
+  },
+  "report_notification.open": {
+    "source": "Open report",
+    "message": "প্রতিবেদন খুলুন"
+  },
+  "report.block_explanation": {
+    "source": "You will not see their posts. They will not be able to see your posts or follow you. They will be able to tell that they are blocked.",
+    "message": "আপনি তাঁদের পোস্ট দেখতে পাবেন না। তাঁরা আপনাকে অনুসরণ করতে বা আপনার পোস্ট দেখতে পারবেন না। তাঁরা বুঝতে পারবেন যে তাঁদের ব্লক করা হয়েছে।"
+  },
+  "report.categories.legal": {
+    "source": "Legal",
+    "message": "আইনি বিষয়"
+  },
+  "report.categories.violation": {
+    "source": "Content violates one or more server rules",
+    "message": "বিষয়বস্তু সার্ভারের এক বা একাধিক নিয়ম ভঙ্গ করে"
+  },
+  "report.category.subtitle": {
+    "source": "Choose the best match",
+    "message": "সবচেয়ে উপযুক্তটি বেছে নিন"
+  },
+  "report.category.title_account": {
+    "source": "Tell us what's going on with this profile",
+    "message": "এই প্রোফাইলে কী সমস্যা তা আমাদের জানান"
+  },
+  "report.category.title_collection": {
+    "source": "Tell us what's going on with this collection",
+    "message": "এই সংগ্রহে কী সমস্যা তা আমাদের জানান"
+  },
+  "report.category.title_status": {
+    "source": "Tell us what's going on with this post",
+    "message": "এই পোস্টে কী সমস্যা তা আমাদের জানান"
+  },
+  "report.comment.title": {
+    "source": "Is there anything else you think we should know?",
+    "message": "আমাদের আর কিছু জানা উচিত বলে কি আপনি মনে করেন?"
+  },
+  "report.mute_explanation": {
+    "source": "You will not see their posts. They can still follow you and see your posts and will not know that they are muted.",
+    "message": "আপনি তাঁদের পোস্ট দেখতে পাবেন না। তাঁরা তখনো আপনাকে অনুসরণ করতে ও আপনার পোস্ট দেখতে পারবেন এবং জানবেন না যে তাঁদের মিউট করা হয়েছে।"
+  },
+  "report.reasons.dislike": {
+    "source": "I don't like it",
+    "message": "আমি এটি পছন্দ করি না"
+  },
+  "report.reasons.dislike_description": {
+    "source": "It is not something you want to see",
+    "message": "এটি এমন কিছু যা আপনি দেখতে চান না"
+  },
+  "report.reasons.legal": {
+    "source": "It's illegal",
+    "message": "এটি বেআইনি"
+  },
+  "report.reasons.legal_description": {
+    "source": "You believe it violates the law of your or the server's country",
+    "message": "আপনার মতে এটি আপনার দেশের বা সার্ভারটি যে দেশে রয়েছে সেই দেশের আইন ভঙ্গ করে"
+  },
+  "report.reasons.other": {
+    "source": "It's something else",
+    "message": "অন্য কিছু"
+  },
+  "report.reasons.other_description": {
+    "source": "The issue does not fit into other categories",
+    "message": "সমস্যাটি অন্য কোনো বিভাগে পড়ে না"
+  },
+  "report.reasons.spam_description": {
+    "source": "Malicious links, fake engagement, or repetitive replies",
+    "message": "ক্ষতিকর লিংক, ভুয়া কার্যকলাপ বা বারবার একই রকম উত্তর"
+  },
+  "report.reasons.violation": {
+    "source": "It violates server rules",
+    "message": "এটি সার্ভারের নিয়ম ভঙ্গ করে"
+  },
+  "report.reasons.violation_description": {
+    "source": "You are aware that it breaks specific rules",
+    "message": "আপনি জানেন যে এটি নির্দিষ্ট কোনো নিয়ম ভঙ্গ করে"
+  },
+  "report.rules.subtitle": {
+    "source": "Select all that apply",
+    "message": "প্রযোজ্য সবগুলো বেছে নিন"
+  },
+  "report.rules.title": {
+    "source": "Which rules are being violated?",
+    "message": "কোন নিয়মগুলো ভঙ্গ করা হচ্ছে?"
+  },
+  "report.statuses.subtitle": {
+    "source": "Select all that apply",
+    "message": "প্রযোজ্য সবগুলো বেছে নিন"
+  },
+  "report.statuses.title": {
+    "source": "Are there any posts that back up this report?",
+    "message": "এই প্রতিবেদনের পক্ষে কোনো পোস্ট আছে কি?"
+  },
+  "report.submission_error": {
+    "source": "Report could not be submitted",
+    "message": "প্রতিবেদন পাঠানো যায়নি"
+  },
+  "report.submission_error_details": {
+    "source": "Please check your network connection and try again later.",
+    "message": "আপনার নেটওয়ার্ক সংযোগ পরীক্ষা করে পরে আবার চেষ্টা করুন।"
+  },
+  "report.thanks.take_action": {
+    "source": "Here are your options for controlling what you see on Mastodon:",
+    "message": "Mastodon-এ আপনি কী দেখতে পাবেন তা ঠিক করতে এই বিকল্পগুলো ব্যবহার করতে পারেন:"
+  },
+  "report.thanks.take_action_actionable": {
+    "source": "While we review this, you can take action against @{name}:",
+    "message": "আমরা এটি যাচাই করার সময় আপনি @{name}-এর বিরুদ্ধে ব্যবস্থা নিতে পারেন:"
+  },
+  "report.thanks.title": {
+    "source": "Don't want to see this?",
+    "message": "এটি দেখতে চান না?"
+  },
+  "report.thanks.title_actionable": {
+    "source": "Thanks for reporting, we'll look into this.",
+    "message": "প্রতিবেদন দেওয়ার জন্য ধন্যবাদ। আমরা বিষয়টি খতিয়ে দেখব।"
+  },
+  "report.unfollow": {
+    "source": "Unfollow @{name}",
+    "message": "@{name}-কে অনুসরণ করা বন্ধ করুন"
+  },
+  "report.unfollow_explanation": {
+    "source": "You are following this account. To not see their posts in your home feed anymore, unfollow them.",
+    "message": "আপনি এই অ্যাকাউন্টটি অনুসরণ করছেন। হোম ফিডে এই অ্যাকাউন্টের পোস্ট আর দেখতে না চাইলে অনুসরণ করা বন্ধ করুন।"
+  },
+  "search_popout.full_text_search_disabled_message": {
+    "source": "Not available on {domain}.",
+    "message": "{domain}-এ উপলব্ধ নয়।"
+  },
+  "search_popout.full_text_search_logged_out_message": {
+    "source": "Only available when logged in.",
+    "message": "শুধু লগ ইন করলে ব্যবহার করা যায়।"
+  },
+  "search_popout.language_code": {
+    "source": "ISO language code",
+    "message": "ISO ভাষা কোড"
+  },
+  "search_popout.options": {
+    "source": "Search options",
+    "message": "অনুসন্ধানের বিকল্প"
+  },
+  "search_popout.quick_actions": {
+    "source": "Quick actions",
+    "message": "দ্রুত পদক্ষেপ"
+  },
+  "search_popout.recent": {
+    "source": "Recent searches",
+    "message": "সাম্প্রতিক অনুসন্ধান"
+  },
+  "search_popout.specific_date": {
+    "source": "specific date",
+    "message": "নির্দিষ্ট তারিখ"
+  },
+  "search_popout.user": {
+    "source": "user",
+    "message": "ব্যবহারকারী"
+  },
+  "search_results.collections": {
+    "source": "Collections",
+    "message": "সংগ্রহ"
+  },
+  "search_results.no_results": {
+    "source": "No results.",
+    "message": "কোনো ফলাফল নেই।"
+  },
+  "search_results.no_search_yet": {
+    "source": "Try searching for posts, profiles or hashtags.",
+    "message": "পোস্ট, প্রোফাইল বা হ্যাশট্যাগ খুঁজে দেখুন।"
+  },
+  "search_results.see_all": {
+    "source": "See all",
+    "message": "সব দেখুন"
+  },
+  "search_results.title": {
+    "source": "Search for \"{q}\"",
+    "message": "“{q}” খুঁজুন"
+  },
+  "search.clear": {
+    "source": "Clear search",
+    "message": "অনুসন্ধান মুছুন"
+  },
+  "search.no_recent_searches": {
+    "source": "No recent searches",
+    "message": "সাম্প্রতিক অনুসন্ধান নেই"
+  },
+  "search.quick_action.account_search": {
+    "source": "Profiles matching {x}",
+    "message": "{x}-এর সঙ্গে মেলে এমন প্রোফাইল"
+  },
+  "search.quick_action.go_to_account": {
+    "source": "Go to profile {x}",
+    "message": "{x} প্রোফাইলে যান"
+  },
+  "search.quick_action.go_to_hashtag": {
+    "source": "Go to hashtag {x}",
+    "message": "{x} হ্যাশট্যাগে যান"
+  },
+  "search.quick_action.open_url": {
+    "source": "Open URL in Mastodon",
+    "message": "Mastodon-এ URL খুলুন"
+  },
+  "search.quick_action.status_search": {
+    "source": "Posts matching {x}",
+    "message": "{x}-এর সঙ্গে মেলে এমন পোস্ট"
+  },
+  "search.search_or_paste": {
+    "source": "Search or paste URL",
+    "message": "খুঁজুন বা URL পেস্ট করুন"
+  },
+  "server_banner.about_active_users": {
+    "source": "People using this server during the last 30 days (Monthly Active Users)",
+    "message": "গত ৩০ দিনে এই সার্ভার ব্যবহার করেছেন যাঁরা (মাসিক সক্রিয় ব্যবহারকারী)"
+  },
+  "server_banner.active_users": {
+    "source": "active users",
+    "message": "সক্রিয় ব্যবহারকারী"
+  },
+  "server_banner.administered_by": {
+    "source": "Administered by:",
+    "message": "পরিচালনায়:"
+  },
+  "server_banner.is_one_of_many": {
+    "source": "{domain} is one of the many independent Mastodon servers you can use to participate in the fediverse.",
+    "message": "ফেডিভার্সে যোগ দেওয়ার জন্য আপনি যেসব স্বাধীন Mastodon সার্ভার ব্যবহার করতে পারেন, {domain} সেগুলোর একটি।"
+  },
+  "server_banner.more_about_this_server": {
+    "source": "More about this server",
+    "message": "এই সার্ভার সম্পর্কে আরও"
+  },
+  "server_banner.server_stats": {
+    "source": "Server stats:",
+    "message": "সার্ভারের পরিসংখ্যান:"
+  },
+  "sign_in_banner.create_account": {
+    "source": "Create account",
+    "message": "অ্যাকাউন্ট তৈরি করুন"
+  },
+  "sign_in_banner.follow_anyone": {
+    "source": "Follow anyone across the fediverse and see it all in chronological order. No algorithms, ads, or clickbait in sight.",
+    "message": "ফেডিভার্সে যে কাউকে অনুসরণ করুন এবং সবকিছু সময়ের ক্রমে দেখুন। কোনো অ্যালগরিদম, বিজ্ঞাপন বা ক্লিকবেইট নেই।"
+  },
+  "sign_in_banner.mastodon_is": {
+    "source": "Mastodon is the best way to keep up with what's happening.",
+    "message": "যা ঘটছে তার খবর রাখার সেরা উপায় Mastodon।"
+  },
+  "sign_in_banner.sso_redirect": {
+    "source": "Login or Register",
+    "message": "লগ ইন করুন বা নিবন্ধন করুন"
+  },
+  "skip_links.hotkey": {
+    "source": "<span>Hotkey</span> {hotkey}",
+    "message": "<span>শর্টকাট কী</span> {hotkey}"
+  },
+  "skip_links.skip_to_content": {
+    "source": "Skip to main content",
+    "message": "মূল বিষয়বস্তুতে যান"
+  },
+  "skip_links.skip_to_navigation": {
+    "source": "Skip to main navigation",
+    "message": "মূল নেভিগেশনে যান"
+  },
+  "status.admin_domain": {
+    "source": "Open moderation interface for {domain}",
+    "message": "{domain}-এর নিয়ন্ত্রণ প্যানেল খুলুন"
+  },
+  "status.all_disabled": {
+    "source": "Boosts and quotes are disabled",
+    "message": "বুস্ট ও উদ্ধৃতি বন্ধ আছে"
+  },
+  "status.cannot_edit": {
+    "source": "You are not allowed to edit this post",
+    "message": "এই পোস্ট সম্পাদনার অনুমতি আপনার নেই"
+  },
+  "status.cannot_quote": {
+    "source": "You are not allowed to quote this post",
+    "message": "এই পোস্ট উদ্ধৃত করার অনুমতি আপনার নেই"
+  },
+  "status.contains_quote": {
+    "source": "Contains quote",
+    "message": "উদ্ধৃতি রয়েছে"
+  },
+  "status.context.loading": {
+    "source": "Loading more replies",
+    "message": "আরও উত্তর লোড হচ্ছে"
+  },
+  "status.context.loading_error": {
+    "source": "Couldn't load new replies",
+    "message": "নতুন উত্তর লোড করা যায়নি"
+  },
+  "status.context.loading_success": {
+    "source": "New replies loaded",
+    "message": "নতুন উত্তর লোড হয়েছে"
+  },
+  "status.context.more_replies_found": {
+    "source": "More replies found",
+    "message": "আরও উত্তর পাওয়া গেছে"
+  },
+  "status.context.retry": {
+    "source": "Retry",
+    "message": "আবার চেষ্টা করুন"
+  },
+  "status.context.show": {
+    "source": "Show",
+    "message": "দেখান"
+  },
+  "status.continued_thread": {
+    "source": "Continued thread",
+    "message": "থ্রেড চলমান"
+  },
+  "status.delete.success": {
+    "source": "Post deleted",
+    "message": "পোস্ট মুছে ফেলা হয়েছে"
+  },
+  "status.direct": {
+    "source": "Privately mention @{name}",
+    "message": "@{name}-কে ব্যক্তিগতভাবে উল্লেখ করুন"
+  },
+  "status.direct_indicator": {
+    "source": "Private mention",
+    "message": "ব্যক্তিগত উল্লেখ"
+  },
+  "status.edited": {
+    "source": "Last edited {date}",
+    "message": "শেষ সম্পাদনা {date}"
+  },
+  "status.embed": {
+    "source": "Get embed code",
+    "message": "এম্বেড কোড নিন"
+  },
+  "status.favourites_count": {
+    "source": "{count, plural, one {{counter} favorite} other {{counter} favorites}}",
+    "message": "{count, plural, other {{counter}টি পছন্দ}}"
+  },
+  "status.filter": {
+    "source": "Filter this post",
+    "message": "এই পোস্ট ফিল্টার করুন"
+  },
+  "status.history.created": {
+    "source": "{name} created {date}",
+    "message": "{name} {date}-এ তৈরি করেছেন"
+  },
+  "status.history.edited": {
+    "source": "{name} edited {date}",
+    "message": "{name} {date}-এ সম্পাদনা করেছেন"
+  },
+  "status.media.open": {
+    "source": "Click to open",
+    "message": "খুলতে ক্লিক করুন"
+  },
+  "status.media.show": {
+    "source": "Click to show",
+    "message": "দেখাতে ক্লিক করুন"
+  },
+  "status.not_quoted": {
+    "source": "You are not quoted in this post",
+    "message": "এই পোস্টে আপনার কোনো পোস্ট উদ্ধৃত হয়নি"
+  },
+  "status.public_only": {
+    "source": "This post is private",
+    "message": "এই পোস্টটি ব্যক্তিগত"
+  },
+  "status.quote": {
+    "source": "Quote",
+    "message": "উদ্ধৃত করুন"
+  },
+  "status.quote_error.blocked_account_hint.title": {
+    "source": "This post is hidden because you've blocked @{name}.",
+    "message": "আপনি @{name}-কে ব্লক করায় এই পোস্টটি লুকানো আছে।"
+  },
+  "status.quote_error.blocked_domain_hint.title": {
+    "source": "This post is hidden because you've blocked {domain}.",
+    "message": "আপনি {domain}-কে ব্লক করায় এই পোস্টটি লুকানো আছে।"
+  },
+  "status.quote_error.filtered": {
+    "source": "Hidden due to one of your filters",
+    "message": "আপনার একটি ফিল্টারের কারণে লুকানো হয়েছে"
+  },
+  "status.quote_error.limited_account_hint.action": {
+    "source": "Show anyway",
+    "message": "তবুও দেখান"
+  },
+  "status.quote_error.limited_account_hint.title": {
+    "source": "This account has been hidden by the moderators of {domain}.",
+    "message": "{domain}-এর নিয়ন্ত্রণকারীরা এই অ্যাকাউন্টটি লুকিয়েছেন।"
+  },
+  "status.quote_error.muted_account_hint.title": {
+    "source": "This post is hidden because you've muted @{name}.",
+    "message": "আপনি @{name}-কে মিউট করায় এই পোস্টটি লুকানো আছে।"
+  },
+  "status.quote_error.not_available": {
+    "source": "Post unavailable",
+    "message": "পোস্ট উপলব্ধ নয়"
+  },
+  "status.quote_error.pending_approval": {
+    "source": "Post pending",
+    "message": "পোস্ট অনুমোদনের অপেক্ষায়"
+  },
+  "status.quote_error.pending_approval_popout.body": {
+    "source": "On Mastodon, you can control whether someone can quote you. This post is pending while we're getting the original author's approval.",
+    "message": "Mastodon-এ আপনি ঠিক করতে পারেন, কেউ আপনার পোস্ট উদ্ধৃত করতে পারবেন কি না। মূল লেখকের অনুমোদন পাওয়া পর্যন্ত এই উদ্ধৃতি অপেক্ষমাণ থাকবে।"
+  },
+  "status.quote_error.revoked": {
+    "source": "Post removed by author",
+    "message": "লেখক পোস্টটি সরিয়েছেন"
+  },
+  "status.quote_followers_only": {
+    "source": "Only followers can quote this post",
+    "message": "শুধু অনুসারীরা এই পোস্ট উদ্ধৃত করতে পারবেন"
+  },
+  "status.quote_manual_review": {
+    "source": "Author will manually review",
+    "message": "লেখক নিজে যাচাই করবেন"
+  },
+  "status.quote_noun": {
+    "source": "Quote",
+    "message": "উদ্ধৃতি"
+  },
+  "status.quote_policy_change": {
+    "source": "Change who can quote",
+    "message": "কারা উদ্ধৃত করতে পারবেন তা বদলান"
+  },
+  "status.quote_post_author": {
+    "source": "Quoted a post by @{name}",
+    "message": "@{name}-এর একটি পোস্ট উদ্ধৃত করেছেন"
+  },
+  "status.quote_private": {
+    "source": "Private posts cannot be quoted",
+    "message": "ব্যক্তিগত পোস্ট উদ্ধৃত করা যায় না"
+  },
+  "status.quote.cancel": {
+    "source": "Cancel quote",
+    "message": "উদ্ধৃতি বাতিল করুন"
+  },
+  "status.quotes_count": {
+    "source": "{count, plural, one {{counter} quote} other {{counter} quotes}}",
+    "message": "{count, plural, other {{counter}টি উদ্ধৃতি}}"
+  },
+  "status.quotes.empty": {
+    "source": "No one has quoted this post yet. When someone does, it will show up here.",
+    "message": "এই পোস্ট এখনো কেউ উদ্ধৃত করেননি। কেউ উদ্ধৃত করলে তা এখানে দেখা যাবে।"
+  },
+  "status.quotes.local_other_disclaimer": {
+    "source": "Quotes rejected by the author will not be shown.",
+    "message": "লেখকের প্রত্যাখ্যান করা উদ্ধৃতি দেখানো হবে না।"
+  },
+  "status.quotes.remote_other_disclaimer": {
+    "source": "Only quotes from {domain} are guaranteed to be shown here. Quotes rejected by the author will not be shown.",
+    "message": "শুধু {domain}-এর উদ্ধৃতিগুলো এখানে নিশ্চিতভাবে দেখা যাবে। লেখকের প্রত্যাখ্যান করা উদ্ধৃতি দেখানো হবে না।"
+  },
+  "status.reblog_or_quote": {
+    "source": "Boost or quote",
+    "message": "বুস্ট বা উদ্ধৃত করুন"
+  },
+  "status.reblog_private": {
+    "source": "Share again with your followers",
+    "message": "অনুসারীদের সঙ্গে আবার শেয়ার করুন"
+  },
+  "status.reblogs_count": {
+    "source": "{count, plural, one {{counter} boost} other {{counter} boosts}}",
+    "message": "{count, plural, other {{counter}টি বুস্ট}}"
+  },
+  "status.remove_favourite": {
+    "source": "Remove from favorites",
+    "message": "পছন্দের তালিকা থেকে সরান"
+  },
+  "status.remove_quote": {
+    "source": "Remove",
+    "message": "সরান"
+  },
+  "status.replied_in_thread": {
+    "source": "Replied in thread",
+    "message": "থ্রেডে উত্তর দিয়েছেন"
+  },
+  "status.replied_to": {
+    "source": "Replied to {name}",
+    "message": "{name}-কে উত্তর দিয়েছেন"
+  },
+  "status.request_quote": {
+    "source": "Request to quote",
+    "message": "উদ্ধৃত করার অনুরোধ করুন"
+  },
+  "status.revoke_quote": {
+    "source": "Remove my post from @{name}’s post",
+    "message": "@{name}-এর পোস্ট থেকে আমার পোস্ট সরান"
+  },
+  "status.show_original": {
+    "source": "Show original",
+    "message": "মূলটি দেখান"
+  },
+  "status.translated_from_with": {
+    "source": "Translated from {lang} using {provider}",
+    "message": "{provider}-এর মাধ্যমে {lang} থেকে অনূদিত"
+  },
+  "status.uncached_media_warning": {
+    "source": "Preview not available",
+    "message": "পূর্বরূপ পাওয়া যাচ্ছে না"
+  },
+  "subscribed_languages.lead": {
+    "source": "Only posts in selected languages will appear on your home and list timelines after the change. Select none to receive posts in all languages.",
+    "message": "বদলানোর পর আপনার হোম ও তালিকার টাইমলাইনে শুধু নির্বাচিত ভাষার পোস্ট দেখা যাবে। সব ভাষার পোস্ট পেতে কোনো ভাষা বেছে নেবেন না।"
+  },
+  "subscribed_languages.save": {
+    "source": "Save changes",
+    "message": "পরিবর্তন সংরক্ষণ করুন"
+  },
+  "subscribed_languages.target": {
+    "source": "Change subscribed languages for {target}",
+    "message": "{target}-এর জন্য অনুসরণ করা ভাষাগুলো বদলান"
+  },
+  "tabs_bar.menu": {
+    "source": "Menu",
+    "message": "মেনু"
+  },
+  "tabs_bar.publish": {
+    "source": "New Post",
+    "message": "নতুন পোস্ট"
+  },
+  "tabs_bar.quick_links": {
+    "source": "Quick links",
+    "message": "দ্রুত লিংক"
+  },
+  "tabs_bar.search": {
+    "source": "Search",
+    "message": "অনুসন্ধান"
+  },
+  "tag.remove": {
+    "source": "Remove",
+    "message": "সরান"
+  },
+  "terms_of_service.effective_as_of": {
+    "source": "Effective as of {date}",
+    "message": "{date} থেকে কার্যকর"
+  },
+  "terms_of_service.title": {
+    "source": "Terms of Service",
+    "message": "পরিষেবার শর্তাবলি"
+  },
+  "terms_of_service.upcoming_changes_on": {
+    "source": "Upcoming changes on {date}",
+    "message": "{date}-এ আসন্ন পরিবর্তন"
+  },
+  "upload_error.quote": {
+    "source": "File upload not allowed with quotes.",
+    "message": "উদ্ধৃতির সঙ্গে ফাইল আপলোড করা যায় না।"
+  },
+  "upload_form.drag_and_drop.instructions": {
+    "source": "To pick up a media attachment, press space or enter. While dragging, use the arrow keys to move the media attachment in any given direction. Press space or enter again to drop the media attachment in its new position, or press escape to cancel.",
+    "message": "মিডিয়া সংযুক্তি ধরতে Space বা Enter চাপুন। টানার সময় যেকোনো দিকে সরাতে তীরচিহ্নের কী ব্যবহার করুন। নতুন জায়গায় রাখতে আবার Space বা Enter চাপুন, অথবা বাতিল করতে Esc চাপুন।"
+  },
+  "upload_form.drag_and_drop.on_drag_cancel": {
+    "source": "Dragging was cancelled. Media attachment {item} was dropped.",
+    "message": "টানা বাতিল হয়েছে। মিডিয়া সংযুক্তি {item} ছেড়ে দেওয়া হয়েছে।"
+  },
+  "upload_form.drag_and_drop.on_drag_end": {
+    "source": "Media attachment {item} was dropped.",
+    "message": "মিডিয়া সংযুক্তি {item} ছেড়ে দেওয়া হয়েছে।"
+  },
+  "upload_form.drag_and_drop.on_drag_over": {
+    "source": "Media attachment {item} was moved.",
+    "message": "মিডিয়া সংযুক্তি {item} সরানো হয়েছে।"
+  },
+  "upload_form.drag_and_drop.on_drag_start": {
+    "source": "Picked up media attachment {item}.",
+    "message": "মিডিয়া সংযুক্তি {item} ধরা হয়েছে।"
+  },
+  "upload_progress.processing": {
+    "source": "Processing…",
+    "message": "প্রক্রিয়া চলছে…"
+  },
+  "username.taken": {
+    "source": "That username is taken. Try another",
+    "message": "এই ব্যবহারকারী নামটি নেওয়া হয়ে গেছে। অন্য একটি চেষ্টা করুন"
+  },
+  "video.mute": {
+    "source": "Mute",
+    "message": "শব্দ বন্ধ করুন"
+  },
+  "video.skip_backward": {
+    "source": "Skip backward",
+    "message": "পেছনে যান"
+  },
+  "video.skip_forward": {
+    "source": "Skip forward",
+    "message": "সামনে যান"
+  },
+  "video.unmute": {
+    "source": "Unmute",
+    "message": "শব্দ চালু করুন"
+  },
+  "video.volume_down": {
+    "source": "Volume down",
+    "message": "শব্দ কমান"
+  },
+  "video.volume_up": {
+    "source": "Volume up",
+    "message": "শব্দ বাড়ান"
+  },
+  "visibility_modal.button_title": {
+    "source": "Set visibility",
+    "message": "দৃশ্যমানতা ঠিক করুন"
+  },
+  "visibility_modal.direct_quote_warning.text": {
+    "source": "If you save the current settings, the embedded quote will be converted to a link.",
+    "message": "বর্তমান সেটিংস সংরক্ষণ করলে যুক্ত উদ্ধৃতিটি লিংকে বদলে যাবে।"
+  },
+  "visibility_modal.direct_quote_warning.title": {
+    "source": "Quotes can't be embedded in private mentions",
+    "message": "ব্যক্তিগত উল্লেখে উদ্ধৃতি যুক্ত করা যায় না"
+  },
+  "visibility_modal.header": {
+    "source": "Visibility and interaction",
+    "message": "দৃশ্যমানতা ও যোগাযোগ"
+  },
+  "visibility_modal.helper.direct_quoting": {
+    "source": "Private mentions authored on Mastodon can't be quoted by others.",
+    "message": "Mastodon-এ লেখা ব্যক্তিগত উল্লেখ অন্যরা উদ্ধৃত করতে পারেন না।"
+  },
+  "visibility_modal.helper.privacy_editing": {
+    "source": "Visibility can't be changed after a post is published.",
+    "message": "পোস্ট প্রকাশের পর দৃশ্যমানতা বদলানো যায় না।"
+  },
+  "visibility_modal.helper.privacy_private_self_quote": {
+    "source": "Self-quotes of private posts cannot be made public.",
+    "message": "নিজের ব্যক্তিগত পোস্ট উদ্ধৃত করে দেওয়া পোস্ট সর্বজনীন করা যায় না।"
+  },
+  "visibility_modal.helper.private_quoting": {
+    "source": "Follower-only posts authored on Mastodon can't be quoted by others.",
+    "message": "Mastodon-এ শুধু অনুসারীদের জন্য দেওয়া পোস্ট অন্যরা উদ্ধৃত করতে পারেন না।"
+  },
+  "visibility_modal.helper.unlisted_quoting": {
+    "source": "When people quote you, their post will also be hidden from trending timelines.",
+    "message": "কেউ আপনাকে উদ্ধৃত করলে তাঁদের পোস্টও ট্রেন্ডিং টাইমলাইনে দেখা যাবে না।"
+  },
+  "visibility_modal.instructions": {
+    "source": "Control who can interact with this post. You can also apply settings to all future posts by navigating to <link>Preferences > Posting defaults</link>.",
+    "message": "এই পোস্টের সঙ্গে কারা যোগাযোগ করতে পারবেন তা ঠিক করুন। সব ভবিষ্যৎ পোস্টে সেটিংসটি প্রয়োগ করতে <link>পছন্দসমূহ > পোস্টের ডিফল্ট</link> খুলুন।"
+  },
+  "visibility_modal.privacy_label": {
+    "source": "Visibility",
+    "message": "দৃশ্যমানতা"
+  },
+  "visibility_modal.quote_followers": {
+    "source": "Followers only",
+    "message": "শুধু অনুসারীরা"
+  },
+  "visibility_modal.quote_label": {
+    "source": "Who can quote",
+    "message": "কারা উদ্ধৃত করতে পারবেন"
+  },
+  "visibility_modal.quote_nobody": {
+    "source": "Just me",
+    "message": "শুধু আমি"
+  },
+  "visibility_modal.quote_public": {
+    "source": "Anyone",
+    "message": "যে কেউ"
+  },
+  "visibility_modal.save": {
+    "source": "Save",
+    "message": "সংরক্ষণ করুন"
+  }
+}

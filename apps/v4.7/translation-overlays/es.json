@@ -1,0 +1,46 @@
+{
+  "account_edit.upload_modal.step_crop.zoom": {
+    "source": "Zoom",
+    "message": "Zoom"
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Intro"
+  },
+  "notifications.policy.filter_bots_title": {
+    "source": "Bots",
+    "message": "Bots"
+  },
+  "report_notification.categories.legal": {
+    "source": "Legal",
+    "message": "Legal"
+  },
+  "report_notification.categories.spam": {
+    "source": "Spam",
+    "message": "Spam"
+  },
+  "report_notification.categories.spam_sentence": {
+    "source": "spam",
+    "message": "spam"
+  },
+  "report.categories.legal": {
+    "source": "Legal",
+    "message": "Legal"
+  },
+  "report.categories.spam": {
+    "source": "Spam",
+    "message": "Spam"
+  }
+}

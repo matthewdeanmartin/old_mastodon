@@ -1,0 +1,86 @@
+{
+  "account_edit.verified_modal.invisible_link.details": {
+    "source": "Add the link to your header. The important part is rel=\"me\" which prevents impersonation on websites with user-generated content. You can even use a link tag in the header of the page instead of {tag}, but the HTML must be accessible without executing JavaScript.",
+    "message": "Добавьте ссылку в заголовок страницы. Атрибут rel=\"me\" защищает от выдачи себя за другого на сайтах с пользовательским контентом. Вместо {tag} можно использовать тег ссылки в заголовке страницы. HTML-код должен быть доступен без выполнения JavaScript."
+  },
+  "account_list.hidden_notice": {
+    "source": "This is only visible to you. To show this list to others, go to <link>{page} > {modal} > {field}</link>.",
+    "message": "Этот список виден только вам. Чтобы показать его другим, перейдите в <link>{page} → {modal} → {field}</link>."
+  },
+  "account.followers_you_know_counter": {
+    "source": "{counter} you know",
+    "message": "Знакомых: {counter}"
+  },
+  "account.in_memoriam": {
+    "source": "In Memoriam.",
+    "message": "В память о пользователе."
+  },
+  "annual_report.nav_item.badge": {
+    "source": "New",
+    "message": "Новое"
+  },
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "collections.list.created_by_author": {
+    "source": "Created by {name}",
+    "message": "Автор: {name}"
+  },
+  "email_subscriptions.form.title": {
+    "source": "Sign up for email updates from {name}",
+    "message": "Подпишитесь на обновления от {name} по электронной почте"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "followers.title": {
+    "source": "Following {name}",
+    "message": "Подписчики {name}"
+  },
+  "following.title": {
+    "source": "Followed by {name}",
+    "message": "На кого подписан(-а) {name}"
+  },
+  "interaction_modal.action": {
+    "source": "To interact with {name}'s post, you need to sign into your account on whatever Mastodon server you use.",
+    "message": "Чтобы взаимодействовать с публикацией {name}, войдите в свою учётную запись на своём сервере Mastodon."
+  },
+  "interaction_modal.action_follow": {
+    "source": "To follow {name}, you need to sign into your account on whatever Mastodon server you use.",
+    "message": "Чтобы подписаться на {name}, войдите в свою учётную запись на своём сервере Mastodon."
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.backspace": {
+    "source": "Backspace",
+    "message": "Backspace"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Enter"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "keyboard_shortcuts.keys.page_down": {
+    "source": "Page Down",
+    "message": "Page Down"
+  },
+  "keyboard_shortcuts.keys.page_up": {
+    "source": "Page Up",
+    "message": "Page Up"
+  },
+  "notifications.group": {
+    "source": "{count} notifications",
+    "message": "{count, plural, one {# уведомление} few {# уведомления} other {# уведомлений}}"
+  }
+}

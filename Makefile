@@ -24,3 +24,9 @@ hosted-test:
 	node scripts/hosted-mode.mjs test
 hosted-down:
 	node scripts/hosted-mode.mjs down
+
+.PHONY: localhost-archive
+localhost-archive:
+	npm run build
+	mkdir -p artifacts
+	tar --exclude=dist/old-mastodon.json -czf artifacts/old-mastodon-localhost.tar.gz dist scripts/serve.mjs LICENSE

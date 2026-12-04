@@ -1,0 +1,46 @@
+{
+  "account.name.help.invalid_explanation": {
+    "source": "This can happen when a user changes username, and is generally temporary. If this persists, it may be because of an unavailable server or some misconfiguration on their end.",
+    "message": "사용자가 사용자 이름을 변경하면 일시적으로 이런 일이 생길 수 있습니다. 문제가 계속되면 서버에 연결할 수 없거나 서버 설정에 문제가 있을 수 있습니다."
+  },
+  "account.unblock": {
+    "source": "Unblock @{name}",
+    "message": "@{name} 차단 해제"
+  },
+  "alert.need_reload.message": {
+    "source": "Mastodon has been updated. Some things may not work correctly until you reload the page.",
+    "message": "마스토돈이 업데이트되었습니다. 페이지를 새로고침할 때까지 일부 기능이 제대로 작동하지 않을 수 있습니다."
+  },
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "email_subscriptions.form.title": {
+    "source": "Sign up for email updates from {name}",
+    "message": "{name}의 새 소식을 이메일로 받아보기"
+  },
+  "email_subscriptions.submitted.lead": {
+    "source": "Check your inbox for an email to finish signing up for email updates.",
+    "message": "이메일 구독을 완료하려면 받은편지함을 확인하세요."
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "notification.follow.name_and_others": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> followed you",
+    "message": "{name} 님과 <a>{count, plural, other {그 외 #명}}</a>이 나를 팔로우했습니다"
+  },
+  "trends.counter_by_accounts": {
+    "source": "{count, plural, one {{counter} person} other {{counter} people}} in the past {days, plural, one {day} other {{days} days}}",
+    "message": "지난 {days, plural, other {#일}} 동안 {count, plural, other {{counter}명}}이 참여했습니다"
+  }
+}

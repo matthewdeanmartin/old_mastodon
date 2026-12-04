@@ -1,0 +1,19 @@
+[package]
+name = "old-mastodon-desktop"
+version = "1.0.0"
+edition = "2021"
+publish = false
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "~2.13", features = [] }
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+
+[dependencies.open]
+version = "5"
+

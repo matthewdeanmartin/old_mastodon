@@ -11,7 +11,8 @@ createServer(async (req, res) => {
     const file = resolve(root, path);
     if (!file.startsWith(root + sep)) { res.writeHead(403).end(); return; }
     const data = await readFile(file);
-    res.setHeader('Content-Type', ({'.html':'text/html', '.js':'text/javascript', '.css':'text/css', '.png':'image/png', '.svg':'image/svg+xml'})[extname(file)] || 'application/octet-stream');
+    res.setHeader('Permissions-Policy', 'accelerometer=(), gyroscope=(), magnetometer=()');
+    res.setHeader('Content-Type', ({'.webmanifest':'application/manifest+json','.html':'text/html', '.js':'text/javascript', '.css':'text/css', '.png':'image/png', '.svg':'image/svg+xml'})[extname(file)] || 'application/octet-stream');
     res.end(data);
   } catch { res.writeHead(404).end('Not found'); }
 }).listen(4187, '127.0.0.1');

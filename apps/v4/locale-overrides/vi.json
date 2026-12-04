@@ -1,0 +1,22 @@
+{
+  "account.badges.bot": {
+    "source": "Bot",
+    "message": "Tài khoản tự động",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Shared name, symbol, or key label."
+  },
+  "search_popout.tips.hashtag": {
+    "source": "hashtag",
+    "message": "thẻ chủ đề",
+    "reason": "Translated historical wording."
+  },
+  "upload_modal.description_placeholder": {
+    "source": "A quick brown fox jumps over the lazy dog",
+    "message": "Con cáo nâu nhanh nhẹn nhảy qua con chó lười biếng",
+    "reason": "Reused v4.3 translation for identical English text."
+  }
+}

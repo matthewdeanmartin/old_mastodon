@@ -1,0 +1,142 @@
+{
+  "about.contact": {
+    "source": "Contact:",
+    "message": "Contact:"
+  },
+  "account_edit.field_edit_modal.name_label": {
+    "source": "Label",
+    "message": "Label"
+  },
+  "account_edit.upload_modal.step_crop.zoom": {
+    "source": "Zoom",
+    "message": "Zoom"
+  },
+  "account_edit.verified_modal.invisible_link.details": {
+    "source": "Add the link to your header. The important part is rel=\"me\" which prevents impersonation on websites with user-generated content. You can even use a link tag in the header of the page instead of {tag}, but the HTML must be accessible without executing JavaScript.",
+    "message": "Voeg de link toe aan de kop van de pagina. Het belangrijkste onderdeel is rel=\"me\", dat voorkomt dat mensen zich op websites met gebruikersinhoud als iemand anders voordoen. Je kunt in plaats van {tag} ook een linkelement in de kop van de pagina gebruiken, zolang de HTML zonder JavaScript toegankelijk is."
+  },
+  "account_edit.verified_modal.step1.header": {
+    "source": "Copy the HTML code below and paste into the header of your website",
+    "message": "Kopieer de onderstaande HTML-code en plak die in de kop van je website."
+  },
+  "account_list.total": {
+    "source": "{total, plural, one {# account} other {# accounts}}",
+    "message": "{total, plural, one {# account} other {# accounts}}"
+  },
+  "account.media": {
+    "source": "Media",
+    "message": "Media"
+  },
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "collections.account_count": {
+    "source": "{count, plural, one {# account} other {# accounts}}",
+    "message": "{count, plural, one {# account} other {# accounts}}"
+  },
+  "collections.hints.accounts_counter": {
+    "source": "{count}/{max} accounts",
+    "message": "{count}/{max} accounts"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "Contact:"
+  },
+  "explore.trending_tags": {
+    "source": "Hashtags",
+    "message": "Hashtags"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "footer.status": {
+    "source": "Status",
+    "message": "Status"
+  },
+  "info_button.label": {
+    "source": "Help",
+    "message": "Help"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.backspace": {
+    "source": "Backspace",
+    "message": "Backspace"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Enter"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "keyboard_shortcuts.keys.page_down": {
+    "source": "Page Down",
+    "message": "Page Down"
+  },
+  "keyboard_shortcuts.keys.page_up": {
+    "source": "Page Up",
+    "message": "Page Up"
+  },
+  "notifications.column_settings.reblog": {
+    "source": "Boosts:",
+    "message": "Boosts:"
+  },
+  "notifications.filter.boosts": {
+    "source": "Boosts",
+    "message": "Boosts"
+  },
+  "notifications.policy.filter": {
+    "source": "Filter",
+    "message": "Filter"
+  },
+  "notifications.policy.filter_bots_title": {
+    "source": "Bots",
+    "message": "Bots"
+  },
+  "relative_time.days": {
+    "source": "{number}d",
+    "message": "{number} d"
+  },
+  "relative_time.minutes": {
+    "source": "{number}m",
+    "message": "{number} min"
+  },
+  "relative_time.seconds": {
+    "source": "{number}s",
+    "message": "{number} s"
+  },
+  "report_notification.categories.spam": {
+    "source": "Spam",
+    "message": "Spam"
+  },
+  "report_notification.categories.spam_sentence": {
+    "source": "spam",
+    "message": "spam"
+  },
+  "report.categories.spam": {
+    "source": "Spam",
+    "message": "Spam"
+  },
+  "search_results.hashtags": {
+    "source": "Hashtags",
+    "message": "Hashtags"
+  },
+  "status.reblogs_count": {
+    "source": "{count, plural, one {{counter} boost} other {{counter} boosts}}",
+    "message": "{count, plural, one {{counter} boost} other {{counter} boosts}}"
+  },
+  "tabs_bar.menu": {
+    "source": "Menu",
+    "message": "Menu"
+  }
+}

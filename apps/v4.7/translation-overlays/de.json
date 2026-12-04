@@ -1,0 +1,70 @@
+{
+  "account.badges.admin": {
+    "source": "Admin",
+    "message": "Admin"
+  },
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "explore.trending_tags": {
+    "source": "Hashtags",
+    "message": "Hashtags"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "footer.status": {
+    "source": "Status",
+    "message": "Status"
+  },
+  "form_field.optional": {
+    "source": "(optional)",
+    "message": "(optional)"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.backspace": {
+    "source": "Backspace",
+    "message": "Rücktaste"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "navigation_bar.administration": {
+    "source": "Administration",
+    "message": "Verwaltung"
+  },
+  "navigation_bar.moderation": {
+    "source": "Moderation",
+    "message": "Moderation"
+  },
+  "notification_requests.confirm_accept_multiple.message": {
+    "source": "You are about to accept {count, plural, one {one notification request} other {# notification requests}}. Are you sure you want to proceed?",
+    "message": "Du bist dabei, {count, plural, one {eine Benachrichtigungsanfrage} other {# Benachrichtigungsanfragen}} anzunehmen. Möchtest du wirklich fortfahren?"
+  },
+  "notifications.policy.filter_bots_title": {
+    "source": "Bots",
+    "message": "Bots"
+  },
+  "report_notification.categories.spam": {
+    "source": "Spam",
+    "message": "Spam"
+  },
+  "report.categories.spam": {
+    "source": "Spam",
+    "message": "Spam"
+  },
+  "search_results.hashtags": {
+    "source": "Hashtags",
+    "message": "Hashtags"
+  }
+}

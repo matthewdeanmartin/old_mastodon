@@ -1,0 +1,40 @@
+import { readFileSync, writeFileSync } from 'node:fs';
+
+const loopbackHttp = 'http://localhost:* http://127.0.0.1:*';
+const loopbackWs = 'ws://localhost:* ws://127.0.0.1:*';
+const ocrVersions = new Set(['v3', 'v4', 'v4.3', 'v4.7', 'v5']);
+
+function writePolicy(page, sources = [], script = "'self'") {
+  const directives = [
+    "default-src 'none'",
+    `script-src ${script}`,
+    "base-uri 'none'",
+    "form-action 'none'", // Sign-in uses fetch and top-level navigation.
+    "object-src 'none'",
+    ...sources,
+  ];
+  const html = readFileSync(page, 'utf8');
+  const charset = /<meta charset="utf-8"\s*\/?\s*>/i;
+  if (!charset.test(html)) throw new Error(`Missing charset meta tag in ${page}`);
+  const meta = `<meta http-equiv="Content-Security-Policy" content="${directives.join('; ')}">`;
+  writeFileSync(page, html.replace(charset, `$&\n${meta}\n`));
+}
+
+export function addContentSecurityPolicies(versions) {
+  const siteAssets = ["style-src 'self'", "img-src 'self'"];
+  writePolicy('dist/index.html', [...siteAssets, "manifest-src 'self'"]);
+  writePolicy('dist/settings/index.html', siteAssets);
+  writePolicy('dist/signed-in/index.html');
+  for (const version of versions) {
+    const ocr = ocrVersions.has(version);
+    writePolicy(`dist/${version}/index.html`, [
+      `connect-src 'self' https: wss: ${loopbackHttp} ${loopbackWs}${ocr ? ' blob:' : ''}`,
+      "style-src 'self' 'unsafe-inline'", // Legacy UI and runtime component styles.
+      `img-src 'self' https: ${loopbackHttp} data: blob:`,
+      `media-src 'self' https: ${loopbackHttp} blob: data:`,
+      "font-src 'self' data:",
+      'frame-src https:', // Link previews and remote interaction dialogs.
+      ocr ? "worker-src 'self' blob:" : "worker-src 'self'",
+    ], ocr ? "'self' 'wasm-unsafe-eval'" : "'self'");
+  }
+}

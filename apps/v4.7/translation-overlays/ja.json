@@ -1,0 +1,1378 @@
+{
+  "account_edit_tags.add_tag": {
+    "source": "Add #{tagName}",
+    "message": "#{tagName} を追加"
+  },
+  "account_edit_tags.column_title": {
+    "source": "Edit Tags",
+    "message": "タグの編集"
+  },
+  "account_edit_tags.help_text": {
+    "source": "Featured hashtags help users discover and interact with your profile. They appear as filters on your Profile page’s Activity view.",
+    "message": "おすすめのハッシュタグは、ユーザーがプロフィールを見つけ、交流するのに役立ちます。これらは、プロフィールページの「アクティビティ」ビューにフィルターとして表示されます。"
+  },
+  "account_edit_tags.max_tags_reached": {
+    "source": "You have reached the maximum number of featured hashtags.",
+    "message": "おすすめハッシュタグの上限数に達しました。"
+  },
+  "account_edit_tags.search_placeholder": {
+    "source": "Enter a hashtag…",
+    "message": "ハッシュタグを入力…"
+  },
+  "account_edit_tags.suggestions": {
+    "source": "Suggestions:",
+    "message": "提案："
+  },
+  "account_edit_tags.tag_status_count": {
+    "source": "{count, plural, one {# post} other {# posts}}",
+    "message": "{count, plural, other {# 件の投稿}}"
+  },
+  "account_edit.custom_fields.add_label": {
+    "source": "Add field",
+    "message": "フィールドを追加"
+  },
+  "account_edit.custom_fields.edit_label": {
+    "source": "Edit field",
+    "message": "フィールドの編集"
+  },
+  "account_edit.custom_fields.placeholder": {
+    "source": "Add your pronouns, external links, or anything else you’d like to share.",
+    "message": "代名詞、外部リンク、その他共有したいものを追加してください。"
+  },
+  "account_edit.custom_fields.reorder_button": {
+    "source": "Reorder fields",
+    "message": "フィールドの並び替え"
+  },
+  "account_edit.custom_fields.tip_content": {
+    "source": "You can easily add credibility to your Mastodon account by verifying links to any websites you own.",
+    "message": "所有しているウェブサイトへのリンクを認証することで、Mastodonアカウントに簡単に信頼性を追加できます。"
+  },
+  "account_edit.custom_fields.tip_title": {
+    "source": "Tip: Adding verified links",
+    "message": "ヒント: 認証済みリンクの追加"
+  },
+  "account_edit.custom_fields.title": {
+    "source": "Custom fields",
+    "message": "カスタムフィールド"
+  },
+  "account_edit.custom_fields.verified_hint": {
+    "source": "How do I add a verified link?",
+    "message": "認証済みリンクを追加するには？"
+  },
+  "account_edit.display_name.add_label": {
+    "source": "Add display name",
+    "message": "表示名を追加"
+  },
+  "account_edit.display_name.edit_label": {
+    "source": "Edit display name",
+    "message": "表示名の編集"
+  },
+  "account_edit.display_name.placeholder": {
+    "source": "Your display name is how your name appears on your profile and in timelines.",
+    "message": "表示名は、プロフィールやタイムラインに表示される名前です。"
+  },
+  "account_edit.display_name.title": {
+    "source": "Display name",
+    "message": "表示名"
+  },
+  "account_edit.featured_hashtags.edit_label": {
+    "source": "Add hashtags",
+    "message": "ハッシュタグを追加"
+  },
+  "account_edit.featured_hashtags.placeholder": {
+    "source": "Help others identify, and have quick access to, your favorite topics.",
+    "message": "あなたの好きな話題を他の人に知ってもらい、すぐにアクセスできるようにします。"
+  },
+  "account_edit.featured_hashtags.title": {
+    "source": "Featured hashtags",
+    "message": "注目のハッシュタグ"
+  },
+  "account_edit.field_actions.delete": {
+    "source": "Delete field",
+    "message": "フィールドの削除"
+  },
+  "account_edit.field_actions.edit": {
+    "source": "Edit field",
+    "message": "フィールドの編集"
+  },
+  "account_edit.field_delete_modal.confirm": {
+    "source": "Are you sure you want to delete this custom field? This action can’t be undone.",
+    "message": "このカスタムフィールドを削除してもよろしいですか？この操作は元に戻せません。"
+  },
+  "account_edit.field_delete_modal.delete_button": {
+    "source": "Delete",
+    "message": "削除"
+  },
+  "account_edit.field_delete_modal.title": {
+    "source": "Delete custom field?",
+    "message": "カスタムフィールドの削除"
+  },
+  "account_edit.field_edit_modal.add_title": {
+    "source": "Add custom field",
+    "message": "カスタムフィールドを追加"
+  },
+  "account_edit.field_edit_modal.discard_confirm": {
+    "source": "Discard",
+    "message": "破棄"
+  },
+  "account_edit.field_edit_modal.discard_message": {
+    "source": "You have unsaved changes. Are you sure you want to discard them?",
+    "message": "保存されていない変更があります。本当に破棄してよろしいですか？"
+  },
+  "account_edit.field_edit_modal.edit_title": {
+    "source": "Edit custom field",
+    "message": "カスタムフィールドの編集"
+  },
+  "account_edit.field_edit_modal.length_warning": {
+    "source": "Recommended character limit exceeded. Mobile users might not see your field in full.",
+    "message": "推奨文字数制限を超えています。モバイルユーザーは入力した内容が完全に表示されない可能性があります。"
+  },
+  "account_edit.field_edit_modal.link_emoji_warning": {
+    "source": "We recommend against the use of custom emoji in combination with urls. Custom fields containing both will display as text only instead of as a link, in order to prevent user confusion.",
+    "message": "カスタム絵文字とURLの併用は推奨しません。両方を含むカスタムフィールドは、ユーザーの混乱を防ぐため、リンクではなくテキストとして表示されます。"
+  },
+  "account_edit.field_edit_modal.name_hint": {
+    "source": "E.g. “Personal website”",
+    "message": "例：「個人向けウェブサイト」"
+  },
+  "account_edit.field_edit_modal.name_label": {
+    "source": "Label",
+    "message": "ラベル"
+  },
+  "account_edit.field_edit_modal.url_warning": {
+    "source": "To add a link, please include {protocol} at the beginning.",
+    "message": "リンクを追加するには、最初に {protocol} を含めてください。"
+  },
+  "account_edit.field_edit_modal.value_hint": {
+    "source": "E.g. “https://example.me”",
+    "message": "例：「https://example.me」"
+  },
+  "account_edit.field_edit_modal.value_label": {
+    "source": "Value",
+    "message": "値"
+  },
+  "account_edit.field_reorder_modal.drag_cancel": {
+    "source": "Dragging was cancelled. Field \"{item}\" was dropped.",
+    "message": "ドラッグはキャンセルされました。フィールド「{item}」はドロップされました。"
+  },
+  "account_edit.field_reorder_modal.drag_end": {
+    "source": "Field \"{item}\" was dropped.",
+    "message": "フィールド「{item}」はドロップされました。"
+  },
+  "account_edit.field_reorder_modal.drag_instructions": {
+    "source": "To rearrange custom fields, press space or enter. While dragging, use the arrow keys to move the field up or down. Press space or enter again to drop the field in its new position, or press escape to cancel.",
+    "message": "カスタムフィールドの順序を変更するには、スペースキーまたはEnterキーを押します。ドラッグ中に矢印キーを使用してフィールドを上下に移動します。もう一度スペースキーまたはEnterキーを押すと、フィールドが新しい位置に配置されます。キャンセルするには、Escキーを押します。"
+  },
+  "account_edit.field_reorder_modal.drag_move": {
+    "source": "Field \"{item}\" was moved.",
+    "message": "フィールド「{item}」に移動しました。"
+  },
+  "account_edit.field_reorder_modal.drag_over": {
+    "source": "Field \"{item}\" was moved over \"{over}\".",
+    "message": "フィールド「{item}」は「{over}」に移動しました。"
+  },
+  "account_edit.field_reorder_modal.drag_start": {
+    "source": "Picked up field \"{item}\".",
+    "message": "フィールド「{item}」を取得しました。"
+  },
+  "account_edit.field_reorder_modal.handle_label": {
+    "source": "Drag field \"{item}\"",
+    "message": "ドラッグフィールド「{item}」"
+  },
+  "account_edit.field_reorder_modal.title": {
+    "source": "Rearrange fields",
+    "message": "フィールドを再配置"
+  },
+  "account_edit.image_alt_modal.add_title": {
+    "source": "Add alt text",
+    "message": "代替テキストを追加"
+  },
+  "account_edit.image_alt_modal.details_content": {
+    "source": "DO: <ul> <li>Describe yourself as pictured</li> <li>Use third person language (e.g. “Alex” instead of “me”)</li> <li>Be succinct – a few words is often enough</li> </ul> DON’T: <ul> <li>Start with “Photo of” – it’s redundant for screen readers</li> </ul> EXAMPLE: <ul> <li>“Alex wearing a green shirt and glasses”</li> </ul>",
+    "message": "推奨：<ul> <li>写っているとおりに自分自身を説明する</li> <li>三人称で記述する（例：「私」ではなく「アレックス」）</li> <li>簡潔に – 数語で十分な場合が多い</li> </ul> 非推奨：<ul> <li>「〜の写真」で始める – スクリーンリーダーには冗長</li> </ul> 例：<ul> <li>「緑のシャツと眼鏡を身につけたアレックス」</li> </ul>"
+  },
+  "account_edit.image_alt_modal.details_title": {
+    "source": "Tips: Alt text for profile photos",
+    "message": "ヒント：プロフィール写真の代替テキスト"
+  },
+  "account_edit.image_alt_modal.edit_title": {
+    "source": "Edit alt text",
+    "message": "代替テキストの編集"
+  },
+  "account_edit.image_alt_modal.text_hint": {
+    "source": "Alt text helps screen reader users to understand your content.",
+    "message": "代替テキストを付けると、スクリーンリーダーを使う人にも内容が伝わります。"
+  },
+  "account_edit.image_alt_modal.text_label": {
+    "source": "Alt text",
+    "message": "代替テキスト"
+  },
+  "account_edit.image_delete_modal.confirm": {
+    "source": "Are you sure you want to delete this image? This action can’t be undone.",
+    "message": "この画像を本当に削除しますか？この操作は元に戻せません。"
+  },
+  "account_edit.image_delete_modal.delete_button": {
+    "source": "Delete",
+    "message": "削除"
+  },
+  "account_edit.image_delete_modal.title": {
+    "source": "Delete image?",
+    "message": "画像の削除"
+  },
+  "account_edit.image_edit.add_button": {
+    "source": "Add image",
+    "message": "画像を追加"
+  },
+  "account_edit.image_edit.alt_add_button": {
+    "source": "Add alt text",
+    "message": "代替テキストを追加"
+  },
+  "account_edit.image_edit.alt_edit_button": {
+    "source": "Edit alt text",
+    "message": "代替テキストの編集"
+  },
+  "account_edit.image_edit.remove_button": {
+    "source": "Remove image",
+    "message": "画像を削除"
+  },
+  "account_edit.image_edit.replace_button": {
+    "source": "Replace image",
+    "message": "画像を置き換え"
+  },
+  "account_edit.item_list.delete": {
+    "source": "Delete {name}",
+    "message": "{name} の削除"
+  },
+  "account_edit.item_list.edit": {
+    "source": "Edit {name}",
+    "message": "{name} の編集"
+  },
+  "account_edit.name_modal.add_title": {
+    "source": "Add display name",
+    "message": "表示名を追加"
+  },
+  "account_edit.name_modal.edit_title": {
+    "source": "Edit display name",
+    "message": "表示名の編集"
+  },
+  "account_edit.profile_tab.button_label": {
+    "source": "Customize",
+    "message": "カスタマイズ"
+  },
+  "account_edit.profile_tab.hint.description": {
+    "source": "These settings customize what users see on {server} in the official apps, but they may not apply to users on other servers and 3rd party apps.",
+    "message": "これらの設定は、公式アプリの{server}上でユーザーに表示される内容をカスタマイズするものですが、他のサーバーやサードパーティ製アプリのユーザーには適用されない場合があります。"
+  },
+  "account_edit.profile_tab.hint.title": {
+    "source": "Displays still vary",
+    "message": "表示のばらつき"
+  },
+  "account_edit.profile_tab.show_featured.description": {
+    "source": "‘Featured’ is an optional tab where you can showcase other accounts.",
+    "message": "「注目」は、他のアカウントを紹介できる任意のタブです。"
+  },
+  "account_edit.profile_tab.show_featured.title": {
+    "source": "Show ‘Featured’ tab",
+    "message": "「注目」タブを表示"
+  },
+  "account_edit.profile_tab.show_media_replies.description": {
+    "source": "When enabled, Media tab shows both your posts and replies to other people’s posts.",
+    "message": "有効にすると、「メディア」タブに自分の投稿と、他の人の投稿への返信の両方が表示されます。"
+  },
+  "account_edit.profile_tab.show_media_replies.title": {
+    "source": "Include replies on ‘Media’ tab",
+    "message": "「メディア」タブに返信を含める"
+  },
+  "account_edit.profile_tab.show_media.description": {
+    "source": "‘Media’ is an optional tab that shows your posts containing images or videos.",
+    "message": "「メディア」は画像や動画を含む投稿を表示する任意のタブです。"
+  },
+  "account_edit.profile_tab.show_media.title": {
+    "source": "Show ‘Media’ tab",
+    "message": "「メディア」タブを表示"
+  },
+  "account_edit.profile_tab.show_relations.description": {
+    "source": "Shows accounts you follow and followers to other users in your profile. People will still be able to see if you are following them.",
+    "message": "プロフィールで、フォローしているアカウントや他のユーザーのフォロワーが表示されます。相手が、あなたが自分をフォローしているかどうかを確認することは引き続き可能です。"
+  },
+  "account_edit.profile_tab.show_relations.title": {
+    "source": "Show ‘Followers’ and ‘Following’",
+    "message": "「フォロワー」と「フォロー」を表示"
+  },
+  "account_edit.profile_tab.subtitle": {
+    "source": "Customize how your profile is displayed.",
+    "message": "プロフィールの表示をカスタマイズできます。"
+  },
+  "account_edit.profile_tab.title": {
+    "source": "Profile display settings",
+    "message": "プロフィール表示設定"
+  },
+  "account_edit.save": {
+    "source": "Save",
+    "message": "保存"
+  },
+  "account_edit.upload_modal.back": {
+    "source": "Back",
+    "message": "戻る"
+  },
+  "account_edit.upload_modal.done": {
+    "source": "Done",
+    "message": "完了"
+  },
+  "account_edit.upload_modal.next": {
+    "source": "Next",
+    "message": "次へ"
+  },
+  "account_edit.upload_modal.step_crop.zoom": {
+    "source": "Zoom",
+    "message": "拡大"
+  },
+  "account_edit.upload_modal.step_upload.button": {
+    "source": "Browse files",
+    "message": "ファイルを閲覧"
+  },
+  "account_edit.upload_modal.step_upload.dragging": {
+    "source": "Drop to upload",
+    "message": "ドロップしてアップロード"
+  },
+  "account_edit.upload_modal.step_upload.header": {
+    "source": "Choose an image",
+    "message": "画像を選択"
+  },
+  "account_edit.upload_modal.step_upload.hint": {
+    "source": "WEBP, PNG, GIF or JPG format, up to {limit}MB.{br}Image will be scaled to {width}x{height}px.",
+    "message": "WEBP、PNG、GIF、またはJPG形式、最大{limit}MB。{br}画像は{width}x{height}pxにリサイズされます。"
+  },
+  "account_edit.upload_modal.title_add.avatar": {
+    "source": "Add profile photo",
+    "message": "プロフィール写真を追加"
+  },
+  "account_edit.upload_modal.title_add.header": {
+    "source": "Add cover photo",
+    "message": "カバー写真を追加"
+  },
+  "account_edit.upload_modal.title_replace.avatar": {
+    "source": "Replace profile photo",
+    "message": "プロフィール写真を置き換え"
+  },
+  "account_edit.upload_modal.title_replace.header": {
+    "source": "Replace cover photo",
+    "message": "カバー写真を置き換え"
+  },
+  "account_edit.verified_modal.details": {
+    "source": "Add credibility to your Mastodon profile by verifying links to personal websites. Here’s how it works:",
+    "message": "個人サイトのリンクを認証して、Mastodonプロフィールの信頼性を高めましょう。手順は以下の通りです："
+  },
+  "account_edit.verified_modal.invisible_link.details": {
+    "source": "Add the link to your header. The important part is rel=\"me\" which prevents impersonation on websites with user-generated content. You can even use a link tag in the header of the page instead of {tag}, but the HTML must be accessible without executing JavaScript.",
+    "message": "ヘッダーにリンクを追加してください。重要なのは rel=\"me\" で、これによりユーザー生成コンテンツを扱うウェブサイトでのなりすましを防ぐことができます。{tag} の代わりにページのヘッダーで link タグを使用することも可能ですが、HTMLはJavaScriptを実行せずにアクセスできる必要があります。"
+  },
+  "account_edit.verified_modal.invisible_link.summary": {
+    "source": "How do I make the link invisible?",
+    "message": "リンクを非表示にするには？"
+  },
+  "account_edit.verified_modal.step1.header": {
+    "source": "Copy the HTML code below and paste into the header of your website",
+    "message": "以下のHTMLコードをコピーし、ウェブサイトのヘッダーに張り付けます"
+  },
+  "account_edit.verified_modal.step2.details": {
+    "source": "If you’ve already added your website as a custom field, you’ll need to delete and re-add it to trigger verification.",
+    "message": "すでにウェブサイトをカスタムフィールドとして追加している場合は、認証を有効にするために、一度削除してから再度追加する必要があります。"
+  },
+  "account_edit.verified_modal.step2.header": {
+    "source": "Add your website as a custom field",
+    "message": "ウェブサイトをカスタムフィールドとして追加"
+  },
+  "account_edit.verified_modal.title": {
+    "source": "How to add a verified link",
+    "message": "認証済みリンクを追加する方法"
+  },
+  "account_list.hidden_notice": {
+    "source": "This is only visible to you. To show this list to others, go to <link>{page} > {modal} > {field}</link>.",
+    "message": "この内容はあなたにのみ表示されます。このリストを他の人に表示するには、<link>{page} > {modal} > {field}</link>にアクセスしてください。"
+  },
+  "account_list.total": {
+    "source": "{total, plural, one {# account} other {# accounts}}",
+    "message": "{total, plural, other {# 件のアカウント}}"
+  },
+  "account.badges.group": {
+    "source": "Group",
+    "message": "グループ"
+  },
+  "account.hame.invalid_handle": {
+    "source": "Handle unavailable",
+    "message": "ハンドルが利用できません"
+  },
+  "account.menu.open_original_page_no_domain": {
+    "source": "View on original server",
+    "message": "元のサーバーで表示"
+  },
+  "account.name.help.invalid_explanation": {
+    "source": "This can happen when a user changes username, and is generally temporary. If this persists, it may be because of an unavailable server or some misconfiguration on their end.",
+    "message": "これは、ユーザーがユーザー名を変更した際に発生することがあり、通常は一時的なものです。この状態が続く場合は、サーバーが利用できないか、ユーザー側で何らかの設定ミスがある可能性があります。"
+  },
+  "account.name.help.invalid_header": {
+    "source": "This user's handle is being updated",
+    "message": "このユーザーのハンドル名が更新されます"
+  },
+  "alert.need_reload.message": {
+    "source": "Mastodon has been updated. Some things may not work correctly until you reload the page.",
+    "message": "Mastodonがアップデートされました。ページを再読み込みするまで、一部の機能が正しく動作しない場合があります。"
+  },
+  "annual_report.announcement.action_build": {
+    "source": "Build my Wrapstodon",
+    "message": "Wrapstodon を作る"
+  },
+  "annual_report.announcement.action_dismiss": {
+    "source": "No thanks",
+    "message": "結構です"
+  },
+  "annual_report.announcement.action_view": {
+    "source": "View my Wrapstodon",
+    "message": "Wrapstodon を見る"
+  },
+  "annual_report.announcement.description": {
+    "source": "Discover more about your engagement on Mastodon over the past year.",
+    "message": "この1年間のMastodonでの活動について、さらに詳しくご覧ください。"
+  },
+  "annual_report.announcement.title": {
+    "source": "Wrapstodon {year} has arrived",
+    "message": "Wrapstodon {year} が登場しました"
+  },
+  "annual_report.nav_item.badge": {
+    "source": "New",
+    "message": "新着"
+  },
+  "annual_report.shared_page.donate": {
+    "source": "Donate",
+    "message": "寄付する"
+  },
+  "annual_report.shared_page.footer": {
+    "source": "Generated with {heart} by the Mastodon team",
+    "message": "Mastodonチームが{heart}で生成しました"
+  },
+  "annual_report.shared_page.footer_server_info": {
+    "source": "{username} uses {domain}, one of many communities powered by Mastodon.",
+    "message": "{username}さんは、Mastodonを基盤とする数多くのコミュニティの一つである{domain}を利用しています。"
+  },
+  "annual_report.summary.archetype.booster.desc_public": {
+    "source": "{name} stayed on the hunt for posts to boost, amplifying other creators with perfect aim.",
+    "message": "{name}は素晴らしい投稿を見逃さず、鋭い眼力で他のクリエイターを広く届けていました。"
+  },
+  "annual_report.summary.archetype.booster.desc_self": {
+    "source": "You stayed on the hunt for posts to boost, amplifying other creators with perfect aim.",
+    "message": "ブーストしたい投稿を見つけては、狙いを定めた矢のように、ほかの人の作品を広めました。"
+  },
+  "annual_report.summary.archetype.booster.name": {
+    "source": "The Archer",
+    "message": "弓使い"
+  },
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "annual_report.summary.archetype.lurker.desc_public": {
+    "source": "We know {name} was out there, somewhere, enjoying Mastodon in their own quiet way.",
+    "message": "{name}さんは、どこかで静かに、自分なりのやり方でMastodonを楽しんでいました。"
+  },
+  "annual_report.summary.archetype.lurker.desc_self": {
+    "source": "We know you were out there, somewhere, enjoying Mastodon in your own quiet way.",
+    "message": "あなたは、どこかで静かに、自分なりのやり方でMastodonを楽しんでいました。"
+  },
+  "annual_report.summary.archetype.lurker.name": {
+    "source": "The Stoic",
+    "message": "静観者"
+  },
+  "annual_report.summary.archetype.oracle.desc_public": {
+    "source": "{name} created new posts more than replies, keeping Mastodon fresh and future-facing.",
+    "message": "{name}さんは返信よりも新しい投稿を多く作り、Mastodonに新しい話題を届けました。"
+  },
+  "annual_report.summary.archetype.oracle.desc_self": {
+    "source": "You created new posts more than replies, keeping Mastodon fresh and future-facing.",
+    "message": "あなたは返信よりも新しい投稿を多く作り、Mastodonに新しい話題を届けました。"
+  },
+  "annual_report.summary.archetype.oracle.name": {
+    "source": "The Oracle",
+    "message": "予言者"
+  },
+  "annual_report.summary.archetype.pollster.desc_public": {
+    "source": "{name} created more polls than other post types, cultivating curiosity on Mastodon.",
+    "message": "{name}さんはほかの種類の投稿よりもアンケートを多く作り、Mastodonのみんなの好奇心を刺激しました。"
+  },
+  "annual_report.summary.archetype.pollster.desc_self": {
+    "source": "You created more polls than other post types, cultivating curiosity on Mastodon.",
+    "message": "あなたはほかの種類の投稿よりもアンケートを多く作り、Mastodonのみんなの好奇心を刺激しました。"
+  },
+  "annual_report.summary.archetype.pollster.name": {
+    "source": "The Wonderer",
+    "message": "探究者"
+  },
+  "annual_report.summary.archetype.replier.desc_public": {
+    "source": "{name} frequently replied to other people’s posts, pollinating Mastodon with new discussions.",
+    "message": "{name}さんはほかの人の投稿によく返信し、花から花へ飛ぶチョウのように、新しい会話をMastodonに広げました。"
+  },
+  "annual_report.summary.archetype.replier.desc_self": {
+    "source": "You frequently replied to other people’s posts, pollinating Mastodon with new discussions.",
+    "message": "あなたはほかの人の投稿によく返信し、花から花へ飛ぶチョウのように、新しい会話をMastodonに広げました。"
+  },
+  "annual_report.summary.archetype.replier.name": {
+    "source": "The Butterfly",
+    "message": "チョウ"
+  },
+  "annual_report.summary.archetype.reveal": {
+    "source": "Reveal my archetype",
+    "message": "自分のタイプを見る"
+  },
+  "annual_report.summary.archetype.reveal_description": {
+    "source": "Thanks for being part of Mastodon! Time to find out which archetype you embodied in {year}.",
+    "message": "Mastodonに参加してくれてありがとうございます！ {year}年のあなたはどのタイプだったのでしょうか。"
+  },
+  "annual_report.summary.archetype.title_public": {
+    "source": "{name}'s archetype",
+    "message": "{name}さんのタイプ"
+  },
+  "annual_report.summary.archetype.title_self": {
+    "source": "Your archetype",
+    "message": "あなたのタイプ"
+  },
+  "annual_report.summary.close": {
+    "source": "Close",
+    "message": "閉じる"
+  },
+  "annual_report.summary.most_used_hashtag.used_count_public": {
+    "source": "{name} included this hashtag in {count, plural, one {one post} other {# posts}}.",
+    "message": "{name}さんはこのハッシュタグを{count, plural, other {# 件の投稿}}で使いました。"
+  },
+  "annual_report.summary.share_elsewhere": {
+    "source": "Share elsewhere",
+    "message": "ほかの場所で共有"
+  },
+  "annual_report.summary.share_message": {
+    "source": "I got the {archetype} archetype!",
+    "message": "私のタイプは「{archetype}」でした！"
+  },
+  "block_modal.no_collections": {
+    "source": "Neither of you can add each other to collections. You'll be automatically removed from each others' existing collections, if applicable.",
+    "message": "お互いをコレクションに追加できなくなります。すでに追加されている場合は、お互いのコレクションから自動的に削除されます。"
+  },
+  "block_modal.they_cant_mention": {
+    "source": "You can't mention, follow, or quote each other.",
+    "message": "お互いにメンション、フォロー、引用ができなくなります。"
+  },
+  "block_modal.they_cant_see_posts": {
+    "source": "They can't see your content and you won't see theirs.",
+    "message": "相手にあなたの投稿が表示されなくなり、あなたにも相手の投稿が表示されなくなります。"
+  },
+  "block_modal.you_wont_see_mentions": {
+    "source": "You won't see posts from others that mention them.",
+    "message": "ほかの人が相手にメンションした投稿も表示されなくなります。"
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "callout.dismiss": {
+    "source": "Dismiss",
+    "message": "閉じる"
+  },
+  "carousel.current": {
+    "source": "<sr>Slide</sr> {current, number} / {max, number}",
+    "message": "<sr>スライド</sr> {current, number} / {max, number}"
+  },
+  "carousel.slide": {
+    "source": "Slide {current, number} of {max, number}",
+    "message": "スライド {current, number} / {max, number}"
+  },
+  "character_counter.recommended": {
+    "source": "{currentLength}/{maxLength} recommended characters",
+    "message": "{currentLength} / 推奨{maxLength}文字"
+  },
+  "character_counter.required": {
+    "source": "{currentLength}/{maxLength} characters",
+    "message": "{currentLength} / {maxLength}文字"
+  },
+  "collection.share_modal.share_link_label": {
+    "source": "Share link",
+    "message": "共有リンク"
+  },
+  "collection.share_template_other": {
+    "source": "Check out this cool collection:",
+    "message": "このコレクションを見てみてください："
+  },
+  "collection.share_template_own": {
+    "source": "Check out my new collection:",
+    "message": "新しいコレクションを作りました："
+  },
+  "collections.account_count": {
+    "source": "{count, plural, one {# account} other {# accounts}}",
+    "message": "{count, plural, other {# 件のアカウント}}"
+  },
+  "collections.accounts.empty_description": {
+    "source": "Add up to {count} accounts",
+    "message": "最大{count}件のアカウントを追加できます"
+  },
+  "collections.accounts.empty_editor_title": {
+    "source": "No one is in this collection yet",
+    "message": "このコレクションにはまだアカウントがありません"
+  },
+  "collections.add_to_collection": {
+    "source": "Add {name} to collections",
+    "message": "{name}さんをコレクションに追加"
+  },
+  "collections.block_collection_owner": {
+    "source": "Block account",
+    "message": "アカウントをブロック"
+  },
+  "collections.collection_language_none": {
+    "source": "None",
+    "message": "指定なし"
+  },
+  "collections.copy_link": {
+    "source": "Copy link",
+    "message": "リンクをコピー"
+  },
+  "collections.copy_link_confirmation": {
+    "source": "Copied collection link to clipboard",
+    "message": "コレクションへのリンクをクリップボードにコピーしました"
+  },
+  "collections.create_new_collection": {
+    "source": "Create new collection",
+    "message": "新しいコレクションを作成"
+  },
+  "collections.detail.revoke_inclusion": {
+    "source": "Remove me",
+    "message": "自分を削除"
+  },
+  "collections.detail.sensitive_content": {
+    "source": "Sensitive content",
+    "message": "閲覧注意"
+  },
+  "collections.detail.sensitive_note": {
+    "source": "The description and accounts may not be suitable for all viewers.",
+    "message": "説明やアカウントには、すべての人に適しているとは限らない内容が含まれています。"
+  },
+  "collections.edit_details": {
+    "source": "Edit details",
+    "message": "詳細を編集"
+  },
+  "collections.error_loading_collections": {
+    "source": "There was an error when trying to load these collections.",
+    "message": "コレクションの読み込み中にエラーが発生しました。"
+  },
+  "collections.hidden_accounts_description": {
+    "source": "You’ve blocked or muted {count, plural, one {this user} other {these users}}",
+    "message": "{count, plural, other {# 件のアカウント}}をブロックまたはミュートしています"
+  },
+  "collections.hidden_accounts_link": {
+    "source": "{count, plural, one {# hidden account} other {# hidden accounts}}",
+    "message": "{count, plural, other {非表示のアカウント # 件}}"
+  },
+  "collections.hints.accounts_counter": {
+    "source": "{count}/{max} accounts",
+    "message": "{count} / {max} 件のアカウント"
+  },
+  "collections.last_updated_at": {
+    "source": "Last updated: {date}",
+    "message": "最終更新：{date}"
+  },
+  "collections.list.collections_with_count": {
+    "source": "{count, plural, one {# Collection} other {# Collections}}",
+    "message": "{count, plural, other {# 件のコレクション}}"
+  },
+  "collections.list.created_by_author": {
+    "source": "Created by {name}",
+    "message": "{name}さんが作成"
+  },
+  "collections.list.created_by_you": {
+    "source": "Created by you",
+    "message": "自分が作成"
+  },
+  "collections.list.featuring_you": {
+    "source": "Featuring you",
+    "message": "自分が含まれているコレクション"
+  },
+  "collections.manage_accounts": {
+    "source": "Manage accounts",
+    "message": "アカウントを管理"
+  },
+  "collections.maximum_collection_count_description": {
+    "source": "Your server allows creation of up to {count} collections.",
+    "message": "このサーバーでは最大{count}件のコレクションを作成できます。"
+  },
+  "collections.maximum_collection_count_reached": {
+    "source": "You have created the maximum number of collections",
+    "message": "作成できるコレクション数の上限に達しました"
+  },
+  "collections.pending_accounts.message": {
+    "source": "Accounts may appear as pending when we’re awaiting a response from the user or their server. Only you can see pending accounts.",
+    "message": "利用者やサーバーの応答を待っているアカウントは、保留中と表示される場合があります。保留中のアカウントは自分にしか表示されません。"
+  },
+  "collections.pending_accounts.title": {
+    "source": "Why am I seeing pending accounts?",
+    "message": "アカウントが保留中と表示されるのはなぜですか？"
+  },
+  "collections.remove_account": {
+    "source": "Remove",
+    "message": "削除"
+  },
+  "collections.revoke_collection_inclusion": {
+    "source": "Remove myself from this collection",
+    "message": "このコレクションから自分を削除"
+  },
+  "collections.revoke_inclusion.confirmation": {
+    "source": "You've been removed from \"{collection}\"",
+    "message": "「{collection}」からあなたが削除されました"
+  },
+  "collections.revoke_inclusion.error": {
+    "source": "There was an error, please try again later.",
+    "message": "エラーが発生しました。しばらくしてからもう一度お試しください。"
+  },
+  "collections.search_accounts_label": {
+    "source": "Search for an account to add",
+    "message": "追加するアカウントを検索"
+  },
+  "collections.search_accounts_max_reached": {
+    "source": "You have added the maximum number of accounts",
+    "message": "追加できるアカウント数の上限に達しました"
+  },
+  "collections.sensitive": {
+    "source": "Sensitive",
+    "message": "閲覧注意"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "共有"
+  },
+  "collections.sort_alphabetical": {
+    "source": "Alphabetical",
+    "message": "名前順"
+  },
+  "collections.sort_by": {
+    "source": "Sort by:",
+    "message": "並べ替え："
+  },
+  "collections.sort_date_added": {
+    "source": "Date added",
+    "message": "追加順"
+  },
+  "collections.sort_last_active": {
+    "source": "Last active",
+    "message": "最近の活動順"
+  },
+  "collections.sort_most_followers": {
+    "source": "Most followers",
+    "message": "フォロワー数順"
+  },
+  "collections.suggestions.can_not_add": {
+    "source": "Can’t be added",
+    "message": "追加できません"
+  },
+  "collections.suggestions.can_not_add_desc": {
+    "source": "These accounts may have opted out of discovery, or they might be on a server that doesn’t support collections.",
+    "message": "このアカウントは検索やおすすめへの表示を無効にしているか、コレクションに対応していないサーバーを使っている可能性があります。"
+  },
+  "collections.suggestions.must_follow": {
+    "source": "Must follow first",
+    "message": "先にフォローが必要"
+  },
+  "collections.suggestions.must_follow_desc": {
+    "source": "These accounts review all follow requests. Followers can add them to collections.",
+    "message": "これらのアカウントは、すべてのフォローリクエストを確認します。フォロワーはコレクションに追加できます。"
+  },
+  "collections.topic_special_chars_hint": {
+    "source": "Special characters will be removed when saving",
+    "message": "特殊文字は保存時に削除されます"
+  },
+  "collections.unlisted_collections_description": {
+    "source": "These don’t appear on your profile to others. Anyone with the link can discover them.",
+    "message": "ほかの人にはプロフィール上で表示されません。リンクを知っている人は閲覧できます。"
+  },
+  "collections.unlisted_collections_with_count": {
+    "source": "Unlisted collections ({count})",
+    "message": "未収載のコレクション（{count}件）"
+  },
+  "collections.view_collection": {
+    "source": "View collection",
+    "message": "コレクションを表示"
+  },
+  "column.your_collections": {
+    "source": "Your Collections",
+    "message": "自分のコレクション"
+  },
+  "combobox.close_results": {
+    "source": "Close results",
+    "message": "結果を閉じる"
+  },
+  "combobox.open_results": {
+    "source": "Open results",
+    "message": "結果を開く"
+  },
+  "combobox.results_available": {
+    "source": "{count, plural, one {# suggestion} other {# suggestions}} available. Use up and down arrow keys to navigate. Press Enter key to select.",
+    "message": "{count, plural, other {候補が # 件あります}}。上下の矢印キーで移動し、Enterキーで選択してください。"
+  },
+  "compose.error.blank_post": {
+    "source": "Post can't be blank.",
+    "message": "空の投稿はできません。"
+  },
+  "confirmations.delete_collection.confirm": {
+    "source": "Delete",
+    "message": "削除"
+  },
+  "confirmations.delete_collection.message": {
+    "source": "This action cannot be undone.",
+    "message": "この操作は元に戻せません。"
+  },
+  "confirmations.delete_collection.title": {
+    "source": "Delete \"{name}\"?",
+    "message": "「{name}」を削除しますか？"
+  },
+  "confirmations.hide_featured_tab.confirm": {
+    "source": "Hide tab",
+    "message": "タブを非表示にする"
+  },
+  "confirmations.hide_featured_tab.intro": {
+    "source": "You can change this at any time under <i>Edit profile > Profile tab settings</i>.",
+    "message": "<i>プロフィールを編集 → プロフィールのタブ設定</i>からいつでも変更できます。"
+  },
+  "confirmations.hide_featured_tab.message": {
+    "source": "This will hide the tab for users on {serverName} and other servers running the latest version of Mastodon. Other displays may vary.",
+    "message": "{serverName}と、最新版のMastodonを使うほかのサーバーでは、このタブが非表示になります。それ以外のサーバーでは表示が異なる場合があります。"
+  },
+  "confirmations.hide_featured_tab.title": {
+    "source": "Hide \"Featured\" tab?",
+    "message": "「注目」タブを非表示にしますか？"
+  },
+  "confirmations.private_quote_notify.cancel": {
+    "source": "Back to editing",
+    "message": "編集に戻る"
+  },
+  "confirmations.private_quote_notify.confirm": {
+    "source": "Publish post",
+    "message": "投稿する"
+  },
+  "confirmations.private_quote_notify.do_not_show_again": {
+    "source": "Don't show me this message again",
+    "message": "今後このメッセージを表示しない"
+  },
+  "confirmations.private_quote_notify.message": {
+    "source": "The person you are quoting and other mentions will be notified and will be able to view your post, even if they're not following you.",
+    "message": "引用元の投稿者とメンションした相手に通知されます。相手はあなたをフォローしていなくても、この投稿を閲覧できます。"
+  },
+  "confirmations.private_quote_notify.title": {
+    "source": "Share with followers and mentioned users?",
+    "message": "フォロワーとメンションした相手に共有しますか？"
+  },
+  "confirmations.quiet_post_quote_info.got_it": {
+    "source": "Got it",
+    "message": "了解"
+  },
+  "confirmations.quiet_post_quote_info.message": {
+    "source": "When quoting a quiet public post, your post will be hidden from trending timelines.",
+    "message": "ひかえめに公開された投稿を引用すると、あなたの投稿はトレンドのタイムラインに表示されません。"
+  },
+  "confirmations.quiet_post_quote_info.title": {
+    "source": "Quoting quiet public posts",
+    "message": "ひかえめに公開された投稿の引用"
+  },
+  "confirmations.revoke_collection_inclusion.confirm": {
+    "source": "Remove me",
+    "message": "自分を削除"
+  },
+  "confirmations.revoke_collection_inclusion.message": {
+    "source": "The curator won't be able to re-add you to this collection for 24 hours. To prevent them from adding you to collections permanently, you can block them.",
+    "message": "コレクションの作成者は、24時間あなたをこのコレクションに追加し直せません。今後その人のコレクションに追加されたくない場合は、相手をブロックできます。"
+  },
+  "confirmations.revoke_collection_inclusion.title": {
+    "source": "Remove yourself from this collection?",
+    "message": "このコレクションから自分を削除しますか？"
+  },
+  "content_warning.show_short": {
+    "source": "Show",
+    "message": "表示"
+  },
+  "copy_icon_button.copy_this_text": {
+    "source": "Copy link to clipboard",
+    "message": "リンクをクリップボードにコピー"
+  },
+  "custom_homepage.about": {
+    "source": "About",
+    "message": "概要"
+  },
+  "custom_homepage.about_this_server": {
+    "source": "About this server",
+    "message": "このサーバーについて"
+  },
+  "custom_homepage.administered_by": {
+    "source": "Administered by",
+    "message": "管理者"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "連絡先："
+  },
+  "custom_homepage.latest_activity": {
+    "source": "Latest activity",
+    "message": "最近の活動"
+  },
+  "custom_homepage.these_are_the_latest_posts": {
+    "source": "These are the latest 40 posts from accounts on this server.",
+    "message": "このサーバーのアカウントによる最新の投稿40件です。"
+  },
+  "dropdown.empty": {
+    "source": "Select an option",
+    "message": "項目を選択"
+  },
+  "email_subscriptions.email": {
+    "source": "Email",
+    "message": "メールアドレス"
+  },
+  "email_subscriptions.form.action": {
+    "source": "Subscribe",
+    "message": "購読"
+  },
+  "email_subscriptions.form.bottom": {
+    "source": "Get posts in your inbox without creating a Mastodon account. Unsubscribe at any time. For more information, refer to the <a>Privacy Policy</a>.",
+    "message": "Mastodonのアカウントを作成せずに、投稿をメールで受け取れます。購読はいつでも解除できます。詳しくは<a>プライバシーポリシー</a>をご覧ください。"
+  },
+  "email_subscriptions.form.title": {
+    "source": "Sign up for email updates from {name}",
+    "message": "{name}さんの投稿をメールで受け取る"
+  },
+  "email_subscriptions.submitted.lead": {
+    "source": "Check your inbox for an email to finish signing up for email updates.",
+    "message": "受信トレイに届いたメールを確認し、メール購読の登録を完了してください。"
+  },
+  "email_subscriptions.submitted.title": {
+    "source": "One more step",
+    "message": "あと1ステップ"
+  },
+  "email_subscriptions.validation.email.blocked": {
+    "source": "Blocked email provider",
+    "message": "このメールサービスは利用できません"
+  },
+  "email_subscriptions.validation.email.invalid": {
+    "source": "Invalid email address",
+    "message": "無効なメールアドレスです"
+  },
+  "empty_column.account_featured_self.no_collections_button": {
+    "source": "Create a collection",
+    "message": "コレクションを作成"
+  },
+  "empty_column.account_featured_self.no_collections_hide_tab": {
+    "source": "Hide this tab instead",
+    "message": "代わりにこのタブを非表示にする"
+  },
+  "empty_column.account_featured_self.showcase_accounts": {
+    "source": "Showcase your favorite accounts",
+    "message": "お気に入りのアカウントを紹介しましょう"
+  },
+  "empty_column.account_featured_self.showcase_accounts_desc": {
+    "source": "Collections are curated lists of accounts to help others discover more of the Fediverse.",
+    "message": "コレクションは、ほかの人がFediverseのアカウントを見つけやすくするために選んだアカウントの一覧です。"
+  },
+  "empty_column.account_featured_unknown.other": {
+    "source": "This account hasn’t featured anything yet.",
+    "message": "このアカウントはまだ何も紹介していません。"
+  },
+  "empty_column.account_featured.other": {
+    "source": "{acct} has not featured anything yet.",
+    "message": "{acct}さんはまだ何も紹介していません。"
+  },
+  "empty_column.collections": {
+    "source": "{acct} has not created any collections yet.",
+    "message": "{acct}さんはまだコレクションを作成していません。"
+  },
+  "empty_column.collections_self": {
+    "source": "You have not created any collections yet.",
+    "message": "まだコレクションを作成していません。"
+  },
+  "empty_column.collections.featured_in": {
+    "source": "You have not been added to any collections yet.",
+    "message": "あなたはまだどのコレクションにも追加されていません。"
+  },
+  "empty_column.collections.featured_in_undiscoverable": {
+    "source": "In order for people to add you to collections, you need to allow featuring in discovery experiences from <link>Preferences > Privacy and reach</link>",
+    "message": "コレクションに追加してもらうには、<link>設定 → プライバシーと公開範囲</link>で、おすすめなどへの掲載を許可してください。"
+  },
+  "empty_state.no_results": {
+    "source": "No results",
+    "message": "結果がありません"
+  },
+  "error.no_hashtag_feed_access": {
+    "source": "Join or log in to view and follow this hashtag.",
+    "message": "このハッシュタグを閲覧またはフォローするには、登録するかログインしてください。"
+  },
+  "featured_carousel.current": {
+    "source": "<sr>Post</sr> {current, number} / {max, number}",
+    "message": "<sr>投稿</sr> {current, number} / {max, number}"
+  },
+  "featured_carousel.slide": {
+    "source": "Post {current, number} of {max, number}",
+    "message": "投稿 {current, number} / {max, number}"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "featured_tags.suggestions": {
+    "source": "Lately you’ve posted about {items}. Add these as featured hashtags?",
+    "message": "最近、{items}について投稿しました。注目のハッシュタグに追加しますか？"
+  },
+  "featured_tags.suggestions.add": {
+    "source": "Add",
+    "message": "追加"
+  },
+  "featured_tags.suggestions.added": {
+    "source": "Manage your featured hashtags at any time under <link>Edit Profile > Featured hashtags</link>.",
+    "message": "注目のハッシュタグは、<link>プロフィールを編集 → 注目のハッシュタグ</link>からいつでも管理できます。"
+  },
+  "featured_tags.suggestions.dismiss": {
+    "source": "No thanks",
+    "message": "追加しない"
+  },
+  "followers.hide_other_followers": {
+    "source": "This user has chosen to not make their other followers visible",
+    "message": "この利用者は、ほかのフォロワーを表示しない設定にしています。"
+  },
+  "followers.title": {
+    "source": "Following {name}",
+    "message": "{name}さんのフォロワー"
+  },
+  "following.hide_other_following": {
+    "source": "This user has chosen to not make the rest of who they follow visible",
+    "message": "この利用者は、ほかのフォロー先を表示しない設定にしています。"
+  },
+  "following.title": {
+    "source": "Followed by {name}",
+    "message": "{name}さんのフォロー先"
+  },
+  "footer.about_mastodon": {
+    "source": "About Mastodon",
+    "message": "Mastodonについて"
+  },
+  "footer.about_server": {
+    "source": "About {domain}",
+    "message": "{domain}について"
+  },
+  "form_error.blank": {
+    "source": "Field cannot be blank.",
+    "message": "空欄にはできません。"
+  },
+  "hashtag.counter_by_uses_today": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}} today",
+    "message": "今日の投稿：{count, plural, other {{counter} 件}}"
+  },
+  "ignore_notifications_modal.bots_title": {
+    "source": "Ignore notifications from bots?",
+    "message": "Botからの通知を無視しますか？"
+  },
+  "interaction_modal.action": {
+    "source": "To interact with {name}'s post, you need to sign into your account on whatever Mastodon server you use.",
+    "message": "{name}さんの投稿に反応するには、普段使っているMastodonサーバーで自分のアカウントにログインしてください。"
+  },
+  "interaction_modal.action_follow": {
+    "source": "To follow {name}, you need to sign into your account on whatever Mastodon server you use.",
+    "message": "{name}さんをフォローするには、普段使っているMastodonサーバーで自分のアカウントにログインしてください。"
+  },
+  "interaction_modal.title": {
+    "source": "Sign in to continue",
+    "message": "続行するにはログイン"
+  },
+  "keyboard_shortcuts.direct": {
+    "source": "Open private mentions column",
+    "message": "非公開メンションのカラムを開く"
+  },
+  "keyboard_shortcuts.explore": {
+    "source": "Open trending timeline",
+    "message": "トレンドのタイムラインを開く"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.backspace": {
+    "source": "Backspace",
+    "message": "Backspace"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Enter"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "keyboard_shortcuts.keys.page_down": {
+    "source": "Page Down",
+    "message": "Page Down"
+  },
+  "keyboard_shortcuts.keys.page_up": {
+    "source": "Page Up",
+    "message": "Page Up"
+  },
+  "keyboard_shortcuts.top": {
+    "source": "Move to top of list",
+    "message": "一覧の先頭に移動"
+  },
+  "keyboard_shortcuts.translate": {
+    "source": "Translate a post",
+    "message": "投稿を翻訳"
+  },
+  "limited_account_hint.title": {
+    "source": "This profile or server has been hidden by the moderators of {domain}.",
+    "message": "このプロフィールまたはサーバーは、{domain}のモデレーターによって非表示にされています。"
+  },
+  "navigation_bar.main": {
+    "source": "Main",
+    "message": "メイン"
+  },
+  "notification.added_to_collection": {
+    "source": "{name} added you to a collection",
+    "message": "{name}さんがあなたをコレクションに追加しました"
+  },
+  "notification.collection_update": {
+    "source": "{name} edited a collection you’re in",
+    "message": "{name}さんがあなたの含まれるコレクションを編集しました"
+  },
+  "notifications.column_settings.collections": {
+    "source": "Collections:",
+    "message": "コレクション："
+  },
+  "notifications.filter.collections": {
+    "source": "Collections",
+    "message": "コレクション"
+  },
+  "notifications.policy.filter_bots_hint": {
+    "source": "Accounts marked as automated",
+    "message": "自動化されているとマークされたアカウント"
+  },
+  "notifications.policy.filter_bots_title": {
+    "source": "Bots",
+    "message": "ボット"
+  },
+  "onboarding.follows.next": {
+    "source": "Next: Setup your profile",
+    "message": "次へ：プロフィールを設定"
+  },
+  "onboarding.profile.finish": {
+    "source": "Finish",
+    "message": "完了"
+  },
+  "quote_error.edit": {
+    "source": "Quotes cannot be added when editing a post.",
+    "message": "投稿を編集中に引用を追加することはできません。"
+  },
+  "quote_error.poll": {
+    "source": "Quoting is not allowed with polls.",
+    "message": "アンケートと引用を同時に追加することはできません。"
+  },
+  "quote_error.private_mentions": {
+    "source": "Quoting is not allowed with direct mentions.",
+    "message": "非公開メンションと引用を同時に追加することはできません。"
+  },
+  "quote_error.quote": {
+    "source": "Only one quote at a time is allowed.",
+    "message": "一度に追加できる引用は1件までです。"
+  },
+  "quote_error.unauthorized": {
+    "source": "You are not authorized to quote this post.",
+    "message": "この投稿を引用する権限がありません。"
+  },
+  "quote_error.upload": {
+    "source": "Quoting is not allowed with media attachments.",
+    "message": "メディアの添付と引用を同時に行うことはできません。"
+  },
+  "remove_quote_hint.message": {
+    "source": "You can do so from the {icon} options menu.",
+    "message": "{icon} オプションメニューから削除できます。"
+  },
+  "remove_quote_hint.title": {
+    "source": "Want to remove your quoted post?",
+    "message": "引用した投稿を削除しますか？"
+  },
+  "report.category.title_account": {
+    "source": "Tell us what's going on with this profile",
+    "message": "このプロフィールの問題を教えてください"
+  },
+  "report.category.title_collection": {
+    "source": "Tell us what's going on with this collection",
+    "message": "このコレクションの問題を教えてください"
+  },
+  "report.category.title_status": {
+    "source": "Tell us what's going on with this post",
+    "message": "この投稿の問題を教えてください"
+  },
+  "report.submission_error": {
+    "source": "Report could not be submitted",
+    "message": "通報を送信できませんでした"
+  },
+  "report.submission_error_details": {
+    "source": "Please check your network connection and try again later.",
+    "message": "ネットワーク接続を確認し、しばらくしてからもう一度お試しください。"
+  },
+  "search_results.collections": {
+    "source": "Collections",
+    "message": "コレクション"
+  },
+  "server_banner.more_about_this_server": {
+    "source": "More about this server",
+    "message": "このサーバーの詳細"
+  },
+  "skip_links.hotkey": {
+    "source": "<span>Hotkey</span> {hotkey}",
+    "message": "<span>ショートカットキー</span> {hotkey}"
+  },
+  "skip_links.skip_to_content": {
+    "source": "Skip to main content",
+    "message": "メインコンテンツへ移動"
+  },
+  "skip_links.skip_to_navigation": {
+    "source": "Skip to main navigation",
+    "message": "メインナビゲーションへ移動"
+  },
+  "status.all_disabled": {
+    "source": "Boosts and quotes are disabled",
+    "message": "ブーストと引用は無効です"
+  },
+  "status.cannot_edit": {
+    "source": "You are not allowed to edit this post",
+    "message": "この投稿を編集する権限がありません"
+  },
+  "status.contains_quote": {
+    "source": "Contains quote",
+    "message": "引用を含む"
+  },
+  "status.context.loading": {
+    "source": "Loading more replies",
+    "message": "ほかの返信を読み込んでいます"
+  },
+  "status.context.loading_error": {
+    "source": "Couldn't load new replies",
+    "message": "新しい返信を読み込めませんでした"
+  },
+  "status.context.loading_success": {
+    "source": "New replies loaded",
+    "message": "新しい返信を読み込みました"
+  },
+  "status.context.more_replies_found": {
+    "source": "More replies found",
+    "message": "ほかにも返信があります"
+  },
+  "status.context.show": {
+    "source": "Show",
+    "message": "表示"
+  },
+  "status.favourites_count": {
+    "source": "{count, plural, one {{counter} favorite} other {{counter} favorites}}",
+    "message": "{count, plural, other {{counter} 件のお気に入り}}"
+  },
+  "status.not_quoted": {
+    "source": "You are not quoted in this post",
+    "message": "この投稿にはあなたの投稿の引用がありません"
+  },
+  "status.public_only": {
+    "source": "This post is private",
+    "message": "この投稿は非公開です"
+  },
+  "status.quote_error.blocked_account_hint.title": {
+    "source": "This post is hidden because you've blocked @{name}.",
+    "message": "@{name}をブロックしているため、この投稿は非表示です。"
+  },
+  "status.quote_error.blocked_domain_hint.title": {
+    "source": "This post is hidden because you've blocked {domain}.",
+    "message": "{domain}をブロックしているため、この投稿は非表示です。"
+  },
+  "status.quote_error.limited_account_hint.action": {
+    "source": "Show anyway",
+    "message": "承知して表示"
+  },
+  "status.quote_error.limited_account_hint.title": {
+    "source": "This account has been hidden by the moderators of {domain}.",
+    "message": "このアカウントは{domain}のモデレーターによって非表示にされています。"
+  },
+  "status.quote_error.muted_account_hint.title": {
+    "source": "This post is hidden because you've muted @{name}.",
+    "message": "@{name}をミュートしているため、この投稿は非表示です。"
+  },
+  "status.quote_error.not_available": {
+    "source": "Post unavailable",
+    "message": "投稿を表示できません"
+  },
+  "status.quote_error.pending_approval_popout.body": {
+    "source": "On Mastodon, you can control whether someone can quote you. This post is pending while we're getting the original author's approval.",
+    "message": "Mastodonでは、自分の投稿を引用できる人を設定できます。この引用は元の投稿者の承認待ちです。"
+  },
+  "status.quote_error.revoked": {
+    "source": "Post removed by author",
+    "message": "投稿者によって削除されました"
+  },
+  "status.quote_followers_only": {
+    "source": "Only followers can quote this post",
+    "message": "この投稿を引用できるのはフォロワーだけです"
+  },
+  "status.quote_manual_review": {
+    "source": "Author will manually review",
+    "message": "投稿者が個別に確認します"
+  },
+  "status.quotes_count": {
+    "source": "{count, plural, one {{counter} quote} other {{counter} quotes}}",
+    "message": "{count, plural, other {{counter} 引用}}"
+  },
+  "status.quotes.empty": {
+    "source": "No one has quoted this post yet. When someone does, it will show up here.",
+    "message": "この投稿はまだ引用されていません。引用されるとここに表示されます。"
+  },
+  "status.quotes.remote_other_disclaimer": {
+    "source": "Only quotes from {domain} are guaranteed to be shown here. Quotes rejected by the author will not be shown.",
+    "message": "ここに必ず表示されるのは、{domain}からの引用だけです。投稿者が拒否した引用は表示されません。"
+  },
+  "status.reblog_private": {
+    "source": "Share again with your followers",
+    "message": "フォロワーに再共有"
+  },
+  "status.reblogs_count": {
+    "source": "{count, plural, one {{counter} boost} other {{counter} boosts}}",
+    "message": "{count, plural, other {{counter} ブースト}}"
+  },
+  "status.request_quote": {
+    "source": "Request to quote",
+    "message": "引用をリクエスト"
+  },
+  "tabs_bar.quick_links": {
+    "source": "Quick links",
+    "message": "クイックリンク"
+  },
+  "tag.remove": {
+    "source": "Remove",
+    "message": "削除"
+  },
+  "units.short.billion": {
+    "source": "{count}B",
+    "message": "{count}十億"
+  },
+  "units.short.million": {
+    "source": "{count}M",
+    "message": "{count}百万"
+  },
+  "units.short.thousand": {
+    "source": "{count}K",
+    "message": "{count}千"
+  },
+  "visibility_modal.direct_quote_warning.text": {
+    "source": "If you save the current settings, the embedded quote will be converted to a link.",
+    "message": "現在の設定を保存すると、埋め込まれた引用がリンクに変わります。"
+  },
+  "visibility_modal.direct_quote_warning.title": {
+    "source": "Quotes can't be embedded in private mentions",
+    "message": "非公開メンションに引用を埋め込むことはできません"
+  },
+  "visibility_modal.helper.privacy_editing": {
+    "source": "Visibility can't be changed after a post is published.",
+    "message": "公開後に投稿の公開範囲を変更することはできません。"
+  },
+  "visibility_modal.helper.privacy_private_self_quote": {
+    "source": "Self-quotes of private posts cannot be made public.",
+    "message": "自分の非公開投稿を引用した投稿は公開できません。"
+  }
+}

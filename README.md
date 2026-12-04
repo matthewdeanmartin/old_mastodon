@@ -1,20 +1,31 @@
 # Old Mastodon
 
-Use your Mastodon account through the web interface as it looked in earlier
-Mastodon releases, from the 2017 TweetDeck-style deck to the 2022 4.0 interface.
+Use your Mastodon account through eight versions of the web interface, from
+the reconstructed 2016 client through Mastodon 5.
 
 **Open it: https://matthewdeanmartin.github.io/old_mastodon/**
 
+## Installation options
+
+- **[Web](https://matthewdeanmartin.github.io/old_mastodon/)** — Easy. Open it in your browser.
+- **[Fork on GitHub Pages](docs/SELF_HOSTING.md#github-pages-fork)** — You control when Old Mastodon updates.
+- **[Localhost](docs/LOCALHOST.md)** — Harder. You control CSP and Permissions Policy headers.
+- **[PWA](https://matthewdeanmartin.github.io/old_mastodon/)** — Choose **Install Old Mastodon** for an OS launcher and a standalone window.
+- **[Tauri](spec/TAURI_RUNBOOK.md)** — Easy Windows installer with additional sandboxing controls.
+- **[Hosted/SuperApp](docs/HOSTED_MODE.md)** — Difficult. For Mastodon instance administrators only.
+
+See [design principles](DESIGN.md) for the project's goals and constraints, and [contributing](CONTRIBUTING.md) for developer setup.
+
 ## What is it?
 
-Old Mastodon hosts four historical Mastodon web frontends as static pages, adapted
-to work with current Mastodon servers. They are the real upstream frontend code,
-with their original screens, composers, dialogs and styles, not imitations. Each
-version has a small adapter layer that connects it to today's server API.
+Old Mastodon serves the clients as static files. Each version has an adapter
+that connects it to today's server API. The later clients retain their upstream
+screens, composers, dialogs and styles. Version 0.1 reconstructs the original
+pages from their templates and styles.
 
-It runs entirely in your browser. There is no Old Mastodon server: your browser
-talks directly to your own Mastodon instance. Your login is stored only in that
-browser tab.
+The client runs in your browser or desktop WebView and talks directly to your
+Mastodon instance. Your sign-in lasts for the tab or persists on the device
+according to your **Stay signed in** preference.
 
 ## Usage
 

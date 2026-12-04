@@ -1,0 +1,106 @@
+{
+  "account.badges.admin": {
+    "source": "Admin",
+    "message": "Administrator"
+  },
+  "account_edit.bio.title": {
+    "source": "Bio",
+    "message": "Om mig"
+  },
+  "account_edit.upload_modal.step_crop.zoom": {
+    "source": "Zoom",
+    "message": "Zoom"
+  },
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "column.firehose": {
+    "source": "Live feeds",
+    "message": "Livefeeds"
+  },
+  "column.firehose_singular": {
+    "source": "Live feed",
+    "message": "Livefeed"
+  },
+  "explore.trending_tags": {
+    "source": "Hashtags",
+    "message": "Hashtags"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "footer.status": {
+    "source": "Status",
+    "message": "Status"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.backspace": {
+    "source": "Backspace",
+    "message": "Backspace"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Enter"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "navigation_bar.administration": {
+    "source": "Administration",
+    "message": "Administration"
+  },
+  "notifications.policy.filter": {
+    "source": "Filter",
+    "message": "Filter"
+  },
+  "notifications.policy.filter_bots_title": {
+    "source": "Bots",
+    "message": "Botter"
+  },
+  "onboarding.profile.note": {
+    "source": "Bio",
+    "message": "Om mig"
+  },
+  "relative_time.days": {
+    "source": "{number}d",
+    "message": "{number} d"
+  },
+  "relative_time.minutes": {
+    "source": "{number}m",
+    "message": "{number} min."
+  },
+  "relative_time.seconds": {
+    "source": "{number}s",
+    "message": "{number} sek."
+  },
+  "report.categories.spam": {
+    "source": "Spam",
+    "message": "Spam"
+  },
+  "report_notification.categories.spam": {
+    "source": "Spam",
+    "message": "Spam"
+  },
+  "report_notification.categories.spam_sentence": {
+    "source": "spam",
+    "message": "spam"
+  },
+  "search_results.hashtags": {
+    "source": "Hashtags",
+    "message": "Hashtags"
+  },
+  "tabs_bar.menu": {
+    "source": "Menu",
+    "message": "Menu"
+  }
+}

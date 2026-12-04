@@ -1,4 +1,5 @@
 const { test, expect } = require('@playwright/test');
+const { readdirSync } = require('node:fs');
 const versions = ['v1', 'v2', 'v3', 'v4', 'v4.3', 'v4.7', 'v5'];
 
 test('@smoke landing page explains the site and opens every version', async ({page}, info) => {
@@ -44,4 +45,22 @@ test.describe('Russian landing page', () => {
     await page.locator('#site-language').selectOption('');
     await expect(page.locator('html')).toHaveAttribute('lang','ru');
   });
+});
+
+test('the full language picker fits a narrow viewport and reflects linked and saved choices', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 720 });
+  await page.goto('./?lang=my');
+  const picker = page.locator('#site-language');
+  const codes = readdirSync('site/messages').filter(file => file.endsWith('.json')).map(file => file.slice(0, -5)).sort();
+  await expect(picker).toHaveValue('my');
+  await expect(picker.locator('option[value="my"]')).toHaveText('မြန်မာ');
+  expect(await picker.locator('option').evaluateAll(options => options.map(option => option.value).sort())).toEqual(['', ...codes]);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy();
+  await page.goto('./?lang=ml');
+  await expect(picker).toHaveValue('ml');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy();
+  await picker.selectOption('vi');
+  await expect(page.locator('html')).toHaveAttribute('lang', 'vi');
+  await page.reload();
+  await expect(picker).toHaveValue('vi');
 });

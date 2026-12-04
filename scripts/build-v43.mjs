@@ -9,6 +9,8 @@ import * as sass from 'sass';
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { dirname, resolve } from 'node:path';
+import { catalogTransform } from './translation-campaign.mjs';
+import { loadOverrides } from './locales.mjs';
 
 const VERSION = 'v4.3';
 const app = resolve('apps/v4.3');
@@ -16,8 +18,15 @@ const js = resolve(app, 'app/javascript');
 const out = resolve('dist/v4.3');
 const appRequire = createRequire(resolve(app, 'package.json'));
 
-export function v43Compat() {
+export function v43Compat(campaign) {
   return { name: 'v4.3-webpack-compat', setup(builder) {
+    if (campaign) {
+      const applyTranslations = catalogTransform(VERSION, campaign, loadOverrides(VERSION));
+      builder.onLoad({ filter: /[\\/]mastodon[\\/]locales[\\/][^\\/]+\.json$/ }, args => {
+        const contents = applyTranslations(args.path);
+        if (contents) return { contents, loader: 'json' };
+      });
+    }
     const SOURCE_ROOTS = /^(mastodon|images|styles|fonts|material-icons|svg-icons|entrypoints)(\/|$)/;
     const resolveFromSource = (path, kind) => builder.resolve(`./${path}`, { resolveDir: js, kind });
     // `@/x` and Webpack's `resolve.modules` entry for app/javascript.
@@ -51,7 +60,7 @@ export function v43Compat() {
   } };
 }
 
-export async function buildV43() {
+export async function buildV43(campaign) {
   if (!existsSync(resolve(app, 'node_modules/react'))) {
     throw new Error('v4.3 dependencies are missing. Run `npm run install:v4.3` first.');
   }
@@ -79,7 +88,7 @@ export async function buildV43() {
     jsx: 'automatic',
     define: { 'process.env.NODE_ENV': '"production"' },
     minify: !process.env.OLD_MASTODON_DEBUG, keepNames: true, logLevel: 'warning',
-    plugins: [v43Compat()],
+    plugins: [v43Compat(campaign)],
     metafile: !!process.env.OLD_MASTODON_METAFILE,
   });
   // `OLD_MASTODON_METAFILE=1` records which packages reach the browser (for audits).

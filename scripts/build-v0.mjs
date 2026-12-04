@@ -9,7 +9,7 @@ import { resolve } from 'node:path';
 const app = resolve('apps/v0');
 const out = resolve('dist/v0');
 
-export async function buildV0() {
+export async function buildV0(adapterLanguages) {
   mkdirSync(resolve(out, 'styles'), { recursive: true });
   const css = sass.compile(resolve(app, 'style.scss'), {
     loadPaths: [resolve(app, 'frontend/assets/stylesheets'), resolve('node_modules/font-awesome/scss')],
@@ -26,7 +26,10 @@ export async function buildV0() {
   }
   await build({
     entryPoints: [resolve(app, 'main.jsx')], bundle: true, outfile: resolve(out, 'app.js'),
-    loader: { '.js': 'jsx' }, define: { 'process.env.NODE_ENV': '"production"' },
+    loader: { '.js': 'jsx' }, define: {
+      'process.env.NODE_ENV': '"production"',
+      __OLD_MASTODON_ADAPTER_LANGUAGES__: JSON.stringify(adapterLanguages),
+    },
     minify: !process.env.OLD_MASTODON_DEBUG, logLevel: 'warning',
   });
   writeFileSync(resolve(out, 'index.html'), readFileSync(resolve(app, 'index.html'), 'utf8'));

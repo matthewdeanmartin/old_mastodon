@@ -1,0 +1,82 @@
+{
+  "annual_report.announcement.title": {
+    "source": "Wrapstodon {year} has arrived",
+    "message": "Iritsi da {year}(e)ko Wrapstodon"
+  },
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "annual_report.summary.share_message": {
+    "source": "I got the {archetype} archetype!",
+    "message": "{archetype} arketipoa egokitu zait!"
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "empty_column.collections.featured_in_undiscoverable": {
+    "source": "In order for people to add you to collections, you need to allow featuring in discovery experiences from <link>Preferences > Privacy and reach</link>",
+    "message": "Besteek zu bildumetan gehitu ahal izateko, baimendu aurkikuntza-ataletan zure kontua nabarmentzea hemen: <link>Hobespenak > Pribatutasuna eta irismena</link>."
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "featured_tags.suggestions.added": {
+    "source": "Manage your featured hashtags at any time under <link>Edit Profile > Featured hashtags</link>.",
+    "message": "Nabarmendutako traolak edonoiz kudea ditzakezu hemen: <link>Editatu profila > Nabarmendutako traolak</link>."
+  },
+  "hashtag.column_header.tag_mode.all": {
+    "source": "and {additional}",
+    "message": "eta {additional}"
+  },
+  "hashtag.column_header.tag_mode.any": {
+    "source": "or {additional}",
+    "message": "edo {additional}"
+  },
+  "hashtag.column_header.tag_mode.none": {
+    "source": "without {additional}",
+    "message": "{additional} gabe"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "relative_time.hours": {
+    "source": "{number}h",
+    "message": "{number}o"
+  },
+  "relative_time.minutes": {
+    "source": "{number}m",
+    "message": "{number} min"
+  },
+  "relative_time.seconds": {
+    "source": "{number}s",
+    "message": "{number} s"
+  },
+  "report.categories.spam": {
+    "source": "Spam",
+    "message": "Spam"
+  },
+  "report_notification.categories.spam": {
+    "source": "Spam",
+    "message": "Spam"
+  },
+  "units.short.billion": {
+    "source": "{count}B",
+    "message": "{count} mila M"
+  },
+  "units.short.million": {
+    "source": "{count}M",
+    "message": "{count} M"
+  },
+  "units.short.thousand": {
+    "source": "{count}K",
+    "message": "{count} mila"
+  }
+}

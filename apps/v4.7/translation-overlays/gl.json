@@ -1,0 +1,70 @@
+{
+  "account.badges.admin": {
+    "source": "Admin",
+    "message": "Administrador"
+  },
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "relative_time.days": {
+    "source": "{number}d",
+    "message": "{number} d"
+  },
+  "relative_time.hours": {
+    "source": "{number}h",
+    "message": "{number} h"
+  },
+  "relative_time.minutes": {
+    "source": "{number}m",
+    "message": "{number} min"
+  },
+  "relative_time.seconds": {
+    "source": "{number}s",
+    "message": "{number} s"
+  },
+  "report.categories.legal": {
+    "source": "Legal",
+    "message": "Legal"
+  },
+  "report.categories.spam": {
+    "source": "Spam",
+    "message": "Spam"
+  },
+  "report_notification.categories.legal": {
+    "source": "Legal",
+    "message": "Legal"
+  },
+  "report_notification.categories.spam": {
+    "source": "Spam",
+    "message": "Spam"
+  },
+  "report_notification.categories.spam_sentence": {
+    "source": "spam",
+    "message": "spam"
+  },
+  "units.short.billion": {
+    "source": "{count}B",
+    "message": "{count} mil M"
+  },
+  "units.short.million": {
+    "source": "{count}M",
+    "message": "{count} M"
+  },
+  "units.short.thousand": {
+    "source": "{count}K",
+    "message": "{count} mil"
+  }
+}

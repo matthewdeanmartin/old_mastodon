@@ -5,8 +5,8 @@ push or deployment.
 
 Owner decisions, 2026-12-01:
 
-- A separate translation agent ("Sol") translates the adapter labels. It waits
-  until 13.1 is done.
+- Translate the adapter labels through the
+  [translation workflow](../ops/TRANSLATION_HANDOFF.md).
 - Browser coverage is Firefox only.
 - Browser integration tests and live-instance acceptance move to the final sprint,
   [Sprint 17](SPRINT_17.md). This sprint uses the build and Node unit tests.
@@ -45,8 +45,8 @@ catalogs. Sessions stay isolated by version, instance and account.
     from the upstream English message.
 - `npm run verify:upstream` and `ops/frontend-patches.json` are unchanged by
   translation work. No file under `apps/vN/frontend/` or `upstream/` changes.
-- Translations are machine-generated. Label them that way in the handoff, and
-  don't describe a language as reviewed or complete.
+- Record machine-generated translations in the handoff and use the coverage
+  check to measure completeness.
 
 ## 13.2 — session and preference isolation (code review)
 

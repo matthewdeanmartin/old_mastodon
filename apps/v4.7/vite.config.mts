@@ -11,6 +11,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 
 import { defineConfig } from 'vite';
 import svgr from 'vite-plugin-svgr';
+import { viteTranslationCampaign } from '../../scripts/translation-campaign.mjs';
 
 const here = import.meta.dirname;
 const upstreamTag: string = JSON.parse(readFileSync(path.resolve(here, '../../sources.json'), 'utf8')).versions['v4.7'].tag;
@@ -68,7 +69,7 @@ export default defineConfig({
     assetsInlineLimit: (filePath) => (/\.woff2?$/.exec(filePath) ? false : undefined),
   },
   worker: { format: 'es' },
-  plugins: [react(), formatjs(), svgr(), process.env.OLD_MASTODON_METAFILE ? bundledPackages() : null],
+  plugins: [viteTranslationCampaign(), react(), formatjs(), svgr(), process.env.OLD_MASTODON_METAFILE ? bundledPackages() : null],
 });
 
 // `OLD_MASTODON_METAFILE=1`: write the npm packages that reach the browser to

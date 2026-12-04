@@ -32,11 +32,13 @@ function savedLanguage() {
   try { return localStorage.getItem(SHARED_KEY) || ''; } catch { return ''; }
 }
 
-const requested = new URLSearchParams(location.search).get('lang');
-const language = [requested, savedLanguage(), ...(navigator.languages || [navigator.language])]
+const requested = matchLanguage(new URLSearchParams(location.search).get('lang'));
+const saved = matchLanguage(savedLanguage());
+const language = requested || saved || (navigator.languages || [navigator.language])
   .map(matchLanguage).find(Boolean) || 'en';
 
 const nativeName = code => {
+  if (code === 'my') return 'မြန်မာ';
   try { return new Intl.DisplayNames([code], { type: 'language' }).of(code) || code; } catch { return code; }
 };
 const direction = code => {
@@ -57,13 +59,12 @@ document.querySelector('meta[name="description"]').content = text('description')
 
 // The dropdown: browser default first, then every language by its own name.
 const select = document.querySelector('#site-language');
-const saved = savedLanguage();
 select.replaceChildren(
   new Option(text('browser_language'), ''),
   ...codes.slice().sort((a, b) => nativeName(a).localeCompare(nativeName(b)))
     .map(code => Object.assign(new Option(nativeName(code), code), { lang: code })),
 );
-select.value = matchLanguage(saved) || '';
+select.value = requested || saved || '';
 select.addEventListener('change', () => {
   try {
     if (select.value) localStorage.setItem(SHARED_KEY, select.value);

@@ -1,0 +1,106 @@
+{
+  "account.media": {
+    "source": "Media",
+    "message": "Media"
+  },
+  "alert.unexpected.title": {
+    "source": "Oops!",
+    "message": "Ops!"
+  },
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "bundle_column_error.error.title": {
+    "source": "Oh, no!",
+    "message": "Oh no!"
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "collections.create.steps": {
+    "source": "Step {step}/{total}",
+    "message": "Passaggio {step}/{total}"
+  },
+  "column.home": {
+    "source": "Home",
+    "message": "Home"
+  },
+  "email_subscriptions.email": {
+    "source": "Email",
+    "message": "Email"
+  },
+  "email_subscriptions.form.bottom": {
+    "source": "Get posts in your inbox without creating a Mastodon account. Unsubscribe at any time. For more information, refer to the <a>Privacy Policy</a>.",
+    "message": "Ricevi i post nella tua casella di posta senza creare un account Mastodon. Puoi annullare l’iscrizione in qualsiasi momento. Per saperne di più, consulta <a>l’informativa sulla privacy</a>."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up.",
+    "message": "La tua timeline principale è vuota! Segui altre persone per popolarla."
+  },
+  "featured_carousel.current": {
+    "source": "<sr>Post</sr> {current, number} / {max, number}",
+    "message": "<sr>Post</sr> {current, number} di {max, number}"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "relative_time.hours": {
+    "source": "{number}h",
+    "message": "{number}o"
+  },
+  "relative_time.minutes": {
+    "source": "{number}m",
+    "message": "{number} minuti"
+  },
+  "relative_time.seconds": {
+    "source": "{number}s",
+    "message": "{number} secondi"
+  },
+  "report_notification.categories.spam": {
+    "source": "Spam",
+    "message": "Spam"
+  },
+  "report_notification.categories.spam_sentence": {
+    "source": "spam",
+    "message": "spam"
+  },
+  "report.categories.spam": {
+    "source": "Spam",
+    "message": "Spam"
+  },
+  "tabs_bar.home": {
+    "source": "Home",
+    "message": "Home"
+  },
+  "tabs_bar.menu": {
+    "source": "Menu",
+    "message": "Menu"
+  },
+  "trends.counter_by_accounts": {
+    "source": "{count, plural, one {{counter} person} other {{counter} people}} in the past {days, plural, one {day} other {{days} days}}",
+    "message": "{count, plural, one {{counter} persona} other {{counter} persone}} {days, plural, one {nell’ultimo giorno} other {negli ultimi # giorni}}"
+  },
+  "units.short.billion": {
+    "source": "{count}B",
+    "message": "{count}G"
+  },
+  "units.short.million": {
+    "source": "{count}M",
+    "message": "{count} Mln"
+  },
+  "units.short.thousand": {
+    "source": "{count}K",
+    "message": "{count} mila"
+  }
+}

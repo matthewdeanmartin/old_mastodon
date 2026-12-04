@@ -1,0 +1,3386 @@
+{
+  "about.default_locale": {
+    "source": "Default",
+    "message": "Bawaan"
+  },
+  "about.disclaimer": {
+    "source": "Mastodon is free, open-source software, and a trademark of Mastodon GmbH.",
+    "message": "Mastodon adalah perangkat lunak bebas dan bersumber terbuka, serta merek dagang Mastodon GmbH."
+  },
+  "account_edit_tags.add_tag": {
+    "source": "Add #{tagName}",
+    "message": "Tambah #{tagName}"
+  },
+  "account_edit_tags.column_title": {
+    "source": "Edit Tags",
+    "message": "Edit tagar"
+  },
+  "account_edit_tags.help_text": {
+    "source": "Featured hashtags help users discover and interact with your profile. They appear as filters on your Profile page’s Activity view.",
+    "message": "Tagar unggulan membantu pengguna menemukan dan berinteraksi dengan profil Anda. Tagar ini muncul sebagai filter pada tampilan Aktivitas di halaman profil Anda."
+  },
+  "account_edit_tags.max_tags_reached": {
+    "source": "You have reached the maximum number of featured hashtags.",
+    "message": "Anda telah mencapai jumlah maksimum tagar unggulan."
+  },
+  "account_edit_tags.search_placeholder": {
+    "source": "Enter a hashtag…",
+    "message": "Masukkan tagar…"
+  },
+  "account_edit_tags.suggestions": {
+    "source": "Suggestions:",
+    "message": "Saran:"
+  },
+  "account_edit_tags.tag_status_count": {
+    "source": "{count, plural, one {# post} other {# posts}}",
+    "message": "{count, plural, other {# kiriman}}"
+  },
+  "account_edit.advanced_settings.bot_hint": {
+    "source": "Signal to others that the account mainly performs automated actions and might not be monitored",
+    "message": "Beri tahu orang lain bahwa akun ini terutama menjalankan tindakan otomatis dan mungkin tidak dipantau."
+  },
+  "account_edit.advanced_settings.bot_label": {
+    "source": "Automated account",
+    "message": "Akun otomatis"
+  },
+  "account_edit.advanced_settings.title": {
+    "source": "Advanced settings",
+    "message": "Pengaturan lanjutan"
+  },
+  "account_edit.bio_modal.add_title": {
+    "source": "Add bio",
+    "message": "Tambah bio"
+  },
+  "account_edit.bio_modal.edit_title": {
+    "source": "Edit bio",
+    "message": "Edit bio"
+  },
+  "account_edit.bio.add_label": {
+    "source": "Add bio",
+    "message": "Tambah bio"
+  },
+  "account_edit.bio.edit_label": {
+    "source": "Edit bio",
+    "message": "Edit bio"
+  },
+  "account_edit.bio.placeholder": {
+    "source": "Add a short introduction to help others identify you.",
+    "message": "Tulis perkenalan singkat agar orang lain mudah mengenali Anda."
+  },
+  "account_edit.bio.title": {
+    "source": "Bio",
+    "message": "Bio"
+  },
+  "account_edit.column_button": {
+    "source": "Done",
+    "message": "Selesai"
+  },
+  "account_edit.column_title": {
+    "source": "Edit Profile",
+    "message": "Edit Profil"
+  },
+  "account_edit.custom_fields.add_label": {
+    "source": "Add field",
+    "message": "Tambah kolom"
+  },
+  "account_edit.custom_fields.edit_label": {
+    "source": "Edit field",
+    "message": "Edit kolom"
+  },
+  "account_edit.custom_fields.placeholder": {
+    "source": "Add your pronouns, external links, or anything else you’d like to share.",
+    "message": "Tambahkan kata ganti, tautan eksternal, atau hal lain yang ingin Anda bagikan."
+  },
+  "account_edit.custom_fields.reorder_button": {
+    "source": "Reorder fields",
+    "message": "Ubah urutan kolom"
+  },
+  "account_edit.custom_fields.tip_content": {
+    "source": "You can easily add credibility to your Mastodon account by verifying links to any websites you own.",
+    "message": "Tingkatkan kredibilitas akun Mastodon Anda dengan memverifikasi tautan ke situs web yang Anda miliki."
+  },
+  "account_edit.custom_fields.tip_title": {
+    "source": "Tip: Adding verified links",
+    "message": "Tips menambahkan tautan terverifikasi"
+  },
+  "account_edit.custom_fields.title": {
+    "source": "Custom fields",
+    "message": "Kolom khusus"
+  },
+  "account_edit.custom_fields.verified_hint": {
+    "source": "How do I add a verified link?",
+    "message": "Bagaimana cara menambahkan tautan terverifikasi?"
+  },
+  "account_edit.display_name.add_label": {
+    "source": "Add display name",
+    "message": "Tambah nama tampilan"
+  },
+  "account_edit.display_name.edit_label": {
+    "source": "Edit display name",
+    "message": "Edit nama tampilan"
+  },
+  "account_edit.display_name.placeholder": {
+    "source": "Your display name is how your name appears on your profile and in timelines.",
+    "message": "Nama tampilan adalah nama yang terlihat di profil dan linimasa."
+  },
+  "account_edit.display_name.title": {
+    "source": "Display name",
+    "message": "Nama tampilan"
+  },
+  "account_edit.featured_hashtags.edit_label": {
+    "source": "Add hashtags",
+    "message": "Tambahkan tagar"
+  },
+  "account_edit.featured_hashtags.placeholder": {
+    "source": "Help others identify, and have quick access to, your favorite topics.",
+    "message": "Bantu orang lain mengenali dan menemukan topik favorit Anda dengan cepat."
+  },
+  "account_edit.featured_hashtags.title": {
+    "source": "Featured hashtags",
+    "message": "Tagar unggulan"
+  },
+  "account_edit.field_actions.delete": {
+    "source": "Delete field",
+    "message": "Hapus kolom"
+  },
+  "account_edit.field_actions.edit": {
+    "source": "Edit field",
+    "message": "Edit kolom"
+  },
+  "account_edit.field_delete_modal.confirm": {
+    "source": "Are you sure you want to delete this custom field? This action can’t be undone.",
+    "message": "Yakin ingin menghapus kolom khusus ini? Tindakan ini tidak bisa dibatalkan."
+  },
+  "account_edit.field_delete_modal.delete_button": {
+    "source": "Delete",
+    "message": "Hapus"
+  },
+  "account_edit.field_delete_modal.title": {
+    "source": "Delete custom field?",
+    "message": "Hapus kolom khusus?"
+  },
+  "account_edit.field_edit_modal.add_title": {
+    "source": "Add custom field",
+    "message": "Tambah kolom khusus"
+  },
+  "account_edit.field_edit_modal.discard_confirm": {
+    "source": "Discard",
+    "message": "Buang perubahan"
+  },
+  "account_edit.field_edit_modal.discard_message": {
+    "source": "You have unsaved changes. Are you sure you want to discard them?",
+    "message": "Perubahan Anda belum disimpan. Yakin ingin membuangnya?"
+  },
+  "account_edit.field_edit_modal.edit_title": {
+    "source": "Edit custom field",
+    "message": "Edit kolom khusus"
+  },
+  "account_edit.field_edit_modal.length_warning": {
+    "source": "Recommended character limit exceeded. Mobile users might not see your field in full.",
+    "message": "Jumlah karakter melebihi batas yang disarankan. Pengguna ponsel mungkin tidak bisa melihat isi kolom secara lengkap."
+  },
+  "account_edit.field_edit_modal.link_emoji_warning": {
+    "source": "We recommend against the use of custom emoji in combination with urls. Custom fields containing both will display as text only instead of as a link, in order to prevent user confusion.",
+    "message": "Sebaiknya jangan gunakan emoji khusus bersama URL. Untuk menghindari kebingungan, kolom yang memuat keduanya hanya akan ditampilkan sebagai teks biasa."
+  },
+  "account_edit.field_edit_modal.name_hint": {
+    "source": "E.g. “Personal website”",
+    "message": "Contohnya, “Situs web pribadi”"
+  },
+  "account_edit.field_edit_modal.name_label": {
+    "source": "Label",
+    "message": "Label"
+  },
+  "account_edit.field_edit_modal.url_warning": {
+    "source": "To add a link, please include {protocol} at the beginning.",
+    "message": "Untuk menambahkan tautan, sertakan {protocol} di awal."
+  },
+  "account_edit.field_edit_modal.value_hint": {
+    "source": "E.g. “https://example.me”",
+    "message": "Contohnya, “https://example.me”"
+  },
+  "account_edit.field_edit_modal.value_label": {
+    "source": "Value",
+    "message": "Nilai"
+  },
+  "account_edit.field_reorder_modal.drag_cancel": {
+    "source": "Dragging was cancelled. Field \"{item}\" was dropped.",
+    "message": "Penyeretan dibatalkan. Kolom “{item}” dilepas."
+  },
+  "account_edit.field_reorder_modal.drag_end": {
+    "source": "Field \"{item}\" was dropped.",
+    "message": "Kolom “{item}” dilepas."
+  },
+  "account_edit.field_reorder_modal.drag_instructions": {
+    "source": "To rearrange custom fields, press space or enter. While dragging, use the arrow keys to move the field up or down. Press space or enter again to drop the field in its new position, or press escape to cancel.",
+    "message": "Untuk mengatur ulang kolom, tekan Spasi atau Enter. Saat menyeret, gunakan tombol panah untuk memindahkan kolom ke atas atau ke bawah. Tekan Spasi atau Enter lagi untuk meletakkan kolom di posisi baru, atau tekan Esc untuk membatalkan."
+  },
+  "account_edit.field_reorder_modal.drag_move": {
+    "source": "Field \"{item}\" was moved.",
+    "message": "Kolom “{item}” dipindahkan."
+  },
+  "account_edit.field_reorder_modal.drag_over": {
+    "source": "Field \"{item}\" was moved over \"{over}\".",
+    "message": "Kolom “{item}” dipindahkan ke posisi “{over}”."
+  },
+  "account_edit.field_reorder_modal.drag_start": {
+    "source": "Picked up field \"{item}\".",
+    "message": "Kolom “{item}” diangkat."
+  },
+  "account_edit.field_reorder_modal.handle_label": {
+    "source": "Drag field \"{item}\"",
+    "message": "Seret kolom “{item}”"
+  },
+  "account_edit.field_reorder_modal.title": {
+    "source": "Rearrange fields",
+    "message": "Atur ulang kolom"
+  },
+  "account_edit.image_alt_modal.add_title": {
+    "source": "Add alt text",
+    "message": "Tambah teks alternatif"
+  },
+  "account_edit.image_alt_modal.details_content": {
+    "source": "DO: <ul> <li>Describe yourself as pictured</li> <li>Use third person language (e.g. “Alex” instead of “me”)</li> <li>Be succinct – a few words is often enough</li> </ul> DON’T: <ul> <li>Start with “Photo of” – it’s redundant for screen readers</li> </ul> EXAMPLE: <ul> <li>“Alex wearing a green shirt and glasses”</li> </ul>",
+    "message": "LAKUKAN: <ul><li>Deskripsikan diri Anda seperti yang terlihat di foto</li><li>Gunakan sudut pandang orang ketiga, misalnya “Alex” alih-alih “saya”</li><li>Tulis dengan ringkas. Biasanya beberapa kata sudah cukup</li></ul> HINDARI: <ul><li>Memulai dengan “Foto …” karena pembaca layar sudah mengumumkan bahwa itu foto</li></ul> CONTOH: <ul><li>“Alex mengenakan kemeja hijau dan kacamata”</li></ul>"
+  },
+  "account_edit.image_alt_modal.details_title": {
+    "source": "Tips: Alt text for profile photos",
+    "message": "Tips untuk teks alternatif foto profil"
+  },
+  "account_edit.image_alt_modal.edit_title": {
+    "source": "Edit alt text",
+    "message": "Edit teks alternatif"
+  },
+  "account_edit.image_alt_modal.text_hint": {
+    "source": "Alt text helps screen reader users to understand your content.",
+    "message": "Teks alternatif membantu pengguna pembaca layar memahami konten Anda."
+  },
+  "account_edit.image_alt_modal.text_label": {
+    "source": "Alt text",
+    "message": "Teks alternatif"
+  },
+  "account_edit.image_delete_modal.confirm": {
+    "source": "Are you sure you want to delete this image? This action can’t be undone.",
+    "message": "Yakin ingin menghapus gambar ini? Tindakan ini tidak bisa dibatalkan."
+  },
+  "account_edit.image_delete_modal.delete_button": {
+    "source": "Delete",
+    "message": "Hapus"
+  },
+  "account_edit.image_delete_modal.title": {
+    "source": "Delete image?",
+    "message": "Hapus gambar?"
+  },
+  "account_edit.image_edit.add_button": {
+    "source": "Add image",
+    "message": "Tambah gambar"
+  },
+  "account_edit.image_edit.alt_add_button": {
+    "source": "Add alt text",
+    "message": "Tambah teks alternatif"
+  },
+  "account_edit.image_edit.alt_edit_button": {
+    "source": "Edit alt text",
+    "message": "Edit teks alternatif"
+  },
+  "account_edit.image_edit.remove_button": {
+    "source": "Remove image",
+    "message": "Hapus gambar"
+  },
+  "account_edit.image_edit.replace_button": {
+    "source": "Replace image",
+    "message": "Ganti gambar"
+  },
+  "account_edit.item_list.delete": {
+    "source": "Delete {name}",
+    "message": "Hapus {name}"
+  },
+  "account_edit.item_list.edit": {
+    "source": "Edit {name}",
+    "message": "Edit {name}"
+  },
+  "account_edit.name_modal.add_title": {
+    "source": "Add display name",
+    "message": "Tambah nama tampilan"
+  },
+  "account_edit.name_modal.edit_title": {
+    "source": "Edit display name",
+    "message": "Edit nama tampilan"
+  },
+  "account_edit.profile_tab.button_label": {
+    "source": "Customize",
+    "message": "Sesuaikan"
+  },
+  "account_edit.profile_tab.hint.description": {
+    "source": "These settings customize what users see on {server} in the official apps, but they may not apply to users on other servers and 3rd party apps.",
+    "message": "Pengaturan ini menyesuaikan apa yang dilihat pengguna di {server} dalam aplikasi resmi. Tampilan di server lain atau aplikasi pihak ketiga mungkin berbeda."
+  },
+  "account_edit.profile_tab.hint.title": {
+    "source": "Displays still vary",
+    "message": "Tampilan mungkin berbeda"
+  },
+  "account_edit.profile_tab.show_featured.description": {
+    "source": "‘Featured’ is an optional tab where you can showcase other accounts.",
+    "message": "Tab opsional ‘Unggulan’ dapat digunakan untuk menampilkan akun lain pilihan Anda."
+  },
+  "account_edit.profile_tab.show_featured.title": {
+    "source": "Show ‘Featured’ tab",
+    "message": "Tampilkan tab ‘Unggulan’"
+  },
+  "account_edit.profile_tab.show_media_replies.description": {
+    "source": "When enabled, Media tab shows both your posts and replies to other people’s posts.",
+    "message": "Jika diaktifkan, tab Media akan menampilkan kiriman Anda dan balasan Anda pada kiriman orang lain."
+  },
+  "account_edit.profile_tab.show_media_replies.title": {
+    "source": "Include replies on ‘Media’ tab",
+    "message": "Sertakan balasan di tab ‘Media’"
+  },
+  "account_edit.profile_tab.show_media.description": {
+    "source": "‘Media’ is an optional tab that shows your posts containing images or videos.",
+    "message": "Tab opsional ‘Media’ menampilkan kiriman Anda yang berisi gambar atau video."
+  },
+  "account_edit.profile_tab.show_media.title": {
+    "source": "Show ‘Media’ tab",
+    "message": "Tampilkan tab ‘Media’"
+  },
+  "account_edit.profile_tab.show_relations.description": {
+    "source": "Shows accounts you follow and followers to other users in your profile. People will still be able to see if you are following them.",
+    "message": "Tampilkan akun yang Anda ikuti dan pengikut Anda pada profil agar bisa dilihat pengguna lain. Orang masih dapat melihat apakah Anda mengikuti mereka."
+  },
+  "account_edit.profile_tab.show_relations.title": {
+    "source": "Show ‘Followers’ and ‘Following’",
+    "message": "Tampilkan ‘Pengikut’ dan ‘Mengikuti’"
+  },
+  "account_edit.profile_tab.subtitle": {
+    "source": "Customize how your profile is displayed.",
+    "message": "Sesuaikan bagaimana profil Anda ditampilkan."
+  },
+  "account_edit.profile_tab.title": {
+    "source": "Profile display settings",
+    "message": "Pengaturan tampilan profil"
+  },
+  "account_edit.save": {
+    "source": "Save",
+    "message": "Simpan"
+  },
+  "account_edit.upload_modal.back": {
+    "source": "Back",
+    "message": "Kembali"
+  },
+  "account_edit.upload_modal.done": {
+    "source": "Done",
+    "message": "Selesai"
+  },
+  "account_edit.upload_modal.next": {
+    "source": "Next",
+    "message": "Selanjutnya"
+  },
+  "account_edit.upload_modal.step_crop.zoom": {
+    "source": "Zoom",
+    "message": "Perbesar atau perkecil"
+  },
+  "account_edit.upload_modal.step_upload.button": {
+    "source": "Browse files",
+    "message": "Telusuri berkas"
+  },
+  "account_edit.upload_modal.step_upload.dragging": {
+    "source": "Drop to upload",
+    "message": "Lepaskan untuk mengunggah"
+  },
+  "account_edit.upload_modal.step_upload.header": {
+    "source": "Choose an image",
+    "message": "Pilih gambar"
+  },
+  "account_edit.upload_modal.step_upload.hint": {
+    "source": "WEBP, PNG, GIF or JPG format, up to {limit}MB.{br}Image will be scaled to {width}x{height}px.",
+    "message": "Format WEBP, PNG, GIF, atau JPG hingga {limit} MB.{br}Ukuran gambar akan diubah menjadi {width} × {height} piksel."
+  },
+  "account_edit.upload_modal.title_add.avatar": {
+    "source": "Add profile photo",
+    "message": "Tambah foto profil"
+  },
+  "account_edit.upload_modal.title_add.header": {
+    "source": "Add cover photo",
+    "message": "Tambah foto sampul"
+  },
+  "account_edit.upload_modal.title_replace.avatar": {
+    "source": "Replace profile photo",
+    "message": "Ganti foto profil"
+  },
+  "account_edit.upload_modal.title_replace.header": {
+    "source": "Replace cover photo",
+    "message": "Ganti foto sampul"
+  },
+  "account_edit.verified_modal.details": {
+    "source": "Add credibility to your Mastodon profile by verifying links to personal websites. Here’s how it works:",
+    "message": "Tingkatkan kredibilitas profil Mastodon Anda dengan memverifikasi tautan ke situs web pribadi. Berikut caranya:"
+  },
+  "account_edit.verified_modal.invisible_link.details": {
+    "source": "Add the link to your header. The important part is rel=\"me\" which prevents impersonation on websites with user-generated content. You can even use a link tag in the header of the page instead of {tag}, but the HTML must be accessible without executing JavaScript.",
+    "message": "Tambahkan tautan ke bagian kepala halaman. Bagian pentingnya adalah rel=\"me\", yang mencegah penyamaran di situs web berisi konten buatan pengguna. Anda juga dapat memakai tag tautan di bagian kepala halaman sebagai pengganti {tag}, tetapi HTML-nya harus bisa diakses tanpa menjalankan JavaScript."
+  },
+  "account_edit.verified_modal.invisible_link.summary": {
+    "source": "How do I make the link invisible?",
+    "message": "Bagaimana cara menyembunyikan tautan?"
+  },
+  "account_edit.verified_modal.step1.header": {
+    "source": "Copy the HTML code below and paste into the header of your website",
+    "message": "Salin kode HTML di bawah ini dan tempelkan ke bagian kepala situs web Anda"
+  },
+  "account_edit.verified_modal.step2.details": {
+    "source": "If you’ve already added your website as a custom field, you’ll need to delete and re-add it to trigger verification.",
+    "message": "Jika Anda telah menambahkan situs web sebagai kolom khusus, hapus lalu tambahkan kembali untuk memulai verifikasi."
+  },
+  "account_edit.verified_modal.step2.header": {
+    "source": "Add your website as a custom field",
+    "message": "Tambahkan situs web Anda sebagai kolom khusus"
+  },
+  "account_edit.verified_modal.title": {
+    "source": "How to add a verified link",
+    "message": "Cara menambahkan tautan terverifikasi"
+  },
+  "account_list.hidden_notice": {
+    "source": "This is only visible to you. To show this list to others, go to <link>{page} > {modal} > {field}</link>.",
+    "message": "Ini hanya terlihat oleh Anda. Untuk memperlihatkan daftar ini kepada orang lain, buka <link>{page} > {modal} > {field}</link>."
+  },
+  "account_list.total": {
+    "source": "{total, plural, one {# account} other {# accounts}}",
+    "message": "{total, plural, other {# akun}}"
+  },
+  "account.account_note_header": {
+    "source": "Personal note",
+    "message": "Catatan pribadi"
+  },
+  "account.activity": {
+    "source": "Activity",
+    "message": "Aktivitas"
+  },
+  "account.add_note": {
+    "source": "Add a personal note",
+    "message": "Tambah catatan pribadi"
+  },
+  "account.badges.admin": {
+    "source": "Admin",
+    "message": "Admin"
+  },
+  "account.badges.blocked": {
+    "source": "Blocked",
+    "message": "Diblokir"
+  },
+  "account.badges.domain_blocked": {
+    "source": "Blocked domain",
+    "message": "Domain yang diblokir"
+  },
+  "account.badges.muted": {
+    "source": "Muted",
+    "message": "Dibisukan"
+  },
+  "account.badges.muted_until": {
+    "source": "Muted until {until}",
+    "message": "Dibisukan hingga {until}"
+  },
+  "account.edit_note": {
+    "source": "Edit personal note",
+    "message": "Edit catatan pribadi"
+  },
+  "account.edit_profile_short": {
+    "source": "Edit",
+    "message": "Edit"
+  },
+  "account.familiar_followers_many": {
+    "source": "Followed by {name1}, {name2}, and {othersCount, plural, one {one other you know} other {# others you know}}",
+    "message": "Diikuti oleh {name1}, {name2}, dan {othersCount, plural, other {# orang lain yang Anda kenal}}"
+  },
+  "account.featured.collections": {
+    "source": "Collections",
+    "message": "Koleksi"
+  },
+  "account.featured.new_collection": {
+    "source": "New collection",
+    "message": "Koleksi baru"
+  },
+  "account.field_overflow": {
+    "source": "Show full content",
+    "message": "Tampilkan isi lengkap"
+  },
+  "account.filters.all": {
+    "source": "All activity",
+    "message": "Semua aktivitas"
+  },
+  "account.filters.boosts_toggle": {
+    "source": "Show boosts",
+    "message": "Tampilkan boost"
+  },
+  "account.filters.posts_boosts": {
+    "source": "Posts and boosts",
+    "message": "Kiriman dan boost"
+  },
+  "account.filters.posts_only": {
+    "source": "Posts",
+    "message": "Postingan"
+  },
+  "account.filters.posts_replies": {
+    "source": "Posts and replies",
+    "message": "Postingan dan balasan"
+  },
+  "account.filters.replies_toggle": {
+    "source": "Show replies",
+    "message": "Tampilkan balasan"
+  },
+  "account.follow_back_short": {
+    "source": "Follow back",
+    "message": "Ikuti balik"
+  },
+  "account.follow_request": {
+    "source": "Request to follow",
+    "message": "Minta untuk mengikuti"
+  },
+  "account.follow_request_cancel": {
+    "source": "Cancel request",
+    "message": "Batalkan permintaan"
+  },
+  "account.follow_request_cancel_short": {
+    "source": "Cancel",
+    "message": "Batal"
+  },
+  "account.follow_request_short": {
+    "source": "Request",
+    "message": "Minta"
+  },
+  "account.followers_you_know_counter": {
+    "source": "{counter} you know",
+    "message": "{counter} yang Anda kenal"
+  },
+  "account.hame.invalid_handle": {
+    "source": "Handle unavailable",
+    "message": "Alamat akun tidak tersedia"
+  },
+  "account.join_modal.day": {
+    "source": "Day",
+    "message": "Hari"
+  },
+  "account.join_modal.me": {
+    "source": "You joined {server} on",
+    "message": "Anda bergabung dengan {server} pada"
+  },
+  "account.join_modal.me_anniversary": {
+    "source": "Happy Fediversary! You joined {server} on",
+    "message": "Selamat hari jadi di Fediverse! Anda bergabung dengan {server} pada"
+  },
+  "account.join_modal.me_today": {
+    "source": "It’s your first day on {server}!",
+    "message": "Ini hari pertama Anda di {server}!"
+  },
+  "account.join_modal.other": {
+    "source": "{name} joined {server} on",
+    "message": "{name} bergabung dengan {server} pada"
+  },
+  "account.join_modal.other_today": {
+    "source": "It’s {name}’s first day on {server}!",
+    "message": "Ini hari pertama {name} di {server}!"
+  },
+  "account.join_modal.share.celebrate": {
+    "source": "Share a celebratory post",
+    "message": "Bagikan kiriman perayaan"
+  },
+  "account.join_modal.share.intro": {
+    "source": "Share an intro post",
+    "message": "Bagikan kiriman perkenalan"
+  },
+  "account.join_modal.share.welcome": {
+    "source": "Share a welcome post",
+    "message": "Bagikan kiriman sambutan"
+  },
+  "account.join_modal.years": {
+    "source": "{number, plural, one {year} other {years}}",
+    "message": "{number, plural, other {tahun}}"
+  },
+  "account.last_active": {
+    "source": "Last active",
+    "message": "Terakhir aktif"
+  },
+  "account.media": {
+    "source": "Media",
+    "message": "Media"
+  },
+  "account.menu.add_to_collection": {
+    "source": "Add to collection…",
+    "message": "Tambah ke koleksi…"
+  },
+  "account.menu.add_to_list": {
+    "source": "Add to list…",
+    "message": "Tambah ke daftar…"
+  },
+  "account.menu.block": {
+    "source": "Block account",
+    "message": "Blokir akun"
+  },
+  "account.menu.block_domain": {
+    "source": "Block {domain}",
+    "message": "Blokir {domain}"
+  },
+  "account.menu.copied": {
+    "source": "Copied account link to clipboard",
+    "message": "Tautan akun disalin ke papan klip"
+  },
+  "account.menu.copy": {
+    "source": "Copy link",
+    "message": "Salin tautan"
+  },
+  "account.menu.direct": {
+    "source": "Privately mention",
+    "message": "Sebut secara pribadi"
+  },
+  "account.menu.hide_reblogs": {
+    "source": "Hide boosts in timeline",
+    "message": "Sembunyikan boost di linimasa"
+  },
+  "account.menu.mention": {
+    "source": "Mention",
+    "message": "Sebut"
+  },
+  "account.menu.mute": {
+    "source": "Mute account",
+    "message": "Bisukan akun"
+  },
+  "account.menu.note.description": {
+    "source": "Visible only to you",
+    "message": "Hanya terlihat oleh Anda"
+  },
+  "account.menu.open_original_page": {
+    "source": "View on {domain}",
+    "message": "Lihat di {domain}"
+  },
+  "account.menu.open_original_page_no_domain": {
+    "source": "View on original server",
+    "message": "Lihat di server asal"
+  },
+  "account.menu.remove_follower": {
+    "source": "Remove follower",
+    "message": "Hapus pengikut"
+  },
+  "account.menu.report": {
+    "source": "Report account",
+    "message": "Laporkan akun"
+  },
+  "account.menu.share": {
+    "source": "Share…",
+    "message": "Bagikan…"
+  },
+  "account.menu.show_reblogs": {
+    "source": "Show boosts in timeline",
+    "message": "Tampilkan boost di linimasa"
+  },
+  "account.menu.unblock": {
+    "source": "Unblock account",
+    "message": "Buka blokir akun"
+  },
+  "account.menu.unblock_domain": {
+    "source": "Unblock {domain}",
+    "message": "Buka blokir {domain}"
+  },
+  "account.menu.unmute": {
+    "source": "Unmute account",
+    "message": "Berhenti membisukan akun"
+  },
+  "account.mutual": {
+    "source": "You follow each other",
+    "message": "Anda saling mengikuti"
+  },
+  "account.name_info": {
+    "source": "What does this mean?",
+    "message": "Apa artinya?"
+  },
+  "account.name.copy": {
+    "source": "Copy handle",
+    "message": "Salin alamat akun"
+  },
+  "account.name.help.domain": {
+    "source": "{domain} is the server that hosts the user’s profile and posts.",
+    "message": "{domain} adalah server yang menyimpan profil dan kiriman pengguna ini."
+  },
+  "account.name.help.domain_self": {
+    "source": "{domain} is your server that hosts your profile and posts.",
+    "message": "{domain} adalah server tempat profil dan kiriman Anda disimpan."
+  },
+  "account.name.help.footer": {
+    "source": "Just like you can send emails to people using different email providers, you can interact with people on other Mastodon servers, and with anyone on other Fediverse apps.",
+    "message": "Sama seperti Anda dapat berkirim surel dengan orang yang memakai penyedia surel lain, Anda dapat berinteraksi dengan pengguna server Mastodon lain dan siapa pun yang memakai aplikasi lain di Fediverse."
+  },
+  "account.name.help.header": {
+    "source": "A handle is like an email address",
+    "message": "Alamat akun mirip dengan alamat surel"
+  },
+  "account.name.help.invalid_explanation": {
+    "source": "This can happen when a user changes username, and is generally temporary. If this persists, it may be because of an unavailable server or some misconfiguration on their end.",
+    "message": "Ini bisa terjadi saat pengguna mengganti nama pengguna dan biasanya hanya sementara. Jika terus terjadi, server mungkin tidak dapat diakses atau konfigurasinya bermasalah."
+  },
+  "account.name.help.invalid_header": {
+    "source": "This user's handle is being updated",
+    "message": "Alamat akun pengguna ini sedang diperbarui"
+  },
+  "account.name.help.username": {
+    "source": "{username} is this account’s username on their server. Someone on another server might have the same username.",
+    "message": "{username} adalah nama pengguna akun ini pada servernya. Orang lain di server lain bisa memakai nama pengguna yang sama."
+  },
+  "account.name.help.username_self": {
+    "source": "{username} is your username on this server. Someone on another server might have the same username.",
+    "message": "{username} adalah nama pengguna Anda di server ini. Orang lain di server lain bisa memakai nama pengguna yang sama."
+  },
+  "account.node_modal.callout": {
+    "source": "Personal notes are visible only to you.",
+    "message": "Catatan pribadi hanya terlihat oleh Anda."
+  },
+  "account.node_modal.edit_title": {
+    "source": "Edit personal note",
+    "message": "Edit catatan pribadi"
+  },
+  "account.node_modal.error_unknown": {
+    "source": "Could not save the note",
+    "message": "Catatan tidak dapat disimpan"
+  },
+  "account.node_modal.field_label": {
+    "source": "Personal Note",
+    "message": "Catatan pribadi"
+  },
+  "account.node_modal.save": {
+    "source": "Save",
+    "message": "Simpan"
+  },
+  "account.node_modal.title": {
+    "source": "Add a personal note",
+    "message": "Tambah catatan pribadi"
+  },
+  "account.note.edit_button": {
+    "source": "Edit",
+    "message": "Edit"
+  },
+  "account.note.title": {
+    "source": "Personal note (visible only to you)",
+    "message": "Catatan pribadi (hanya terlihat oleh Anda)"
+  },
+  "account.pending": {
+    "source": "Pending",
+    "message": "Tertunda"
+  },
+  "account.remove_from_followers": {
+    "source": "Remove {name} from followers",
+    "message": "Hapus {name} dari pengikut"
+  },
+  "account.timeline.pinned": {
+    "source": "Pinned",
+    "message": "Disematkan"
+  },
+  "account.timeline.pinned.view_all": {
+    "source": "View all pinned posts",
+    "message": "Lihat semua kiriman tersemat"
+  },
+  "account.unblock_domain_short": {
+    "source": "Unblock",
+    "message": "Buka blokir"
+  },
+  "alert.need_reload.message": {
+    "source": "Mastodon has been updated. Some things may not work correctly until you reload the page.",
+    "message": "Mastodon sudah diperbarui. Beberapa fitur mungkin tidak berfungsi dengan benar sebelum Anda memuat ulang halaman."
+  },
+  "alt_text_modal.add_alt_text": {
+    "source": "Add alt text",
+    "message": "Tambah teks alternatif"
+  },
+  "alt_text_modal.add_text_from_image": {
+    "source": "Add text from image",
+    "message": "Tambahkan teks dari gambar"
+  },
+  "alt_text_modal.cancel": {
+    "source": "Cancel",
+    "message": "Batal"
+  },
+  "alt_text_modal.change_thumbnail": {
+    "source": "Change thumbnail",
+    "message": "Ganti gambar mini"
+  },
+  "alt_text_modal.describe_for_people_with_hearing_impairments": {
+    "source": "Describe this for people with hearing impairments…",
+    "message": "Jelaskan ini untuk pengguna dengan gangguan pendengaran…"
+  },
+  "alt_text_modal.describe_for_people_with_visual_impairments": {
+    "source": "Describe this for people with visual impairments…",
+    "message": "Jelaskan ini untuk pengguna dengan gangguan penglihatan…"
+  },
+  "alt_text_modal.done": {
+    "source": "Done",
+    "message": "Selesai"
+  },
+  "annual_report.announcement.action_build": {
+    "source": "Build my Wrapstodon",
+    "message": "Buat Wrapstodon saya"
+  },
+  "annual_report.announcement.action_dismiss": {
+    "source": "No thanks",
+    "message": "Tidak, terima kasih"
+  },
+  "annual_report.announcement.action_view": {
+    "source": "View my Wrapstodon",
+    "message": "Lihat Wrapstodon saya"
+  },
+  "annual_report.announcement.description": {
+    "source": "Discover more about your engagement on Mastodon over the past year.",
+    "message": "Ketahui lebih lanjut tentang aktivitas Anda di Mastodon selama setahun terakhir."
+  },
+  "annual_report.announcement.title": {
+    "source": "Wrapstodon {year} has arrived",
+    "message": "Wrapstodon {year} sudah hadir"
+  },
+  "annual_report.nav_item.badge": {
+    "source": "New",
+    "message": "Baru"
+  },
+  "annual_report.shared_page.donate": {
+    "source": "Donate",
+    "message": "Donasi"
+  },
+  "annual_report.shared_page.footer": {
+    "source": "Generated with {heart} by the Mastodon team",
+    "message": "Dibuat dengan {heart} oleh tim Mastodon"
+  },
+  "annual_report.shared_page.footer_server_info": {
+    "source": "{username} uses {domain}, one of many communities powered by Mastodon.",
+    "message": "{username} menggunakan {domain}, salah satu dari banyak komunitas yang didukung Mastodon."
+  },
+  "annual_report.summary.archetype.booster.desc_public": {
+    "source": "{name} stayed on the hunt for posts to boost, amplifying other creators with perfect aim.",
+    "message": "{name} selalu mencari kiriman untuk di-boost, membantu karya kreator lain menjangkau orang yang tepat."
+  },
+  "annual_report.summary.archetype.booster.desc_self": {
+    "source": "You stayed on the hunt for posts to boost, amplifying other creators with perfect aim.",
+    "message": "Anda selalu mencari kiriman untuk di-boost, membantu karya kreator lain menjangkau orang yang tepat."
+  },
+  "annual_report.summary.archetype.booster.name": {
+    "source": "The Archer",
+    "message": "Sang Pemanah"
+  },
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "annual_report.summary.archetype.lurker.desc_public": {
+    "source": "We know {name} was out there, somewhere, enjoying Mastodon in their own quiet way.",
+    "message": "Kami tahu {name} ada di luar sana, menikmati Mastodon dengan tenang lewat caranya sendiri."
+  },
+  "annual_report.summary.archetype.lurker.desc_self": {
+    "source": "We know you were out there, somewhere, enjoying Mastodon in your own quiet way.",
+    "message": "Kami tahu Anda ada di luar sana, menikmati Mastodon dengan tenang lewat cara Anda sendiri."
+  },
+  "annual_report.summary.archetype.lurker.name": {
+    "source": "The Stoic",
+    "message": "Sang Pengamat"
+  },
+  "annual_report.summary.archetype.oracle.desc_public": {
+    "source": "{name} created new posts more than replies, keeping Mastodon fresh and future-facing.",
+    "message": "{name} lebih sering membuat kiriman baru daripada membalas, membuat Mastodon terus segar dan bergerak maju."
+  },
+  "annual_report.summary.archetype.oracle.desc_self": {
+    "source": "You created new posts more than replies, keeping Mastodon fresh and future-facing.",
+    "message": "Anda lebih sering membuat kiriman baru daripada membalas, membuat Mastodon terus segar dan bergerak maju."
+  },
+  "annual_report.summary.archetype.oracle.name": {
+    "source": "The Oracle",
+    "message": "Sang Peramal"
+  },
+  "annual_report.summary.archetype.pollster.desc_public": {
+    "source": "{name} created more polls than other post types, cultivating curiosity on Mastodon.",
+    "message": "{name} membuat lebih banyak jajak pendapat daripada kiriman jenis lain, menumbuhkan rasa ingin tahu di Mastodon."
+  },
+  "annual_report.summary.archetype.pollster.desc_self": {
+    "source": "You created more polls than other post types, cultivating curiosity on Mastodon.",
+    "message": "Anda membuat lebih banyak jajak pendapat daripada kiriman jenis lain, menumbuhkan rasa ingin tahu di Mastodon."
+  },
+  "annual_report.summary.archetype.pollster.name": {
+    "source": "The Wonderer",
+    "message": "Sang Penanya"
+  },
+  "annual_report.summary.archetype.replier.desc_public": {
+    "source": "{name} frequently replied to other people’s posts, pollinating Mastodon with new discussions.",
+    "message": "{name} sering membalas kiriman pengguna lain, menyemai percakapan baru di Mastodon."
+  },
+  "annual_report.summary.archetype.replier.desc_self": {
+    "source": "You frequently replied to other people’s posts, pollinating Mastodon with new discussions.",
+    "message": "Anda sering membalas kiriman pengguna lain, menyemai percakapan baru di Mastodon."
+  },
+  "annual_report.summary.archetype.replier.name": {
+    "source": "The Butterfly",
+    "message": "Sang Kupu-kupu"
+  },
+  "annual_report.summary.archetype.reveal": {
+    "source": "Reveal my archetype",
+    "message": "Ungkap tipe saya"
+  },
+  "annual_report.summary.archetype.reveal_description": {
+    "source": "Thanks for being part of Mastodon! Time to find out which archetype you embodied in {year}.",
+    "message": "Terima kasih sudah menjadi bagian dari Mastodon! Saatnya mencari tahu tipe apa yang Anda wakili pada {year}."
+  },
+  "annual_report.summary.archetype.title_public": {
+    "source": "{name}'s archetype",
+    "message": "Tipe {name}"
+  },
+  "annual_report.summary.archetype.title_self": {
+    "source": "Your archetype",
+    "message": "Tipe Anda"
+  },
+  "annual_report.summary.close": {
+    "source": "Close",
+    "message": "Tutup"
+  },
+  "annual_report.summary.copy_link": {
+    "source": "Copy link",
+    "message": "Salin tautan"
+  },
+  "annual_report.summary.followers.new_followers": {
+    "source": "{count, plural, one {new follower} other {new followers}}",
+    "message": "{count, plural, other {pengikut baru}}"
+  },
+  "annual_report.summary.highlighted_post.boost_count": {
+    "source": "This post was boosted {count, plural, one {once} other {# times}}.",
+    "message": "Kiriman ini di-boost {count, plural, other {# kali}}."
+  },
+  "annual_report.summary.highlighted_post.favourite_count": {
+    "source": "This post was favorited {count, plural, one {once} other {# times}}.",
+    "message": "Kiriman ini dijadikan favorit {count, plural, other {# kali}}."
+  },
+  "annual_report.summary.highlighted_post.reply_count": {
+    "source": "This post got {count, plural, one {one reply} other {# replies}}.",
+    "message": "Kiriman ini mendapat {count, plural, other {# balasan}}."
+  },
+  "annual_report.summary.highlighted_post.title": {
+    "source": "Most popular post",
+    "message": "Kiriman terpopuler"
+  },
+  "annual_report.summary.most_used_app.most_used_app": {
+    "source": "most used app",
+    "message": "aplikasi yang paling sering digunakan"
+  },
+  "annual_report.summary.most_used_hashtag.most_used_hashtag": {
+    "source": "most used hashtag",
+    "message": "tagar yang paling sering digunakan"
+  },
+  "annual_report.summary.most_used_hashtag.used_count": {
+    "source": "You included this hashtag in {count, plural, one {one post} other {# posts}}.",
+    "message": "Anda memakai tagar ini dalam {count, plural, other {# kiriman}}."
+  },
+  "annual_report.summary.most_used_hashtag.used_count_public": {
+    "source": "{name} included this hashtag in {count, plural, one {one post} other {# posts}}.",
+    "message": "{name} memakai tagar ini dalam {count, plural, other {# kiriman}}."
+  },
+  "annual_report.summary.new_posts.new_posts": {
+    "source": "new posts",
+    "message": "kiriman baru"
+  },
+  "annual_report.summary.percentile.text": {
+    "source": "<topLabel>That puts you in the top</topLabel><percentage></percentage><bottomLabel>of {domain} users.</bottomLabel>",
+    "message": "<topLabel>Anda termasuk dalam kelompok teratas</topLabel><percentage></percentage><bottomLabel>dari pengguna {domain}.</bottomLabel>"
+  },
+  "annual_report.summary.percentile.we_wont_tell_bernie": {
+    "source": "We won't tell Bernie.",
+    "message": "Kami tidak akan memberi tahu Bernie."
+  },
+  "annual_report.summary.share_elsewhere": {
+    "source": "Share elsewhere",
+    "message": "Bagikan di tempat lain"
+  },
+  "annual_report.summary.share_message": {
+    "source": "I got the {archetype} archetype!",
+    "message": "Saya mendapat tipe {archetype}!"
+  },
+  "annual_report.summary.share_on_mastodon": {
+    "source": "Share on Mastodon",
+    "message": "Bagikan di Mastodon"
+  },
+  "block_modal.no_collections": {
+    "source": "Neither of you can add each other to collections. You'll be automatically removed from each others' existing collections, if applicable.",
+    "message": "Anda berdua tidak dapat saling menambahkan ke koleksi. Jika sudah ada, masing-masing akan otomatis dikeluarkan dari koleksi pihak lain."
+  },
+  "block_modal.they_cant_mention": {
+    "source": "You can't mention, follow, or quote each other.",
+    "message": "Anda tidak dapat saling menyebut, mengikuti, atau mengutip."
+  },
+  "block_modal.they_cant_see_posts": {
+    "source": "They can't see your content and you won't see theirs.",
+    "message": "Mereka tidak dapat melihat konten Anda dan Anda tidak akan melihat konten mereka."
+  },
+  "block_modal.you_wont_see_mentions": {
+    "source": "You won't see posts from others that mention them.",
+    "message": "Anda tidak akan melihat kiriman orang lain yang menyebut mereka."
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "bundle_modal_error.message": {
+    "source": "Something went wrong while loading this screen.",
+    "message": "Terjadi masalah saat memuat layar ini."
+  },
+  "callout.dismiss": {
+    "source": "Dismiss",
+    "message": "Abaikan"
+  },
+  "carousel.current": {
+    "source": "<sr>Slide</sr> {current, number} / {max, number}",
+    "message": "<sr>Slide</sr> {current, number} / {max, number}"
+  },
+  "carousel.slide": {
+    "source": "Slide {current, number} of {max, number}",
+    "message": "Slide {current, number} dari {max, number}"
+  },
+  "character_counter.recommended": {
+    "source": "{currentLength}/{maxLength} recommended characters",
+    "message": "{currentLength}/{maxLength} karakter yang disarankan"
+  },
+  "character_counter.required": {
+    "source": "{currentLength}/{maxLength} characters",
+    "message": "{currentLength}/{maxLength} karakter"
+  },
+  "collection.share_modal.share_link_label": {
+    "source": "Share link",
+    "message": "Tautan berbagi"
+  },
+  "collection.share_modal.share_via_post": {
+    "source": "Post on Mastodon",
+    "message": "Kirim di Mastodon"
+  },
+  "collection.share_modal.share_via_system": {
+    "source": "Share to…",
+    "message": "Bagikan ke…"
+  },
+  "collection.share_modal.title": {
+    "source": "Share collection",
+    "message": "Bagikan koleksi"
+  },
+  "collection.share_modal.title_new": {
+    "source": "Share your new collection!",
+    "message": "Bagikan koleksi baru Anda!"
+  },
+  "collection.share_template_other": {
+    "source": "Check out this cool collection:",
+    "message": "Lihat koleksi menarik ini:"
+  },
+  "collection.share_template_own": {
+    "source": "Check out my new collection:",
+    "message": "Lihat koleksi baru saya:"
+  },
+  "collections.account_count": {
+    "source": "{count, plural, one {# account} other {# accounts}}",
+    "message": "{count, plural, other {# akun}}"
+  },
+  "collections.accounts.empty_description": {
+    "source": "Add up to {count} accounts",
+    "message": "Tambahkan hingga {count} akun"
+  },
+  "collections.accounts.empty_editor_title": {
+    "source": "No one is in this collection yet",
+    "message": "Belum ada siapa pun dalam koleksi ini"
+  },
+  "collections.accounts.empty_title": {
+    "source": "This collection is empty",
+    "message": "Koleksi ini kosong"
+  },
+  "collections.add_to_collection": {
+    "source": "Add {name} to collections",
+    "message": "Tambahkan {name} ke koleksi"
+  },
+  "collections.block_collection_owner": {
+    "source": "Block account",
+    "message": "Blokir akun"
+  },
+  "collections.by_account": {
+    "source": "by {account_handle}",
+    "message": "oleh {account_handle}"
+  },
+  "collections.collection_description": {
+    "source": "Description",
+    "message": "Deskripsi"
+  },
+  "collections.collection_language": {
+    "source": "Language",
+    "message": "Bahasa"
+  },
+  "collections.collection_language_none": {
+    "source": "None",
+    "message": "Tidak ada"
+  },
+  "collections.collection_name": {
+    "source": "Name",
+    "message": "Nama"
+  },
+  "collections.collection_topic": {
+    "source": "Topic",
+    "message": "Topik"
+  },
+  "collections.confirm_account_removal": {
+    "source": "Are you sure you want to remove this account from this collection?",
+    "message": "Yakin ingin mengeluarkan akun ini dari koleksi ini?"
+  },
+  "collections.content_warning": {
+    "source": "Content warning",
+    "message": "Peringatan konten"
+  },
+  "collections.continue": {
+    "source": "Continue",
+    "message": "Lanjutkan"
+  },
+  "collections.copy_link": {
+    "source": "Copy link",
+    "message": "Salin tautan"
+  },
+  "collections.copy_link_confirmation": {
+    "source": "Copied collection link to clipboard",
+    "message": "Tautan koleksi disalin ke papan klip"
+  },
+  "collections.create_collection": {
+    "source": "Create collection",
+    "message": "Buat koleksi"
+  },
+  "collections.create_new_collection": {
+    "source": "Create new collection",
+    "message": "Buat koleksi baru"
+  },
+  "collections.create.accounts_title": {
+    "source": "Who will you feature in this collection?",
+    "message": "Siapa yang akan Anda tampilkan dalam koleksi ini?"
+  },
+  "collections.create.basic_details_title": {
+    "source": "Basic details",
+    "message": "Rincian dasar"
+  },
+  "collections.create.steps": {
+    "source": "Step {step}/{total}",
+    "message": "Langkah {step}/{total}"
+  },
+  "collections.delete_collection": {
+    "source": "Delete collection",
+    "message": "Hapus koleksi"
+  },
+  "collections.description_length_hint": {
+    "source": "100 characters limit",
+    "message": "Batas 100 karakter"
+  },
+  "collections.detail.author_added_you_on_date": {
+    "source": "{author} added you on {date}",
+    "message": "{author} menambahkan Anda pada {date}"
+  },
+  "collections.detail.loading": {
+    "source": "Loading collection…",
+    "message": "Memuat koleksi…"
+  },
+  "collections.detail.revoke_inclusion": {
+    "source": "Remove me",
+    "message": "Keluarkan saya"
+  },
+  "collections.detail.sensitive_content": {
+    "source": "Sensitive content",
+    "message": "Konten sensitif"
+  },
+  "collections.detail.sensitive_note": {
+    "source": "The description and accounts may not be suitable for all viewers.",
+    "message": "Deskripsi dan akun dalam koleksi ini mungkin tidak cocok untuk semua orang."
+  },
+  "collections.detail.share": {
+    "source": "Share this collection",
+    "message": "Bagikan koleksi ini"
+  },
+  "collections.detail.you_are_in_this_collection": {
+    "source": "You're featured in this collection",
+    "message": "Anda ditampilkan dalam koleksi ini"
+  },
+  "collections.edit_details": {
+    "source": "Edit details",
+    "message": "Edit rincian"
+  },
+  "collections.error_loading_collections": {
+    "source": "There was an error when trying to load these collections.",
+    "message": "Terjadi galat saat memuat koleksi ini."
+  },
+  "collections.hidden_accounts_description": {
+    "source": "You’ve blocked or muted {count, plural, one {this user} other {these users}}",
+    "message": "{count, plural, one {Anda telah memblokir atau membisukan pengguna ini} other {Anda telah memblokir atau membisukan para pengguna ini}}"
+  },
+  "collections.hidden_accounts_link": {
+    "source": "{count, plural, one {# hidden account} other {# hidden accounts}}",
+    "message": "{count, plural, other {# akun tersembunyi}}"
+  },
+  "collections.hints.accounts_counter": {
+    "source": "{count}/{max} accounts",
+    "message": "{count}/{max} akun"
+  },
+  "collections.last_updated_at": {
+    "source": "Last updated: {date}",
+    "message": "Terakhir diperbarui: {date}"
+  },
+  "collections.list.collections_with_count": {
+    "source": "{count, plural, one {# Collection} other {# Collections}}",
+    "message": "{count, plural, other {# koleksi}}"
+  },
+  "collections.list.created_by_author": {
+    "source": "Created by {name}",
+    "message": "Dibuat oleh {name}"
+  },
+  "collections.list.created_by_you": {
+    "source": "Created by you",
+    "message": "Dibuat oleh Anda"
+  },
+  "collections.list.featuring_you": {
+    "source": "Featuring you",
+    "message": "Menampilkan Anda"
+  },
+  "collections.manage_accounts": {
+    "source": "Manage accounts",
+    "message": "Kelola akun"
+  },
+  "collections.mark_as_sensitive": {
+    "source": "Mark as sensitive",
+    "message": "Tandai sebagai sensitif"
+  },
+  "collections.mark_as_sensitive_hint": {
+    "source": "Hides the collection's description and accounts behind a content warning. The collection name will still be visible.",
+    "message": "Menyembunyikan deskripsi dan akun dalam koleksi di balik peringatan konten. Nama koleksi tetap terlihat."
+  },
+  "collections.maximum_collection_count_description": {
+    "source": "Your server allows creation of up to {count} collections.",
+    "message": "Server Anda mengizinkan pembuatan hingga {count} koleksi."
+  },
+  "collections.maximum_collection_count_reached": {
+    "source": "You have created the maximum number of collections",
+    "message": "Anda telah membuat jumlah koleksi maksimum"
+  },
+  "collections.name_length_hint": {
+    "source": "40 characters limit",
+    "message": "Batas 40 karakter"
+  },
+  "collections.new_collection": {
+    "source": "New collection",
+    "message": "Koleksi baru"
+  },
+  "collections.pending_accounts.message": {
+    "source": "Accounts may appear as pending when we’re awaiting a response from the user or their server. Only you can see pending accounts.",
+    "message": "Akun dapat ditandai tertunda selama kami menunggu tanggapan dari pengguna atau servernya. Hanya Anda yang dapat melihat akun yang tertunda."
+  },
+  "collections.pending_accounts.title": {
+    "source": "Why am I seeing pending accounts?",
+    "message": "Mengapa saya melihat akun yang tertunda?"
+  },
+  "collections.remove_account": {
+    "source": "Remove",
+    "message": "Keluarkan"
+  },
+  "collections.report_collection": {
+    "source": "Report this collection",
+    "message": "Laporkan koleksi ini"
+  },
+  "collections.revoke_collection_inclusion": {
+    "source": "Remove myself from this collection",
+    "message": "Keluarkan saya dari koleksi ini"
+  },
+  "collections.revoke_inclusion.confirmation": {
+    "source": "You've been removed from \"{collection}\"",
+    "message": "Anda telah dikeluarkan dari “{collection}”"
+  },
+  "collections.revoke_inclusion.error": {
+    "source": "There was an error, please try again later.",
+    "message": "Terjadi galat. Silakan coba lagi nanti."
+  },
+  "collections.search_accounts_label": {
+    "source": "Search for an account to add",
+    "message": "Cari akun untuk ditambahkan"
+  },
+  "collections.search_accounts_max_reached": {
+    "source": "You have added the maximum number of accounts",
+    "message": "Anda telah menambahkan jumlah akun maksimum"
+  },
+  "collections.sensitive": {
+    "source": "Sensitive",
+    "message": "Sensitif"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "Bagikan"
+  },
+  "collections.sort_alphabetical": {
+    "source": "Alphabetical",
+    "message": "Menurut abjad"
+  },
+  "collections.sort_by": {
+    "source": "Sort by:",
+    "message": "Urutkan berdasarkan:"
+  },
+  "collections.sort_date_added": {
+    "source": "Date added",
+    "message": "Tanggal ditambahkan"
+  },
+  "collections.sort_last_active": {
+    "source": "Last active",
+    "message": "Terakhir aktif"
+  },
+  "collections.sort_most_followers": {
+    "source": "Most followers",
+    "message": "Pengikut terbanyak"
+  },
+  "collections.suggestions.can_not_add": {
+    "source": "Can’t be added",
+    "message": "Tidak dapat ditambahkan"
+  },
+  "collections.suggestions.can_not_add_desc": {
+    "source": "These accounts may have opted out of discovery, or they might be on a server that doesn’t support collections.",
+    "message": "Akun-akun ini mungkin memilih agar tidak ditampilkan dalam saran, atau servernya tidak mendukung koleksi."
+  },
+  "collections.suggestions.must_follow": {
+    "source": "Must follow first",
+    "message": "Harus mengikuti terlebih dahulu"
+  },
+  "collections.suggestions.must_follow_desc": {
+    "source": "These accounts review all follow requests. Followers can add them to collections.",
+    "message": "Pemilik akun ini meninjau semua permintaan untuk mengikuti. Pengikut dapat menambahkan akun ini ke koleksi."
+  },
+  "collections.topic_hint": {
+    "source": "Add a hashtag that helps others understand the main topic of this collection.",
+    "message": "Tambahkan tagar agar orang lain memahami topik utama koleksi ini."
+  },
+  "collections.topic_special_chars_hint": {
+    "source": "Special characters will be removed when saving",
+    "message": "Karakter khusus akan dihapus saat disimpan"
+  },
+  "collections.unlisted_collections_description": {
+    "source": "These don’t appear on your profile to others. Anyone with the link can discover them.",
+    "message": "Koleksi ini tidak muncul di profil Anda bagi orang lain. Siapa pun yang memiliki tautan dapat menemukannya."
+  },
+  "collections.unlisted_collections_with_count": {
+    "source": "Unlisted collections ({count})",
+    "message": "Koleksi tak terdaftar ({count})"
+  },
+  "collections.view_collection": {
+    "source": "View collection",
+    "message": "Lihat koleksi"
+  },
+  "collections.visibility_public": {
+    "source": "Public",
+    "message": "Publik"
+  },
+  "collections.visibility_public_hint": {
+    "source": "Discoverable in search results and other areas where recommendations appear.",
+    "message": "Dapat ditemukan melalui hasil pencarian dan bagian lain yang menampilkan saran."
+  },
+  "collections.visibility_title": {
+    "source": "Visibility",
+    "message": "Visibilitas"
+  },
+  "collections.visibility_unlisted": {
+    "source": "Unlisted",
+    "message": "Tak terdaftar"
+  },
+  "collections.visibility_unlisted_hint": {
+    "source": "Visible to anyone with a link. Hidden from search results and recommendations.",
+    "message": "Dapat dilihat siapa pun yang memiliki tautan. Tersembunyi dari hasil pencarian dan saran."
+  },
+  "column_search.cancel": {
+    "source": "Cancel",
+    "message": "Batal"
+  },
+  "column.create_list": {
+    "source": "Create list",
+    "message": "Buat daftar"
+  },
+  "column.edit_list": {
+    "source": "Edit list",
+    "message": "Edit daftar"
+  },
+  "column.firehose_local": {
+    "source": "Live feed for this server",
+    "message": "Umpan langsung untuk server ini"
+  },
+  "column.firehose_singular": {
+    "source": "Live feed",
+    "message": "Umpan langsung"
+  },
+  "column.list_members": {
+    "source": "Manage list members",
+    "message": "Kelola anggota daftar"
+  },
+  "column.other_collections": {
+    "source": "Collections by {name}",
+    "message": "Koleksi oleh {name}"
+  },
+  "column.your_collections": {
+    "source": "Your Collections",
+    "message": "Koleksi Anda"
+  },
+  "combobox.close_results": {
+    "source": "Close results",
+    "message": "Tutup hasil"
+  },
+  "combobox.loading": {
+    "source": "Loading",
+    "message": "Memuat"
+  },
+  "combobox.no_results_found": {
+    "source": "No results for this search",
+    "message": "Tidak ada hasil untuk pencarian ini"
+  },
+  "combobox.open_results": {
+    "source": "Open results",
+    "message": "Buka hasil"
+  },
+  "combobox.results_available": {
+    "source": "{count, plural, one {# suggestion} other {# suggestions}} available. Use up and down arrow keys to navigate. Press Enter key to select.",
+    "message": "{count, plural, other {# saran}} tersedia. Gunakan tombol panah atas dan bawah untuk menavigasi. Tekan Enter untuk memilih."
+  },
+  "compose.error.blank_post": {
+    "source": "Post can't be blank.",
+    "message": "Kiriman tidak boleh kosong."
+  },
+  "confirmations.delete_collection.confirm": {
+    "source": "Delete",
+    "message": "Hapus"
+  },
+  "confirmations.delete_collection.message": {
+    "source": "This action cannot be undone.",
+    "message": "Tindakan ini tidak dapat dibatalkan."
+  },
+  "confirmations.delete_collection.title": {
+    "source": "Delete \"{name}\"?",
+    "message": "Hapus “{name}”?"
+  },
+  "confirmations.delete_list.title": {
+    "source": "Delete list?",
+    "message": "Hapus daftar?"
+  },
+  "confirmations.delete.title": {
+    "source": "Delete post?",
+    "message": "Hapus kiriman?"
+  },
+  "confirmations.discard_draft.confirm": {
+    "source": "Discard and continue",
+    "message": "Buang dan lanjutkan"
+  },
+  "confirmations.discard_draft.edit.cancel": {
+    "source": "Resume editing",
+    "message": "Lanjutkan mengedit"
+  },
+  "confirmations.discard_draft.edit.message": {
+    "source": "Continuing will discard any changes you have made to the post you are currently editing.",
+    "message": "Jika dilanjutkan, perubahan pada kiriman yang sedang Anda edit akan dibuang."
+  },
+  "confirmations.discard_draft.edit.title": {
+    "source": "Discard changes to your post?",
+    "message": "Buang perubahan pada kiriman Anda?"
+  },
+  "confirmations.discard_draft.post.cancel": {
+    "source": "Resume draft",
+    "message": "Lanjutkan draf"
+  },
+  "confirmations.discard_draft.post.message": {
+    "source": "Continuing will discard the post you are currently composing.",
+    "message": "Jika dilanjutkan, kiriman yang sedang Anda tulis akan dibuang."
+  },
+  "confirmations.discard_draft.post.title": {
+    "source": "Discard your draft post?",
+    "message": "Buang draf kiriman Anda?"
+  },
+  "confirmations.follow_to_list.confirm": {
+    "source": "Follow and add to list",
+    "message": "Ikuti dan tambahkan ke daftar"
+  },
+  "confirmations.follow_to_list.message": {
+    "source": "You need to be following {name} to add them to a list.",
+    "message": "Anda perlu mengikuti {name} untuk menambahkan akun itu ke daftar."
+  },
+  "confirmations.follow_to_list.title": {
+    "source": "Follow user?",
+    "message": "Ikuti pengguna?"
+  },
+  "confirmations.hide_featured_tab.confirm": {
+    "source": "Hide tab",
+    "message": "Sembunyikan tab"
+  },
+  "confirmations.hide_featured_tab.intro": {
+    "source": "You can change this at any time under <i>Edit profile > Profile tab settings</i>.",
+    "message": "Anda dapat mengubahnya kapan saja di <i>Edit profil > Pengaturan tab profil</i>."
+  },
+  "confirmations.hide_featured_tab.message": {
+    "source": "This will hide the tab for users on {serverName} and other servers running the latest version of Mastodon. Other displays may vary.",
+    "message": "Tab ini akan disembunyikan dari pengguna di {serverName} dan server lain yang menjalankan versi terbaru Mastodon. Tampilan di tempat lain mungkin berbeda."
+  },
+  "confirmations.hide_featured_tab.title": {
+    "source": "Hide \"Featured\" tab?",
+    "message": "Sembunyikan tab “Unggulan”?"
+  },
+  "confirmations.logout.title": {
+    "source": "Log out?",
+    "message": "Keluar?"
+  },
+  "confirmations.missing_alt_text.confirm": {
+    "source": "Add alt text",
+    "message": "Tambah teks alternatif"
+  },
+  "confirmations.missing_alt_text.message": {
+    "source": "Your post contains media without alt text. Adding descriptions helps make your content accessible to more people.",
+    "message": "Kiriman Anda berisi media tanpa teks alternatif. Deskripsi membantu lebih banyak orang mengakses konten Anda."
+  },
+  "confirmations.missing_alt_text.secondary": {
+    "source": "Post anyway",
+    "message": "Tetap kirim"
+  },
+  "confirmations.missing_alt_text.title": {
+    "source": "Add alt text?",
+    "message": "Tambahkan teks alternatif?"
+  },
+  "confirmations.private_quote_notify.cancel": {
+    "source": "Back to editing",
+    "message": "Kembali mengedit"
+  },
+  "confirmations.private_quote_notify.confirm": {
+    "source": "Publish post",
+    "message": "Terbitkan kiriman"
+  },
+  "confirmations.private_quote_notify.do_not_show_again": {
+    "source": "Don't show me this message again",
+    "message": "Jangan tampilkan pesan ini lagi"
+  },
+  "confirmations.private_quote_notify.message": {
+    "source": "The person you are quoting and other mentions will be notified and will be able to view your post, even if they're not following you.",
+    "message": "Orang yang Anda kutip dan pengguna lain yang Anda sebut akan mendapat notifikasi dan dapat melihat kiriman Anda meskipun tidak mengikuti Anda."
+  },
+  "confirmations.private_quote_notify.title": {
+    "source": "Share with followers and mentioned users?",
+    "message": "Bagikan dengan pengikut dan pengguna yang disebut?"
+  },
+  "confirmations.quiet_post_quote_info.dismiss": {
+    "source": "Don't remind me again",
+    "message": "Jangan ingatkan saya lagi"
+  },
+  "confirmations.quiet_post_quote_info.got_it": {
+    "source": "Got it",
+    "message": "Mengerti"
+  },
+  "confirmations.quiet_post_quote_info.message": {
+    "source": "When quoting a quiet public post, your post will be hidden from trending timelines.",
+    "message": "Jika Anda mengutip kiriman publik senyap, kiriman Anda tidak akan muncul di linimasa tren."
+  },
+  "confirmations.quiet_post_quote_info.title": {
+    "source": "Quoting quiet public posts",
+    "message": "Mengutip kiriman publik senyap"
+  },
+  "confirmations.redraft.title": {
+    "source": "Delete & redraft post?",
+    "message": "Hapus dan tulis ulang kiriman?"
+  },
+  "confirmations.remove_from_followers.confirm": {
+    "source": "Remove follower",
+    "message": "Hapus pengikut"
+  },
+  "confirmations.remove_from_followers.message": {
+    "source": "{name} will stop following you. Are you sure you want to proceed?",
+    "message": "{name} akan berhenti mengikuti Anda. Yakin ingin melanjutkan?"
+  },
+  "confirmations.remove_from_followers.title": {
+    "source": "Remove follower?",
+    "message": "Hapus pengikut?"
+  },
+  "confirmations.revoke_collection_inclusion.confirm": {
+    "source": "Remove me",
+    "message": "Keluarkan saya"
+  },
+  "confirmations.revoke_collection_inclusion.message": {
+    "source": "The curator won't be able to re-add you to this collection for 24 hours. To prevent them from adding you to collections permanently, you can block them.",
+    "message": "Kurator tidak dapat menambahkan Anda kembali ke koleksi ini selama 24 jam. Untuk mencegah mereka menambahkan Anda ke koleksi lagi, Anda dapat memblokirnya."
+  },
+  "confirmations.revoke_collection_inclusion.title": {
+    "source": "Remove yourself from this collection?",
+    "message": "Keluarkan diri Anda dari koleksi ini?"
+  },
+  "confirmations.revoke_quote.confirm": {
+    "source": "Remove post",
+    "message": "Hapus kiriman"
+  },
+  "confirmations.revoke_quote.message": {
+    "source": "This action cannot be undone.",
+    "message": "Tindakan ini tidak dapat dibatalkan."
+  },
+  "confirmations.revoke_quote.title": {
+    "source": "Remove post?",
+    "message": "Hapus kiriman?"
+  },
+  "confirmations.unblock.confirm": {
+    "source": "Unblock",
+    "message": "Buka blokir"
+  },
+  "confirmations.unblock.title": {
+    "source": "Unblock {name}?",
+    "message": "Buka blokir {name}?"
+  },
+  "confirmations.unfollow.title": {
+    "source": "Unfollow {name}?",
+    "message": "Berhenti mengikuti {name}?"
+  },
+  "confirmations.withdraw_request.confirm": {
+    "source": "Withdraw request",
+    "message": "Tarik kembali permintaan"
+  },
+  "confirmations.withdraw_request.title": {
+    "source": "Withdraw request to follow {name}?",
+    "message": "Tarik kembali permintaan untuk mengikuti {name}?"
+  },
+  "content_warning.hide": {
+    "source": "Hide post",
+    "message": "Sembunyikan kiriman"
+  },
+  "content_warning.show": {
+    "source": "Show anyway",
+    "message": "Tetap tampilkan"
+  },
+  "content_warning.show_more": {
+    "source": "Show more",
+    "message": "Tampilkan lebih banyak"
+  },
+  "content_warning.show_short": {
+    "source": "Show",
+    "message": "Tampilkan"
+  },
+  "copy_icon_button.copy_this_text": {
+    "source": "Copy link to clipboard",
+    "message": "Salin tautan ke papan klip"
+  },
+  "custom_homepage.about": {
+    "source": "About",
+    "message": "Tentang"
+  },
+  "custom_homepage.about_this_server": {
+    "source": "About this server",
+    "message": "Tentang server ini"
+  },
+  "custom_homepage.administered_by": {
+    "source": "Administered by",
+    "message": "Dikelola oleh"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "Kontak:"
+  },
+  "custom_homepage.latest_activity": {
+    "source": "Latest activity",
+    "message": "Aktivitas terakhir"
+  },
+  "custom_homepage.these_are_the_latest_posts": {
+    "source": "These are the latest 40 posts from accounts on this server.",
+    "message": "Ini adalah 40 kiriman terbaru dari akun di server ini."
+  },
+  "dismissable_banner.public_timeline": {
+    "source": "These are the most recent public posts from people on the fediverse that people on {domain} follow.",
+    "message": "Ini adalah kiriman publik terbaru dari pengguna fediverse yang diikuti orang-orang di {domain}."
+  },
+  "domain_block_modal.you_will_lose_num_followers": {
+    "source": "You will lose {followersCount, plural, one {{followersCountDisplay} follower} other {{followersCountDisplay} followers}} and {followingCount, plural, one {{followingCountDisplay} person you follow} other {{followingCountDisplay} people you follow}}.",
+    "message": "Anda akan kehilangan {followersCount, plural, other {{followersCountDisplay} pengikut}} dan {followingCount, plural, other {{followingCountDisplay} orang yang Anda ikuti}}."
+  },
+  "dropdown.empty": {
+    "source": "Select an option",
+    "message": "Pilih opsi"
+  },
+  "email_subscriptions.email": {
+    "source": "Email",
+    "message": "Surel"
+  },
+  "email_subscriptions.form.action": {
+    "source": "Subscribe",
+    "message": "Berlangganan"
+  },
+  "email_subscriptions.form.bottom": {
+    "source": "Get posts in your inbox without creating a Mastodon account. Unsubscribe at any time. For more information, refer to the <a>Privacy Policy</a>.",
+    "message": "Terima kiriman di kotak masuk tanpa membuat akun Mastodon. Berhenti berlangganan kapan saja. Untuk informasi selengkapnya, lihat <a>Kebijakan Privasi</a>."
+  },
+  "email_subscriptions.form.title": {
+    "source": "Sign up for email updates from {name}",
+    "message": "Daftar untuk menerima kabar dari {name} melalui surel"
+  },
+  "email_subscriptions.submitted.lead": {
+    "source": "Check your inbox for an email to finish signing up for email updates.",
+    "message": "Periksa kotak masuk Anda untuk menemukan surel yang diperlukan guna menyelesaikan pendaftaran."
+  },
+  "email_subscriptions.submitted.title": {
+    "source": "One more step",
+    "message": "Satu langkah lagi"
+  },
+  "email_subscriptions.validation.email.blocked": {
+    "source": "Blocked email provider",
+    "message": "Penyedia surel diblokir"
+  },
+  "email_subscriptions.validation.email.invalid": {
+    "source": "Invalid email address",
+    "message": "Alamat surel tidak valid"
+  },
+  "empty_column.account_featured_self.no_collections_button": {
+    "source": "Create a collection",
+    "message": "Buat koleksi"
+  },
+  "empty_column.account_featured_self.no_collections_hide_tab": {
+    "source": "Hide this tab instead",
+    "message": "Sembunyikan tab ini saja"
+  },
+  "empty_column.account_featured_self.showcase_accounts": {
+    "source": "Showcase your favorite accounts",
+    "message": "Tampilkan akun favorit Anda"
+  },
+  "empty_column.account_featured_self.showcase_accounts_desc": {
+    "source": "Collections are curated lists of accounts to help others discover more of the Fediverse.",
+    "message": "Koleksi adalah daftar akun pilihan yang membantu orang lain menemukan lebih banyak hal di Fediverse."
+  },
+  "empty_column.account_featured_unknown.other": {
+    "source": "This account hasn’t featured anything yet.",
+    "message": "Akun ini belum menampilkan apa pun."
+  },
+  "empty_column.account_featured.other": {
+    "source": "{acct} has not featured anything yet.",
+    "message": "{acct} belum menampilkan apa pun."
+  },
+  "empty_column.account_hides_collections": {
+    "source": "This user has chosen to not make this information available",
+    "message": "Pengguna ini memilih untuk menyembunyikan informasi tersebut"
+  },
+  "empty_column.collections": {
+    "source": "{acct} has not created any collections yet.",
+    "message": "{acct} belum membuat koleksi apa pun."
+  },
+  "empty_column.collections_self": {
+    "source": "You have not created any collections yet.",
+    "message": "Anda belum membuat koleksi apa pun."
+  },
+  "empty_column.collections.featured_in": {
+    "source": "You have not been added to any collections yet.",
+    "message": "Anda belum ditambahkan ke koleksi mana pun."
+  },
+  "empty_column.collections.featured_in_undiscoverable": {
+    "source": "In order for people to add you to collections, you need to allow featuring in discovery experiences from <link>Preferences > Privacy and reach</link>",
+    "message": "Agar orang lain dapat menambahkan Anda ke koleksi, izinkan akun Anda tampil dalam saran di <link>Preferensi > Privasi dan jangkauan</link>."
+  },
+  "empty_column.direct": {
+    "source": "You don't have any private mentions yet. When you send or receive one, it will show up here.",
+    "message": "Anda belum memiliki sebutan pribadi. Sebutan pribadi yang Anda kirim atau terima akan muncul di sini."
+  },
+  "empty_column.disabled_feed": {
+    "source": "This feed has been disabled by your server administrators.",
+    "message": "Umpan ini telah dinonaktifkan oleh pengelola server Anda."
+  },
+  "empty_column.favourited_statuses": {
+    "source": "You don't have any favorite posts yet. When you favorite one, it will show up here.",
+    "message": "Anda belum memiliki kiriman favorit. Kiriman yang Anda jadikan favorit akan muncul di sini."
+  },
+  "empty_column.favourites": {
+    "source": "No one has favorited this post yet. When someone does, they will show up here.",
+    "message": "Belum ada yang menjadikan kiriman ini favorit. Pengguna yang melakukannya akan muncul di sini."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up.",
+    "message": "Linimasa beranda Anda kosong. Ikuti lebih banyak orang untuk mengisinya."
+  },
+  "empty_column.notification_requests": {
+    "source": "All clear! There is nothing here. When you receive new notifications, they will appear here according to your settings.",
+    "message": "Semua sudah ditangani! Belum ada apa pun di sini. Notifikasi baru akan muncul sesuai pengaturan Anda."
+  },
+  "empty_state.no_results": {
+    "source": "No results",
+    "message": "Tidak ada hasil"
+  },
+  "error.no_hashtag_feed_access": {
+    "source": "Join or log in to view and follow this hashtag.",
+    "message": "Daftar atau masuk untuk melihat dan mengikuti tagar ini."
+  },
+  "explore.title": {
+    "source": "Trending",
+    "message": "Tren"
+  },
+  "featured_carousel.current": {
+    "source": "<sr>Post</sr> {current, number} / {max, number}",
+    "message": "<sr>Kiriman</sr> {current, number} / {max, number}"
+  },
+  "featured_carousel.header": {
+    "source": "{count, plural, one {Pinned Post} other {Pinned Posts}}",
+    "message": "{count, plural, other {Kiriman tersemat}}"
+  },
+  "featured_carousel.slide": {
+    "source": "Post {current, number} of {max, number}",
+    "message": "Kiriman {current, number} dari {max, number}"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "featured_tags.suggestions": {
+    "source": "Lately you’ve posted about {items}. Add these as featured hashtags?",
+    "message": "Belakangan ini Anda mengirim tentang {items}. Jadikan topik ini tagar unggulan?"
+  },
+  "featured_tags.suggestions.add": {
+    "source": "Add",
+    "message": "Tambah"
+  },
+  "featured_tags.suggestions.added": {
+    "source": "Manage your featured hashtags at any time under <link>Edit Profile > Featured hashtags</link>.",
+    "message": "Kelola tagar unggulan kapan saja di <link>Edit Profil > Tagar unggulan</link>."
+  },
+  "featured_tags.suggestions.dismiss": {
+    "source": "No thanks",
+    "message": "Tidak, terima kasih"
+  },
+  "filter_warning.matches_filter": {
+    "source": "Matches filter “<span>{title}</span>”",
+    "message": "Cocok dengan filter “<span>{title}</span>”"
+  },
+  "filtered_notifications_banner.pending_requests": {
+    "source": "From {count, plural, =0 {no one} one {one person} other {# people}} you may know",
+    "message": "Dari {count, plural, =0 {tidak seorang pun} other {# orang}} yang mungkin Anda kenal"
+  },
+  "follow_suggestions.featured_longer": {
+    "source": "Hand-picked by the {domain} team",
+    "message": "Pilihan tim {domain}"
+  },
+  "follow_suggestions.hints.most_followed": {
+    "source": "This profile is one of the most followed on {domain}.",
+    "message": "Profil ini termasuk yang paling banyak diikuti di {domain}."
+  },
+  "follow_suggestions.hints.most_interactions": {
+    "source": "This profile has been recently getting a lot of attention on {domain}.",
+    "message": "Profil ini mendapat banyak perhatian di {domain} akhir-akhir ini."
+  },
+  "follow_suggestions.hints.similar_to_recently_followed": {
+    "source": "This profile is similar to the profiles you have most recently followed.",
+    "message": "Profil ini mirip dengan profil yang baru saja Anda ikuti."
+  },
+  "followers.hide_other_followers": {
+    "source": "This user has chosen to not make their other followers visible",
+    "message": "Pengguna ini memilih untuk tidak memperlihatkan pengikut lainnya"
+  },
+  "followers.title": {
+    "source": "Following {name}",
+    "message": "Yang mengikuti {name}"
+  },
+  "following.hide_other_following": {
+    "source": "This user has chosen to not make the rest of who they follow visible",
+    "message": "Pengguna ini memilih untuk tidak memperlihatkan akun lain yang diikutinya"
+  },
+  "following.title": {
+    "source": "Followed by {name}",
+    "message": "Yang diikuti oleh {name}"
+  },
+  "footer.about_mastodon": {
+    "source": "About Mastodon",
+    "message": "Tentang Mastodon"
+  },
+  "footer.about_server": {
+    "source": "About {domain}",
+    "message": "Tentang {domain}"
+  },
+  "footer.about_this_server": {
+    "source": "About",
+    "message": "Tentang"
+  },
+  "footer.status": {
+    "source": "Status",
+    "message": "Status"
+  },
+  "footer.terms_of_service": {
+    "source": "Terms of service",
+    "message": "Ketentuan layanan"
+  },
+  "form_error.blank": {
+    "source": "Field cannot be blank.",
+    "message": "Kolom tidak boleh kosong."
+  },
+  "form_field.optional": {
+    "source": "(optional)",
+    "message": "(opsional)"
+  },
+  "hashtag.admin_moderation": {
+    "source": "Open moderation interface for #{name}",
+    "message": "Buka antarmuka moderasi untuk #{name}"
+  },
+  "hashtag.browse": {
+    "source": "Browse posts in #{hashtag}",
+    "message": "Telusuri kiriman di #{hashtag}"
+  },
+  "hashtag.browse_from_account": {
+    "source": "Browse posts from @{name} in #{hashtag}",
+    "message": "Telusuri kiriman dari @{name} di #{hashtag}"
+  },
+  "hashtag.counter_by_accounts": {
+    "source": "{count, plural, one {{counter} participant} other {{counter} participants}}",
+    "message": "{count, plural, other {{counter} peserta}}"
+  },
+  "hashtag.counter_by_uses": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}}",
+    "message": "{count, plural, other {{counter} posts}}"
+  },
+  "hashtag.counter_by_uses_today": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}} today",
+    "message": "{count, plural, other {{counter} kiriman}} hari ini"
+  },
+  "hashtag.feature": {
+    "source": "Feature on profile",
+    "message": "Tampilkan di profil"
+  },
+  "hashtag.mute": {
+    "source": "Mute #{hashtag}",
+    "message": "Bisukan #{hashtag}"
+  },
+  "hashtag.unfeature": {
+    "source": "Don't feature on profile",
+    "message": "Jangan tampilkan di profil"
+  },
+  "hashtags.and_other": {
+    "source": "…and {count, plural, other {# more}}",
+    "message": "…dan {count, plural, other {# lainnya}}"
+  },
+  "hints.profiles.followers_may_be_missing": {
+    "source": "Followers for this profile may be missing.",
+    "message": "Sebagian pengikut profil ini mungkin tidak ditampilkan."
+  },
+  "hints.profiles.follows_may_be_missing": {
+    "source": "Follows for this profile may be missing.",
+    "message": "Sebagian akun yang diikuti profil ini mungkin tidak ditampilkan."
+  },
+  "hints.profiles.posts_may_be_missing": {
+    "source": "Some posts from this profile may be missing.",
+    "message": "Sebagian kiriman dari profil ini mungkin tidak ditampilkan."
+  },
+  "hints.profiles.see_more_followers": {
+    "source": "See more followers on {domain}",
+    "message": "Lihat pengikut lainnya di {domain}"
+  },
+  "hints.profiles.see_more_follows": {
+    "source": "See more follows on {domain}",
+    "message": "Lihat akun lain yang diikuti di {domain}"
+  },
+  "hints.profiles.see_more_posts": {
+    "source": "See more posts on {domain}",
+    "message": "Lihat kiriman lainnya di {domain}"
+  },
+  "home.column_settings.show_quotes": {
+    "source": "Show quotes",
+    "message": "Tampilkan kutipan"
+  },
+  "home.pending_critical_update.body": {
+    "source": "Please update your Mastodon server as soon as possible!",
+    "message": "Segera perbarui server Mastodon Anda!"
+  },
+  "home.pending_critical_update.title": {
+    "source": "Critical security update available!",
+    "message": "Tersedia pembaruan keamanan penting!"
+  },
+  "ignore_notifications_modal.bots_title": {
+    "source": "Ignore notifications from bots?",
+    "message": "Abaikan notifikasi dari bot?"
+  },
+  "ignore_notifications_modal.disclaimer": {
+    "source": "Mastodon cannot inform users that you've ignored their notifications. Ignoring notifications will not stop the messages themselves from being sent.",
+    "message": "Mastodon tidak dapat memberi tahu pengguna bahwa Anda mengabaikan notifikasi mereka. Mengabaikan notifikasi tidak menghentikan pengiriman pesan."
+  },
+  "ignore_notifications_modal.filter_instead": {
+    "source": "Filter instead",
+    "message": "Gunakan filter saja"
+  },
+  "ignore_notifications_modal.filter_to_act_users": {
+    "source": "You'll still be able to accept, reject, or report users",
+    "message": "Anda masih dapat menerima, menolak, atau melaporkan pengguna"
+  },
+  "ignore_notifications_modal.filter_to_avoid_confusion": {
+    "source": "Filtering helps avoid potential confusion",
+    "message": "Pemfilteran membantu menghindari kebingungan"
+  },
+  "ignore_notifications_modal.filter_to_review_separately": {
+    "source": "You can review filtered notifications separately",
+    "message": "Anda dapat meninjau notifikasi yang difilter secara terpisah"
+  },
+  "ignore_notifications_modal.ignore": {
+    "source": "Ignore notifications",
+    "message": "Abaikan notifikasi"
+  },
+  "ignore_notifications_modal.limited_accounts_title": {
+    "source": "Ignore notifications from moderated accounts?",
+    "message": "Abaikan notifikasi dari akun yang dimoderasi?"
+  },
+  "ignore_notifications_modal.new_accounts_title": {
+    "source": "Ignore notifications from new accounts?",
+    "message": "Abaikan notifikasi dari akun baru?"
+  },
+  "ignore_notifications_modal.not_followers_title": {
+    "source": "Ignore notifications from people not following you?",
+    "message": "Abaikan notifikasi dari orang yang tidak mengikuti Anda?"
+  },
+  "ignore_notifications_modal.not_following_title": {
+    "source": "Ignore notifications from people you don't follow?",
+    "message": "Abaikan notifikasi dari orang yang tidak Anda ikuti?"
+  },
+  "ignore_notifications_modal.private_mentions_title": {
+    "source": "Ignore notifications from unsolicited Private Mentions?",
+    "message": "Abaikan notifikasi dari sebutan pribadi yang tidak diminta?"
+  },
+  "info_button.label": {
+    "source": "Help",
+    "message": "Bantuan"
+  },
+  "info_button.what_is_alt_text": {
+    "source": "<h1>What is alt text?</h1> <p>Alt text provides image descriptions for people with vision impairments, low-bandwidth connections, or those seeking extra context.</p> <p>You can improve accessibility and understanding for everyone by writing clear, concise, and objective alt text.</p> <ul> <li>Capture important elements</li> <li>Summarize text in images</li> <li>Use regular sentence structure</li> <li>Avoid redundant information</li> <li>Focus on trends and key findings in complex visuals (like diagrams or maps)</li> </ul>",
+    "message": "<h1>Apa itu teks alternatif?</h1><p>Teks alternatif mendeskripsikan gambar bagi orang dengan gangguan penglihatan, koneksi internet lambat, atau yang membutuhkan konteks tambahan.</p><p>Dengan teks alternatif yang jelas, ringkas, dan objektif, Anda membantu semua orang mengakses dan memahami gambar.</p><ul><li>Sebutkan unsur penting</li><li>Ringkas teks dalam gambar</li><li>Gunakan susunan kalimat yang wajar</li><li>Hindari informasi berulang</li><li>Fokus pada tren dan temuan utama dalam visual yang rumit, seperti diagram atau peta</li></ul>"
+  },
+  "interaction_modal.action": {
+    "source": "To interact with {name}'s post, you need to sign into your account on whatever Mastodon server you use.",
+    "message": "Untuk berinteraksi dengan kiriman {name}, masuk ke akun Anda di server Mastodon yang Anda gunakan."
+  },
+  "interaction_modal.action_follow": {
+    "source": "To follow {name}, you need to sign into your account on whatever Mastodon server you use.",
+    "message": "Untuk mengikuti {name}, masuk ke akun Anda di server Mastodon yang Anda gunakan."
+  },
+  "interaction_modal.go": {
+    "source": "Go",
+    "message": "Buka"
+  },
+  "interaction_modal.no_account_yet": {
+    "source": "Don't have an account yet?",
+    "message": "Belum punya akun?"
+  },
+  "interaction_modal.title": {
+    "source": "Sign in to continue",
+    "message": "Masuk untuk melanjutkan"
+  },
+  "interaction_modal.username_prompt": {
+    "source": "E.g. {example}",
+    "message": "Contohnya, {example}"
+  },
+  "keyboard_shortcuts.direct": {
+    "source": "Open private mentions column",
+    "message": "Buka kolom sebutan pribadi"
+  },
+  "keyboard_shortcuts.explore": {
+    "source": "Open trending timeline",
+    "message": "Buka linimasa tren"
+  },
+  "keyboard_shortcuts.favourite": {
+    "source": "Favorite post",
+    "message": "Jadikan kiriman favorit"
+  },
+  "keyboard_shortcuts.favourites": {
+    "source": "Open favorites list",
+    "message": "Buka daftar favorit"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.backspace": {
+    "source": "Backspace",
+    "message": "Backspace"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Enter"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "keyboard_shortcuts.keys.page_down": {
+    "source": "Page Down",
+    "message": "Page Down"
+  },
+  "keyboard_shortcuts.keys.page_up": {
+    "source": "Page Up",
+    "message": "Page Up"
+  },
+  "keyboard_shortcuts.load_more": {
+    "source": "Focus \"Load more\" button",
+    "message": "Fokus ke tombol “Muat lebih banyak”"
+  },
+  "keyboard_shortcuts.quote": {
+    "source": "Quote post",
+    "message": "Kutip kiriman"
+  },
+  "keyboard_shortcuts.top": {
+    "source": "Move to top of list",
+    "message": "Pindah ke bagian atas daftar"
+  },
+  "keyboard_shortcuts.translate": {
+    "source": "Translate a post",
+    "message": "Terjemahkan kiriman"
+  },
+  "learn_more_link.got_it": {
+    "source": "Got it",
+    "message": "Paham"
+  },
+  "learn_more_link.learn_more": {
+    "source": "Learn more",
+    "message": "Pelajari lebih lanjut"
+  },
+  "lightbox.zoom_in": {
+    "source": "Zoom to actual size",
+    "message": "Perbesar ke ukuran sebenarnya"
+  },
+  "lightbox.zoom_out": {
+    "source": "Zoom to fit",
+    "message": "Sesuaikan dengan layar"
+  },
+  "limited_account_hint.title": {
+    "source": "This profile or server has been hidden by the moderators of {domain}.",
+    "message": "Profil atau server ini disembunyikan oleh moderator {domain}."
+  },
+  "link_preview.more_from_author": {
+    "source": "More from {name}",
+    "message": "Lainnya dari {name}"
+  },
+  "link_preview.shares": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}}",
+    "message": "{count, plural, other {{counter} posts}}"
+  },
+  "lists.add_member": {
+    "source": "Add",
+    "message": "Tambah"
+  },
+  "lists.add_to_list": {
+    "source": "Add to list",
+    "message": "Tambahkan ke daftar"
+  },
+  "lists.add_to_lists": {
+    "source": "Add {name} to lists",
+    "message": "Tambahkan {name} ke daftar"
+  },
+  "lists.create": {
+    "source": "Create",
+    "message": "Buat"
+  },
+  "lists.create_a_list_to_organize": {
+    "source": "Create a new list to organize your Home feed",
+    "message": "Buat daftar baru untuk menata umpan Beranda Anda"
+  },
+  "lists.create_list": {
+    "source": "Create list",
+    "message": "Buat daftar"
+  },
+  "lists.done": {
+    "source": "Done",
+    "message": "Selesai"
+  },
+  "lists.exclusive": {
+    "source": "Hide members in Home",
+    "message": "Sembunyikan anggota di Beranda"
+  },
+  "lists.exclusive_hint": {
+    "source": "If someone is on this list, hide them in your Home feed to avoid seeing their posts twice.",
+    "message": "Jika seseorang ada di daftar ini, sembunyikan mereka dari Beranda agar kirimannya tidak terlihat dua kali."
+  },
+  "lists.find_users_to_add": {
+    "source": "Find users to add",
+    "message": "Cari pengguna untuk ditambahkan"
+  },
+  "lists.list_members_count": {
+    "source": "{count, plural, one {# member} other {# members}}",
+    "message": "{count, plural, other {# anggota}}"
+  },
+  "lists.list_name": {
+    "source": "List name",
+    "message": "Nama daftar"
+  },
+  "lists.new_list_name": {
+    "source": "New list name",
+    "message": "Nama daftar baru"
+  },
+  "lists.no_lists_yet": {
+    "source": "No lists yet.",
+    "message": "Belum ada daftar."
+  },
+  "lists.no_members_yet": {
+    "source": "No members yet.",
+    "message": "Belum ada anggota."
+  },
+  "lists.no_results_found": {
+    "source": "No results found.",
+    "message": "Tidak ada hasil yang ditemukan."
+  },
+  "lists.remove_member": {
+    "source": "Remove",
+    "message": "Keluarkan"
+  },
+  "lists.save": {
+    "source": "Save",
+    "message": "Simpan"
+  },
+  "lists.search": {
+    "source": "Search",
+    "message": "Cari"
+  },
+  "lists.show_replies_to": {
+    "source": "Include replies from list members to",
+    "message": "Sertakan balasan dari anggota daftar kepada"
+  },
+  "media_gallery.hide": {
+    "source": "Hide",
+    "message": "Sembunyikan"
+  },
+  "mute_modal.hide_from_notifications": {
+    "source": "Hide from notifications",
+    "message": "Sembunyikan dari notifikasi"
+  },
+  "mute_modal.indefinite": {
+    "source": "Until I unmute them",
+    "message": "Sampai saya berhenti membisukan mereka"
+  },
+  "mute_modal.show_options": {
+    "source": "Show options",
+    "message": "Tampilkan opsi"
+  },
+  "mute_modal.they_can_mention_and_follow": {
+    "source": "They can mention and follow you, but you won't see them.",
+    "message": "Mereka dapat menyebut dan mengikuti Anda, tetapi Anda tidak akan melihatnya."
+  },
+  "mute_modal.they_wont_know": {
+    "source": "They won't know they've been muted.",
+    "message": "Mereka tidak akan tahu bahwa mereka dibisukan."
+  },
+  "mute_modal.you_wont_see_mentions": {
+    "source": "You won't see posts that mention them.",
+    "message": "Anda tidak akan melihat kiriman yang menyebutkan mereka."
+  },
+  "mute_modal.you_wont_see_posts": {
+    "source": "They can still see your posts, but you won't see theirs.",
+    "message": "Mereka masih dapat melihat kiriman Anda, tetapi Anda tidak akan melihat kiriman mereka."
+  },
+  "navigation_bar.account_settings": {
+    "source": "Password and security",
+    "message": "Kata sandi dan keamanan"
+  },
+  "navigation_bar.administration": {
+    "source": "Administration",
+    "message": "Administrasi"
+  },
+  "navigation_bar.advanced_interface": {
+    "source": "Open in advanced web interface",
+    "message": "Buka di antarmuka web lanjutan"
+  },
+  "navigation_bar.automated_deletion": {
+    "source": "Automated post deletion",
+    "message": "Penghapusan kiriman otomatis"
+  },
+  "navigation_bar.collections": {
+    "source": "Collections",
+    "message": "Koleksi"
+  },
+  "navigation_bar.direct": {
+    "source": "Private mentions",
+    "message": "Sebutan pribadi"
+  },
+  "navigation_bar.favourites": {
+    "source": "Favorites",
+    "message": "Favorit"
+  },
+  "navigation_bar.import_export": {
+    "source": "Import and export",
+    "message": "Impor dan ekspor"
+  },
+  "navigation_bar.live_feed_local": {
+    "source": "Live feed (local)",
+    "message": "Umpan langsung (lokal)"
+  },
+  "navigation_bar.live_feed_public": {
+    "source": "Live feed (public)",
+    "message": "Umpan langsung (publik)"
+  },
+  "navigation_bar.main": {
+    "source": "Main",
+    "message": "Utama"
+  },
+  "navigation_bar.moderation": {
+    "source": "Moderation",
+    "message": "Moderasi"
+  },
+  "navigation_bar.more": {
+    "source": "More",
+    "message": "Lainnya"
+  },
+  "navigation_bar.opened_in_classic_interface": {
+    "source": "Posts, accounts, and other specific pages are opened by default in the classic web interface.",
+    "message": "Secara bawaan, kiriman, akun, dan beberapa halaman lain dibuka di antarmuka web klasik."
+  },
+  "navigation_bar.privacy_and_reach": {
+    "source": "Privacy and reach",
+    "message": "Privasi dan jangkauan"
+  },
+  "navigation_bar.search_trends": {
+    "source": "Search / Trending",
+    "message": "Pencarian / Tren"
+  },
+  "navigation_panel.collapse_followed_tags": {
+    "source": "Collapse followed hashtags menu",
+    "message": "Ciutkan menu tagar yang diikuti"
+  },
+  "navigation_panel.collapse_lists": {
+    "source": "Collapse list menu",
+    "message": "Ciutkan menu daftar"
+  },
+  "navigation_panel.expand_followed_tags": {
+    "source": "Expand followed hashtags menu",
+    "message": "Luaskan menu tagar yang diikuti"
+  },
+  "navigation_panel.expand_lists": {
+    "source": "Expand list menu",
+    "message": "Luaskan menu daftar"
+  },
+  "notification_requests.accept": {
+    "source": "Accept",
+    "message": "Terima"
+  },
+  "notification_requests.accept_multiple": {
+    "source": "{count, plural, one {Accept # request…} other {Accept # requests…}}",
+    "message": "{count, plural, other {Terima # permintaan…}}"
+  },
+  "notification_requests.confirm_accept_multiple.button": {
+    "source": "{count, plural, one {Accept request} other {Accept requests}}",
+    "message": "{count, plural, one {Terima permintaan ini} other {Terima semua permintaan ini}}"
+  },
+  "notification_requests.confirm_accept_multiple.message": {
+    "source": "You are about to accept {count, plural, one {one notification request} other {# notification requests}}. Are you sure you want to proceed?",
+    "message": "Anda akan menerima {count, plural, other {# permintaan notifikasi}}. Yakin ingin melanjutkan?"
+  },
+  "notification_requests.confirm_accept_multiple.title": {
+    "source": "Accept notification requests?",
+    "message": "Terima permintaan notifikasi?"
+  },
+  "notification_requests.confirm_dismiss_multiple.button": {
+    "source": "{count, plural, one {Dismiss request} other {Dismiss requests}}",
+    "message": "{count, plural, one {Abaikan permintaan ini} other {Abaikan semua permintaan ini}}"
+  },
+  "notification_requests.confirm_dismiss_multiple.message": {
+    "source": "You are about to dismiss {count, plural, one {one notification request} other {# notification requests}}. You won't be able to easily access {count, plural, one {it} other {them}} again. Are you sure you want to proceed?",
+    "message": "Anda akan mengabaikan {count, plural, other {# permintaan notifikasi}}. Permintaan yang diabaikan akan sulit diakses lagi. Yakin ingin melanjutkan?"
+  },
+  "notification_requests.confirm_dismiss_multiple.title": {
+    "source": "Dismiss notification requests?",
+    "message": "Abaikan permintaan notifikasi?"
+  },
+  "notification_requests.dismiss": {
+    "source": "Dismiss",
+    "message": "Abaikan"
+  },
+  "notification_requests.dismiss_multiple": {
+    "source": "{count, plural, one {Dismiss # request…} other {Dismiss # requests…}}",
+    "message": "{count, plural, other {Abaikan # permintaan…}}"
+  },
+  "notification_requests.edit_selection": {
+    "source": "Edit",
+    "message": "Sunting"
+  },
+  "notification_requests.exit_selection": {
+    "source": "Done",
+    "message": "Selesai"
+  },
+  "notification_requests.explainer_for_limited_account": {
+    "source": "Notifications from this account have been filtered because the account has been limited by a moderator.",
+    "message": "Notifikasi dari akun ini disaring karena moderator telah membatasi akun tersebut."
+  },
+  "notification_requests.explainer_for_limited_remote_account": {
+    "source": "Notifications from this account have been filtered because the account or its server has been limited by a moderator.",
+    "message": "Notifikasi dari akun ini disaring karena moderator telah membatasi akun ini atau servernya."
+  },
+  "notification_requests.maximize": {
+    "source": "Maximize",
+    "message": "Maksimalkan"
+  },
+  "notification_requests.minimize_banner": {
+    "source": "Minimize filtered notifications banner",
+    "message": "Minimalkan spanduk notifikasi tersaring"
+  },
+  "notification_requests.notifications_from": {
+    "source": "Notifications from {name}",
+    "message": "Notifikasi dari {name}"
+  },
+  "notification_requests.title": {
+    "source": "Filtered notifications",
+    "message": "Notifikasi tersaring"
+  },
+  "notification_requests.view": {
+    "source": "View notifications",
+    "message": "Lihat notifikasi"
+  },
+  "notification.added_to_collection": {
+    "source": "{name} added you to a collection",
+    "message": "{name} menambahkan Anda ke koleksi"
+  },
+  "notification.admin.report_account": {
+    "source": "{name} reported {count, plural, one {one post} other {# posts}} from {target} for {category}",
+    "message": "{name} melaporkan {count, plural, other {# kiriman}} dari {target} karena {category}"
+  },
+  "notification.admin.report_account_other": {
+    "source": "{name} reported {count, plural, one {one post} other {# posts}} from {target}",
+    "message": "{name} melaporkan {count, plural, other {# kiriman}} dari {target}"
+  },
+  "notification.admin.report_statuses": {
+    "source": "{name} reported {target} for {category}",
+    "message": "{name} melaporkan {target} karena {category}"
+  },
+  "notification.admin.report_statuses_other": {
+    "source": "{name} reported {target}",
+    "message": "{name} melaporkan {target}"
+  },
+  "notification.admin.sign_up.name_and_others": {
+    "source": "{name} and {count, plural, one {# other} other {# others}} signed up",
+    "message": "{name} dan {count, plural, other {# orang lainnya}} mendaftar"
+  },
+  "notification.annual_report.message": {
+    "source": "Your {year} #Wrapstodon awaits! Unveil your year's highlights and memorable moments on Mastodon!",
+    "message": "#Wrapstodon {year} Anda sudah menanti! Lihat kembali momen menarik dan berkesan Anda di Mastodon sepanjang tahun ini!"
+  },
+  "notification.annual_report.view": {
+    "source": "View #Wrapstodon",
+    "message": "Lihat #Wrapstodon"
+  },
+  "notification.collection_update": {
+    "source": "{name} edited a collection you’re in",
+    "message": "{name} mengedit koleksi yang menampilkan Anda"
+  },
+  "notification.favourite": {
+    "source": "{name} favorited your post",
+    "message": "{name} menjadikan kiriman Anda favorit"
+  },
+  "notification.favourite_pm": {
+    "source": "{name} favorited your private mention",
+    "message": "{name} menjadikan sebutan pribadi Anda favorit"
+  },
+  "notification.favourite_pm.name_and_others_with_link": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> favorited your private mention",
+    "message": "{name} dan <a>{count, plural, other {# orang lainnya}}</a> menjadikan sebutan pribadi Anda favorit"
+  },
+  "notification.favourite.name_and_others_with_link": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> favorited your post",
+    "message": "{name} dan <a>{count, plural, other {# orang lainnya}}</a> menjadikan kiriman Anda favorit"
+  },
+  "notification.follow_request.name_and_others": {
+    "source": "{name} and {count, plural, one {# other} other {# others}} has requested to follow you",
+    "message": "{name} dan {count, plural, other {# orang lainnya}} meminta untuk mengikuti Anda"
+  },
+  "notification.follow.name_and_others": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> followed you",
+    "message": "{name} dan <a>{count, plural, other {# orang lainnya}}</a> mengikuti Anda"
+  },
+  "notification.label.mention": {
+    "source": "Mention",
+    "message": "Sebutan"
+  },
+  "notification.label.private_mention": {
+    "source": "Private mention",
+    "message": "Sebutan pribadi"
+  },
+  "notification.label.private_reply": {
+    "source": "Private reply",
+    "message": "Balasan pribadi"
+  },
+  "notification.label.quote": {
+    "source": "{name} quoted your post",
+    "message": "{name} mengutip kiriman Anda"
+  },
+  "notification.label.reply": {
+    "source": "Reply",
+    "message": "Balasan"
+  },
+  "notification.mention": {
+    "source": "Mention",
+    "message": "Sebutan"
+  },
+  "notification.mentioned_you": {
+    "source": "{name} mentioned you",
+    "message": "{name} menyebut Anda"
+  },
+  "notification.moderation_warning": {
+    "source": "You have received a moderation warning",
+    "message": "Anda menerima peringatan moderasi"
+  },
+  "notification.moderation_warning.action_delete_statuses": {
+    "source": "Some of your posts have been removed.",
+    "message": "Sebagian kiriman Anda telah dihapus."
+  },
+  "notification.moderation_warning.action_disable": {
+    "source": "Your account has been disabled.",
+    "message": "Akun Anda telah dinonaktifkan."
+  },
+  "notification.moderation_warning.action_mark_statuses_as_sensitive": {
+    "source": "Some of your posts have been marked as sensitive.",
+    "message": "Sebagian kiriman Anda telah ditandai sebagai sensitif."
+  },
+  "notification.moderation_warning.action_none": {
+    "source": "Your account has received a moderation warning.",
+    "message": "Akun Anda telah menerima peringatan moderasi."
+  },
+  "notification.moderation_warning.action_sensitive": {
+    "source": "Your posts will be marked as sensitive from now on.",
+    "message": "Mulai sekarang kiriman Anda akan ditandai sebagai sensitif."
+  },
+  "notification.moderation_warning.action_silence": {
+    "source": "Your account has been limited.",
+    "message": "Akun Anda telah dibatasi."
+  },
+  "notification.moderation_warning.action_suspend": {
+    "source": "Your account has been suspended.",
+    "message": "Akun Anda telah ditangguhkan."
+  },
+  "notification.moderation-warning.learn_more": {
+    "source": "Learn more",
+    "message": "Pelajari lebih lanjut"
+  },
+  "notification.poll": {
+    "source": "A poll you voted in has ended",
+    "message": "Jajak pendapat yang Anda ikuti telah berakhir"
+  },
+  "notification.quoted_update": {
+    "source": "{name} edited a post you have quoted",
+    "message": "{name} mengedit kiriman yang telah Anda kutip"
+  },
+  "notification.reblog.name_and_others_with_link": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> boosted your post",
+    "message": "{name} dan <a>{count, plural, other {# orang lainnya}}</a> mem-boost kiriman Anda"
+  },
+  "notification.relationships_severance_event": {
+    "source": "Lost connections with {name}",
+    "message": "Koneksi dengan {name} terputus"
+  },
+  "notification.relationships_severance_event.account_suspension": {
+    "source": "An admin from {from} has suspended {target}, which means you can no longer receive updates from them or interact with them.",
+    "message": "Admin dari {from} telah menangguhkan {target}. Anda tidak lagi dapat menerima kabar dari atau berinteraksi dengannya."
+  },
+  "notification.relationships_severance_event.domain_block": {
+    "source": "An admin from {from} has blocked {target}, including {followersCount} of your followers and {followingCount, plural, one {# account} other {# accounts}} you follow.",
+    "message": "Admin dari {from} telah memblokir {target}, termasuk {followersCount} pengikut Anda dan {followingCount, plural, other {# akun}} yang Anda ikuti."
+  },
+  "notification.relationships_severance_event.learn_more": {
+    "source": "Learn more",
+    "message": "Pelajari lebih lanjut"
+  },
+  "notification.relationships_severance_event.user_domain_block": {
+    "source": "You have blocked {target}, removing {followersCount} of your followers and {followingCount, plural, one {# account} other {# accounts}} you follow.",
+    "message": "Anda telah memblokir {target}, sehingga {followersCount} pengikut Anda dan {followingCount, plural, other {# akun}} yang Anda ikuti dihapus dari daftar."
+  },
+  "notifications.clear_title": {
+    "source": "Clear notifications?",
+    "message": "Kosongkan notifikasi?"
+  },
+  "notifications.column_settings.collections": {
+    "source": "Collections:",
+    "message": "Koleksi:"
+  },
+  "notifications.column_settings.favourite": {
+    "source": "Favorites:",
+    "message": "Favorit:"
+  },
+  "notifications.column_settings.filter_bar.advanced": {
+    "source": "Display all categories",
+    "message": "Tampilkan semua kategori"
+  },
+  "notifications.column_settings.filter_bar.category": {
+    "source": "Quick filter bar",
+    "message": "Bilah penyaring cepat"
+  },
+  "notifications.column_settings.group": {
+    "source": "Group",
+    "message": "Kelompokkan"
+  },
+  "notifications.column_settings.quote": {
+    "source": "Quotes:",
+    "message": "Kutipan:"
+  },
+  "notifications.filter.collections": {
+    "source": "Collections",
+    "message": "Koleksi"
+  },
+  "notifications.filter.favourites": {
+    "source": "Favorites",
+    "message": "Favorit"
+  },
+  "notifications.policy.accept": {
+    "source": "Accept",
+    "message": "Terima"
+  },
+  "notifications.policy.accept_hint": {
+    "source": "Show in notifications",
+    "message": "Tampilkan di notifikasi"
+  },
+  "notifications.policy.drop": {
+    "source": "Ignore",
+    "message": "Abaikan"
+  },
+  "notifications.policy.drop_hint": {
+    "source": "Send to the void, never to be seen again",
+    "message": "Buang agar tidak pernah terlihat lagi"
+  },
+  "notifications.policy.filter": {
+    "source": "Filter",
+    "message": "Filter"
+  },
+  "notifications.policy.filter_bots_hint": {
+    "source": "Accounts marked as automated",
+    "message": "Akun yang ditandai sebagai otomatis"
+  },
+  "notifications.policy.filter_bots_title": {
+    "source": "Bots",
+    "message": "Bot"
+  },
+  "notifications.policy.filter_hint": {
+    "source": "Send to filtered notifications inbox",
+    "message": "Kirim ke kotak masuk notifikasi tersaring"
+  },
+  "notifications.policy.filter_limited_accounts_hint": {
+    "source": "Limited by server moderators",
+    "message": "Dibatasi oleh moderator server"
+  },
+  "notifications.policy.filter_limited_accounts_title": {
+    "source": "Moderated accounts",
+    "message": "Akun yang dimoderasi"
+  },
+  "notifications.policy.filter_new_accounts_title": {
+    "source": "New accounts",
+    "message": "Akun baru"
+  },
+  "notifications.policy.filter_new_accounts.hint": {
+    "source": "Created within the past {days, plural, one {one day} other {# days}}",
+    "message": "Dibuat dalam {days, plural, other {# hari}} terakhir"
+  },
+  "notifications.policy.filter_not_followers_hint": {
+    "source": "Including people who have been following you fewer than {days, plural, one {one day} other {# days}}",
+    "message": "Termasuk orang yang baru mengikuti Anda kurang dari {days, plural, other {# hari}}"
+  },
+  "notifications.policy.filter_not_followers_title": {
+    "source": "People not following you",
+    "message": "Orang yang tidak mengikuti Anda"
+  },
+  "notifications.policy.filter_not_following_hint": {
+    "source": "Until you manually approve them",
+    "message": "Sampai Anda menyetujuinya secara manual"
+  },
+  "notifications.policy.filter_not_following_title": {
+    "source": "People you don't follow",
+    "message": "Orang yang tidak Anda ikuti"
+  },
+  "notifications.policy.filter_private_mentions_hint": {
+    "source": "Filtered unless it's in reply to your own mention or if you follow the sender",
+    "message": "Disaring kecuali sebutan itu merupakan balasan atas sebutan Anda sendiri atau Anda mengikuti pengirimnya"
+  },
+  "notifications.policy.filter_private_mentions_title": {
+    "source": "Unsolicited private mentions",
+    "message": "Sebutan pribadi yang tidak diminta"
+  },
+  "notifications.policy.title": {
+    "source": "Manage notifications from…",
+    "message": "Kelola notifikasi dari…"
+  },
+  "onboarding.follows.back": {
+    "source": "Back",
+    "message": "Kembali"
+  },
+  "onboarding.follows.empty": {
+    "source": "Unfortunately, no results can be shown right now. You can try using search or browsing the explore page to find people to follow, or try again later.",
+    "message": "Maaf, belum ada hasil yang dapat ditampilkan. Gunakan pencarian atau halaman Jelajahi untuk menemukan orang yang dapat diikuti, atau coba lagi nanti."
+  },
+  "onboarding.follows.next": {
+    "source": "Next: Setup your profile",
+    "message": "Selanjutnya: Siapkan profil Anda"
+  },
+  "onboarding.follows.search": {
+    "source": "Search",
+    "message": "Cari"
+  },
+  "onboarding.follows.title": {
+    "source": "Follow people to get started",
+    "message": "Ikuti beberapa orang untuk memulai"
+  },
+  "onboarding.profile.discoverable": {
+    "source": "Make my profile discoverable",
+    "message": "Izinkan profil saya ditemukan"
+  },
+  "onboarding.profile.discoverable_hint": {
+    "source": "When you opt in to discoverability on Mastodon, your posts may appear in search results and trending, and your profile may be suggested to people with similar interests to you.",
+    "message": "Jika Anda mengizinkan akun ditemukan di Mastodon, kiriman Anda dapat muncul dalam hasil pencarian dan tren, dan profil Anda mungkin disarankan kepada orang yang memiliki minat serupa."
+  },
+  "onboarding.profile.display_name": {
+    "source": "Display name",
+    "message": "Nama tampilan"
+  },
+  "onboarding.profile.display_name_hint": {
+    "source": "Your full name or your fun name…",
+    "message": "Nama lengkap atau nama panggilan Anda…"
+  },
+  "onboarding.profile.finish": {
+    "source": "Finish",
+    "message": "Selesai"
+  },
+  "onboarding.profile.note": {
+    "source": "Bio",
+    "message": "Bio"
+  },
+  "onboarding.profile.note_hint": {
+    "source": "You can @mention other people or #hashtags…",
+    "message": "Anda dapat @menyebut orang lain atau memakai #tagar…"
+  },
+  "onboarding.profile.title": {
+    "source": "Profile setup",
+    "message": "Penyiapan profil"
+  },
+  "onboarding.profile.upload_avatar": {
+    "source": "Upload profile picture",
+    "message": "Unggah foto profil"
+  },
+  "onboarding.profile.upload_header": {
+    "source": "Upload profile header",
+    "message": "Unggah foto sampul profil"
+  },
+  "password_confirmation.exceeds_maxlength": {
+    "source": "Password confirmation exceeds the maximum password length",
+    "message": "Konfirmasi kata sandi melebihi panjang maksimum kata sandi"
+  },
+  "password_confirmation.mismatching": {
+    "source": "Password confirmation does not match",
+    "message": "Konfirmasi kata sandi tidak cocok"
+  },
+  "privacy.direct.long": {
+    "source": "Everyone mentioned in the post",
+    "message": "Semua orang yang disebut dalam kiriman"
+  },
+  "privacy.direct.short": {
+    "source": "Private mention",
+    "message": "Sebutan pribadi"
+  },
+  "privacy.private.long": {
+    "source": "Only your followers",
+    "message": "Hanya pengikut Anda"
+  },
+  "privacy.private.short": {
+    "source": "Followers",
+    "message": "Pengikut"
+  },
+  "privacy.public.long": {
+    "source": "Anyone on and off Mastodon",
+    "message": "Siapa pun di dalam maupun di luar Mastodon"
+  },
+  "privacy.quote.anyone": {
+    "source": "{visibility}, quotes allowed",
+    "message": "{visibility}, kutipan diizinkan"
+  },
+  "privacy.quote.disabled": {
+    "source": "{visibility}, quotes disabled",
+    "message": "{visibility}, kutipan dinonaktifkan"
+  },
+  "privacy.quote.limited": {
+    "source": "{visibility}, quotes limited",
+    "message": "{visibility}, kutipan dibatasi"
+  },
+  "privacy.unlisted.additional": {
+    "source": "This behaves exactly like public, except the post will not appear in live feeds or hashtags, explore, or Mastodon search, even if you are opted-in account-wide.",
+    "message": "Sama seperti publik, tetapi kiriman tidak akan muncul di umpan langsung, halaman tagar, Jelajahi, atau pencarian Mastodon, meskipun akun Anda mengizinkan penemuan."
+  },
+  "privacy.unlisted.long": {
+    "source": "Hidden from Mastodon search results, trending, and public timelines",
+    "message": "Disembunyikan dari hasil pencarian Mastodon, tren, dan linimasa publik"
+  },
+  "privacy.unlisted.short": {
+    "source": "Quiet public",
+    "message": "Publik senyap"
+  },
+  "quote_error.edit": {
+    "source": "Quotes cannot be added when editing a post.",
+    "message": "Kutipan tidak dapat ditambahkan saat mengedit kiriman."
+  },
+  "quote_error.poll": {
+    "source": "Quoting is not allowed with polls.",
+    "message": "Kutipan tidak diizinkan bersama jajak pendapat."
+  },
+  "quote_error.private_mentions": {
+    "source": "Quoting is not allowed with direct mentions.",
+    "message": "Kutipan tidak diizinkan dalam sebutan pribadi."
+  },
+  "quote_error.quote": {
+    "source": "Only one quote at a time is allowed.",
+    "message": "Hanya satu kutipan yang boleh ditambahkan."
+  },
+  "quote_error.unauthorized": {
+    "source": "You are not authorized to quote this post.",
+    "message": "Anda tidak diizinkan mengutip kiriman ini."
+  },
+  "quote_error.upload": {
+    "source": "Quoting is not allowed with media attachments.",
+    "message": "Kutipan tidak diizinkan bersama lampiran media."
+  },
+  "recommended": {
+    "source": "Recommended",
+    "message": "Direkomendasikan"
+  },
+  "regeneration_indicator.please_stand_by": {
+    "source": "Please stand by.",
+    "message": "Mohon tunggu."
+  },
+  "regeneration_indicator.preparing_your_home_feed": {
+    "source": "Preparing your home feed…",
+    "message": "Menyiapkan umpan beranda Anda…"
+  },
+  "relative_time.minutes": {
+    "source": "{number}m",
+    "message": "{number} mnt"
+  },
+  "remove_quote_hint.button_label": {
+    "source": "Got it",
+    "message": "Paham"
+  },
+  "remove_quote_hint.message": {
+    "source": "You can do so from the {icon} options menu.",
+    "message": "Anda dapat melakukannya melalui menu opsi {icon}."
+  },
+  "remove_quote_hint.title": {
+    "source": "Want to remove your quoted post?",
+    "message": "Ingin menarik kiriman Anda dari kutipan?"
+  },
+  "reply_indicator.attachments": {
+    "source": "{count, plural, one {# attachment} other {# attachments}}",
+    "message": "{count, plural, other {# lampiran}}"
+  },
+  "reply_indicator.poll": {
+    "source": "Poll",
+    "message": "Jajak pendapat"
+  },
+  "report_notification.categories.legal": {
+    "source": "Legal",
+    "message": "Hukum"
+  },
+  "report_notification.categories.legal_sentence": {
+    "source": "illegal content",
+    "message": "konten ilegal"
+  },
+  "report_notification.categories.other_sentence": {
+    "source": "other",
+    "message": "alasan lain"
+  },
+  "report_notification.categories.spam": {
+    "source": "Spam",
+    "message": "Spam"
+  },
+  "report_notification.categories.spam_sentence": {
+    "source": "spam",
+    "message": "spam"
+  },
+  "report_notification.categories.violation_sentence": {
+    "source": "rule violation",
+    "message": "pelanggaran aturan"
+  },
+  "report.categories.legal": {
+    "source": "Legal",
+    "message": "Hukum"
+  },
+  "report.categories.spam": {
+    "source": "Spam",
+    "message": "Spam"
+  },
+  "report.category.title_account": {
+    "source": "Tell us what's going on with this profile",
+    "message": "Beri tahu kami apa masalahnya dengan profil ini"
+  },
+  "report.category.title_collection": {
+    "source": "Tell us what's going on with this collection",
+    "message": "Beri tahu kami apa masalahnya dengan koleksi ini"
+  },
+  "report.category.title_status": {
+    "source": "Tell us what's going on with this post",
+    "message": "Beri tahu kami apa masalahnya dengan kiriman ini"
+  },
+  "report.reasons.legal": {
+    "source": "It's illegal",
+    "message": "Melanggar hukum"
+  },
+  "report.reasons.legal_description": {
+    "source": "You believe it violates the law of your or the server's country",
+    "message": "Anda yakin hal ini melanggar hukum di negara Anda atau negara tempat server berada"
+  },
+  "report.submission_error": {
+    "source": "Report could not be submitted",
+    "message": "Laporan tidak dapat dikirimkan"
+  },
+  "report.submission_error_details": {
+    "source": "Please check your network connection and try again later.",
+    "message": "Periksa sambungan jaringan Anda dan coba lagi nanti."
+  },
+  "search_popout.full_text_search_disabled_message": {
+    "source": "Not available on {domain}.",
+    "message": "Tidak tersedia di {domain}."
+  },
+  "search_popout.full_text_search_logged_out_message": {
+    "source": "Only available when logged in.",
+    "message": "Hanya tersedia setelah masuk."
+  },
+  "search_popout.language_code": {
+    "source": "ISO language code",
+    "message": "Kode bahasa ISO"
+  },
+  "search_popout.options": {
+    "source": "Search options",
+    "message": "Opsi pencarian"
+  },
+  "search_popout.quick_actions": {
+    "source": "Quick actions",
+    "message": "Tindakan cepat"
+  },
+  "search_popout.recent": {
+    "source": "Recent searches",
+    "message": "Pencarian terbaru"
+  },
+  "search_popout.specific_date": {
+    "source": "specific date",
+    "message": "tanggal tertentu"
+  },
+  "search_popout.user": {
+    "source": "user",
+    "message": "pengguna"
+  },
+  "search_results.accounts": {
+    "source": "Profiles",
+    "message": "Profil"
+  },
+  "search_results.collections": {
+    "source": "Collections",
+    "message": "Koleksi"
+  },
+  "search_results.no_results": {
+    "source": "No results.",
+    "message": "Tidak ada hasil."
+  },
+  "search_results.no_search_yet": {
+    "source": "Try searching for posts, profiles or hashtags.",
+    "message": "Coba cari kiriman, profil, atau tagar."
+  },
+  "search_results.see_all": {
+    "source": "See all",
+    "message": "Lihat semua"
+  },
+  "search_results.title": {
+    "source": "Search for \"{q}\"",
+    "message": "Cari “{q}”"
+  },
+  "search.clear": {
+    "source": "Clear search",
+    "message": "Kosongkan pencarian"
+  },
+  "search.no_recent_searches": {
+    "source": "No recent searches",
+    "message": "Tidak ada pencarian terbaru"
+  },
+  "search.quick_action.account_search": {
+    "source": "Profiles matching {x}",
+    "message": "Profil yang cocok dengan {x}"
+  },
+  "search.quick_action.go_to_account": {
+    "source": "Go to profile {x}",
+    "message": "Buka profil {x}"
+  },
+  "search.quick_action.go_to_hashtag": {
+    "source": "Go to hashtag {x}",
+    "message": "Buka tagar {x}"
+  },
+  "search.quick_action.status_search": {
+    "source": "Posts matching {x}",
+    "message": "Kiriman yang cocok dengan {x}"
+  },
+  "server_banner.is_one_of_many": {
+    "source": "{domain} is one of the many independent Mastodon servers you can use to participate in the fediverse.",
+    "message": "{domain} adalah salah satu dari banyak server Mastodon independen yang dapat Anda gunakan untuk berpartisipasi di fediverse."
+  },
+  "server_banner.more_about_this_server": {
+    "source": "More about this server",
+    "message": "Selengkapnya tentang server ini"
+  },
+  "sign_in_banner.follow_anyone": {
+    "source": "Follow anyone across the fediverse and see it all in chronological order. No algorithms, ads, or clickbait in sight.",
+    "message": "Ikuti siapa saja di fediverse dan lihat kiriman menurut urutan waktu tanpa algoritme, iklan, atau judul umpan klik."
+  },
+  "sign_in_banner.mastodon_is": {
+    "source": "Mastodon is the best way to keep up with what's happening.",
+    "message": "Mastodon adalah cara terbaik untuk mengikuti perkembangan terbaru."
+  },
+  "sign_in_banner.sso_redirect": {
+    "source": "Login or Register",
+    "message": "Masuk atau Daftar"
+  },
+  "skip_links.hotkey": {
+    "source": "<span>Hotkey</span> {hotkey}",
+    "message": "<span>Tombol pintas</span> {hotkey}"
+  },
+  "skip_links.skip_to_content": {
+    "source": "Skip to main content",
+    "message": "Lewati ke konten utama"
+  },
+  "skip_links.skip_to_navigation": {
+    "source": "Skip to main navigation",
+    "message": "Lewati ke navigasi utama"
+  },
+  "status.all_disabled": {
+    "source": "Boosts and quotes are disabled",
+    "message": "Boost dan kutipan dinonaktifkan"
+  },
+  "status.cannot_edit": {
+    "source": "You are not allowed to edit this post",
+    "message": "Anda tidak diizinkan mengedit kiriman ini"
+  },
+  "status.cannot_quote": {
+    "source": "You are not allowed to quote this post",
+    "message": "Anda tidak diizinkan mengutip kiriman ini"
+  },
+  "status.contains_quote": {
+    "source": "Contains quote",
+    "message": "Berisi kutipan"
+  },
+  "status.context.loading": {
+    "source": "Loading more replies",
+    "message": "Memuat lebih banyak balasan"
+  },
+  "status.context.loading_error": {
+    "source": "Couldn't load new replies",
+    "message": "Tidak dapat memuat balasan baru"
+  },
+  "status.context.loading_success": {
+    "source": "New replies loaded",
+    "message": "Balasan baru dimuat"
+  },
+  "status.context.more_replies_found": {
+    "source": "More replies found",
+    "message": "Ditemukan balasan lain"
+  },
+  "status.context.retry": {
+    "source": "Retry",
+    "message": "Coba lagi"
+  },
+  "status.context.show": {
+    "source": "Show",
+    "message": "Tampilkan"
+  },
+  "status.continued_thread": {
+    "source": "Continued thread",
+    "message": "Utas lanjutan"
+  },
+  "status.delete.success": {
+    "source": "Post deleted",
+    "message": "Kiriman dihapus"
+  },
+  "status.direct": {
+    "source": "Privately mention @{name}",
+    "message": "Sebut @{name} secara pribadi"
+  },
+  "status.direct_indicator": {
+    "source": "Private mention",
+    "message": "Sebutan pribadi"
+  },
+  "status.edit": {
+    "source": "Edit",
+    "message": "Sunting"
+  },
+  "status.edited": {
+    "source": "Last edited {date}",
+    "message": "Terakhir diedit {date}"
+  },
+  "status.embed": {
+    "source": "Get embed code",
+    "message": "Dapatkan kode semat"
+  },
+  "status.favourite": {
+    "source": "Favorite",
+    "message": "Jadikan favorit"
+  },
+  "status.favourites_count": {
+    "source": "{count, plural, one {{counter} favorite} other {{counter} favorites}}",
+    "message": "{count, plural, other {{counter} favorit}}"
+  },
+  "status.media.open": {
+    "source": "Click to open",
+    "message": "Klik untuk membuka"
+  },
+  "status.media.show": {
+    "source": "Click to show",
+    "message": "Klik untuk menampilkan"
+  },
+  "status.not_quoted": {
+    "source": "You are not quoted in this post",
+    "message": "Kiriman Anda tidak dikutip dalam kiriman ini"
+  },
+  "status.public_only": {
+    "source": "This post is private",
+    "message": "Kiriman ini pribadi"
+  },
+  "status.quote": {
+    "source": "Quote",
+    "message": "Kutip"
+  },
+  "status.quote_error.blocked_account_hint.title": {
+    "source": "This post is hidden because you've blocked @{name}.",
+    "message": "Kiriman ini disembunyikan karena Anda memblokir @{name}."
+  },
+  "status.quote_error.blocked_domain_hint.title": {
+    "source": "This post is hidden because you've blocked {domain}.",
+    "message": "Kiriman ini disembunyikan karena Anda memblokir {domain}."
+  },
+  "status.quote_error.filtered": {
+    "source": "Hidden due to one of your filters",
+    "message": "Disembunyikan oleh salah satu filter Anda"
+  },
+  "status.quote_error.limited_account_hint.action": {
+    "source": "Show anyway",
+    "message": "Tetap tampilkan"
+  },
+  "status.quote_error.limited_account_hint.title": {
+    "source": "This account has been hidden by the moderators of {domain}.",
+    "message": "Akun ini disembunyikan oleh moderator {domain}."
+  },
+  "status.quote_error.muted_account_hint.title": {
+    "source": "This post is hidden because you've muted @{name}.",
+    "message": "Kiriman ini disembunyikan karena Anda membisukan @{name}."
+  },
+  "status.quote_error.not_available": {
+    "source": "Post unavailable",
+    "message": "Kiriman tidak tersedia"
+  },
+  "status.quote_error.pending_approval": {
+    "source": "Post pending",
+    "message": "Kiriman menunggu persetujuan"
+  },
+  "status.quote_error.pending_approval_popout.body": {
+    "source": "On Mastodon, you can control whether someone can quote you. This post is pending while we're getting the original author's approval.",
+    "message": "Di Mastodon, Anda dapat menentukan siapa yang dapat mengutip Anda. Kutipan ini masih menunggu persetujuan dari penulis kiriman asli."
+  },
+  "status.quote_error.revoked": {
+    "source": "Post removed by author",
+    "message": "Kiriman dihapus oleh penulis"
+  },
+  "status.quote_followers_only": {
+    "source": "Only followers can quote this post",
+    "message": "Hanya pengikut yang dapat mengutip kiriman ini"
+  },
+  "status.quote_manual_review": {
+    "source": "Author will manually review",
+    "message": "Penulis akan meninjaunya secara manual"
+  },
+  "status.quote_noun": {
+    "source": "Quote",
+    "message": "Kutipan"
+  },
+  "status.quote_policy_change": {
+    "source": "Change who can quote",
+    "message": "Ubah siapa yang dapat mengutip"
+  },
+  "status.quote_post_author": {
+    "source": "Quoted a post by @{name}",
+    "message": "Mengutip kiriman oleh @{name}"
+  },
+  "status.quote_private": {
+    "source": "Private posts cannot be quoted",
+    "message": "Kiriman pribadi tidak dapat dikutip"
+  },
+  "status.quote.cancel": {
+    "source": "Cancel quote",
+    "message": "Batalkan kutipan"
+  },
+  "status.quotes_count": {
+    "source": "{count, plural, one {{counter} quote} other {{counter} quotes}}",
+    "message": "{count, plural, other {{counter} kutipan}}"
+  },
+  "status.quotes.empty": {
+    "source": "No one has quoted this post yet. When someone does, it will show up here.",
+    "message": "Belum ada yang mengutip kiriman ini. Kutipan akan muncul di sini setelah seseorang mengutipnya."
+  },
+  "status.quotes.local_other_disclaimer": {
+    "source": "Quotes rejected by the author will not be shown.",
+    "message": "Kutipan yang ditolak oleh penulis tidak akan ditampilkan."
+  },
+  "status.quotes.remote_other_disclaimer": {
+    "source": "Only quotes from {domain} are guaranteed to be shown here. Quotes rejected by the author will not be shown.",
+    "message": "Hanya kutipan dari {domain} yang pasti muncul di sini. Kutipan yang ditolak oleh penulis tidak akan ditampilkan."
+  },
+  "status.reblog": {
+    "source": "Boost",
+    "message": "Boost"
+  },
+  "status.reblog_or_quote": {
+    "source": "Boost or quote",
+    "message": "Boost atau kutip"
+  },
+  "status.reblog_private": {
+    "source": "Share again with your followers",
+    "message": "Bagikan kembali kepada pengikut Anda"
+  },
+  "status.reblogs_count": {
+    "source": "{count, plural, one {{counter} boost} other {{counter} boosts}}",
+    "message": "{count, plural, other {{counter} boost}}"
+  },
+  "status.remove_favourite": {
+    "source": "Remove from favorites",
+    "message": "Hapus dari favorit"
+  },
+  "status.remove_quote": {
+    "source": "Remove",
+    "message": "Hapus"
+  },
+  "status.replied_in_thread": {
+    "source": "Replied in thread",
+    "message": "Membalas dalam utas"
+  },
+  "status.request_quote": {
+    "source": "Request to quote",
+    "message": "Minta izin mengutip"
+  },
+  "status.revoke_quote": {
+    "source": "Remove my post from @{name}’s post",
+    "message": "Tarik kiriman saya dari kiriman @{name}"
+  },
+  "status.uncached_media_warning": {
+    "source": "Preview not available",
+    "message": "Pratinjau tidak tersedia"
+  },
+  "tabs_bar.menu": {
+    "source": "Menu",
+    "message": "Menu"
+  },
+  "tabs_bar.publish": {
+    "source": "New Post",
+    "message": "Kiriman baru"
+  },
+  "tabs_bar.quick_links": {
+    "source": "Quick links",
+    "message": "Tautan cepat"
+  },
+  "tabs_bar.search": {
+    "source": "Search",
+    "message": "Cari"
+  },
+  "tag.remove": {
+    "source": "Remove",
+    "message": "Hapus"
+  },
+  "terms_of_service.effective_as_of": {
+    "source": "Effective as of {date}",
+    "message": "Berlaku sejak {date}"
+  },
+  "terms_of_service.title": {
+    "source": "Terms of Service",
+    "message": "Ketentuan Layanan"
+  },
+  "terms_of_service.upcoming_changes_on": {
+    "source": "Upcoming changes on {date}",
+    "message": "Perubahan mendatang pada {date}"
+  },
+  "upload_error.quote": {
+    "source": "File upload not allowed with quotes.",
+    "message": "Berkas tidak boleh diunggah bersama kutipan."
+  },
+  "upload_form.drag_and_drop.instructions": {
+    "source": "To pick up a media attachment, press space or enter. While dragging, use the arrow keys to move the media attachment in any given direction. Press space or enter again to drop the media attachment in its new position, or press escape to cancel.",
+    "message": "Tekan Spasi atau Enter untuk mengangkat lampiran media. Saat menyeret, gunakan tombol panah untuk memindahkannya. Tekan Spasi atau Enter lagi untuk meletakkan lampiran di posisi barunya, atau Esc untuk membatalkan."
+  },
+  "upload_form.drag_and_drop.on_drag_cancel": {
+    "source": "Dragging was cancelled. Media attachment {item} was dropped.",
+    "message": "Penyeretan dibatalkan. Lampiran media {item} dilepas."
+  },
+  "upload_form.drag_and_drop.on_drag_end": {
+    "source": "Media attachment {item} was dropped.",
+    "message": "Lampiran media {item} dilepas."
+  },
+  "upload_form.drag_and_drop.on_drag_over": {
+    "source": "Media attachment {item} was moved.",
+    "message": "Lampiran media {item} dipindahkan."
+  },
+  "upload_form.drag_and_drop.on_drag_start": {
+    "source": "Picked up media attachment {item}.",
+    "message": "Lampiran media {item} diangkat."
+  },
+  "username.taken": {
+    "source": "That username is taken. Try another",
+    "message": "Nama pengguna tersebut telah dipakai. Coba nama lain"
+  },
+  "video.mute": {
+    "source": "Mute",
+    "message": "Bisukan"
+  },
+  "video.skip_backward": {
+    "source": "Skip backward",
+    "message": "Lompat mundur"
+  },
+  "video.skip_forward": {
+    "source": "Skip forward",
+    "message": "Lompat maju"
+  },
+  "video.unmute": {
+    "source": "Unmute",
+    "message": "Nyalakan suara"
+  },
+  "video.volume_down": {
+    "source": "Volume down",
+    "message": "Kecilkan volume"
+  },
+  "video.volume_up": {
+    "source": "Volume up",
+    "message": "Besarkan volume"
+  },
+  "visibility_modal.button_title": {
+    "source": "Set visibility",
+    "message": "Atur visibilitas"
+  },
+  "visibility_modal.direct_quote_warning.text": {
+    "source": "If you save the current settings, the embedded quote will be converted to a link.",
+    "message": "Jika pengaturan saat ini disimpan, kiriman yang disematkan sebagai kutipan akan diubah menjadi tautan."
+  },
+  "visibility_modal.direct_quote_warning.title": {
+    "source": "Quotes can't be embedded in private mentions",
+    "message": "Kutipan tidak dapat disematkan dalam sebutan pribadi"
+  },
+  "visibility_modal.header": {
+    "source": "Visibility and interaction",
+    "message": "Visibilitas dan interaksi"
+  },
+  "visibility_modal.helper.direct_quoting": {
+    "source": "Private mentions authored on Mastodon can't be quoted by others.",
+    "message": "Orang lain tidak dapat mengutip sebutan pribadi yang dibuat di Mastodon."
+  },
+  "visibility_modal.helper.privacy_editing": {
+    "source": "Visibility can't be changed after a post is published.",
+    "message": "Visibilitas tidak dapat diubah setelah kiriman diterbitkan."
+  },
+  "visibility_modal.helper.privacy_private_self_quote": {
+    "source": "Self-quotes of private posts cannot be made public.",
+    "message": "Kutipan atas kiriman pribadi Anda sendiri tidak dapat dijadikan publik."
+  },
+  "visibility_modal.helper.private_quoting": {
+    "source": "Follower-only posts authored on Mastodon can't be quoted by others.",
+    "message": "Orang lain tidak dapat mengutip kiriman khusus pengikut yang dibuat di Mastodon."
+  },
+  "visibility_modal.helper.unlisted_quoting": {
+    "source": "When people quote you, their post will also be hidden from trending timelines.",
+    "message": "Ketika orang lain mengutip Anda, kiriman mereka juga akan disembunyikan dari linimasa tren."
+  },
+  "visibility_modal.instructions": {
+    "source": "Control who can interact with this post. You can also apply settings to all future posts by navigating to <link>Preferences > Posting defaults</link>.",
+    "message": "Tentukan siapa yang dapat berinteraksi dengan kiriman ini. Anda juga dapat menerapkan pengaturan ini pada semua kiriman mendatang melalui <link>Preferensi > Pengaturan bawaan kiriman</link>."
+  },
+  "visibility_modal.privacy_label": {
+    "source": "Visibility",
+    "message": "Visibilitas"
+  },
+  "visibility_modal.quote_followers": {
+    "source": "Followers only",
+    "message": "Hanya pengikut"
+  },
+  "visibility_modal.quote_label": {
+    "source": "Who can quote",
+    "message": "Siapa yang dapat mengutip"
+  },
+  "visibility_modal.quote_nobody": {
+    "source": "Just me",
+    "message": "Hanya saya"
+  },
+  "visibility_modal.quote_public": {
+    "source": "Anyone",
+    "message": "Siapa saja"
+  },
+  "visibility_modal.save": {
+    "source": "Save",
+    "message": "Simpan"
+  }
+}

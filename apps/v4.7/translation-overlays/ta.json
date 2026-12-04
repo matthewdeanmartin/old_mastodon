@@ -1,0 +1,4218 @@
+{
+  "about.default_locale": {
+    "source": "Default",
+    "message": "இயல்புநிலை"
+  },
+  "about.disclaimer": {
+    "source": "Mastodon is free, open-source software, and a trademark of Mastodon GmbH.",
+    "message": "Mastodon என்பது இலவச, திறந்த மூல மென்பொருளும் Mastodon GmbH நிறுவனத்தின் வணிக முத்திரையும் ஆகும்."
+  },
+  "about.domain_blocks.silenced.explanation": {
+    "source": "You will generally not see profiles and content from this server, unless you explicitly look it up or opt into it by following.",
+    "message": "இந்தச் சேவையகத்திலுள்ள சுயவிவரங்களையும் உள்ளடக்கத்தையும் தேடினாலோ பின்தொடர்ந்தாலோ மட்டுமே பொதுவாகப் பார்ப்பீர்கள்."
+  },
+  "about.domain_blocks.silenced.title": {
+    "source": "Limited",
+    "message": "வரம்பிடப்பட்டது"
+  },
+  "about.domain_blocks.suspended.explanation": {
+    "source": "No data from this server will be processed, stored or exchanged, making any interaction or communication with users from this server impossible.",
+    "message": "இந்தச் சேவையகத்திலிருந்து வரும் தரவு எதையும் செயலாக்கவோ சேமிக்கவோ பரிமாறவோ மாட்டோம். எனவே அங்குள்ள பயனர்களுடன் தொடர்புகொள்ள இயலாது."
+  },
+  "about.domain_blocks.suspended.title": {
+    "source": "Suspended",
+    "message": "இடைநிறுத்தப்பட்டது"
+  },
+  "about.language_label": {
+    "source": "Language",
+    "message": "மொழி"
+  },
+  "about.not_available": {
+    "source": "This information has not been made available on this server.",
+    "message": "இந்தச் சேவையகத்தில் இத்தகவல் கிடைக்கவில்லை."
+  },
+  "about.powered_by": {
+    "source": "Decentralized social media powered by {mastodon}",
+    "message": "{mastodon} மூலம் இயங்கும் பரவலாக்கப்பட்ட சமூக ஊடகம்"
+  },
+  "about.rules": {
+    "source": "Server rules",
+    "message": "சேவையக விதிகள்"
+  },
+  "account_edit_tags.add_tag": {
+    "source": "Add #{tagName}",
+    "message": "#{tagName} குறிச்சொல்லைச் சேர்"
+  },
+  "account_edit_tags.column_title": {
+    "source": "Edit Tags",
+    "message": "குறிச்சொற்களைத் திருத்து"
+  },
+  "account_edit_tags.help_text": {
+    "source": "Featured hashtags help users discover and interact with your profile. They appear as filters on your Profile page’s Activity view.",
+    "message": "சிறப்புக் குறிச்சொற்கள், பயனர்கள் உங்கள் சுயவிவரத்தைக் கண்டறிந்து அதனுடன் தொடர்புகொள்ள உதவுகின்றன. உங்கள் சுயவிவரப் பக்கத்தின் செயல்பாட்டுக் காட்சியில் அவை வடிகட்டிகளாகத் தோன்றும்."
+  },
+  "account_edit_tags.max_tags_reached": {
+    "source": "You have reached the maximum number of featured hashtags.",
+    "message": "அனுமதிக்கப்பட்ட அதிகபட்சச் சிறப்புக் குறிச்சொற்களைச் சேர்த்துவிட்டீர்கள்."
+  },
+  "account_edit_tags.search_placeholder": {
+    "source": "Enter a hashtag…",
+    "message": "குறிச்சொல்லை உள்ளிடவும்…"
+  },
+  "account_edit_tags.suggestions": {
+    "source": "Suggestions:",
+    "message": "பரிந்துரைகள்:"
+  },
+  "account_edit_tags.tag_status_count": {
+    "source": "{count, plural, one {# post} other {# posts}}",
+    "message": "{count, plural, one {# பதிவு} other {# பதிவுகள்}}"
+  },
+  "account_edit.advanced_settings.bot_hint": {
+    "source": "Signal to others that the account mainly performs automated actions and might not be monitored",
+    "message": "இந்தக் கணக்கு பெரும்பாலும் தானியங்கு செயல்களைச் செய்கிறது, அதைக் கண்காணிக்காமல் இருக்கலாம் என்பதைப் பிறருக்குத் தெரிவிக்கவும்"
+  },
+  "account_edit.advanced_settings.bot_label": {
+    "source": "Automated account",
+    "message": "தானியங்குக் கணக்கு"
+  },
+  "account_edit.advanced_settings.title": {
+    "source": "Advanced settings",
+    "message": "மேம்பட்ட அமைப்புகள்"
+  },
+  "account_edit.bio_modal.add_title": {
+    "source": "Add bio",
+    "message": "சுய அறிமுகத்தைச் சேர்"
+  },
+  "account_edit.bio_modal.edit_title": {
+    "source": "Edit bio",
+    "message": "சுய அறிமுகத்தைத் திருத்து"
+  },
+  "account_edit.bio.add_label": {
+    "source": "Add bio",
+    "message": "சுய அறிமுகத்தைச் சேர்"
+  },
+  "account_edit.bio.edit_label": {
+    "source": "Edit bio",
+    "message": "சுய அறிமுகத்தைத் திருத்து"
+  },
+  "account_edit.bio.placeholder": {
+    "source": "Add a short introduction to help others identify you.",
+    "message": "பிறர் உங்களை அடையாளம் காண ஒரு சிறிய அறிமுகத்தைச் சேர்க்கவும்."
+  },
+  "account_edit.bio.title": {
+    "source": "Bio",
+    "message": "சுய அறிமுகம்"
+  },
+  "account_edit.column_button": {
+    "source": "Done",
+    "message": "முடிந்தது"
+  },
+  "account_edit.column_title": {
+    "source": "Edit Profile",
+    "message": "சுயவிவரத்தைத் திருத்து"
+  },
+  "account_edit.custom_fields.add_label": {
+    "source": "Add field",
+    "message": "புலத்தைச் சேர்"
+  },
+  "account_edit.custom_fields.edit_label": {
+    "source": "Edit field",
+    "message": "புலத்தைத் திருத்து"
+  },
+  "account_edit.custom_fields.placeholder": {
+    "source": "Add your pronouns, external links, or anything else you’d like to share.",
+    "message": "உங்களை எப்படிக் குறிப்பிடுவது, வெளி இணைப்புகள் அல்லது நீங்கள் பகிர விரும்பும் வேறு எதையும் சேர்க்கவும்."
+  },
+  "account_edit.custom_fields.reorder_button": {
+    "source": "Reorder fields",
+    "message": "புலங்களை மறுவரிசைப்படுத்து"
+  },
+  "account_edit.custom_fields.tip_content": {
+    "source": "You can easily add credibility to your Mastodon account by verifying links to any websites you own.",
+    "message": "உங்களுக்குச் சொந்தமான இணையதளங்களின் இணைப்புகளைச் சரிபார்த்து, உங்கள் Mastodon கணக்கின் நம்பகத்தன்மையை எளிதாக உயர்த்தலாம்."
+  },
+  "account_edit.custom_fields.tip_title": {
+    "source": "Tip: Adding verified links",
+    "message": "குறிப்பு: சரிபார்க்கப்பட்ட இணைப்புகளைச் சேர்த்தல்"
+  },
+  "account_edit.custom_fields.title": {
+    "source": "Custom fields",
+    "message": "தனிப்பயன் புலங்கள்"
+  },
+  "account_edit.custom_fields.verified_hint": {
+    "source": "How do I add a verified link?",
+    "message": "சரிபார்க்கப்பட்ட இணைப்பை எப்படிச் சேர்ப்பது?"
+  },
+  "account_edit.display_name.add_label": {
+    "source": "Add display name",
+    "message": "காட்சிப் பெயரைச் சேர்"
+  },
+  "account_edit.display_name.edit_label": {
+    "source": "Edit display name",
+    "message": "காட்சிப் பெயரைத் திருத்து"
+  },
+  "account_edit.display_name.placeholder": {
+    "source": "Your display name is how your name appears on your profile and in timelines.",
+    "message": "உங்கள் சுயவிவரத்திலும் காலவரிசைகளிலும் தோன்றும் பெயர்தான் உங்கள் காட்சிப் பெயர்."
+  },
+  "account_edit.display_name.title": {
+    "source": "Display name",
+    "message": "காட்சிப் பெயர்"
+  },
+  "account_edit.featured_hashtags.edit_label": {
+    "source": "Add hashtags",
+    "message": "குறிச்சொற்களைச் சேர்"
+  },
+  "account_edit.featured_hashtags.placeholder": {
+    "source": "Help others identify, and have quick access to, your favorite topics.",
+    "message": "உங்களுக்குப் பிடித்த தலைப்புகளைப் பிறர் அடையாளம் கண்டு விரைவாக அணுக உதவுங்கள்."
+  },
+  "account_edit.featured_hashtags.title": {
+    "source": "Featured hashtags",
+    "message": "சிறப்புக் குறிச்சொற்கள்"
+  },
+  "account_edit.field_actions.delete": {
+    "source": "Delete field",
+    "message": "புலத்தை நீக்கு"
+  },
+  "account_edit.field_actions.edit": {
+    "source": "Edit field",
+    "message": "புலத்தைத் திருத்து"
+  },
+  "account_edit.field_delete_modal.confirm": {
+    "source": "Are you sure you want to delete this custom field? This action can’t be undone.",
+    "message": "இந்தத் தனிப்பயன் புலத்தை நீக்க விரும்புகிறீர்களா? இந்தச் செயலைத் திரும்பப் பெற முடியாது."
+  },
+  "account_edit.field_delete_modal.delete_button": {
+    "source": "Delete",
+    "message": "நீக்கு"
+  },
+  "account_edit.field_delete_modal.title": {
+    "source": "Delete custom field?",
+    "message": "தனிப்பயன் புலத்தை நீக்கவா?"
+  },
+  "account_edit.field_edit_modal.add_title": {
+    "source": "Add custom field",
+    "message": "தனிப்பயன் புலத்தைச் சேர்"
+  },
+  "account_edit.field_edit_modal.discard_confirm": {
+    "source": "Discard",
+    "message": "நிராகரி"
+  },
+  "account_edit.field_edit_modal.discard_message": {
+    "source": "You have unsaved changes. Are you sure you want to discard them?",
+    "message": "சேமிக்கப்படாத மாற்றங்கள் உள்ளன. அவற்றை நிராகரிக்க விரும்புகிறீர்களா?"
+  },
+  "account_edit.field_edit_modal.edit_title": {
+    "source": "Edit custom field",
+    "message": "தனிப்பயன் புலத்தைத் திருத்து"
+  },
+  "account_edit.field_edit_modal.length_warning": {
+    "source": "Recommended character limit exceeded. Mobile users might not see your field in full.",
+    "message": "பரிந்துரைக்கப்பட்ட எழுத்து வரம்பு மீறப்பட்டுள்ளது. கைப்பேசிப் பயனர்களுக்கு உங்கள் புலம் முழுமையாகத் தெரியாமல் போகலாம்."
+  },
+  "account_edit.field_edit_modal.link_emoji_warning": {
+    "source": "We recommend against the use of custom emoji in combination with urls. Custom fields containing both will display as text only instead of as a link, in order to prevent user confusion.",
+    "message": "தனிப்பயன் ஈமோஜிகளையும் இணைய முகவரிகளையும் ஒன்றாகப் பயன்படுத்துவதைத் தவிர்க்கப் பரிந்துரைக்கிறோம். பயனர்களின் குழப்பத்தைத் தவிர்க்க இரண்டும் உள்ள புலங்கள் இணைப்பாக இல்லாமல் உரையாக மட்டுமே காட்டப்படும்."
+  },
+  "account_edit.field_edit_modal.name_hint": {
+    "source": "E.g. “Personal website”",
+    "message": "எ.கா. “தனிப்பட்ட இணையதளம்”"
+  },
+  "account_edit.field_edit_modal.name_label": {
+    "source": "Label",
+    "message": "பெயர்"
+  },
+  "account_edit.field_edit_modal.url_warning": {
+    "source": "To add a link, please include {protocol} at the beginning.",
+    "message": "இணைப்பைச் சேர்க்க அதன் தொடக்கத்தில் {protocol} என்பதைச் சேர்க்கவும்."
+  },
+  "account_edit.field_edit_modal.value_hint": {
+    "source": "E.g. “https://example.me”",
+    "message": "எ.கா. “https://example.me”"
+  },
+  "account_edit.field_edit_modal.value_label": {
+    "source": "Value",
+    "message": "மதிப்பு"
+  },
+  "account_edit.field_reorder_modal.drag_cancel": {
+    "source": "Dragging was cancelled. Field \"{item}\" was dropped.",
+    "message": "இழுத்தல் ரத்துசெய்யப்பட்டது. “{item}” புலம் வைக்கப்பட்டது."
+  },
+  "account_edit.field_reorder_modal.drag_end": {
+    "source": "Field \"{item}\" was dropped.",
+    "message": "“{item}” புலம் வைக்கப்பட்டது."
+  },
+  "account_edit.field_reorder_modal.drag_instructions": {
+    "source": "To rearrange custom fields, press space or enter. While dragging, use the arrow keys to move the field up or down. Press space or enter again to drop the field in its new position, or press escape to cancel.",
+    "message": "தனிப்பயன் புலங்களை மறுவரிசைப்படுத்த இடைவெளி அல்லது Enter விசையை அழுத்தவும். இழுக்கும்போது அம்புக்குறி விசைகளால் புலத்தை மேலே அல்லது கீழே நகர்த்தவும். புலத்தைப் புதிய இடத்தில் வைக்க மீண்டும் இடைவெளி அல்லது Enter விசையை அழுத்தவும். ரத்துசெய்ய Esc விசையை அழுத்தவும்."
+  },
+  "account_edit.field_reorder_modal.drag_move": {
+    "source": "Field \"{item}\" was moved.",
+    "message": "“{item}” புலம் நகர்த்தப்பட்டது."
+  },
+  "account_edit.field_reorder_modal.drag_over": {
+    "source": "Field \"{item}\" was moved over \"{over}\".",
+    "message": "“{item}” புலம் “{over}” மீது நகர்த்தப்பட்டது."
+  },
+  "account_edit.field_reorder_modal.drag_start": {
+    "source": "Picked up field \"{item}\".",
+    "message": "“{item}” புலம் எடுக்கப்பட்டது."
+  },
+  "account_edit.field_reorder_modal.handle_label": {
+    "source": "Drag field \"{item}\"",
+    "message": "“{item}” புலத்தை இழுக்கவும்"
+  },
+  "account_edit.field_reorder_modal.title": {
+    "source": "Rearrange fields",
+    "message": "புலங்களை மறுவரிசைப்படுத்து"
+  },
+  "account_edit.image_alt_modal.add_title": {
+    "source": "Add alt text",
+    "message": "மாற்று உரையைச் சேர்"
+  },
+  "account_edit.image_alt_modal.details_content": {
+    "source": "DO: <ul> <li>Describe yourself as pictured</li> <li>Use third person language (e.g. “Alex” instead of “me”)</li> <li>Be succinct – a few words is often enough</li> </ul> DON’T: <ul> <li>Start with “Photo of” – it’s redundant for screen readers</li> </ul> EXAMPLE: <ul> <li>“Alex wearing a green shirt and glasses”</li> </ul>",
+    "message": "செய்ய வேண்டியவை: <ul> <li>படத்தில் நீங்கள் எப்படித் தோன்றுகிறீர்கள் என்பதை விவரியுங்கள்</li> <li>மூன்றாம் நபரில் எழுதுங்கள் (எ.கா. “நான்” என்பதற்குப் பதில் “அலெக்ஸ்”)</li> <li>சுருக்கமாக எழுதுங்கள், பெரும்பாலும் சில சொற்களே போதும்</li> </ul> தவிர்க்க வேண்டியது: <ul> <li>“இவரின் புகைப்படம்” என்று தொடங்காதீர்கள், திரைவாசிகளுக்கு அது தேவையற்றது</li> </ul> எடுத்துக்காட்டு: <ul> <li>“பச்சைச் சட்டையும் கண்ணாடியும் அணிந்த அலெக்ஸ்”</li> </ul>"
+  },
+  "account_edit.image_alt_modal.details_title": {
+    "source": "Tips: Alt text for profile photos",
+    "message": "குறிப்புகள்: சுயவிவரப் படங்களுக்கான மாற்று உரை"
+  },
+  "account_edit.image_alt_modal.edit_title": {
+    "source": "Edit alt text",
+    "message": "மாற்று உரையைத் திருத்து"
+  },
+  "account_edit.image_alt_modal.text_hint": {
+    "source": "Alt text helps screen reader users to understand your content.",
+    "message": "திரைவாசிகளைப் பயன்படுத்துவோர் உங்கள் உள்ளடக்கத்தைப் புரிந்துகொள்ள மாற்று உரை உதவுகிறது."
+  },
+  "account_edit.image_alt_modal.text_label": {
+    "source": "Alt text",
+    "message": "மாற்று உரை"
+  },
+  "account_edit.image_delete_modal.confirm": {
+    "source": "Are you sure you want to delete this image? This action can’t be undone.",
+    "message": "இந்தப் படத்தை நீக்க விரும்புகிறீர்களா? இந்தச் செயலைத் திரும்பப் பெற முடியாது."
+  },
+  "account_edit.image_delete_modal.delete_button": {
+    "source": "Delete",
+    "message": "நீக்கு"
+  },
+  "account_edit.image_delete_modal.title": {
+    "source": "Delete image?",
+    "message": "படத்தை நீக்கவா?"
+  },
+  "account_edit.image_edit.add_button": {
+    "source": "Add image",
+    "message": "படத்தைச் சேர்"
+  },
+  "account_edit.image_edit.alt_add_button": {
+    "source": "Add alt text",
+    "message": "மாற்று உரையைச் சேர்"
+  },
+  "account_edit.image_edit.alt_edit_button": {
+    "source": "Edit alt text",
+    "message": "மாற்று உரையைத் திருத்து"
+  },
+  "account_edit.image_edit.remove_button": {
+    "source": "Remove image",
+    "message": "படத்தை நீக்கு"
+  },
+  "account_edit.image_edit.replace_button": {
+    "source": "Replace image",
+    "message": "படத்தை மாற்று"
+  },
+  "account_edit.item_list.delete": {
+    "source": "Delete {name}",
+    "message": "{name} என்பதை நீக்கு"
+  },
+  "account_edit.item_list.edit": {
+    "source": "Edit {name}",
+    "message": "{name} என்பதைத் திருத்து"
+  },
+  "account_edit.name_modal.add_title": {
+    "source": "Add display name",
+    "message": "காட்சிப் பெயரைச் சேர்"
+  },
+  "account_edit.name_modal.edit_title": {
+    "source": "Edit display name",
+    "message": "காட்சிப் பெயரைத் திருத்து"
+  },
+  "account_edit.profile_tab.button_label": {
+    "source": "Customize",
+    "message": "தனிப்பயனாக்கு"
+  },
+  "account_edit.profile_tab.hint.description": {
+    "source": "These settings customize what users see on {server} in the official apps, but they may not apply to users on other servers and 3rd party apps.",
+    "message": "அதிகாரப்பூர்வ செயலிகளில் {server} சேவையகத்தின் பயனர்கள் பார்ப்பதை இந்த அமைப்புகள் தனிப்பயனாக்கும். பிற சேவையகங்களிலும் மூன்றாம் தரப்புச் செயலிகளிலும் அவை பொருந்தாமல் போகலாம்."
+  },
+  "account_edit.profile_tab.hint.title": {
+    "source": "Displays still vary",
+    "message": "காட்சி மாறுபடலாம்"
+  },
+  "account_edit.profile_tab.show_featured.description": {
+    "source": "‘Featured’ is an optional tab where you can showcase other accounts.",
+    "message": "பிற கணக்குகளை முன்னிலைப்படுத்த “சிறப்பித்தவை” தாவலை விரும்பினால் பயன்படுத்தலாம்."
+  },
+  "account_edit.profile_tab.show_featured.title": {
+    "source": "Show ‘Featured’ tab",
+    "message": "“சிறப்பித்தவை” தாவலைக் காட்டு"
+  },
+  "account_edit.profile_tab.show_media_replies.description": {
+    "source": "When enabled, Media tab shows both your posts and replies to other people’s posts.",
+    "message": "இதை இயக்கும்போது “ஊடகம்” தாவலில் உங்கள் பதிவுகளோடு பிறரின் பதிவுகளுக்கு நீங்கள் அளித்த பதில்களும் தெரியும்."
+  },
+  "account_edit.profile_tab.show_media_replies.title": {
+    "source": "Include replies on ‘Media’ tab",
+    "message": "“ஊடகம்” தாவலில் பதில்களைச் சேர்"
+  },
+  "account_edit.profile_tab.show_media.description": {
+    "source": "‘Media’ is an optional tab that shows your posts containing images or videos.",
+    "message": "படங்கள் அல்லது காணொளிகள் உள்ள உங்கள் பதிவுகளைக் காட்டும் “ஊடகம்” தாவலை விரும்பினால் பயன்படுத்தலாம்."
+  },
+  "account_edit.profile_tab.show_media.title": {
+    "source": "Show ‘Media’ tab",
+    "message": "“ஊடகம்” தாவலைக் காட்டு"
+  },
+  "account_edit.profile_tab.show_relations.description": {
+    "source": "Shows accounts you follow and followers to other users in your profile. People will still be able to see if you are following them.",
+    "message": "உங்கள் சுயவிவரத்தின் மூலம் பிற பயனர்களுக்கு நீங்கள் பின்தொடரும் கணக்குகளையும் உங்களைப் பின்தொடரும் கணக்குகளையும் காட்டும். நீங்கள் தங்களைப் பின்தொடர்கிறீர்களா என்பதை அவர்கள் தொடர்ந்து பார்க்க முடியும்."
+  },
+  "account_edit.profile_tab.show_relations.title": {
+    "source": "Show ‘Followers’ and ‘Following’",
+    "message": "“பின்தொடர்பவர்கள்”, “பின்தொடர்பவை” ஆகியவற்றைக் காட்டு"
+  },
+  "account_edit.profile_tab.subtitle": {
+    "source": "Customize how your profile is displayed.",
+    "message": "உங்கள் சுயவிவரம் எப்படித் தோன்ற வேண்டும் என்பதைத் தனிப்பயனாக்கவும்."
+  },
+  "account_edit.profile_tab.title": {
+    "source": "Profile display settings",
+    "message": "சுயவிவரக் காட்சி அமைப்புகள்"
+  },
+  "account_edit.save": {
+    "source": "Save",
+    "message": "சேமி"
+  },
+  "account_edit.upload_modal.back": {
+    "source": "Back",
+    "message": "பின்செல்"
+  },
+  "account_edit.upload_modal.done": {
+    "source": "Done",
+    "message": "முடிந்தது"
+  },
+  "account_edit.upload_modal.next": {
+    "source": "Next",
+    "message": "அடுத்த"
+  },
+  "account_edit.upload_modal.step_crop.zoom": {
+    "source": "Zoom",
+    "message": "பெரிதாக்கு"
+  },
+  "account_edit.upload_modal.step_upload.button": {
+    "source": "Browse files",
+    "message": "கோப்புகளைத் தேடு"
+  },
+  "account_edit.upload_modal.step_upload.dragging": {
+    "source": "Drop to upload",
+    "message": "பதிவேற்ற இங்கே விடவும்"
+  },
+  "account_edit.upload_modal.step_upload.header": {
+    "source": "Choose an image",
+    "message": "படத்தைத் தேர்ந்தெடுக்கவும்"
+  },
+  "account_edit.upload_modal.step_upload.hint": {
+    "source": "WEBP, PNG, GIF or JPG format, up to {limit}MB.{br}Image will be scaled to {width}x{height}px.",
+    "message": "WEBP, PNG, GIF அல்லது JPG வடிவத்தில் {limit} எம்பி வரை அனுமதி உண்டு.{br}படம் {width}×{height} பிக்சல்களுக்கு மறுஅளவிடப்படும்."
+  },
+  "account_edit.upload_modal.title_add.avatar": {
+    "source": "Add profile photo",
+    "message": "சுயவிவரப் படத்தைச் சேர்"
+  },
+  "account_edit.upload_modal.title_add.header": {
+    "source": "Add cover photo",
+    "message": "முகப்புப் படத்தைச் சேர்"
+  },
+  "account_edit.upload_modal.title_replace.avatar": {
+    "source": "Replace profile photo",
+    "message": "சுயவிவரப் படத்தை மாற்று"
+  },
+  "account_edit.upload_modal.title_replace.header": {
+    "source": "Replace cover photo",
+    "message": "முகப்புப் படத்தை மாற்று"
+  },
+  "account_edit.verified_modal.details": {
+    "source": "Add credibility to your Mastodon profile by verifying links to personal websites. Here’s how it works:",
+    "message": "தனிப்பட்ட இணையதளங்களுக்கு இட்டுச் செல்லும் இணைப்புகளைச் சரிபார்ப்பதன் மூலம் உங்கள் Mastodon சுயவிவரத்துக்கு நம்பகத்தன்மை சேர்க்கலாம். அதை இப்படிச் செய்யலாம்:"
+  },
+  "account_edit.verified_modal.invisible_link.details": {
+    "source": "Add the link to your header. The important part is rel=\"me\" which prevents impersonation on websites with user-generated content. You can even use a link tag in the header of the page instead of {tag}, but the HTML must be accessible without executing JavaScript.",
+    "message": "உங்கள் இணையதளத்தின் தலைப்புப் பகுதியில் இணைப்பைச் சேர்க்கவும். இதில் rel=\"me\" முக்கியம். பயனர்கள் உள்ளடக்கத்தை உருவாக்கும் தளங்களில் இது ஆள்மாறாட்டத்தைத் தடுக்கிறது. {tag} என்பதற்குப் பதில் பக்கத்தின் தலைப்புப் பகுதியில் இணைப்புக் குறியையும் பயன்படுத்தலாம். HTML, JavaScript ஐ இயக்காமலே அணுகக்கூடியதாக இருக்க வேண்டும்."
+  },
+  "account_edit.verified_modal.invisible_link.summary": {
+    "source": "How do I make the link invisible?",
+    "message": "இணைப்பைப் பார்க்க முடியாதபடி செய்வது எப்படி?"
+  },
+  "account_edit.verified_modal.step1.header": {
+    "source": "Copy the HTML code below and paste into the header of your website",
+    "message": "கீழேயுள்ள HTML குறியீட்டை நகலெடுத்து உங்கள் இணையதளத்தின் தலைப்புப் பகுதியில் ஒட்டவும்"
+  },
+  "account_edit.verified_modal.step2.details": {
+    "source": "If you’ve already added your website as a custom field, you’ll need to delete and re-add it to trigger verification.",
+    "message": "உங்கள் இணையதளத்தை ஏற்கனவே தனிப்பயன் புலமாகச் சேர்த்திருந்தால், சரிபார்ப்பைத் தொடங்க அதை நீக்கி மீண்டும் சேர்க்க வேண்டும்."
+  },
+  "account_edit.verified_modal.step2.header": {
+    "source": "Add your website as a custom field",
+    "message": "உங்கள் இணையதளத்தைத் தனிப்பயன் புலமாகச் சேர்க்கவும்"
+  },
+  "account_edit.verified_modal.title": {
+    "source": "How to add a verified link",
+    "message": "சரிபார்க்கப்பட்ட இணைப்பைச் சேர்ப்பது எப்படி"
+  },
+  "account_list.hidden_notice": {
+    "source": "This is only visible to you. To show this list to others, go to <link>{page} > {modal} > {field}</link>.",
+    "message": "இது உங்களுக்கு மட்டுமே தெரியும். பிறருக்கு இந்தப் பட்டியலைக் காட்ட <link>{page} > {modal} > {field}</link> பகுதிக்குச் செல்லவும்."
+  },
+  "account_list.total": {
+    "source": "{total, plural, one {# account} other {# accounts}}",
+    "message": "{total, plural, one {# கணக்கு} other {# கணக்குகள்}}"
+  },
+  "account.account_note_header": {
+    "source": "Personal note",
+    "message": "தனிப்பட்ட குறிப்பு"
+  },
+  "account.activity": {
+    "source": "Activity",
+    "message": "செயல்பாடு"
+  },
+  "account.add_note": {
+    "source": "Add a personal note",
+    "message": "தனிப்பட்ட குறிப்பைச் சேர்க்கவும்"
+  },
+  "account.badges.admin": {
+    "source": "Admin",
+    "message": "நிர்வாகி"
+  },
+  "account.badges.blocked": {
+    "source": "Blocked",
+    "message": "தடுக்கப்பட்டது"
+  },
+  "account.badges.domain_blocked": {
+    "source": "Blocked domain",
+    "message": "தடுக்கப்பட்ட களம்"
+  },
+  "account.badges.muted": {
+    "source": "Muted",
+    "message": "ஒலியடக்கப்பட்டது"
+  },
+  "account.badges.muted_until": {
+    "source": "Muted until {until}",
+    "message": "{until} வரை ஒலியடக்கப்பட்டது"
+  },
+  "account.copy": {
+    "source": "Copy link to profile",
+    "message": "சுயவிவர இணைப்பை நகலெடுக்கவும்"
+  },
+  "account.direct": {
+    "source": "Privately mention @{name}",
+    "message": "@{name} அவர்களைத் தனிப்பட்ட முறையில் குறிப்பிடவும்"
+  },
+  "account.edit_note": {
+    "source": "Edit personal note",
+    "message": "தனிப்பட்ட குறிப்பைத் திருத்தவும்"
+  },
+  "account.edit_profile_short": {
+    "source": "Edit",
+    "message": "தொகு"
+  },
+  "account.familiar_followers_many": {
+    "source": "Followed by {name1}, {name2}, and {othersCount, plural, one {one other you know} other {# others you know}}",
+    "message": "{name1}, {name2} மற்றும் உங்களுக்குத் தெரிந்த {othersCount, plural, one {மேலும் ஒருவர்} other {மேலும் # பேர்}} பின்தொடர்கிறார்கள்"
+  },
+  "account.familiar_followers_one": {
+    "source": "Followed by {name1}",
+    "message": "{name1} பின்தொடர்கிறார்"
+  },
+  "account.familiar_followers_two": {
+    "source": "Followed by {name1} and {name2}",
+    "message": "{name1} மற்றும் {name2} பின்தொடர்கிறார்கள்"
+  },
+  "account.featured": {
+    "source": "Featured",
+    "message": "சிறப்பித்தவை"
+  },
+  "account.featured.accounts": {
+    "source": "Profiles",
+    "message": "சுயவிவரங்கள்"
+  },
+  "account.featured.collections": {
+    "source": "Collections",
+    "message": "தொகுப்புகள்"
+  },
+  "account.featured.new_collection": {
+    "source": "New collection",
+    "message": "புதிய தொகுப்பு"
+  },
+  "account.field_overflow": {
+    "source": "Show full content",
+    "message": "முழு உள்ளடக்கத்தையும் காட்டு"
+  },
+  "account.filters.all": {
+    "source": "All activity",
+    "message": "எல்லாச் செயல்பாடுகளும்"
+  },
+  "account.filters.boosts_toggle": {
+    "source": "Show boosts",
+    "message": "மறுபகிர்வுகளைக் காட்டு"
+  },
+  "account.filters.posts_boosts": {
+    "source": "Posts and boosts",
+    "message": "பதிவுகளும் மறுபகிர்வுகளும்"
+  },
+  "account.filters.posts_only": {
+    "source": "Posts",
+    "message": "பதிவுகள் மட்டும்"
+  },
+  "account.filters.posts_replies": {
+    "source": "Posts and replies",
+    "message": "பதிவுகளும் பதில்களும்"
+  },
+  "account.filters.replies_toggle": {
+    "source": "Show replies",
+    "message": "பதில்களைக் காட்டு"
+  },
+  "account.follow_back_short": {
+    "source": "Follow back",
+    "message": "பதிலுக்குப் பின்தொடர்"
+  },
+  "account.follow_request": {
+    "source": "Request to follow",
+    "message": "பின்தொடரக் கோரிக்கை அனுப்பு"
+  },
+  "account.follow_request_cancel": {
+    "source": "Cancel request",
+    "message": "கோரிக்கையை ரத்துசெய்"
+  },
+  "account.follow_request_cancel_short": {
+    "source": "Cancel",
+    "message": "ரத்துசெய்"
+  },
+  "account.follow_request_short": {
+    "source": "Request",
+    "message": "கோரிக்கை"
+  },
+  "account.followers_counter": {
+    "source": "{count, plural, one {{counter} follower} other {{counter} followers}}",
+    "message": "{count, plural, one {{counter} பின்தொடர்பவர்} other {{counter} பின்தொடர்பவர்கள்}}"
+  },
+  "account.followers_you_know_counter": {
+    "source": "{counter} you know",
+    "message": "உங்களுக்குத் தெரிந்த {counter} பேர்"
+  },
+  "account.following_counter": {
+    "source": "{count, plural, one {{counter} following} other {{counter} following}}",
+    "message": "{count, plural, one {{counter} பேரைப் பின்தொடர்கிறார்} other {{counter} பேரைப் பின்தொடர்கிறார்}}"
+  },
+  "account.follows_you": {
+    "source": "Follows you",
+    "message": "உங்களைப் பின்தொடர்கிறார்"
+  },
+  "account.hame.invalid_handle": {
+    "source": "Handle unavailable",
+    "message": "பயனர் முகவரி கிடைக்கவில்லை"
+  },
+  "account.in_memoriam": {
+    "source": "In Memoriam.",
+    "message": "நினைவாக"
+  },
+  "account.join_modal.day": {
+    "source": "Day",
+    "message": "நாள்"
+  },
+  "account.join_modal.me": {
+    "source": "You joined {server} on",
+    "message": "நீங்கள் {server} சேவையகத்தில் சேர்ந்த நாள்"
+  },
+  "account.join_modal.me_anniversary": {
+    "source": "Happy Fediversary! You joined {server} on",
+    "message": "ஃபெடிவெர்ஸ் ஆண்டு விழா வாழ்த்துகள்! நீங்கள் {server} சேவையகத்தில் சேர்ந்த நாள்"
+  },
+  "account.join_modal.me_today": {
+    "source": "It’s your first day on {server}!",
+    "message": "{server} சேவையகத்தில் இது உங்கள் முதல் நாள்!"
+  },
+  "account.join_modal.other": {
+    "source": "{name} joined {server} on",
+    "message": "{name} {server} சேவையகத்தில் சேர்ந்த நாள்"
+  },
+  "account.join_modal.other_today": {
+    "source": "It’s {name}’s first day on {server}!",
+    "message": "{server} சேவையகத்தில் {name} அவர்களுக்கு இது முதல் நாள்!"
+  },
+  "account.join_modal.share.celebrate": {
+    "source": "Share a celebratory post",
+    "message": "கொண்டாட்டப் பதிவைப் பகிரவும்"
+  },
+  "account.join_modal.share.intro": {
+    "source": "Share an intro post",
+    "message": "அறிமுகப் பதிவைப் பகிரவும்"
+  },
+  "account.join_modal.share.welcome": {
+    "source": "Share a welcome post",
+    "message": "வரவேற்புப் பதிவைப் பகிரவும்"
+  },
+  "account.join_modal.years": {
+    "source": "{number, plural, one {year} other {years}}",
+    "message": "{number, plural, one {ஆண்டு} other {ஆண்டுகள்}}"
+  },
+  "account.joined_short": {
+    "source": "Joined",
+    "message": "சேர்ந்த நாள்"
+  },
+  "account.languages": {
+    "source": "Change subscribed languages",
+    "message": "பின்தொடரும் மொழிகளை மாற்றவும்"
+  },
+  "account.last_active": {
+    "source": "Last active",
+    "message": "கடைசியாகச் செயல்பட்ட நேரம்"
+  },
+  "account.menu.add_to_collection": {
+    "source": "Add to collection…",
+    "message": "தொகுப்பில் சேர்க்கவும்…"
+  },
+  "account.menu.add_to_list": {
+    "source": "Add to list…",
+    "message": "பட்டியலில் சேர்க்கவும்…"
+  },
+  "account.menu.block": {
+    "source": "Block account",
+    "message": "கணக்கைத் தடு"
+  },
+  "account.menu.block_domain": {
+    "source": "Block {domain}",
+    "message": "{domain} களத்தைத் தடு"
+  },
+  "account.menu.copied": {
+    "source": "Copied account link to clipboard",
+    "message": "கணக்கு இணைப்பு பிடிப்புப்பலகையில் நகலெடுக்கப்பட்டது"
+  },
+  "account.menu.copy": {
+    "source": "Copy link",
+    "message": "இணைப்பை நகலெடு"
+  },
+  "account.menu.direct": {
+    "source": "Privately mention",
+    "message": "தனிப்பட்ட முறையில் குறிப்பிடவும்"
+  },
+  "account.menu.hide_reblogs": {
+    "source": "Hide boosts in timeline",
+    "message": "காலவரிசையில் மறுபகிர்வுகளை மறை"
+  },
+  "account.menu.mention": {
+    "source": "Mention",
+    "message": "குறிப்பிடு"
+  },
+  "account.menu.mute": {
+    "source": "Mute account",
+    "message": "கணக்கை ஒலியடக்கு"
+  },
+  "account.menu.note.description": {
+    "source": "Visible only to you",
+    "message": "உங்களுக்கு மட்டுமே தெரியும்"
+  },
+  "account.menu.open_original_page": {
+    "source": "View on {domain}",
+    "message": "{domain} களத்தில் காண்க"
+  },
+  "account.menu.open_original_page_no_domain": {
+    "source": "View on original server",
+    "message": "அசல் சேவையகத்தில் காண்க"
+  },
+  "account.menu.remove_follower": {
+    "source": "Remove follower",
+    "message": "பின்தொடர்பவரை நீக்கு"
+  },
+  "account.menu.report": {
+    "source": "Report account",
+    "message": "கணக்கைப் புகாரளி"
+  },
+  "account.menu.share": {
+    "source": "Share…",
+    "message": "பகிர்…"
+  },
+  "account.menu.show_reblogs": {
+    "source": "Show boosts in timeline",
+    "message": "காலவரிசையில் மறுபகிர்வுகளைக் காட்டு"
+  },
+  "account.menu.unblock": {
+    "source": "Unblock account",
+    "message": "கணக்கின் தடையை நீக்கு"
+  },
+  "account.menu.unblock_domain": {
+    "source": "Unblock {domain}",
+    "message": "{domain} களத்தின் தடையை நீக்கு"
+  },
+  "account.menu.unmute": {
+    "source": "Unmute account",
+    "message": "கணக்கின் ஒலியடக்கத்தை நீக்கு"
+  },
+  "account.moved_to": {
+    "source": "{name} has indicated that their new account is now:",
+    "message": "தமது புதிய கணக்கு இப்போது இங்கு இருப்பதாக {name} தெரிவித்துள்ளார்:"
+  },
+  "account.mutual": {
+    "source": "You follow each other",
+    "message": "நீங்கள் ஒருவரையொருவர் பின்தொடர்கிறீர்கள்"
+  },
+  "account.name_info": {
+    "source": "What does this mean?",
+    "message": "இதன் பொருள் என்ன?"
+  },
+  "account.name.copy": {
+    "source": "Copy handle",
+    "message": "பயனர் முகவரியை நகலெடு"
+  },
+  "account.name.help.domain": {
+    "source": "{domain} is the server that hosts the user’s profile and posts.",
+    "message": "பயனரின் சுயவிவரமும் பதிவுகளும் {domain} சேவையகத்தில் உள்ளன."
+  },
+  "account.name.help.domain_self": {
+    "source": "{domain} is your server that hosts your profile and posts.",
+    "message": "உங்கள் சுயவிவரமும் பதிவுகளும் உங்கள் சேவையகமான {domain} இல் உள்ளன."
+  },
+  "account.name.help.footer": {
+    "source": "Just like you can send emails to people using different email providers, you can interact with people on other Mastodon servers, and with anyone on other Fediverse apps.",
+    "message": "வெவ்வேறு மின்னஞ்சல் வழங்குநர்களைப் பயன்படுத்துவோருக்கு மின்னஞ்சல் அனுப்புவது போலவே, பிற Mastodon சேவையகங்களிலும் பிற ஃபெடிவெர்ஸ் செயலிகளிலும் உள்ளவர்களுடன் தொடர்புகொள்ளலாம்."
+  },
+  "account.name.help.header": {
+    "source": "A handle is like an email address",
+    "message": "பயனர் முகவரி மின்னஞ்சல் முகவரியைப் போன்றது"
+  },
+  "account.name.help.invalid_explanation": {
+    "source": "This can happen when a user changes username, and is generally temporary. If this persists, it may be because of an unavailable server or some misconfiguration on their end.",
+    "message": "பயனர் தமது பயனர் பெயரை மாற்றும்போது இது நிகழலாம். பொதுவாக இது தற்காலிகமானது. தொடர்ந்து இதே நிலை இருந்தால், அந்தச் சேவையகம் கிடைக்காமல் இருக்கலாம் அல்லது அதன் அமைப்பில் பிழை இருக்கலாம்."
+  },
+  "account.name.help.invalid_header": {
+    "source": "This user's handle is being updated",
+    "message": "இப்பயனரின் முகவரி புதுப்பிக்கப்படுகிறது"
+  },
+  "account.name.help.username": {
+    "source": "{username} is this account’s username on their server. Someone on another server might have the same username.",
+    "message": "இந்தக் கணக்கின் சேவையகத்தில் அதன் பயனர் பெயர் {username}. வேறொரு சேவையகத்தில் வேறு ஒருவருக்கு இதே பயனர் பெயர் இருக்கலாம்."
+  },
+  "account.name.help.username_self": {
+    "source": "{username} is your username on this server. Someone on another server might have the same username.",
+    "message": "இந்தச் சேவையகத்தில் உங்கள் பயனர் பெயர் {username}."
+  },
+  "account.node_modal.callout": {
+    "source": "Personal notes are visible only to you.",
+    "message": "தனிப்பட்ட குறிப்புகள் உங்களுக்கு மட்டுமே தெரியும்."
+  },
+  "account.node_modal.edit_title": {
+    "source": "Edit personal note",
+    "message": "தனிப்பட்ட குறிப்பைத் திருத்தவும்"
+  },
+  "account.node_modal.error_unknown": {
+    "source": "Could not save the note",
+    "message": "குறிப்பைச் சேமிக்க முடியவில்லை"
+  },
+  "account.node_modal.field_label": {
+    "source": "Personal Note",
+    "message": "தனிப்பட்ட குறிப்பு"
+  },
+  "account.node_modal.save": {
+    "source": "Save",
+    "message": "சேமி"
+  },
+  "account.node_modal.title": {
+    "source": "Add a personal note",
+    "message": "தனிப்பட்ட குறிப்பைச் சேர்க்கவும்"
+  },
+  "account.note.edit_button": {
+    "source": "Edit",
+    "message": "தொகு"
+  },
+  "account.note.title": {
+    "source": "Personal note (visible only to you)",
+    "message": "தனிப்பட்ட குறிப்பு (உங்களுக்கு மட்டுமே தெரியும்)"
+  },
+  "account.open_original_page": {
+    "source": "Open original page",
+    "message": "அசல் பக்கத்தைத் திற"
+  },
+  "account.pending": {
+    "source": "Pending",
+    "message": "நிலுவையில் உள்ளது"
+  },
+  "account.remove_from_followers": {
+    "source": "Remove {name} from followers",
+    "message": "பின்தொடர்பவர்களிலிருந்து {name} அவர்களை நீக்கு"
+  },
+  "account.requested_follow": {
+    "source": "{name} has requested to follow you",
+    "message": "{name} உங்களைப் பின்தொடரக் கோருகிறார்"
+  },
+  "account.statuses_counter": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}}",
+    "message": "{count, plural, one {{counter} பதிவு} other {{counter} பதிவுகள்}}"
+  },
+  "account.timeline.pinned": {
+    "source": "Pinned",
+    "message": "பொருத்தப்பட்டவை"
+  },
+  "account.timeline.pinned.view_all": {
+    "source": "View all pinned posts",
+    "message": "பொருத்தப்பட்ட பதிவுகள் அனைத்தையும் காட்டு"
+  },
+  "account.unblock_domain_short": {
+    "source": "Unblock",
+    "message": "தடையை நீக்கு"
+  },
+  "account.unmute_notifications_short": {
+    "source": "Unmute notifications",
+    "message": "அறிவிப்புகளின் ஒலியடக்கத்தை நீக்கு"
+  },
+  "admin.impact_report.instance_accounts": {
+    "source": "Accounts profiles this would delete",
+    "message": "இதனால் நீக்கப்படும் கணக்குச் சுயவிவரங்கள்"
+  },
+  "admin.impact_report.instance_followers": {
+    "source": "Followers our users would lose",
+    "message": "நம் பயனர்கள் இழக்கும் பின்தொடர்பவர்கள்"
+  },
+  "admin.impact_report.instance_follows": {
+    "source": "Followers their users would lose",
+    "message": "அவர்களின் பயனர்கள் இழக்கும் பின்தொடர்பவர்கள்"
+  },
+  "admin.impact_report.title": {
+    "source": "Impact summary",
+    "message": "தாக்கத்தின் சுருக்கம்"
+  },
+  "alert.need_reload.message": {
+    "source": "Mastodon has been updated. Some things may not work correctly until you reload the page.",
+    "message": "Mastodon புதுப்பிக்கப்பட்டுள்ளது. பக்கத்தை மீளேற்றும் வரை சில அம்சங்கள் சரியாக இயங்காமல் இருக்கலாம்."
+  },
+  "alt_text_badge.title": {
+    "source": "Alt text",
+    "message": "மாற்று உரை"
+  },
+  "alt_text_modal.add_alt_text": {
+    "source": "Add alt text",
+    "message": "மாற்று உரையைச் சேர்"
+  },
+  "alt_text_modal.add_text_from_image": {
+    "source": "Add text from image",
+    "message": "படத்திலிருந்து உரையைச் சேர்"
+  },
+  "alt_text_modal.cancel": {
+    "source": "Cancel",
+    "message": "ரத்துசெய்"
+  },
+  "alt_text_modal.change_thumbnail": {
+    "source": "Change thumbnail",
+    "message": "சிறுபடத்தை மாற்று"
+  },
+  "alt_text_modal.describe_for_people_with_hearing_impairments": {
+    "source": "Describe this for people with hearing impairments…",
+    "message": "கேட்புத் திறன் குறைபாடுள்ளவர்களுக்காக இதை விவரிக்கவும்…"
+  },
+  "alt_text_modal.describe_for_people_with_visual_impairments": {
+    "source": "Describe this for people with visual impairments…",
+    "message": "பார்வைக் குறைபாடுள்ளவர்களுக்காக இதை விவரிக்கவும்…"
+  },
+  "alt_text_modal.done": {
+    "source": "Done",
+    "message": "முடிந்தது"
+  },
+  "annual_report.announcement.action_build": {
+    "source": "Build my Wrapstodon",
+    "message": "எனது Wrapstodon ஐ உருவாக்கு"
+  },
+  "annual_report.announcement.action_dismiss": {
+    "source": "No thanks",
+    "message": "வேண்டாம், நன்றி"
+  },
+  "annual_report.announcement.action_view": {
+    "source": "View my Wrapstodon",
+    "message": "எனது Wrapstodon ஐப் பார்"
+  },
+  "annual_report.announcement.description": {
+    "source": "Discover more about your engagement on Mastodon over the past year.",
+    "message": "கடந்த ஆண்டில் Mastodon இல் நீங்கள் எவ்வாறு பங்கேற்றீர்கள் என்பதைப் பற்றி மேலும் அறிந்துகொள்ளுங்கள்."
+  },
+  "annual_report.announcement.title": {
+    "source": "Wrapstodon {year} has arrived",
+    "message": "Wrapstodon {year} வந்துவிட்டது"
+  },
+  "annual_report.nav_item.badge": {
+    "source": "New",
+    "message": "புதியது"
+  },
+  "annual_report.shared_page.donate": {
+    "source": "Donate",
+    "message": "நன்கொடை அளி"
+  },
+  "annual_report.shared_page.footer": {
+    "source": "Generated with {heart} by the Mastodon team",
+    "message": "{heart} உடன் Mastodon குழு உருவாக்கியது"
+  },
+  "annual_report.shared_page.footer_server_info": {
+    "source": "{username} uses {domain}, one of many communities powered by Mastodon.",
+    "message": "{username} பயன்படுத்தும் {domain}, Mastodon மூலம் இயங்கும் பல சமூகங்களில் ஒன்று."
+  },
+  "annual_report.summary.archetype.booster.desc_public": {
+    "source": "{name} stayed on the hunt for posts to boost, amplifying other creators with perfect aim.",
+    "message": "மறுபகிர வேண்டிய பதிவுகளைத் தொடர்ந்து தேடிய {name}, துல்லியமாகத் தேர்ந்தெடுத்துப் பிற படைப்பாளிகளின் குரலைப் பரப்பினார்."
+  },
+  "annual_report.summary.archetype.booster.desc_self": {
+    "source": "You stayed on the hunt for posts to boost, amplifying other creators with perfect aim.",
+    "message": "மறுபகிர வேண்டிய பதிவுகளைத் தொடர்ந்து தேடி, துல்லியமாகத் தேர்ந்தெடுத்துப் பிற படைப்பாளிகளின் குரலைப் பரப்பினீர்கள்."
+  },
+  "annual_report.summary.archetype.booster.name": {
+    "source": "The Archer",
+    "message": "வில்லாளர்"
+  },
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "annual_report.summary.archetype.lurker.desc_public": {
+    "source": "We know {name} was out there, somewhere, enjoying Mastodon in their own quiet way.",
+    "message": "{name} எங்கோ ஓரிடத்தில் அமைதியாகத் தமக்கே உரிய முறையில் Mastodon அனுபவத்தை ரசித்தார் என்பதை அறிவோம்."
+  },
+  "annual_report.summary.archetype.lurker.desc_self": {
+    "source": "We know you were out there, somewhere, enjoying Mastodon in your own quiet way.",
+    "message": "நீங்கள் எங்கோ ஓரிடத்தில் அமைதியாக உங்களுக்கே உரிய முறையில் Mastodon அனுபவத்தை ரசித்தீர்கள் என்பதை அறிவோம்."
+  },
+  "annual_report.summary.archetype.lurker.name": {
+    "source": "The Stoic",
+    "message": "அமைதியான பார்வையாளர்"
+  },
+  "annual_report.summary.archetype.oracle.desc_public": {
+    "source": "{name} created new posts more than replies, keeping Mastodon fresh and future-facing.",
+    "message": "{name} பதில்களைவிடப் புதிய பதிவுகளையே அதிகமாக எழுதி, Mastodon ஐப் புத்துணர்வுடன் முன்னோக்கி நகர்த்தினார்."
+  },
+  "annual_report.summary.archetype.oracle.desc_self": {
+    "source": "You created new posts more than replies, keeping Mastodon fresh and future-facing.",
+    "message": "பதில்களைவிடப் புதிய பதிவுகளையே அதிகமாக எழுதி, Mastodon ஐப் புத்துணர்வுடன் முன்னோக்கி நகர்த்தினீர்கள்."
+  },
+  "annual_report.summary.archetype.oracle.name": {
+    "source": "The Oracle",
+    "message": "தொலைநோக்கர்"
+  },
+  "annual_report.summary.archetype.pollster.desc_public": {
+    "source": "{name} created more polls than other post types, cultivating curiosity on Mastodon.",
+    "message": "பிற வகைப் பதிவுகளைவிட அதிகக் கருத்துக்கணிப்புகளை உருவாக்கிய {name}, Mastodon இல் ஆர்வத்தைத் தூண்டினார்."
+  },
+  "annual_report.summary.archetype.pollster.desc_self": {
+    "source": "You created more polls than other post types, cultivating curiosity on Mastodon.",
+    "message": "பிற வகைப் பதிவுகளைவிட அதிகக் கருத்துக்கணிப்புகளை உருவாக்கி, Mastodon இல் ஆர்வத்தைத் தூண்டினீர்கள்."
+  },
+  "annual_report.summary.archetype.pollster.name": {
+    "source": "The Wonderer",
+    "message": "ஆர்வலர்"
+  },
+  "annual_report.summary.archetype.replier.desc_public": {
+    "source": "{name} frequently replied to other people’s posts, pollinating Mastodon with new discussions.",
+    "message": "பிறரின் பதிவுகளுக்கு அடிக்கடி பதிலளித்து, Mastodon முழுவதும் புதுப் பேச்சுகளைப் பரப்பினார் {name}."
+  },
+  "annual_report.summary.archetype.replier.desc_self": {
+    "source": "You frequently replied to other people’s posts, pollinating Mastodon with new discussions.",
+    "message": "பிறரின் பதிவுகளுக்கு அடிக்கடி பதிலளித்து, Mastodon முழுவதும் புதுப் பேச்சுகளைப் பரப்பினீர்கள்."
+  },
+  "annual_report.summary.archetype.replier.name": {
+    "source": "The Butterfly",
+    "message": "வண்ணத்துப்பூச்சி"
+  },
+  "annual_report.summary.archetype.reveal": {
+    "source": "Reveal my archetype",
+    "message": "எனது பங்களிப்பு வகையைக் காட்டு"
+  },
+  "annual_report.summary.archetype.reveal_description": {
+    "source": "Thanks for being part of Mastodon! Time to find out which archetype you embodied in {year}.",
+    "message": "Mastodon சமூகத்தில் இணைந்ததற்கு நன்றி! {year} ஆண்டில் உங்கள் பங்களிப்பு வகை என்னவென்று தெரிந்துகொள்ளும் நேரம் வந்துவிட்டது."
+  },
+  "annual_report.summary.archetype.title_public": {
+    "source": "{name}'s archetype",
+    "message": "{name} அவர்களின் பங்களிப்பு வகை"
+  },
+  "annual_report.summary.archetype.title_self": {
+    "source": "Your archetype",
+    "message": "உங்கள் பங்களிப்பு வகை"
+  },
+  "annual_report.summary.close": {
+    "source": "Close",
+    "message": "மூடு"
+  },
+  "annual_report.summary.copy_link": {
+    "source": "Copy link",
+    "message": "இணைப்பை நகலெடு"
+  },
+  "annual_report.summary.followers.new_followers": {
+    "source": "{count, plural, one {new follower} other {new followers}}",
+    "message": "{count, plural, one {புதிய பின்தொடர்பவர்} other {புதிய பின்தொடர்பவர்கள்}}"
+  },
+  "annual_report.summary.highlighted_post.boost_count": {
+    "source": "This post was boosted {count, plural, one {once} other {# times}}.",
+    "message": "இந்தப் பதிவு {count, plural, one {ஒருமுறை} other {# முறை}} மறுபகிரப்பட்டது."
+  },
+  "annual_report.summary.highlighted_post.favourite_count": {
+    "source": "This post was favorited {count, plural, one {once} other {# times}}.",
+    "message": "இந்தப் பதிவு {count, plural, one {ஒருமுறை} other {# முறை}} விரும்பப்பட்டது."
+  },
+  "annual_report.summary.highlighted_post.reply_count": {
+    "source": "This post got {count, plural, one {one reply} other {# replies}}.",
+    "message": "இந்தப் பதிவுக்கு {count, plural, one {ஒரு பதில்} other {# பதில்கள்}} வந்தன."
+  },
+  "annual_report.summary.highlighted_post.title": {
+    "source": "Most popular post",
+    "message": "மிகவும் பிரபலமான பதிவு"
+  },
+  "annual_report.summary.most_used_app.most_used_app": {
+    "source": "most used app",
+    "message": "அதிகம் பயன்படுத்திய செயலி"
+  },
+  "annual_report.summary.most_used_hashtag.most_used_hashtag": {
+    "source": "most used hashtag",
+    "message": "அதிகம் பயன்படுத்திய குறிச்சொல்"
+  },
+  "annual_report.summary.most_used_hashtag.used_count": {
+    "source": "You included this hashtag in {count, plural, one {one post} other {# posts}}.",
+    "message": "இந்தக் குறிச்சொல்லை {count, plural, one {ஒரு பதிவில்} other {# பதிவுகளில்}} சேர்த்தீர்கள்."
+  },
+  "annual_report.summary.most_used_hashtag.used_count_public": {
+    "source": "{name} included this hashtag in {count, plural, one {one post} other {# posts}}.",
+    "message": "{name} இந்தக் குறிச்சொல்லை {count, plural, one {ஒரு பதிவில்} other {# பதிவுகளில்}} சேர்த்தார்."
+  },
+  "annual_report.summary.new_posts.new_posts": {
+    "source": "new posts",
+    "message": "புதிய பதிவுகள்"
+  },
+  "annual_report.summary.percentile.text": {
+    "source": "<topLabel>That puts you in the top</topLabel><percentage></percentage><bottomLabel>of {domain} users.</bottomLabel>",
+    "message": "<topLabel>இதன் மூலம் நீங்கள் முன்னணி</topLabel><percentage></percentage><bottomLabel>{domain} பயனர்கள் வரிசையில் இடம்பிடித்துள்ளீர்கள்.</bottomLabel>"
+  },
+  "annual_report.summary.percentile.we_wont_tell_bernie": {
+    "source": "We won't tell Bernie.",
+    "message": "பெர்னியிடம் சொல்ல மாட்டோம்."
+  },
+  "annual_report.summary.share_elsewhere": {
+    "source": "Share elsewhere",
+    "message": "வேறிடத்தில் பகிர்"
+  },
+  "annual_report.summary.share_message": {
+    "source": "I got the {archetype} archetype!",
+    "message": "என் பங்களிப்பு வகை {archetype}!"
+  },
+  "annual_report.summary.share_on_mastodon": {
+    "source": "Share on Mastodon",
+    "message": "Mastodon இல் பகிர்"
+  },
+  "block_modal.no_collections": {
+    "source": "Neither of you can add each other to collections. You'll be automatically removed from each others' existing collections, if applicable.",
+    "message": "நீங்கள் இருவரும் ஒருவரையொருவர் தொகுப்புகளில் சேர்க்க முடியாது. ஏற்கெனவே ஒருவரின் தொகுப்பில் மற்றவர் இருந்தால், தானாகவே நீக்கப்படுவீர்கள்."
+  },
+  "block_modal.remote_users_caveat": {
+    "source": "We will ask the server {domain} to respect your decision. However, compliance is not guaranteed since some servers may handle blocks differently. Public posts may still be visible to non-logged-in users.",
+    "message": "உங்கள் முடிவை மதிக்குமாறு {domain} சேவையகத்திடம் கோருவோம். சில சேவையகங்கள் தடைகளை வெவ்வேறு விதமாகக் கையாளலாம் என்பதால், அது தடையைப் பின்பற்றும் என உறுதியளிக்க முடியாது. உள்நுழையாத பயனர்கள் பொதுப் பதிவுகளைத் தொடர்ந்து பார்க்கக்கூடும்."
+  },
+  "block_modal.show_less": {
+    "source": "Show less",
+    "message": "குறைவாகக் காட்டு"
+  },
+  "block_modal.show_more": {
+    "source": "Show more",
+    "message": "மேலும் காட்டு"
+  },
+  "block_modal.they_cant_mention": {
+    "source": "You can't mention, follow, or quote each other.",
+    "message": "நீங்கள் ஒருவரையொருவர் குறிப்பிடவோ, பின்தொடரவோ, மேற்கோள் காட்டவோ முடியாது."
+  },
+  "block_modal.they_cant_see_posts": {
+    "source": "They can't see your content and you won't see theirs.",
+    "message": "அவர்களுக்கு உங்கள் உள்ளடக்கம் தெரியாது. உங்களுக்கு அவர்களுடைய உள்ளடக்கம் தெரியாது."
+  },
+  "block_modal.they_will_know": {
+    "source": "They can see that they're blocked.",
+    "message": "தாங்கள் தடுக்கப்பட்டிருப்பதை அவர்களால் பார்க்க முடியும்."
+  },
+  "block_modal.title": {
+    "source": "Block user?",
+    "message": "பயனரைத் தடுக்கவா?"
+  },
+  "block_modal.you_wont_see_mentions": {
+    "source": "You won't see posts from others that mention them.",
+    "message": "அவர்களைக் குறிப்பிடும் பிறரின் பதிவுகளை நீங்கள் பார்க்க மாட்டீர்கள்."
+  },
+  "boost_modal.reblog": {
+    "source": "Boost post?",
+    "message": "பதிவை மறுபகிரவா?"
+  },
+  "boost_modal.undo_reblog": {
+    "source": "Unboost post?",
+    "message": "மறுபகிர்வைத் திரும்பப் பெறவா?"
+  },
+  "bundle_column_error.copy_stacktrace": {
+    "source": "Copy error report",
+    "message": "பிழை அறிக்கையை நகலெடு"
+  },
+  "bundle_column_error.error.body": {
+    "source": "The requested page could not be rendered. It could be due to a bug in our code, or a browser compatibility issue.",
+    "message": "கோரப்பட்ட பக்கத்தைக் காட்ட முடியவில்லை. எங்கள் குறியீட்டுப் பிழை அல்லது உலாவிப் பொருந்தாமை காரணமாக இருக்கலாம்."
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "bundle_modal_error.message": {
+    "source": "Something went wrong while loading this screen.",
+    "message": "இந்தத் திரையை ஏற்றும்போது ஏதோ தவறு ஏற்பட்டது."
+  },
+  "callout.dismiss": {
+    "source": "Dismiss",
+    "message": "மூடு"
+  },
+  "carousel.current": {
+    "source": "<sr>Slide</sr> {current, number} / {max, number}",
+    "message": "<sr>படவில்லை</sr> {current, number} / {max, number}"
+  },
+  "carousel.slide": {
+    "source": "Slide {current, number} of {max, number}",
+    "message": "{max, number} இல் {current, number} ஆம் படவில்லை"
+  },
+  "character_counter.recommended": {
+    "source": "{currentLength}/{maxLength} recommended characters",
+    "message": "பரிந்துரைக்கப்பட்ட எழுத்துகள் {currentLength}/{maxLength}"
+  },
+  "character_counter.required": {
+    "source": "{currentLength}/{maxLength} characters",
+    "message": "{currentLength}/{maxLength} எழுத்துகள்"
+  },
+  "collection.share_modal.share_link_label": {
+    "source": "Share link",
+    "message": "பகிர்வு இணைப்பு"
+  },
+  "collection.share_modal.share_via_post": {
+    "source": "Post on Mastodon",
+    "message": "Mastodon இல் பதிவிடு"
+  },
+  "collection.share_modal.share_via_system": {
+    "source": "Share to…",
+    "message": "பகிர்…"
+  },
+  "collection.share_modal.title": {
+    "source": "Share collection",
+    "message": "தொகுப்பைப் பகிர்"
+  },
+  "collection.share_modal.title_new": {
+    "source": "Share your new collection!",
+    "message": "உங்கள் புதிய தொகுப்பைப் பகிருங்கள்!"
+  },
+  "collection.share_template_other": {
+    "source": "Check out this cool collection:",
+    "message": "இந்த அருமையான தொகுப்பைப் பாருங்கள்:"
+  },
+  "collection.share_template_own": {
+    "source": "Check out my new collection:",
+    "message": "என் புதிய தொகுப்பைப் பாருங்கள்:"
+  },
+  "collections.account_count": {
+    "source": "{count, plural, one {# account} other {# accounts}}",
+    "message": "{count, plural, one {# கணக்கு} other {# கணக்குகள்}}"
+  },
+  "collections.accounts.empty_description": {
+    "source": "Add up to {count} accounts",
+    "message": "{count} கணக்குகள் வரை சேர்க்கலாம்"
+  },
+  "collections.accounts.empty_editor_title": {
+    "source": "No one is in this collection yet",
+    "message": "இந்தத் தொகுப்பில் இன்னும் எவரும் இல்லை"
+  },
+  "collections.accounts.empty_title": {
+    "source": "This collection is empty",
+    "message": "இந்தத் தொகுப்பு காலியாக உள்ளது"
+  },
+  "collections.add_to_collection": {
+    "source": "Add {name} to collections",
+    "message": "தொகுப்புகளில் {name} அவர்களைச் சேர்"
+  },
+  "collections.block_collection_owner": {
+    "source": "Block account",
+    "message": "கணக்கைத் தடு"
+  },
+  "collections.by_account": {
+    "source": "by {account_handle}",
+    "message": "{account_handle} உருவாக்கியது"
+  },
+  "collections.collection_description": {
+    "source": "Description",
+    "message": "விளக்கம்"
+  },
+  "collections.collection_language": {
+    "source": "Language",
+    "message": "மொழி"
+  },
+  "collections.collection_language_none": {
+    "source": "None",
+    "message": "எதுவுமில்லை"
+  },
+  "collections.collection_name": {
+    "source": "Name",
+    "message": "பெயர்"
+  },
+  "collections.collection_topic": {
+    "source": "Topic",
+    "message": "தலைப்பு"
+  },
+  "collections.confirm_account_removal": {
+    "source": "Are you sure you want to remove this account from this collection?",
+    "message": "இந்தக் கணக்கைத் தொகுப்பிலிருந்து நீக்க விரும்புகிறீர்களா?"
+  },
+  "collections.content_warning": {
+    "source": "Content warning",
+    "message": "உள்ளடக்க எச்சரிக்கை"
+  },
+  "collections.continue": {
+    "source": "Continue",
+    "message": "தொடர்"
+  },
+  "collections.copy_link": {
+    "source": "Copy link",
+    "message": "இணைப்பை நகலெடு"
+  },
+  "collections.copy_link_confirmation": {
+    "source": "Copied collection link to clipboard",
+    "message": "தொகுப்பின் இணைப்பு பிடிப்புப்பலகைக்கு நகலெடுக்கப்பட்டது"
+  },
+  "collections.create_collection": {
+    "source": "Create collection",
+    "message": "தொகுப்பை உருவாக்கு"
+  },
+  "collections.create_new_collection": {
+    "source": "Create new collection",
+    "message": "புதிய தொகுப்பை உருவாக்கு"
+  },
+  "collections.create.accounts_title": {
+    "source": "Who will you feature in this collection?",
+    "message": "இந்தத் தொகுப்பில் யாரைச் சிறப்பித்துக் காட்டுவீர்கள்?"
+  },
+  "collections.create.basic_details_title": {
+    "source": "Basic details",
+    "message": "அடிப்படை விவரங்கள்"
+  },
+  "collections.create.steps": {
+    "source": "Step {step}/{total}",
+    "message": "படி {step}/{total}"
+  },
+  "collections.delete_collection": {
+    "source": "Delete collection",
+    "message": "தொகுப்பை நீக்கு"
+  },
+  "collections.description_length_hint": {
+    "source": "100 characters limit",
+    "message": "100 எழுத்து வரம்பு"
+  },
+  "collections.detail.author_added_you_on_date": {
+    "source": "{author} added you on {date}",
+    "message": "{date} அன்று {author} உங்களைச் சேர்த்தார்"
+  },
+  "collections.detail.loading": {
+    "source": "Loading collection…",
+    "message": "தொகுப்பு ஏற்றப்படுகிறது…"
+  },
+  "collections.detail.revoke_inclusion": {
+    "source": "Remove me",
+    "message": "என்னை நீக்கு"
+  },
+  "collections.detail.sensitive_content": {
+    "source": "Sensitive content",
+    "message": "உணர்வுப்பூர்வமான உள்ளடக்கம்"
+  },
+  "collections.detail.sensitive_note": {
+    "source": "The description and accounts may not be suitable for all viewers.",
+    "message": "இந்த விளக்கமும் கணக்குகளும் எல்லாப் பார்வையாளர்களுக்கும் பொருத்தமாக இருக்காது."
+  },
+  "collections.detail.share": {
+    "source": "Share this collection",
+    "message": "இந்தத் தொகுப்பைப் பகிர்"
+  },
+  "collections.detail.you_are_in_this_collection": {
+    "source": "You're featured in this collection",
+    "message": "இந்தத் தொகுப்பில் நீங்கள் இடம்பெற்றுள்ளீர்கள்"
+  },
+  "collections.edit_details": {
+    "source": "Edit details",
+    "message": "விவரங்களைத் திருத்து"
+  },
+  "collections.error_loading_collections": {
+    "source": "There was an error when trying to load these collections.",
+    "message": "இந்தத் தொகுப்புகளை ஏற்றும்போது பிழை ஏற்பட்டது."
+  },
+  "collections.hidden_accounts_description": {
+    "source": "You’ve blocked or muted {count, plural, one {this user} other {these users}}",
+    "message": "{count, plural, one {இந்தப் பயனரைத்} other {இந்தப் பயனர்களைத்}} தடுத்துள்ளீர்கள் அல்லது ஒலியடக்கியுள்ளீர்கள்"
+  },
+  "collections.hidden_accounts_link": {
+    "source": "{count, plural, one {# hidden account} other {# hidden accounts}}",
+    "message": "{count, plural, one {மறைக்கப்பட்ட # கணக்கு} other {மறைக்கப்பட்ட # கணக்குகள்}}"
+  },
+  "collections.hints.accounts_counter": {
+    "source": "{count}/{max} accounts",
+    "message": "{count}/{max} கணக்குகள்"
+  },
+  "collections.last_updated_at": {
+    "source": "Last updated: {date}",
+    "message": "கடைசியாகப் புதுப்பித்த நாள்: {date}"
+  },
+  "collections.list.collections_with_count": {
+    "source": "{count, plural, one {# Collection} other {# Collections}}",
+    "message": "{count, plural, one {# தொகுப்பு} other {# தொகுப்புகள்}}"
+  },
+  "collections.list.created_by_author": {
+    "source": "Created by {name}",
+    "message": "{name} உருவாக்கியது"
+  },
+  "collections.list.created_by_you": {
+    "source": "Created by you",
+    "message": "நீங்கள் உருவாக்கியது"
+  },
+  "collections.list.featuring_you": {
+    "source": "Featuring you",
+    "message": "நீங்கள் இடம்பெறுபவை"
+  },
+  "collections.manage_accounts": {
+    "source": "Manage accounts",
+    "message": "கணக்குகளை நிர்வகி"
+  },
+  "collections.mark_as_sensitive": {
+    "source": "Mark as sensitive",
+    "message": "உணர்வுப்பூர்வமானதாகக் குறி"
+  },
+  "collections.mark_as_sensitive_hint": {
+    "source": "Hides the collection's description and accounts behind a content warning. The collection name will still be visible.",
+    "message": "தொகுப்பின் விளக்கத்தையும் கணக்குகளையும் உள்ளடக்க எச்சரிக்கைக்குப் பின்னால் மறைக்கும். தொகுப்பின் பெயர் தொடர்ந்து தெரியும்."
+  },
+  "collections.maximum_collection_count_description": {
+    "source": "Your server allows creation of up to {count} collections.",
+    "message": "உங்கள் சேவையகம் {count} தொகுப்புகள் வரை உருவாக்க அனுமதிக்கிறது."
+  },
+  "collections.maximum_collection_count_reached": {
+    "source": "You have created the maximum number of collections",
+    "message": "அனுமதிக்கப்பட்ட அதிகபட்சத் தொகுப்புகளை உருவாக்கிவிட்டீர்கள்"
+  },
+  "collections.name_length_hint": {
+    "source": "40 characters limit",
+    "message": "40 எழுத்து வரம்பு"
+  },
+  "collections.new_collection": {
+    "source": "New collection",
+    "message": "புதிய தொகுப்பு"
+  },
+  "collections.pending_accounts.message": {
+    "source": "Accounts may appear as pending when we’re awaiting a response from the user or their server. Only you can see pending accounts.",
+    "message": "பயனர் அல்லது அவரது சேவையகத்திடமிருந்து பதிலை எதிர்பார்க்கும்போது கணக்குகள் நிலுவையில் இருப்பதாகத் தோன்றலாம். நிலுவையிலுள்ள கணக்குகள் உங்களுக்கு மட்டுமே தெரியும்."
+  },
+  "collections.pending_accounts.title": {
+    "source": "Why am I seeing pending accounts?",
+    "message": "நிலுவையிலுள்ள கணக்குகளை நான் ஏன் பார்க்கிறேன்?"
+  },
+  "collections.remove_account": {
+    "source": "Remove",
+    "message": "நீக்கு"
+  },
+  "collections.report_collection": {
+    "source": "Report this collection",
+    "message": "இந்தத் தொகுப்பைப் புகாரளி"
+  },
+  "collections.revoke_collection_inclusion": {
+    "source": "Remove myself from this collection",
+    "message": "இந்தத் தொகுப்பிலிருந்து என்னை நீக்கு"
+  },
+  "collections.revoke_inclusion.confirmation": {
+    "source": "You've been removed from \"{collection}\"",
+    "message": "“{collection}” தொகுப்பிலிருந்து நீங்கள் நீக்கப்பட்டீர்கள்"
+  },
+  "collections.revoke_inclusion.error": {
+    "source": "There was an error, please try again later.",
+    "message": "பிழை ஏற்பட்டது. சிறிது நேரம் கழித்து மீண்டும் முயற்சிக்கவும்."
+  },
+  "collections.search_accounts_label": {
+    "source": "Search for an account to add",
+    "message": "சேர்க்க வேண்டிய கணக்கைத் தேடு"
+  },
+  "collections.search_accounts_max_reached": {
+    "source": "You have added the maximum number of accounts",
+    "message": "அனுமதிக்கப்பட்ட அதிகபட்சக் கணக்குகளைச் சேர்த்துவிட்டீர்கள்"
+  },
+  "collections.sensitive": {
+    "source": "Sensitive",
+    "message": "உணர்வுப்பூர்வமானது"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "பங்கிடு"
+  },
+  "collections.sort_alphabetical": {
+    "source": "Alphabetical",
+    "message": "அகரவரிசை"
+  },
+  "collections.sort_by": {
+    "source": "Sort by:",
+    "message": "வரிசைப்படுத்தும் முறை:"
+  },
+  "collections.sort_date_added": {
+    "source": "Date added",
+    "message": "சேர்த்த நாள்"
+  },
+  "collections.sort_last_active": {
+    "source": "Last active",
+    "message": "கடைசியாகச் செயல்பட்ட நேரம்"
+  },
+  "collections.sort_most_followers": {
+    "source": "Most followers",
+    "message": "அதிகப் பின்தொடர்பவர்கள்"
+  },
+  "collections.suggestions.can_not_add": {
+    "source": "Can’t be added",
+    "message": "சேர்க்க முடியாது"
+  },
+  "collections.suggestions.can_not_add_desc": {
+    "source": "These accounts may have opted out of discovery, or they might be on a server that doesn’t support collections.",
+    "message": "தேடல் மூலம் தங்களைக் கண்டறிய இந்தக் கணக்குகள் அனுமதிக்காமல் இருக்கலாம், அல்லது தொகுப்புகளை ஆதரிக்காத சேவையகத்தில் இருக்கலாம்."
+  },
+  "collections.suggestions.must_follow": {
+    "source": "Must follow first",
+    "message": "முதலில் பின்தொடர வேண்டும்"
+  },
+  "collections.suggestions.must_follow_desc": {
+    "source": "These accounts review all follow requests. Followers can add them to collections.",
+    "message": "இந்தக் கணக்குகள் அனைத்துப் பின்தொடர்தல் கோரிக்கைகளையும் பரிசீலிக்கின்றன. பின்தொடர்பவர்கள் இவற்றைத் தொகுப்புகளில் சேர்க்கலாம்."
+  },
+  "collections.topic_hint": {
+    "source": "Add a hashtag that helps others understand the main topic of this collection.",
+    "message": "இந்தத் தொகுப்பின் முதன்மைத் தலைப்பைப் பிறர் புரிந்துகொள்ள உதவும் குறிச்சொல்லைச் சேர்க்கவும்."
+  },
+  "collections.topic_special_chars_hint": {
+    "source": "Special characters will be removed when saving",
+    "message": "சேமிக்கும்போது சிறப்பு எழுத்துகள் அகற்றப்படும்"
+  },
+  "collections.unlisted_collections_description": {
+    "source": "These don’t appear on your profile to others. Anyone with the link can discover them.",
+    "message": "இவை பிறருக்கு உங்கள் சுயவிவரத்தில் தோன்றாது. இணைப்பு உள்ள எவரும் இவற்றைப் பார்க்கலாம்."
+  },
+  "collections.unlisted_collections_with_count": {
+    "source": "Unlisted collections ({count})",
+    "message": "பட்டியலிடப்படாத தொகுப்புகள் ({count})"
+  },
+  "collections.view_collection": {
+    "source": "View collection",
+    "message": "தொகுப்பைக் காண்க"
+  },
+  "collections.visibility_public": {
+    "source": "Public",
+    "message": "பொது"
+  },
+  "collections.visibility_public_hint": {
+    "source": "Discoverable in search results and other areas where recommendations appear.",
+    "message": "தேடல் முடிவுகளிலும் பரிந்துரைகள் தோன்றும் பிற பகுதிகளிலும் கண்டறியலாம்."
+  },
+  "collections.visibility_title": {
+    "source": "Visibility",
+    "message": "தெரிவுநிலை"
+  },
+  "collections.visibility_unlisted": {
+    "source": "Unlisted",
+    "message": "பட்டியலிடப்படாதது"
+  },
+  "collections.visibility_unlisted_hint": {
+    "source": "Visible to anyone with a link. Hidden from search results and recommendations.",
+    "message": "இணைப்பு உள்ள எவரும் பார்க்கலாம். தேடல் முடிவுகளிலும் பரிந்துரைகளிலும் தோன்றாது."
+  },
+  "column_search.cancel": {
+    "source": "Cancel",
+    "message": "ரத்துசெய்"
+  },
+  "column.create_list": {
+    "source": "Create list",
+    "message": "பட்டியலை உருவாக்கு"
+  },
+  "column.edit_list": {
+    "source": "Edit list",
+    "message": "பட்டியலைத் திருத்து"
+  },
+  "column.firehose": {
+    "source": "Live feeds",
+    "message": "நேரலை ஊட்டங்கள்"
+  },
+  "column.firehose_local": {
+    "source": "Live feed for this server",
+    "message": "இந்தச் சேவையகத்தின் நேரலை ஊட்டம்"
+  },
+  "column.firehose_singular": {
+    "source": "Live feed",
+    "message": "நேரலை ஊட்டம்"
+  },
+  "column.list_members": {
+    "source": "Manage list members",
+    "message": "பட்டியல் உறுப்பினர்களை நிர்வகி"
+  },
+  "column.other_collections": {
+    "source": "Collections by {name}",
+    "message": "{name} உருவாக்கிய தொகுப்புகள்"
+  },
+  "column.your_collections": {
+    "source": "Your Collections",
+    "message": "உங்கள் தொகுப்புகள்"
+  },
+  "combobox.close_results": {
+    "source": "Close results",
+    "message": "முடிவுகளை மூடு"
+  },
+  "combobox.loading": {
+    "source": "Loading",
+    "message": "ஏற்றப்படுகிறது"
+  },
+  "combobox.no_results_found": {
+    "source": "No results for this search",
+    "message": "இந்தத் தேடலுக்கு முடிவுகள் இல்லை"
+  },
+  "combobox.open_results": {
+    "source": "Open results",
+    "message": "முடிவுகளைத் திற"
+  },
+  "combobox.results_available": {
+    "source": "{count, plural, one {# suggestion} other {# suggestions}} available. Use up and down arrow keys to navigate. Press Enter key to select.",
+    "message": "{count, plural, one {# பரிந்துரை உள்ளது} other {# பரிந்துரைகள் உள்ளன}}. மேல், கீழ் அம்பு விசைகளைப் பயன்படுத்தி நகரவும். தேர்ந்தெடுக்க Enter விசையை அழுத்தவும்."
+  },
+  "compose_form.poll.multiple": {
+    "source": "Multiple choice",
+    "message": "பல தேர்வுகள்"
+  },
+  "compose_form.poll.option_placeholder": {
+    "source": "Option {number}",
+    "message": "தேர்வு {number}"
+  },
+  "compose_form.poll.single": {
+    "source": "Single choice",
+    "message": "ஒரு தேர்வு"
+  },
+  "compose_form.poll.type": {
+    "source": "Style",
+    "message": "வகை"
+  },
+  "compose_form.publish": {
+    "source": "Post",
+    "message": "பதிவிடு"
+  },
+  "compose_form.reply": {
+    "source": "Reply",
+    "message": "பதிலளி"
+  },
+  "compose_form.save_changes": {
+    "source": "Update",
+    "message": "புதுப்பி"
+  },
+  "compose_form.spoiler_placeholder": {
+    "source": "Content warning (optional)",
+    "message": "உள்ளடக்க எச்சரிக்கை (விருப்பத்தேர்வு)"
+  },
+  "compose.error.blank_post": {
+    "source": "Post can't be blank.",
+    "message": "பதிவு காலியாக இருக்கக்கூடாது."
+  },
+  "confirmations.delete_collection.confirm": {
+    "source": "Delete",
+    "message": "நீக்கு"
+  },
+  "confirmations.delete_collection.message": {
+    "source": "This action cannot be undone.",
+    "message": "இந்தச் செயலைத் திரும்பப் பெற முடியாது."
+  },
+  "confirmations.delete_collection.title": {
+    "source": "Delete \"{name}\"?",
+    "message": "“{name}” என்பதை நீக்கவா?"
+  },
+  "confirmations.delete_list.title": {
+    "source": "Delete list?",
+    "message": "பட்டியலை நீக்கவா?"
+  },
+  "confirmations.delete.title": {
+    "source": "Delete post?",
+    "message": "பதிவை நீக்கவா?"
+  },
+  "confirmations.discard_draft.confirm": {
+    "source": "Discard and continue",
+    "message": "நிராகரித்துத் தொடரவும்"
+  },
+  "confirmations.discard_draft.edit.cancel": {
+    "source": "Resume editing",
+    "message": "திருத்துவதைத் தொடரவும்"
+  },
+  "confirmations.discard_draft.edit.message": {
+    "source": "Continuing will discard any changes you have made to the post you are currently editing.",
+    "message": "தொடர்ந்தால், தற்போது திருத்திக்கொண்டிருக்கும் பதிவில் செய்த மாற்றங்கள் நிராகரிக்கப்படும்."
+  },
+  "confirmations.discard_draft.edit.title": {
+    "source": "Discard changes to your post?",
+    "message": "உங்கள் பதிவில் செய்த மாற்றங்களை நிராகரிக்கவா?"
+  },
+  "confirmations.discard_draft.post.cancel": {
+    "source": "Resume draft",
+    "message": "வரைவைத் தொடரவும்"
+  },
+  "confirmations.discard_draft.post.message": {
+    "source": "Continuing will discard the post you are currently composing.",
+    "message": "தொடர்ந்தால், தற்போது எழுதிக்கொண்டிருக்கும் பதிவு நிராகரிக்கப்படும்."
+  },
+  "confirmations.discard_draft.post.title": {
+    "source": "Discard your draft post?",
+    "message": "வரைவுப் பதிவை நிராகரிக்கவா?"
+  },
+  "confirmations.follow_to_list.confirm": {
+    "source": "Follow and add to list",
+    "message": "பின்தொடர்ந்து பட்டியலில் சேர்"
+  },
+  "confirmations.follow_to_list.message": {
+    "source": "You need to be following {name} to add them to a list.",
+    "message": "{name} அவர்களைப் பட்டியலில் சேர்க்க அவர்களைப் பின்தொடர வேண்டும்."
+  },
+  "confirmations.follow_to_list.title": {
+    "source": "Follow user?",
+    "message": "பயனரைப் பின்தொடரவா?"
+  },
+  "confirmations.hide_featured_tab.confirm": {
+    "source": "Hide tab",
+    "message": "தாவலை மறை"
+  },
+  "confirmations.hide_featured_tab.intro": {
+    "source": "You can change this at any time under <i>Edit profile > Profile tab settings</i>.",
+    "message": "இதை எந்த நேரத்திலும் <i>சுயவிவரத்தைத் திருத்து > சுயவிவரத் தாவல் அமைப்புகள்</i> என்பதில் மாற்றலாம்."
+  },
+  "confirmations.hide_featured_tab.message": {
+    "source": "This will hide the tab for users on {serverName} and other servers running the latest version of Mastodon. Other displays may vary.",
+    "message": "இது {serverName} மற்றும் Mastodon இன் சமீபத்திய பதிப்பில் இயங்கும் பிற சேவையகங்களின் பயனர்களுக்கு இந்தத் தாவலை மறைக்கும். பிற இடங்களில் காட்சி மாறுபடலாம்."
+  },
+  "confirmations.hide_featured_tab.title": {
+    "source": "Hide \"Featured\" tab?",
+    "message": "“சிறப்பித்தவை” தாவலை மறைக்கவா?"
+  },
+  "confirmations.logout.title": {
+    "source": "Log out?",
+    "message": "வெளியேறவா?"
+  },
+  "confirmations.missing_alt_text.confirm": {
+    "source": "Add alt text",
+    "message": "மாற்று உரையைச் சேர்"
+  },
+  "confirmations.missing_alt_text.message": {
+    "source": "Your post contains media without alt text. Adding descriptions helps make your content accessible to more people.",
+    "message": "உங்கள் பதிவில் மாற்று உரை இல்லாத ஊடகம் உள்ளது. விளக்கங்களைச் சேர்த்தால் கூடுதல் நபர்கள் உங்கள் உள்ளடக்கத்தை அணுக முடியும்."
+  },
+  "confirmations.missing_alt_text.secondary": {
+    "source": "Post anyway",
+    "message": "இருப்பினும் பதிவிடு"
+  },
+  "confirmations.missing_alt_text.title": {
+    "source": "Add alt text?",
+    "message": "மாற்று உரையைச் சேர்க்கவா?"
+  },
+  "confirmations.private_quote_notify.cancel": {
+    "source": "Back to editing",
+    "message": "திருத்தத்துக்குத் திரும்பு"
+  },
+  "confirmations.private_quote_notify.confirm": {
+    "source": "Publish post",
+    "message": "பதிவை வெளியிடு"
+  },
+  "confirmations.private_quote_notify.do_not_show_again": {
+    "source": "Don't show me this message again",
+    "message": "இந்தச் செய்தியை மீண்டும் காட்ட வேண்டாம்"
+  },
+  "confirmations.private_quote_notify.message": {
+    "source": "The person you are quoting and other mentions will be notified and will be able to view your post, even if they're not following you.",
+    "message": "நீங்கள் மேற்கோள் காட்டுபவருக்கும் மற்ற குறிப்புகளில் உள்ள பயனர்களுக்கும் அறிவிப்பு வழங்கப்படும். அவர்கள் உங்களைப் பின்தொடராவிட்டாலும் உங்கள் பதிவைப் பார்க்க முடியும்."
+  },
+  "confirmations.private_quote_notify.title": {
+    "source": "Share with followers and mentioned users?",
+    "message": "பின்தொடர்பவர்களுடனும் குறிப்பிடப்பட்ட பயனர்களுடனும் பகிரவா?"
+  },
+  "confirmations.quiet_post_quote_info.dismiss": {
+    "source": "Don't remind me again",
+    "message": "மீண்டும் நினைவூட்ட வேண்டாம்"
+  },
+  "confirmations.quiet_post_quote_info.got_it": {
+    "source": "Got it",
+    "message": "புரிந்தது"
+  },
+  "confirmations.quiet_post_quote_info.message": {
+    "source": "When quoting a quiet public post, your post will be hidden from trending timelines.",
+    "message": "பரவலாக்கப்படாத ஒரு பொதுப் பதிவை மேற்கோள் காட்டும்போது, உங்கள் பதிவு பிரபலக் காலவரிசைகளில் மறைக்கப்படும்."
+  },
+  "confirmations.quiet_post_quote_info.title": {
+    "source": "Quoting quiet public posts",
+    "message": "பரவலாக்கப்படாத பொதுப் பதிவுகளை மேற்கோள் காட்டுதல்"
+  },
+  "confirmations.redraft.message": {
+    "source": "Are you sure you want to delete this post and re-draft it? Favorites and boosts will be lost, and replies to the original post will be orphaned.",
+    "message": "இந்தப் பதிவை நீக்கி மீண்டும் வரைவாக எழுத விரும்புகிறீர்களா? விருப்பங்களும் மறுபகிர்வுகளும் இழக்கப்படும். அசல் பதிவின் பதில்களுக்குப் பதிவுடன் இருந்த இணைப்பு துண்டிக்கப்படும்."
+  },
+  "confirmations.redraft.title": {
+    "source": "Delete & redraft post?",
+    "message": "பதிவை நீக்கி மீண்டும் வரையவா?"
+  },
+  "confirmations.remove_from_followers.confirm": {
+    "source": "Remove follower",
+    "message": "பின்தொடர்பவரை நீக்கு"
+  },
+  "confirmations.remove_from_followers.message": {
+    "source": "{name} will stop following you. Are you sure you want to proceed?",
+    "message": "{name} இனி உங்களைப் பின்தொடர மாட்டார். தொடர விரும்புகிறீர்களா?"
+  },
+  "confirmations.remove_from_followers.title": {
+    "source": "Remove follower?",
+    "message": "பின்தொடர்பவரை நீக்கவா?"
+  },
+  "confirmations.revoke_collection_inclusion.confirm": {
+    "source": "Remove me",
+    "message": "என்னை நீக்கு"
+  },
+  "confirmations.revoke_collection_inclusion.message": {
+    "source": "The curator won't be able to re-add you to this collection for 24 hours. To prevent them from adding you to collections permanently, you can block them.",
+    "message": "தொகுப்பை உருவாக்கியவரால் 24 மணிநேரத்திற்கு உங்களை மீண்டும் இத்தொகுப்பில் சேர்க்க முடியாது. அவர் உங்களை எந்தத் தொகுப்பிலும் சேர்க்க முடியாதபடி செய்ய, அவரைத் தடுக்கலாம்."
+  },
+  "confirmations.revoke_collection_inclusion.title": {
+    "source": "Remove yourself from this collection?",
+    "message": "இந்தத் தொகுப்பிலிருந்து உங்களை நீக்கவா?"
+  },
+  "confirmations.revoke_quote.confirm": {
+    "source": "Remove post",
+    "message": "பதிவை நீக்கு"
+  },
+  "confirmations.revoke_quote.message": {
+    "source": "This action cannot be undone.",
+    "message": "இந்தச் செயலைத் திரும்பப் பெற முடியாது."
+  },
+  "confirmations.revoke_quote.title": {
+    "source": "Remove post?",
+    "message": "பதிவை நீக்கவா?"
+  },
+  "confirmations.unblock.confirm": {
+    "source": "Unblock",
+    "message": "தடையை நீக்கு"
+  },
+  "confirmations.unblock.title": {
+    "source": "Unblock {name}?",
+    "message": "{name} மீதான தடையை நீக்கவா?"
+  },
+  "confirmations.unfollow.title": {
+    "source": "Unfollow {name}?",
+    "message": "{name} அவர்களைப் பின்தொடர்வதை நிறுத்தவா?"
+  },
+  "confirmations.withdraw_request.confirm": {
+    "source": "Withdraw request",
+    "message": "கோரிக்கையைத் திரும்பப் பெறு"
+  },
+  "confirmations.withdraw_request.title": {
+    "source": "Withdraw request to follow {name}?",
+    "message": "{name} அவர்களைப் பின்தொடரும் கோரிக்கையைத் திரும்பப் பெறவா?"
+  },
+  "content_warning.hide": {
+    "source": "Hide post",
+    "message": "பதிவை மறை"
+  },
+  "content_warning.show": {
+    "source": "Show anyway",
+    "message": "இருப்பினும் காட்டு"
+  },
+  "content_warning.show_more": {
+    "source": "Show more",
+    "message": "மேலும் காட்டு"
+  },
+  "content_warning.show_short": {
+    "source": "Show",
+    "message": "காட்டு"
+  },
+  "copy_icon_button.copied": {
+    "source": "Copied to clipboard",
+    "message": "பிடிப்புப்பலகையில் நகலெடுக்கப்பட்டது"
+  },
+  "copy_icon_button.copy_this_text": {
+    "source": "Copy link to clipboard",
+    "message": "இணைப்பைப் பிடிப்புப்பலகைக்கு நகலெடு"
+  },
+  "copypaste.copied": {
+    "source": "Copied",
+    "message": "நகலெடுக்கப்பட்டது"
+  },
+  "copypaste.copy_to_clipboard": {
+    "source": "Copy to clipboard",
+    "message": "பிடிப்புப்பலகைக்கு நகலெடு"
+  },
+  "custom_homepage.about": {
+    "source": "About",
+    "message": "பற்றி"
+  },
+  "custom_homepage.about_this_server": {
+    "source": "About this server",
+    "message": "இந்தச் சேவையகத்தைப் பற்றி"
+  },
+  "custom_homepage.administered_by": {
+    "source": "Administered by",
+    "message": "நிர்வகிப்பவர்"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "தொடர்புக்கு:"
+  },
+  "custom_homepage.latest_activity": {
+    "source": "Latest activity",
+    "message": "அண்மைய செயல்பாடு"
+  },
+  "custom_homepage.these_are_the_latest_posts": {
+    "source": "These are the latest 40 posts from accounts on this server.",
+    "message": "இந்தச் சேவையகக் கணக்குகளின் சமீபத்திய 40 பதிவுகள் இவை."
+  },
+  "disabled_account_banner.account_settings": {
+    "source": "Account settings",
+    "message": "கணக்கு அமைப்புகள்"
+  },
+  "disabled_account_banner.text": {
+    "source": "Your account {disabledAccount} is currently disabled.",
+    "message": "உங்கள் {disabledAccount} கணக்கு தற்போது முடக்கப்பட்டுள்ளது."
+  },
+  "dismissable_banner.community_timeline": {
+    "source": "These are the most recent public posts from people whose accounts are hosted by {domain}.",
+    "message": "{domain} சேவையகத்தில் கணக்கு வைத்திருப்போரின் மிக அண்மைய பொதுப் பதிவுகள் இவை."
+  },
+  "dismissable_banner.dismiss": {
+    "source": "Dismiss",
+    "message": "மூடு"
+  },
+  "dismissable_banner.public_timeline": {
+    "source": "These are the most recent public posts from people on the fediverse that people on {domain} follow.",
+    "message": "{domain} சேவையகத்திலுள்ளவர்கள் பின்தொடரும் ஃபெடிவெர்ஸ் பயனர்களின் மிக அண்மைய பொதுப் பதிவுகள் இவை."
+  },
+  "domain_block_modal.block": {
+    "source": "Block server",
+    "message": "சேவையகத்தைத் தடு"
+  },
+  "domain_block_modal.block_account_instead": {
+    "source": "Block @{name} instead",
+    "message": "அதற்குப் பதில் @{name} அவர்களைத் தடு"
+  },
+  "domain_block_modal.they_can_interact_with_old_posts": {
+    "source": "People from this server can interact with your old posts.",
+    "message": "இந்தச் சேவையகத்தைச் சேர்ந்தவர்கள் உங்கள் பழைய பதிவுகளுடன் தொடர்புகொள்ளலாம்."
+  },
+  "domain_block_modal.they_cant_follow": {
+    "source": "Nobody from this server can follow you.",
+    "message": "இந்தச் சேவையகத்தைச் சேர்ந்த யாரும் உங்களைப் பின்தொடர முடியாது."
+  },
+  "domain_block_modal.they_wont_know": {
+    "source": "They won't know they've been blocked.",
+    "message": "தாங்கள் தடுக்கப்பட்டதை அவர்கள் அறிய மாட்டார்கள்."
+  },
+  "domain_block_modal.title": {
+    "source": "Block domain?",
+    "message": "களத்தைத் தடுக்கவா?"
+  },
+  "domain_block_modal.you_will_lose_num_followers": {
+    "source": "You will lose {followersCount, plural, one {{followersCountDisplay} follower} other {{followersCountDisplay} followers}} and {followingCount, plural, one {{followingCountDisplay} person you follow} other {{followingCountDisplay} people you follow}}.",
+    "message": "{followersCount, plural, one {{followersCountDisplay} பின்தொடர்பவரை} other {{followersCountDisplay} பின்தொடர்பவர்களை}} இழப்பீர்கள். மேலும், நீங்கள் பின்தொடரும் {followingCount, plural, one {{followingCountDisplay} நபரை} other {{followingCountDisplay} நபர்களை}} இழப்பீர்கள்."
+  },
+  "domain_block_modal.you_will_lose_relationships": {
+    "source": "You will lose all followers and people you follow from this server.",
+    "message": "இந்தச் சேவையகத்திலிருந்து உங்களைப் பின்தொடரும் அனைவரையும், நீங்கள் பின்தொடரும் அனைவரையும் இழப்பீர்கள்."
+  },
+  "domain_block_modal.you_wont_see_posts": {
+    "source": "You won't see posts or notifications from users on this server.",
+    "message": "இந்தச் சேவையகப் பயனர்களின் பதிவுகளும் அறிவிப்புகளும் உங்களுக்குத் தெரியாது."
+  },
+  "dropdown.empty": {
+    "source": "Select an option",
+    "message": "ஓர் விருப்பத்தைத் தேர்ந்தெடுக்கவும்"
+  },
+  "email_subscriptions.email": {
+    "source": "Email",
+    "message": "மின்னஞ்சல்"
+  },
+  "email_subscriptions.form.action": {
+    "source": "Subscribe",
+    "message": "சந்தா செலுத்து"
+  },
+  "email_subscriptions.form.bottom": {
+    "source": "Get posts in your inbox without creating a Mastodon account. Unsubscribe at any time. For more information, refer to the <a>Privacy Policy</a>.",
+    "message": "Mastodon கணக்கை உருவாக்காமலே உங்கள் மின்னஞ்சலுக்குப் பதிவுகளைப் பெறுங்கள். எந்த நேரத்திலும் சந்தாவை நிறுத்தலாம். மேலதிகத் தகவலுக்கு <a>தனியுரிமைக் கொள்கையைப்</a> பார்க்கவும்."
+  },
+  "email_subscriptions.form.title": {
+    "source": "Sign up for email updates from {name}",
+    "message": "{name} அவர்களின் புதுப்பிப்புகளை மின்னஞ்சலில் பெறப் பதிவுசெய்யுங்கள்"
+  },
+  "email_subscriptions.submitted.lead": {
+    "source": "Check your inbox for an email to finish signing up for email updates.",
+    "message": "மின்னஞ்சல் புதுப்பிப்புகளுக்கான பதிவை முடிக்க, வந்துள்ள மின்னஞ்சலைப் பாருங்கள்."
+  },
+  "email_subscriptions.submitted.title": {
+    "source": "One more step",
+    "message": "மேலும் ஒரு படி"
+  },
+  "email_subscriptions.validation.email.blocked": {
+    "source": "Blocked email provider",
+    "message": "தடுக்கப்பட்ட மின்னஞ்சல் வழங்குநர்"
+  },
+  "email_subscriptions.validation.email.invalid": {
+    "source": "Invalid email address",
+    "message": "செல்லாத மின்னஞ்சல் முகவரி"
+  },
+  "empty_column.account_featured_self.no_collections_button": {
+    "source": "Create a collection",
+    "message": "தொகுப்பை உருவாக்கு"
+  },
+  "empty_column.account_featured_self.no_collections_hide_tab": {
+    "source": "Hide this tab instead",
+    "message": "அதற்குப் பதில் இந்தத் தாவலை மறை"
+  },
+  "empty_column.account_featured_self.showcase_accounts": {
+    "source": "Showcase your favorite accounts",
+    "message": "உங்களுக்குப் பிடித்த கணக்குகளைச் சிறப்பித்துக் காட்டுங்கள்"
+  },
+  "empty_column.account_featured_self.showcase_accounts_desc": {
+    "source": "Collections are curated lists of accounts to help others discover more of the Fediverse.",
+    "message": "தொகுப்புகள் என்பவை பிறர் ஃபெடிவெர்ஸைப் பற்றி மேலும் கண்டறிய உதவும் தேர்ந்தெடுத்த கணக்குகளின் பட்டியல்கள்."
+  },
+  "empty_column.account_featured_unknown.other": {
+    "source": "This account hasn’t featured anything yet.",
+    "message": "இந்தக் கணக்கு இன்னும் எதையும் சிறப்பித்துக் காட்டவில்லை."
+  },
+  "empty_column.account_featured.other": {
+    "source": "{acct} has not featured anything yet.",
+    "message": "{acct} இன்னும் எதையும் சிறப்பித்துக் காட்டவில்லை."
+  },
+  "empty_column.account_hides_collections": {
+    "source": "This user has chosen to not make this information available",
+    "message": "இந்தத் தகவலைப் பகிர வேண்டாம் என்று இப்பயனர் தேர்ந்தெடுத்துள்ளார்"
+  },
+  "empty_column.collections": {
+    "source": "{acct} has not created any collections yet.",
+    "message": "{acct} இன்னும் எந்தத் தொகுப்பையும் உருவாக்கவில்லை."
+  },
+  "empty_column.collections_self": {
+    "source": "You have not created any collections yet.",
+    "message": "நீங்கள் இன்னும் எந்தத் தொகுப்பையும் உருவாக்கவில்லை."
+  },
+  "empty_column.collections.featured_in": {
+    "source": "You have not been added to any collections yet.",
+    "message": "நீங்கள் இன்னும் எந்தத் தொகுப்பிலும் சேர்க்கப்படவில்லை."
+  },
+  "empty_column.collections.featured_in_undiscoverable": {
+    "source": "In order for people to add you to collections, you need to allow featuring in discovery experiences from <link>Preferences > Privacy and reach</link>",
+    "message": "பிறர் உங்களைத் தொகுப்புகளில் சேர்க்க, <link>விருப்பத்தேர்வுகள் > தனியுரிமையும் அணுகலும்</link> பகுதியில் கண்டறியும் அம்சங்களில் இடம்பெற அனுமதிக்கவும்"
+  },
+  "empty_column.direct": {
+    "source": "You don't have any private mentions yet. When you send or receive one, it will show up here.",
+    "message": "உங்களுக்கு இன்னும் தனிப்பட்ட குறிப்புகள் இல்லை. ஒன்றை அனுப்பும்போதோ பெறும்போதோ அது இங்கே தோன்றும்."
+  },
+  "empty_column.disabled_feed": {
+    "source": "This feed has been disabled by your server administrators.",
+    "message": "உங்கள் சேவையக நிர்வாகிகள் இந்த ஊட்டத்தை முடக்கியுள்ளனர்."
+  },
+  "empty_column.explore_statuses": {
+    "source": "Nothing is trending right now. Check back later!",
+    "message": "தற்போது எதுவும் பிரபலமாகவில்லை. பிறகு மீண்டும் பார்க்கவும்!"
+  },
+  "empty_column.favourited_statuses": {
+    "source": "You don't have any favorite posts yet. When you favorite one, it will show up here.",
+    "message": "உங்களிடம் இன்னும் விரும்பிய பதிவுகள் இல்லை. ஒரு பதிவை விரும்பியதும் அது இங்கே தோன்றும்."
+  },
+  "empty_column.favourites": {
+    "source": "No one has favorited this post yet. When someone does, they will show up here.",
+    "message": "இந்தப் பதிவை இதுவரை யாரும் விரும்பவில்லை. யாரேனும் விரும்பினால் அவர் இங்கே தோன்றுவார்."
+  },
+  "empty_column.followed_tags": {
+    "source": "You have not followed any hashtags yet. When you do, they will show up here.",
+    "message": "நீங்கள் இதுவரை எந்தக் குறிச்சொல்லையும் பின்தொடரவில்லை. பின்தொடரும்போது அவை இங்கே தோன்றும்."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up.",
+    "message": "உங்கள் முகப்புக் காலவரிசை காலியாக உள்ளது! மேலும் பலரைப் பின்தொடருங்கள்."
+  },
+  "empty_column.notification_requests": {
+    "source": "All clear! There is nothing here. When you receive new notifications, they will appear here according to your settings.",
+    "message": "இங்கு தற்போது எதுவும் இல்லை. புதிய அறிவிப்புகள் வரும்போது, உங்கள் அமைப்புகளுக்கு ஏற்ப அவை இங்கே தோன்றும்."
+  },
+  "empty_state.no_results": {
+    "source": "No results",
+    "message": "முடிவுகள் இல்லை"
+  },
+  "error.no_hashtag_feed_access": {
+    "source": "Join or log in to view and follow this hashtag.",
+    "message": "இந்தக் குறிச்சொல்லைப் பார்க்கவும் பின்தொடரவும் இணையுங்கள் அல்லது உள்நுழையுங்கள்."
+  },
+  "error.unexpected_crash.explanation_addons": {
+    "source": "This page could not be displayed correctly. This error is likely caused by a browser add-on or automatic translation tools.",
+    "message": "இந்தப் பக்கத்தைச் சரியாகக் காட்ட முடியவில்லை. உலாவி நீட்சி அல்லது தானியங்கி மொழிபெயர்ப்புக் கருவி இதற்குக் காரணமாக இருக்கலாம்."
+  },
+  "error.unexpected_crash.next_steps_addons": {
+    "source": "Try disabling them and refreshing the page. If that does not help, you may still be able to use Mastodon through a different browser or native app.",
+    "message": "அவற்றை முடக்கிவிட்டுப் பக்கத்தைப் புதுப்பிக்கவும். அது உதவவில்லையென்றால், வேறோர் உலாவி அல்லது செயலி வழியாக Mastodon ஐப் பயன்படுத்திப் பாருங்கள்."
+  },
+  "explore.suggested_follows": {
+    "source": "People",
+    "message": "நபர்கள்"
+  },
+  "explore.title": {
+    "source": "Trending",
+    "message": "பிரபலமானவை"
+  },
+  "featured_carousel.current": {
+    "source": "<sr>Post</sr> {current, number} / {max, number}",
+    "message": "<sr>பதிவு</sr> {current, number} / {max, number}"
+  },
+  "featured_carousel.header": {
+    "source": "{count, plural, one {Pinned Post} other {Pinned Posts}}",
+    "message": "{count, plural, one {பொருத்தப்பட்ட பதிவு} other {பொருத்தப்பட்ட பதிவுகள்}}"
+  },
+  "featured_carousel.slide": {
+    "source": "Post {current, number} of {max, number}",
+    "message": "{max, number} இல் {current, number} ஆம் பதிவு"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "featured_tags.suggestions": {
+    "source": "Lately you’ve posted about {items}. Add these as featured hashtags?",
+    "message": "அண்மையில் {items} பற்றி பதிவிட்டுள்ளீர்கள். இவற்றைச் சிறப்புக் குறிச்சொற்களாகச் சேர்க்கவா?"
+  },
+  "featured_tags.suggestions.add": {
+    "source": "Add",
+    "message": "சேர்"
+  },
+  "featured_tags.suggestions.added": {
+    "source": "Manage your featured hashtags at any time under <link>Edit Profile > Featured hashtags</link>.",
+    "message": "உங்கள் சிறப்புக் குறிச்சொற்களை <link>சுயவிவரத்தைத் திருத்து > சிறப்புக் குறிச்சொற்கள்</link> பகுதியில் எந்த நேரத்திலும் நிர்வகிக்கலாம்."
+  },
+  "featured_tags.suggestions.dismiss": {
+    "source": "No thanks",
+    "message": "வேண்டாம், நன்றி"
+  },
+  "filter_modal.added.context_mismatch_explanation": {
+    "source": "This filter category does not apply to the context in which you have accessed this post. If you want the post to be filtered in this context too, you will have to edit the filter.",
+    "message": "இந்தப் பதிவை நீங்கள் அணுகிய சூழலுக்கு இந்த வடிகட்டி வகை பொருந்தாது. இச்சூழலிலும் பதிவை வடிகட்ட விரும்பினால், வடிகட்டியைத் திருத்த வேண்டும்."
+  },
+  "filter_modal.added.context_mismatch_title": {
+    "source": "Context mismatch!",
+    "message": "சூழல் பொருந்தவில்லை!"
+  },
+  "filter_modal.added.expired_explanation": {
+    "source": "This filter category has expired, you will need to change the expiration date for it to apply.",
+    "message": "இந்த வடிகட்டி வகை காலாவதியாகிவிட்டது. மீண்டும் பொருந்த அதன் காலாவதி நாளை மாற்றவும்."
+  },
+  "filter_modal.added.expired_title": {
+    "source": "Expired filter!",
+    "message": "வடிகட்டி காலாவதியாகிவிட்டது!"
+  },
+  "filter_modal.added.review_and_configure": {
+    "source": "To review and further configure this filter category, go to the {settings_link}.",
+    "message": "இவ்வடிகட்டி வகையைப் பார்க்கவும் மேலும் அமைக்கவும் {settings_link} என்பதற்குச் செல்லவும்."
+  },
+  "filter_modal.added.review_and_configure_title": {
+    "source": "Filter settings",
+    "message": "வடிகட்டி அமைப்புகள்"
+  },
+  "filter_modal.added.settings_link": {
+    "source": "settings page",
+    "message": "அமைப்புகள் பக்கம்"
+  },
+  "filter_modal.added.short_explanation": {
+    "source": "This post has been added to the following filter category: {title}.",
+    "message": "இந்தப் பதிவு பின்வரும் வடிகட்டி வகையில் சேர்க்கப்பட்டுள்ளது: {title}."
+  },
+  "filter_modal.added.title": {
+    "source": "Filter added!",
+    "message": "வடிகட்டி சேர்க்கப்பட்டது!"
+  },
+  "filter_modal.select_filter.context_mismatch": {
+    "source": "does not apply to this context",
+    "message": "இந்தச் சூழலுக்குப் பொருந்தாது"
+  },
+  "filter_modal.select_filter.expired": {
+    "source": "expired",
+    "message": "காலாவதியானது"
+  },
+  "filter_modal.select_filter.prompt_new": {
+    "source": "New category: {name}",
+    "message": "புதிய வகை: {name}"
+  },
+  "filter_modal.select_filter.search": {
+    "source": "Search or create",
+    "message": "தேடவும் அல்லது உருவாக்கவும்"
+  },
+  "filter_modal.select_filter.subtitle": {
+    "source": "Use an existing category or create a new one",
+    "message": "ஏற்கெனவே உள்ள வகையைப் பயன்படுத்தவும் அல்லது புதிதாக உருவாக்கவும்"
+  },
+  "filter_modal.select_filter.title": {
+    "source": "Filter this post",
+    "message": "இந்தப் பதிவை வடிகட்டு"
+  },
+  "filter_modal.title.status": {
+    "source": "Filter a post",
+    "message": "ஒரு பதிவை வடிகட்டு"
+  },
+  "filter_warning.matches_filter": {
+    "source": "Matches filter “<span>{title}</span>”",
+    "message": "“<span>{title}</span>” வடிகட்டியுடன் பொருந்துகிறது"
+  },
+  "filtered_notifications_banner.pending_requests": {
+    "source": "From {count, plural, =0 {no one} one {one person} other {# people}} you may know",
+    "message": "உங்களுக்குத் தெரிந்திருக்கக்கூடிய {count, plural, =0 {எவரிடமிருந்தும் இல்லை} one {ஒருவரிடமிருந்து} other {# பேரிடமிருந்து}}"
+  },
+  "filtered_notifications_banner.title": {
+    "source": "Filtered notifications",
+    "message": "வடிகட்டிய அறிவிப்புகள்"
+  },
+  "firehose.all": {
+    "source": "All",
+    "message": "அனைத்தும்"
+  },
+  "firehose.local": {
+    "source": "This server",
+    "message": "இந்தச் சேவையகம்"
+  },
+  "firehose.remote": {
+    "source": "Other servers",
+    "message": "பிற சேவையகங்கள்"
+  },
+  "follow_suggestions.curated_suggestion": {
+    "source": "Staff pick",
+    "message": "குழுவின் தேர்வு"
+  },
+  "follow_suggestions.dismiss": {
+    "source": "Don't show again",
+    "message": "மீண்டும் காட்ட வேண்டாம்"
+  },
+  "follow_suggestions.featured_longer": {
+    "source": "Hand-picked by the {domain} team",
+    "message": "{domain} குழு நேரடியாகத் தேர்ந்தெடுத்தது"
+  },
+  "follow_suggestions.friends_of_friends_longer": {
+    "source": "Popular among people you follow",
+    "message": "நீங்கள் பின்தொடர்வோரிடையே பிரபலமானது"
+  },
+  "follow_suggestions.hints.featured": {
+    "source": "This profile has been hand-picked by the {domain} team.",
+    "message": "இந்தச் சுயவிவரத்தை {domain} குழு நேரடியாகத் தேர்ந்தெடுத்தது."
+  },
+  "follow_suggestions.hints.friends_of_friends": {
+    "source": "This profile is popular among the people you follow.",
+    "message": "நீங்கள் பின்தொடர்வோரிடையே இந்தச் சுயவிவரம் பிரபலமாக உள்ளது."
+  },
+  "follow_suggestions.hints.most_followed": {
+    "source": "This profile is one of the most followed on {domain}.",
+    "message": "{domain} சேவையகத்தில் அதிகம் பின்தொடரப்படும் சுயவிவரங்களில் இதுவும் ஒன்று."
+  },
+  "follow_suggestions.hints.most_interactions": {
+    "source": "This profile has been recently getting a lot of attention on {domain}.",
+    "message": "அண்மையில் {domain} சேவையகத்தில் இந்தச் சுயவிவரம் அதிகக் கவனம் பெற்று வருகிறது."
+  },
+  "follow_suggestions.hints.similar_to_recently_followed": {
+    "source": "This profile is similar to the profiles you have most recently followed.",
+    "message": "அண்மையில் நீங்கள் பின்தொடர்ந்த சுயவிவரங்களைப் போலவே இந்தச் சுயவிவரமும் உள்ளது."
+  },
+  "follow_suggestions.personalized_suggestion": {
+    "source": "Personalized suggestion",
+    "message": "உங்களுக்கான பரிந்துரை"
+  },
+  "follow_suggestions.popular_suggestion": {
+    "source": "Popular suggestion",
+    "message": "பிரபலமான பரிந்துரை"
+  },
+  "follow_suggestions.popular_suggestion_longer": {
+    "source": "Popular on {domain}",
+    "message": "{domain} சேவையகத்தில் பிரபலமானது"
+  },
+  "follow_suggestions.similar_to_recently_followed_longer": {
+    "source": "Similar to profiles you recently followed",
+    "message": "அண்மையில் பின்தொடர்ந்த சுயவிவரங்களைப் போன்றது"
+  },
+  "follow_suggestions.view_all": {
+    "source": "View all",
+    "message": "அனைத்தையும் காண்க"
+  },
+  "follow_suggestions.who_to_follow": {
+    "source": "Who to follow",
+    "message": "யாரைப் பின்தொடரலாம்"
+  },
+  "followed_tags": {
+    "source": "Followed hashtags",
+    "message": "பின்தொடரும் குறிச்சொற்கள்"
+  },
+  "followers.hide_other_followers": {
+    "source": "This user has chosen to not make their other followers visible",
+    "message": "தம்மைப் பின்தொடரும் மற்றவர்களைப் பிறருக்குக் காட்ட வேண்டாம் என இப்பயனர் தேர்ந்தெடுத்துள்ளார்"
+  },
+  "followers.title": {
+    "source": "Following {name}",
+    "message": "{name} அவர்களைப் பின்தொடர்பவர்கள்"
+  },
+  "following.hide_other_following": {
+    "source": "This user has chosen to not make the rest of who they follow visible",
+    "message": "தாம் பின்தொடரும் மற்றவர்களைப் பிறருக்குக் காட்ட வேண்டாம் என இப்பயனர் தேர்ந்தெடுத்துள்ளார்"
+  },
+  "following.title": {
+    "source": "Followed by {name}",
+    "message": "{name} பின்தொடர்பவர்கள்"
+  },
+  "footer.about": {
+    "source": "About",
+    "message": "பற்றி"
+  },
+  "footer.about_mastodon": {
+    "source": "About Mastodon",
+    "message": "Mastodon பற்றி"
+  },
+  "footer.about_server": {
+    "source": "About {domain}",
+    "message": "{domain} பற்றி"
+  },
+  "footer.about_this_server": {
+    "source": "About",
+    "message": "பற்றி"
+  },
+  "footer.directory": {
+    "source": "Profiles directory",
+    "message": "சுயவிவர அடைவு"
+  },
+  "footer.get_app": {
+    "source": "Get the app",
+    "message": "செயலியைப் பெறுக"
+  },
+  "footer.keyboard_shortcuts": {
+    "source": "Keyboard shortcuts",
+    "message": "விசைப்பலகைக் குறுக்குவழிகள்"
+  },
+  "footer.privacy_policy": {
+    "source": "Privacy policy",
+    "message": "தனியுரிமைக் கொள்கை"
+  },
+  "footer.source_code": {
+    "source": "View source code",
+    "message": "மூலக் குறியீட்டைக் காண்க"
+  },
+  "footer.status": {
+    "source": "Status",
+    "message": "செயல்பாட்டு நிலை"
+  },
+  "footer.terms_of_service": {
+    "source": "Terms of service",
+    "message": "சேவை விதிமுறைகள்"
+  },
+  "form_error.blank": {
+    "source": "Field cannot be blank.",
+    "message": "புலம் காலியாக இருக்கக்கூடாது."
+  },
+  "form_field.optional": {
+    "source": "(optional)",
+    "message": "(விருப்பத்தேர்வு)"
+  },
+  "hashtag.admin_moderation": {
+    "source": "Open moderation interface for #{name}",
+    "message": "#{name} குறிச்சொல்லின் மட்டுப்படுத்தல் இடைமுகத்தைத் திற"
+  },
+  "hashtag.browse": {
+    "source": "Browse posts in #{hashtag}",
+    "message": "#{hashtag} குறிச்சொல்லிலுள்ள பதிவுகளைப் பார்"
+  },
+  "hashtag.browse_from_account": {
+    "source": "Browse posts from @{name} in #{hashtag}",
+    "message": "#{hashtag} குறிச்சொல்லில் @{name} அவர்களின் பதிவுகளைப் பார்"
+  },
+  "hashtag.counter_by_accounts": {
+    "source": "{count, plural, one {{counter} participant} other {{counter} participants}}",
+    "message": "{count, plural, one {{counter} பங்கேற்பாளர்} other {{counter} பங்கேற்பாளர்கள்}}"
+  },
+  "hashtag.counter_by_uses": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}}",
+    "message": "{count, plural, one {{counter} பதிவு} other {{counter} பதிவுகள்}}"
+  },
+  "hashtag.counter_by_uses_today": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}} today",
+    "message": "இன்று {count, plural, one {{counter} பதிவு} other {{counter} பதிவுகள்}}"
+  },
+  "hashtag.feature": {
+    "source": "Feature on profile",
+    "message": "சுயவிவரத்தில் சிறப்பித்துக் காட்டு"
+  },
+  "hashtag.follow": {
+    "source": "Follow hashtag",
+    "message": "குறிச்சொல்லைப் பின்தொடர்"
+  },
+  "hashtag.mute": {
+    "source": "Mute #{hashtag}",
+    "message": "#{hashtag} குறிச்சொல்லை ஒலியடக்கு"
+  },
+  "hashtag.unfeature": {
+    "source": "Don't feature on profile",
+    "message": "சுயவிவரத்தில் சிறப்பித்துக் காட்டாதே"
+  },
+  "hashtag.unfollow": {
+    "source": "Unfollow hashtag",
+    "message": "குறிச்சொல்லைப் பின்தொடர்வதை நிறுத்து"
+  },
+  "hashtags.and_other": {
+    "source": "…and {count, plural, other {# more}}",
+    "message": "…மேலும் {count, plural, other {#}}"
+  },
+  "hints.profiles.followers_may_be_missing": {
+    "source": "Followers for this profile may be missing.",
+    "message": "இந்தச் சுயவிவரத்தைப் பின்தொடரும் சிலர் விடுபட்டிருக்கலாம்."
+  },
+  "hints.profiles.follows_may_be_missing": {
+    "source": "Follows for this profile may be missing.",
+    "message": "இந்தச் சுயவிவரம் பின்தொடரும் சிலர் விடுபட்டிருக்கலாம்."
+  },
+  "hints.profiles.posts_may_be_missing": {
+    "source": "Some posts from this profile may be missing.",
+    "message": "இந்தச் சுயவிவரத்தின் சில பதிவுகள் விடுபட்டிருக்கலாம்."
+  },
+  "hints.profiles.see_more_followers": {
+    "source": "See more followers on {domain}",
+    "message": "{domain} சேவையகத்தில் மேலும் பின்தொடர்பவர்களைக் காண்க"
+  },
+  "hints.profiles.see_more_follows": {
+    "source": "See more follows on {domain}",
+    "message": "{domain} சேவையகத்தில் பின்தொடரும் மேலும் பலரைக் காண்க"
+  },
+  "hints.profiles.see_more_posts": {
+    "source": "See more posts on {domain}",
+    "message": "{domain} சேவையகத்தில் மேலும் பதிவுகளைக் காண்க"
+  },
+  "home.column_settings.show_quotes": {
+    "source": "Show quotes",
+    "message": "மேற்கோள்களைக் காட்டு"
+  },
+  "home.pending_critical_update.body": {
+    "source": "Please update your Mastodon server as soon as possible!",
+    "message": "உங்கள் Mastodon சேவையகத்தை விரைவில் புதுப்பிக்கவும்!"
+  },
+  "home.pending_critical_update.link": {
+    "source": "See updates",
+    "message": "புதுப்பிப்புகளைக் காண்க"
+  },
+  "home.pending_critical_update.title": {
+    "source": "Critical security update available!",
+    "message": "முக்கியமான பாதுகாப்புப் புதுப்பிப்பு கிடைக்கிறது!"
+  },
+  "ignore_notifications_modal.bots_title": {
+    "source": "Ignore notifications from bots?",
+    "message": "தானியங்குக் கணக்குகளின் அறிவிப்புகளைப் புறக்கணிக்கவா?"
+  },
+  "ignore_notifications_modal.disclaimer": {
+    "source": "Mastodon cannot inform users that you've ignored their notifications. Ignoring notifications will not stop the messages themselves from being sent.",
+    "message": "நீங்கள் அவர்களின் அறிவிப்புகளைப் புறக்கணித்ததை Mastodon பயனர்களுக்குத் தெரிவிக்க முடியாது. அறிவிப்புகளைப் புறக்கணிப்பதால் செய்திகள் அனுப்பப்படுவது நிற்காது."
+  },
+  "ignore_notifications_modal.filter_instead": {
+    "source": "Filter instead",
+    "message": "அதற்குப் பதில் வடிகட்டு"
+  },
+  "ignore_notifications_modal.filter_to_act_users": {
+    "source": "You'll still be able to accept, reject, or report users",
+    "message": "பயனர்களை ஏற்கவோ, நிராகரிக்கவோ, புகாரளிக்கவோ உங்களால் தொடர்ந்து முடியும்"
+  },
+  "ignore_notifications_modal.filter_to_avoid_confusion": {
+    "source": "Filtering helps avoid potential confusion",
+    "message": "வடிகட்டுதல் குழப்பத்தைத் தவிர்க்க உதவும்"
+  },
+  "ignore_notifications_modal.filter_to_review_separately": {
+    "source": "You can review filtered notifications separately",
+    "message": "வடிகட்டிய அறிவிப்புகளைத் தனியாகப் பார்க்கலாம்"
+  },
+  "ignore_notifications_modal.ignore": {
+    "source": "Ignore notifications",
+    "message": "அறிவிப்புகளைப் புறக்கணி"
+  },
+  "ignore_notifications_modal.limited_accounts_title": {
+    "source": "Ignore notifications from moderated accounts?",
+    "message": "மட்டுப்படுத்தப்பட்ட கணக்குகளின் அறிவிப்புகளைப் புறக்கணிக்கவா?"
+  },
+  "ignore_notifications_modal.new_accounts_title": {
+    "source": "Ignore notifications from new accounts?",
+    "message": "புதிய கணக்குகளின் அறிவிப்புகளைப் புறக்கணிக்கவா?"
+  },
+  "ignore_notifications_modal.not_followers_title": {
+    "source": "Ignore notifications from people not following you?",
+    "message": "உங்களைப் பின்தொடராதவர்களின் அறிவிப்புகளைப் புறக்கணிக்கவா?"
+  },
+  "ignore_notifications_modal.not_following_title": {
+    "source": "Ignore notifications from people you don't follow?",
+    "message": "நீங்கள் பின்தொடராதவர்களின் அறிவிப்புகளைப் புறக்கணிக்கவா?"
+  },
+  "ignore_notifications_modal.private_mentions_title": {
+    "source": "Ignore notifications from unsolicited Private Mentions?",
+    "message": "நீங்கள் கேட்காமலே வரும் தனிப்பட்ட குறிப்புகளின் அறிவிப்புகளைப் புறக்கணிக்கவா?"
+  },
+  "info_button.label": {
+    "source": "Help",
+    "message": "உதவி"
+  },
+  "info_button.what_is_alt_text": {
+    "source": "<h1>What is alt text?</h1> <p>Alt text provides image descriptions for people with vision impairments, low-bandwidth connections, or those seeking extra context.</p> <p>You can improve accessibility and understanding for everyone by writing clear, concise, and objective alt text.</p> <ul> <li>Capture important elements</li> <li>Summarize text in images</li> <li>Use regular sentence structure</li> <li>Avoid redundant information</li> <li>Focus on trends and key findings in complex visuals (like diagrams or maps)</li> </ul>",
+    "message": "<h1>மாற்று உரை என்றால் என்ன?</h1> <p>பார்வைக் குறைபாடுள்ளவர்கள், குறைந்த அலைவரிசை இணைப்பைப் பயன்படுத்துவோர், கூடுதல் சூழலை நாடுவோர் ஆகியோருக்குப் படங்களை மாற்று உரை விவரிக்கிறது.</p> <p>தெளிவான, சுருக்கமான, புறநிலையான மாற்று உரையை எழுதுவதன் மூலம் உள்ளடக்கம் அனைவரும் அணுகவும் புரிந்துகொள்ளவும் உதவலாம்.</p> <ul> <li>முக்கிய அம்சங்களை விவரிக்கவும்</li> <li>படங்களில் உள்ள உரையைச் சுருக்கவும்</li> <li>வழக்கமான வாக்கிய அமைப்பைப் பயன்படுத்தவும்</li> <li>தேவையற்ற தகவலைத் தவிர்க்கவும்</li> <li>வரைபடங்கள் அல்லது வரைபுருக்கள் போன்ற சிக்கலான காட்சிகளில் போக்குகளையும் முக்கியக் கண்டுபிடிப்புகளையும் முன்னிலைப்படுத்தவும்</li> </ul>"
+  },
+  "interaction_modal.action": {
+    "source": "To interact with {name}'s post, you need to sign into your account on whatever Mastodon server you use.",
+    "message": "{name} அவர்களின் பதிவுடன் தொடர்புகொள்ள, நீங்கள் பயன்படுத்தும் Mastodon சேவையகத்தில் உங்கள் கணக்கில் உள்நுழைய வேண்டும்."
+  },
+  "interaction_modal.action_follow": {
+    "source": "To follow {name}, you need to sign into your account on whatever Mastodon server you use.",
+    "message": "{name} அவர்களைப் பின்தொடர, நீங்கள் பயன்படுத்தும் Mastodon சேவையகத்தில் உங்கள் கணக்கில் உள்நுழைய வேண்டும்."
+  },
+  "interaction_modal.go": {
+    "source": "Go",
+    "message": "செல்"
+  },
+  "interaction_modal.no_account_yet": {
+    "source": "Don't have an account yet?",
+    "message": "இன்னும் கணக்கு இல்லையா?"
+  },
+  "interaction_modal.on_another_server": {
+    "source": "On a different server",
+    "message": "வேறொரு சேவையகத்தில்"
+  },
+  "interaction_modal.on_this_server": {
+    "source": "On this server",
+    "message": "இந்தச் சேவையகத்தில்"
+  },
+  "interaction_modal.title": {
+    "source": "Sign in to continue",
+    "message": "தொடர உள்நுழையவும்"
+  },
+  "interaction_modal.username_prompt": {
+    "source": "E.g. {example}",
+    "message": "எ.கா. {example}"
+  },
+  "keyboard_shortcuts.direct": {
+    "source": "Open private mentions column",
+    "message": "தனிப்பட்ட குறிப்புகள் நெடுவரிசையைத் திற"
+  },
+  "keyboard_shortcuts.explore": {
+    "source": "Open trending timeline",
+    "message": "பிரபலமானவற்றின் காலவரிசையைத் திற"
+  },
+  "keyboard_shortcuts.favourite": {
+    "source": "Favorite post",
+    "message": "பதிவை விரும்பு"
+  },
+  "keyboard_shortcuts.favourites": {
+    "source": "Open favorites list",
+    "message": "விருப்பப் பட்டியலைத் திற"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.backspace": {
+    "source": "Backspace",
+    "message": "Backspace"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Enter"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "keyboard_shortcuts.keys.page_down": {
+    "source": "Page Down",
+    "message": "Page Down"
+  },
+  "keyboard_shortcuts.keys.page_up": {
+    "source": "Page Up",
+    "message": "Page Up"
+  },
+  "keyboard_shortcuts.load_more": {
+    "source": "Focus \"Load more\" button",
+    "message": "“மேலும் ஏற்று” பொத்தானுக்குக் கவனத்தை நகர்த்து"
+  },
+  "keyboard_shortcuts.quote": {
+    "source": "Quote post",
+    "message": "பதிவை மேற்கோள் காட்டு"
+  },
+  "keyboard_shortcuts.top": {
+    "source": "Move to top of list",
+    "message": "பட்டியலின் தொடக்கத்துக்குச் செல்"
+  },
+  "keyboard_shortcuts.translate": {
+    "source": "Translate a post",
+    "message": "ஒரு பதிவை மொழிபெயர்"
+  },
+  "learn_more_link.got_it": {
+    "source": "Got it",
+    "message": "புரிந்தது"
+  },
+  "learn_more_link.learn_more": {
+    "source": "Learn more",
+    "message": "மேலும் அறிக"
+  },
+  "lightbox.zoom_in": {
+    "source": "Zoom to actual size",
+    "message": "உண்மையான அளவுக்குப் பெரிதாக்கு"
+  },
+  "lightbox.zoom_out": {
+    "source": "Zoom to fit",
+    "message": "அடங்கும் அளவுக்கு மாற்று"
+  },
+  "limited_account_hint.action": {
+    "source": "Show profile anyway",
+    "message": "இருப்பினும் சுயவிவரத்தைக் காட்டு"
+  },
+  "limited_account_hint.title": {
+    "source": "This profile or server has been hidden by the moderators of {domain}.",
+    "message": "இந்தச் சுயவிவரம் அல்லது சேவையகத்தை {domain} மட்டுப்படுத்துநர்கள் மறைத்துள்ளனர்."
+  },
+  "link_preview.author": {
+    "source": "By {name}",
+    "message": "{name} எழுதியது"
+  },
+  "link_preview.more_from_author": {
+    "source": "More from {name}",
+    "message": "{name} அவர்களிடமிருந்து மேலும்"
+  },
+  "link_preview.shares": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}}",
+    "message": "{count, plural, one {{counter} பதிவு} other {{counter} பதிவுகள்}}"
+  },
+  "lists.add_member": {
+    "source": "Add",
+    "message": "சேர்"
+  },
+  "lists.add_to_list": {
+    "source": "Add to list",
+    "message": "பட்டியலில் சேர்"
+  },
+  "lists.add_to_lists": {
+    "source": "Add {name} to lists",
+    "message": "{name} அவர்களைப் பட்டியல்களில் சேர்"
+  },
+  "lists.create": {
+    "source": "Create",
+    "message": "உருவாக்கு"
+  },
+  "lists.create_a_list_to_organize": {
+    "source": "Create a new list to organize your Home feed",
+    "message": "உங்கள் முகப்பு ஊட்டத்தை ஒழுங்கமைக்கப் புதிய பட்டியலை உருவாக்கவும்"
+  },
+  "lists.create_list": {
+    "source": "Create list",
+    "message": "பட்டியலை உருவாக்கு"
+  },
+  "lists.done": {
+    "source": "Done",
+    "message": "முடிந்தது"
+  },
+  "lists.exclusive": {
+    "source": "Hide members in Home",
+    "message": "முகப்பில் உறுப்பினர்களை மறை"
+  },
+  "lists.exclusive_hint": {
+    "source": "If someone is on this list, hide them in your Home feed to avoid seeing their posts twice.",
+    "message": "யாராவது இந்தப் பட்டியலில் இருந்தால், அவர்களின் பதிவுகளை இருமுறை பார்ப்பதைத் தவிர்க்க முகப்பு ஊட்டத்தில் அவரை மறைக்கவும்."
+  },
+  "lists.find_users_to_add": {
+    "source": "Find users to add",
+    "message": "சேர்க்க வேண்டிய பயனர்களைத் தேடு"
+  },
+  "lists.list_members_count": {
+    "source": "{count, plural, one {# member} other {# members}}",
+    "message": "{count, plural, one {# உறுப்பினர்} other {# உறுப்பினர்கள்}}"
+  },
+  "lists.list_name": {
+    "source": "List name",
+    "message": "பட்டியல் பெயர்"
+  },
+  "lists.new_list_name": {
+    "source": "New list name",
+    "message": "புதிய பட்டியல் பெயர்"
+  },
+  "lists.no_lists_yet": {
+    "source": "No lists yet.",
+    "message": "இன்னும் பட்டியல்கள் எதுவும் இல்லை."
+  },
+  "lists.no_members_yet": {
+    "source": "No members yet.",
+    "message": "இன்னும் உறுப்பினர்கள் எவரும் இல்லை."
+  },
+  "lists.no_results_found": {
+    "source": "No results found.",
+    "message": "முடிவுகள் எதுவும் கிடைக்கவில்லை."
+  },
+  "lists.remove_member": {
+    "source": "Remove",
+    "message": "நீக்கு"
+  },
+  "lists.replies_policy.followed": {
+    "source": "Any followed user",
+    "message": "பின்தொடரும் எந்தப் பயனரும்"
+  },
+  "lists.replies_policy.list": {
+    "source": "Members of the list",
+    "message": "பட்டியல் உறுப்பினர்கள்"
+  },
+  "lists.replies_policy.none": {
+    "source": "No one",
+    "message": "எவரும் இல்லை"
+  },
+  "lists.save": {
+    "source": "Save",
+    "message": "சேமி"
+  },
+  "lists.search": {
+    "source": "Search",
+    "message": "தேடு"
+  },
+  "lists.show_replies_to": {
+    "source": "Include replies from list members to",
+    "message": "பட்டியல் உறுப்பினர்கள் இவர்களுக்கு அளிக்கும் பதில்களைச் சேர்"
+  },
+  "loading_indicator.label": {
+    "source": "Loading…",
+    "message": "ஏற்றப்படுகிறது…"
+  },
+  "media_gallery.hide": {
+    "source": "Hide",
+    "message": "மறை"
+  },
+  "moved_to_account_banner.text": {
+    "source": "Your account {disabledAccount} is currently disabled because you moved to {movedToAccount}.",
+    "message": "நீங்கள் {movedToAccount} கணக்கிற்கு மாறிவிட்டதால் உங்கள் {disabledAccount} கணக்கு தற்போது முடக்கப்பட்டுள்ளது."
+  },
+  "mute_modal.hide_from_notifications": {
+    "source": "Hide from notifications",
+    "message": "அறிவிப்புகளிலிருந்து மறை"
+  },
+  "mute_modal.hide_options": {
+    "source": "Hide options",
+    "message": "விருப்பங்களை மறை"
+  },
+  "mute_modal.indefinite": {
+    "source": "Until I unmute them",
+    "message": "நானே ஒலியடக்கத்தை நீக்கும் வரை"
+  },
+  "mute_modal.show_options": {
+    "source": "Show options",
+    "message": "விருப்பங்களைக் காட்டு"
+  },
+  "mute_modal.they_can_mention_and_follow": {
+    "source": "They can mention and follow you, but you won't see them.",
+    "message": "அவர்களால் உங்களைக் குறிப்பிடவும் பின்தொடரவும் முடியும். அவர்களை நீங்கள் பார்க்க மாட்டீர்கள்."
+  },
+  "mute_modal.they_wont_know": {
+    "source": "They won't know they've been muted.",
+    "message": "தாங்கள் ஒலியடக்கப்பட்டதை அவர்கள் அறிய மாட்டார்கள்."
+  },
+  "mute_modal.title": {
+    "source": "Mute user?",
+    "message": "பயனரை ஒலியடக்கவா?"
+  },
+  "mute_modal.you_wont_see_mentions": {
+    "source": "You won't see posts that mention them.",
+    "message": "அவர்களைக் குறிப்பிடும் பதிவுகளை நீங்கள் பார்க்க மாட்டீர்கள்."
+  },
+  "mute_modal.you_wont_see_posts": {
+    "source": "They can still see your posts, but you won't see theirs.",
+    "message": "அவர்கள் உங்கள் பதிவுகளைத் தொடர்ந்து பார்க்கலாம். அவர்களுடைய பதிவுகள் உங்களுக்குத் தெரியாது."
+  },
+  "navigation_bar.about": {
+    "source": "About",
+    "message": "பற்றி"
+  },
+  "navigation_bar.account_settings": {
+    "source": "Password and security",
+    "message": "கடவுச்சொல்லும் பாதுகாப்பும்"
+  },
+  "navigation_bar.administration": {
+    "source": "Administration",
+    "message": "நிர்வாகம்"
+  },
+  "navigation_bar.advanced_interface": {
+    "source": "Open in advanced web interface",
+    "message": "மேம்பட்ட இணைய இடைமுகத்தில் திற"
+  },
+  "navigation_bar.automated_deletion": {
+    "source": "Automated post deletion",
+    "message": "தானியங்கிப் பதிவு நீக்கம்"
+  },
+  "navigation_bar.collections": {
+    "source": "Collections",
+    "message": "தொகுப்புகள்"
+  },
+  "navigation_bar.direct": {
+    "source": "Private mentions",
+    "message": "தனிப்பட்ட குறிப்புகள்"
+  },
+  "navigation_bar.favourites": {
+    "source": "Favorites",
+    "message": "விருப்பங்கள்"
+  },
+  "navigation_bar.followed_tags": {
+    "source": "Followed hashtags",
+    "message": "பின்தொடரும் குறிச்சொற்கள்"
+  },
+  "navigation_bar.import_export": {
+    "source": "Import and export",
+    "message": "இறக்குமதியும் ஏற்றுமதியும்"
+  },
+  "navigation_bar.live_feed_local": {
+    "source": "Live feed (local)",
+    "message": "நேரலை ஊட்டம் (உள்ளூர்)"
+  },
+  "navigation_bar.live_feed_public": {
+    "source": "Live feed (public)",
+    "message": "நேரலை ஊட்டம் (பொது)"
+  },
+  "navigation_bar.main": {
+    "source": "Main",
+    "message": "முதன்மை"
+  },
+  "navigation_bar.moderation": {
+    "source": "Moderation",
+    "message": "மட்டுப்படுத்தல்"
+  },
+  "navigation_bar.more": {
+    "source": "More",
+    "message": "மேலும்"
+  },
+  "navigation_bar.opened_in_classic_interface": {
+    "source": "Posts, accounts, and other specific pages are opened by default in the classic web interface.",
+    "message": "பதிவுகள், கணக்குகள் மற்றும் பிற குறிப்பிட்ட பக்கங்கள் இயல்பாக வழக்கமான இணைய இடைமுகத்தில் திறக்கும்."
+  },
+  "navigation_bar.privacy_and_reach": {
+    "source": "Privacy and reach",
+    "message": "தனியுரிமையும் அணுகலும்"
+  },
+  "navigation_bar.search": {
+    "source": "Search",
+    "message": "தேடு"
+  },
+  "navigation_bar.search_trends": {
+    "source": "Search / Trending",
+    "message": "தேடல் / பிரபலமானவை"
+  },
+  "navigation_panel.collapse_followed_tags": {
+    "source": "Collapse followed hashtags menu",
+    "message": "பின்தொடரும் குறிச்சொற்களின் பட்டியைச் சுருக்கு"
+  },
+  "navigation_panel.collapse_lists": {
+    "source": "Collapse list menu",
+    "message": "பட்டியல்களின் பட்டியைச் சுருக்கு"
+  },
+  "navigation_panel.expand_followed_tags": {
+    "source": "Expand followed hashtags menu",
+    "message": "பின்தொடரும் குறிச்சொற்களின் பட்டியை விரி"
+  },
+  "navigation_panel.expand_lists": {
+    "source": "Expand list menu",
+    "message": "பட்டியல்களின் பட்டியை விரி"
+  },
+  "notification_requests.accept": {
+    "source": "Accept",
+    "message": "ஏற்கவும்"
+  },
+  "notification_requests.accept_multiple": {
+    "source": "{count, plural, one {Accept # request…} other {Accept # requests…}}",
+    "message": "{count, plural, one {# கோரிக்கையை ஏற்கவும்…} other {# கோரிக்கைகளை ஏற்கவும்…}}"
+  },
+  "notification_requests.confirm_accept_multiple.button": {
+    "source": "{count, plural, one {Accept request} other {Accept requests}}",
+    "message": "{count, plural, one {கோரிக்கையை ஏற்கவும்} other {கோரிக்கைகளை ஏற்கவும்}}"
+  },
+  "notification_requests.confirm_accept_multiple.message": {
+    "source": "You are about to accept {count, plural, one {one notification request} other {# notification requests}}. Are you sure you want to proceed?",
+    "message": "{count, plural, one {ஓர் அறிவிப்புக் கோரிக்கையை} other {# அறிவிப்புக் கோரிக்கைகளை}} ஏற்கவிருக்கிறீர்கள். தொடர விரும்புகிறீர்களா?"
+  },
+  "notification_requests.confirm_accept_multiple.title": {
+    "source": "Accept notification requests?",
+    "message": "அறிவிப்புக் கோரிக்கைகளை ஏற்கவா?"
+  },
+  "notification_requests.confirm_dismiss_multiple.button": {
+    "source": "{count, plural, one {Dismiss request} other {Dismiss requests}}",
+    "message": "{count, plural, one {கோரிக்கையை நிராகரி} other {கோரிக்கைகளை நிராகரி}}"
+  },
+  "notification_requests.confirm_dismiss_multiple.message": {
+    "source": "You are about to dismiss {count, plural, one {one notification request} other {# notification requests}}. You won't be able to easily access {count, plural, one {it} other {them}} again. Are you sure you want to proceed?",
+    "message": "{count, plural, one {ஓர் அறிவிப்புக் கோரிக்கையை} other {# அறிவிப்புக் கோரிக்கைகளை}} நிராகரிக்கவிருக்கிறீர்கள். {count, plural, one {அதை} other {அவற்றை}} மீண்டும் எளிதாக அணுக முடியாது. தொடர விரும்புகிறீர்களா?"
+  },
+  "notification_requests.confirm_dismiss_multiple.title": {
+    "source": "Dismiss notification requests?",
+    "message": "அறிவிப்புக் கோரிக்கைகளை நிராகரிக்கவா?"
+  },
+  "notification_requests.dismiss": {
+    "source": "Dismiss",
+    "message": "நிராகரி"
+  },
+  "notification_requests.dismiss_multiple": {
+    "source": "{count, plural, one {Dismiss # request…} other {Dismiss # requests…}}",
+    "message": "{count, plural, one {# கோரிக்கையை நிராகரி…} other {# கோரிக்கைகளை நிராகரி…}}"
+  },
+  "notification_requests.edit_selection": {
+    "source": "Edit",
+    "message": "தொகு"
+  },
+  "notification_requests.exit_selection": {
+    "source": "Done",
+    "message": "முடிந்தது"
+  },
+  "notification_requests.explainer_for_limited_account": {
+    "source": "Notifications from this account have been filtered because the account has been limited by a moderator.",
+    "message": "ஒரு மட்டுப்படுத்துநர் இந்தக் கணக்கை வரம்பிட்டதால் இதிலிருந்து வந்த அறிவிப்புகள் வடிகட்டப்பட்டுள்ளன."
+  },
+  "notification_requests.explainer_for_limited_remote_account": {
+    "source": "Notifications from this account have been filtered because the account or its server has been limited by a moderator.",
+    "message": "ஒரு மட்டுப்படுத்துநர் இந்தக் கணக்கை அல்லது அதன் சேவையகத்தை வரம்பிட்டதால் இதிலிருந்து வந்த அறிவிப்புகள் வடிகட்டப்பட்டுள்ளன."
+  },
+  "notification_requests.maximize": {
+    "source": "Maximize",
+    "message": "பெரிதாக்கு"
+  },
+  "notification_requests.minimize_banner": {
+    "source": "Minimize filtered notifications banner",
+    "message": "வடிகட்டிய அறிவிப்புப் பதாகையைச் சுருக்கு"
+  },
+  "notification_requests.notifications_from": {
+    "source": "Notifications from {name}",
+    "message": "{name} அனுப்பிய அறிவிப்புகள்"
+  },
+  "notification_requests.title": {
+    "source": "Filtered notifications",
+    "message": "வடிகட்டிய அறிவிப்புகள்"
+  },
+  "notification_requests.view": {
+    "source": "View notifications",
+    "message": "அறிவிப்புகளைக் காண்க"
+  },
+  "notification.added_to_collection": {
+    "source": "{name} added you to a collection",
+    "message": "{name} உங்களை ஒரு தொகுப்பில் சேர்த்தார்"
+  },
+  "notification.admin.report": {
+    "source": "{name} reported {target}",
+    "message": "{name}, {target} குறித்து புகாரளித்தார்"
+  },
+  "notification.admin.report_account": {
+    "source": "{name} reported {count, plural, one {one post} other {# posts}} from {target} for {category}",
+    "message": "{target} கணக்கின் {count, plural, one {ஒரு பதிவு} other {# பதிவுகள்}} குறித்து {category} காரணத்துக்காக {name} புகாரளித்தார்"
+  },
+  "notification.admin.report_account_other": {
+    "source": "{name} reported {count, plural, one {one post} other {# posts}} from {target}",
+    "message": "{target} கணக்கின் {count, plural, one {ஒரு பதிவு} other {# பதிவுகள்}} குறித்து {name} புகாரளித்தார்"
+  },
+  "notification.admin.report_statuses": {
+    "source": "{name} reported {target} for {category}",
+    "message": "{target} குறித்து {category} காரணத்துக்காக {name} புகாரளித்தார்"
+  },
+  "notification.admin.report_statuses_other": {
+    "source": "{name} reported {target}",
+    "message": "{target} குறித்து {name} புகாரளித்தார்"
+  },
+  "notification.admin.sign_up": {
+    "source": "{name} signed up",
+    "message": "{name} பதிவுசெய்தார்"
+  },
+  "notification.admin.sign_up.name_and_others": {
+    "source": "{name} and {count, plural, one {# other} other {# others}} signed up",
+    "message": "{name} மற்றும் {count, plural, one {மேலும் # பேர்} other {மேலும் # பேர்}} பதிவுசெய்தனர்"
+  },
+  "notification.annual_report.message": {
+    "source": "Your {year} #Wrapstodon awaits! Unveil your year's highlights and memorable moments on Mastodon!",
+    "message": "உங்கள் {year} #Wrapstodon காத்திருக்கிறது! Mastodon இல் இந்த ஆண்டின் சிறப்புகளையும் மறக்க முடியாத தருணங்களையும் காணுங்கள்!"
+  },
+  "notification.annual_report.view": {
+    "source": "View #Wrapstodon",
+    "message": "#Wrapstodon ஐப் பார்"
+  },
+  "notification.collection_update": {
+    "source": "{name} edited a collection you’re in",
+    "message": "நீங்கள் இடம்பெற்றுள்ள தொகுப்பை {name} திருத்தினார்"
+  },
+  "notification.favourite": {
+    "source": "{name} favorited your post",
+    "message": "உங்கள் பதிவை {name} விரும்பினார்"
+  },
+  "notification.favourite_pm": {
+    "source": "{name} favorited your private mention",
+    "message": "உங்கள் தனிப்பட்ட குறிப்பை {name} விரும்பினார்"
+  },
+  "notification.favourite_pm.name_and_others_with_link": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> favorited your private mention",
+    "message": "உங்கள் தனிப்பட்ட குறிப்பை {name} மற்றும் <a>{count, plural, one {மேலும் # பேர்} other {மேலும் # பேர்}}</a> விரும்பினர்"
+  },
+  "notification.favourite.name_and_others_with_link": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> favorited your post",
+    "message": "உங்கள் பதிவை {name} மற்றும் <a>{count, plural, one {மேலும் # பேர்} other {மேலும் # பேர்}}</a> விரும்பினர்"
+  },
+  "notification.follow_request.name_and_others": {
+    "source": "{name} and {count, plural, one {# other} other {# others}} has requested to follow you",
+    "message": "உங்களைப் பின்தொடர {name} மற்றும் {count, plural, one {மேலும் # பேர்} other {மேலும் # பேர்}} கோரியுள்ளனர்"
+  },
+  "notification.follow.name_and_others": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> followed you",
+    "message": "உங்களை {name} மற்றும் <a>{count, plural, one {மேலும் # பேர்} other {மேலும் # பேர்}}</a> பின்தொடர்ந்தனர்"
+  },
+  "notification.label.mention": {
+    "source": "Mention",
+    "message": "குறிப்பு"
+  },
+  "notification.label.private_mention": {
+    "source": "Private mention",
+    "message": "தனிப்பட்ட குறிப்பு"
+  },
+  "notification.label.private_reply": {
+    "source": "Private reply",
+    "message": "தனிப்பட்ட பதில்"
+  },
+  "notification.label.quote": {
+    "source": "{name} quoted your post",
+    "message": "உங்கள் பதிவை {name} மேற்கோள் காட்டினார்"
+  },
+  "notification.label.reply": {
+    "source": "Reply",
+    "message": "பதில்"
+  },
+  "notification.mention": {
+    "source": "Mention",
+    "message": "குறிப்பு"
+  },
+  "notification.mentioned_you": {
+    "source": "{name} mentioned you",
+    "message": "{name} உங்களைக் குறிப்பிட்டார்"
+  },
+  "notification.moderation_warning": {
+    "source": "You have received a moderation warning",
+    "message": "உங்களுக்கு மட்டுப்படுத்தல் எச்சரிக்கை வந்துள்ளது"
+  },
+  "notification.moderation_warning.action_delete_statuses": {
+    "source": "Some of your posts have been removed.",
+    "message": "உங்கள் பதிவுகளில் சில நீக்கப்பட்டுள்ளன."
+  },
+  "notification.moderation_warning.action_disable": {
+    "source": "Your account has been disabled.",
+    "message": "உங்கள் கணக்கு முடக்கப்பட்டுள்ளது."
+  },
+  "notification.moderation_warning.action_mark_statuses_as_sensitive": {
+    "source": "Some of your posts have been marked as sensitive.",
+    "message": "உங்கள் பதிவுகளில் சில உணர்வுப்பூர்வமானவையாகக் குறிக்கப்பட்டுள்ளன."
+  },
+  "notification.moderation_warning.action_none": {
+    "source": "Your account has received a moderation warning.",
+    "message": "உங்கள் கணக்குக்கு மட்டுப்படுத்தல் எச்சரிக்கை வந்துள்ளது."
+  },
+  "notification.moderation_warning.action_sensitive": {
+    "source": "Your posts will be marked as sensitive from now on.",
+    "message": "இனிமேல் உங்கள் பதிவுகள் உணர்வுப்பூர்வமானவையாகக் குறிக்கப்படும்."
+  },
+  "notification.moderation_warning.action_silence": {
+    "source": "Your account has been limited.",
+    "message": "உங்கள் கணக்கு வரம்பிடப்பட்டுள்ளது."
+  },
+  "notification.moderation_warning.action_suspend": {
+    "source": "Your account has been suspended.",
+    "message": "உங்கள் கணக்கு இடைநிறுத்தப்பட்டுள்ளது."
+  },
+  "notification.moderation-warning.learn_more": {
+    "source": "Learn more",
+    "message": "மேலும் அறிக"
+  },
+  "notification.poll": {
+    "source": "A poll you voted in has ended",
+    "message": "நீங்கள் வாக்களித்த ஒரு கருத்துக்கணிப்பு முடிந்துவிட்டது"
+  },
+  "notification.quoted_update": {
+    "source": "{name} edited a post you have quoted",
+    "message": "நீங்கள் மேற்கோள் காட்டிய ஒரு பதிவை {name} திருத்தினார்"
+  },
+  "notification.reblog.name_and_others_with_link": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> boosted your post",
+    "message": "உங்கள் பதிவை {name} மற்றும் <a>{count, plural, one {மேலும் # பேர்} other {மேலும் # பேர்}}</a> மறுபகிர்ந்தனர்"
+  },
+  "notification.relationships_severance_event": {
+    "source": "Lost connections with {name}",
+    "message": "{name} உடனான தொடர்புகள் துண்டிக்கப்பட்டன"
+  },
+  "notification.relationships_severance_event.account_suspension": {
+    "source": "An admin from {from} has suspended {target}, which means you can no longer receive updates from them or interact with them.",
+    "message": "{from} சேவையக நிர்வாகி ஒருவர் {target} கணக்கை இடைநிறுத்தியுள்ளார். இனி அதன் புதுப்பிப்புகளைப் பெறவோ அதனுடன் தொடர்புகொள்ளவோ முடியாது."
+  },
+  "notification.relationships_severance_event.domain_block": {
+    "source": "An admin from {from} has blocked {target}, including {followersCount} of your followers and {followingCount, plural, one {# account} other {# accounts}} you follow.",
+    "message": "{from} சேவையக நிர்வாகி ஒருவர் {target} சேவையகத்தைத் தடுத்துள்ளார். உங்கள் பின்தொடர்பவர்களில் {followersCount} பேரும் நீங்கள் பின்தொடரும் {followingCount, plural, one {# கணக்கும்} other {# கணக்குகளும்}} இதில் அடங்கும்."
+  },
+  "notification.relationships_severance_event.learn_more": {
+    "source": "Learn more",
+    "message": "மேலும் அறிக"
+  },
+  "notification.relationships_severance_event.user_domain_block": {
+    "source": "You have blocked {target}, removing {followersCount} of your followers and {followingCount, plural, one {# account} other {# accounts}} you follow.",
+    "message": "{target} சேவையகத்தைத் தடுத்துள்ளீர்கள். இதனால் உங்கள் பின்தொடர்பவர்களில் {followersCount} பேரும் நீங்கள் பின்தொடரும் {followingCount, plural, one {# கணக்கும்} other {# கணக்குகளும்}} நீக்கப்பட்டுள்ளன."
+  },
+  "notification.status": {
+    "source": "{name} just posted",
+    "message": "{name} இப்போது பதிவிட்டார்"
+  },
+  "notification.update": {
+    "source": "{name} edited a post",
+    "message": "{name} ஒரு பதிவைத் திருத்தினார்"
+  },
+  "notifications_permission_banner.enable": {
+    "source": "Enable desktop notifications",
+    "message": "கணினி அறிவிப்புகளை இயக்கு"
+  },
+  "notifications_permission_banner.how_to_control": {
+    "source": "To receive notifications when Mastodon isn't open, enable desktop notifications. You can control precisely which types of interactions generate desktop notifications through the {icon} button above once they're enabled.",
+    "message": "Mastodon திறந்திருக்காதபோதும் அறிவிப்புகளைப் பெற, கணினி அறிவிப்புகளை இயக்கவும். இயக்கிய பின் எந்த வகையான தொடர்புகளுக்கு கணினி அறிவிப்புகள் வேண்டும் என்பதை மேலேயுள்ள {icon} பொத்தானைப் பயன்படுத்திக் கட்டுப்படுத்தலாம்."
+  },
+  "notifications_permission_banner.title": {
+    "source": "Never miss a thing",
+    "message": "எதையும் தவறவிடாதீர்கள்"
+  },
+  "notifications.clear_title": {
+    "source": "Clear notifications?",
+    "message": "அறிவிப்புகளை அழிக்கவா?"
+  },
+  "notifications.column_settings.admin.report": {
+    "source": "New reports:",
+    "message": "புதிய புகார்கள்:"
+  },
+  "notifications.column_settings.admin.sign_up": {
+    "source": "New sign-ups:",
+    "message": "புதிய பதிவுகள்:"
+  },
+  "notifications.column_settings.collections": {
+    "source": "Collections:",
+    "message": "தொகுப்புகள்:"
+  },
+  "notifications.column_settings.favourite": {
+    "source": "Favorites:",
+    "message": "விருப்பங்கள்:"
+  },
+  "notifications.column_settings.filter_bar.advanced": {
+    "source": "Display all categories",
+    "message": "எல்லா வகைகளையும் காட்டு"
+  },
+  "notifications.column_settings.filter_bar.category": {
+    "source": "Quick filter bar",
+    "message": "விரைவு வடிகட்டி பட்டை"
+  },
+  "notifications.column_settings.group": {
+    "source": "Group",
+    "message": "குழுவாக்கு"
+  },
+  "notifications.column_settings.quote": {
+    "source": "Quotes:",
+    "message": "மேற்கோள்கள்:"
+  },
+  "notifications.column_settings.unread_notifications.category": {
+    "source": "Unread notifications",
+    "message": "படிக்காத அறிவிப்புகள்"
+  },
+  "notifications.column_settings.unread_notifications.highlight": {
+    "source": "Highlight unread notifications",
+    "message": "படிக்காத அறிவிப்புகளைத் தனித்துக் காட்டு"
+  },
+  "notifications.column_settings.update": {
+    "source": "Edits:",
+    "message": "திருத்தங்கள்:"
+  },
+  "notifications.filter.collections": {
+    "source": "Collections",
+    "message": "தொகுப்புகள்"
+  },
+  "notifications.filter.favourites": {
+    "source": "Favorites",
+    "message": "விருப்பங்கள்"
+  },
+  "notifications.filter.statuses": {
+    "source": "Updates from people you follow",
+    "message": "நீங்கள் பின்தொடர்வோரின் புதுப்பிப்புகள்"
+  },
+  "notifications.grant_permission": {
+    "source": "Grant permission.",
+    "message": "அனுமதி வழங்கு."
+  },
+  "notifications.mark_as_read": {
+    "source": "Mark every notification as read",
+    "message": "எல்லா அறிவிப்புகளையும் படித்ததாகக் குறி"
+  },
+  "notifications.permission_denied": {
+    "source": "Desktop notifications are unavailable due to previously denied browser permissions request",
+    "message": "முன்பு உலாவியின் அனுமதிக் கோரிக்கை மறுக்கப்பட்டதால் கணினி அறிவிப்புகள் கிடைக்கவில்லை"
+  },
+  "notifications.permission_denied_alert": {
+    "source": "Desktop notifications can't be enabled, as browser permission has been denied before",
+    "message": "முன்பு உலாவி அனுமதி மறுக்கப்பட்டதால் கணினி அறிவிப்புகளை இயக்க முடியவில்லை"
+  },
+  "notifications.permission_required": {
+    "source": "Desktop notifications are unavailable because the required permission has not been granted.",
+    "message": "தேவையான அனுமதி வழங்கப்படாததால் கணினி அறிவிப்புகள் கிடைக்கவில்லை."
+  },
+  "notifications.policy.accept": {
+    "source": "Accept",
+    "message": "ஏற்கவும்"
+  },
+  "notifications.policy.accept_hint": {
+    "source": "Show in notifications",
+    "message": "அறிவிப்புகளில் காட்டு"
+  },
+  "notifications.policy.drop": {
+    "source": "Ignore",
+    "message": "புறக்கணி"
+  },
+  "notifications.policy.drop_hint": {
+    "source": "Send to the void, never to be seen again",
+    "message": "பின்னர் மீண்டும் பார்க்க இயலாதபடி நீக்கு"
+  },
+  "notifications.policy.filter": {
+    "source": "Filter",
+    "message": "வடிகட்டு"
+  },
+  "notifications.policy.filter_bots_hint": {
+    "source": "Accounts marked as automated",
+    "message": "தானியங்கு எனக் குறிக்கப்பட்ட கணக்குகள்"
+  },
+  "notifications.policy.filter_bots_title": {
+    "source": "Bots",
+    "message": "தானியங்குக் கணக்குகள்"
+  },
+  "notifications.policy.filter_hint": {
+    "source": "Send to filtered notifications inbox",
+    "message": "வடிகட்டிய அறிவிப்புகளின் வரவுப் பெட்டிக்கு அனுப்பு"
+  },
+  "notifications.policy.filter_limited_accounts_hint": {
+    "source": "Limited by server moderators",
+    "message": "சேவையக மட்டுப்படுத்துநர்களால் வரம்பிடப்பட்டவை"
+  },
+  "notifications.policy.filter_limited_accounts_title": {
+    "source": "Moderated accounts",
+    "message": "மட்டுப்படுத்தப்பட்ட கணக்குகள்"
+  },
+  "notifications.policy.filter_new_accounts_title": {
+    "source": "New accounts",
+    "message": "புதிய கணக்குகள்"
+  },
+  "notifications.policy.filter_new_accounts.hint": {
+    "source": "Created within the past {days, plural, one {one day} other {# days}}",
+    "message": "கடந்த {days, plural, one {ஒரு நாளுக்குள்} other {# நாட்களுக்குள்}} உருவாக்கப்பட்ட கணக்குகள்"
+  },
+  "notifications.policy.filter_not_followers_hint": {
+    "source": "Including people who have been following you fewer than {days, plural, one {one day} other {# days}}",
+    "message": "உங்களைப் பின்தொடரத் தொடங்கி {days, plural, one {ஒரு நாளுக்கும்} other {# நாட்களுக்கும்}} குறைவானவர்களும் உட்பட"
+  },
+  "notifications.policy.filter_not_followers_title": {
+    "source": "People not following you",
+    "message": "உங்களைப் பின்தொடராதவர்கள்"
+  },
+  "notifications.policy.filter_not_following_hint": {
+    "source": "Until you manually approve them",
+    "message": "நீங்கள் கைமுறையாக அவர்களை ஏற்கும் வரை"
+  },
+  "notifications.policy.filter_not_following_title": {
+    "source": "People you don't follow",
+    "message": "நீங்கள் பின்தொடராதவர்கள்"
+  },
+  "notifications.policy.filter_private_mentions_hint": {
+    "source": "Filtered unless it's in reply to your own mention or if you follow the sender",
+    "message": "உங்கள் குறிப்புக்கான பதிலாக இருந்தாலோ, அனுப்பியவரை நீங்கள் பின்தொடர்ந்தாலோ தவிர வடிகட்டப்படும்"
+  },
+  "notifications.policy.filter_private_mentions_title": {
+    "source": "Unsolicited private mentions",
+    "message": "கோரப்படாத தனிப்பட்ட குறிப்புகள்"
+  },
+  "notifications.policy.title": {
+    "source": "Manage notifications from…",
+    "message": "இவர்களிடமிருந்து வரும் அறிவிப்புகளை நிர்வகி…"
+  },
+  "onboarding.follows.back": {
+    "source": "Back",
+    "message": "பின்செல்"
+  },
+  "onboarding.follows.empty": {
+    "source": "Unfortunately, no results can be shown right now. You can try using search or browsing the explore page to find people to follow, or try again later.",
+    "message": "தற்போது முடிவுகள் எதையும் காட்ட முடியவில்லை. பின்தொடர்வதற்கான நபர்களைக் கண்டறிய தேடலையோ உலாவல் பக்கத்தையோ பயன்படுத்துங்கள், அல்லது பின்னர் முயற்சியுங்கள்."
+  },
+  "onboarding.follows.next": {
+    "source": "Next: Setup your profile",
+    "message": "அடுத்து: உங்கள் சுயவிவரத்தை அமைக்கவும்"
+  },
+  "onboarding.follows.search": {
+    "source": "Search",
+    "message": "தேடு"
+  },
+  "onboarding.follows.title": {
+    "source": "Follow people to get started",
+    "message": "தொடங்குவதற்குச் சிலரைப் பின்தொடருங்கள்"
+  },
+  "onboarding.profile.discoverable": {
+    "source": "Make my profile discoverable",
+    "message": "என் சுயவிவரத்தைக் கண்டறிய அனுமதி"
+  },
+  "onboarding.profile.discoverable_hint": {
+    "source": "When you opt in to discoverability on Mastodon, your posts may appear in search results and trending, and your profile may be suggested to people with similar interests to you.",
+    "message": "Mastodon இல் கண்டறியும் அம்சத்தில் சேர விரும்பினால், உங்கள் பதிவுகள் தேடல் முடிவுகளிலும் பிரபலமானவற்றிலும் தோன்றலாம். உங்களைப் போன்ற ஆர்வங்கள் கொண்டவர்களுக்கு உங்கள் சுயவிவரம் பரிந்துரைக்கப்படலாம்."
+  },
+  "onboarding.profile.display_name": {
+    "source": "Display name",
+    "message": "காட்சிப் பெயர்"
+  },
+  "onboarding.profile.display_name_hint": {
+    "source": "Your full name or your fun name…",
+    "message": "உங்கள் முழுப் பெயர் அல்லது செல்லப் பெயர்…"
+  },
+  "onboarding.profile.finish": {
+    "source": "Finish",
+    "message": "முடி"
+  },
+  "onboarding.profile.note": {
+    "source": "Bio",
+    "message": "சுய அறிமுகம்"
+  },
+  "onboarding.profile.note_hint": {
+    "source": "You can @mention other people or #hashtags…",
+    "message": "பிறரை @குறிப்பிடலாம் அல்லது #குறிச்சொற்களைச் சேர்க்கலாம்…"
+  },
+  "onboarding.profile.title": {
+    "source": "Profile setup",
+    "message": "சுயவிவர அமைப்பு"
+  },
+  "onboarding.profile.upload_avatar": {
+    "source": "Upload profile picture",
+    "message": "சுயவிவரப் படத்தைப் பதிவேற்று"
+  },
+  "onboarding.profile.upload_header": {
+    "source": "Upload profile header",
+    "message": "சுயவிவர முகப்புப் படத்தைப் பதிவேற்று"
+  },
+  "password_confirmation.exceeds_maxlength": {
+    "source": "Password confirmation exceeds the maximum password length",
+    "message": "உறுதிப்படுத்தும் கடவுச்சொல் அனுமதிக்கப்பட்ட அதிகபட்ச நீளத்தை மீறுகிறது"
+  },
+  "password_confirmation.mismatching": {
+    "source": "Password confirmation does not match",
+    "message": "உறுதிப்படுத்தும் கடவுச்சொல் பொருந்தவில்லை"
+  },
+  "picture_in_picture.restore": {
+    "source": "Put it back",
+    "message": "முந்தைய இடத்தில் வை"
+  },
+  "poll.reveal": {
+    "source": "See results",
+    "message": "முடிவுகளைப் பார்"
+  },
+  "poll.total_votes": {
+    "source": "{count, plural, one {# vote} other {# votes}}",
+    "message": "{count, plural, one {# வாக்கு} other {# வாக்குகள்}}"
+  },
+  "poll.votes": {
+    "source": "{votes, plural, one {# vote} other {# votes}}",
+    "message": "{votes, plural, one {# வாக்கு} other {# வாக்குகள்}}"
+  },
+  "privacy_policy.last_updated": {
+    "source": "Last updated {date}",
+    "message": "கடைசியாகப் புதுப்பித்த நாள் {date}"
+  },
+  "privacy_policy.title": {
+    "source": "Privacy Policy",
+    "message": "தனியுரிமைக் கொள்கை"
+  },
+  "privacy.direct.long": {
+    "source": "Everyone mentioned in the post",
+    "message": "பதிவில் குறிப்பிடப்பட்ட அனைவரும்"
+  },
+  "privacy.direct.short": {
+    "source": "Private mention",
+    "message": "தனிப்பட்ட குறிப்பு"
+  },
+  "privacy.private.long": {
+    "source": "Only your followers",
+    "message": "உங்கள் பின்தொடர்பவர்கள் மட்டும்"
+  },
+  "privacy.private.short": {
+    "source": "Followers",
+    "message": "பின்தொடர்பவர்கள்"
+  },
+  "privacy.public.long": {
+    "source": "Anyone on and off Mastodon",
+    "message": "Mastodon இலும் அதற்கு வெளியிலும் உள்ள எவரும்"
+  },
+  "privacy.quote.anyone": {
+    "source": "{visibility}, quotes allowed",
+    "message": "{visibility}, மேற்கோள் அனுமதிக்கப்படுகிறது"
+  },
+  "privacy.quote.disabled": {
+    "source": "{visibility}, quotes disabled",
+    "message": "{visibility}, மேற்கோள் முடக்கப்பட்டுள்ளது"
+  },
+  "privacy.quote.limited": {
+    "source": "{visibility}, quotes limited",
+    "message": "{visibility}, மேற்கோள் வரம்பிடப்பட்டுள்ளது"
+  },
+  "privacy.unlisted.additional": {
+    "source": "This behaves exactly like public, except the post will not appear in live feeds or hashtags, explore, or Mastodon search, even if you are opted-in account-wide.",
+    "message": "பொதுப் பதிவைப் போலவே இது செயல்படும். இருப்பினும் கணக்கு முழுவதும் கண்டறிய அனுமதித்திருந்தாலும், இந்தப் பதிவு நேரலை ஊட்டங்களிலோ குறிச்சொற்களிலோ உலாவல் பக்கத்திலோ Mastodon தேடலிலோ தோன்றாது."
+  },
+  "privacy.unlisted.long": {
+    "source": "Hidden from Mastodon search results, trending, and public timelines",
+    "message": "Mastodon தேடல் முடிவுகள், பிரபலமானவை, பொதுக் காலவரிசைகள் ஆகியவற்றில் மறைக்கப்பட்டது"
+  },
+  "privacy.unlisted.short": {
+    "source": "Quiet public",
+    "message": "பரவலாக்கப்படாத பொதுப் பதிவு"
+  },
+  "quote_error.edit": {
+    "source": "Quotes cannot be added when editing a post.",
+    "message": "பதிவைத் திருத்தும்போது மேற்கோள் சேர்க்க முடியாது."
+  },
+  "quote_error.poll": {
+    "source": "Quoting is not allowed with polls.",
+    "message": "கருத்துக்கணிப்புகளுடன் மேற்கோள் காட்ட அனுமதி இல்லை."
+  },
+  "quote_error.private_mentions": {
+    "source": "Quoting is not allowed with direct mentions.",
+    "message": "தனிப்பட்ட குறிப்புகளுடன் மேற்கோள் காட்ட அனுமதி இல்லை."
+  },
+  "quote_error.quote": {
+    "source": "Only one quote at a time is allowed.",
+    "message": "ஒரே நேரத்தில் ஒரு மேற்கோள் மட்டும் அனுமதிக்கப்படும்."
+  },
+  "quote_error.unauthorized": {
+    "source": "You are not authorized to quote this post.",
+    "message": "இப்பதிவை மேற்கோள் காட்ட உங்களுக்கு அனுமதி இல்லை."
+  },
+  "quote_error.upload": {
+    "source": "Quoting is not allowed with media attachments.",
+    "message": "ஊடக இணைப்புகளுடன் மேற்கோள் காட்ட அனுமதி இல்லை."
+  },
+  "recommended": {
+    "source": "Recommended",
+    "message": "பரிந்துரைக்கப்பட்டது"
+  },
+  "regeneration_indicator.please_stand_by": {
+    "source": "Please stand by.",
+    "message": "சற்றுக் காத்திருக்கவும்."
+  },
+  "regeneration_indicator.preparing_your_home_feed": {
+    "source": "Preparing your home feed…",
+    "message": "உங்கள் முகப்பு ஊட்டம் தயாராகிறது…"
+  },
+  "relative_time.full.days": {
+    "source": "{number, plural, one {# day} other {# days}} ago",
+    "message": "{number, plural, one {# நாளுக்கு} other {# நாட்களுக்கு}} முன்பு"
+  },
+  "relative_time.full.hours": {
+    "source": "{number, plural, one {# hour} other {# hours}} ago",
+    "message": "{number, plural, one {# மணிநேரத்துக்கு} other {# மணிநேரங்களுக்கு}} முன்பு"
+  },
+  "relative_time.full.just_now": {
+    "source": "just now",
+    "message": "இப்போது"
+  },
+  "relative_time.full.minutes": {
+    "source": "{number, plural, one {# minute} other {# minutes}} ago",
+    "message": "{number, plural, one {# நிமிடத்துக்கு} other {# நிமிடங்களுக்கு}} முன்பு"
+  },
+  "relative_time.full.seconds": {
+    "source": "{number, plural, one {# second} other {# seconds}} ago",
+    "message": "{number, plural, one {# வினாடிக்கு} other {# வினாடிகளுக்கு}} முன்பு"
+  },
+  "remove_quote_hint.button_label": {
+    "source": "Got it",
+    "message": "புரிந்தது"
+  },
+  "remove_quote_hint.message": {
+    "source": "You can do so from the {icon} options menu.",
+    "message": "{icon} விருப்பப் பட்டியில் இதைச் செய்யலாம்."
+  },
+  "remove_quote_hint.title": {
+    "source": "Want to remove your quoted post?",
+    "message": "உங்கள் மேற்கோள் காட்டப்பட்ட பதிவை அகற்ற விரும்புகிறீர்களா?"
+  },
+  "reply_indicator.attachments": {
+    "source": "{count, plural, one {# attachment} other {# attachments}}",
+    "message": "{count, plural, one {# இணைப்பு} other {# இணைப்புகள்}}"
+  },
+  "reply_indicator.poll": {
+    "source": "Poll",
+    "message": "கருத்துக்கணிப்பு"
+  },
+  "report_notification.categories.legal": {
+    "source": "Legal",
+    "message": "சட்டம் சார்ந்தது"
+  },
+  "report_notification.categories.legal_sentence": {
+    "source": "illegal content",
+    "message": "சட்டவிரோத உள்ளடக்கம்"
+  },
+  "report_notification.categories.other": {
+    "source": "Other",
+    "message": "பிற"
+  },
+  "report_notification.categories.other_sentence": {
+    "source": "other",
+    "message": "பிற"
+  },
+  "report_notification.categories.spam": {
+    "source": "Spam",
+    "message": "தேவையற்ற உள்ளடக்கம்"
+  },
+  "report_notification.categories.spam_sentence": {
+    "source": "spam",
+    "message": "தேவையற்ற உள்ளடக்கம்"
+  },
+  "report_notification.categories.violation": {
+    "source": "Rule violation",
+    "message": "விதிமீறல்"
+  },
+  "report_notification.categories.violation_sentence": {
+    "source": "rule violation",
+    "message": "விதிமீறல்"
+  },
+  "report_notification.open": {
+    "source": "Open report",
+    "message": "புகாரைத் திற"
+  },
+  "report.block": {
+    "source": "Block",
+    "message": "தடு"
+  },
+  "report.block_explanation": {
+    "source": "You will not see their posts. They will not be able to see your posts or follow you. They will be able to tell that they are blocked.",
+    "message": "அவர்களின் பதிவுகள் உங்களுக்குத் தெரியாது. அவர்களால் உங்கள் பதிவுகளைப் பார்க்கவோ உங்களைப் பின்தொடரவோ முடியாது. தாங்கள் தடுக்கப்பட்டிருப்பதை அவர்களால் அறிய முடியும்."
+  },
+  "report.categories.legal": {
+    "source": "Legal",
+    "message": "சட்டம் சார்ந்தது"
+  },
+  "report.categories.other": {
+    "source": "Other",
+    "message": "பிற"
+  },
+  "report.categories.spam": {
+    "source": "Spam",
+    "message": "தேவையற்ற உள்ளடக்கம்"
+  },
+  "report.categories.violation": {
+    "source": "Content violates one or more server rules",
+    "message": "உள்ளடக்கம் ஒன்று அல்லது அதற்கு மேற்பட்ட சேவையக விதிகளை மீறுகிறது"
+  },
+  "report.category.subtitle": {
+    "source": "Choose the best match",
+    "message": "மிகப் பொருத்தமானதைத் தேர்ந்தெடுக்கவும்"
+  },
+  "report.category.title_account": {
+    "source": "Tell us what's going on with this profile",
+    "message": "இந்தச் சுயவிவரத்தில் என்ன பிரச்சினை என்று எங்களிடம் கூறுங்கள்"
+  },
+  "report.category.title_collection": {
+    "source": "Tell us what's going on with this collection",
+    "message": "இந்தத் தொகுப்பில் என்ன பிரச்சினை என்று எங்களிடம் கூறுங்கள்"
+  },
+  "report.category.title_status": {
+    "source": "Tell us what's going on with this post",
+    "message": "இந்தப் பதிவில் என்ன பிரச்சினை என்று எங்களிடம் கூறுங்கள்"
+  },
+  "report.close": {
+    "source": "Done",
+    "message": "முடிந்தது"
+  },
+  "report.comment.title": {
+    "source": "Is there anything else you think we should know?",
+    "message": "நாங்கள் தெரிந்துகொள்ள வேண்டியது வேறு ஏதேனும் உள்ளதா?"
+  },
+  "report.mute": {
+    "source": "Mute",
+    "message": "ஒலியடக்கு"
+  },
+  "report.mute_explanation": {
+    "source": "You will not see their posts. They can still follow you and see your posts and will not know that they are muted.",
+    "message": "அவர்களின் பதிவுகள் உங்களுக்குத் தெரியாது. அவர்கள் தொடர்ந்து உங்களைப் பின்தொடரலாம், உங்கள் பதிவுகளைப் பார்க்கலாம். தாங்கள் ஒலியடக்கப்பட்டதை அவர்கள் அறிய மாட்டார்கள்."
+  },
+  "report.next": {
+    "source": "Next",
+    "message": "அடுத்த"
+  },
+  "report.reasons.dislike": {
+    "source": "I don't like it",
+    "message": "எனக்கு இது பிடிக்கவில்லை"
+  },
+  "report.reasons.dislike_description": {
+    "source": "It is not something you want to see",
+    "message": "இது நீங்கள் பார்க்க விரும்பும் உள்ளடக்கம் இல்லை"
+  },
+  "report.reasons.legal": {
+    "source": "It's illegal",
+    "message": "இது சட்டவிரோதமானது"
+  },
+  "report.reasons.legal_description": {
+    "source": "You believe it violates the law of your or the server's country",
+    "message": "இது உங்கள் நாட்டின் சட்டத்தை அல்லது சேவையகம் உள்ள நாட்டின் சட்டத்தை மீறுவதாக நீங்கள் கருதுகிறீர்கள்"
+  },
+  "report.reasons.other": {
+    "source": "It's something else",
+    "message": "வேறு காரணம்"
+  },
+  "report.reasons.other_description": {
+    "source": "The issue does not fit into other categories",
+    "message": "இந்தப் பிரச்சினை மற்ற வகைகளில் பொருந்தவில்லை"
+  },
+  "report.reasons.spam": {
+    "source": "It's spam",
+    "message": "இது தேவையற்ற உள்ளடக்கம்"
+  },
+  "report.reasons.spam_description": {
+    "source": "Malicious links, fake engagement, or repetitive replies",
+    "message": "தீங்கிழைக்கும் இணைப்புகள், போலியான தொடர்புகள் அல்லது மீண்டும் மீண்டும் இடப்படும் பதில்கள்"
+  },
+  "report.reasons.violation": {
+    "source": "It violates server rules",
+    "message": "இது சேவையக விதிகளை மீறுகிறது"
+  },
+  "report.reasons.violation_description": {
+    "source": "You are aware that it breaks specific rules",
+    "message": "இது குறிப்பிட்ட சில விதிகளை மீறுவது உங்களுக்குத் தெரியும்"
+  },
+  "report.rules.subtitle": {
+    "source": "Select all that apply",
+    "message": "பொருந்துவன அனைத்தையும் தேர்ந்தெடுக்கவும்"
+  },
+  "report.rules.title": {
+    "source": "Which rules are being violated?",
+    "message": "எந்த விதிகள் மீறப்படுகின்றன?"
+  },
+  "report.statuses.subtitle": {
+    "source": "Select all that apply",
+    "message": "பொருந்துவன அனைத்தையும் தேர்ந்தெடுக்கவும்"
+  },
+  "report.statuses.title": {
+    "source": "Are there any posts that back up this report?",
+    "message": "இந்தப் புகாரை ஆதரிக்கும் பதிவுகள் ஏதேனும் உள்ளனவா?"
+  },
+  "report.submission_error": {
+    "source": "Report could not be submitted",
+    "message": "புகாரைச் சமர்ப்பிக்க முடியவில்லை"
+  },
+  "report.submission_error_details": {
+    "source": "Please check your network connection and try again later.",
+    "message": "உங்கள் பிணைய இணைப்பைச் சரிபார்த்துப் பிறகு மீண்டும் முயற்சிக்கவும்."
+  },
+  "report.thanks.take_action": {
+    "source": "Here are your options for controlling what you see on Mastodon:",
+    "message": "Mastodon இல் நீங்கள் பார்ப்பதைக் கட்டுப்படுத்த இந்த விருப்பங்களைப் பயன்படுத்தலாம்:"
+  },
+  "report.thanks.take_action_actionable": {
+    "source": "While we review this, you can take action against @{name}:",
+    "message": "நாங்கள் இதைப் பரிசீலிக்கும் வரை, @{name} மீது நீங்களும் நடவடிக்கை எடுக்கலாம்:"
+  },
+  "report.thanks.title": {
+    "source": "Don't want to see this?",
+    "message": "இதைப் பார்க்க விரும்பவில்லையா?"
+  },
+  "report.thanks.title_actionable": {
+    "source": "Thanks for reporting, we'll look into this.",
+    "message": "புகாரளித்ததற்கு நன்றி. இதைப் பரிசீலிப்போம்."
+  },
+  "report.unfollow": {
+    "source": "Unfollow @{name}",
+    "message": "@{name} அவர்களைப் பின்தொடர்வதை நிறுத்து"
+  },
+  "report.unfollow_explanation": {
+    "source": "You are following this account. To not see their posts in your home feed anymore, unfollow them.",
+    "message": "இந்தக் கணக்கைப் பின்தொடர்கிறீர்கள். இதன் பதிவுகள் உங்கள் முகப்பு ஊட்டத்தில் இனி தோன்றாமல் இருக்க, பின்தொடர்வதை நிறுத்தவும்."
+  },
+  "search_popout.full_text_search_disabled_message": {
+    "source": "Not available on {domain}.",
+    "message": "{domain} சேவையகத்தில் கிடைக்கவில்லை."
+  },
+  "search_popout.full_text_search_logged_out_message": {
+    "source": "Only available when logged in.",
+    "message": "உள்நுழைந்தால் மட்டுமே கிடைக்கும்."
+  },
+  "search_popout.language_code": {
+    "source": "ISO language code",
+    "message": "ISO மொழிக் குறியீடு"
+  },
+  "search_popout.options": {
+    "source": "Search options",
+    "message": "தேடல் விருப்பங்கள்"
+  },
+  "search_popout.quick_actions": {
+    "source": "Quick actions",
+    "message": "விரைவுச் செயல்கள்"
+  },
+  "search_popout.recent": {
+    "source": "Recent searches",
+    "message": "அண்மைத் தேடல்கள்"
+  },
+  "search_popout.specific_date": {
+    "source": "specific date",
+    "message": "குறிப்பிட்ட தேதி"
+  },
+  "search_popout.user": {
+    "source": "user",
+    "message": "பயனர்"
+  },
+  "search_results.accounts": {
+    "source": "Profiles",
+    "message": "சுயவிவரங்கள்"
+  },
+  "search_results.all": {
+    "source": "All",
+    "message": "அனைத்தும்"
+  },
+  "search_results.collections": {
+    "source": "Collections",
+    "message": "தொகுப்புகள்"
+  },
+  "search_results.no_results": {
+    "source": "No results.",
+    "message": "முடிவுகள் இல்லை."
+  },
+  "search_results.no_search_yet": {
+    "source": "Try searching for posts, profiles or hashtags.",
+    "message": "பதிவுகள், சுயவிவரங்கள் அல்லது குறிச்சொற்களைத் தேடிப் பாருங்கள்."
+  },
+  "search_results.see_all": {
+    "source": "See all",
+    "message": "அனைத்தையும் காண்க"
+  },
+  "search_results.title": {
+    "source": "Search for \"{q}\"",
+    "message": "“{q}” என்பதைத் தேடு"
+  },
+  "search.clear": {
+    "source": "Clear search",
+    "message": "தேடலை அழி"
+  },
+  "search.no_recent_searches": {
+    "source": "No recent searches",
+    "message": "அண்மைத் தேடல்கள் இல்லை"
+  },
+  "search.quick_action.account_search": {
+    "source": "Profiles matching {x}",
+    "message": "{x} உடன் பொருந்தும் சுயவிவரங்கள்"
+  },
+  "search.quick_action.go_to_account": {
+    "source": "Go to profile {x}",
+    "message": "{x} சுயவிவரத்துக்குச் செல்"
+  },
+  "search.quick_action.go_to_hashtag": {
+    "source": "Go to hashtag {x}",
+    "message": "{x} குறிச்சொல்லுக்குச் செல்"
+  },
+  "search.quick_action.open_url": {
+    "source": "Open URL in Mastodon",
+    "message": "Mastodon இல் இணைய முகவரியைத் திற"
+  },
+  "search.quick_action.status_search": {
+    "source": "Posts matching {x}",
+    "message": "{x} உடன் பொருந்தும் பதிவுகள்"
+  },
+  "search.search_or_paste": {
+    "source": "Search or paste URL",
+    "message": "தேடவும் அல்லது இணைய முகவரியை ஒட்டவும்"
+  },
+  "server_banner.about_active_users": {
+    "source": "People using this server during the last 30 days (Monthly Active Users)",
+    "message": "கடந்த 30 நாட்களில் இந்தச் சேவையகத்தைப் பயன்படுத்தியவர்கள் (மாதாந்திரச் செயலில் உள்ள பயனர்கள்)"
+  },
+  "server_banner.active_users": {
+    "source": "active users",
+    "message": "செயலில் உள்ள பயனர்கள்"
+  },
+  "server_banner.administered_by": {
+    "source": "Administered by:",
+    "message": "நிர்வகிப்பவர்:"
+  },
+  "server_banner.is_one_of_many": {
+    "source": "{domain} is one of the many independent Mastodon servers you can use to participate in the fediverse.",
+    "message": "ஃபெடிவெர்ஸில் பங்கேற்கப் பயன்படுத்தக்கூடிய பல சுயாதீன Mastodon சேவையகங்களில் {domain} ஒன்றாகும்."
+  },
+  "server_banner.more_about_this_server": {
+    "source": "More about this server",
+    "message": "இந்தச் சேவையகத்தைப் பற்றி மேலும்"
+  },
+  "server_banner.server_stats": {
+    "source": "Server stats:",
+    "message": "சேவையகப் புள்ளிவிவரங்கள்:"
+  },
+  "sign_in_banner.create_account": {
+    "source": "Create account",
+    "message": "கணக்கை உருவாக்கு"
+  },
+  "sign_in_banner.follow_anyone": {
+    "source": "Follow anyone across the fediverse and see it all in chronological order. No algorithms, ads, or clickbait in sight.",
+    "message": "ஃபெடிவெர்ஸில் எவரையும் பின்தொடருங்கள். அனைத்தையும் காலவரிசையில் பாருங்கள். நெறிமுறைகள், விளம்பரங்கள் அல்லது கிளிக்கைத் தூண்டும் தலைப்புகள் எதுவும் கிடையாது."
+  },
+  "sign_in_banner.mastodon_is": {
+    "source": "Mastodon is the best way to keep up with what's happening.",
+    "message": "நடப்பவற்றைத் தெரிந்துகொள்ள Mastodon சிறந்த வழியாகும்."
+  },
+  "sign_in_banner.sso_redirect": {
+    "source": "Login or Register",
+    "message": "உள்நுழைக அல்லது பதிவுசெய்க"
+  },
+  "skip_links.hotkey": {
+    "source": "<span>Hotkey</span> {hotkey}",
+    "message": "<span>குறுக்கு விசை</span> {hotkey}"
+  },
+  "skip_links.skip_to_content": {
+    "source": "Skip to main content",
+    "message": "முதன்மை உள்ளடக்கத்துக்குச் செல்"
+  },
+  "skip_links.skip_to_navigation": {
+    "source": "Skip to main navigation",
+    "message": "முதன்மை வழிசெலுத்தலுக்குச் செல்"
+  },
+  "status.admin_domain": {
+    "source": "Open moderation interface for {domain}",
+    "message": "{domain} களத்தின் மட்டுப்படுத்தல் இடைமுகத்தைத் திற"
+  },
+  "status.all_disabled": {
+    "source": "Boosts and quotes are disabled",
+    "message": "மறுபகிர்தலும் மேற்கோள் காட்டுதலும் முடக்கப்பட்டுள்ளன"
+  },
+  "status.cannot_edit": {
+    "source": "You are not allowed to edit this post",
+    "message": "இந்தப் பதிவைத் திருத்த உங்களுக்கு அனுமதி இல்லை"
+  },
+  "status.cannot_quote": {
+    "source": "You are not allowed to quote this post",
+    "message": "இந்தப் பதிவை மேற்கோள் காட்ட உங்களுக்கு அனுமதி இல்லை"
+  },
+  "status.contains_quote": {
+    "source": "Contains quote",
+    "message": "மேற்கோள் உள்ளது"
+  },
+  "status.context.loading": {
+    "source": "Loading more replies",
+    "message": "மேலும் பதில்கள் ஏற்றப்படுகின்றன"
+  },
+  "status.context.loading_error": {
+    "source": "Couldn't load new replies",
+    "message": "புதிய பதில்களை ஏற்ற முடியவில்லை"
+  },
+  "status.context.loading_success": {
+    "source": "New replies loaded",
+    "message": "புதிய பதில்கள் ஏற்றப்பட்டன"
+  },
+  "status.context.more_replies_found": {
+    "source": "More replies found",
+    "message": "மேலும் பதில்கள் கண்டறியப்பட்டன"
+  },
+  "status.context.retry": {
+    "source": "Retry",
+    "message": "மீண்டும் முயற்சி"
+  },
+  "status.context.show": {
+    "source": "Show",
+    "message": "காட்டு"
+  },
+  "status.continued_thread": {
+    "source": "Continued thread",
+    "message": "தொடரும் உரையாடல்"
+  },
+  "status.delete.success": {
+    "source": "Post deleted",
+    "message": "பதிவு நீக்கப்பட்டது"
+  },
+  "status.direct": {
+    "source": "Privately mention @{name}",
+    "message": "@{name} அவர்களைத் தனிப்பட்ட முறையில் குறிப்பிடவும்"
+  },
+  "status.direct_indicator": {
+    "source": "Private mention",
+    "message": "தனிப்பட்ட குறிப்பு"
+  },
+  "status.edit": {
+    "source": "Edit",
+    "message": "தொகு"
+  },
+  "status.edited": {
+    "source": "Last edited {date}",
+    "message": "கடைசியாகத் திருத்தியது {date}"
+  },
+  "status.embed": {
+    "source": "Get embed code",
+    "message": "உட்பொதிப்புக் குறியீட்டைப் பெறு"
+  },
+  "status.favourite": {
+    "source": "Favorite",
+    "message": "விரும்பு"
+  },
+  "status.favourites_count": {
+    "source": "{count, plural, one {{counter} favorite} other {{counter} favorites}}",
+    "message": "{count, plural, one {{counter} விருப்பம்} other {{counter} விருப்பங்கள்}}"
+  },
+  "status.filter": {
+    "source": "Filter this post",
+    "message": "இந்தப் பதிவை வடிகட்டு"
+  },
+  "status.history.created": {
+    "source": "{name} created {date}",
+    "message": "{name} உருவாக்கியது {date}"
+  },
+  "status.history.edited": {
+    "source": "{name} edited {date}",
+    "message": "{name} திருத்தியது {date}"
+  },
+  "status.media.open": {
+    "source": "Click to open",
+    "message": "திறக்கச் சொடுக்கவும்"
+  },
+  "status.media.show": {
+    "source": "Click to show",
+    "message": "காட்டச் சொடுக்கவும்"
+  },
+  "status.not_quoted": {
+    "source": "You are not quoted in this post",
+    "message": "இந்தப் பதிவில் நீங்கள் மேற்கோள் காட்டப்படவில்லை"
+  },
+  "status.public_only": {
+    "source": "This post is private",
+    "message": "இது ஒரு தனிப்பட்ட பதிவு"
+  },
+  "status.quote": {
+    "source": "Quote",
+    "message": "மேற்கோள் காட்டு"
+  },
+  "status.quote_error.blocked_account_hint.title": {
+    "source": "This post is hidden because you've blocked @{name}.",
+    "message": "@{name} அவர்களை நீங்கள் தடுத்துள்ளதால் இந்தப் பதிவு மறைக்கப்பட்டுள்ளது."
+  },
+  "status.quote_error.blocked_domain_hint.title": {
+    "source": "This post is hidden because you've blocked {domain}.",
+    "message": "{domain} களத்தை நீங்கள் தடுத்துள்ளதால் இந்தப் பதிவு மறைக்கப்பட்டுள்ளது."
+  },
+  "status.quote_error.filtered": {
+    "source": "Hidden due to one of your filters",
+    "message": "உங்கள் வடிகட்டிகளில் ஒன்றின் காரணமாக மறைக்கப்பட்டுள்ளது"
+  },
+  "status.quote_error.limited_account_hint.action": {
+    "source": "Show anyway",
+    "message": "இருப்பினும் காட்டு"
+  },
+  "status.quote_error.limited_account_hint.title": {
+    "source": "This account has been hidden by the moderators of {domain}.",
+    "message": "இந்தக் கணக்கை {domain} மட்டுப்படுத்துநர்கள் மறைத்துள்ளனர்."
+  },
+  "status.quote_error.muted_account_hint.title": {
+    "source": "This post is hidden because you've muted @{name}.",
+    "message": "@{name} அவர்களை ஒலியடக்கியுள்ளதால் இந்தப் பதிவு மறைக்கப்பட்டுள்ளது."
+  },
+  "status.quote_error.not_available": {
+    "source": "Post unavailable",
+    "message": "பதிவு கிடைக்கவில்லை"
+  },
+  "status.quote_error.pending_approval": {
+    "source": "Post pending",
+    "message": "பதிவு நிலுவையில் உள்ளது"
+  },
+  "status.quote_error.pending_approval_popout.body": {
+    "source": "On Mastodon, you can control whether someone can quote you. This post is pending while we're getting the original author's approval.",
+    "message": "Mastodon இல் மற்றவர்கள் உங்களை மேற்கோள் காட்டலாமா என்பதைக் கட்டுப்படுத்தலாம். அசல் ஆசிரியரின் ஒப்புதலைப் பெறும் வரை இந்தப் பதிவு நிலுவையில் இருக்கும்."
+  },
+  "status.quote_error.revoked": {
+    "source": "Post removed by author",
+    "message": "ஆசிரியர் பதிவை நீக்கிவிட்டார்"
+  },
+  "status.quote_followers_only": {
+    "source": "Only followers can quote this post",
+    "message": "பின்தொடர்பவர்கள் மட்டுமே இந்தப் பதிவை மேற்கோள் காட்டலாம்"
+  },
+  "status.quote_manual_review": {
+    "source": "Author will manually review",
+    "message": "ஆசிரியர் நேரடியாகப் பரிசீலிப்பார்"
+  },
+  "status.quote_noun": {
+    "source": "Quote",
+    "message": "மேற்கோள்"
+  },
+  "status.quote_policy_change": {
+    "source": "Change who can quote",
+    "message": "யார் மேற்கோள் காட்டலாம் என்பதை மாற்று"
+  },
+  "status.quote_post_author": {
+    "source": "Quoted a post by @{name}",
+    "message": "@{name} அவர்களின் பதிவை மேற்கோள் காட்டினார்"
+  },
+  "status.quote_private": {
+    "source": "Private posts cannot be quoted",
+    "message": "தனிப்பட்ட பதிவுகளை மேற்கோள் காட்ட முடியாது"
+  },
+  "status.quote.cancel": {
+    "source": "Cancel quote",
+    "message": "மேற்கோளை ரத்துசெய்"
+  },
+  "status.quotes_count": {
+    "source": "{count, plural, one {{counter} quote} other {{counter} quotes}}",
+    "message": "{count, plural, one {{counter} மேற்கோள்} other {{counter} மேற்கோள்கள்}}"
+  },
+  "status.quotes.empty": {
+    "source": "No one has quoted this post yet. When someone does, it will show up here.",
+    "message": "இந்தப் பதிவை எவரும் இதுவரை மேற்கோள் காட்டவில்லை. ஒருவர் மேற்கோள் காட்டும்போது அது இங்கே தோன்றும்."
+  },
+  "status.quotes.local_other_disclaimer": {
+    "source": "Quotes rejected by the author will not be shown.",
+    "message": "ஆசிரியர் நிராகரித்த மேற்கோள்கள் காட்டப்படாது."
+  },
+  "status.quotes.remote_other_disclaimer": {
+    "source": "Only quotes from {domain} are guaranteed to be shown here. Quotes rejected by the author will not be shown.",
+    "message": "{domain} சேவையகத்திலிருந்து வரும் மேற்கோள்கள் மட்டுமே இங்கே தோன்றும் என உறுதியளிக்க முடியும். ஆசிரியர் நிராகரித்த மேற்கோள்கள் காட்டப்படாது."
+  },
+  "status.reblog_or_quote": {
+    "source": "Boost or quote",
+    "message": "மறுபகிர் அல்லது மேற்கோள் காட்டு"
+  },
+  "status.reblog_private": {
+    "source": "Share again with your followers",
+    "message": "பின்தொடர்பவர்களுடன் மீண்டும் பகிர்"
+  },
+  "status.reblogs_count": {
+    "source": "{count, plural, one {{counter} boost} other {{counter} boosts}}",
+    "message": "{count, plural, one {{counter} மறுபகிர்வு} other {{counter} மறுபகிர்வுகள்}}"
+  },
+  "status.remove_favourite": {
+    "source": "Remove from favorites",
+    "message": "விருப்பங்களிலிருந்து நீக்கு"
+  },
+  "status.remove_quote": {
+    "source": "Remove",
+    "message": "நீக்கு"
+  },
+  "status.replied_in_thread": {
+    "source": "Replied in thread",
+    "message": "உரையாடலில் பதிலளித்தார்"
+  },
+  "status.replied_to": {
+    "source": "Replied to {name}",
+    "message": "{name} அவர்களுக்குப் பதிலளித்தார்"
+  },
+  "status.request_quote": {
+    "source": "Request to quote",
+    "message": "மேற்கோள் காட்டக் கோரு"
+  },
+  "status.revoke_quote": {
+    "source": "Remove my post from @{name}’s post",
+    "message": "@{name} அவர்களின் பதிவிலிருந்து எனது பதிவை நீக்கு"
+  },
+  "status.show_original": {
+    "source": "Show original",
+    "message": "அசலைக் காட்டு"
+  },
+  "status.translate": {
+    "source": "Translate",
+    "message": "மொழிபெயர்"
+  },
+  "status.translated_from_with": {
+    "source": "Translated from {lang} using {provider}",
+    "message": "{lang} மொழியிலிருந்து {provider} மூலம் மொழிபெயர்க்கப்பட்டது"
+  },
+  "status.uncached_media_warning": {
+    "source": "Preview not available",
+    "message": "முன்னோட்டம் கிடைக்கவில்லை"
+  },
+  "subscribed_languages.lead": {
+    "source": "Only posts in selected languages will appear on your home and list timelines after the change. Select none to receive posts in all languages.",
+    "message": "மாற்றிய பின் தேர்ந்தெடுத்த மொழிகளிலுள்ள பதிவுகள் மட்டுமே உங்கள் முகப்பு மற்றும் பட்டியல் காலவரிசைகளில் தோன்றும். அனைத்து மொழிப் பதிவுகளையும் பெற எதையும் தேர்ந்தெடுக்க வேண்டாம்."
+  },
+  "subscribed_languages.save": {
+    "source": "Save changes",
+    "message": "மாற்றங்களைச் சேமி"
+  },
+  "subscribed_languages.target": {
+    "source": "Change subscribed languages for {target}",
+    "message": "{target} சுயவிவரத்துக்குப் பின்தொடரும் மொழிகளை மாற்று"
+  },
+  "tabs_bar.menu": {
+    "source": "Menu",
+    "message": "பட்டி"
+  },
+  "tabs_bar.publish": {
+    "source": "New Post",
+    "message": "புதிய பதிவு"
+  },
+  "tabs_bar.quick_links": {
+    "source": "Quick links",
+    "message": "விரைவு இணைப்புகள்"
+  },
+  "tabs_bar.search": {
+    "source": "Search",
+    "message": "தேடு"
+  },
+  "tag.remove": {
+    "source": "Remove",
+    "message": "நீக்கு"
+  },
+  "terms_of_service.effective_as_of": {
+    "source": "Effective as of {date}",
+    "message": "{date} முதல் நடைமுறையில் உள்ளது"
+  },
+  "terms_of_service.title": {
+    "source": "Terms of Service",
+    "message": "சேவை விதிமுறைகள்"
+  },
+  "terms_of_service.upcoming_changes_on": {
+    "source": "Upcoming changes on {date}",
+    "message": "{date} அன்று வரவிருக்கும் மாற்றங்கள்"
+  },
+  "time_remaining.days": {
+    "source": "{number, plural, one {# day} other {# days}} left",
+    "message": "{number, plural, one {# நாள்} other {# நாட்கள்}} மீதமுள்ளது"
+  },
+  "time_remaining.hours": {
+    "source": "{number, plural, one {# hour} other {# hours}} left",
+    "message": "{number, plural, one {# மணிநேரம்} other {# மணிநேரங்கள்}} மீதமுள்ளது"
+  },
+  "time_remaining.minutes": {
+    "source": "{number, plural, one {# minute} other {# minutes}} left",
+    "message": "{number, plural, one {# நிமிடம்} other {# நிமிடங்கள்}} மீதமுள்ளது"
+  },
+  "time_remaining.seconds": {
+    "source": "{number, plural, one {# second} other {# seconds}} left",
+    "message": "{number, plural, one {# வினாடி} other {# வினாடிகள்}} மீதமுள்ளது"
+  },
+  "units.short.billion": {
+    "source": "{count}B",
+    "message": "{count} பி"
+  },
+  "units.short.million": {
+    "source": "{count}M",
+    "message": "{count} மி"
+  },
+  "units.short.thousand": {
+    "source": "{count}K",
+    "message": "{count} ஆ"
+  },
+  "upload_error.quote": {
+    "source": "File upload not allowed with quotes.",
+    "message": "மேற்கோள்களுடன் கோப்பைப் பதிவேற்ற அனுமதி இல்லை."
+  },
+  "upload_form.drag_and_drop.instructions": {
+    "source": "To pick up a media attachment, press space or enter. While dragging, use the arrow keys to move the media attachment in any given direction. Press space or enter again to drop the media attachment in its new position, or press escape to cancel.",
+    "message": "ஊடக இணைப்பை எடுக்க இடைவெளி அல்லது Enter விசையை அழுத்தவும். இழுக்கும்போது அம்புக்குறி விசைகளால் ஊடக இணைப்பை எந்தத் திசையிலும் நகர்த்தலாம். புதிய இடத்தில் வைக்க மீண்டும் இடைவெளி அல்லது Enter விசையை அழுத்தவும். ரத்துசெய்ய Esc விசையை அழுத்தவும்."
+  },
+  "upload_form.drag_and_drop.on_drag_cancel": {
+    "source": "Dragging was cancelled. Media attachment {item} was dropped.",
+    "message": "இழுத்தல் ரத்துசெய்யப்பட்டது. {item} ஊடக இணைப்பு வைக்கப்பட்டது."
+  },
+  "upload_form.drag_and_drop.on_drag_end": {
+    "source": "Media attachment {item} was dropped.",
+    "message": "{item} ஊடக இணைப்பு வைக்கப்பட்டது."
+  },
+  "upload_form.drag_and_drop.on_drag_over": {
+    "source": "Media attachment {item} was moved.",
+    "message": "{item} ஊடக இணைப்பு நகர்த்தப்பட்டது."
+  },
+  "upload_form.drag_and_drop.on_drag_start": {
+    "source": "Picked up media attachment {item}.",
+    "message": "{item} ஊடக இணைப்பு எடுக்கப்பட்டது."
+  },
+  "upload_progress.processing": {
+    "source": "Processing…",
+    "message": "செயலாக்கப்படுகிறது…"
+  },
+  "username.taken": {
+    "source": "That username is taken. Try another",
+    "message": "அந்தப் பயனர் பெயரை வேறொருவர் பயன்படுத்துகிறார். வேறொன்றை முயற்சிக்கவும்"
+  },
+  "video.mute": {
+    "source": "Mute",
+    "message": "ஒலியடக்கு"
+  },
+  "video.skip_backward": {
+    "source": "Skip backward",
+    "message": "பின்னோக்கித் தாவு"
+  },
+  "video.skip_forward": {
+    "source": "Skip forward",
+    "message": "முன்னோக்கித் தாவு"
+  },
+  "video.unmute": {
+    "source": "Unmute",
+    "message": "ஒலியடக்கத்தை நீக்கு"
+  },
+  "video.volume_down": {
+    "source": "Volume down",
+    "message": "ஒலியளவைக் குறை"
+  },
+  "video.volume_up": {
+    "source": "Volume up",
+    "message": "ஒலியளவை உயர்த்து"
+  },
+  "visibility_modal.button_title": {
+    "source": "Set visibility",
+    "message": "தெரிவுநிலையை அமை"
+  },
+  "visibility_modal.direct_quote_warning.text": {
+    "source": "If you save the current settings, the embedded quote will be converted to a link.",
+    "message": "தற்போதைய அமைப்புகளைச் சேமித்தால், உட்பொதிக்கப்பட்ட மேற்கோள் இணைப்பாக மாற்றப்படும்."
+  },
+  "visibility_modal.direct_quote_warning.title": {
+    "source": "Quotes can't be embedded in private mentions",
+    "message": "தனிப்பட்ட குறிப்புகளில் மேற்கோள்களை உட்பொதிக்க முடியாது"
+  },
+  "visibility_modal.header": {
+    "source": "Visibility and interaction",
+    "message": "தெரிவுநிலையும் தொடர்பும்"
+  },
+  "visibility_modal.helper.direct_quoting": {
+    "source": "Private mentions authored on Mastodon can't be quoted by others.",
+    "message": "Mastodon இல் எழுதப்பட்ட தனிப்பட்ட குறிப்புகளைப் பிறர் மேற்கோள் காட்ட முடியாது."
+  },
+  "visibility_modal.helper.privacy_editing": {
+    "source": "Visibility can't be changed after a post is published.",
+    "message": "பதிவை வெளியிட்ட பிறகு அதன் தெரிவுநிலையை மாற்ற முடியாது."
+  },
+  "visibility_modal.helper.privacy_private_self_quote": {
+    "source": "Self-quotes of private posts cannot be made public.",
+    "message": "தம்முடைய தனிப்பட்ட பதிவைத் தாமே மேற்கோள் காட்டினாலும் அதைப் பொதுவில் வெளியிட முடியாது."
+  },
+  "visibility_modal.helper.private_quoting": {
+    "source": "Follower-only posts authored on Mastodon can't be quoted by others.",
+    "message": "Mastodon இல் பின்தொடர்பவர்களுக்கு மட்டும் எழுதப்பட்ட பதிவுகளைப் பிறர் மேற்கோள் காட்ட முடியாது."
+  },
+  "visibility_modal.helper.unlisted_quoting": {
+    "source": "When people quote you, their post will also be hidden from trending timelines.",
+    "message": "பிறர் உங்களை மேற்கோள் காட்டினால், அவர்களின் பதிவும் பிரபலக் காலவரிசைகளில் மறைக்கப்படும்."
+  },
+  "visibility_modal.instructions": {
+    "source": "Control who can interact with this post. You can also apply settings to all future posts by navigating to <link>Preferences > Posting defaults</link>.",
+    "message": "இந்தப் பதிவுடன் யார் தொடர்புகொள்ளலாம் என்பதைக் கட்டுப்படுத்துங்கள். <link>விருப்பத்தேர்வுகள் > இயல்புநிலைப் பதிவு அமைப்புகள்</link> என்பதன் மூலம் இந்த அமைப்புகளை இனி வரும் எல்லாப் பதிவுகளுக்கும் பயன்படுத்தலாம்."
+  },
+  "visibility_modal.privacy_label": {
+    "source": "Visibility",
+    "message": "தெரிவுநிலை"
+  },
+  "visibility_modal.quote_followers": {
+    "source": "Followers only",
+    "message": "பின்தொடர்பவர்கள் மட்டும்"
+  },
+  "visibility_modal.quote_label": {
+    "source": "Who can quote",
+    "message": "மேற்கோள் காட்டக்கூடியவர்கள்"
+  },
+  "visibility_modal.quote_nobody": {
+    "source": "Just me",
+    "message": "நான் மட்டும்"
+  },
+  "visibility_modal.quote_public": {
+    "source": "Anyone",
+    "message": "எவரும்"
+  },
+  "visibility_modal.save": {
+    "source": "Save",
+    "message": "சேமி"
+  }
+}

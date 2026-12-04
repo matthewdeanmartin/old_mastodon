@@ -1,0 +1,4026 @@
+{
+  "account_edit_tags.add_tag": {
+    "source": "Add #{tagName}",
+    "message": "#{tagName} ചേർക്കുക"
+  },
+  "account_edit_tags.column_title": {
+    "source": "Edit Tags",
+    "message": "ടാഗുകൾ തിരുത്തുക"
+  },
+  "account_edit_tags.help_text": {
+    "source": "Featured hashtags help users discover and interact with your profile. They appear as filters on your Profile page’s Activity view.",
+    "message": "തിരഞ്ഞെടുത്ത ഹാഷ്‌ടാഗുകൾ നിങ്ങളുടെ പ്രൊഫൈൽ കണ്ടെത്താനും അതുമായി ഇടപഴകാനും ഉപയോക്താക്കളെ സഹായിക്കുന്നു. നിങ്ങളുടെ പ്രൊഫൈലിന്റെ പ്രവർത്തന കാഴ്ചയിൽ അവ ഫിൽട്ടറുകളായി കാണും."
+  },
+  "account_edit_tags.max_tags_reached": {
+    "source": "You have reached the maximum number of featured hashtags.",
+    "message": "പരമാവധി തിരഞ്ഞെടുത്ത ഹാഷ്‌ടാഗുകൾ ചേർത്തുകഴിഞ്ഞു."
+  },
+  "account_edit_tags.search_placeholder": {
+    "source": "Enter a hashtag…",
+    "message": "ഒരു ഹാഷ്‌ടാഗ് നൽകുക…"
+  },
+  "account_edit_tags.suggestions": {
+    "source": "Suggestions:",
+    "message": "നിർദേശങ്ങൾ:"
+  },
+  "account_edit_tags.tag_status_count": {
+    "source": "{count, plural, one {# post} other {# posts}}",
+    "message": "{count, plural, other {# പോസ്റ്റുകൾ}}"
+  },
+  "account_edit.advanced_settings.bot_hint": {
+    "source": "Signal to others that the account mainly performs automated actions and might not be monitored",
+    "message": "ഈ അക്കൗണ്ട് മിക്കവാറും സ്വയം പ്രവർത്തിക്കുന്നതാണെന്നും ആരെങ്കിലും നിരീക്ഷിക്കുന്നുണ്ടാകണമെന്നില്ലെന്നും മറ്റുള്ളവരെ അറിയിക്കുക."
+  },
+  "account_edit.advanced_settings.bot_label": {
+    "source": "Automated account",
+    "message": "സ്വയം പ്രവർത്തിക്കുന്ന അക്കൗണ്ട്"
+  },
+  "account_edit.advanced_settings.title": {
+    "source": "Advanced settings",
+    "message": "വിപുലമായ ക്രമീകരണങ്ങൾ"
+  },
+  "account_edit.bio_modal.add_title": {
+    "source": "Add bio",
+    "message": "സ്വയം പരിചയപ്പെടുത്തൽ ചേർക്കുക"
+  },
+  "account_edit.bio_modal.edit_title": {
+    "source": "Edit bio",
+    "message": "സ്വയം പരിചയപ്പെടുത്തൽ തിരുത്തുക"
+  },
+  "account_edit.bio.add_label": {
+    "source": "Add bio",
+    "message": "സ്വയം പരിചയപ്പെടുത്തൽ ചേർക്കുക"
+  },
+  "account_edit.bio.edit_label": {
+    "source": "Edit bio",
+    "message": "സ്വയം പരിചയപ്പെടുത്തൽ തിരുത്തുക"
+  },
+  "account_edit.bio.placeholder": {
+    "source": "Add a short introduction to help others identify you.",
+    "message": "മറ്റുള്ളവർക്ക് നിങ്ങളെ തിരിച്ചറിയാൻ ഒരു ചെറിയ പരിചയപ്പെടുത്തൽ ചേർക്കുക."
+  },
+  "account_edit.bio.title": {
+    "source": "Bio",
+    "message": "സ്വയം പരിചയപ്പെടുത്തൽ"
+  },
+  "account_edit.column_button": {
+    "source": "Done",
+    "message": "ചെയ്തു"
+  },
+  "account_edit.column_title": {
+    "source": "Edit Profile",
+    "message": "പ്രൊഫൈൽ തിരുത്തുക"
+  },
+  "account_edit.custom_fields.add_label": {
+    "source": "Add field",
+    "message": "ഫീൽഡ് ചേർക്കുക"
+  },
+  "account_edit.custom_fields.edit_label": {
+    "source": "Edit field",
+    "message": "ഫീൽഡ് തിരുത്തുക"
+  },
+  "account_edit.custom_fields.placeholder": {
+    "source": "Add your pronouns, external links, or anything else you’d like to share.",
+    "message": "നിങ്ങളുടെ സർവനാമങ്ങൾ, പുറത്തെ ലിങ്കുകൾ, അല്ലെങ്കിൽ പങ്കിടാൻ ആഗ്രഹിക്കുന്ന മറ്റെന്തെങ്കിലും ചേർക്കുക."
+  },
+  "account_edit.custom_fields.reorder_button": {
+    "source": "Reorder fields",
+    "message": "ഫീൽഡുകളുടെ ക്രമം മാറ്റുക"
+  },
+  "account_edit.custom_fields.tip_content": {
+    "source": "You can easily add credibility to your Mastodon account by verifying links to any websites you own.",
+    "message": "നിങ്ങളുടെ സ്വന്തം വെബ്‌സൈറ്റുകളുടെ ലിങ്കുകൾ സ്ഥിരീകരിച്ച് Mastodon അക്കൗണ്ടിന്റെ വിശ്വാസ്യത എളുപ്പത്തിൽ വർധിപ്പിക്കാം."
+  },
+  "account_edit.custom_fields.tip_title": {
+    "source": "Tip: Adding verified links",
+    "message": "സ്ഥിരീകരിച്ച ലിങ്കുകൾ ചേർക്കാനുള്ള നിർദേശം"
+  },
+  "account_edit.custom_fields.title": {
+    "source": "Custom fields",
+    "message": "സ്വന്തമായി ചേർത്ത ഫീൽഡുകൾ"
+  },
+  "account_edit.custom_fields.verified_hint": {
+    "source": "How do I add a verified link?",
+    "message": "സ്ഥിരീകരിച്ച ലിങ്ക് എങ്ങനെ ചേർക്കാം?"
+  },
+  "account_edit.display_name.add_label": {
+    "source": "Add display name",
+    "message": "പ്രദർശന നാമം ചേർക്കുക"
+  },
+  "account_edit.display_name.edit_label": {
+    "source": "Edit display name",
+    "message": "പ്രദർശന നാമം തിരുത്തുക"
+  },
+  "account_edit.display_name.placeholder": {
+    "source": "Your display name is how your name appears on your profile and in timelines.",
+    "message": "പ്രൊഫൈലിലും ടൈംലൈനുകളിലും കാണുന്ന പേരാണ് നിങ്ങളുടെ പ്രദർശന നാമം."
+  },
+  "account_edit.display_name.title": {
+    "source": "Display name",
+    "message": "പ്രദർശന നാമം"
+  },
+  "account_edit.featured_hashtags.edit_label": {
+    "source": "Add hashtags",
+    "message": "ഹാഷ്‌ടാഗുകൾ ചേർക്കുക"
+  },
+  "account_edit.featured_hashtags.placeholder": {
+    "source": "Help others identify, and have quick access to, your favorite topics.",
+    "message": "നിങ്ങൾക്ക് ഇഷ്ടമുള്ള വിഷയങ്ങൾ തിരിച്ചറിയാനും പെട്ടെന്ന് കാണാനും മറ്റുള്ളവരെ സഹായിക്കുക."
+  },
+  "account_edit.featured_hashtags.title": {
+    "source": "Featured hashtags",
+    "message": "തിരഞ്ഞെടുത്ത ഹാഷ്‌ടാഗുകൾ"
+  },
+  "account_edit.field_actions.delete": {
+    "source": "Delete field",
+    "message": "ഫീൽഡ് മായ്ക്കുക"
+  },
+  "account_edit.field_actions.edit": {
+    "source": "Edit field",
+    "message": "ഫീൽഡ് തിരുത്തുക"
+  },
+  "account_edit.field_delete_modal.confirm": {
+    "source": "Are you sure you want to delete this custom field? This action can’t be undone.",
+    "message": "സ്വന്തമായി ചേർത്ത ഈ ഫീൽഡ് മായ്ക്കണമെന്ന് ഉറപ്പാണോ? ഈ നടപടി പഴയപടിയാക്കാനാവില്ല."
+  },
+  "account_edit.field_delete_modal.delete_button": {
+    "source": "Delete",
+    "message": "മായ്ക്കുക"
+  },
+  "account_edit.field_delete_modal.title": {
+    "source": "Delete custom field?",
+    "message": "സ്വന്തമായി ചേർത്ത ഫീൽഡ് മായ്ക്കണോ?"
+  },
+  "account_edit.field_edit_modal.add_title": {
+    "source": "Add custom field",
+    "message": "സ്വന്തമായി ഒരു ഫീൽഡ് ചേർക്കുക"
+  },
+  "account_edit.field_edit_modal.discard_confirm": {
+    "source": "Discard",
+    "message": "മാറ്റങ്ങൾ ഉപേക്ഷിക്കുക"
+  },
+  "account_edit.field_edit_modal.discard_message": {
+    "source": "You have unsaved changes. Are you sure you want to discard them?",
+    "message": "സൂക്ഷിക്കാത്ത മാറ്റങ്ങളുണ്ട്. അവ ഉപേക്ഷിക്കണമെന്ന് ഉറപ്പാണോ?"
+  },
+  "account_edit.field_edit_modal.edit_title": {
+    "source": "Edit custom field",
+    "message": "സ്വന്തമായി ചേർത്ത ഫീൽഡ് തിരുത്തുക"
+  },
+  "account_edit.field_edit_modal.length_warning": {
+    "source": "Recommended character limit exceeded. Mobile users might not see your field in full.",
+    "message": "ശുപാർശ ചെയ്ത അക്ഷരപരിധി കഴിഞ്ഞു. മൊബൈൽ ഉപയോഗിക്കുന്നവർക്ക് ഈ ഫീൽഡ് മുഴുവനായി കാണാനായേക്കില്ല."
+  },
+  "account_edit.field_edit_modal.link_emoji_warning": {
+    "source": "We recommend against the use of custom emoji in combination with urls. Custom fields containing both will display as text only instead of as a link, in order to prevent user confusion.",
+    "message": "URL-കൾക്കൊപ്പം സ്വന്തം ഇമോജി ഉപയോഗിക്കാതിരിക്കുന്നതാണ് നല്ലത്. ആശയക്കുഴപ്പം ഒഴിവാക്കാൻ, രണ്ടും ഉൾപ്പെടുന്ന ഫീൽഡുകൾ ലിങ്കിന് പകരം എഴുത്തായി മാത്രമേ കാണിക്കൂ."
+  },
+  "account_edit.field_edit_modal.name_hint": {
+    "source": "E.g. “Personal website”",
+    "message": "ഉദാ. “സ്വകാര്യ വെബ്‌സൈറ്റ്”"
+  },
+  "account_edit.field_edit_modal.name_label": {
+    "source": "Label",
+    "message": "ലേബൽ"
+  },
+  "account_edit.field_edit_modal.url_warning": {
+    "source": "To add a link, please include {protocol} at the beginning.",
+    "message": "ലിങ്ക് ചേർക്കാൻ അതിന്റെ തുടക്കത്തിൽ {protocol} ഉൾപ്പെടുത്തുക."
+  },
+  "account_edit.field_edit_modal.value_hint": {
+    "source": "E.g. “https://example.me”",
+    "message": "ഉദാ. “https://example.me”"
+  },
+  "account_edit.field_edit_modal.value_label": {
+    "source": "Value",
+    "message": "മൂല്യം"
+  },
+  "account_edit.field_reorder_modal.drag_cancel": {
+    "source": "Dragging was cancelled. Field \"{item}\" was dropped.",
+    "message": "വലിച്ചുനീക്കൽ റദ്ദാക്കി. “{item}” ഫീൽഡ് വിട്ടു."
+  },
+  "account_edit.field_reorder_modal.drag_end": {
+    "source": "Field \"{item}\" was dropped.",
+    "message": "“{item}” ഫീൽഡ് വിട്ടു."
+  },
+  "account_edit.field_reorder_modal.drag_instructions": {
+    "source": "To rearrange custom fields, press space or enter. While dragging, use the arrow keys to move the field up or down. Press space or enter again to drop the field in its new position, or press escape to cancel.",
+    "message": "സ്വന്തമായി ചേർത്ത ഫീൽഡുകളുടെ ക്രമം മാറ്റാൻ Space അല്ലെങ്കിൽ Enter അമർത്തുക. വലിച്ചുനീക്കുമ്പോൾ അമ്പടയാളമുള്ള കീകൾ ഉപയോഗിച്ച് ഫീൽഡ് മുകളിലേക്കോ താഴേക്കോ നീക്കുക. പുതിയ സ്ഥാനത്ത് വയ്ക്കാൻ വീണ്ടും Space അല്ലെങ്കിൽ Enter അമർത്തുക. റദ്ദാക്കാൻ Esc അമർത്തുക."
+  },
+  "account_edit.field_reorder_modal.drag_move": {
+    "source": "Field \"{item}\" was moved.",
+    "message": "“{item}” ഫീൽഡ് നീക്കി."
+  },
+  "account_edit.field_reorder_modal.drag_over": {
+    "source": "Field \"{item}\" was moved over \"{over}\".",
+    "message": "“{item}” ഫീൽഡ് “{over}” എന്നതിന്റെ സ്ഥാനത്തേക്ക് നീക്കി."
+  },
+  "account_edit.field_reorder_modal.drag_start": {
+    "source": "Picked up field \"{item}\".",
+    "message": "“{item}” ഫീൽഡ് എടുത്തു."
+  },
+  "account_edit.field_reorder_modal.handle_label": {
+    "source": "Drag field \"{item}\"",
+    "message": "“{item}” ഫീൽഡ് വലിച്ചുനീക്കുക"
+  },
+  "account_edit.field_reorder_modal.title": {
+    "source": "Rearrange fields",
+    "message": "ഫീൽഡുകളുടെ ക്രമം മാറ്റുക"
+  },
+  "account_edit.image_alt_modal.add_title": {
+    "source": "Add alt text",
+    "message": "ബദൽ വാചകം ചേർക്കുക"
+  },
+  "account_edit.image_alt_modal.details_content": {
+    "source": "DO: <ul> <li>Describe yourself as pictured</li> <li>Use third person language (e.g. “Alex” instead of “me”)</li> <li>Be succinct – a few words is often enough</li> </ul> DON’T: <ul> <li>Start with “Photo of” – it’s redundant for screen readers</li> </ul> EXAMPLE: <ul> <li>“Alex wearing a green shirt and glasses”</li> </ul>",
+    "message": "ചെയ്യേണ്ടത്: <ul><li>ചിത്രത്തിൽ കാണുന്നതുപോലെ നിങ്ങളെ വിവരിക്കുക</li><li>മൂന്നാം പുരുഷനിൽ എഴുതുക, ഉദാഹരണത്തിന് “ഞാൻ” എന്നതിന് പകരം “അലക്സ്”</li><li>ചുരുക്കി എഴുതുക, കുറച്ച് വാക്കുകൾ പലപ്പോഴും മതി</li></ul> ഒഴിവാക്കേണ്ടത്: <ul><li>“...യുടെ ചിത്രം” എന്ന് തുടങ്ങേണ്ടതില്ല. സ്ക്രീൻ റീഡർ ഇത് ചിത്രമാണെന്ന് ഇതിനകം അറിയിക്കും</li></ul> ഉദാഹരണം: <ul><li>“അലക്സ് പച്ച ഷർട്ടും കണ്ണടയും ധരിച്ചിരിക്കുന്നു”</li></ul>"
+  },
+  "account_edit.image_alt_modal.details_title": {
+    "source": "Tips: Alt text for profile photos",
+    "message": "പ്രൊഫൈൽ ചിത്രങ്ങൾക്ക് ബദൽ വാചകം എഴുതാനുള്ള നിർദേശങ്ങൾ"
+  },
+  "account_edit.image_alt_modal.edit_title": {
+    "source": "Edit alt text",
+    "message": "ബദൽ വാചകം തിരുത്തുക"
+  },
+  "account_edit.image_alt_modal.text_hint": {
+    "source": "Alt text helps screen reader users to understand your content.",
+    "message": "സ്ക്രീൻ റീഡർ ഉപയോഗിക്കുന്നവർക്ക് നിങ്ങളുടെ ഉള്ളടക്കം മനസ്സിലാക്കാൻ ബദൽ വാചകം സഹായിക്കുന്നു."
+  },
+  "account_edit.image_alt_modal.text_label": {
+    "source": "Alt text",
+    "message": "ബദൽ വാചകം"
+  },
+  "account_edit.image_delete_modal.confirm": {
+    "source": "Are you sure you want to delete this image? This action can’t be undone.",
+    "message": "ഈ ചിത്രം മായ്ക്കണമെന്ന് ഉറപ്പാണോ? ഈ നടപടി പഴയപടിയാക്കാനാവില്ല."
+  },
+  "account_edit.image_delete_modal.delete_button": {
+    "source": "Delete",
+    "message": "മായ്ക്കുക"
+  },
+  "account_edit.image_delete_modal.title": {
+    "source": "Delete image?",
+    "message": "ചിത്രം മായ്ക്കണോ?"
+  },
+  "account_edit.image_edit.add_button": {
+    "source": "Add image",
+    "message": "ചിത്രം ചേർക്കുക"
+  },
+  "account_edit.image_edit.alt_add_button": {
+    "source": "Add alt text",
+    "message": "ബദൽ വാചകം ചേർക്കുക"
+  },
+  "account_edit.image_edit.alt_edit_button": {
+    "source": "Edit alt text",
+    "message": "ബദൽ വാചകം തിരുത്തുക"
+  },
+  "account_edit.image_edit.remove_button": {
+    "source": "Remove image",
+    "message": "ചിത്രം നീക്കുക"
+  },
+  "account_edit.image_edit.replace_button": {
+    "source": "Replace image",
+    "message": "ചിത്രം മാറ്റുക"
+  },
+  "account_edit.item_list.delete": {
+    "source": "Delete {name}",
+    "message": "{name} മായ്ക്കുക"
+  },
+  "account_edit.item_list.edit": {
+    "source": "Edit {name}",
+    "message": "{name} തിരുത്തുക"
+  },
+  "account_edit.name_modal.add_title": {
+    "source": "Add display name",
+    "message": "പ്രദർശന നാമം ചേർക്കുക"
+  },
+  "account_edit.name_modal.edit_title": {
+    "source": "Edit display name",
+    "message": "പ്രദർശന നാമം തിരുത്തുക"
+  },
+  "account_edit.profile_tab.button_label": {
+    "source": "Customize",
+    "message": "ഇഷ്ടാനുസൃതമാക്കുക"
+  },
+  "account_edit.profile_tab.hint.description": {
+    "source": "These settings customize what users see on {server} in the official apps, but they may not apply to users on other servers and 3rd party apps.",
+    "message": "ഔദ്യോഗിക ആപ്പുകളിൽ {server} ഉപയോഗിക്കുന്നവർ എന്തു കാണണമെന്ന് ഈ ക്രമീകരണങ്ങൾ നിശ്ചയിക്കുന്നു. മറ്റു സെർവറുകളിലോ മൂന്നാം കക്ഷി ആപ്പുകളിലോ ഇവ ബാധകമാകണമെന്നില്ല."
+  },
+  "account_edit.profile_tab.hint.title": {
+    "source": "Displays still vary",
+    "message": "പ്രദർശനം വ്യത്യാസപ്പെടാം"
+  },
+  "account_edit.profile_tab.show_featured.description": {
+    "source": "‘Featured’ is an optional tab where you can showcase other accounts.",
+    "message": "മറ്റ് അക്കൗണ്ടുകൾ പ്രദർശിപ്പിക്കാവുന്ന ഒരു ഐച്ഛിക ടാബാണ് ‘തിരഞ്ഞെടുത്തവ’."
+  },
+  "account_edit.profile_tab.show_featured.title": {
+    "source": "Show ‘Featured’ tab",
+    "message": "‘തിരഞ്ഞെടുത്തവ’ ടാബ് കാണിക്കുക"
+  },
+  "account_edit.profile_tab.show_media_replies.description": {
+    "source": "When enabled, Media tab shows both your posts and replies to other people’s posts.",
+    "message": "ഇത് പ്രവർത്തനക്ഷമമാക്കിയാൽ നിങ്ങളുടെ പോസ്റ്റുകളും മറ്റുള്ളവരുടെ പോസ്റ്റുകൾക്ക് നിങ്ങൾ നൽകിയ മറുപടികളും ‘മീഡിയ’ ടാബിൽ കാണും."
+  },
+  "account_edit.profile_tab.show_media_replies.title": {
+    "source": "Include replies on ‘Media’ tab",
+    "message": "‘മീഡിയ’ ടാബിൽ മറുപടികൾ ഉൾപ്പെടുത്തുക"
+  },
+  "account_edit.profile_tab.show_media.description": {
+    "source": "‘Media’ is an optional tab that shows your posts containing images or videos.",
+    "message": "ചിത്രങ്ങളോ വീഡിയോകളോ ഉൾപ്പെടുന്ന നിങ്ങളുടെ പോസ്റ്റുകൾ കാണിക്കുന്ന ഐച്ഛിക ടാബാണ് ‘മീഡിയ’."
+  },
+  "account_edit.profile_tab.show_media.title": {
+    "source": "Show ‘Media’ tab",
+    "message": "‘മീഡിയ’ ടാബ് കാണിക്കുക"
+  },
+  "account_edit.profile_tab.show_relations.description": {
+    "source": "Shows accounts you follow and followers to other users in your profile. People will still be able to see if you are following them.",
+    "message": "നിങ്ങൾ പിന്തുടരുന്നവരെയും നിങ്ങളെ പിന്തുടരുന്നവരെയും നിങ്ങളുടെ പ്രൊഫൈലിൽ മറ്റുള്ളവർക്ക് കാണിക്കുക. നിങ്ങൾ അവരെ പിന്തുടരുന്നുണ്ടോയെന്ന് അവർക്ക് തുടർന്നും കാണാനാകും."
+  },
+  "account_edit.profile_tab.show_relations.title": {
+    "source": "Show ‘Followers’ and ‘Following’",
+    "message": "‘പിന്തുടരുന്നവർ’, ‘പിന്തുടരുന്നത്’ എന്നിവ കാണിക്കുക"
+  },
+  "account_edit.profile_tab.subtitle": {
+    "source": "Customize how your profile is displayed.",
+    "message": "നിങ്ങളുടെ പ്രൊഫൈൽ എങ്ങനെ കാണിക്കണമെന്ന് തിരഞ്ഞെടുക്കുക."
+  },
+  "account_edit.profile_tab.title": {
+    "source": "Profile display settings",
+    "message": "പ്രൊഫൈൽ പ്രദർശന ക്രമീകരണങ്ങൾ"
+  },
+  "account_edit.save": {
+    "source": "Save",
+    "message": "സൂക്ഷിക്കുക"
+  },
+  "account_edit.upload_modal.back": {
+    "source": "Back",
+    "message": "പുറകിലേക്ക്"
+  },
+  "account_edit.upload_modal.done": {
+    "source": "Done",
+    "message": "ചെയ്തു"
+  },
+  "account_edit.upload_modal.next": {
+    "source": "Next",
+    "message": "അടുത്തത്"
+  },
+  "account_edit.upload_modal.step_crop.zoom": {
+    "source": "Zoom",
+    "message": "സൂം"
+  },
+  "account_edit.upload_modal.step_upload.button": {
+    "source": "Browse files",
+    "message": "ഫയലുകൾ തിരയുക"
+  },
+  "account_edit.upload_modal.step_upload.dragging": {
+    "source": "Drop to upload",
+    "message": "അപ്‌ലോഡ് ചെയ്യാൻ വിടുക"
+  },
+  "account_edit.upload_modal.step_upload.header": {
+    "source": "Choose an image",
+    "message": "ഒരു ചിത്രം തിരഞ്ഞെടുക്കുക"
+  },
+  "account_edit.upload_modal.step_upload.hint": {
+    "source": "WEBP, PNG, GIF or JPG format, up to {limit}MB.{br}Image will be scaled to {width}x{height}px.",
+    "message": "WEBP, PNG, GIF അല്ലെങ്കിൽ JPG ഫോർമാറ്റ്, പരമാവധി {limit} MB.{br}ചിത്രത്തിന്റെ വലുപ്പം {width} × {height} പിക്സലാക്കി മാറ്റും."
+  },
+  "account_edit.upload_modal.title_add.avatar": {
+    "source": "Add profile photo",
+    "message": "പ്രൊഫൈൽ ചിത്രം ചേർക്കുക"
+  },
+  "account_edit.upload_modal.title_add.header": {
+    "source": "Add cover photo",
+    "message": "കവർ ചിത്രം ചേർക്കുക"
+  },
+  "account_edit.upload_modal.title_replace.avatar": {
+    "source": "Replace profile photo",
+    "message": "പ്രൊഫൈൽ ചിത്രം മാറ്റുക"
+  },
+  "account_edit.upload_modal.title_replace.header": {
+    "source": "Replace cover photo",
+    "message": "കവർ ചിത്രം മാറ്റുക"
+  },
+  "account_edit.verified_modal.details": {
+    "source": "Add credibility to your Mastodon profile by verifying links to personal websites. Here’s how it works:",
+    "message": "സ്വന്തം വെബ്‌സൈറ്റുകളിലേക്കുള്ള ലിങ്കുകൾ സ്ഥിരീകരിച്ച് Mastodon പ്രൊഫൈലിന്റെ വിശ്വാസ്യത കൂട്ടുക. ചെയ്യേണ്ടത്:"
+  },
+  "account_edit.verified_modal.invisible_link.details": {
+    "source": "Add the link to your header. The important part is rel=\"me\" which prevents impersonation on websites with user-generated content. You can even use a link tag in the header of the page instead of {tag}, but the HTML must be accessible without executing JavaScript.",
+    "message": "നിങ്ങളുടെ സൈറ്റിന്റെ ഹെഡറിൽ ലിങ്ക് ചേർക്കുക. ഉപയോക്താക്കൾ സൃഷ്ടിക്കുന്ന ഉള്ളടക്കമുള്ള സൈറ്റുകളിൽ ആൾമാറാട്ടം തടയുന്നതാണ് rel=\"me\" എന്ന പ്രധാന ഭാഗം. {tag}-ന് പകരം പേജിന്റെ ഹെഡറിൽ ഒരു ലിങ്ക് ടാഗും ഉപയോഗിക്കാം. പക്ഷേ JavaScript പ്രവർത്തിപ്പിക്കാതെതന്നെ HTML ലഭ്യമാകണം."
+  },
+  "account_edit.verified_modal.invisible_link.summary": {
+    "source": "How do I make the link invisible?",
+    "message": "ലിങ്ക് എങ്ങനെ മറയ്ക്കാം?"
+  },
+  "account_edit.verified_modal.step1.header": {
+    "source": "Copy the HTML code below and paste into the header of your website",
+    "message": "താഴെയുള്ള HTML കോഡ് പകർത്തി നിങ്ങളുടെ വെബ്‌സൈറ്റിന്റെ ഹെഡറിൽ പതിക്കുക"
+  },
+  "account_edit.verified_modal.step2.details": {
+    "source": "If you’ve already added your website as a custom field, you’ll need to delete and re-add it to trigger verification.",
+    "message": "നിങ്ങളുടെ വെബ്‌സൈറ്റ് ഇതിനകം സ്വന്തം ഫീൽഡായി ചേർത്തിട്ടുണ്ടെങ്കിൽ, സ്ഥിരീകരണം തുടങ്ങാൻ അത് മായ്ച്ച് വീണ്ടും ചേർക്കുക."
+  },
+  "account_edit.verified_modal.step2.header": {
+    "source": "Add your website as a custom field",
+    "message": "നിങ്ങളുടെ വെബ്‌സൈറ്റ് ഒരു സ്വന്തം ഫീൽഡായി ചേർക്കുക"
+  },
+  "account_edit.verified_modal.title": {
+    "source": "How to add a verified link",
+    "message": "സ്ഥിരീകരിച്ച ലിങ്ക് ചേർക്കുന്ന വിധം"
+  },
+  "account_list.hidden_notice": {
+    "source": "This is only visible to you. To show this list to others, go to <link>{page} > {modal} > {field}</link>.",
+    "message": "ഇത് നിങ്ങൾക്ക് മാത്രമേ കാണൂ. ഈ പട്ടിക മറ്റുള്ളവർക്ക് കാണിക്കാൻ <link>{page} > {modal} > {field}</link> തുറക്കുക."
+  },
+  "account_list.total": {
+    "source": "{total, plural, one {# account} other {# accounts}}",
+    "message": "{total, plural, other {# അക്കൗണ്ടുകൾ}}"
+  },
+  "account.activity": {
+    "source": "Activity",
+    "message": "പ്രവര്‍ത്തനം"
+  },
+  "account.add_note": {
+    "source": "Add a personal note",
+    "message": "ഒരു സ്വകാര്യ കുറിപ്പ് ചേർക്കുക"
+  },
+  "account.badges.admin": {
+    "source": "Admin",
+    "message": "അഡ്മിൻ"
+  },
+  "account.badges.blocked": {
+    "source": "Blocked",
+    "message": "ബ്ലോക്ക് ചെയ്തത്"
+  },
+  "account.badges.domain_blocked": {
+    "source": "Blocked domain",
+    "message": "ബ്ലോക്ക് ചെയ്ത ഡൊമെയ്ൻ"
+  },
+  "account.badges.muted": {
+    "source": "Muted",
+    "message": "മ്യൂട്ട് ചെയ്തത്"
+  },
+  "account.badges.muted_until": {
+    "source": "Muted until {until}",
+    "message": "{until} വരെ മ്യൂട്ട് ചെയ്തു"
+  },
+  "account.edit_note": {
+    "source": "Edit personal note",
+    "message": "സ്വകാര്യ കുറിപ്പ് തിരുത്തുക"
+  },
+  "account.edit_profile_short": {
+    "source": "Edit",
+    "message": "തിരുത്തുക"
+  },
+  "account.familiar_followers_many": {
+    "source": "Followed by {name1}, {name2}, and {othersCount, plural, one {one other you know} other {# others you know}}",
+    "message": "{name1}, {name2}, {othersCount, plural, one {നിങ്ങൾക്കറിയാവുന്ന മറ്റൊരാൾ} other {നിങ്ങൾക്കറിയാവുന്ന മറ്റ് # പേർ}} എന്നിവർ പിന്തുടരുന്നു"
+  },
+  "account.familiar_followers_one": {
+    "source": "Followed by {name1}",
+    "message": "{name1} പിന്തുടരുന്നു"
+  },
+  "account.familiar_followers_two": {
+    "source": "Followed by {name1} and {name2}",
+    "message": "{name1}, {name2} എന്നിവർ പിന്തുടരുന്നു"
+  },
+  "account.featured": {
+    "source": "Featured",
+    "message": "തിരഞ്ഞെടുത്തവ"
+  },
+  "account.featured.accounts": {
+    "source": "Profiles",
+    "message": "പ്രൊഫൈലുകൾ"
+  },
+  "account.featured.collections": {
+    "source": "Collections",
+    "message": "ശേഖരങ്ങൾ"
+  },
+  "account.featured.new_collection": {
+    "source": "New collection",
+    "message": "പുതിയ ശേഖരം"
+  },
+  "account.field_overflow": {
+    "source": "Show full content",
+    "message": "മുഴുവൻ ഉള്ളടക്കവും കാണിക്കുക"
+  },
+  "account.filters.all": {
+    "source": "All activity",
+    "message": "എല്ലാ പ്രവർത്തനങ്ങളും"
+  },
+  "account.filters.boosts_toggle": {
+    "source": "Show boosts",
+    "message": "ബൂസ്റ്റുകൾ കാണിക്കുക"
+  },
+  "account.filters.posts_boosts": {
+    "source": "Posts and boosts",
+    "message": "പോസ്റ്റുകളും ബൂസ്റ്റുകളും"
+  },
+  "account.filters.posts_only": {
+    "source": "Posts",
+    "message": "പോസ്റ്റുകൾ"
+  },
+  "account.filters.posts_replies": {
+    "source": "Posts and replies",
+    "message": "പോസ്റ്റുകളും മറുപടികളും"
+  },
+  "account.filters.replies_toggle": {
+    "source": "Show replies",
+    "message": "മറുപടികൾ കാണിക്കുക"
+  },
+  "account.follow_back_short": {
+    "source": "Follow back",
+    "message": "തിരികെ പിന്തുടരുക"
+  },
+  "account.follow_request": {
+    "source": "Request to follow",
+    "message": "പിന്തുടരാൻ അഭ്യർത്ഥിക്കുക"
+  },
+  "account.follow_request_cancel": {
+    "source": "Cancel request",
+    "message": "അഭ്യർത്ഥന റദ്ദാക്കുക"
+  },
+  "account.follow_request_cancel_short": {
+    "source": "Cancel",
+    "message": "റദ്ദാക്കുക"
+  },
+  "account.follow_request_short": {
+    "source": "Request",
+    "message": "അഭ്യർത്ഥിക്കുക"
+  },
+  "account.followers_counter": {
+    "source": "{count, plural, one {{counter} follower} other {{counter} followers}}",
+    "message": "{count, plural, other {{counter} പിന്തുടരുന്നവർ}}"
+  },
+  "account.followers_you_know_counter": {
+    "source": "{counter} you know",
+    "message": "നിങ്ങൾക്കറിയാവുന്ന {counter} പേർ"
+  },
+  "account.following_counter": {
+    "source": "{count, plural, one {{counter} following} other {{counter} following}}",
+    "message": "{count, plural, other {{counter} പേരെ പിന്തുടരുന്നു}}"
+  },
+  "account.follows_you": {
+    "source": "Follows you",
+    "message": "നിങ്ങളെ പിന്തുടരുന്നു"
+  },
+  "account.hame.invalid_handle": {
+    "source": "Handle unavailable",
+    "message": "ഹാൻഡിൽ ലഭ്യമല്ല"
+  },
+  "account.in_memoriam": {
+    "source": "In Memoriam.",
+    "message": "സ്മരണയ്ക്കായി."
+  },
+  "account.join_modal.day": {
+    "source": "Day",
+    "message": "ദിവസം"
+  },
+  "account.join_modal.me": {
+    "source": "You joined {server} on",
+    "message": "നിങ്ങൾ {server}-ൽ ചേർന്ന തീയതി:"
+  },
+  "account.join_modal.me_anniversary": {
+    "source": "Happy Fediversary! You joined {server} on",
+    "message": "ഫെഡിവേഴ്‌സ് വാർഷികാശംസകൾ! നിങ്ങൾ {server}-ൽ ചേർന്ന തീയതി:"
+  },
+  "account.join_modal.me_today": {
+    "source": "It’s your first day on {server}!",
+    "message": "{server}-ൽ ഇന്ന് നിങ്ങളുടെ ആദ്യ ദിവസമാണ്!"
+  },
+  "account.join_modal.other": {
+    "source": "{name} joined {server} on",
+    "message": "{name} {server}-ൽ ചേർന്ന തീയതി:"
+  },
+  "account.join_modal.other_today": {
+    "source": "It’s {name}’s first day on {server}!",
+    "message": "{server}-ൽ ഇന്ന് {name}-ന്റെ ആദ്യ ദിവസമാണ്!"
+  },
+  "account.join_modal.share.celebrate": {
+    "source": "Share a celebratory post",
+    "message": "ആഘോഷ പോസ്റ്റ് പങ്കിടുക"
+  },
+  "account.join_modal.share.intro": {
+    "source": "Share an intro post",
+    "message": "പരിചയപ്പെടുത്തൽ പോസ്റ്റ് പങ്കിടുക"
+  },
+  "account.join_modal.share.welcome": {
+    "source": "Share a welcome post",
+    "message": "സ്വാഗത പോസ്റ്റ് പങ്കിടുക"
+  },
+  "account.join_modal.years": {
+    "source": "{number, plural, one {year} other {years}}",
+    "message": "{number, plural, other {വർഷം}}"
+  },
+  "account.last_active": {
+    "source": "Last active",
+    "message": "അവസാനം സജീവമായത്"
+  },
+  "account.menu.add_to_collection": {
+    "source": "Add to collection…",
+    "message": "ശേഖരത്തിലേക്ക് ചേർക്കുക…"
+  },
+  "account.menu.add_to_list": {
+    "source": "Add to list…",
+    "message": "ലിസ്റ്റിലേക്ക് ചേർക്കുക…"
+  },
+  "account.menu.block": {
+    "source": "Block account",
+    "message": "അക്കൗണ്ട് ബ്ലോക്ക് ചെയ്യുക"
+  },
+  "account.menu.block_domain": {
+    "source": "Block {domain}",
+    "message": "{domain} ബ്ലോക്ക് ചെയ്യുക"
+  },
+  "account.menu.copied": {
+    "source": "Copied account link to clipboard",
+    "message": "അക്കൗണ്ടിന്റെ ലിങ്ക് ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തി"
+  },
+  "account.menu.copy": {
+    "source": "Copy link",
+    "message": "ലിങ്ക് പകർത്തുക"
+  },
+  "account.menu.direct": {
+    "source": "Privately mention",
+    "message": "സ്വകാര്യമായി പരാമർശിക്കുക"
+  },
+  "account.menu.hide_reblogs": {
+    "source": "Hide boosts in timeline",
+    "message": "ടൈംലൈനിൽ ബൂസ്റ്റുകൾ മറയ്ക്കുക"
+  },
+  "account.menu.mention": {
+    "source": "Mention",
+    "message": "പരാമർശിക്കുക"
+  },
+  "account.menu.mute": {
+    "source": "Mute account",
+    "message": "അക്കൗണ്ട് മ്യൂട്ട് ചെയ്യുക"
+  },
+  "account.menu.note.description": {
+    "source": "Visible only to you",
+    "message": "നിങ്ങൾക്ക് മാത്രം കാണാം"
+  },
+  "account.menu.open_original_page": {
+    "source": "View on {domain}",
+    "message": "{domain}-ൽ കാണുക"
+  },
+  "account.menu.open_original_page_no_domain": {
+    "source": "View on original server",
+    "message": "യഥാർത്ഥ സെർവറിൽ കാണുക"
+  },
+  "account.menu.remove_follower": {
+    "source": "Remove follower",
+    "message": "പിന്തുടരുന്നയാളെ നീക്കുക"
+  },
+  "account.menu.report": {
+    "source": "Report account",
+    "message": "അക്കൗണ്ട് റിപ്പോർട്ട് ചെയ്യുക"
+  },
+  "account.menu.share": {
+    "source": "Share…",
+    "message": "പങ്കിടുക…"
+  },
+  "account.menu.show_reblogs": {
+    "source": "Show boosts in timeline",
+    "message": "ടൈംലൈനിൽ ബൂസ്റ്റുകൾ കാണിക്കുക"
+  },
+  "account.menu.unblock": {
+    "source": "Unblock account",
+    "message": "അക്കൗണ്ടിന്റെ ബ്ലോക്ക് നീക്കുക"
+  },
+  "account.menu.unblock_domain": {
+    "source": "Unblock {domain}",
+    "message": "{domain}-ന്റെ ബ്ലോക്ക് നീക്കുക"
+  },
+  "account.menu.unmute": {
+    "source": "Unmute account",
+    "message": "അക്കൗണ്ടിന്റെ മ്യൂട്ട് നീക്കുക"
+  },
+  "account.moved_to": {
+    "source": "{name} has indicated that their new account is now:",
+    "message": "പുതിയ അക്കൗണ്ട് ഇതാണെന്ന് {name} അറിയിച്ചിട്ടുണ്ട്:"
+  },
+  "account.mutual": {
+    "source": "You follow each other",
+    "message": "നിങ്ങൾ പരസ്പരം പിന്തുടരുന്നു"
+  },
+  "account.name_info": {
+    "source": "What does this mean?",
+    "message": "ഇതിന്റെ അർത്ഥമെന്താണ്?"
+  },
+  "account.name.copy": {
+    "source": "Copy handle",
+    "message": "ഹാൻഡിൽ പകർത്തുക"
+  },
+  "account.name.help.domain": {
+    "source": "{domain} is the server that hosts the user’s profile and posts.",
+    "message": "ഉപയോക്താവിന്റെ പ്രൊഫൈലും പോസ്റ്റുകളും ഹോസ്റ്റ് ചെയ്യുന്ന സെർവറാണ് {domain}."
+  },
+  "account.name.help.domain_self": {
+    "source": "{domain} is your server that hosts your profile and posts.",
+    "message": "നിങ്ങളുടെ പ്രൊഫൈലും പോസ്റ്റുകളും ഹോസ്റ്റ് ചെയ്യുന്ന സെർവറാണ് {domain}."
+  },
+  "account.name.help.footer": {
+    "source": "Just like you can send emails to people using different email providers, you can interact with people on other Mastodon servers, and with anyone on other Fediverse apps.",
+    "message": "മറ്റു ഇമെയിൽ സേവനങ്ങൾ ഉപയോഗിക്കുന്നവർക്കും ഇമെയിൽ അയക്കുന്നതുപോലെ, മറ്റു Mastodon സെർവറുകളിലെയും ഫെഡിവേഴ്‌സിലെ മറ്റു ആപ്പുകളിലെയും ആളുകളുമായി നിങ്ങൾക്ക് ഇടപഴകാം."
+  },
+  "account.name.help.header": {
+    "source": "A handle is like an email address",
+    "message": "ഹാൻഡിൽ ഒരു ഇമെയിൽ വിലാസം പോലെയാണ്"
+  },
+  "account.name.help.invalid_explanation": {
+    "source": "This can happen when a user changes username, and is generally temporary. If this persists, it may be because of an unavailable server or some misconfiguration on their end.",
+    "message": "ഉപയോക്താവ് തന്റെ ഉപയോക്തൃനാമം മാറ്റുമ്പോൾ ഇത് സംഭവിക്കാം. സാധാരണയായി ഇത് താൽക്കാലികമാണ്. പ്രശ്നം തുടരുന്നുവെങ്കിൽ സെർവർ ലഭ്യമല്ലാത്തതോ അവിടത്തെ ക്രമീകരണത്തിൽ പ്രശ്നമുള്ളതോ ആകാം."
+  },
+  "account.name.help.invalid_header": {
+    "source": "This user's handle is being updated",
+    "message": "ഈ ഉപയോക്താവിന്റെ ഹാൻഡിൽ പുതുക്കുന്നു"
+  },
+  "account.name.help.username": {
+    "source": "{username} is this account’s username on their server. Someone on another server might have the same username.",
+    "message": "ഈ അക്കൗണ്ടിന്റെ സെർവറിലുള്ള ഉപയോക്തൃനാമമാണ് {username}. മറ്റൊരു സെർവറിൽ വേറെയൊരാൾക്ക് ഇതേ പേര് ഉണ്ടായേക്കാം."
+  },
+  "account.name.help.username_self": {
+    "source": "{username} is your username on this server. Someone on another server might have the same username.",
+    "message": "ഈ സെർവറിലുള്ള നിങ്ങളുടെ ഉപയോക്തൃനാമമാണ് {username}. മറ്റൊരു സെർവറിൽ വേറെയൊരാൾക്ക് ഇതേ പേര് ഉണ്ടായേക്കാം."
+  },
+  "account.node_modal.callout": {
+    "source": "Personal notes are visible only to you.",
+    "message": "സ്വകാര്യ കുറിപ്പുകൾ നിങ്ങൾക്ക് മാത്രമേ കാണാനാകൂ."
+  },
+  "account.node_modal.edit_title": {
+    "source": "Edit personal note",
+    "message": "സ്വകാര്യ കുറിപ്പ് തിരുത്തുക"
+  },
+  "account.node_modal.error_unknown": {
+    "source": "Could not save the note",
+    "message": "കുറിപ്പ് സൂക്ഷിക്കാനായില്ല"
+  },
+  "account.node_modal.field_label": {
+    "source": "Personal Note",
+    "message": "സ്വകാര്യ കുറിപ്പ്"
+  },
+  "account.node_modal.save": {
+    "source": "Save",
+    "message": "സൂക്ഷിക്കുക"
+  },
+  "account.node_modal.title": {
+    "source": "Add a personal note",
+    "message": "ഒരു സ്വകാര്യ കുറിപ്പ് ചേർക്കുക"
+  },
+  "account.note.edit_button": {
+    "source": "Edit",
+    "message": "തിരുത്തുക"
+  },
+  "account.note.title": {
+    "source": "Personal note (visible only to you)",
+    "message": "സ്വകാര്യ കുറിപ്പ് (നിങ്ങൾക്ക് മാത്രം കാണാം)"
+  },
+  "account.pending": {
+    "source": "Pending",
+    "message": "കാത്തിരിക്കുന്നു"
+  },
+  "account.remove_from_followers": {
+    "source": "Remove {name} from followers",
+    "message": "പിന്തുടരുന്നവരിൽ നിന്ന് {name}-നെ നീക്കുക"
+  },
+  "account.requested_follow": {
+    "source": "{name} has requested to follow you",
+    "message": "{name} നിങ്ങളെ പിന്തുടരാൻ അഭ്യർത്ഥിച്ചു"
+  },
+  "account.statuses_counter": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}}",
+    "message": "{count, plural, other {{counter} പോസ്റ്റുകൾ}}"
+  },
+  "account.timeline.pinned": {
+    "source": "Pinned",
+    "message": "പിൻ ചെയ്തത്"
+  },
+  "account.timeline.pinned.view_all": {
+    "source": "View all pinned posts",
+    "message": "പിൻ ചെയ്ത എല്ലാ പോസ്റ്റുകളും കാണുക"
+  },
+  "account.unblock_domain_short": {
+    "source": "Unblock",
+    "message": "അൺബ്ലോക്കു ചെയ്യുക"
+  },
+  "account.unmute_notifications_short": {
+    "source": "Unmute notifications",
+    "message": "അറിയിപ്പുകളുടെ മ്യൂട്ട് നീക്കുക"
+  },
+  "admin.dashboard.daily_retention": {
+    "source": "User retention rate by day after sign-up",
+    "message": "സൈൻ അപ്പ് ചെയ്തതിന് ശേഷം ഉപയോക്താക്കൾ സജീവമായി തുടരുന്ന നിരക്ക്, ദിവസം അനുസരിച്ച്"
+  },
+  "admin.dashboard.monthly_retention": {
+    "source": "User retention rate by month after sign-up",
+    "message": "സൈൻ അപ്പ് ചെയ്തതിന് ശേഷം ഉപയോക്താക്കൾ സജീവമായി തുടരുന്ന നിരക്ക്, മാസം അനുസരിച്ച്"
+  },
+  "admin.dashboard.retention.cohort": {
+    "source": "Sign-up month",
+    "message": "സൈൻ അപ്പ് ചെയ്ത മാസം"
+  },
+  "admin.impact_report.instance_accounts": {
+    "source": "Accounts profiles this would delete",
+    "message": "ഇതുവഴി മായ്ക്കപ്പെടുന്ന അക്കൗണ്ട് പ്രൊഫൈലുകൾ"
+  },
+  "admin.impact_report.instance_followers": {
+    "source": "Followers our users would lose",
+    "message": "നമ്മുടെ ഉപയോക്താക്കൾക്ക് നഷ്ടമാകുന്ന പിന്തുടരുന്നവർ"
+  },
+  "admin.impact_report.instance_follows": {
+    "source": "Followers their users would lose",
+    "message": "അവിടത്തെ ഉപയോക്താക്കൾക്ക് നഷ്ടമാകുന്ന പിന്തുടരുന്നവർ"
+  },
+  "admin.impact_report.title": {
+    "source": "Impact summary",
+    "message": "ആഘാതത്തിന്റെ ചുരുക്കം"
+  },
+  "alert.need_reload.message": {
+    "source": "Mastodon has been updated. Some things may not work correctly until you reload the page.",
+    "message": "Mastodon പുതുക്കി. പേജ് വീണ്ടും ലോഡ് ചെയ്യുന്നതുവരെ ചിലത് ശരിയായി പ്രവർത്തിക്കണമെന്നില്ല."
+  },
+  "alt_text_modal.add_alt_text": {
+    "source": "Add alt text",
+    "message": "ബദൽ വാചകം ചേർക്കുക"
+  },
+  "alt_text_modal.add_text_from_image": {
+    "source": "Add text from image",
+    "message": "ചിത്രത്തിൽനിന്ന് വാചകം ചേർക്കുക"
+  },
+  "alt_text_modal.cancel": {
+    "source": "Cancel",
+    "message": "റദ്ദാക്കുക"
+  },
+  "alt_text_modal.change_thumbnail": {
+    "source": "Change thumbnail",
+    "message": "ലഘുചിത്രം മാറ്റുക"
+  },
+  "alt_text_modal.describe_for_people_with_hearing_impairments": {
+    "source": "Describe this for people with hearing impairments…",
+    "message": "കേൾവിക്കുറവുള്ളവർക്കായി ഇതിനെ വിവരിക്കുക…"
+  },
+  "alt_text_modal.describe_for_people_with_visual_impairments": {
+    "source": "Describe this for people with visual impairments…",
+    "message": "കാഴ്ചക്കുറവുള്ളവർക്കായി ഇതിനെ വിവരിക്കുക…"
+  },
+  "alt_text_modal.done": {
+    "source": "Done",
+    "message": "ചെയ്തു"
+  },
+  "annual_report.announcement.action_build": {
+    "source": "Build my Wrapstodon",
+    "message": "എന്റെ Wrapstodon തയ്യാറാക്കുക"
+  },
+  "annual_report.announcement.action_dismiss": {
+    "source": "No thanks",
+    "message": "വേണ്ട, നന്ദി"
+  },
+  "annual_report.announcement.action_view": {
+    "source": "View my Wrapstodon",
+    "message": "എന്റെ Wrapstodon കാണുക"
+  },
+  "annual_report.announcement.description": {
+    "source": "Discover more about your engagement on Mastodon over the past year.",
+    "message": "കഴിഞ്ഞ വർഷം Mastodon-ൽ നിങ്ങൾ എങ്ങനെ സജീവമായിരുന്നെന്ന് അറിയുക."
+  },
+  "annual_report.announcement.title": {
+    "source": "Wrapstodon {year} has arrived",
+    "message": "Wrapstodon {year} എത്തി"
+  },
+  "annual_report.nav_item.badge": {
+    "source": "New",
+    "message": "പുതിയത്"
+  },
+  "annual_report.shared_page.donate": {
+    "source": "Donate",
+    "message": "സംഭാവന ചെയ്യുക"
+  },
+  "annual_report.shared_page.footer": {
+    "source": "Generated with {heart} by the Mastodon team",
+    "message": "Mastodon സംഘം {heart} ചേർത്ത് തയ്യാറാക്കിയത്"
+  },
+  "annual_report.shared_page.footer_server_info": {
+    "source": "{username} uses {domain}, one of many communities powered by Mastodon.",
+    "message": "Mastodon ഉപയോഗിക്കുന്ന നിരവധി സമൂഹങ്ങളിൽ ഒന്നായ {domain} ആണ് {username} ഉപയോഗിക്കുന്നത്."
+  },
+  "annual_report.summary.archetype.booster.desc_public": {
+    "source": "{name} stayed on the hunt for posts to boost, amplifying other creators with perfect aim.",
+    "message": "ബൂസ്റ്റ് ചെയ്യാൻ പറ്റിയ പോസ്റ്റുകൾ തേടി {name} നടന്നിരുന്നു. കൃത്യമായി തിരഞ്ഞെടുത്ത് മറ്റുള്ളവരുടെ സൃഷ്ടികൾ കൂടുതൽ ആളുകളിലെത്തിച്ചു."
+  },
+  "annual_report.summary.archetype.booster.desc_self": {
+    "source": "You stayed on the hunt for posts to boost, amplifying other creators with perfect aim.",
+    "message": "ബൂസ്റ്റ് ചെയ്യാൻ പറ്റിയ പോസ്റ്റുകൾ നിങ്ങൾ തേടിയിരുന്നു. കൃത്യമായി തിരഞ്ഞെടുത്ത് മറ്റുള്ളവരുടെ സൃഷ്ടികൾ കൂടുതൽ ആളുകളിലെത്തിച്ചു."
+  },
+  "annual_report.summary.archetype.booster.name": {
+    "source": "The Archer",
+    "message": "വില്ലാളി"
+  },
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "annual_report.summary.archetype.lurker.desc_public": {
+    "source": "We know {name} was out there, somewhere, enjoying Mastodon in their own quiet way.",
+    "message": "{name} അവിടെയെവിടെയോ സ്വന്തം രീതിയിൽ നിശ്ശബ്ദമായി Mastodon ആസ്വദിച്ചിരുന്നുവെന്ന് ഞങ്ങൾക്കറിയാം."
+  },
+  "annual_report.summary.archetype.lurker.desc_self": {
+    "source": "We know you were out there, somewhere, enjoying Mastodon in your own quiet way.",
+    "message": "നിങ്ങൾ അവിടെയെവിടെയോ സ്വന്തം രീതിയിൽ നിശ്ശബ്ദമായി Mastodon ആസ്വദിച്ചിരുന്നുവെന്ന് ഞങ്ങൾക്കറിയാം."
+  },
+  "annual_report.summary.archetype.lurker.name": {
+    "source": "The Stoic",
+    "message": "നിശ്ശബ്ദ നിരീക്ഷകൻ"
+  },
+  "annual_report.summary.archetype.oracle.desc_public": {
+    "source": "{name} created new posts more than replies, keeping Mastodon fresh and future-facing.",
+    "message": "മറുപടികളെക്കാൾ കൂടുതൽ പുതിയ പോസ്റ്റുകൾ എഴുതി {name} Mastodon-ലേക്ക് പുതിയ ആശയങ്ങൾ കൊണ്ടുവന്നു."
+  },
+  "annual_report.summary.archetype.oracle.desc_self": {
+    "source": "You created new posts more than replies, keeping Mastodon fresh and future-facing.",
+    "message": "മറുപടികളെക്കാൾ കൂടുതൽ പുതിയ പോസ്റ്റുകൾ എഴുതി നിങ്ങൾ Mastodon-ലേക്ക് പുതിയ ആശയങ്ങൾ കൊണ്ടുവന്നു."
+  },
+  "annual_report.summary.archetype.oracle.name": {
+    "source": "The Oracle",
+    "message": "ദീർഘദർശി"
+  },
+  "annual_report.summary.archetype.pollster.desc_public": {
+    "source": "{name} created more polls than other post types, cultivating curiosity on Mastodon.",
+    "message": "മറ്റു തരത്തിലുള്ള പോസ്റ്റുകളെക്കാൾ കൂടുതൽ വോട്ടെടുപ്പുകൾ ഉണ്ടാക്കി {name} Mastodon-ൽ കൗതുകം വളർത്തി."
+  },
+  "annual_report.summary.archetype.pollster.desc_self": {
+    "source": "You created more polls than other post types, cultivating curiosity on Mastodon.",
+    "message": "മറ്റു തരത്തിലുള്ള പോസ്റ്റുകളെക്കാൾ കൂടുതൽ വോട്ടെടുപ്പുകൾ ഉണ്ടാക്കി നിങ്ങൾ Mastodon-ൽ കൗതുകം വളർത്തി."
+  },
+  "annual_report.summary.archetype.pollster.name": {
+    "source": "The Wonderer",
+    "message": "അന്വേഷകൻ"
+  },
+  "annual_report.summary.archetype.replier.desc_public": {
+    "source": "{name} frequently replied to other people’s posts, pollinating Mastodon with new discussions.",
+    "message": "മറ്റുള്ളവരുടെ പോസ്റ്റുകൾക്ക് പതിവായി മറുപടി നൽകി {name} Mastodon-ൽ പുതിയ ചർച്ചകൾക്ക് തുടക്കമിട്ടു."
+  },
+  "annual_report.summary.archetype.replier.desc_self": {
+    "source": "You frequently replied to other people’s posts, pollinating Mastodon with new discussions.",
+    "message": "മറ്റുള്ളവരുടെ പോസ്റ്റുകൾക്ക് പതിവായി മറുപടി നൽകി നിങ്ങൾ Mastodon-ൽ പുതിയ ചർച്ചകൾക്ക് തുടക്കമിട്ടു."
+  },
+  "annual_report.summary.archetype.replier.name": {
+    "source": "The Butterfly",
+    "message": "ചിത്രശലഭം"
+  },
+  "annual_report.summary.archetype.reveal": {
+    "source": "Reveal my archetype",
+    "message": "എന്റെ ശൈലി വെളിപ്പെടുത്തുക"
+  },
+  "annual_report.summary.archetype.reveal_description": {
+    "source": "Thanks for being part of Mastodon! Time to find out which archetype you embodied in {year}.",
+    "message": "Mastodon-ന്റെ ഭാഗമായതിന് നന്ദി! {year}-ൽ നിങ്ങൾ ഏത് ശൈലിയാണ് പിന്തുടർന്നതെന്ന് നോക്കാം."
+  },
+  "annual_report.summary.archetype.title_public": {
+    "source": "{name}'s archetype",
+    "message": "{name}-ന്റെ ശൈലി"
+  },
+  "annual_report.summary.archetype.title_self": {
+    "source": "Your archetype",
+    "message": "നിങ്ങളുടെ ശൈലി"
+  },
+  "annual_report.summary.close": {
+    "source": "Close",
+    "message": "അടയ്ക്കുക"
+  },
+  "annual_report.summary.copy_link": {
+    "source": "Copy link",
+    "message": "ലിങ്ക് പകർത്തുക"
+  },
+  "annual_report.summary.followers.new_followers": {
+    "source": "{count, plural, one {new follower} other {new followers}}",
+    "message": "{count, plural, one {പുതിയ പിന്തുടരുന്നയാൾ} other {പുതിയ പിന്തുടരുന്നവർ}}"
+  },
+  "annual_report.summary.highlighted_post.boost_count": {
+    "source": "This post was boosted {count, plural, one {once} other {# times}}.",
+    "message": "ഈ പോസ്റ്റ് {count, plural, one {ഒരിക്കൽ} other {# തവണ}} ബൂസ്റ്റ് ചെയ്തു."
+  },
+  "annual_report.summary.highlighted_post.favourite_count": {
+    "source": "This post was favorited {count, plural, one {once} other {# times}}.",
+    "message": "ഈ പോസ്റ്റ് {count, plural, one {ഒരിക്കൽ} other {# തവണ}} പ്രിയപ്പെട്ടതായി അടയാളപ്പെടുത്തി."
+  },
+  "annual_report.summary.highlighted_post.reply_count": {
+    "source": "This post got {count, plural, one {one reply} other {# replies}}.",
+    "message": "ഈ പോസ്റ്റിന് {count, plural, one {ഒരു മറുപടി} other {# മറുപടികൾ}} ലഭിച്ചു."
+  },
+  "annual_report.summary.highlighted_post.title": {
+    "source": "Most popular post",
+    "message": "ഏറ്റവും ജനപ്രിയമായ പോസ്റ്റ്"
+  },
+  "annual_report.summary.most_used_app.most_used_app": {
+    "source": "most used app",
+    "message": "ഏറ്റവും കൂടുതൽ ഉപയോഗിച്ച ആപ്പ്"
+  },
+  "annual_report.summary.most_used_hashtag.most_used_hashtag": {
+    "source": "most used hashtag",
+    "message": "ഏറ്റവും കൂടുതൽ ഉപയോഗിച്ച ഹാഷ്‌ടാഗ്"
+  },
+  "annual_report.summary.most_used_hashtag.used_count": {
+    "source": "You included this hashtag in {count, plural, one {one post} other {# posts}}.",
+    "message": "ഈ ഹാഷ്‌ടാഗ് നിങ്ങൾ {count, plural, one {ഒരു പോസ്റ്റിൽ} other {# പോസ്റ്റുകളിൽ}} ഉൾപ്പെടുത്തി."
+  },
+  "annual_report.summary.most_used_hashtag.used_count_public": {
+    "source": "{name} included this hashtag in {count, plural, one {one post} other {# posts}}.",
+    "message": "ഈ ഹാഷ്‌ടാഗ് {name} {count, plural, one {ഒരു പോസ്റ്റിൽ} other {# പോസ്റ്റുകളിൽ}} ഉൾപ്പെടുത്തി."
+  },
+  "annual_report.summary.new_posts.new_posts": {
+    "source": "new posts",
+    "message": "പുതിയ പോസ്റ്റുകൾ"
+  },
+  "annual_report.summary.percentile.text": {
+    "source": "<topLabel>That puts you in the top</topLabel><percentage></percentage><bottomLabel>of {domain} users.</bottomLabel>",
+    "message": "<topLabel>ഇതോടെ നിങ്ങൾ മുൻനിരയിലെത്തി:</topLabel><percentage></percentage><bottomLabel>{domain}-ലെ ഉപയോക്താക്കളിൽ.</bottomLabel>"
+  },
+  "annual_report.summary.percentile.we_wont_tell_bernie": {
+    "source": "We won't tell Bernie.",
+    "message": "ഞങ്ങൾ ബേണിയോട് പറയില്ല."
+  },
+  "annual_report.summary.share_elsewhere": {
+    "source": "Share elsewhere",
+    "message": "മറ്റൊരിടത്ത് പങ്കിടുക"
+  },
+  "annual_report.summary.share_message": {
+    "source": "I got the {archetype} archetype!",
+    "message": "എന്റെ ശൈലി {archetype} ആണ്!"
+  },
+  "annual_report.summary.share_on_mastodon": {
+    "source": "Share on Mastodon",
+    "message": "Mastodon-ൽ പങ്കിടുക"
+  },
+  "block_modal.no_collections": {
+    "source": "Neither of you can add each other to collections. You'll be automatically removed from each others' existing collections, if applicable.",
+    "message": "നിങ്ങൾക്ക് പരസ്പരം ശേഖരങ്ങളിലേക്ക് ചേർക്കാനാവില്ല. നേരത്തേ ചേർത്തിട്ടുണ്ടെങ്കിൽ പരസ്പരം നിലവിലുള്ള ശേഖരങ്ങളിൽ നിന്ന് സ്വയം നീക്കം ചെയ്യും."
+  },
+  "block_modal.remote_users_caveat": {
+    "source": "We will ask the server {domain} to respect your decision. However, compliance is not guaranteed since some servers may handle blocks differently. Public posts may still be visible to non-logged-in users.",
+    "message": "നിങ്ങളുടെ തീരുമാനത്തെ മാനിക്കാൻ {domain} സെർവറിനോട് ആവശ്യപ്പെടും. ചില സെർവറുകൾ ബ്ലോക്കുകൾ വ്യത്യസ്തമായി കൈകാര്യം ചെയ്യുന്നതിനാൽ അവർ അത് പാലിക്കുമെന്ന് ഉറപ്പില്ല. പ്രവേശിക്കാത്ത ഉപയോക്താക്കൾക്ക് പൊതു പോസ്റ്റുകൾ ഇപ്പോഴും കാണാനായേക്കാം."
+  },
+  "block_modal.they_cant_mention": {
+    "source": "You can't mention, follow, or quote each other.",
+    "message": "പരസ്പരം പരാമർശിക്കാനോ പിന്തുടരാനോ ഉദ്ധരിക്കാനോ കഴിയില്ല."
+  },
+  "block_modal.they_cant_see_posts": {
+    "source": "They can't see your content and you won't see theirs.",
+    "message": "അവർക്ക് നിങ്ങളുടെ ഉള്ളടക്കം കാണാനാവില്ല. അവരുടെ ഉള്ളടക്കം നിങ്ങൾക്കും കാണില്ല."
+  },
+  "block_modal.they_will_know": {
+    "source": "They can see that they're blocked.",
+    "message": "ബ്ലോക്ക് ചെയ്തിട്ടുണ്ടെന്ന് അവർക്ക് കാണാനാകും."
+  },
+  "block_modal.you_wont_see_mentions": {
+    "source": "You won't see posts from others that mention them.",
+    "message": "അവരെ പരാമർശിക്കുന്ന മറ്റുള്ളവരുടെ പോസ്റ്റുകൾ നിങ്ങൾ കാണില്ല."
+  },
+  "boost_modal.reblog": {
+    "source": "Boost post?",
+    "message": "പോസ്റ്റ് ബൂസ്റ്റ് ചെയ്യണോ?"
+  },
+  "boost_modal.undo_reblog": {
+    "source": "Unboost post?",
+    "message": "പോസ്റ്റിന്റെ ബൂസ്റ്റ് നീക്കണോ?"
+  },
+  "bundle_column_error.error.body": {
+    "source": "The requested page could not be rendered. It could be due to a bug in our code, or a browser compatibility issue.",
+    "message": "ആവശ്യപ്പെട്ട പേജ് കാണിക്കാനായില്ല. കോഡിലെ പിശകോ ബ്രൗസറുമായുള്ള പൊരുത്തക്കേടോ കാരണമാകാം."
+  },
+  "bundle_column_error.network.body": {
+    "source": "There was an error when trying to load this page. This could be due to a temporary problem with your internet connection or this server.",
+    "message": "ഈ പേജ് ലോഡ് ചെയ്യാൻ ശ്രമിക്കുമ്പോൾ പിശകുണ്ടായി. നിങ്ങളുടെ ഇന്റർനെറ്റ് കണക്ഷനിലോ സെർവറിലോ ഉള്ള താൽക്കാലിക പ്രശ്നം കാരണമാകാം."
+  },
+  "bundle_column_error.routing.body": {
+    "source": "The requested page could not be found. Are you sure the URL in the address bar is correct?",
+    "message": "ആവശ്യപ്പെട്ട പേജ് കണ്ടെത്താനായില്ല. വിലാസബാറിലെ URL ശരിയാണോ?"
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "bundle_modal_error.message": {
+    "source": "Something went wrong while loading this screen.",
+    "message": "ഈ സ്ക്രീൻ ലോഡ് ചെയ്യുമ്പോൾ ഒരു പ്രശ്നം സംഭവിച്ചു."
+  },
+  "callout.dismiss": {
+    "source": "Dismiss",
+    "message": "അടയ്ക്കുക"
+  },
+  "carousel.current": {
+    "source": "<sr>Slide</sr> {current, number} / {max, number}",
+    "message": "<sr>സ്ലൈഡ്</sr> {current, number} / {max, number}"
+  },
+  "carousel.slide": {
+    "source": "Slide {current, number} of {max, number}",
+    "message": "സ്ലൈഡ് {current, number} / {max, number}"
+  },
+  "character_counter.recommended": {
+    "source": "{currentLength}/{maxLength} recommended characters",
+    "message": "{currentLength}/{maxLength} ശുപാർശ ചെയ്ത അക്ഷരങ്ങൾ"
+  },
+  "character_counter.required": {
+    "source": "{currentLength}/{maxLength} characters",
+    "message": "{currentLength}/{maxLength} അക്ഷരങ്ങൾ"
+  },
+  "closed_registrations_modal.preamble": {
+    "source": "Mastodon is decentralized, so no matter where you create your account, you will be able to follow and interact with anyone on this server. You can even self-host it!",
+    "message": "Mastodon വികേന്ദ്രീകൃതമാണ്. അതിനാൽ എവിടെ അക്കൗണ്ട് ഉണ്ടാക്കിയാലും ഈ സെർവറിലുള്ള ആരെയും പിന്തുടരാനും അവരുമായി ഇടപഴകാനും കഴിയും. സ്വന്തമായി ഒരു സെർവർ പോലും നടത്താം!"
+  },
+  "collection.share_modal.share_link_label": {
+    "source": "Share link",
+    "message": "പങ്കിടാനുള്ള ലിങ്ക്"
+  },
+  "collection.share_modal.share_via_post": {
+    "source": "Post on Mastodon",
+    "message": "Mastodon-ൽ പോസ്റ്റ് ചെയ്യുക"
+  },
+  "collection.share_modal.share_via_system": {
+    "source": "Share to…",
+    "message": "ഇതിലേക്ക് പങ്കിടുക…"
+  },
+  "collection.share_modal.title": {
+    "source": "Share collection",
+    "message": "ശേഖരം പങ്കിടുക"
+  },
+  "collection.share_modal.title_new": {
+    "source": "Share your new collection!",
+    "message": "നിങ്ങളുടെ പുതിയ ശേഖരം പങ്കിടുക!"
+  },
+  "collection.share_template_other": {
+    "source": "Check out this cool collection:",
+    "message": "ഈ നല്ല ശേഖരം ഒന്നു കാണൂ:"
+  },
+  "collection.share_template_own": {
+    "source": "Check out my new collection:",
+    "message": "എന്റെ പുതിയ ശേഖരം ഒന്നു കാണൂ:"
+  },
+  "collections.account_count": {
+    "source": "{count, plural, one {# account} other {# accounts}}",
+    "message": "{count, plural, other {# അക്കൗണ്ടുകൾ}}"
+  },
+  "collections.accounts.empty_description": {
+    "source": "Add up to {count} accounts",
+    "message": "പരമാവധി {count} അക്കൗണ്ടുകൾ ചേർക്കാം"
+  },
+  "collections.accounts.empty_editor_title": {
+    "source": "No one is in this collection yet",
+    "message": "ഈ ശേഖരത്തിൽ ഇതുവരെ ആരുമില്ല"
+  },
+  "collections.accounts.empty_title": {
+    "source": "This collection is empty",
+    "message": "ഈ ശേഖരം ശൂന്യമാണ്"
+  },
+  "collections.add_to_collection": {
+    "source": "Add {name} to collections",
+    "message": "{name}-നെ ശേഖരങ്ങളിൽ ചേർക്കുക"
+  },
+  "collections.block_collection_owner": {
+    "source": "Block account",
+    "message": "അക്കൗണ്ട് ബ്ലോക്ക് ചെയ്യുക"
+  },
+  "collections.by_account": {
+    "source": "by {account_handle}",
+    "message": "{account_handle} മുഖേന"
+  },
+  "collections.collection_description": {
+    "source": "Description",
+    "message": "വിവരണം"
+  },
+  "collections.collection_language": {
+    "source": "Language",
+    "message": "ഭാഷ"
+  },
+  "collections.collection_language_none": {
+    "source": "None",
+    "message": "ഒന്നുമില്ല"
+  },
+  "collections.collection_name": {
+    "source": "Name",
+    "message": "പേര്"
+  },
+  "collections.collection_topic": {
+    "source": "Topic",
+    "message": "വിഷയം"
+  },
+  "collections.confirm_account_removal": {
+    "source": "Are you sure you want to remove this account from this collection?",
+    "message": "ഈ അക്കൗണ്ടിനെ ശേഖരത്തിൽ നിന്ന് നീക്കണമെന്ന് ഉറപ്പാണോ?"
+  },
+  "collections.content_warning": {
+    "source": "Content warning",
+    "message": "ഉള്ളടക്ക മുന്നറിയിപ്പ്"
+  },
+  "collections.continue": {
+    "source": "Continue",
+    "message": "തുടരുക"
+  },
+  "collections.copy_link": {
+    "source": "Copy link",
+    "message": "ലിങ്ക് പകർത്തുക"
+  },
+  "collections.copy_link_confirmation": {
+    "source": "Copied collection link to clipboard",
+    "message": "ശേഖരത്തിന്റെ ലിങ്ക് ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തി"
+  },
+  "collections.create_collection": {
+    "source": "Create collection",
+    "message": "ശേഖരം സൃഷ്ടിക്കുക"
+  },
+  "collections.create_new_collection": {
+    "source": "Create new collection",
+    "message": "പുതിയ ശേഖരം സൃഷ്ടിക്കുക"
+  },
+  "collections.create.accounts_title": {
+    "source": "Who will you feature in this collection?",
+    "message": "ഈ ശേഖരത്തിൽ ആരെ പ്രദർശിപ്പിക്കും?"
+  },
+  "collections.create.basic_details_title": {
+    "source": "Basic details",
+    "message": "അടിസ്ഥാന വിവരങ്ങൾ"
+  },
+  "collections.create.steps": {
+    "source": "Step {step}/{total}",
+    "message": "ഘട്ടം {step}/{total}"
+  },
+  "collections.delete_collection": {
+    "source": "Delete collection",
+    "message": "ശേഖരം മായ്ക്കുക"
+  },
+  "collections.description_length_hint": {
+    "source": "100 characters limit",
+    "message": "100 അക്ഷരങ്ങൾ വരെ"
+  },
+  "collections.detail.author_added_you_on_date": {
+    "source": "{author} added you on {date}",
+    "message": "{author} നിങ്ങളെ {date}-ന് ചേർത്തു"
+  },
+  "collections.detail.loading": {
+    "source": "Loading collection…",
+    "message": "ശേഖരം ലോഡ് ചെയ്യുന്നു…"
+  },
+  "collections.detail.revoke_inclusion": {
+    "source": "Remove me",
+    "message": "എന്നെ നീക്കുക"
+  },
+  "collections.detail.sensitive_content": {
+    "source": "Sensitive content",
+    "message": "സംവേദനക്ഷമമായ ഉള്ളടക്കം"
+  },
+  "collections.detail.sensitive_note": {
+    "source": "The description and accounts may not be suitable for all viewers.",
+    "message": "വിവരണവും അക്കൗണ്ടുകളും എല്ലാ കാണികൾക്കും അനുയോജ്യമായിരിക്കണമെന്നില്ല."
+  },
+  "collections.detail.share": {
+    "source": "Share this collection",
+    "message": "ഈ ശേഖരം പങ്കിടുക"
+  },
+  "collections.detail.you_are_in_this_collection": {
+    "source": "You're featured in this collection",
+    "message": "ഈ ശേഖരത്തിൽ നിങ്ങളെ പ്രദർശിപ്പിച്ചിട്ടുണ്ട്"
+  },
+  "collections.edit_details": {
+    "source": "Edit details",
+    "message": "വിവരങ്ങൾ തിരുത്തുക"
+  },
+  "collections.error_loading_collections": {
+    "source": "There was an error when trying to load these collections.",
+    "message": "ഈ ശേഖരങ്ങൾ ലോഡ് ചെയ്യാൻ ശ്രമിക്കുമ്പോൾ പിശകുണ്ടായി."
+  },
+  "collections.hidden_accounts_description": {
+    "source": "You’ve blocked or muted {count, plural, one {this user} other {these users}}",
+    "message": "{count, plural, one {ഈ ഉപയോക്താവിനെ നിങ്ങൾ ബ്ലോക്ക് ചെയ്യുകയോ മ്യൂട്ട് ചെയ്യുകയോ ചെയ്തിട്ടുണ്ട്} other {ഈ ഉപയോക്താക്കളെ നിങ്ങൾ ബ്ലോക്ക് ചെയ്യുകയോ മ്യൂട്ട് ചെയ്യുകയോ ചെയ്തിട്ടുണ്ട്}}"
+  },
+  "collections.hidden_accounts_link": {
+    "source": "{count, plural, one {# hidden account} other {# hidden accounts}}",
+    "message": "{count, plural, other {# മറച്ച അക്കൗണ്ടുകൾ}}"
+  },
+  "collections.hints.accounts_counter": {
+    "source": "{count}/{max} accounts",
+    "message": "{count}/{max} അക്കൗണ്ടുകൾ"
+  },
+  "collections.last_updated_at": {
+    "source": "Last updated: {date}",
+    "message": "അവസാനം പുതുക്കിയത്: {date}"
+  },
+  "collections.list.collections_with_count": {
+    "source": "{count, plural, one {# Collection} other {# Collections}}",
+    "message": "{count, plural, other {# ശേഖരങ്ങൾ}}"
+  },
+  "collections.list.created_by_author": {
+    "source": "Created by {name}",
+    "message": "{name} സൃഷ്ടിച്ചത്"
+  },
+  "collections.list.created_by_you": {
+    "source": "Created by you",
+    "message": "നിങ്ങൾ സൃഷ്ടിച്ചത്"
+  },
+  "collections.list.featuring_you": {
+    "source": "Featuring you",
+    "message": "നിങ്ങളെ പ്രദർശിപ്പിക്കുന്നവ"
+  },
+  "collections.manage_accounts": {
+    "source": "Manage accounts",
+    "message": "അക്കൗണ്ടുകൾ നിയന്ത്രിക്കുക"
+  },
+  "collections.mark_as_sensitive": {
+    "source": "Mark as sensitive",
+    "message": "സംവേദനക്ഷമമെന്ന് അടയാളപ്പെടുത്തുക"
+  },
+  "collections.mark_as_sensitive_hint": {
+    "source": "Hides the collection's description and accounts behind a content warning. The collection name will still be visible.",
+    "message": "ശേഖരത്തിന്റെ വിവരണവും അക്കൗണ്ടുകളും ഉള്ളടക്ക മുന്നറിയിപ്പിന് പിന്നിൽ മറയ്ക്കും. ശേഖരത്തിന്റെ പേര് തുടർന്നും കാണാം."
+  },
+  "collections.maximum_collection_count_description": {
+    "source": "Your server allows creation of up to {count} collections.",
+    "message": "നിങ്ങളുടെ സെർവറിൽ പരമാവധി {count} ശേഖരങ്ങൾ സൃഷ്ടിക്കാം."
+  },
+  "collections.maximum_collection_count_reached": {
+    "source": "You have created the maximum number of collections",
+    "message": "പരമാവധി ശേഖരങ്ങൾ സൃഷ്ടിച്ചുകഴിഞ്ഞു"
+  },
+  "collections.name_length_hint": {
+    "source": "40 characters limit",
+    "message": "40 അക്ഷരങ്ങൾ വരെ"
+  },
+  "collections.new_collection": {
+    "source": "New collection",
+    "message": "പുതിയ ശേഖരം"
+  },
+  "collections.pending_accounts.message": {
+    "source": "Accounts may appear as pending when we’re awaiting a response from the user or their server. Only you can see pending accounts.",
+    "message": "ഉപയോക്താവിന്റെയോ അവരുടെ സെർവറിന്റെയോ മറുപടിക്കായി കാത്തിരിക്കുമ്പോൾ അക്കൗണ്ടുകൾ തീർപ്പാകാത്തവയായി കാണാം. ഈ അക്കൗണ്ടുകൾ നിങ്ങൾക്ക് മാത്രമേ കാണാനാകൂ."
+  },
+  "collections.pending_accounts.title": {
+    "source": "Why am I seeing pending accounts?",
+    "message": "എന്തുകൊണ്ടാണ് ചില അക്കൗണ്ടുകൾ തീർപ്പാകാത്തവയായി കാണുന്നത്?"
+  },
+  "collections.remove_account": {
+    "source": "Remove",
+    "message": "നീക്കുക"
+  },
+  "collections.report_collection": {
+    "source": "Report this collection",
+    "message": "ഈ ശേഖരം റിപ്പോർട്ട് ചെയ്യുക"
+  },
+  "collections.revoke_collection_inclusion": {
+    "source": "Remove myself from this collection",
+    "message": "ഈ ശേഖരത്തിൽ നിന്ന് എന്നെ നീക്കുക"
+  },
+  "collections.revoke_inclusion.confirmation": {
+    "source": "You've been removed from \"{collection}\"",
+    "message": "നിങ്ങളെ “{collection}” ശേഖരത്തിൽ നിന്ന് നീക്കി"
+  },
+  "collections.revoke_inclusion.error": {
+    "source": "There was an error, please try again later.",
+    "message": "ഒരു പിശകുണ്ടായി, പിന്നീട് വീണ്ടും ശ്രമിക്കുക."
+  },
+  "collections.search_accounts_label": {
+    "source": "Search for an account to add",
+    "message": "ചേർക്കാനുള്ള അക്കൗണ്ട് തിരയുക"
+  },
+  "collections.search_accounts_max_reached": {
+    "source": "You have added the maximum number of accounts",
+    "message": "പരമാവധി അക്കൗണ്ടുകൾ ചേർത്തുകഴിഞ്ഞു"
+  },
+  "collections.sensitive": {
+    "source": "Sensitive",
+    "message": "സംവേദനക്ഷമം"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "പങ്കിടുക"
+  },
+  "collections.sort_alphabetical": {
+    "source": "Alphabetical",
+    "message": "അക്ഷരമാലാക്രമം"
+  },
+  "collections.sort_by": {
+    "source": "Sort by:",
+    "message": "ക്രമീകരിക്കേണ്ടത്:"
+  },
+  "collections.sort_date_added": {
+    "source": "Date added",
+    "message": "ചേർത്ത തീയതി"
+  },
+  "collections.sort_last_active": {
+    "source": "Last active",
+    "message": "അവസാനം സജീവമായത്"
+  },
+  "collections.sort_most_followers": {
+    "source": "Most followers",
+    "message": "ഏറ്റവും കൂടുതൽ പിന്തുടരുന്നവർ"
+  },
+  "collections.suggestions.can_not_add": {
+    "source": "Can’t be added",
+    "message": "ചേർക്കാനാവില്ല"
+  },
+  "collections.suggestions.can_not_add_desc": {
+    "source": "These accounts may have opted out of discovery, or they might be on a server that doesn’t support collections.",
+    "message": "കണ്ടെത്തലിൽ നിന്ന് ഈ അക്കൗണ്ടുകൾ വിട്ടുനിൽക്കാൻ തീരുമാനിച്ചതോ അവയുടെ സെർവർ ശേഖരങ്ങളെ പിന്തുണയ്ക്കാത്തതോ ആകാം."
+  },
+  "collections.suggestions.must_follow": {
+    "source": "Must follow first",
+    "message": "ആദ്യം പിന്തുടരണം"
+  },
+  "collections.suggestions.must_follow_desc": {
+    "source": "These accounts review all follow requests. Followers can add them to collections.",
+    "message": "ഈ അക്കൗണ്ടുകൾ എല്ലാ പിന്തുടരൽ അഭ്യർത്ഥനകളും പരിശോധിക്കുന്നു. പിന്തുടരുന്നവർക്ക് ഇവയെ ശേഖരങ്ങളിൽ ചേർക്കാം."
+  },
+  "collections.topic_hint": {
+    "source": "Add a hashtag that helps others understand the main topic of this collection.",
+    "message": "ഈ ശേഖരത്തിന്റെ പ്രധാന വിഷയം മനസ്സിലാക്കാൻ മറ്റുള്ളവരെ സഹായിക്കുന്ന ഒരു ഹാഷ്‌ടാഗ് ചേർക്കുക."
+  },
+  "collections.topic_special_chars_hint": {
+    "source": "Special characters will be removed when saving",
+    "message": "സൂക്ഷിക്കുമ്പോൾ പ്രത്യേക ചിഹ്നങ്ങൾ നീക്കും"
+  },
+  "collections.unlisted_collections_description": {
+    "source": "These don’t appear on your profile to others. Anyone with the link can discover them.",
+    "message": "മറ്റുള്ളവർക്ക് ഇവ നിങ്ങളുടെ പ്രൊഫൈലിൽ കാണില്ല. ലിങ്കുള്ള ആർക്കും ഇവ കണ്ടെത്താം."
+  },
+  "collections.unlisted_collections_with_count": {
+    "source": "Unlisted collections ({count})",
+    "message": "പട്ടികപ്പെടുത്താത്ത ശേഖരങ്ങൾ ({count})"
+  },
+  "collections.view_collection": {
+    "source": "View collection",
+    "message": "ശേഖരം കാണുക"
+  },
+  "collections.visibility_public": {
+    "source": "Public",
+    "message": "പൊതുവായത്"
+  },
+  "collections.visibility_public_hint": {
+    "source": "Discoverable in search results and other areas where recommendations appear.",
+    "message": "തിരയൽ ഫലങ്ങളിലും ശുപാർശകൾ കാണിക്കുന്ന മറ്റ് ഇടങ്ങളിലും കണ്ടെത്താം."
+  },
+  "collections.visibility_title": {
+    "source": "Visibility",
+    "message": "ദൃശ്യത"
+  },
+  "collections.visibility_unlisted": {
+    "source": "Unlisted",
+    "message": "പട്ടികപ്പെടുത്താത്തത്"
+  },
+  "collections.visibility_unlisted_hint": {
+    "source": "Visible to anyone with a link. Hidden from search results and recommendations.",
+    "message": "ലിങ്കുള്ള ആർക്കും കാണാം. തിരയൽ ഫലങ്ങളിലും ശുപാർശകളിലും കാണില്ല."
+  },
+  "column_search.cancel": {
+    "source": "Cancel",
+    "message": "റദ്ദാക്കുക"
+  },
+  "column.create_list": {
+    "source": "Create list",
+    "message": "ലിസ്റ്റ് സൃഷ്ടിക്കുക"
+  },
+  "column.direct": {
+    "source": "Private mentions",
+    "message": "സ്വകാര്യ പരാമർശങ്ങൾ"
+  },
+  "column.edit_list": {
+    "source": "Edit list",
+    "message": "ലിസ്റ്റ് തിരുത്തുക"
+  },
+  "column.firehose": {
+    "source": "Live feeds",
+    "message": "തത്സമയ ഫീഡുകൾ"
+  },
+  "column.firehose_local": {
+    "source": "Live feed for this server",
+    "message": "ഈ സെർവറിന്റെ തത്സമയ ഫീഡ്"
+  },
+  "column.firehose_singular": {
+    "source": "Live feed",
+    "message": "തത്സമയ ഫീഡ്"
+  },
+  "column.list_members": {
+    "source": "Manage list members",
+    "message": "ലിസ്റ്റിലെ അംഗങ്ങളെ നിയന്ത്രിക്കുക"
+  },
+  "column.other_collections": {
+    "source": "Collections by {name}",
+    "message": "{name} സൃഷ്ടിച്ച ശേഖരങ്ങൾ"
+  },
+  "column.your_collections": {
+    "source": "Your Collections",
+    "message": "നിങ്ങളുടെ ശേഖരങ്ങൾ"
+  },
+  "combobox.close_results": {
+    "source": "Close results",
+    "message": "ഫലങ്ങൾ അടയ്ക്കുക"
+  },
+  "combobox.loading": {
+    "source": "Loading",
+    "message": "ലോഡ് ചെയ്യുന്നു"
+  },
+  "combobox.no_results_found": {
+    "source": "No results for this search",
+    "message": "ഈ തിരയലിന് ഫലങ്ങളില്ല"
+  },
+  "combobox.open_results": {
+    "source": "Open results",
+    "message": "ഫലങ്ങൾ തുറക്കുക"
+  },
+  "combobox.results_available": {
+    "source": "{count, plural, one {# suggestion} other {# suggestions}} available. Use up and down arrow keys to navigate. Press Enter key to select.",
+    "message": "{count, plural, other {# നിർദേശങ്ങൾ}} ലഭ്യമാണ്. മുകളിലേക്കും താഴേക്കും നീങ്ങാൻ അമ്പടയാളമുള്ള കീകൾ ഉപയോഗിക്കുക. തിരഞ്ഞെടുക്കാൻ Enter അമർത്തുക."
+  },
+  "compose_form.lock_disclaimer": {
+    "source": "Your account is not {locked}. Anyone can follow you to view your follower-only posts.",
+    "message": "നിങ്ങളുടെ അക്കൗണ്ട് {locked} അല്ല. നിങ്ങളെ പിന്തുടർന്നാൽ ആർക്കും പിന്തുടരുന്നവർക്ക് മാത്രമുള്ള നിങ്ങളുടെ പോസ്റ്റുകൾ കാണാം."
+  },
+  "compose_form.spoiler_placeholder": {
+    "source": "Content warning (optional)",
+    "message": "ഉള്ളടക്ക മുന്നറിയിപ്പ് (ഐച്ഛികം)"
+  },
+  "compose.error.blank_post": {
+    "source": "Post can't be blank.",
+    "message": "പോസ്റ്റ് ശൂന്യമായിരിക്കരുത്."
+  },
+  "compose.published.body": {
+    "source": "Post published.",
+    "message": "പോസ്റ്റ് പ്രസിദ്ധീകരിച്ചു."
+  },
+  "compose.saved.body": {
+    "source": "Post saved.",
+    "message": "പോസ്റ്റ് സൂക്ഷിച്ചു."
+  },
+  "confirmations.delete_collection.confirm": {
+    "source": "Delete",
+    "message": "മായ്ക്കുക"
+  },
+  "confirmations.delete_collection.message": {
+    "source": "This action cannot be undone.",
+    "message": "ഈ നടപടി പഴയപടിയാക്കാനാവില്ല."
+  },
+  "confirmations.delete_collection.title": {
+    "source": "Delete \"{name}\"?",
+    "message": "“{name}” മായ്ക്കണോ?"
+  },
+  "confirmations.discard_draft.confirm": {
+    "source": "Discard and continue",
+    "message": "ഉപേക്ഷിച്ച് തുടരുക"
+  },
+  "confirmations.discard_draft.edit.cancel": {
+    "source": "Resume editing",
+    "message": "തിരുത്തൽ തുടരുക"
+  },
+  "confirmations.discard_draft.edit.message": {
+    "source": "Continuing will discard any changes you have made to the post you are currently editing.",
+    "message": "തുടർന്നാൽ ഇപ്പോൾ തിരുത്തുന്ന പോസ്റ്റിലെ മാറ്റങ്ങൾ നഷ്ടപ്പെടും."
+  },
+  "confirmations.discard_draft.edit.title": {
+    "source": "Discard changes to your post?",
+    "message": "പോസ്റ്റിലെ മാറ്റങ്ങൾ ഉപേക്ഷിക്കണോ?"
+  },
+  "confirmations.discard_draft.post.cancel": {
+    "source": "Resume draft",
+    "message": "കരടിലേക്ക് മടങ്ങുക"
+  },
+  "confirmations.discard_draft.post.message": {
+    "source": "Continuing will discard the post you are currently composing.",
+    "message": "തുടർന്നാൽ ഇപ്പോൾ എഴുതുന്ന പോസ്റ്റ് നഷ്ടപ്പെടും."
+  },
+  "confirmations.discard_draft.post.title": {
+    "source": "Discard your draft post?",
+    "message": "പോസ്റ്റിന്റെ കരട് ഉപേക്ഷിക്കണോ?"
+  },
+  "confirmations.discard_edit_media.message": {
+    "source": "You have unsaved changes to the media description or preview, discard them anyway?",
+    "message": "മീഡിയയുടെ വിവരണത്തിലോ പ്രിവ്യൂവിലോ സൂക്ഷിക്കാത്ത മാറ്റങ്ങളുണ്ട്. എന്നാലും ഉപേക്ഷിക്കണോ?"
+  },
+  "confirmations.follow_to_list.confirm": {
+    "source": "Follow and add to list",
+    "message": "പിന്തുടർന്ന് ലിസ്റ്റിൽ ചേർക്കുക"
+  },
+  "confirmations.follow_to_list.message": {
+    "source": "You need to be following {name} to add them to a list.",
+    "message": "{name}-നെ ലിസ്റ്റിൽ ചേർക്കാൻ നിങ്ങൾ ആദ്യം പിന്തുടരണം."
+  },
+  "confirmations.follow_to_list.title": {
+    "source": "Follow user?",
+    "message": "ഉപയോക്താവിനെ പിന്തുടരണോ?"
+  },
+  "confirmations.hide_featured_tab.confirm": {
+    "source": "Hide tab",
+    "message": "ടാബ് മറയ്ക്കുക"
+  },
+  "confirmations.hide_featured_tab.intro": {
+    "source": "You can change this at any time under <i>Edit profile > Profile tab settings</i>.",
+    "message": "ഇത് എപ്പോൾ വേണമെങ്കിലും <i>പ്രൊഫൈൽ തിരുത്തുക > പ്രൊഫൈൽ ടാബിന്റെ ക്രമീകരണങ്ങൾ</i> എന്നതിൽ മാറ്റാം."
+  },
+  "confirmations.hide_featured_tab.message": {
+    "source": "This will hide the tab for users on {serverName} and other servers running the latest version of Mastodon. Other displays may vary.",
+    "message": "ഇത് {serverName}-ലെയും ഏറ്റവും പുതിയ Mastodon പതിപ്പ് പ്രവർത്തിക്കുന്ന മറ്റു സെർവറുകളിലെയും ഉപയോക്താക്കൾക്ക് ഈ ടാബ് മറയ്ക്കും. മറ്റിടങ്ങളിൽ പ്രദർശനം വ്യത്യാസപ്പെടാം."
+  },
+  "confirmations.hide_featured_tab.title": {
+    "source": "Hide \"Featured\" tab?",
+    "message": "“തിരഞ്ഞെടുത്തവ” ടാബ് മറയ്ക്കണോ?"
+  },
+  "confirmations.missing_alt_text.confirm": {
+    "source": "Add alt text",
+    "message": "ബദൽ വാചകം ചേർക്കുക"
+  },
+  "confirmations.missing_alt_text.message": {
+    "source": "Your post contains media without alt text. Adding descriptions helps make your content accessible to more people.",
+    "message": "നിങ്ങളുടെ പോസ്റ്റിൽ ബദൽ വാചകമില്ലാത്ത മീഡിയയുണ്ട്. വിവരണം ചേർത്താൽ കൂടുതൽ ആളുകൾക്ക് നിങ്ങളുടെ ഉള്ളടക്കം ലഭ്യമാകും."
+  },
+  "confirmations.missing_alt_text.secondary": {
+    "source": "Post anyway",
+    "message": "എന്നാലും പോസ്റ്റ് ചെയ്യുക"
+  },
+  "confirmations.missing_alt_text.title": {
+    "source": "Add alt text?",
+    "message": "ബദൽ വാചകം ചേർക്കണോ?"
+  },
+  "confirmations.private_quote_notify.cancel": {
+    "source": "Back to editing",
+    "message": "തിരുത്തലിലേക്ക് മടങ്ങുക"
+  },
+  "confirmations.private_quote_notify.confirm": {
+    "source": "Publish post",
+    "message": "പോസ്റ്റ് പ്രസിദ്ധീകരിക്കുക"
+  },
+  "confirmations.private_quote_notify.do_not_show_again": {
+    "source": "Don't show me this message again",
+    "message": "ഈ സന്ദേശം ഇനി കാണിക്കരുത്"
+  },
+  "confirmations.private_quote_notify.message": {
+    "source": "The person you are quoting and other mentions will be notified and will be able to view your post, even if they're not following you.",
+    "message": "നിങ്ങൾ ആരുടെ പോസ്റ്റാണോ ഉദ്ധരിക്കുന്നത്, ആ വ്യക്തിക്കും പരാമർശിച്ച മറ്റുള്ളവർക്കും അറിയിപ്പ് ലഭിക്കും. അവർ നിങ്ങളെ പിന്തുടരുന്നില്ലെങ്കിലും നിങ്ങളുടെ പോസ്റ്റ് കാണാം."
+  },
+  "confirmations.private_quote_notify.title": {
+    "source": "Share with followers and mentioned users?",
+    "message": "പിന്തുടരുന്നവരോടും പരാമർശിച്ച ഉപയോക്താക്കളോടും പങ്കിടണോ?"
+  },
+  "confirmations.quiet_post_quote_info.dismiss": {
+    "source": "Don't remind me again",
+    "message": "ഇനി ഓർമിപ്പിക്കേണ്ട"
+  },
+  "confirmations.quiet_post_quote_info.got_it": {
+    "source": "Got it",
+    "message": "മനസ്സിലായി"
+  },
+  "confirmations.quiet_post_quote_info.message": {
+    "source": "When quoting a quiet public post, your post will be hidden from trending timelines.",
+    "message": "ലിസ്റ്റുകളിൽ കാണാത്ത പൊതു പോസ്റ്റ് ഉദ്ധരിക്കുമ്പോൾ നിങ്ങളുടെ പോസ്റ്റ് ജനപ്രിയ ടൈംലൈനുകളിൽ കാണില്ല."
+  },
+  "confirmations.quiet_post_quote_info.title": {
+    "source": "Quoting quiet public posts",
+    "message": "ലിസ്റ്റുകളിൽ കാണാത്ത പൊതു പോസ്റ്റുകൾ ഉദ്ധരിക്കൽ"
+  },
+  "confirmations.redraft.message": {
+    "source": "Are you sure you want to delete this post and re-draft it? Favorites and boosts will be lost, and replies to the original post will be orphaned.",
+    "message": "ഈ പോസ്റ്റ് മായ്ച്ച് വീണ്ടും കരടാക്കണമെന്ന് ഉറപ്പാണോ? പ്രിയപ്പെട്ടതായി അടയാളപ്പെടുത്തിയതും ബൂസ്റ്റുകളും നഷ്ടപ്പെടും. യഥാർത്ഥ പോസ്റ്റിനുള്ള മറുപടികൾ പുതിയ പോസ്റ്റുമായി ബന്ധപ്പെടില്ല."
+  },
+  "confirmations.redraft.title": {
+    "source": "Delete & redraft post?",
+    "message": "പോസ്റ്റ് മായ്ച്ച് വീണ്ടും കരടാക്കണോ?"
+  },
+  "confirmations.remove_from_followers.confirm": {
+    "source": "Remove follower",
+    "message": "പിന്തുടരുന്നയാളെ നീക്കുക"
+  },
+  "confirmations.remove_from_followers.message": {
+    "source": "{name} will stop following you. Are you sure you want to proceed?",
+    "message": "{name} നിങ്ങളെ പിന്തുടരുന്നത് നിർത്തും. തുടരണമെന്ന് ഉറപ്പാണോ?"
+  },
+  "confirmations.remove_from_followers.title": {
+    "source": "Remove follower?",
+    "message": "പിന്തുടരുന്നയാളെ നീക്കണോ?"
+  },
+  "confirmations.revoke_collection_inclusion.confirm": {
+    "source": "Remove me",
+    "message": "എന്നെ നീക്കുക"
+  },
+  "confirmations.revoke_collection_inclusion.message": {
+    "source": "The curator won't be able to re-add you to this collection for 24 hours. To prevent them from adding you to collections permanently, you can block them.",
+    "message": "ഈ ശേഖരത്തിലേക്ക് നിങ്ങളെ 24 മണിക്കൂറിനുള്ളിൽ വീണ്ടും ചേർക്കാൻ ശേഖരത്തിന്റെ ഉടമയ്ക്ക് കഴിയില്ല. അവർ ഇനി ഒരു ശേഖരത്തിലും നിങ്ങളെ ചേർക്കാതിരിക്കാൻ അവരെ ബ്ലോക്ക് ചെയ്യാം."
+  },
+  "confirmations.revoke_collection_inclusion.title": {
+    "source": "Remove yourself from this collection?",
+    "message": "ഈ ശേഖരത്തിൽ നിന്ന് സ്വയം നീങ്ങണോ?"
+  },
+  "confirmations.revoke_quote.confirm": {
+    "source": "Remove post",
+    "message": "പോസ്റ്റ് നീക്കുക"
+  },
+  "confirmations.revoke_quote.message": {
+    "source": "This action cannot be undone.",
+    "message": "ഈ നടപടി പഴയപടിയാക്കാനാവില്ല."
+  },
+  "confirmations.revoke_quote.title": {
+    "source": "Remove post?",
+    "message": "പോസ്റ്റ് നീക്കണോ?"
+  },
+  "confirmations.unblock.confirm": {
+    "source": "Unblock",
+    "message": "അൺബ്ലോക്കു ചെയ്യുക"
+  },
+  "confirmations.unblock.title": {
+    "source": "Unblock {name}?",
+    "message": "{name}-ന്റെ ബ്ലോക്ക് നീക്കണോ?"
+  },
+  "confirmations.unfollow.title": {
+    "source": "Unfollow {name}?",
+    "message": "{name}-നെ പിന്തുടരുന്നത് നിർത്തണോ?"
+  },
+  "confirmations.withdraw_request.confirm": {
+    "source": "Withdraw request",
+    "message": "അഭ്യർത്ഥന പിൻവലിക്കുക"
+  },
+  "confirmations.withdraw_request.title": {
+    "source": "Withdraw request to follow {name}?",
+    "message": "{name}-നെ പിന്തുടരാനുള്ള അഭ്യർത്ഥന പിൻവലിക്കണോ?"
+  },
+  "content_warning.hide": {
+    "source": "Hide post",
+    "message": "പോസ്റ്റ് മറയ്ക്കുക"
+  },
+  "content_warning.show": {
+    "source": "Show anyway",
+    "message": "എന്നാലും കാണിക്കുക"
+  },
+  "content_warning.show_more": {
+    "source": "Show more",
+    "message": "കൂടുതൽ കാണിക്കുക"
+  },
+  "content_warning.show_short": {
+    "source": "Show",
+    "message": "കാണിക്കുക"
+  },
+  "copy_icon_button.copied": {
+    "source": "Copied to clipboard",
+    "message": "ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തി"
+  },
+  "copy_icon_button.copy_this_text": {
+    "source": "Copy link to clipboard",
+    "message": "ലിങ്ക് ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തുക"
+  },
+  "copypaste.copy_to_clipboard": {
+    "source": "Copy to clipboard",
+    "message": "ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തുക"
+  },
+  "custom_homepage.about": {
+    "source": "About",
+    "message": "വിവരങ്ങൾ"
+  },
+  "custom_homepage.about_this_server": {
+    "source": "About this server",
+    "message": "ഈ സെർവറിനെക്കുറിച്ച്"
+  },
+  "custom_homepage.administered_by": {
+    "source": "Administered by",
+    "message": "നടത്തിപ്പ്"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "ബന്ധപ്പെടുക:"
+  },
+  "custom_homepage.latest_activity": {
+    "source": "Latest activity",
+    "message": "പുതിയ പ്രവർത്തനം"
+  },
+  "custom_homepage.these_are_the_latest_posts": {
+    "source": "These are the latest 40 posts from accounts on this server.",
+    "message": "ഈ സെർവറിലെ അക്കൗണ്ടുകളുടെ ഏറ്റവും പുതിയ 40 പോസ്റ്റുകളാണ് ഇവ."
+  },
+  "dismissable_banner.community_timeline": {
+    "source": "These are the most recent public posts from people whose accounts are hosted by {domain}.",
+    "message": "{domain} ഹോസ്റ്റ് ചെയ്യുന്ന അക്കൗണ്ടുകളുള്ള ആളുകളുടെ ഏറ്റവും പുതിയ പൊതു പോസ്റ്റുകളാണ് ഇവ."
+  },
+  "dismissable_banner.dismiss": {
+    "source": "Dismiss",
+    "message": "അടയ്ക്കുക"
+  },
+  "dismissable_banner.public_timeline": {
+    "source": "These are the most recent public posts from people on the fediverse that people on {domain} follow.",
+    "message": "{domain}-ലെ ആളുകൾ പിന്തുടരുന്ന ഫെഡിവേഴ്‌സ് ഉപയോക്താക്കളുടെ പുതിയ പൊതു പോസ്റ്റുകളാണ് ഇവ."
+  },
+  "domain_block_modal.block": {
+    "source": "Block server",
+    "message": "സെർവർ ബ്ലോക്ക് ചെയ്യുക"
+  },
+  "domain_block_modal.block_account_instead": {
+    "source": "Block @{name} instead",
+    "message": "പകരം @{name}-നെ ബ്ലോക്ക് ചെയ്യുക"
+  },
+  "domain_block_modal.they_can_interact_with_old_posts": {
+    "source": "People from this server can interact with your old posts.",
+    "message": "ഈ സെർവറിലുള്ളവർക്ക് നിങ്ങളുടെ പഴയ പോസ്റ്റുകളുമായി ഇടപഴകാം."
+  },
+  "domain_block_modal.they_cant_follow": {
+    "source": "Nobody from this server can follow you.",
+    "message": "ഈ സെർവറിലുള്ള ആർക്കും നിങ്ങളെ പിന്തുടരാനാകില്ല."
+  },
+  "domain_block_modal.they_wont_know": {
+    "source": "They won't know they've been blocked.",
+    "message": "അവരെ ബ്ലോക്ക് ചെയ്തതായി അവർക്ക് അറിയാൻ കഴിയില്ല."
+  },
+  "domain_block_modal.you_will_lose_num_followers": {
+    "source": "You will lose {followersCount, plural, one {{followersCountDisplay} follower} other {{followersCountDisplay} followers}} and {followingCount, plural, one {{followingCountDisplay} person you follow} other {{followingCountDisplay} people you follow}}.",
+    "message": "നിങ്ങളെ പിന്തുടരുന്ന {followersCount, plural, other {{followersCountDisplay} പേരെയും}} നിങ്ങൾ പിന്തുടരുന്ന {followingCount, plural, other {{followingCountDisplay} പേരെയും}} നഷ്ടപ്പെടും."
+  },
+  "domain_block_modal.you_will_lose_relationships": {
+    "source": "You will lose all followers and people you follow from this server.",
+    "message": "നിങ്ങളെ പിന്തുടരുന്നവരുടെയും നിങ്ങൾ പിന്തുടരുന്നവരുടെയും പട്ടികയിൽ നിന്ന് ഈ സെർവറിലുള്ള എല്ലാവരെയും നീക്കും."
+  },
+  "domain_block_modal.you_wont_see_posts": {
+    "source": "You won't see posts or notifications from users on this server.",
+    "message": "ഈ സെർവറിലെ ഉപയോക്താക്കളുടെ പോസ്റ്റുകളോ അറിയിപ്പുകളോ നിങ്ങൾ കാണില്ല."
+  },
+  "dropdown.empty": {
+    "source": "Select an option",
+    "message": "ഒരു ഓപ്ഷൻ തിരഞ്ഞെടുക്കുക"
+  },
+  "email_subscriptions.email": {
+    "source": "Email",
+    "message": "ഇമെയിൽ"
+  },
+  "email_subscriptions.form.action": {
+    "source": "Subscribe",
+    "message": "സബ്‌സ്‌ക്രൈബ് ചെയ്യുക"
+  },
+  "email_subscriptions.form.bottom": {
+    "source": "Get posts in your inbox without creating a Mastodon account. Unsubscribe at any time. For more information, refer to the <a>Privacy Policy</a>.",
+    "message": "Mastodon അക്കൗണ്ട് ഉണ്ടാക്കാതെ പോസ്റ്റുകൾ ഇൻബോക്സിൽ ലഭ്യമാക്കാം. എപ്പോൾ വേണമെങ്കിലും വരിക്കാരാകുന്നത് നിർത്താം. കൂടുതൽ വിവരങ്ങൾക്ക് <a>സ്വകാര്യതാ നയം</a> കാണുക."
+  },
+  "email_subscriptions.form.title": {
+    "source": "Sign up for email updates from {name}",
+    "message": "{name}-ന്റെ പുതുക്കലുകൾ ഇമെയിലിൽ ലഭിക്കാൻ രജിസ്റ്റർ ചെയ്യുക"
+  },
+  "email_subscriptions.submitted.lead": {
+    "source": "Check your inbox for an email to finish signing up for email updates.",
+    "message": "ഇമെയിൽ പുതുക്കലുകൾക്കായി രജിസ്റ്റർ ചെയ്യുന്നത് പൂർത്തിയാക്കാൻ ഇൻബോക്സിൽ ഇമെയിൽ വന്നിട്ടുണ്ടോ എന്ന് നോക്കുക."
+  },
+  "email_subscriptions.submitted.title": {
+    "source": "One more step",
+    "message": "ഒരു ഘട്ടം കൂടി"
+  },
+  "email_subscriptions.validation.email.blocked": {
+    "source": "Blocked email provider",
+    "message": "ബ്ലോക്ക് ചെയ്ത ഇമെയിൽ ദാതാവ്"
+  },
+  "email_subscriptions.validation.email.invalid": {
+    "source": "Invalid email address",
+    "message": "സാധുവല്ലാത്ത ഇമെയിൽ വിലാസം"
+  },
+  "emoji_button.clear": {
+    "source": "Clear",
+    "message": "മായ്ക്കുക"
+  },
+  "empty_column.account_featured_self.no_collections_button": {
+    "source": "Create a collection",
+    "message": "ഒരു ശേഖരം സൃഷ്ടിക്കുക"
+  },
+  "empty_column.account_featured_self.no_collections_hide_tab": {
+    "source": "Hide this tab instead",
+    "message": "പകരം ഈ ടാബ് മറയ്ക്കുക"
+  },
+  "empty_column.account_featured_self.showcase_accounts": {
+    "source": "Showcase your favorite accounts",
+    "message": "നിങ്ങളുടെ പ്രിയപ്പെട്ട അക്കൗണ്ടുകൾ പ്രദർശിപ്പിക്കുക"
+  },
+  "empty_column.account_featured_self.showcase_accounts_desc": {
+    "source": "Collections are curated lists of accounts to help others discover more of the Fediverse.",
+    "message": "ഫെഡിവേഴ്‌സിൽ കൂടുതൽ അക്കൗണ്ടുകൾ കണ്ടെത്താൻ മറ്റുള്ളവരെ സഹായിക്കുന്ന തിരഞ്ഞെടുത്ത അക്കൗണ്ടുകളുടെ പട്ടികകളാണ് ശേഖരങ്ങൾ."
+  },
+  "empty_column.account_featured_unknown.other": {
+    "source": "This account hasn’t featured anything yet.",
+    "message": "ഈ അക്കൗണ്ട് ഇതുവരെ ഒന്നും പ്രദർശിപ്പിച്ചിട്ടില്ല."
+  },
+  "empty_column.account_featured.other": {
+    "source": "{acct} has not featured anything yet.",
+    "message": "{acct} ഇതുവരെ ഒന്നും പ്രദർശിപ്പിച്ചിട്ടില്ല."
+  },
+  "empty_column.account_hides_collections": {
+    "source": "This user has chosen to not make this information available",
+    "message": "ഈ വിവരം ലഭ്യമാക്കേണ്ടെന്ന് ഈ ഉപയോക്താവ് തീരുമാനിച്ചു"
+  },
+  "empty_column.collections": {
+    "source": "{acct} has not created any collections yet.",
+    "message": "{acct} ഇതുവരെ ശേഖരങ്ങളൊന്നും സൃഷ്ടിച്ചിട്ടില്ല."
+  },
+  "empty_column.collections_self": {
+    "source": "You have not created any collections yet.",
+    "message": "നിങ്ങൾ ഇതുവരെ ശേഖരങ്ങളൊന്നും സൃഷ്ടിച്ചിട്ടില്ല."
+  },
+  "empty_column.collections.featured_in": {
+    "source": "You have not been added to any collections yet.",
+    "message": "നിങ്ങളെ ഇതുവരെ ഒരു ശേഖരത്തിലും ചേർത്തിട്ടില്ല."
+  },
+  "empty_column.collections.featured_in_undiscoverable": {
+    "source": "In order for people to add you to collections, you need to allow featuring in discovery experiences from <link>Preferences > Privacy and reach</link>",
+    "message": "മറ്റുള്ളവർക്ക് നിങ്ങളെ ശേഖരങ്ങളിൽ ചേർക്കാനായി <link>ക്രമീകരണങ്ങൾ > സ്വകാര്യതയും വ്യാപ്തിയും</link> എന്നതിൽ നിർദേശങ്ങളിൽ നിങ്ങളെ പ്രദർശിപ്പിക്കാൻ അനുവദിക്കുക."
+  },
+  "empty_column.direct": {
+    "source": "You don't have any private mentions yet. When you send or receive one, it will show up here.",
+    "message": "ഇതുവരെ നിങ്ങൾക്ക് സ്വകാര്യ പരാമർശങ്ങളില്ല. ഒരെണ്ണം അയയ്ക്കുകയോ ലഭിക്കുകയോ ചെയ്യുമ്പോൾ അത് ഇവിടെ കാണും."
+  },
+  "empty_column.disabled_feed": {
+    "source": "This feed has been disabled by your server administrators.",
+    "message": "നിങ്ങളുടെ സെർവറിന്റെ അഡ്മിനുകൾ ഈ ഫീഡ് പ്രവർത്തനരഹിതമാക്കി."
+  },
+  "empty_column.explore_statuses": {
+    "source": "Nothing is trending right now. Check back later!",
+    "message": "ഇപ്പോൾ ജനപ്രിയമായ വിഷയങ്ങളൊന്നുമില്ല. പിന്നീട് വീണ്ടും നോക്കൂ!"
+  },
+  "empty_column.favourited_statuses": {
+    "source": "You don't have any favorite posts yet. When you favorite one, it will show up here.",
+    "message": "നിങ്ങൾ ഇതുവരെ ഒരു പോസ്റ്റും പ്രിയപ്പെട്ടതായി അടയാളപ്പെടുത്തിയിട്ടില്ല. അങ്ങനെ ചെയ്താൽ അത് ഇവിടെ കാണും."
+  },
+  "empty_column.favourites": {
+    "source": "No one has favorited this post yet. When someone does, they will show up here.",
+    "message": "ആരും ഇതുവരെ ഈ പോസ്റ്റ് പ്രിയപ്പെട്ടതായി അടയാളപ്പെടുത്തിയിട്ടില്ല. ആരെങ്കിലും അങ്ങനെ ചെയ്താൽ അവർ ഇവിടെ കാണും."
+  },
+  "empty_column.follow_requests": {
+    "source": "You don't have any follow requests yet. When you receive one, it will show up here.",
+    "message": "നിങ്ങൾക്ക് ഇതുവരെ പിന്തുടരൽ അഭ്യർത്ഥനകളൊന്നുമില്ല. ഒരെണ്ണം ലഭിക്കുമ്പോൾ അത് ഇവിടെ കാണും."
+  },
+  "empty_column.followed_tags": {
+    "source": "You have not followed any hashtags yet. When you do, they will show up here.",
+    "message": "നിങ്ങൾ ഇതുവരെ ഹാഷ്‌ടാഗുകളൊന്നും പിന്തുടർന്നിട്ടില്ല. പിന്തുടരുമ്പോൾ അവ ഇവിടെ കാണും."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up.",
+    "message": "നിങ്ങളുടെ ഹോം ടൈംലൈൻ ശൂന്യമാണ്! അത് നിറയ്ക്കാൻ കൂടുതൽ ആളുകളെ പിന്തുടരുക."
+  },
+  "empty_column.notification_requests": {
+    "source": "All clear! There is nothing here. When you receive new notifications, they will appear here according to your settings.",
+    "message": "ഇപ്പോൾ ഇവിടെ ഒന്നുമില്ല. പുതിയ അറിയിപ്പുകൾ ലഭിക്കുമ്പോൾ അവ നിങ്ങളുടെ ക്രമീകരണങ്ങൾക്കനുസരിച്ച് ഇവിടെ കാണും."
+  },
+  "empty_state.no_results": {
+    "source": "No results",
+    "message": "ഫലങ്ങളില്ല"
+  },
+  "error.no_hashtag_feed_access": {
+    "source": "Join or log in to view and follow this hashtag.",
+    "message": "ഈ ഹാഷ്‌ടാഗ് കാണാനും പിന്തുടരാനും ചേരുകയോ പ്രവേശിക്കുകയോ ചെയ്യുക."
+  },
+  "error.unexpected_crash.explanation": {
+    "source": "Due to a bug in our code or a browser compatibility issue, this page could not be displayed correctly.",
+    "message": "ഞങ്ങളുടെ കോഡിലെ പിശകോ ബ്രൗസർ അനുയോജ്യതാപ്രശ്നമോ കാരണം ഈ പേജ് ശരിയായി കാണിക്കാനായില്ല."
+  },
+  "error.unexpected_crash.explanation_addons": {
+    "source": "This page could not be displayed correctly. This error is likely caused by a browser add-on or automatic translation tools.",
+    "message": "ഈ പേജ് ശരിയായി കാണിക്കാനായില്ല. ഒരു ബ്രൗസർ ആഡ്-ഓണോ സ്വയം വിവർത്തനം ചെയ്യുന്ന ഉപകരണമോ ഇതിന് കാരണമായിരിക്കാം."
+  },
+  "error.unexpected_crash.next_steps": {
+    "source": "Try refreshing the page. If that does not help, you may still be able to use Mastodon through a different browser or native app.",
+    "message": "പേജ് പുതുക്കി നോക്കുക. പ്രശ്നം തുടരുന്നുവെങ്കിൽ മറ്റൊരു ബ്രൗസറിലോ ഔദ്യോഗിക ആപ്പിലോ Mastodon ഉപയോഗിച്ച് നോക്കുക."
+  },
+  "error.unexpected_crash.next_steps_addons": {
+    "source": "Try disabling them and refreshing the page. If that does not help, you may still be able to use Mastodon through a different browser or native app.",
+    "message": "അവ പ്രവർത്തനരഹിതമാക്കിയ ശേഷം പേജ് പുതുക്കി നോക്കുക. പ്രശ്നം തുടരുന്നുവെങ്കിൽ മറ്റൊരു ബ്രൗസറിലോ ഔദ്യോഗിക ആപ്പിലോ Mastodon ഉപയോഗിച്ച് നോക്കുക."
+  },
+  "errors.unexpected_crash.copy_stacktrace": {
+    "source": "Copy stacktrace to clipboard",
+    "message": "സ്റ്റാക്ക് ട്രേസ് ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തുക"
+  },
+  "explore.title": {
+    "source": "Trending",
+    "message": "ജനപ്രിയം"
+  },
+  "featured_carousel.current": {
+    "source": "<sr>Post</sr> {current, number} / {max, number}",
+    "message": "<sr>പോസ്റ്റ്</sr> {current, number} / {max, number}"
+  },
+  "featured_carousel.header": {
+    "source": "{count, plural, one {Pinned Post} other {Pinned Posts}}",
+    "message": "{count, plural, one {പിൻ ചെയ്ത പോസ്റ്റ്} other {പിൻ ചെയ്ത പോസ്റ്റുകൾ}}"
+  },
+  "featured_carousel.slide": {
+    "source": "Post {current, number} of {max, number}",
+    "message": "പോസ്റ്റ് {current, number} / {max, number}"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "featured_tags.suggestions": {
+    "source": "Lately you’ve posted about {items}. Add these as featured hashtags?",
+    "message": "സമീപകാലത്ത് {items} എന്നതിനെക്കുറിച്ച് നിങ്ങൾ പോസ്റ്റിട്ടിട്ടുണ്ട്. ഇവയെ തിരഞ്ഞെടുത്ത ഹാഷ്‌ടാഗുകളായി ചേർക്കണോ?"
+  },
+  "featured_tags.suggestions.add": {
+    "source": "Add",
+    "message": "ചേർക്കുക"
+  },
+  "featured_tags.suggestions.added": {
+    "source": "Manage your featured hashtags at any time under <link>Edit Profile > Featured hashtags</link>.",
+    "message": "<link>പ്രൊഫൈൽ തിരുത്തുക > തിരഞ്ഞെടുത്ത ഹാഷ്‌ടാഗുകൾ</link> എന്നതിൽ അവ എപ്പോൾ വേണമെങ്കിലും നിയന്ത്രിക്കാം."
+  },
+  "featured_tags.suggestions.dismiss": {
+    "source": "No thanks",
+    "message": "വേണ്ട, നന്ദി"
+  },
+  "filter_modal.added.context_mismatch_explanation": {
+    "source": "This filter category does not apply to the context in which you have accessed this post. If you want the post to be filtered in this context too, you will have to edit the filter.",
+    "message": "നിങ്ങൾ ഈ പോസ്റ്റ് കണ്ട ഇടത്ത് ഈ ഫിൽട്ടർ വിഭാഗം ബാധകമല്ല. ഈ ഇടത്തും പോസ്റ്റ് ഫിൽട്ടർ ചെയ്യണമെങ്കിൽ ഫിൽട്ടർ തിരുത്തണം."
+  },
+  "filter_modal.added.context_mismatch_title": {
+    "source": "Context mismatch!",
+    "message": "സന്ദർഭം പൊരുത്തപ്പെടുന്നില്ല!"
+  },
+  "filter_modal.added.expired_explanation": {
+    "source": "This filter category has expired, you will need to change the expiration date for it to apply.",
+    "message": "ഈ ഫിൽട്ടർ വിഭാഗത്തിന്റെ കാലാവധി കഴിഞ്ഞു. വീണ്ടും പ്രയോഗിക്കാൻ കാലാവധി അവസാനിക്കുന്ന തീയതി മാറ്റണം."
+  },
+  "filter_modal.added.expired_title": {
+    "source": "Expired filter!",
+    "message": "ഫിൽട്ടറിന്റെ കാലാവധി കഴിഞ്ഞു!"
+  },
+  "filter_modal.added.review_and_configure": {
+    "source": "To review and further configure this filter category, go to the {settings_link}.",
+    "message": "ഈ ഫിൽട്ടർ വിഭാഗം പരിശോധിക്കാനും കൂടുതൽ ക്രമീകരിക്കാനും {settings_link} തുറക്കുക."
+  },
+  "filter_modal.added.settings_link": {
+    "source": "settings page",
+    "message": "ക്രമീകരണങ്ങളുടെ പേജ്"
+  },
+  "filter_modal.added.short_explanation": {
+    "source": "This post has been added to the following filter category: {title}.",
+    "message": "ഈ പോസ്റ്റ് ഫിൽട്ടറിന്റെ ഇനിപ്പറയുന്ന വിഭാഗത്തിൽ ചേർത്തു: {title}."
+  },
+  "filter_modal.added.title": {
+    "source": "Filter added!",
+    "message": "ഫിൽട്ടർ ചേർത്തു!"
+  },
+  "filter_modal.select_filter.context_mismatch": {
+    "source": "does not apply to this context",
+    "message": "ഇവിടെ ബാധകമല്ല"
+  },
+  "filter_modal.select_filter.expired": {
+    "source": "expired",
+    "message": "കാലാവധി കഴിഞ്ഞു"
+  },
+  "filter_modal.select_filter.subtitle": {
+    "source": "Use an existing category or create a new one",
+    "message": "നിലവിലുള്ള ഒരു വിഭാഗം ഉപയോഗിക്കുകയോ പുതിയത് സൃഷ്ടിക്കുകയോ ചെയ്യുക"
+  },
+  "filter_modal.select_filter.title": {
+    "source": "Filter this post",
+    "message": "ഈ പോസ്റ്റ് ഫിൽട്ടർ ചെയ്യുക"
+  },
+  "filter_modal.title.status": {
+    "source": "Filter a post",
+    "message": "ഒരു പോസ്റ്റ് ഫിൽട്ടർ ചെയ്യുക"
+  },
+  "filter_warning.matches_filter": {
+    "source": "Matches filter “<span>{title}</span>”",
+    "message": "“<span>{title}</span>” ഫിൽട്ടറുമായി പൊരുത്തപ്പെടുന്നു"
+  },
+  "filtered_notifications_banner.pending_requests": {
+    "source": "From {count, plural, =0 {no one} one {one person} other {# people}} you may know",
+    "message": "{count, plural, =0 {പരിചയമുള്ള ആരിൽ നിന്നുമില്ല} one {നിങ്ങൾക്ക് പരിചയമുണ്ടാകാവുന്ന ഒരാളിൽ നിന്ന്} other {നിങ്ങൾക്ക് പരിചയമുണ്ടാകാവുന്ന # പേരിൽ നിന്ന്}}"
+  },
+  "filtered_notifications_banner.title": {
+    "source": "Filtered notifications",
+    "message": "ഫിൽട്ടർ ചെയ്ത അറിയിപ്പുകൾ"
+  },
+  "firehose.local": {
+    "source": "This server",
+    "message": "ഈ സെർവർ"
+  },
+  "firehose.remote": {
+    "source": "Other servers",
+    "message": "മറ്റ് സെർവറുകൾ"
+  },
+  "follow_requests.unlocked_explanation": {
+    "source": "Even though your account is not locked, the {domain} staff thought you might want to review follow requests from these accounts manually.",
+    "message": "നിങ്ങളുടെ അക്കൗണ്ട് ലോക്ക് ചെയ്തിട്ടില്ലെങ്കിലും ഈ അക്കൗണ്ടുകളിൽ നിന്നുള്ള പിന്തുടരൽ അഭ്യർത്ഥനകൾ നിങ്ങൾ നേരിട്ട് പരിശോധിക്കാൻ ആഗ്രഹിക്കുമെന്ന് {domain} ജീവനക്കാർ കരുതി."
+  },
+  "follow_suggestions.curated_suggestion": {
+    "source": "Staff pick",
+    "message": "സംഘം തിരഞ്ഞെടുത്തത്"
+  },
+  "follow_suggestions.featured_longer": {
+    "source": "Hand-picked by the {domain} team",
+    "message": "{domain} സംഘം നേരിട്ട് തിരഞ്ഞെടുത്തത്"
+  },
+  "follow_suggestions.friends_of_friends_longer": {
+    "source": "Popular among people you follow",
+    "message": "നിങ്ങൾ പിന്തുടരുന്നവർക്കിടയിൽ ജനപ്രിയം"
+  },
+  "follow_suggestions.hints.featured": {
+    "source": "This profile has been hand-picked by the {domain} team.",
+    "message": "{domain} സംഘം ഈ പ്രൊഫൈൽ നേരിട്ട് തിരഞ്ഞെടുത്തതാണ്."
+  },
+  "follow_suggestions.hints.friends_of_friends": {
+    "source": "This profile is popular among the people you follow.",
+    "message": "നിങ്ങൾ പിന്തുടരുന്നവർക്കിടയിൽ ഈ പ്രൊഫൈൽ ജനപ്രിയമാണ്."
+  },
+  "follow_suggestions.hints.most_followed": {
+    "source": "This profile is one of the most followed on {domain}.",
+    "message": "{domain}-ൽ ഏറ്റവും കൂടുതൽ ആളുകൾ പിന്തുടരുന്ന പ്രൊഫൈലുകളിൽ ഒന്നാണിത്."
+  },
+  "follow_suggestions.hints.most_interactions": {
+    "source": "This profile has been recently getting a lot of attention on {domain}.",
+    "message": "സമീപകാലത്ത് {domain}-ൽ ഈ പ്രൊഫൈൽ ഏറെ ശ്രദ്ധ നേടി."
+  },
+  "follow_suggestions.hints.similar_to_recently_followed": {
+    "source": "This profile is similar to the profiles you have most recently followed.",
+    "message": "നിങ്ങൾ അടുത്തിടെ പിന്തുടർന്ന പ്രൊഫൈലുകളോട് സാമ്യമുള്ളതാണ് ഈ പ്രൊഫൈൽ."
+  },
+  "follow_suggestions.personalized_suggestion": {
+    "source": "Personalized suggestion",
+    "message": "നിങ്ങൾക്കായുള്ള നിർദേശം"
+  },
+  "follow_suggestions.popular_suggestion": {
+    "source": "Popular suggestion",
+    "message": "ജനപ്രിയ നിർദേശം"
+  },
+  "follow_suggestions.popular_suggestion_longer": {
+    "source": "Popular on {domain}",
+    "message": "{domain}-ൽ ജനപ്രിയം"
+  },
+  "follow_suggestions.similar_to_recently_followed_longer": {
+    "source": "Similar to profiles you recently followed",
+    "message": "അടുത്തിടെ നിങ്ങൾ പിന്തുടർന്ന പ്രൊഫൈലുകൾക്ക് സമാനം"
+  },
+  "followers.hide_other_followers": {
+    "source": "This user has chosen to not make their other followers visible",
+    "message": "മറ്റ് പിന്തുടരുന്നവരെ കാണിക്കേണ്ടെന്ന് ഈ ഉപയോക്താവ് തീരുമാനിച്ചു"
+  },
+  "followers.title": {
+    "source": "Following {name}",
+    "message": "{name}-നെ പിന്തുടരുന്നവർ"
+  },
+  "following.hide_other_following": {
+    "source": "This user has chosen to not make the rest of who they follow visible",
+    "message": "പിന്തുടരുന്ന മറ്റുള്ളവരെ കാണിക്കേണ്ടെന്ന് ഈ ഉപയോക്താവ് തീരുമാനിച്ചു"
+  },
+  "following.title": {
+    "source": "Followed by {name}",
+    "message": "{name} പിന്തുടരുന്നവർ"
+  },
+  "footer.about": {
+    "source": "About",
+    "message": "വിവരങ്ങൾ"
+  },
+  "footer.about_mastodon": {
+    "source": "About Mastodon",
+    "message": "Mastodon-നെക്കുറിച്ച്"
+  },
+  "footer.about_server": {
+    "source": "About {domain}",
+    "message": "{domain}-നെക്കുറിച്ച്"
+  },
+  "footer.about_this_server": {
+    "source": "About",
+    "message": "വിവരങ്ങൾ"
+  },
+  "footer.keyboard_shortcuts": {
+    "source": "Keyboard shortcuts",
+    "message": "കീബോർഡ് കുറുക്കുവഴികൾ"
+  },
+  "footer.terms_of_service": {
+    "source": "Terms of service",
+    "message": "സേവന നിബന്ധനകൾ"
+  },
+  "form_error.blank": {
+    "source": "Field cannot be blank.",
+    "message": "ഫീൽഡ് ശൂന്യമാകരുത്."
+  },
+  "form_field.optional": {
+    "source": "(optional)",
+    "message": "(ഐച്ഛികം)"
+  },
+  "hashtag.admin_moderation": {
+    "source": "Open moderation interface for #{name}",
+    "message": "#{name}-നുള്ള മോഡറേഷൻ പേജ് തുറക്കുക"
+  },
+  "hashtag.browse": {
+    "source": "Browse posts in #{hashtag}",
+    "message": "#{hashtag}-ലെ പോസ്റ്റുകൾ കാണുക"
+  },
+  "hashtag.browse_from_account": {
+    "source": "Browse posts from @{name} in #{hashtag}",
+    "message": "#{hashtag}-ൽ @{name} എഴുതിയ പോസ്റ്റുകൾ കാണുക"
+  },
+  "hashtag.counter_by_accounts": {
+    "source": "{count, plural, one {{counter} participant} other {{counter} participants}}",
+    "message": "{count, plural, other {{counter} പങ്കാളികൾ}}"
+  },
+  "hashtag.counter_by_uses": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}}",
+    "message": "{count, plural, other {{counter} പോസ്റ്റുകൾ}}"
+  },
+  "hashtag.counter_by_uses_today": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}} today",
+    "message": "ഇന്ന് {count, plural, other {{counter} പോസ്റ്റുകൾ}}"
+  },
+  "hashtag.feature": {
+    "source": "Feature on profile",
+    "message": "പ്രൊഫൈലിൽ പ്രദർശിപ്പിക്കുക"
+  },
+  "hashtag.mute": {
+    "source": "Mute #{hashtag}",
+    "message": "#{hashtag} മ്യൂട്ട് ചെയ്യുക"
+  },
+  "hashtag.unfeature": {
+    "source": "Don't feature on profile",
+    "message": "പ്രൊഫൈലിൽ പ്രദർശിപ്പിക്കേണ്ട"
+  },
+  "hashtags.and_other": {
+    "source": "…and {count, plural, other {# more}}",
+    "message": "…കൂടാതെ {count, plural, other {# എണ്ണം കൂടി}}"
+  },
+  "hints.profiles.followers_may_be_missing": {
+    "source": "Followers for this profile may be missing.",
+    "message": "ഈ പ്രൊഫൈലിനെ പിന്തുടരുന്ന ചിലർ ഇവിടെ കാണണമെന്നില്ല."
+  },
+  "hints.profiles.follows_may_be_missing": {
+    "source": "Follows for this profile may be missing.",
+    "message": "ഈ പ്രൊഫൈൽ പിന്തുടരുന്ന ചിലർ ഇവിടെ കാണണമെന്നില്ല."
+  },
+  "hints.profiles.posts_may_be_missing": {
+    "source": "Some posts from this profile may be missing.",
+    "message": "ഈ പ്രൊഫൈലിലെ ചില പോസ്റ്റുകൾ ഇവിടെ കാണണമെന്നില്ല."
+  },
+  "hints.profiles.see_more_followers": {
+    "source": "See more followers on {domain}",
+    "message": "{domain}-ൽ കൂടുതൽ പിന്തുടരുന്നവരെ കാണുക"
+  },
+  "hints.profiles.see_more_follows": {
+    "source": "See more follows on {domain}",
+    "message": "{domain}-ൽ പിന്തുടരുന്ന മറ്റുള്ളവരെ കാണുക"
+  },
+  "hints.profiles.see_more_posts": {
+    "source": "See more posts on {domain}",
+    "message": "{domain}-ൽ കൂടുതൽ പോസ്റ്റുകൾ കാണുക"
+  },
+  "home.column_settings.show_quotes": {
+    "source": "Show quotes",
+    "message": "ഉദ്ധരണികൾ കാണിക്കുക"
+  },
+  "home.pending_critical_update.body": {
+    "source": "Please update your Mastodon server as soon as possible!",
+    "message": "നിങ്ങളുടെ Mastodon സെർവർ എത്രയും പെട്ടെന്ന് പുതുക്കുക!"
+  },
+  "home.pending_critical_update.title": {
+    "source": "Critical security update available!",
+    "message": "നിർണായക സുരക്ഷാ പുതുക്കൽ ലഭ്യമാണ്!"
+  },
+  "ignore_notifications_modal.bots_title": {
+    "source": "Ignore notifications from bots?",
+    "message": "ബോട്ടുകളിൽ നിന്നുള്ള അറിയിപ്പുകൾ അവഗണിക്കണോ?"
+  },
+  "ignore_notifications_modal.disclaimer": {
+    "source": "Mastodon cannot inform users that you've ignored their notifications. Ignoring notifications will not stop the messages themselves from being sent.",
+    "message": "നിങ്ങൾ അറിയിപ്പുകൾ അവഗണിച്ചെന്ന് ഉപയോക്താക്കളെ അറിയിക്കാൻ Mastodon-നാവില്ല. അറിയിപ്പുകൾ അവഗണിച്ചാലും സന്ദേശങ്ങൾ അയയ്ക്കുന്നത് നിൽക്കില്ല."
+  },
+  "ignore_notifications_modal.filter_instead": {
+    "source": "Filter instead",
+    "message": "പകരം ഫിൽട്ടർ ചെയ്യുക"
+  },
+  "ignore_notifications_modal.filter_to_act_users": {
+    "source": "You'll still be able to accept, reject, or report users",
+    "message": "ഉപയോക്താക്കളെ സ്വീകരിക്കാനോ നിരസിക്കാനോ റിപ്പോർട്ട് ചെയ്യാനോ നിങ്ങൾക്ക് തുടർന്നും കഴിയും"
+  },
+  "ignore_notifications_modal.filter_to_avoid_confusion": {
+    "source": "Filtering helps avoid potential confusion",
+    "message": "ഫിൽട്ടർ ചെയ്യുന്നത് ആശയക്കുഴപ്പം ഒഴിവാക്കാൻ സഹായിക്കുന്നു"
+  },
+  "ignore_notifications_modal.filter_to_review_separately": {
+    "source": "You can review filtered notifications separately",
+    "message": "ഫിൽട്ടർ ചെയ്ത അറിയിപ്പുകൾ വേറിട്ട് പരിശോധിക്കാം"
+  },
+  "ignore_notifications_modal.ignore": {
+    "source": "Ignore notifications",
+    "message": "അറിയിപ്പുകൾ അവഗണിക്കുക"
+  },
+  "ignore_notifications_modal.limited_accounts_title": {
+    "source": "Ignore notifications from moderated accounts?",
+    "message": "മോഡറേഷൻ വിധേയമായ അക്കൗണ്ടുകളുടെ അറിയിപ്പുകൾ അവഗണിക്കണോ?"
+  },
+  "ignore_notifications_modal.new_accounts_title": {
+    "source": "Ignore notifications from new accounts?",
+    "message": "പുതിയ അക്കൗണ്ടുകളുടെ അറിയിപ്പുകൾ അവഗണിക്കണോ?"
+  },
+  "ignore_notifications_modal.not_followers_title": {
+    "source": "Ignore notifications from people not following you?",
+    "message": "നിങ്ങളെ പിന്തുടരാത്തവരുടെ അറിയിപ്പുകൾ അവഗണിക്കണോ?"
+  },
+  "ignore_notifications_modal.not_following_title": {
+    "source": "Ignore notifications from people you don't follow?",
+    "message": "നിങ്ങൾ പിന്തുടരാത്തവരുടെ അറിയിപ്പുകൾ അവഗണിക്കണോ?"
+  },
+  "ignore_notifications_modal.private_mentions_title": {
+    "source": "Ignore notifications from unsolicited Private Mentions?",
+    "message": "ആവശ്യപ്പെടാത്ത സ്വകാര്യ പരാമർശങ്ങളിൽ നിന്നുള്ള അറിയിപ്പുകൾ അവഗണിക്കണോ?"
+  },
+  "info_button.label": {
+    "source": "Help",
+    "message": "സഹായം"
+  },
+  "info_button.what_is_alt_text": {
+    "source": "<h1>What is alt text?</h1> <p>Alt text provides image descriptions for people with vision impairments, low-bandwidth connections, or those seeking extra context.</p> <p>You can improve accessibility and understanding for everyone by writing clear, concise, and objective alt text.</p> <ul> <li>Capture important elements</li> <li>Summarize text in images</li> <li>Use regular sentence structure</li> <li>Avoid redundant information</li> <li>Focus on trends and key findings in complex visuals (like diagrams or maps)</li> </ul>",
+    "message": "<h1>ബദൽ വാചകം എന്നാൽ എന്താണ്?</h1><p>കാഴ്ചക്കുറവുള്ളവർക്കും വേഗം കുറഞ്ഞ ഇന്റർനെറ്റ് ഉപയോഗിക്കുന്നവർക്കും കൂടുതൽ പശ്ചാത്തലം തേടുന്നവർക്കും ചിത്രങ്ങളുടെ വിവരണം നൽകുന്നതാണ് ബദൽ വാചകം.</p><p>വ്യക്തവും ചുരുക്കവും നിഷ്പക്ഷവുമായ ബദൽ വാചകം എഴുതുന്നത് എല്ലാവർക്കും ചിത്രങ്ങൾ ലഭ്യമാക്കാനും മനസ്സിലാക്കാനും സഹായിക്കും.</p><ul><li>പ്രധാന ഘടകങ്ങൾ വിവരിക്കുക</li><li>ചിത്രത്തിലെ എഴുത്തിന്റെ ചുരുക്കം നൽകുക</li><li>സാധാരണ വാക്യഘടന ഉപയോഗിക്കുക</li><li>ഒരേ വിവരം ആവർത്തിക്കരുത്</li><li>രേഖാചിത്രമോ ഭൂപടമോ പോലെയുള്ള സങ്കീർണമായ ചിത്രങ്ങളിൽ പ്രവണതകളും പ്രധാന കണ്ടെത്തലുകളും ചൂണ്ടിക്കാട്ടുക</li></ul>"
+  },
+  "interaction_modal.action": {
+    "source": "To interact with {name}'s post, you need to sign into your account on whatever Mastodon server you use.",
+    "message": "{name}-ന്റെ പോസ്റ്റുമായി ഇടപഴകാൻ നിങ്ങൾ ഉപയോഗിക്കുന്ന Mastodon സെർവറിലെ അക്കൗണ്ടിൽ പ്രവേശിക്കുക."
+  },
+  "interaction_modal.action_follow": {
+    "source": "To follow {name}, you need to sign into your account on whatever Mastodon server you use.",
+    "message": "{name}-നെ പിന്തുടരാൻ നിങ്ങൾ ഉപയോഗിക്കുന്ന Mastodon സെർവറിലെ അക്കൗണ്ടിൽ പ്രവേശിക്കുക."
+  },
+  "interaction_modal.go": {
+    "source": "Go",
+    "message": "പോകുക"
+  },
+  "interaction_modal.no_account_yet": {
+    "source": "Don't have an account yet?",
+    "message": "ഇതുവരെ അക്കൗണ്ട് ഇല്ലേ?"
+  },
+  "interaction_modal.on_another_server": {
+    "source": "On a different server",
+    "message": "മറ്റൊരു സെർവറിൽ"
+  },
+  "interaction_modal.title": {
+    "source": "Sign in to continue",
+    "message": "തുടരാൻ പ്രവേശിക്കുക"
+  },
+  "interaction_modal.username_prompt": {
+    "source": "E.g. {example}",
+    "message": "ഉദാ. {example}"
+  },
+  "intervals.full.days": {
+    "source": "{number, plural, one {# day} other {# days}}",
+    "message": "{number, plural, other {# ദിവസം}}"
+  },
+  "intervals.full.hours": {
+    "source": "{number, plural, one {# hour} other {# hours}}",
+    "message": "{number, plural, other {# മണിക്കൂർ}}"
+  },
+  "intervals.full.minutes": {
+    "source": "{number, plural, one {# minute} other {# minutes}}",
+    "message": "{number, plural, other {# മിനിറ്റ്}}"
+  },
+  "keyboard_shortcuts.direct": {
+    "source": "Open private mentions column",
+    "message": "സ്വകാര്യ പരാമർശങ്ങളുടെ കോളം തുറക്കുക"
+  },
+  "keyboard_shortcuts.explore": {
+    "source": "Open trending timeline",
+    "message": "ജനപ്രിയ ടൈംലൈൻ തുറക്കുക"
+  },
+  "keyboard_shortcuts.favourite": {
+    "source": "Favorite post",
+    "message": "പോസ്റ്റ് പ്രിയപ്പെട്ടതായി അടയാളപ്പെടുത്തുക"
+  },
+  "keyboard_shortcuts.favourites": {
+    "source": "Open favorites list",
+    "message": "പ്രിയപ്പെട്ടവയുടെ പട്ടിക തുറക്കുക"
+  },
+  "keyboard_shortcuts.hotkey": {
+    "source": "Hotkey",
+    "message": "കുറുക്കുവഴി കീ"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.backspace": {
+    "source": "Backspace",
+    "message": "Backspace"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Enter"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "keyboard_shortcuts.keys.page_down": {
+    "source": "Page Down",
+    "message": "Page Down"
+  },
+  "keyboard_shortcuts.keys.page_up": {
+    "source": "Page Up",
+    "message": "Page Up"
+  },
+  "keyboard_shortcuts.load_more": {
+    "source": "Focus \"Load more\" button",
+    "message": "“കൂടുതൽ ലോഡ് ചെയ്യുക” ബട്ടണിലേക്ക് ഫോക്കസ് മാറ്റുക"
+  },
+  "keyboard_shortcuts.quote": {
+    "source": "Quote post",
+    "message": "പോസ്റ്റ് ഉദ്ധരിക്കുക"
+  },
+  "keyboard_shortcuts.top": {
+    "source": "Move to top of list",
+    "message": "പട്ടികയുടെ മുകളിലേക്ക് പോകുക"
+  },
+  "keyboard_shortcuts.translate": {
+    "source": "Translate a post",
+    "message": "ഒരു പോസ്റ്റ് വിവർത്തനം ചെയ്യുക"
+  },
+  "learn_more_link.got_it": {
+    "source": "Got it",
+    "message": "മനസ്സിലായി"
+  },
+  "learn_more_link.learn_more": {
+    "source": "Learn more",
+    "message": "കൂടുതൽ അറിയുക"
+  },
+  "lightbox.zoom_in": {
+    "source": "Zoom to actual size",
+    "message": "യഥാർഥ വലുപ്പത്തിലാക്കുക"
+  },
+  "lightbox.zoom_out": {
+    "source": "Zoom to fit",
+    "message": "സ്ക്രീനിൽ ഒതുങ്ങുന്ന വലുപ്പത്തിലാക്കുക"
+  },
+  "limited_account_hint.title": {
+    "source": "This profile or server has been hidden by the moderators of {domain}.",
+    "message": "{domain}-ലെ മോഡറേറ്റർമാർ ഈ പ്രൊഫൈലോ സെർവറോ മറച്ചിരിക്കുന്നു."
+  },
+  "link_preview.more_from_author": {
+    "source": "More from {name}",
+    "message": "{name}-ൽ നിന്ന് കൂടുതൽ"
+  },
+  "link_preview.shares": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}}",
+    "message": "{count, plural, other {{counter} പോസ്റ്റുകൾ}}"
+  },
+  "lists.add_member": {
+    "source": "Add",
+    "message": "ചേർക്കുക"
+  },
+  "lists.add_to_list": {
+    "source": "Add to list",
+    "message": "ലിസ്റ്റിൽ ചേർക്കുക"
+  },
+  "lists.add_to_lists": {
+    "source": "Add {name} to lists",
+    "message": "{name}-നെ ലിസ്റ്റുകളിൽ ചേർക്കുക"
+  },
+  "lists.create": {
+    "source": "Create",
+    "message": "സൃഷ്ടിക്കുക"
+  },
+  "lists.create_a_list_to_organize": {
+    "source": "Create a new list to organize your Home feed",
+    "message": "നിങ്ങളുടെ ഹോം ഫീഡ് ക്രമീകരിക്കാൻ പുതിയ ലിസ്റ്റ് സൃഷ്ടിക്കുക"
+  },
+  "lists.create_list": {
+    "source": "Create list",
+    "message": "ലിസ്റ്റ് സൃഷ്ടിക്കുക"
+  },
+  "lists.done": {
+    "source": "Done",
+    "message": "ചെയ്തു"
+  },
+  "lists.exclusive": {
+    "source": "Hide members in Home",
+    "message": "അംഗങ്ങളെ ഹോം ഫീഡിൽ നിന്ന് മറയ്ക്കുക"
+  },
+  "lists.exclusive_hint": {
+    "source": "If someone is on this list, hide them in your Home feed to avoid seeing their posts twice.",
+    "message": "ഈ ലിസ്റ്റിലുള്ളവരെ ഹോം ഫീഡിൽ നിന്ന് മറച്ചാൽ അവരുടെ പോസ്റ്റുകൾ രണ്ടുതവണ കാണേണ്ടിവരില്ല."
+  },
+  "lists.find_users_to_add": {
+    "source": "Find users to add",
+    "message": "ചേർക്കേണ്ട ഉപയോക്താക്കളെ കണ്ടെത്തുക"
+  },
+  "lists.list_members_count": {
+    "source": "{count, plural, one {# member} other {# members}}",
+    "message": "{count, plural, other {# അംഗങ്ങൾ}}"
+  },
+  "lists.list_name": {
+    "source": "List name",
+    "message": "ലിസ്റ്റിന്റെ പേര്"
+  },
+  "lists.new_list_name": {
+    "source": "New list name",
+    "message": "പുതിയ ലിസ്റ്റിന്റെ പേര്"
+  },
+  "lists.no_lists_yet": {
+    "source": "No lists yet.",
+    "message": "ഇതുവരെ ലിസ്റ്റുകളില്ല."
+  },
+  "lists.no_members_yet": {
+    "source": "No members yet.",
+    "message": "ഇതുവരെ അംഗങ്ങളില്ല."
+  },
+  "lists.no_results_found": {
+    "source": "No results found.",
+    "message": "ഫലങ്ങളൊന്നും കണ്ടെത്തിയില്ല."
+  },
+  "lists.remove_member": {
+    "source": "Remove",
+    "message": "നീക്കുക"
+  },
+  "lists.replies_policy.followed": {
+    "source": "Any followed user",
+    "message": "പിന്തുടരുന്ന ഏതൊരു ഉപയോക്താവും"
+  },
+  "lists.replies_policy.list": {
+    "source": "Members of the list",
+    "message": "ലിസ്റ്റിലെ അംഗങ്ങൾ"
+  },
+  "lists.save": {
+    "source": "Save",
+    "message": "സൂക്ഷിക്കുക"
+  },
+  "lists.search": {
+    "source": "Search",
+    "message": "തിരയുക"
+  },
+  "lists.show_replies_to": {
+    "source": "Include replies from list members to",
+    "message": "ലിസ്റ്റിലെ അംഗങ്ങൾ ഇനിപ്പറയുന്നവർക്ക് എഴുതുന്ന മറുപടികൾ ഉൾപ്പെടുത്തുക:"
+  },
+  "load_pending": {
+    "source": "{count, plural, one {# new item} other {# new items}}",
+    "message": "{count, plural, other {# പുതിയ ഇനങ്ങൾ}}"
+  },
+  "loading_indicator.label": {
+    "source": "Loading…",
+    "message": "ലോഡ് ചെയ്യുന്നു…"
+  },
+  "moved_to_account_banner.text": {
+    "source": "Your account {disabledAccount} is currently disabled because you moved to {movedToAccount}.",
+    "message": "നിങ്ങൾ {movedToAccount}-ലേക്ക് മാറിയതിനാൽ {disabledAccount} എന്ന അക്കൗണ്ട് ഇപ്പോൾ പ്രവർത്തനരഹിതമാണ്."
+  },
+  "mute_modal.hide_from_notifications": {
+    "source": "Hide from notifications",
+    "message": "അറിയിപ്പുകളിൽ നിന്ന് മറയ്ക്കുക"
+  },
+  "mute_modal.hide_options": {
+    "source": "Hide options",
+    "message": "ഓപ്ഷനുകൾ മറയ്ക്കുക"
+  },
+  "mute_modal.indefinite": {
+    "source": "Until I unmute them",
+    "message": "അവരുടെ മ്യൂട്ട് ഞാൻ നീക്കുന്നത് വരെ"
+  },
+  "mute_modal.show_options": {
+    "source": "Show options",
+    "message": "ഓപ്ഷനുകൾ കാണിക്കുക"
+  },
+  "mute_modal.they_can_mention_and_follow": {
+    "source": "They can mention and follow you, but you won't see them.",
+    "message": "അവർക്ക് നിങ്ങളെ പരാമർശിക്കാനും പിന്തുടരാനും കഴിയും. പക്ഷേ നിങ്ങൾ അവരെ കാണില്ല."
+  },
+  "mute_modal.they_wont_know": {
+    "source": "They won't know they've been muted.",
+    "message": "മ്യൂട്ട് ചെയ്തതായി അവർക്ക് അറിയാൻ കഴിയില്ല."
+  },
+  "mute_modal.title": {
+    "source": "Mute user?",
+    "message": "ഉപയോക്താവിനെ മ്യൂട്ട് ചെയ്യണോ?"
+  },
+  "mute_modal.you_wont_see_mentions": {
+    "source": "You won't see posts that mention them.",
+    "message": "അവരെ പരാമർശിക്കുന്ന പോസ്റ്റുകൾ നിങ്ങൾ കാണില്ല."
+  },
+  "mute_modal.you_wont_see_posts": {
+    "source": "They can still see your posts, but you won't see theirs.",
+    "message": "അവർക്ക് നിങ്ങളുടെ പോസ്റ്റുകൾ തുടർന്നും കാണാം. നിങ്ങൾക്ക് അവരുടെ പോസ്റ്റുകൾ കാണില്ല."
+  },
+  "navigation_bar.about": {
+    "source": "About",
+    "message": "വിവരങ്ങൾ"
+  },
+  "navigation_bar.account_settings": {
+    "source": "Password and security",
+    "message": "പാസ്‌വേഡും സുരക്ഷയും"
+  },
+  "navigation_bar.administration": {
+    "source": "Administration",
+    "message": "ഭരണനിർവഹണം"
+  },
+  "navigation_bar.advanced_interface": {
+    "source": "Open in advanced web interface",
+    "message": "വിപുലമായ വെബ് ഇന്റർഫേസിൽ തുറക്കുക"
+  },
+  "navigation_bar.automated_deletion": {
+    "source": "Automated post deletion",
+    "message": "പോസ്റ്റുകൾ സ്വയം മായ്ക്കൽ"
+  },
+  "navigation_bar.collections": {
+    "source": "Collections",
+    "message": "ശേഖരങ്ങൾ"
+  },
+  "navigation_bar.direct": {
+    "source": "Private mentions",
+    "message": "സ്വകാര്യ പരാമർശങ്ങൾ"
+  },
+  "navigation_bar.filters": {
+    "source": "Muted words",
+    "message": "മ്യൂട്ട് ചെയ്ത വാക്കുകൾ"
+  },
+  "navigation_bar.followed_tags": {
+    "source": "Followed hashtags",
+    "message": "പിന്തുടരുന്ന ഹാഷ്‌ടാഗുകൾ"
+  },
+  "navigation_bar.follows_and_followers": {
+    "source": "Follows and followers",
+    "message": "പിന്തുടരുന്നതും പിന്തുടരുന്നവരും"
+  },
+  "navigation_bar.import_export": {
+    "source": "Import and export",
+    "message": "ഇറക്കുമതിയും കയറ്റുമതിയും"
+  },
+  "navigation_bar.live_feed_local": {
+    "source": "Live feed (local)",
+    "message": "തത്സമയ ഫീഡ് (പ്രാദേശികം)"
+  },
+  "navigation_bar.live_feed_public": {
+    "source": "Live feed (public)",
+    "message": "തത്സമയ ഫീഡ് (പൊതു)"
+  },
+  "navigation_bar.main": {
+    "source": "Main",
+    "message": "പ്രധാനം"
+  },
+  "navigation_bar.moderation": {
+    "source": "Moderation",
+    "message": "മോഡറേഷൻ"
+  },
+  "navigation_bar.more": {
+    "source": "More",
+    "message": "കൂടുതൽ"
+  },
+  "navigation_bar.opened_in_classic_interface": {
+    "source": "Posts, accounts, and other specific pages are opened by default in the classic web interface.",
+    "message": "പോസ്റ്റുകളും അക്കൗണ്ടുകളും മറ്റു ചില പേജുകളും സാധാരണയായി പഴയ വെബ് ഇന്റർഫേസിൽ തുറക്കും."
+  },
+  "navigation_bar.privacy_and_reach": {
+    "source": "Privacy and reach",
+    "message": "സ്വകാര്യതയും വ്യാപ്തിയും"
+  },
+  "navigation_bar.search_trends": {
+    "source": "Search / Trending",
+    "message": "തിരയൽ / ജനപ്രിയം"
+  },
+  "navigation_panel.collapse_followed_tags": {
+    "source": "Collapse followed hashtags menu",
+    "message": "പിന്തുടരുന്ന ഹാഷ്‌ടാഗുകളുടെ മെനു ചുരുക്കുക"
+  },
+  "navigation_panel.collapse_lists": {
+    "source": "Collapse list menu",
+    "message": "ലിസ്റ്റ് മെനു ചുരുക്കുക"
+  },
+  "navigation_panel.expand_followed_tags": {
+    "source": "Expand followed hashtags menu",
+    "message": "പിന്തുടരുന്ന ഹാഷ്‌ടാഗുകളുടെ മെനു വികസിപ്പിക്കുക"
+  },
+  "navigation_panel.expand_lists": {
+    "source": "Expand list menu",
+    "message": "ലിസ്റ്റ് മെനു വികസിപ്പിക്കുക"
+  },
+  "notification_requests.accept_multiple": {
+    "source": "{count, plural, one {Accept # request…} other {Accept # requests…}}",
+    "message": "{count, plural, other {# അഭ്യർത്ഥനകൾ സ്വീകരിക്കുക…}}"
+  },
+  "notification_requests.confirm_accept_multiple.button": {
+    "source": "{count, plural, one {Accept request} other {Accept requests}}",
+    "message": "{count, plural, one {ഈ അഭ്യർത്ഥന സ്വീകരിക്കുക} other {ഈ അഭ്യർത്ഥനകൾ സ്വീകരിക്കുക}}"
+  },
+  "notification_requests.confirm_accept_multiple.message": {
+    "source": "You are about to accept {count, plural, one {one notification request} other {# notification requests}}. Are you sure you want to proceed?",
+    "message": "നിങ്ങൾ {count, plural, one {ഒരു അറിയിപ്പ് അഭ്യർത്ഥന} other {# അറിയിപ്പ് അഭ്യർത്ഥനകൾ}} സ്വീകരിക്കാൻ പോകുകയാണ്. തുടരണമെന്ന് ഉറപ്പാണോ?"
+  },
+  "notification_requests.confirm_accept_multiple.title": {
+    "source": "Accept notification requests?",
+    "message": "അറിയിപ്പ് അഭ്യർത്ഥനകൾ സ്വീകരിക്കണോ?"
+  },
+  "notification_requests.confirm_dismiss_multiple.button": {
+    "source": "{count, plural, one {Dismiss request} other {Dismiss requests}}",
+    "message": "{count, plural, one {ഈ അഭ്യർത്ഥന തള്ളുക} other {ഈ അഭ്യർത്ഥനകൾ തള്ളുക}}"
+  },
+  "notification_requests.confirm_dismiss_multiple.message": {
+    "source": "You are about to dismiss {count, plural, one {one notification request} other {# notification requests}}. You won't be able to easily access {count, plural, one {it} other {them}} again. Are you sure you want to proceed?",
+    "message": "നിങ്ങൾ {count, plural, one {ഒരു അറിയിപ്പ് അഭ്യർത്ഥന} other {# അറിയിപ്പ് അഭ്യർത്ഥനകൾ}} തള്ളാൻ പോകുകയാണ്. {count, plural, one {അത്} other {അവ}} പിന്നീട് എളുപ്പത്തിൽ കാണാനാകില്ല. തുടരണമെന്ന് ഉറപ്പാണോ?"
+  },
+  "notification_requests.confirm_dismiss_multiple.title": {
+    "source": "Dismiss notification requests?",
+    "message": "അറിയിപ്പ് അഭ്യർത്ഥനകൾ തള്ളണോ?"
+  },
+  "notification_requests.dismiss": {
+    "source": "Dismiss",
+    "message": "തള്ളുക"
+  },
+  "notification_requests.dismiss_multiple": {
+    "source": "{count, plural, one {Dismiss # request…} other {Dismiss # requests…}}",
+    "message": "{count, plural, other {# അഭ്യർത്ഥനകൾ തള്ളുക…}}"
+  },
+  "notification_requests.exit_selection": {
+    "source": "Done",
+    "message": "ചെയ്തു"
+  },
+  "notification_requests.explainer_for_limited_account": {
+    "source": "Notifications from this account have been filtered because the account has been limited by a moderator.",
+    "message": "ഒരു മോഡറേറ്റർ ഈ അക്കൗണ്ടിന് നിയന്ത്രണം ഏർപ്പെടുത്തിയതിനാൽ ഇതിൽ നിന്നുള്ള അറിയിപ്പുകൾ ഫിൽട്ടർ ചെയ്തിരിക്കുന്നു."
+  },
+  "notification_requests.explainer_for_limited_remote_account": {
+    "source": "Notifications from this account have been filtered because the account or its server has been limited by a moderator.",
+    "message": "ഒരു മോഡറേറ്റർ ഈ അക്കൗണ്ടിനോ അതിന്റെ സെർവറിനോ നിയന്ത്രണം ഏർപ്പെടുത്തിയതിനാൽ ഇതിൽ നിന്നുള്ള അറിയിപ്പുകൾ ഫിൽട്ടർ ചെയ്തിരിക്കുന്നു."
+  },
+  "notification_requests.maximize": {
+    "source": "Maximize",
+    "message": "വലുതാക്കുക"
+  },
+  "notification_requests.minimize_banner": {
+    "source": "Minimize filtered notifications banner",
+    "message": "ഫിൽട്ടർ ചെയ്ത അറിയിപ്പുകളുടെ ബാനർ ചെറുതാക്കുക"
+  },
+  "notification_requests.notifications_from": {
+    "source": "Notifications from {name}",
+    "message": "{name}-ൽ നിന്നുള്ള അറിയിപ്പുകൾ"
+  },
+  "notification_requests.title": {
+    "source": "Filtered notifications",
+    "message": "ഫിൽട്ടർ ചെയ്ത അറിയിപ്പുകൾ"
+  },
+  "notification_requests.view": {
+    "source": "View notifications",
+    "message": "അറിയിപ്പുകൾ കാണുക"
+  },
+  "notification.added_to_collection": {
+    "source": "{name} added you to a collection",
+    "message": "{name} നിങ്ങളെ ഒരു ശേഖരത്തിൽ ചേർത്തു"
+  },
+  "notification.admin.report": {
+    "source": "{name} reported {target}",
+    "message": "{name}, {target}-നെ റിപ്പോർട്ട് ചെയ്തു"
+  },
+  "notification.admin.report_account": {
+    "source": "{name} reported {count, plural, one {one post} other {# posts}} from {target} for {category}",
+    "message": "{category} കാരണം {target}-ന്റെ {count, plural, one {ഒരു പോസ്റ്റ്} other {# പോസ്റ്റുകൾ}} {name} റിപ്പോർട്ട് ചെയ്തു"
+  },
+  "notification.admin.report_account_other": {
+    "source": "{name} reported {count, plural, one {one post} other {# posts}} from {target}",
+    "message": "{target}-ന്റെ {count, plural, one {ഒരു പോസ്റ്റ്} other {# പോസ്റ്റുകൾ}} {name} റിപ്പോർട്ട് ചെയ്തു"
+  },
+  "notification.admin.report_statuses": {
+    "source": "{name} reported {target} for {category}",
+    "message": "{category} കാരണത്താൽ {name}, {target}-നെ റിപ്പോർട്ട് ചെയ്തു"
+  },
+  "notification.admin.report_statuses_other": {
+    "source": "{name} reported {target}",
+    "message": "{name}, {target}-നെ റിപ്പോർട്ട് ചെയ്തു"
+  },
+  "notification.admin.sign_up": {
+    "source": "{name} signed up",
+    "message": "{name} സൈൻ അപ്പ് ചെയ്തു"
+  },
+  "notification.admin.sign_up.name_and_others": {
+    "source": "{name} and {count, plural, one {# other} other {# others}} signed up",
+    "message": "{name}-ഉം {count, plural, other {മറ്റ് # പേരും}} സൈൻ അപ്പ് ചെയ്തു"
+  },
+  "notification.annual_report.message": {
+    "source": "Your {year} #Wrapstodon awaits! Unveil your year's highlights and memorable moments on Mastodon!",
+    "message": "നിങ്ങളുടെ {year}-ലെ #Wrapstodon കാത്തിരിക്കുന്നു! ഈ വർഷം Mastodon-ലെ പ്രധാന സംഭവങ്ങളും ഓർമകളുമെല്ലാം തിരിച്ചറിയൂ!"
+  },
+  "notification.annual_report.view": {
+    "source": "View #Wrapstodon",
+    "message": "#Wrapstodon കാണുക"
+  },
+  "notification.collection_update": {
+    "source": "{name} edited a collection you’re in",
+    "message": "നിങ്ങൾ ഉൾപ്പെട്ട ഒരു ശേഖരം {name} തിരുത്തി"
+  },
+  "notification.favourite": {
+    "source": "{name} favorited your post",
+    "message": "{name} നിങ്ങളുടെ പോസ്റ്റ് പ്രിയപ്പെട്ടതായി അടയാളപ്പെടുത്തി"
+  },
+  "notification.favourite_pm": {
+    "source": "{name} favorited your private mention",
+    "message": "{name} നിങ്ങളുടെ സ്വകാര്യ പരാമർശം പ്രിയപ്പെട്ടതായി അടയാളപ്പെടുത്തി"
+  },
+  "notification.favourite_pm.name_and_others_with_link": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> favorited your private mention",
+    "message": "{name}-ഉം <a>{count, plural, other {മറ്റ് # പേരും}}</a> നിങ്ങളുടെ സ്വകാര്യ പരാമർശം പ്രിയപ്പെട്ടതായി അടയാളപ്പെടുത്തി"
+  },
+  "notification.favourite.name_and_others_with_link": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> favorited your post",
+    "message": "{name}-ഉം <a>{count, plural, other {മറ്റ് # പേരും}}</a> നിങ്ങളുടെ പോസ്റ്റ് പ്രിയപ്പെട്ടതായി അടയാളപ്പെടുത്തി"
+  },
+  "notification.follow_request.name_and_others": {
+    "source": "{name} and {count, plural, one {# other} other {# others}} has requested to follow you",
+    "message": "{name}-ഉം {count, plural, other {മറ്റ് # പേരും}} നിങ്ങളെ പിന്തുടരാൻ അഭ്യർത്ഥിച്ചു"
+  },
+  "notification.follow.name_and_others": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> followed you",
+    "message": "{name}-ഉം <a>{count, plural, other {മറ്റ് # പേരും}}</a> നിങ്ങളെ പിന്തുടർന്നു"
+  },
+  "notification.label.mention": {
+    "source": "Mention",
+    "message": "പരാമർശം"
+  },
+  "notification.label.private_mention": {
+    "source": "Private mention",
+    "message": "സ്വകാര്യ പരാമർശം"
+  },
+  "notification.label.private_reply": {
+    "source": "Private reply",
+    "message": "സ്വകാര്യ മറുപടി"
+  },
+  "notification.label.quote": {
+    "source": "{name} quoted your post",
+    "message": "{name} നിങ്ങളുടെ പോസ്റ്റ് ഉദ്ധരിച്ചു"
+  },
+  "notification.mention": {
+    "source": "Mention",
+    "message": "പരാമർശം"
+  },
+  "notification.mentioned_you": {
+    "source": "{name} mentioned you",
+    "message": "{name} നിങ്ങളെ പരാമർശിച്ചു"
+  },
+  "notification.moderation_warning": {
+    "source": "You have received a moderation warning",
+    "message": "നിങ്ങൾക്ക് ഒരു മോഡറേഷൻ മുന്നറിയിപ്പ് ലഭിച്ചു"
+  },
+  "notification.moderation_warning.action_delete_statuses": {
+    "source": "Some of your posts have been removed.",
+    "message": "നിങ്ങളുടെ ചില പോസ്റ്റുകൾ നീക്കം ചെയ്തു."
+  },
+  "notification.moderation_warning.action_disable": {
+    "source": "Your account has been disabled.",
+    "message": "നിങ്ങളുടെ അക്കൗണ്ട് പ്രവർത്തനരഹിതമാക്കി."
+  },
+  "notification.moderation_warning.action_mark_statuses_as_sensitive": {
+    "source": "Some of your posts have been marked as sensitive.",
+    "message": "നിങ്ങളുടെ ചില പോസ്റ്റുകൾ സംവേദനക്ഷമമെന്ന് അടയാളപ്പെടുത്തി."
+  },
+  "notification.moderation_warning.action_none": {
+    "source": "Your account has received a moderation warning.",
+    "message": "നിങ്ങളുടെ അക്കൗണ്ടിന് ഒരു മോഡറേഷൻ മുന്നറിയിപ്പ് ലഭിച്ചു."
+  },
+  "notification.moderation_warning.action_sensitive": {
+    "source": "Your posts will be marked as sensitive from now on.",
+    "message": "ഇനി നിങ്ങളുടെ പോസ്റ്റുകൾ സംവേദനക്ഷമമെന്ന് അടയാളപ്പെടുത്തും."
+  },
+  "notification.moderation_warning.action_suspend": {
+    "source": "Your account has been suspended.",
+    "message": "നിങ്ങളുടെ അക്കൗണ്ട് താൽക്കാലികമായി നിർത്തിവച്ചു."
+  },
+  "notification.poll": {
+    "source": "A poll you voted in has ended",
+    "message": "നിങ്ങൾ വോട്ട് ചെയ്ത ഒരു വോട്ടെടുപ്പ് അവസാനിച്ചു"
+  },
+  "notification.quoted_update": {
+    "source": "{name} edited a post you have quoted",
+    "message": "നിങ്ങൾ ഉദ്ധരിച്ച ഒരു പോസ്റ്റ് {name} തിരുത്തി"
+  },
+  "notification.reblog.name_and_others_with_link": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> boosted your post",
+    "message": "{name}-ഉം <a>{count, plural, other {മറ്റ് # പേരും}}</a> നിങ്ങളുടെ പോസ്റ്റ് ബൂസ്റ്റ് ചെയ്തു"
+  },
+  "notification.relationships_severance_event": {
+    "source": "Lost connections with {name}",
+    "message": "{name}-നുമായുള്ള ബന്ധം നഷ്ടപ്പെട്ടു"
+  },
+  "notification.relationships_severance_event.account_suspension": {
+    "source": "An admin from {from} has suspended {target}, which means you can no longer receive updates from them or interact with them.",
+    "message": "{from}-ലെ ഒരു അഡ്മിൻ {target}-നെ താൽക്കാലികമായി നിർത്തിവച്ചു. ഇനി അവരിൽ നിന്ന് പുതുക്കലുകൾ സ്വീകരിക്കാനോ അവരുമായി ഇടപഴകാനോ കഴിയില്ല."
+  },
+  "notification.relationships_severance_event.domain_block": {
+    "source": "An admin from {from} has blocked {target}, including {followersCount} of your followers and {followingCount, plural, one {# account} other {# accounts}} you follow.",
+    "message": "{from}-ലെ ഒരു അഡ്മിൻ {target}-നെ ബ്ലോക്ക് ചെയ്തു. നിങ്ങളെ പിന്തുടരുന്ന {followersCount} പേരും നിങ്ങൾ പിന്തുടരുന്ന {followingCount, plural, other {# അക്കൗണ്ടുകളും}} അതിൽ ഉൾപ്പെടുന്നു."
+  },
+  "notification.relationships_severance_event.learn_more": {
+    "source": "Learn more",
+    "message": "കൂടുതൽ അറിയുക"
+  },
+  "notification.relationships_severance_event.user_domain_block": {
+    "source": "You have blocked {target}, removing {followersCount} of your followers and {followingCount, plural, one {# account} other {# accounts}} you follow.",
+    "message": "നിങ്ങൾ {target}-നെ ബ്ലോക്ക് ചെയ്തതിനാൽ നിങ്ങളെ പിന്തുടരുന്ന {followersCount} പേരെയും നിങ്ങൾ പിന്തുടരുന്ന {followingCount, plural, other {# അക്കൗണ്ടുകളും}} നീക്കി."
+  },
+  "notification.update": {
+    "source": "{name} edited a post",
+    "message": "{name} ഒരു പോസ്റ്റ് തിരുത്തി"
+  },
+  "notifications_permission_banner.how_to_control": {
+    "source": "To receive notifications when Mastodon isn't open, enable desktop notifications. You can control precisely which types of interactions generate desktop notifications through the {icon} button above once they're enabled.",
+    "message": "Mastodon തുറന്നിട്ടില്ലാത്തപ്പോഴും അറിയിപ്പുകൾ ലഭിക്കാൻ ഡെസ്‌ക്‌ടോപ്പ് അറിയിപ്പുകൾ പ്രവർത്തനക്ഷമമാക്കുക. പ്രവർത്തനക്ഷമമാക്കിയ ശേഷം ഏതൊക്കെ ഇടപെടലുകൾ അറിയിപ്പുകൾ നൽകണമെന്ന് മുകളിലെ {icon} ബട്ടണിലൂടെ കൃത്യമായി നിയന്ത്രിക്കാം."
+  },
+  "notifications_permission_banner.title": {
+    "source": "Never miss a thing",
+    "message": "ഒന്നും നഷ്ടപ്പെടരുത്"
+  },
+  "notifications.clear_title": {
+    "source": "Clear notifications?",
+    "message": "അറിയിപ്പുകൾ മായ്ക്കണോ?"
+  },
+  "notifications.column_settings.admin.report": {
+    "source": "New reports:",
+    "message": "പുതിയ റിപ്പോർട്ടുകൾ:"
+  },
+  "notifications.column_settings.admin.sign_up": {
+    "source": "New sign-ups:",
+    "message": "പുതിയ രജിസ്ട്രേഷനുകൾ:"
+  },
+  "notifications.column_settings.collections": {
+    "source": "Collections:",
+    "message": "ശേഖരങ്ങൾ:"
+  },
+  "notifications.column_settings.favourite": {
+    "source": "Favorites:",
+    "message": "പ്രിയപ്പെട്ടവ:"
+  },
+  "notifications.column_settings.filter_bar.advanced": {
+    "source": "Display all categories",
+    "message": "എല്ലാ വിഭാഗങ്ങളും പ്രദർശിപ്പിക്കുക"
+  },
+  "notifications.column_settings.filter_bar.category": {
+    "source": "Quick filter bar",
+    "message": "ദ്രുത ഫിൽട്ടർ ബാർ"
+  },
+  "notifications.column_settings.quote": {
+    "source": "Quotes:",
+    "message": "ഉദ്ധരണികൾ:"
+  },
+  "notifications.column_settings.unread_notifications.category": {
+    "source": "Unread notifications",
+    "message": "വായിക്കാത്ത അറിയിപ്പുകൾ"
+  },
+  "notifications.column_settings.unread_notifications.highlight": {
+    "source": "Highlight unread notifications",
+    "message": "വായിക്കാത്ത അറിയിപ്പുകൾ എടുത്തുകാണിക്കുക"
+  },
+  "notifications.filter.collections": {
+    "source": "Collections",
+    "message": "ശേഖരങ്ങൾ"
+  },
+  "notifications.filter.favourites": {
+    "source": "Favorites",
+    "message": "പ്രിയപ്പെട്ടവ"
+  },
+  "notifications.permission_denied": {
+    "source": "Desktop notifications are unavailable due to previously denied browser permissions request",
+    "message": "ബ്രൗസർ അനുമതി മുമ്പ് നിഷേധിച്ചതിനാൽ ഡെസ്‌ക്‌ടോപ്പ് അറിയിപ്പുകൾ ലഭ്യമല്ല"
+  },
+  "notifications.permission_denied_alert": {
+    "source": "Desktop notifications can't be enabled, as browser permission has been denied before",
+    "message": "ബ്രൗസർ അനുമതി മുമ്പ് നിഷേധിച്ചതിനാൽ ഡെസ്‌ക്‌ടോപ്പ് അറിയിപ്പുകൾ പ്രവർത്തനക്ഷമമാക്കാനാവില്ല"
+  },
+  "notifications.permission_required": {
+    "source": "Desktop notifications are unavailable because the required permission has not been granted.",
+    "message": "ആവശ്യമായ അനുമതി നൽകിയിട്ടില്ലാത്തതിനാൽ ഡെസ്‌ക്‌ടോപ്പ് അറിയിപ്പുകൾ ലഭ്യമല്ല."
+  },
+  "notifications.policy.accept": {
+    "source": "Accept",
+    "message": "സ്വീകരിക്കുക"
+  },
+  "notifications.policy.accept_hint": {
+    "source": "Show in notifications",
+    "message": "അറിയിപ്പുകളിൽ കാണിക്കുക"
+  },
+  "notifications.policy.drop": {
+    "source": "Ignore",
+    "message": "അവഗണിക്കുക"
+  },
+  "notifications.policy.drop_hint": {
+    "source": "Send to the void, never to be seen again",
+    "message": "വീണ്ടും ഒരിക്കലും കാണിക്കാതെ നീക്കുക"
+  },
+  "notifications.policy.filter_bots_hint": {
+    "source": "Accounts marked as automated",
+    "message": "സ്വയം പ്രവർത്തിക്കുന്നവയായി അടയാളപ്പെടുത്തിയ അക്കൗണ്ടുകൾ"
+  },
+  "notifications.policy.filter_bots_title": {
+    "source": "Bots",
+    "message": "ബോട്ടുകൾ"
+  },
+  "notifications.policy.filter_hint": {
+    "source": "Send to filtered notifications inbox",
+    "message": "ഫിൽട്ടർ ചെയ്ത അറിയിപ്പുകളുടെ ഇൻബോക്സിലേക്ക് അയയ്ക്കുക"
+  },
+  "notifications.policy.filter_limited_accounts_hint": {
+    "source": "Limited by server moderators",
+    "message": "സെർവർ മോഡറേറ്റർമാർ നിയന്ത്രിച്ചത്"
+  },
+  "notifications.policy.filter_limited_accounts_title": {
+    "source": "Moderated accounts",
+    "message": "മോഡറേഷൻ വിധേയമായ അക്കൗണ്ടുകൾ"
+  },
+  "notifications.policy.filter_new_accounts.hint": {
+    "source": "Created within the past {days, plural, one {one day} other {# days}}",
+    "message": "കഴിഞ്ഞ {days, plural, one {ഒരു ദിവസത്തിനുള്ളിൽ} other {# ദിവസങ്ങൾക്കുള്ളിൽ}} സൃഷ്ടിച്ചത്"
+  },
+  "notifications.policy.filter_not_followers_hint": {
+    "source": "Including people who have been following you fewer than {days, plural, one {one day} other {# days}}",
+    "message": "{days, plural, one {ഒരു ദിവസത്തിൽ} other {# ദിവസങ്ങളിൽ}} കുറഞ്ഞ സമയമായി നിങ്ങളെ പിന്തുടരുന്നവരും ഇതിൽ ഉൾപ്പെടും"
+  },
+  "notifications.policy.filter_not_following_hint": {
+    "source": "Until you manually approve them",
+    "message": "നിങ്ങൾ നേരിട്ട് അംഗീകരിക്കുന്നതുവരെ"
+  },
+  "notifications.policy.filter_not_following_title": {
+    "source": "People you don't follow",
+    "message": "നിങ്ങൾ പിന്തുടരാത്തവർ"
+  },
+  "notifications.policy.filter_private_mentions_hint": {
+    "source": "Filtered unless it's in reply to your own mention or if you follow the sender",
+    "message": "നിങ്ങളുടെ സ്വന്തം പരാമർശത്തിനുള്ള മറുപടി അല്ലെങ്കിൽ അയച്ചയാളെ നിങ്ങൾ പിന്തുടരുന്നില്ലെങ്കിൽ ഫിൽട്ടർ ചെയ്യും"
+  },
+  "notifications.policy.filter_private_mentions_title": {
+    "source": "Unsolicited private mentions",
+    "message": "ആവശ്യപ്പെടാത്ത സ്വകാര്യ പരാമർശങ്ങൾ"
+  },
+  "notifications.policy.title": {
+    "source": "Manage notifications from…",
+    "message": "ഇവരിൽ നിന്നുള്ള അറിയിപ്പുകൾ നിയന്ത്രിക്കുക…"
+  },
+  "onboarding.follows.back": {
+    "source": "Back",
+    "message": "പുറകിലേക്ക്"
+  },
+  "onboarding.follows.empty": {
+    "source": "Unfortunately, no results can be shown right now. You can try using search or browsing the explore page to find people to follow, or try again later.",
+    "message": "നിർഭാഗ്യവശാൽ ഇപ്പോൾ ഫലം കാണിക്കാനാവില്ല. പിന്തുടരാനുള്ള ആളുകളെ തിരയുകയോ പര്യവേക്ഷണ പേജ് തുറക്കുകയോ പിന്നീട് വീണ്ടും ശ്രമിക്കുകയോ ചെയ്യാം."
+  },
+  "onboarding.follows.next": {
+    "source": "Next: Setup your profile",
+    "message": "അടുത്തത്: നിങ്ങളുടെ പ്രൊഫൈൽ ഒരുക്കുക"
+  },
+  "onboarding.follows.search": {
+    "source": "Search",
+    "message": "തിരയുക"
+  },
+  "onboarding.follows.title": {
+    "source": "Follow people to get started",
+    "message": "ആരംഭിക്കാൻ ചില ആളുകളെ പിന്തുടരുക"
+  },
+  "onboarding.profile.discoverable": {
+    "source": "Make my profile discoverable",
+    "message": "എന്റെ പ്രൊഫൈൽ കണ്ടെത്താൻ അനുവദിക്കുക"
+  },
+  "onboarding.profile.discoverable_hint": {
+    "source": "When you opt in to discoverability on Mastodon, your posts may appear in search results and trending, and your profile may be suggested to people with similar interests to you.",
+    "message": "Mastodon-ൽ നിങ്ങളുടെ പ്രൊഫൈൽ കണ്ടെത്താൻ അനുവദിച്ചാൽ പോസ്റ്റുകൾ തിരയൽ ഫലങ്ങളിലും ജനപ്രിയ വിഷയങ്ങളിലും കാണാം. സമാന താൽപര്യങ്ങളുള്ളവർക്ക് നിങ്ങളുടെ പ്രൊഫൈൽ ശുപാർശ ചെയ്യപ്പെടുകയും ചെയ്യാം."
+  },
+  "onboarding.profile.display_name": {
+    "source": "Display name",
+    "message": "പ്രദർശന നാമം"
+  },
+  "onboarding.profile.display_name_hint": {
+    "source": "Your full name or your fun name…",
+    "message": "നിങ്ങളുടെ മുഴുവൻ പേരോ ഇഷ്ടമുള്ള വിളിപ്പേരോ…"
+  },
+  "onboarding.profile.finish": {
+    "source": "Finish",
+    "message": "പൂർത്തിയാക്കുക"
+  },
+  "onboarding.profile.note": {
+    "source": "Bio",
+    "message": "സ്വയം പരിചയപ്പെടുത്തൽ"
+  },
+  "onboarding.profile.note_hint": {
+    "source": "You can @mention other people or #hashtags…",
+    "message": "നിങ്ങൾക്ക് മറ്റുള്ളവരെ @പരാമർശിക്കുകയോ #ഹാഷ്‌ടാഗുകൾ ഉപയോഗിക്കുകയോ ചെയ്യാം…"
+  },
+  "onboarding.profile.title": {
+    "source": "Profile setup",
+    "message": "പ്രൊഫൈൽ ഒരുക്കൽ"
+  },
+  "onboarding.profile.upload_avatar": {
+    "source": "Upload profile picture",
+    "message": "പ്രൊഫൈൽ ചിത്രം അപ്‌ലോഡ് ചെയ്യുക"
+  },
+  "onboarding.profile.upload_header": {
+    "source": "Upload profile header",
+    "message": "പ്രൊഫൈലിന്റെ കവർ ചിത്രം അപ്‌ലോഡ് ചെയ്യുക"
+  },
+  "password_confirmation.exceeds_maxlength": {
+    "source": "Password confirmation exceeds the maximum password length",
+    "message": "സ്ഥിരീകരണ പാസ്‌വേഡ് അനുവദനീയമായ പരമാവധി നീളത്തേക്കാൾ കൂടുതലാണ്"
+  },
+  "password_confirmation.mismatching": {
+    "source": "Password confirmation does not match",
+    "message": "സ്ഥിരീകരണ പാസ്‌വേഡ് പൊരുത്തപ്പെടുന്നില്ല"
+  },
+  "poll.total_people": {
+    "source": "{count, plural, one {# person} other {# people}}",
+    "message": "{count, plural, other {# പേർ}}"
+  },
+  "poll.total_votes": {
+    "source": "{count, plural, one {# vote} other {# votes}}",
+    "message": "{count, plural, other {# വോട്ടുകൾ}}"
+  },
+  "poll.votes": {
+    "source": "{votes, plural, one {# vote} other {# votes}}",
+    "message": "{votes, plural, other {# വോട്ടുകൾ}}"
+  },
+  "privacy_policy.last_updated": {
+    "source": "Last updated {date}",
+    "message": "അവസാനം പുതുക്കിയത് {date}"
+  },
+  "privacy.direct.long": {
+    "source": "Everyone mentioned in the post",
+    "message": "പോസ്റ്റിൽ പരാമർശിച്ച എല്ലാവരും"
+  },
+  "privacy.direct.short": {
+    "source": "Private mention",
+    "message": "സ്വകാര്യ പരാമർശം"
+  },
+  "privacy.public.long": {
+    "source": "Anyone on and off Mastodon",
+    "message": "Mastodon-ലോ പുറത്തോ ഉള്ള ആർക്കും"
+  },
+  "privacy.quote.anyone": {
+    "source": "{visibility}, quotes allowed",
+    "message": "{visibility}, ഉദ്ധരണികൾ അനുവദിച്ചിട്ടുണ്ട്"
+  },
+  "privacy.quote.disabled": {
+    "source": "{visibility}, quotes disabled",
+    "message": "{visibility}, ഉദ്ധരണികൾ പ്രവർത്തനരഹിതം"
+  },
+  "privacy.quote.limited": {
+    "source": "{visibility}, quotes limited",
+    "message": "{visibility}, ഉദ്ധരണികൾ പരിമിതം"
+  },
+  "privacy.unlisted.additional": {
+    "source": "This behaves exactly like public, except the post will not appear in live feeds or hashtags, explore, or Mastodon search, even if you are opted-in account-wide.",
+    "message": "ഇത് പൊതു പോസ്റ്റ് പോലെത്തന്നെ പ്രവർത്തിക്കും. എന്നാൽ അക്കൗണ്ടിന് കണ്ടെത്താനുള്ള അനുമതി നൽകിയാലും പോസ്റ്റ് തത്സമയ ഫീഡുകളിലോ ഹാഷ്‌ടാഗുകളിലോ പര്യവേക്ഷണത്തിലോ Mastodon തിരയലിലോ കാണില്ല."
+  },
+  "privacy.unlisted.long": {
+    "source": "Hidden from Mastodon search results, trending, and public timelines",
+    "message": "Mastodon തിരയൽ ഫലങ്ങൾ, ജനപ്രിയ വിഷയങ്ങൾ, പൊതു ടൈംലൈനുകൾ എന്നിവയിൽ നിന്ന് മറച്ചത്"
+  },
+  "privacy.unlisted.short": {
+    "source": "Quiet public",
+    "message": "ലിസ്റ്റുകളിൽ കാണാത്ത പൊതുപോസ്റ്റ്"
+  },
+  "quote_error.edit": {
+    "source": "Quotes cannot be added when editing a post.",
+    "message": "പോസ്റ്റ് തിരുത്തുമ്പോൾ ഉദ്ധരണികൾ ചേർക്കാനാവില്ല."
+  },
+  "quote_error.poll": {
+    "source": "Quoting is not allowed with polls.",
+    "message": "വോട്ടെടുപ്പിനൊപ്പം ഉദ്ധരിക്കാൻ അനുവാദമില്ല."
+  },
+  "quote_error.private_mentions": {
+    "source": "Quoting is not allowed with direct mentions.",
+    "message": "സ്വകാര്യ പരാമർശങ്ങൾക്കൊപ്പം ഉദ്ധരിക്കാൻ അനുവാദമില്ല."
+  },
+  "quote_error.quote": {
+    "source": "Only one quote at a time is allowed.",
+    "message": "ഒരേ സമയം ഒരു ഉദ്ധരണി മാത്രമേ അനുവദിക്കൂ."
+  },
+  "quote_error.unauthorized": {
+    "source": "You are not authorized to quote this post.",
+    "message": "ഈ പോസ്റ്റ് ഉദ്ധരിക്കാൻ നിങ്ങൾക്ക് അനുമതിയില്ല."
+  },
+  "quote_error.upload": {
+    "source": "Quoting is not allowed with media attachments.",
+    "message": "മീഡിയ അറ്റാച്ച്‌മെന്റുകൾക്കൊപ്പം ഉദ്ധരിക്കാൻ അനുവാദമില്ല."
+  },
+  "recommended": {
+    "source": "Recommended",
+    "message": "ശുപാർശ ചെയ്തത്"
+  },
+  "regeneration_indicator.please_stand_by": {
+    "source": "Please stand by.",
+    "message": "ദയവായി കാത്തിരിക്കൂ."
+  },
+  "regeneration_indicator.preparing_your_home_feed": {
+    "source": "Preparing your home feed…",
+    "message": "നിങ്ങളുടെ ഹോം ഫീഡ് തയ്യാറാക്കുന്നു…"
+  },
+  "relative_time.full.days": {
+    "source": "{number, plural, one {# day} other {# days}} ago",
+    "message": "{number, plural, other {# ദിവസം}} മുമ്പ്"
+  },
+  "relative_time.full.hours": {
+    "source": "{number, plural, one {# hour} other {# hours}} ago",
+    "message": "{number, plural, other {# മണിക്കൂർ}} മുമ്പ്"
+  },
+  "relative_time.full.minutes": {
+    "source": "{number, plural, one {# minute} other {# minutes}} ago",
+    "message": "{number, plural, other {# മിനിറ്റ്}} മുമ്പ്"
+  },
+  "relative_time.full.seconds": {
+    "source": "{number, plural, one {# second} other {# seconds}} ago",
+    "message": "{number, plural, other {# സെക്കൻഡ്}} മുമ്പ്"
+  },
+  "relative_time.minutes": {
+    "source": "{number}m",
+    "message": "{number} മി."
+  },
+  "relative_time.seconds": {
+    "source": "{number}s",
+    "message": "{number} സെ."
+  },
+  "remove_quote_hint.button_label": {
+    "source": "Got it",
+    "message": "മനസ്സിലായി"
+  },
+  "remove_quote_hint.message": {
+    "source": "You can do so from the {icon} options menu.",
+    "message": "{icon} ഓപ്ഷനുകളുടെ മെനുവിലൂടെ അത് ചെയ്യാം."
+  },
+  "remove_quote_hint.title": {
+    "source": "Want to remove your quoted post?",
+    "message": "ഉദ്ധരിക്കപ്പെട്ട നിങ്ങളുടെ പോസ്റ്റ് നീക്കണോ?"
+  },
+  "reply_indicator.attachments": {
+    "source": "{count, plural, one {# attachment} other {# attachments}}",
+    "message": "{count, plural, other {# അറ്റാച്ച്‌മെന്റുകൾ}}"
+  },
+  "reply_indicator.poll": {
+    "source": "Poll",
+    "message": "വോട്ടെടുപ്പ്"
+  },
+  "report_notification.categories.legal": {
+    "source": "Legal",
+    "message": "നിയമപരം"
+  },
+  "report_notification.categories.legal_sentence": {
+    "source": "illegal content",
+    "message": "നിയമവിരുദ്ധമായ ഉള്ളടക്കം"
+  },
+  "report_notification.categories.other": {
+    "source": "Other",
+    "message": "മറ്റുള്ളത്"
+  },
+  "report_notification.categories.other_sentence": {
+    "source": "other",
+    "message": "മറ്റുള്ളത്"
+  },
+  "report_notification.categories.spam": {
+    "source": "Spam",
+    "message": "സ്പാം"
+  },
+  "report_notification.categories.spam_sentence": {
+    "source": "spam",
+    "message": "സ്പാം"
+  },
+  "report_notification.categories.violation": {
+    "source": "Rule violation",
+    "message": "നിയമലംഘനം"
+  },
+  "report_notification.categories.violation_sentence": {
+    "source": "rule violation",
+    "message": "നിയമലംഘനം"
+  },
+  "report_notification.open": {
+    "source": "Open report",
+    "message": "റിപ്പോർട്ട് തുറക്കുക"
+  },
+  "report.block_explanation": {
+    "source": "You will not see their posts. They will not be able to see your posts or follow you. They will be able to tell that they are blocked.",
+    "message": "നിങ്ങൾ അവരുടെ പോസ്റ്റുകൾ കാണില്ല. അവർക്ക് നിങ്ങളുടെ പോസ്റ്റുകൾ കാണാനോ നിങ്ങളെ പിന്തുടരാനോ കഴിയില്ല. അവരെ ബ്ലോക്ക് ചെയ്തതായി അവർക്ക് മനസ്സിലാകും."
+  },
+  "report.categories.legal": {
+    "source": "Legal",
+    "message": "നിയമപരം"
+  },
+  "report.categories.other": {
+    "source": "Other",
+    "message": "മറ്റുള്ളത്"
+  },
+  "report.categories.spam": {
+    "source": "Spam",
+    "message": "സ്പാം"
+  },
+  "report.categories.violation": {
+    "source": "Content violates one or more server rules",
+    "message": "ഉള്ളടക്കം സെർവറിലെ ഒന്നോ അതിലധികമോ നിയമങ്ങൾ ലംഘിക്കുന്നു"
+  },
+  "report.category.subtitle": {
+    "source": "Choose the best match",
+    "message": "ഏറ്റവും അനുയോജ്യമായത് തിരഞ്ഞെടുക്കുക"
+  },
+  "report.category.title_account": {
+    "source": "Tell us what's going on with this profile",
+    "message": "ഈ പ്രൊഫൈലിന് എന്താണ് പ്രശ്നമെന്ന് ഞങ്ങളോട് പറയൂ"
+  },
+  "report.category.title_collection": {
+    "source": "Tell us what's going on with this collection",
+    "message": "ഈ ശേഖരത്തിന് എന്താണ് പ്രശ്നമെന്ന് ഞങ്ങളോട് പറയൂ"
+  },
+  "report.category.title_status": {
+    "source": "Tell us what's going on with this post",
+    "message": "ഈ പോസ്റ്റിന് എന്താണ് പ്രശ്നമെന്ന് ഞങ്ങളോട് പറയൂ"
+  },
+  "report.comment.title": {
+    "source": "Is there anything else you think we should know?",
+    "message": "ഞങ്ങൾ അറിയേണ്ട മറ്റെന്തെങ്കിലും ഉണ്ടോ?"
+  },
+  "report.forward": {
+    "source": "Forward to {target}",
+    "message": "{target}-ലേക്ക് അയയ്ക്കുക"
+  },
+  "report.mute": {
+    "source": "Mute",
+    "message": "മ്യൂട്ട് ചെയ്യുക"
+  },
+  "report.mute_explanation": {
+    "source": "You will not see their posts. They can still follow you and see your posts and will not know that they are muted.",
+    "message": "നിങ്ങൾ അവരുടെ പോസ്റ്റുകൾ കാണില്ല. അവർക്ക് നിങ്ങളെ പിന്തുടരാനും നിങ്ങളുടെ പോസ്റ്റുകൾ കാണാനും തുടർന്നും കഴിയും. അവരെ മ്യൂട്ട് ചെയ്തതായി അവർ അറിയില്ല."
+  },
+  "report.reasons.dislike": {
+    "source": "I don't like it",
+    "message": "എനിക്ക് ഇത് ഇഷ്ടമല്ല"
+  },
+  "report.reasons.dislike_description": {
+    "source": "It is not something you want to see",
+    "message": "ഇത് നിങ്ങൾ കാണാൻ ആഗ്രഹിക്കുന്ന ഒന്നല്ല"
+  },
+  "report.reasons.legal": {
+    "source": "It's illegal",
+    "message": "ഇത് നിയമവിരുദ്ധമാണ്"
+  },
+  "report.reasons.legal_description": {
+    "source": "You believe it violates the law of your or the server's country",
+    "message": "നിങ്ങളുടെ രാജ്യത്തിന്റെയോ സെർവർ ഉള്ള രാജ്യത്തിന്റെയോ നിയമം ഇത് ലംഘിക്കുന്നുവെന്ന് നിങ്ങൾ കരുതുന്നു"
+  },
+  "report.reasons.other": {
+    "source": "It's something else",
+    "message": "ഇത് മറ്റൊരു പ്രശ്നമാണ്"
+  },
+  "report.reasons.other_description": {
+    "source": "The issue does not fit into other categories",
+    "message": "മറ്റു വിഭാഗങ്ങളിൽ ഈ പ്രശ്നം ഉൾപ്പെടുന്നില്ല"
+  },
+  "report.reasons.spam_description": {
+    "source": "Malicious links, fake engagement, or repetitive replies",
+    "message": "ദോഷകരമായ ലിങ്കുകൾ, വ്യാജ പ്രതികരണങ്ങൾ, അല്ലെങ്കിൽ ആവർത്തിച്ചുള്ള മറുപടികൾ"
+  },
+  "report.reasons.violation": {
+    "source": "It violates server rules",
+    "message": "ഇത് സെർവർ നിയമങ്ങൾ ലംഘിക്കുന്നു"
+  },
+  "report.reasons.violation_description": {
+    "source": "You are aware that it breaks specific rules",
+    "message": "ഇത് നിർദിഷ്ട നിയമങ്ങൾ ലംഘിക്കുന്നുവെന്ന് നിങ്ങൾക്കറിയാം"
+  },
+  "report.rules.subtitle": {
+    "source": "Select all that apply",
+    "message": "ബാധകമായവയെല്ലാം തിരഞ്ഞെടുക്കുക"
+  },
+  "report.rules.title": {
+    "source": "Which rules are being violated?",
+    "message": "ഏതൊക്കെ നിയമങ്ങളാണ് ലംഘിക്കുന്നത്?"
+  },
+  "report.statuses.subtitle": {
+    "source": "Select all that apply",
+    "message": "ബാധകമായവയെല്ലാം തിരഞ്ഞെടുക്കുക"
+  },
+  "report.statuses.title": {
+    "source": "Are there any posts that back up this report?",
+    "message": "ഈ റിപ്പോർട്ടിനെ പിന്തുണയ്ക്കുന്ന പോസ്റ്റുകളുണ്ടോ?"
+  },
+  "report.submission_error": {
+    "source": "Report could not be submitted",
+    "message": "റിപ്പോർട്ട് സമർപ്പിക്കാനായില്ല"
+  },
+  "report.submission_error_details": {
+    "source": "Please check your network connection and try again later.",
+    "message": "നെറ്റ്‌വർക്ക് കണക്ഷൻ പരിശോധിച്ച ശേഷം പിന്നീട് വീണ്ടും ശ്രമിക്കൂ."
+  },
+  "report.thanks.take_action": {
+    "source": "Here are your options for controlling what you see on Mastodon:",
+    "message": "Mastodon-ൽ നിങ്ങൾ എന്ത് കാണണമെന്ന് നിയന്ത്രിക്കാനുള്ള ഓപ്ഷനുകൾ:"
+  },
+  "report.thanks.take_action_actionable": {
+    "source": "While we review this, you can take action against @{name}:",
+    "message": "ഞങ്ങൾ ഇത് പരിശോധിക്കുന്നതിനിടെ @{name}-നെതിരെ നിങ്ങൾക്ക് നടപടിയെടുക്കാം:"
+  },
+  "report.thanks.title": {
+    "source": "Don't want to see this?",
+    "message": "ഇത് കാണാൻ താൽപര്യമില്ലേ?"
+  },
+  "report.thanks.title_actionable": {
+    "source": "Thanks for reporting, we'll look into this.",
+    "message": "റിപ്പോർട്ട് ചെയ്തതിന് നന്ദി. ഞങ്ങൾ ഇത് പരിശോധിക്കും."
+  },
+  "report.unfollow": {
+    "source": "Unfollow @{name}",
+    "message": "@{name}-നെ പിന്തുടരുന്നത് നിർത്തുക"
+  },
+  "report.unfollow_explanation": {
+    "source": "You are following this account. To not see their posts in your home feed anymore, unfollow them.",
+    "message": "നിങ്ങൾ ഈ അക്കൗണ്ടിനെ പിന്തുടരുന്നു. ഹോം ഫീഡിൽ അവരുടെ പോസ്റ്റുകൾ ഇനി കാണേണ്ടെങ്കിൽ അവരെ പിന്തുടരുന്നത് നിർത്തുക."
+  },
+  "search_popout.full_text_search_disabled_message": {
+    "source": "Not available on {domain}.",
+    "message": "{domain}-ൽ ലഭ്യമല്ല."
+  },
+  "search_popout.full_text_search_logged_out_message": {
+    "source": "Only available when logged in.",
+    "message": "പ്രവേശിച്ചാൽ മാത്രമേ ലഭ്യമാകൂ."
+  },
+  "search_popout.language_code": {
+    "source": "ISO language code",
+    "message": "ISO ഭാഷാ കോഡ്"
+  },
+  "search_popout.options": {
+    "source": "Search options",
+    "message": "തിരയൽ ഓപ്ഷനുകൾ"
+  },
+  "search_popout.quick_actions": {
+    "source": "Quick actions",
+    "message": "ദ്രുത നടപടികൾ"
+  },
+  "search_popout.recent": {
+    "source": "Recent searches",
+    "message": "സമീപകാല തിരയലുകൾ"
+  },
+  "search_popout.specific_date": {
+    "source": "specific date",
+    "message": "നിർദിഷ്ട തീയതി"
+  },
+  "search_popout.user": {
+    "source": "user",
+    "message": "ഉപയോക്താവ്"
+  },
+  "search_results.accounts": {
+    "source": "Profiles",
+    "message": "പ്രൊഫൈലുകൾ"
+  },
+  "search_results.all": {
+    "source": "All",
+    "message": "എല്ലാം"
+  },
+  "search_results.collections": {
+    "source": "Collections",
+    "message": "ശേഖരങ്ങൾ"
+  },
+  "search_results.no_results": {
+    "source": "No results.",
+    "message": "ഫലങ്ങളില്ല."
+  },
+  "search_results.no_search_yet": {
+    "source": "Try searching for posts, profiles or hashtags.",
+    "message": "പോസ്റ്റുകളോ പ്രൊഫൈലുകളോ ഹാഷ്‌ടാഗുകളോ തിരഞ്ഞുനോക്കുക."
+  },
+  "search_results.see_all": {
+    "source": "See all",
+    "message": "എല്ലാം കാണുക"
+  },
+  "search_results.title": {
+    "source": "Search for \"{q}\"",
+    "message": "“{q}” തിരയുക"
+  },
+  "search.clear": {
+    "source": "Clear search",
+    "message": "തിരയൽ മായ്ക്കുക"
+  },
+  "search.no_recent_searches": {
+    "source": "No recent searches",
+    "message": "സമീപകാല തിരയലുകളില്ല"
+  },
+  "search.quick_action.account_search": {
+    "source": "Profiles matching {x}",
+    "message": "{x}-മായി പൊരുത്തപ്പെടുന്ന പ്രൊഫൈലുകൾ"
+  },
+  "search.quick_action.go_to_account": {
+    "source": "Go to profile {x}",
+    "message": "{x} പ്രൊഫൈലിലേക്ക് പോകുക"
+  },
+  "search.quick_action.go_to_hashtag": {
+    "source": "Go to hashtag {x}",
+    "message": "{x} ഹാഷ്‌ടാഗിലേക്ക് പോകുക"
+  },
+  "search.quick_action.open_url": {
+    "source": "Open URL in Mastodon",
+    "message": "Mastodon-ൽ URL തുറക്കുക"
+  },
+  "search.quick_action.status_search": {
+    "source": "Posts matching {x}",
+    "message": "{x}-മായി പൊരുത്തപ്പെടുന്ന പോസ്റ്റുകൾ"
+  },
+  "search.search_or_paste": {
+    "source": "Search or paste URL",
+    "message": "തിരയുക അല്ലെങ്കിൽ URL പതിക്കുക"
+  },
+  "server_banner.about_active_users": {
+    "source": "People using this server during the last 30 days (Monthly Active Users)",
+    "message": "കഴിഞ്ഞ 30 ദിവസത്തിൽ ഈ സെർവർ ഉപയോഗിച്ചവർ (പ്രതിമാസ സജീവ ഉപയോക്താക്കൾ)"
+  },
+  "server_banner.active_users": {
+    "source": "active users",
+    "message": "സജീവ ഉപയോക്താക്കൾ"
+  },
+  "server_banner.administered_by": {
+    "source": "Administered by:",
+    "message": "നടത്തിപ്പ്:"
+  },
+  "server_banner.is_one_of_many": {
+    "source": "{domain} is one of the many independent Mastodon servers you can use to participate in the fediverse.",
+    "message": "ഫെഡിവേഴ്‌സിൽ പങ്കുചേരാൻ കഴിയുന്ന അനേകം സ്വതന്ത്ര Mastodon സെർവറുകളിൽ ഒന്നാണ് {domain}."
+  },
+  "server_banner.more_about_this_server": {
+    "source": "More about this server",
+    "message": "ഈ സെർവറിനെക്കുറിച്ച് കൂടുതൽ"
+  },
+  "server_banner.server_stats": {
+    "source": "Server stats:",
+    "message": "സെർവർ സ്ഥിതിവിവരക്കണക്കുകൾ:"
+  },
+  "sign_in_banner.create_account": {
+    "source": "Create account",
+    "message": "അക്കൗണ്ട് ഉണ്ടാക്കുക"
+  },
+  "sign_in_banner.follow_anyone": {
+    "source": "Follow anyone across the fediverse and see it all in chronological order. No algorithms, ads, or clickbait in sight.",
+    "message": "ഫെഡിവേഴ്‌സിലെ ആരെയും പിന്തുടരൂ. സമയക്രമത്തിൽ എല്ലാം കാണൂ. അൽഗോരിതമോ പരസ്യമോ ക്ലിക്ക്ബെയ്റ്റോ ഇല്ല."
+  },
+  "sign_in_banner.mastodon_is": {
+    "source": "Mastodon is the best way to keep up with what's happening.",
+    "message": "എന്താണ് നടക്കുന്നതെന്ന് അറിയാനുള്ള മികച്ച മാർഗമാണ് Mastodon."
+  },
+  "sign_in_banner.sso_redirect": {
+    "source": "Login or Register",
+    "message": "പ്രവേശിക്കുക അല്ലെങ്കിൽ രജിസ്റ്റർ ചെയ്യുക"
+  },
+  "skip_links.hotkey": {
+    "source": "<span>Hotkey</span> {hotkey}",
+    "message": "<span>കുറുക്കുവഴി കീ</span> {hotkey}"
+  },
+  "skip_links.skip_to_content": {
+    "source": "Skip to main content",
+    "message": "പ്രധാന ഉള്ളടക്കത്തിലേക്ക് പോകുക"
+  },
+  "skip_links.skip_to_navigation": {
+    "source": "Skip to main navigation",
+    "message": "പ്രധാന നാവിഗേഷനിലേക്ക് പോകുക"
+  },
+  "status.admin_account": {
+    "source": "Open moderation interface for @{name}",
+    "message": "@{name}-നുള്ള മോഡറേഷൻ പേജ് തുറക്കുക"
+  },
+  "status.admin_domain": {
+    "source": "Open moderation interface for {domain}",
+    "message": "{domain}-നുള്ള മോഡറേഷൻ പേജ് തുറക്കുക"
+  },
+  "status.all_disabled": {
+    "source": "Boosts and quotes are disabled",
+    "message": "ബൂസ്റ്റുകളും ഉദ്ധരണികളും പ്രവർത്തനരഹിതമാണ്"
+  },
+  "status.cancel_reblog_private": {
+    "source": "Unboost",
+    "message": "ബൂസ്റ്റ് നീക്കുക"
+  },
+  "status.cannot_edit": {
+    "source": "You are not allowed to edit this post",
+    "message": "ഈ പോസ്റ്റ് തിരുത്താൻ നിങ്ങൾക്ക് അനുമതിയില്ല"
+  },
+  "status.cannot_quote": {
+    "source": "You are not allowed to quote this post",
+    "message": "ഈ പോസ്റ്റ് ഉദ്ധരിക്കാൻ നിങ്ങൾക്ക് അനുമതിയില്ല"
+  },
+  "status.contains_quote": {
+    "source": "Contains quote",
+    "message": "ഉദ്ധരണി ഉൾപ്പെടുന്നു"
+  },
+  "status.context.loading": {
+    "source": "Loading more replies",
+    "message": "കൂടുതൽ മറുപടികൾ ലോഡ് ചെയ്യുന്നു"
+  },
+  "status.context.loading_error": {
+    "source": "Couldn't load new replies",
+    "message": "പുതിയ മറുപടികൾ ലോഡ് ചെയ്യാനായില്ല"
+  },
+  "status.context.loading_success": {
+    "source": "New replies loaded",
+    "message": "പുതിയ മറുപടികൾ ലോഡ് ചെയ്തു"
+  },
+  "status.context.more_replies_found": {
+    "source": "More replies found",
+    "message": "കൂടുതൽ മറുപടികൾ കണ്ടെത്തി"
+  },
+  "status.context.retry": {
+    "source": "Retry",
+    "message": "വീണ്ടും ശ്രമിക്കുക"
+  },
+  "status.context.show": {
+    "source": "Show",
+    "message": "കാണിക്കുക"
+  },
+  "status.continued_thread": {
+    "source": "Continued thread",
+    "message": "തുടർ ചർച്ച"
+  },
+  "status.delete.success": {
+    "source": "Post deleted",
+    "message": "പോസ്റ്റ് മായ്ച്ചു"
+  },
+  "status.direct": {
+    "source": "Privately mention @{name}",
+    "message": "@{name}-നെ സ്വകാര്യമായി പരാമർശിക്കുക"
+  },
+  "status.direct_indicator": {
+    "source": "Private mention",
+    "message": "സ്വകാര്യ പരാമർശം"
+  },
+  "status.edit": {
+    "source": "Edit",
+    "message": "തിരുത്തുക"
+  },
+  "status.edited": {
+    "source": "Last edited {date}",
+    "message": "അവസാനം തിരുത്തിയത് {date}"
+  },
+  "status.embed": {
+    "source": "Get embed code",
+    "message": "ഉൾച്ചേർക്കാനുള്ള കോഡ് നേടുക"
+  },
+  "status.favourite": {
+    "source": "Favorite",
+    "message": "പ്രിയപ്പെട്ടതായി അടയാളപ്പെടുത്തുക"
+  },
+  "status.favourites_count": {
+    "source": "{count, plural, one {{counter} favorite} other {{counter} favorites}}",
+    "message": "{count, plural, other {{counter} പേർ പ്രിയപ്പെട്ടതായി അടയാളപ്പെടുത്തി}}"
+  },
+  "status.filter": {
+    "source": "Filter this post",
+    "message": "ഈ പോസ്റ്റ് ഫിൽട്ടർ ചെയ്യുക"
+  },
+  "status.history.created": {
+    "source": "{name} created {date}",
+    "message": "{name} {date}-ന് സൃഷ്ടിച്ചു"
+  },
+  "status.history.edited": {
+    "source": "{name} edited {date}",
+    "message": "{name} {date}-ന് തിരുത്തി"
+  },
+  "status.media.open": {
+    "source": "Click to open",
+    "message": "തുറക്കാൻ ക്ലിക്ക് ചെയ്യുക"
+  },
+  "status.media.show": {
+    "source": "Click to show",
+    "message": "കാണിക്കാൻ ക്ലിക്ക് ചെയ്യുക"
+  },
+  "status.mute_conversation": {
+    "source": "Mute conversation",
+    "message": "സംഭാഷണം മ്യൂട്ട് ചെയ്യുക"
+  },
+  "status.not_quoted": {
+    "source": "You are not quoted in this post",
+    "message": "ഈ പോസ്റ്റിൽ നിങ്ങളുടെ പോസ്റ്റ് ഉദ്ധരിച്ചിട്ടില്ല"
+  },
+  "status.public_only": {
+    "source": "This post is private",
+    "message": "ഇത് സ്വകാര്യ പോസ്റ്റാണ്"
+  },
+  "status.quote": {
+    "source": "Quote",
+    "message": "ഉദ്ധരിക്കുക"
+  },
+  "status.quote_error.blocked_account_hint.title": {
+    "source": "This post is hidden because you've blocked @{name}.",
+    "message": "@{name}-നെ നിങ്ങൾ ബ്ലോക്ക് ചെയ്തതിനാൽ ഈ പോസ്റ്റ് മറച്ചിരിക്കുന്നു."
+  },
+  "status.quote_error.blocked_domain_hint.title": {
+    "source": "This post is hidden because you've blocked {domain}.",
+    "message": "{domain}-നെ നിങ്ങൾ ബ്ലോക്ക് ചെയ്തതിനാൽ ഈ പോസ്റ്റ് മറച്ചിരിക്കുന്നു."
+  },
+  "status.quote_error.filtered": {
+    "source": "Hidden due to one of your filters",
+    "message": "നിങ്ങളുടെ ഒരു ഫിൽട്ടർ കാരണം മറച്ചിരിക്കുന്നു"
+  },
+  "status.quote_error.limited_account_hint.action": {
+    "source": "Show anyway",
+    "message": "എന്നാലും കാണിക്കുക"
+  },
+  "status.quote_error.limited_account_hint.title": {
+    "source": "This account has been hidden by the moderators of {domain}.",
+    "message": "{domain}-ലെ മോഡറേറ്റർമാർ ഈ അക്കൗണ്ട് മറച്ചിരിക്കുന്നു."
+  },
+  "status.quote_error.muted_account_hint.title": {
+    "source": "This post is hidden because you've muted @{name}.",
+    "message": "@{name}-നെ നിങ്ങൾ മ്യൂട്ട് ചെയ്തതിനാൽ ഈ പോസ്റ്റ് മറച്ചിരിക്കുന്നു."
+  },
+  "status.quote_error.not_available": {
+    "source": "Post unavailable",
+    "message": "പോസ്റ്റ് ലഭ്യമല്ല"
+  },
+  "status.quote_error.pending_approval": {
+    "source": "Post pending",
+    "message": "പോസ്റ്റ് അംഗീകാരത്തിനായി കാത്തിരിക്കുന്നു"
+  },
+  "status.quote_error.pending_approval_popout.body": {
+    "source": "On Mastodon, you can control whether someone can quote you. This post is pending while we're getting the original author's approval.",
+    "message": "Mastodon-ൽ ആർക്കൊക്കെ നിങ്ങളുടെ പോസ്റ്റുകൾ ഉദ്ധരിക്കാമെന്ന് തീരുമാനിക്കാം. യഥാർത്ഥ രചയിതാവിന്റെ അംഗീകാരത്തിനായി ഈ ഉദ്ധരണി കാത്തിരിക്കുന്നു."
+  },
+  "status.quote_error.revoked": {
+    "source": "Post removed by author",
+    "message": "രചയിതാവ് പോസ്റ്റ് നീക്കി"
+  },
+  "status.quote_followers_only": {
+    "source": "Only followers can quote this post",
+    "message": "പിന്തുടരുന്നവർക്ക് മാത്രമേ ഈ പോസ്റ്റ് ഉദ്ധരിക്കാനാകൂ"
+  },
+  "status.quote_manual_review": {
+    "source": "Author will manually review",
+    "message": "രചയിതാവ് നേരിട്ട് പരിശോധിക്കും"
+  },
+  "status.quote_noun": {
+    "source": "Quote",
+    "message": "ഉദ്ധരണി"
+  },
+  "status.quote_policy_change": {
+    "source": "Change who can quote",
+    "message": "ആർക്കൊക്കെ ഉദ്ധരിക്കാമെന്ന് മാറ്റുക"
+  },
+  "status.quote_post_author": {
+    "source": "Quoted a post by @{name}",
+    "message": "@{name}-ന്റെ ഒരു പോസ്റ്റ് ഉദ്ധരിച്ചു"
+  },
+  "status.quote_private": {
+    "source": "Private posts cannot be quoted",
+    "message": "സ്വകാര്യ പോസ്റ്റുകൾ ഉദ്ധരിക്കാൻ കഴിയില്ല"
+  },
+  "status.quote.cancel": {
+    "source": "Cancel quote",
+    "message": "ഉദ്ധരിക്കൽ റദ്ദാക്കുക"
+  },
+  "status.quotes_count": {
+    "source": "{count, plural, one {{counter} quote} other {{counter} quotes}}",
+    "message": "{count, plural, other {{counter} ഉദ്ധരണികൾ}}"
+  },
+  "status.quotes.empty": {
+    "source": "No one has quoted this post yet. When someone does, it will show up here.",
+    "message": "ആരും ഇതുവരെ ഈ പോസ്റ്റ് ഉദ്ധരിച്ചിട്ടില്ല. ആരെങ്കിലും ഉദ്ധരിച്ചാൽ അത് ഇവിടെ കാണും."
+  },
+  "status.quotes.local_other_disclaimer": {
+    "source": "Quotes rejected by the author will not be shown.",
+    "message": "രചയിതാവ് നിരസിച്ച ഉദ്ധരണികൾ കാണിക്കില്ല."
+  },
+  "status.quotes.remote_other_disclaimer": {
+    "source": "Only quotes from {domain} are guaranteed to be shown here. Quotes rejected by the author will not be shown.",
+    "message": "{domain}-ൽ നിന്നുള്ള ഉദ്ധരണികൾ മാത്രമേ ഇവിടെ കാണുമെന്ന് ഉറപ്പുള്ളൂ. രചയിതാവ് നിരസിച്ച ഉദ്ധരണികൾ കാണിക്കില്ല."
+  },
+  "status.reblog_or_quote": {
+    "source": "Boost or quote",
+    "message": "ബൂസ്റ്റ് ചെയ്യുക അല്ലെങ്കിൽ ഉദ്ധരിക്കുക"
+  },
+  "status.reblog_private": {
+    "source": "Share again with your followers",
+    "message": "നിങ്ങളെ പിന്തുടരുന്നവരുമായി വീണ്ടും പങ്കിടുക"
+  },
+  "status.reblogs_count": {
+    "source": "{count, plural, one {{counter} boost} other {{counter} boosts}}",
+    "message": "{count, plural, other {{counter} ബൂസ്റ്റുകൾ}}"
+  },
+  "status.remove_favourite": {
+    "source": "Remove from favorites",
+    "message": "പ്രിയപ്പെട്ടവയിൽ നിന്ന് നീക്കുക"
+  },
+  "status.remove_quote": {
+    "source": "Remove",
+    "message": "നീക്കുക"
+  },
+  "status.replied_in_thread": {
+    "source": "Replied in thread",
+    "message": "ചർച്ചയിൽ മറുപടി നൽകി"
+  },
+  "status.replied_to": {
+    "source": "Replied to {name}",
+    "message": "{name}-ന് മറുപടി നൽകി"
+  },
+  "status.replyAll": {
+    "source": "Reply to thread",
+    "message": "ചർച്ചയ്ക്ക് മറുപടി നൽകുക"
+  },
+  "status.request_quote": {
+    "source": "Request to quote",
+    "message": "ഉദ്ധരിക്കാൻ അനുമതി ചോദിക്കുക"
+  },
+  "status.revoke_quote": {
+    "source": "Remove my post from @{name}’s post",
+    "message": "@{name}-ന്റെ പോസ്റ്റിൽ നിന്ന് എന്റെ പോസ്റ്റ് നീക്കുക"
+  },
+  "status.sensitive_warning": {
+    "source": "Sensitive content",
+    "message": "സംവേദനക്ഷമമായ ഉള്ളടക്കം"
+  },
+  "status.show_less_all": {
+    "source": "Show less for all",
+    "message": "എല്ലാവർക്കും കുറച്ച് മാത്രം കാണിക്കുക"
+  },
+  "status.show_original": {
+    "source": "Show original",
+    "message": "യഥാർത്ഥ പോസ്റ്റ് കാണിക്കുക"
+  },
+  "status.translate": {
+    "source": "Translate",
+    "message": "വിവർത്തനം ചെയ്യുക"
+  },
+  "status.translated_from_with": {
+    "source": "Translated from {lang} using {provider}",
+    "message": "{provider} ഉപയോഗിച്ച് {lang}-ൽ നിന്ന് വിവർത്തനം ചെയ്തു"
+  },
+  "status.uncached_media_warning": {
+    "source": "Preview not available",
+    "message": "പ്രിവ്യൂ ലഭ്യമല്ല"
+  },
+  "status.unmute_conversation": {
+    "source": "Unmute conversation",
+    "message": "സംഭാഷണത്തിന്റെ മ്യൂട്ട് നീക്കുക"
+  },
+  "status.unpin": {
+    "source": "Unpin from profile",
+    "message": "പ്രൊഫൈലിൽ നിന്ന് പിൻ നീക്കുക"
+  },
+  "subscribed_languages.lead": {
+    "source": "Only posts in selected languages will appear on your home and list timelines after the change. Select none to receive posts in all languages.",
+    "message": "മാറ്റത്തിനുശേഷം തിരഞ്ഞെടുത്ത ഭാഷകളിലെ പോസ്റ്റുകൾ മാത്രമേ നിങ്ങളുടെ ഹോം, ലിസ്റ്റ് ടൈംലൈനുകളിൽ കാണൂ. എല്ലാ ഭാഷകളിലെയും പോസ്റ്റുകൾ ലഭിക്കാൻ ഒന്നും തിരഞ്ഞെടുക്കേണ്ടതില്ല."
+  },
+  "subscribed_languages.save": {
+    "source": "Save changes",
+    "message": "മാറ്റങ്ങൾ സൂക്ഷിക്കുക"
+  },
+  "subscribed_languages.target": {
+    "source": "Change subscribed languages for {target}",
+    "message": "{target}-നായി പിന്തുടരുന്ന ഭാഷകൾ മാറ്റുക"
+  },
+  "tabs_bar.menu": {
+    "source": "Menu",
+    "message": "മെനു"
+  },
+  "tabs_bar.publish": {
+    "source": "New Post",
+    "message": "പുതിയ പോസ്റ്റ്"
+  },
+  "tabs_bar.quick_links": {
+    "source": "Quick links",
+    "message": "ദ്രുത ലിങ്കുകൾ"
+  },
+  "tabs_bar.search": {
+    "source": "Search",
+    "message": "തിരയുക"
+  },
+  "tag.remove": {
+    "source": "Remove",
+    "message": "നീക്കുക"
+  },
+  "terms_of_service.effective_as_of": {
+    "source": "Effective as of {date}",
+    "message": "{date} മുതൽ പ്രാബല്യത്തിൽ"
+  },
+  "terms_of_service.title": {
+    "source": "Terms of Service",
+    "message": "സേവന നിബന്ധനകൾ"
+  },
+  "terms_of_service.upcoming_changes_on": {
+    "source": "Upcoming changes on {date}",
+    "message": "{date}-ന് വരാനിരിക്കുന്ന മാറ്റങ്ങൾ"
+  },
+  "time_remaining.minutes": {
+    "source": "{number, plural, one {# minute} other {# minutes}} left",
+    "message": "{number, plural, other {# മിനിറ്റ്}} ബാക്കി"
+  },
+  "time_remaining.moments": {
+    "source": "Moments remaining",
+    "message": "അൽപ്പസമയം ബാക്കി"
+  },
+  "time_remaining.seconds": {
+    "source": "{number, plural, one {# second} other {# seconds}} left",
+    "message": "{number, plural, other {# സെക്കൻഡ്}} ബാക്കി"
+  },
+  "ui.beforeunload": {
+    "source": "Your draft will be lost if you leave Mastodon.",
+    "message": "Mastodon വിട്ടുപോയാൽ നിങ്ങളുടെ കരട് നഷ്ടപ്പെടും."
+  },
+  "units.short.billion": {
+    "source": "{count}B",
+    "message": "{count} ബി"
+  },
+  "units.short.thousand": {
+    "source": "{count}K",
+    "message": "{count} കെ"
+  },
+  "upload_error.poll": {
+    "source": "File upload not allowed with polls.",
+    "message": "വോട്ടെടുപ്പിനൊപ്പം ഫയൽ അപ്‌ലോഡ് ചെയ്യാൻ അനുവാദമില്ല."
+  },
+  "upload_error.quote": {
+    "source": "File upload not allowed with quotes.",
+    "message": "ഉദ്ധരണിക്കൊപ്പം ഫയൽ അപ്‌ലോഡ് ചെയ്യാൻ അനുവാദമില്ല."
+  },
+  "upload_form.drag_and_drop.instructions": {
+    "source": "To pick up a media attachment, press space or enter. While dragging, use the arrow keys to move the media attachment in any given direction. Press space or enter again to drop the media attachment in its new position, or press escape to cancel.",
+    "message": "മീഡിയ അറ്റാച്ച്‌മെന്റ് എടുക്കാൻ Space അല്ലെങ്കിൽ Enter അമർത്തുക. വലിച്ചുനീക്കുമ്പോൾ ഏതുദിശയിലേക്കും നീക്കാൻ അമ്പടയാളമുള്ള കീകൾ ഉപയോഗിക്കുക. പുതിയ സ്ഥാനത്ത് വയ്ക്കാൻ വീണ്ടും Space അല്ലെങ്കിൽ Enter അമർത്തുക. റദ്ദാക്കാൻ Esc അമർത്തുക."
+  },
+  "upload_form.drag_and_drop.on_drag_cancel": {
+    "source": "Dragging was cancelled. Media attachment {item} was dropped.",
+    "message": "വലിച്ചുനീക്കൽ റദ്ദാക്കി. {item} എന്ന മീഡിയ അറ്റാച്ച്‌മെന്റ് വിട്ടു."
+  },
+  "upload_form.drag_and_drop.on_drag_end": {
+    "source": "Media attachment {item} was dropped.",
+    "message": "{item} എന്ന മീഡിയ അറ്റാച്ച്‌മെന്റ് വിട്ടു."
+  },
+  "upload_form.drag_and_drop.on_drag_over": {
+    "source": "Media attachment {item} was moved.",
+    "message": "{item} എന്ന മീഡിയ അറ്റാച്ച്‌മെന്റ് നീക്കി."
+  },
+  "upload_form.drag_and_drop.on_drag_start": {
+    "source": "Picked up media attachment {item}.",
+    "message": "{item} എന്ന മീഡിയ അറ്റാച്ച്‌മെന്റ് എടുത്തു."
+  },
+  "upload_progress.processing": {
+    "source": "Processing…",
+    "message": "പ്രോസസ്സ് ചെയ്യുന്നു…"
+  },
+  "username.taken": {
+    "source": "That username is taken. Try another",
+    "message": "ഈ ഉപയോക്തൃനാമം മറ്റൊരാൾ ഉപയോഗിക്കുന്നു. മറ്റൊന്ന് പരീക്ഷിക്കുക"
+  },
+  "video.mute": {
+    "source": "Mute",
+    "message": "ശബ്ദം അടയ്ക്കുക"
+  },
+  "video.skip_backward": {
+    "source": "Skip backward",
+    "message": "പിന്നോട്ട് നീങ്ങുക"
+  },
+  "video.skip_forward": {
+    "source": "Skip forward",
+    "message": "മുന്നോട്ട് നീങ്ങുക"
+  },
+  "video.unmute": {
+    "source": "Unmute",
+    "message": "ശബ്ദം തുറക്കുക"
+  },
+  "video.volume_down": {
+    "source": "Volume down",
+    "message": "ശബ്ദം കുറയ്ക്കുക"
+  },
+  "video.volume_up": {
+    "source": "Volume up",
+    "message": "ശബ്ദം കൂട്ടുക"
+  },
+  "visibility_modal.button_title": {
+    "source": "Set visibility",
+    "message": "ദൃശ്യത നിശ്ചയിക്കുക"
+  },
+  "visibility_modal.direct_quote_warning.text": {
+    "source": "If you save the current settings, the embedded quote will be converted to a link.",
+    "message": "ഈ ക്രമീകരണങ്ങൾ സൂക്ഷിച്ചാൽ ഉൾപ്പെടുത്തിയ ഉദ്ധരണി ഒരു ലിങ്കായി മാറും."
+  },
+  "visibility_modal.direct_quote_warning.title": {
+    "source": "Quotes can't be embedded in private mentions",
+    "message": "സ്വകാര്യ പരാമർശങ്ങളിൽ ഉദ്ധരണികൾ ഉൾപ്പെടുത്താൻ കഴിയില്ല"
+  },
+  "visibility_modal.header": {
+    "source": "Visibility and interaction",
+    "message": "ദൃശ്യതയും ഇടപെടലും"
+  },
+  "visibility_modal.helper.direct_quoting": {
+    "source": "Private mentions authored on Mastodon can't be quoted by others.",
+    "message": "Mastodon-ൽ എഴുതിയ സ്വകാര്യ പരാമർശങ്ങൾ മറ്റുള്ളവർക്ക് ഉദ്ധരിക്കാനാവില്ല."
+  },
+  "visibility_modal.helper.privacy_editing": {
+    "source": "Visibility can't be changed after a post is published.",
+    "message": "പോസ്റ്റ് പ്രസിദ്ധീകരിച്ച ശേഷം ദൃശ്യത മാറ്റാനാവില്ല."
+  },
+  "visibility_modal.helper.privacy_private_self_quote": {
+    "source": "Self-quotes of private posts cannot be made public.",
+    "message": "സ്വന്തം സ്വകാര്യ പോസ്റ്റുകളെ ഉദ്ധരിക്കുന്നവ പരസ്യമാക്കാനാവില്ല."
+  },
+  "visibility_modal.helper.private_quoting": {
+    "source": "Follower-only posts authored on Mastodon can't be quoted by others.",
+    "message": "Mastodon-ൽ പിന്തുടരുന്നവർക്ക് വേണ്ടി മാത്രം എഴുതിയ പോസ്റ്റുകൾ മറ്റുള്ളവർക്ക് ഉദ്ധരിക്കാനാവില്ല."
+  },
+  "visibility_modal.helper.unlisted_quoting": {
+    "source": "When people quote you, their post will also be hidden from trending timelines.",
+    "message": "മറ്റുള്ളവർ നിങ്ങളെ ഉദ്ധരിക്കുമ്പോൾ അവരുടെ പോസ്റ്റും ജനപ്രിയ ടൈംലൈനുകളിൽ നിന്ന് മറയ്ക്കും."
+  },
+  "visibility_modal.instructions": {
+    "source": "Control who can interact with this post. You can also apply settings to all future posts by navigating to <link>Preferences > Posting defaults</link>.",
+    "message": "ഈ പോസ്റ്റുമായി ആർക്കൊക്കെ ഇടപഴകാമെന്ന് നിയന്ത്രിക്കുക. <link>ക്രമീകരണങ്ങൾ > പതിവ് പോസ്റ്റിംഗ് ക്രമീകരണങ്ങൾ</link> എന്നതിലേക്ക് പോയാൽ ഭാവിയിലെ എല്ലാ പോസ്റ്റുകൾക്കും ഇവ ബാധകമാക്കാനും കഴിയും."
+  },
+  "visibility_modal.privacy_label": {
+    "source": "Visibility",
+    "message": "ദൃശ്യത"
+  },
+  "visibility_modal.quote_followers": {
+    "source": "Followers only",
+    "message": "പിന്തുടരുന്നവർ മാത്രം"
+  },
+  "visibility_modal.quote_label": {
+    "source": "Who can quote",
+    "message": "ആർക്ക് ഉദ്ധരിക്കാം"
+  },
+  "visibility_modal.quote_nobody": {
+    "source": "Just me",
+    "message": "ഞാൻ മാത്രം"
+  },
+  "visibility_modal.quote_public": {
+    "source": "Anyone",
+    "message": "ആർക്കും"
+  },
+  "visibility_modal.save": {
+    "source": "Save",
+    "message": "സൂക്ഷിക്കുക"
+  }
+}

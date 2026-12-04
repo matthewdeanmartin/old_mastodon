@@ -1,0 +1,46 @@
+{
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up.",
+    "message": "Heimatímalínan þín er tóm! Fylgstu með fleira fólki til að fylla hana."
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Enter"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "relative_time.days": {
+    "source": "{number}d",
+    "message": "{number} d."
+  },
+  "units.short.billion": {
+    "source": "{count}B",
+    "message": "{count} ma."
+  },
+  "units.short.million": {
+    "source": "{count}M",
+    "message": "{count} m."
+  },
+  "units.short.thousand": {
+    "source": "{count}K",
+    "message": "{count}K"
+  }
+}

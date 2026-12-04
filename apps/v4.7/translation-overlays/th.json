@@ -1,0 +1,1834 @@
+{
+  "about.disclaimer": {
+    "source": "Mastodon is free, open-source software, and a trademark of Mastodon GmbH.",
+    "message": "Mastodon เป็นซอฟต์แวร์เสรีแบบโอเพนซอร์สและเป็นเครื่องหมายการค้าของ Mastodon GmbH"
+  },
+  "account_edit_tags.add_tag": {
+    "source": "Add #{tagName}",
+    "message": "เพิ่ม #{tagName}"
+  },
+  "account_edit_tags.column_title": {
+    "source": "Edit Tags",
+    "message": "แก้ไขแท็ก"
+  },
+  "account_edit_tags.help_text": {
+    "source": "Featured hashtags help users discover and interact with your profile. They appear as filters on your Profile page’s Activity view.",
+    "message": "แฮชแท็กแนะนำช่วยให้ผู้อื่นค้นหาและโต้ตอบกับโปรไฟล์ของคุณได้ โดยจะแสดงเป็นตัวกรองในหน้ากิจกรรมของโปรไฟล์"
+  },
+  "account_edit_tags.max_tags_reached": {
+    "source": "You have reached the maximum number of featured hashtags.",
+    "message": "คุณเพิ่มแฮชแท็กแนะนำถึงจำนวนสูงสุดแล้ว"
+  },
+  "account_edit_tags.search_placeholder": {
+    "source": "Enter a hashtag…",
+    "message": "ป้อนแฮชแท็ก…"
+  },
+  "account_edit_tags.suggestions": {
+    "source": "Suggestions:",
+    "message": "คำแนะนำ:"
+  },
+  "account_edit_tags.tag_status_count": {
+    "source": "{count, plural, one {# post} other {# posts}}",
+    "message": "{count, plural, other {# โพสต์}}"
+  },
+  "account_edit.advanced_settings.bot_hint": {
+    "source": "Signal to others that the account mainly performs automated actions and might not be monitored",
+    "message": "แจ้งให้ผู้อื่นทราบว่าบัญชีนี้ทำงานโดยอัตโนมัติเป็นหลักและอาจไม่มีคนคอยดูแล"
+  },
+  "account_edit.advanced_settings.bot_label": {
+    "source": "Automated account",
+    "message": "บัญชีอัตโนมัติ"
+  },
+  "account_edit.advanced_settings.title": {
+    "source": "Advanced settings",
+    "message": "การตั้งค่าขั้นสูง"
+  },
+  "account_edit.bio_modal.add_title": {
+    "source": "Add bio",
+    "message": "เพิ่มประวัติย่อ"
+  },
+  "account_edit.bio_modal.edit_title": {
+    "source": "Edit bio",
+    "message": "แก้ไขประวัติย่อ"
+  },
+  "account_edit.bio.add_label": {
+    "source": "Add bio",
+    "message": "เพิ่มประวัติย่อ"
+  },
+  "account_edit.bio.edit_label": {
+    "source": "Edit bio",
+    "message": "แก้ไขประวัติย่อ"
+  },
+  "account_edit.bio.placeholder": {
+    "source": "Add a short introduction to help others identify you.",
+    "message": "แนะนำตัวสั้น ๆ เพื่อให้ผู้อื่นรู้ว่าคุณคือใคร"
+  },
+  "account_edit.bio.title": {
+    "source": "Bio",
+    "message": "ประวัติย่อ"
+  },
+  "account_edit.column_button": {
+    "source": "Done",
+    "message": "เสร็จสิ้น"
+  },
+  "account_edit.column_title": {
+    "source": "Edit Profile",
+    "message": "แก้ไขโปรไฟล์"
+  },
+  "account_edit.custom_fields.add_label": {
+    "source": "Add field",
+    "message": "เพิ่มช่องข้อมูล"
+  },
+  "account_edit.custom_fields.edit_label": {
+    "source": "Edit field",
+    "message": "แก้ไขช่องข้อมูล"
+  },
+  "account_edit.custom_fields.placeholder": {
+    "source": "Add your pronouns, external links, or anything else you’d like to share.",
+    "message": "เพิ่มสรรพนาม ลิงก์ภายนอก หรือข้อมูลอื่นที่ต้องการแชร์"
+  },
+  "account_edit.custom_fields.reorder_button": {
+    "source": "Reorder fields",
+    "message": "จัดลำดับช่องข้อมูลใหม่"
+  },
+  "account_edit.custom_fields.tip_content": {
+    "source": "You can easily add credibility to your Mastodon account by verifying links to any websites you own.",
+    "message": "คุณเพิ่มความน่าเชื่อถือของบัญชี Mastodon ได้ด้วยการยืนยันลิงก์ไปยังเว็บไซต์ที่คุณเป็นเจ้าของ"
+  },
+  "account_edit.custom_fields.tip_title": {
+    "source": "Tip: Adding verified links",
+    "message": "เคล็ดลับการเพิ่มลิงก์ที่ยืนยันแล้ว"
+  },
+  "account_edit.custom_fields.title": {
+    "source": "Custom fields",
+    "message": "ช่องข้อมูลที่กำหนดเอง"
+  },
+  "account_edit.custom_fields.verified_hint": {
+    "source": "How do I add a verified link?",
+    "message": "จะเพิ่มลิงก์ที่ยืนยันแล้วได้อย่างไร?"
+  },
+  "account_edit.display_name.add_label": {
+    "source": "Add display name",
+    "message": "เพิ่มชื่อที่แสดง"
+  },
+  "account_edit.display_name.edit_label": {
+    "source": "Edit display name",
+    "message": "แก้ไขชื่อที่แสดง"
+  },
+  "account_edit.display_name.placeholder": {
+    "source": "Your display name is how your name appears on your profile and in timelines.",
+    "message": "ชื่อนี้จะปรากฏในโปรไฟล์และไทม์ไลน์"
+  },
+  "account_edit.display_name.title": {
+    "source": "Display name",
+    "message": "ชื่อที่แสดง"
+  },
+  "account_edit.featured_hashtags.edit_label": {
+    "source": "Add hashtags",
+    "message": "เพิ่มแฮชแท็ก"
+  },
+  "account_edit.featured_hashtags.placeholder": {
+    "source": "Help others identify, and have quick access to, your favorite topics.",
+    "message": "ช่วยให้ผู้อื่นเห็นและเข้าถึงหัวข้อโปรดของคุณได้อย่างรวดเร็ว"
+  },
+  "account_edit.featured_hashtags.title": {
+    "source": "Featured hashtags",
+    "message": "แฮชแท็กแนะนำ"
+  },
+  "account_edit.field_actions.delete": {
+    "source": "Delete field",
+    "message": "ลบช่องข้อมูล"
+  },
+  "account_edit.field_actions.edit": {
+    "source": "Edit field",
+    "message": "แก้ไขช่องข้อมูล"
+  },
+  "account_edit.field_delete_modal.confirm": {
+    "source": "Are you sure you want to delete this custom field? This action can’t be undone.",
+    "message": "คุณแน่ใจหรือไม่ว่าต้องการลบช่องข้อมูลนี้? การดำเนินการนี้ย้อนกลับไม่ได้"
+  },
+  "account_edit.field_delete_modal.title": {
+    "source": "Delete custom field?",
+    "message": "ลบช่องข้อมูลที่กำหนดเองหรือไม่?"
+  },
+  "account_edit.field_edit_modal.add_title": {
+    "source": "Add custom field",
+    "message": "เพิ่มช่องข้อมูลที่กำหนดเอง"
+  },
+  "account_edit.field_edit_modal.discard_confirm": {
+    "source": "Discard",
+    "message": "ละทิ้ง"
+  },
+  "account_edit.field_edit_modal.discard_message": {
+    "source": "You have unsaved changes. Are you sure you want to discard them?",
+    "message": "คุณมีการเปลี่ยนแปลงที่ยังไม่ได้บันทึก ต้องการละทิ้งหรือไม่?"
+  },
+  "account_edit.field_edit_modal.edit_title": {
+    "source": "Edit custom field",
+    "message": "แก้ไขช่องข้อมูลที่กำหนดเอง"
+  },
+  "account_edit.field_edit_modal.length_warning": {
+    "source": "Recommended character limit exceeded. Mobile users might not see your field in full.",
+    "message": "เกินจำนวนอักขระที่แนะนำ ผู้ใช้มือถืออาจเห็นข้อความไม่ครบ"
+  },
+  "account_edit.field_edit_modal.link_emoji_warning": {
+    "source": "We recommend against the use of custom emoji in combination with urls. Custom fields containing both will display as text only instead of as a link, in order to prevent user confusion.",
+    "message": "เราไม่แนะนำให้ใช้อีโมจิที่กำหนดเองร่วมกับ URL เพื่อป้องกันความสับสน ช่องข้อมูลที่มีทั้งสองอย่างจะแสดงเป็นข้อความธรรมดาแทนลิงก์"
+  },
+  "account_edit.field_edit_modal.name_hint": {
+    "source": "E.g. “Personal website”",
+    "message": "เช่น “เว็บไซต์ส่วนตัว”"
+  },
+  "account_edit.field_edit_modal.name_label": {
+    "source": "Label",
+    "message": "ป้ายกำกับ"
+  },
+  "account_edit.field_edit_modal.url_warning": {
+    "source": "To add a link, please include {protocol} at the beginning.",
+    "message": "หากต้องการเพิ่มลิงก์ โปรดใส่ {protocol} ไว้ด้านหน้า"
+  },
+  "account_edit.field_edit_modal.value_hint": {
+    "source": "E.g. “https://example.me”",
+    "message": "เช่น “https://example.me”"
+  },
+  "account_edit.field_edit_modal.value_label": {
+    "source": "Value",
+    "message": "ค่า"
+  },
+  "account_edit.field_reorder_modal.drag_cancel": {
+    "source": "Dragging was cancelled. Field \"{item}\" was dropped.",
+    "message": "ยกเลิกการลากแล้ว ปล่อยช่องข้อมูล “{item}” แล้ว"
+  },
+  "account_edit.field_reorder_modal.drag_end": {
+    "source": "Field \"{item}\" was dropped.",
+    "message": "ปล่อยช่องข้อมูล “{item}” แล้ว"
+  },
+  "account_edit.field_reorder_modal.drag_instructions": {
+    "source": "To rearrange custom fields, press space or enter. While dragging, use the arrow keys to move the field up or down. Press space or enter again to drop the field in its new position, or press escape to cancel.",
+    "message": "กด Space หรือ Enter เพื่อเริ่มจัดลำดับช่องข้อมูลใหม่ ระหว่างลากให้ใช้ปุ่มลูกศรเพื่อเลื่อนขึ้นหรือลง กด Space หรือ Enter อีกครั้งเพื่อวางในตำแหน่งใหม่ หรือกด Esc เพื่อยกเลิก"
+  },
+  "account_edit.field_reorder_modal.drag_move": {
+    "source": "Field \"{item}\" was moved.",
+    "message": "ย้ายช่องข้อมูล “{item}” แล้ว"
+  },
+  "account_edit.field_reorder_modal.drag_over": {
+    "source": "Field \"{item}\" was moved over \"{over}\".",
+    "message": "ย้ายช่องข้อมูล “{item}” ไปยังตำแหน่งของ “{over}”"
+  },
+  "account_edit.field_reorder_modal.drag_start": {
+    "source": "Picked up field \"{item}\".",
+    "message": "หยิบช่องข้อมูล “{item}” แล้ว"
+  },
+  "account_edit.field_reorder_modal.handle_label": {
+    "source": "Drag field \"{item}\"",
+    "message": "ลากช่องข้อมูล “{item}”"
+  },
+  "account_edit.field_reorder_modal.title": {
+    "source": "Rearrange fields",
+    "message": "จัดลำดับช่องข้อมูลใหม่"
+  },
+  "account_edit.image_alt_modal.add_title": {
+    "source": "Add alt text",
+    "message": "เพิ่มข้อความทดแทน"
+  },
+  "account_edit.image_alt_modal.details_content": {
+    "source": "DO: <ul> <li>Describe yourself as pictured</li> <li>Use third person language (e.g. “Alex” instead of “me”)</li> <li>Be succinct – a few words is often enough</li> </ul> DON’T: <ul> <li>Start with “Photo of” – it’s redundant for screen readers</li> </ul> EXAMPLE: <ul> <li>“Alex wearing a green shirt and glasses”</li> </ul>",
+    "message": "ควรทำ: <ul><li>บรรยายตัวคุณตามที่เห็นในภาพ</li><li>ใช้บุรุษที่สาม เช่น “อเล็กซ์” แทน “ฉัน”</li><li>เขียนให้กระชับ บางครั้งใช้เพียงไม่กี่คำก็พอ</li></ul> ไม่ควรทำ: <ul><li>ขึ้นต้นว่า “ภาพของ…” เพราะผู้ใช้โปรแกรมอ่านหน้าจอจะได้ยินข้อมูลนี้อยู่แล้ว</li></ul> ตัวอย่าง: <ul><li>“อเล็กซ์สวมเสื้อสีเขียวและแว่นตา”</li></ul>"
+  },
+  "account_edit.image_alt_modal.details_title": {
+    "source": "Tips: Alt text for profile photos",
+    "message": "เคล็ดลับการเขียนข้อความทดแทนรูปโปรไฟล์"
+  },
+  "account_edit.image_alt_modal.edit_title": {
+    "source": "Edit alt text",
+    "message": "แก้ไขข้อความทดแทน"
+  },
+  "account_edit.image_alt_modal.text_hint": {
+    "source": "Alt text helps screen reader users to understand your content.",
+    "message": "ข้อความทดแทนช่วยให้ผู้ใช้โปรแกรมอ่านหน้าจอเข้าใจเนื้อหาของคุณ"
+  },
+  "account_edit.image_alt_modal.text_label": {
+    "source": "Alt text",
+    "message": "ข้อความทดแทน"
+  },
+  "account_edit.image_delete_modal.confirm": {
+    "source": "Are you sure you want to delete this image? This action can’t be undone.",
+    "message": "คุณแน่ใจหรือไม่ว่าต้องการลบรูปนี้? การดำเนินการนี้ย้อนกลับไม่ได้"
+  },
+  "account_edit.image_delete_modal.title": {
+    "source": "Delete image?",
+    "message": "ลบรูปหรือไม่?"
+  },
+  "account_edit.image_edit.add_button": {
+    "source": "Add image",
+    "message": "เพิ่มรูป"
+  },
+  "account_edit.image_edit.alt_add_button": {
+    "source": "Add alt text",
+    "message": "เพิ่มข้อความทดแทน"
+  },
+  "account_edit.image_edit.alt_edit_button": {
+    "source": "Edit alt text",
+    "message": "แก้ไขข้อความทดแทน"
+  },
+  "account_edit.image_edit.remove_button": {
+    "source": "Remove image",
+    "message": "เอารูปออก"
+  },
+  "account_edit.image_edit.replace_button": {
+    "source": "Replace image",
+    "message": "เปลี่ยนรูป"
+  },
+  "account_edit.item_list.delete": {
+    "source": "Delete {name}",
+    "message": "ลบ {name}"
+  },
+  "account_edit.item_list.edit": {
+    "source": "Edit {name}",
+    "message": "แก้ไข {name}"
+  },
+  "account_edit.name_modal.add_title": {
+    "source": "Add display name",
+    "message": "เพิ่มชื่อที่แสดง"
+  },
+  "account_edit.name_modal.edit_title": {
+    "source": "Edit display name",
+    "message": "แก้ไขชื่อที่แสดง"
+  },
+  "account_edit.profile_tab.hint.description": {
+    "source": "These settings customize what users see on {server} in the official apps, but they may not apply to users on other servers and 3rd party apps.",
+    "message": "การตั้งค่านี้กำหนดสิ่งที่ผู้ใช้ {server} เห็นในแอปทางการ ผลที่เห็นอาจต่างออกไปสำหรับผู้ใช้บนเซิร์ฟเวอร์อื่นหรือในแอปของบุคคลที่สาม"
+  },
+  "account_edit.profile_tab.hint.title": {
+    "source": "Displays still vary",
+    "message": "การแสดงผลอาจแตกต่างกัน"
+  },
+  "account_edit.profile_tab.show_featured.description": {
+    "source": "‘Featured’ is an optional tab where you can showcase other accounts.",
+    "message": "“แนะนำ” เป็นแท็บเสริมสำหรับแนะนำบัญชีอื่น ๆ"
+  },
+  "account_edit.profile_tab.show_featured.title": {
+    "source": "Show ‘Featured’ tab",
+    "message": "แสดงแท็บ “แนะนำ”"
+  },
+  "account_edit.profile_tab.show_media_replies.description": {
+    "source": "When enabled, Media tab shows both your posts and replies to other people’s posts.",
+    "message": "เมื่อเปิดใช้งาน แท็บสื่อจะแสดงทั้งโพสต์ของคุณและการตอบกลับโพสต์ของผู้อื่น"
+  },
+  "account_edit.profile_tab.show_media_replies.title": {
+    "source": "Include replies on ‘Media’ tab",
+    "message": "รวมการตอบกลับในแท็บ “สื่อ”"
+  },
+  "account_edit.profile_tab.show_media.description": {
+    "source": "‘Media’ is an optional tab that shows your posts containing images or videos.",
+    "message": "“สื่อ” เป็นแท็บเสริมที่แสดงโพสต์ของคุณที่มีรูปหรือวิดีโอ"
+  },
+  "account_edit.profile_tab.show_media.title": {
+    "source": "Show ‘Media’ tab",
+    "message": "แสดงแท็บ “สื่อ”"
+  },
+  "account_edit.profile_tab.show_relations.description": {
+    "source": "Shows accounts you follow and followers to other users in your profile. People will still be able to see if you are following them.",
+    "message": "แสดงบัญชีที่คุณติดตามและผู้ติดตามของคุณให้ผู้อื่นเห็นในโปรไฟล์ ผู้ใช้ยังคงดูได้ว่าคุณกำลังติดตามตนเองอยู่หรือไม่"
+  },
+  "account_edit.profile_tab.show_relations.title": {
+    "source": "Show ‘Followers’ and ‘Following’",
+    "message": "แสดง “ผู้ติดตาม” และ “กำลังติดตาม”"
+  },
+  "account_edit.profile_tab.subtitle": {
+    "source": "Customize how your profile is displayed.",
+    "message": "ปรับแต่งวิธีแสดงโปรไฟล์ของคุณ"
+  },
+  "account_edit.profile_tab.title": {
+    "source": "Profile display settings",
+    "message": "การตั้งค่าการแสดงโปรไฟล์"
+  },
+  "account_edit.upload_modal.done": {
+    "source": "Done",
+    "message": "เสร็จสิ้น"
+  },
+  "account_edit.upload_modal.step_crop.zoom": {
+    "source": "Zoom",
+    "message": "ซูม"
+  },
+  "account_edit.upload_modal.step_upload.button": {
+    "source": "Browse files",
+    "message": "เลือกไฟล์"
+  },
+  "account_edit.upload_modal.step_upload.dragging": {
+    "source": "Drop to upload",
+    "message": "ปล่อยเพื่ออัปโหลด"
+  },
+  "account_edit.upload_modal.step_upload.header": {
+    "source": "Choose an image",
+    "message": "เลือกรูป"
+  },
+  "account_edit.upload_modal.step_upload.hint": {
+    "source": "WEBP, PNG, GIF or JPG format, up to {limit}MB.{br}Image will be scaled to {width}x{height}px.",
+    "message": "รูปแบบ WEBP, PNG, GIF หรือ JPG ขนาดไม่เกิน {limit} MB{br}รูปจะถูกปรับเป็น {width} × {height} พิกเซล"
+  },
+  "account_edit.upload_modal.title_add.avatar": {
+    "source": "Add profile photo",
+    "message": "เพิ่มรูปโปรไฟล์"
+  },
+  "account_edit.upload_modal.title_add.header": {
+    "source": "Add cover photo",
+    "message": "เพิ่มภาพปก"
+  },
+  "account_edit.upload_modal.title_replace.avatar": {
+    "source": "Replace profile photo",
+    "message": "เปลี่ยนรูปโปรไฟล์"
+  },
+  "account_edit.upload_modal.title_replace.header": {
+    "source": "Replace cover photo",
+    "message": "เปลี่ยนภาพปก"
+  },
+  "account_edit.verified_modal.details": {
+    "source": "Add credibility to your Mastodon profile by verifying links to personal websites. Here’s how it works:",
+    "message": "เพิ่มความน่าเชื่อถือให้โปรไฟล์ Mastodon ของคุณด้วยการยืนยันลิงก์ไปยังเว็บไซต์ส่วนตัว โดยทำตามขั้นตอนนี้:"
+  },
+  "account_edit.verified_modal.invisible_link.details": {
+    "source": "Add the link to your header. The important part is rel=\"me\" which prevents impersonation on websites with user-generated content. You can even use a link tag in the header of the page instead of {tag}, but the HTML must be accessible without executing JavaScript.",
+    "message": "เพิ่มลิงก์ในส่วนหัวของเว็บไซต์ แอตทริบิวต์ rel=\"me\" ช่วยป้องกันการแอบอ้างบนเว็บไซต์ที่ให้ผู้ใช้สร้างเนื้อหา คุณใช้แท็กลิงก์ในส่วนหัวของหน้าแทน {tag} ได้ แต่ต้องเข้าถึง HTML ได้โดยไม่ต้องเรียกใช้ JavaScript"
+  },
+  "account_edit.verified_modal.invisible_link.summary": {
+    "source": "How do I make the link invisible?",
+    "message": "จะซ่อนลิงก์ได้อย่างไร?"
+  },
+  "account_edit.verified_modal.step1.header": {
+    "source": "Copy the HTML code below and paste into the header of your website",
+    "message": "คัดลอกโค้ด HTML ด้านล่างแล้ววางในส่วนหัวของเว็บไซต์"
+  },
+  "account_edit.verified_modal.step2.details": {
+    "source": "If you’ve already added your website as a custom field, you’ll need to delete and re-add it to trigger verification.",
+    "message": "หากเคยเพิ่มเว็บไซต์ลงในช่องข้อมูลที่กำหนดเองแล้ว ให้ลบแล้วเพิ่มอีกครั้งเพื่อเริ่มการยืนยัน"
+  },
+  "account_edit.verified_modal.step2.header": {
+    "source": "Add your website as a custom field",
+    "message": "เพิ่มเว็บไซต์ของคุณเป็นช่องข้อมูลที่กำหนดเอง"
+  },
+  "account_edit.verified_modal.title": {
+    "source": "How to add a verified link",
+    "message": "วิธีเพิ่มลิงก์ที่ยืนยันแล้ว"
+  },
+  "account_list.hidden_notice": {
+    "source": "This is only visible to you. To show this list to others, go to <link>{page} > {modal} > {field}</link>.",
+    "message": "เฉพาะคุณเท่านั้นที่เห็นรายการนี้ หากต้องการแสดงให้ผู้อื่นเห็น ให้ไปที่ <link>{page} → {modal} → {field}</link>"
+  },
+  "account_list.total": {
+    "source": "{total, plural, one {# account} other {# accounts}}",
+    "message": "{total, plural, other {# บัญชี}}"
+  },
+  "account.featured.collections": {
+    "source": "Collections",
+    "message": "คอลเลกชัน"
+  },
+  "account.featured.new_collection": {
+    "source": "New collection",
+    "message": "คอลเลกชันใหม่"
+  },
+  "account.field_overflow": {
+    "source": "Show full content",
+    "message": "แสดงเนื้อหาทั้งหมด"
+  },
+  "account.filters.posts_boosts": {
+    "source": "Posts and boosts",
+    "message": "โพสต์และโพสต์ที่บูสต์"
+  },
+  "account.filters.posts_replies": {
+    "source": "Posts and replies",
+    "message": "โพสต์และการตอบกลับ"
+  },
+  "account.filters.replies_toggle": {
+    "source": "Show replies",
+    "message": "แสดงการตอบกลับ"
+  },
+  "account.hame.invalid_handle": {
+    "source": "Handle unavailable",
+    "message": "ไม่สามารถใช้ชื่อบัญชีนี้ได้"
+  },
+  "account.join_modal.me": {
+    "source": "You joined {server} on",
+    "message": "คุณเข้าร่วม {server} เมื่อ"
+  },
+  "account.join_modal.me_anniversary": {
+    "source": "Happy Fediversary! You joined {server} on",
+    "message": "สุขสันต์วันครบรอบในเฟดิเวิร์ส! คุณเข้าร่วม {server} เมื่อ"
+  },
+  "account.join_modal.me_today": {
+    "source": "It’s your first day on {server}!",
+    "message": "วันนี้เป็นวันแรกของคุณบน {server}!"
+  },
+  "account.join_modal.other": {
+    "source": "{name} joined {server} on",
+    "message": "{name} เข้าร่วม {server} เมื่อ"
+  },
+  "account.join_modal.other_today": {
+    "source": "It’s {name}’s first day on {server}!",
+    "message": "วันนี้เป็นวันแรกของ {name} บน {server}!"
+  },
+  "account.join_modal.share.celebrate": {
+    "source": "Share a celebratory post",
+    "message": "แชร์โพสต์ฉลอง"
+  },
+  "account.join_modal.share.intro": {
+    "source": "Share an intro post",
+    "message": "แชร์โพสต์แนะนำตัว"
+  },
+  "account.join_modal.share.welcome": {
+    "source": "Share a welcome post",
+    "message": "แชร์โพสต์ต้อนรับ"
+  },
+  "account.join_modal.years": {
+    "source": "{number, plural, one {year} other {years}}",
+    "message": "{number, plural, other {ปี}}"
+  },
+  "account.last_active": {
+    "source": "Last active",
+    "message": "ใช้งานล่าสุด"
+  },
+  "account.menu.add_to_collection": {
+    "source": "Add to collection…",
+    "message": "เพิ่มไปยังคอลเลกชัน…"
+  },
+  "account.menu.add_to_list": {
+    "source": "Add to list…",
+    "message": "เพิ่มไปยังรายการ…"
+  },
+  "account.menu.block": {
+    "source": "Block account",
+    "message": "บล็อกบัญชี"
+  },
+  "account.menu.block_domain": {
+    "source": "Block {domain}",
+    "message": "บล็อก {domain}"
+  },
+  "account.menu.copied": {
+    "source": "Copied account link to clipboard",
+    "message": "คัดลอกลิงก์บัญชีไปยังคลิปบอร์ดแล้ว"
+  },
+  "account.menu.copy": {
+    "source": "Copy link",
+    "message": "คัดลอกลิงก์"
+  },
+  "account.menu.direct": {
+    "source": "Privately mention",
+    "message": "กล่าวถึงแบบส่วนตัว"
+  },
+  "account.menu.hide_reblogs": {
+    "source": "Hide boosts in timeline",
+    "message": "ซ่อนโพสต์ที่บูสต์ในไทม์ไลน์"
+  },
+  "account.menu.mention": {
+    "source": "Mention",
+    "message": "กล่าวถึง"
+  },
+  "account.menu.mute": {
+    "source": "Mute account",
+    "message": "ปิดเสียงบัญชี"
+  },
+  "account.menu.note.description": {
+    "source": "Visible only to you",
+    "message": "เฉพาะคุณเท่านั้นที่เห็น"
+  },
+  "account.menu.open_original_page": {
+    "source": "View on {domain}",
+    "message": "ดูบน {domain}"
+  },
+  "account.menu.open_original_page_no_domain": {
+    "source": "View on original server",
+    "message": "ดูบนเซิร์ฟเวอร์ต้นทาง"
+  },
+  "account.menu.report": {
+    "source": "Report account",
+    "message": "รายงานบัญชี"
+  },
+  "account.menu.share": {
+    "source": "Share…",
+    "message": "แชร์…"
+  },
+  "account.menu.show_reblogs": {
+    "source": "Show boosts in timeline",
+    "message": "แสดงโพสต์ที่บูสต์ในไทม์ไลน์"
+  },
+  "account.menu.unblock": {
+    "source": "Unblock account",
+    "message": "เลิกบล็อกบัญชี"
+  },
+  "account.menu.unblock_domain": {
+    "source": "Unblock {domain}",
+    "message": "เลิกบล็อก {domain}"
+  },
+  "account.menu.unmute": {
+    "source": "Unmute account",
+    "message": "เปิดเสียงบัญชี"
+  },
+  "account.name_info": {
+    "source": "What does this mean?",
+    "message": "หมายความว่าอย่างไร?"
+  },
+  "account.name.copy": {
+    "source": "Copy handle",
+    "message": "คัดลอกชื่อบัญชีแบบเต็ม"
+  },
+  "account.name.help.domain": {
+    "source": "{domain} is the server that hosts the user’s profile and posts.",
+    "message": "{domain} คือเซิร์ฟเวอร์ที่เก็บโปรไฟล์และโพสต์ของผู้ใช้นี้"
+  },
+  "account.name.help.domain_self": {
+    "source": "{domain} is your server that hosts your profile and posts.",
+    "message": "{domain} คือเซิร์ฟเวอร์ที่เก็บโปรไฟล์และโพสต์ของคุณ"
+  },
+  "account.name.help.footer": {
+    "source": "Just like you can send emails to people using different email providers, you can interact with people on other Mastodon servers, and with anyone on other Fediverse apps.",
+    "message": "คุณโต้ตอบกับผู้ใช้ Mastodon บนเซิร์ฟเวอร์อื่นและผู้ใช้แอปอื่นในเฟดิเวิร์สได้ เช่นเดียวกับที่คุณส่งอีเมลถึงคนที่ใช้บริการอีเมลคนละรายได้"
+  },
+  "account.name.help.header": {
+    "source": "A handle is like an email address",
+    "message": "ชื่อบัญชีแบบเต็มคล้ายกับที่อยู่อีเมล"
+  },
+  "account.name.help.invalid_explanation": {
+    "source": "This can happen when a user changes username, and is generally temporary. If this persists, it may be because of an unavailable server or some misconfiguration on their end.",
+    "message": "อาจเกิดขึ้นเมื่อผู้ใช้เปลี่ยนชื่อ และมักเป็นเพียงชั่วคราว หากยังเป็นอยู่ เซิร์ฟเวอร์อาจไม่พร้อมใช้งานหรือตั้งค่าไม่ถูกต้อง"
+  },
+  "account.name.help.invalid_header": {
+    "source": "This user's handle is being updated",
+    "message": "กำลังอัปเดตชื่อบัญชีแบบเต็มของผู้ใช้นี้"
+  },
+  "account.name.help.username": {
+    "source": "{username} is this account’s username on their server. Someone on another server might have the same username.",
+    "message": "{username} คือชื่อผู้ใช้ของบัญชีนี้บนเซิร์ฟเวอร์ของเจ้าของบัญชี คนบนเซิร์ฟเวอร์อื่นอาจใช้ชื่อเดียวกัน"
+  },
+  "account.name.help.username_self": {
+    "source": "{username} is your username on this server. Someone on another server might have the same username.",
+    "message": "{username} คือชื่อผู้ใช้ของคุณบนเซิร์ฟเวอร์นี้ คนบนเซิร์ฟเวอร์อื่นอาจใช้ชื่อเดียวกัน"
+  },
+  "account.node_modal.callout": {
+    "source": "Personal notes are visible only to you.",
+    "message": "เฉพาะคุณเท่านั้นที่เห็นบันทึกส่วนตัว"
+  },
+  "account.node_modal.edit_title": {
+    "source": "Edit personal note",
+    "message": "แก้ไขบันทึกส่วนตัว"
+  },
+  "account.node_modal.error_unknown": {
+    "source": "Could not save the note",
+    "message": "บันทึกไม่ได้"
+  },
+  "account.node_modal.field_label": {
+    "source": "Personal Note",
+    "message": "บันทึกส่วนตัว"
+  },
+  "account.node_modal.title": {
+    "source": "Add a personal note",
+    "message": "เพิ่มบันทึกส่วนตัว"
+  },
+  "account.note.title": {
+    "source": "Personal note (visible only to you)",
+    "message": "บันทึกส่วนตัว (เฉพาะคุณที่เห็น)"
+  },
+  "account.pending": {
+    "source": "Pending",
+    "message": "รอดำเนินการ"
+  },
+  "account.timeline.pinned": {
+    "source": "Pinned",
+    "message": "ปักหมุดแล้ว"
+  },
+  "account.timeline.pinned.view_all": {
+    "source": "View all pinned posts",
+    "message": "ดูโพสต์ที่ปักหมุดทั้งหมด"
+  },
+  "alert.need_reload.message": {
+    "source": "Mastodon has been updated. Some things may not work correctly until you reload the page.",
+    "message": "อัปเดต Mastodon แล้ว บางอย่างอาจทำงานไม่ถูกต้องจนกว่าคุณจะโหลดหน้านี้ใหม่"
+  },
+  "annual_report.announcement.action_build": {
+    "source": "Build my Wrapstodon",
+    "message": "สร้าง Wrapstodon ของฉัน"
+  },
+  "annual_report.announcement.action_dismiss": {
+    "source": "No thanks",
+    "message": "ไม่ ขอบคุณ"
+  },
+  "annual_report.announcement.action_view": {
+    "source": "View my Wrapstodon",
+    "message": "ดู Wrapstodon ของฉัน"
+  },
+  "annual_report.announcement.description": {
+    "source": "Discover more about your engagement on Mastodon over the past year.",
+    "message": "มาดูกันว่าคุณมีส่วนร่วมกับ Mastodon อย่างไรในปีที่ผ่านมา"
+  },
+  "annual_report.announcement.title": {
+    "source": "Wrapstodon {year} has arrived",
+    "message": "Wrapstodon {year} มาแล้ว"
+  },
+  "annual_report.shared_page.donate": {
+    "source": "Donate",
+    "message": "บริจาค"
+  },
+  "annual_report.shared_page.footer": {
+    "source": "Generated with {heart} by the Mastodon team",
+    "message": "สร้างด้วย {heart} โดยทีม Mastodon"
+  },
+  "annual_report.shared_page.footer_server_info": {
+    "source": "{username} uses {domain}, one of many communities powered by Mastodon.",
+    "message": "{username} ใช้ {domain} ซึ่งเป็นหนึ่งในชุมชนมากมายที่ขับเคลื่อนด้วย Mastodon"
+  },
+  "annual_report.summary.archetype.booster.desc_public": {
+    "source": "{name} stayed on the hunt for posts to boost, amplifying other creators with perfect aim.",
+    "message": "{name} คอยมองหาโพสต์มาบูสต์และช่วยเผยแพร่ผลงานของคนอื่นได้ตรงเป้า"
+  },
+  "annual_report.summary.archetype.booster.desc_self": {
+    "source": "You stayed on the hunt for posts to boost, amplifying other creators with perfect aim.",
+    "message": "คุณคอยมองหาโพสต์มาบูสต์และช่วยเผยแพร่ผลงานของคนอื่นได้ตรงเป้า"
+  },
+  "annual_report.summary.archetype.booster.name": {
+    "source": "The Archer",
+    "message": "นักธนู"
+  },
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "annual_report.summary.archetype.lurker.desc_public": {
+    "source": "We know {name} was out there, somewhere, enjoying Mastodon in their own quiet way.",
+    "message": "เรารู้ว่า {name} อยู่ที่ไหนสักแห่ง กำลังสนุกกับ Mastodon เงียบ ๆ ในแบบของตัวเอง"
+  },
+  "annual_report.summary.archetype.lurker.desc_self": {
+    "source": "We know you were out there, somewhere, enjoying Mastodon in your own quiet way.",
+    "message": "เรารู้ว่าคุณอยู่ที่ไหนสักแห่ง กำลังสนุกกับ Mastodon เงียบ ๆ ในแบบของคุณ"
+  },
+  "annual_report.summary.archetype.lurker.name": {
+    "source": "The Stoic",
+    "message": "ผู้เฝ้ามอง"
+  },
+  "annual_report.summary.archetype.oracle.desc_public": {
+    "source": "{name} created new posts more than replies, keeping Mastodon fresh and future-facing.",
+    "message": "{name} สร้างโพสต์ใหม่มากกว่าตอบกลับ คอยเติมเรื่องใหม่ ๆ ให้ Mastodon"
+  },
+  "annual_report.summary.archetype.oracle.desc_self": {
+    "source": "You created new posts more than replies, keeping Mastodon fresh and future-facing.",
+    "message": "คุณสร้างโพสต์ใหม่มากกว่าตอบกลับ คอยเติมเรื่องใหม่ ๆ ให้ Mastodon"
+  },
+  "annual_report.summary.archetype.oracle.name": {
+    "source": "The Oracle",
+    "message": "นักพยากรณ์"
+  },
+  "annual_report.summary.archetype.pollster.desc_public": {
+    "source": "{name} created more polls than other post types, cultivating curiosity on Mastodon.",
+    "message": "{name} สร้างโพลมากกว่าโพสต์ประเภทอื่น และชวนให้ผู้คนใน Mastodon อยากรู้อยากเห็น"
+  },
+  "annual_report.summary.archetype.pollster.desc_self": {
+    "source": "You created more polls than other post types, cultivating curiosity on Mastodon.",
+    "message": "คุณสร้างโพลมากกว่าโพสต์ประเภทอื่น และชวนให้ผู้คนใน Mastodon อยากรู้อยากเห็น"
+  },
+  "annual_report.summary.archetype.pollster.name": {
+    "source": "The Wonderer",
+    "message": "นักตั้งคำถาม"
+  },
+  "annual_report.summary.archetype.replier.desc_public": {
+    "source": "{name} frequently replied to other people’s posts, pollinating Mastodon with new discussions.",
+    "message": "{name} ตอบกลับโพสต์ของผู้อื่นบ่อย ๆ และจุดประกายบทสนทนาใหม่ ๆ ทั่ว Mastodon"
+  },
+  "annual_report.summary.archetype.replier.desc_self": {
+    "source": "You frequently replied to other people’s posts, pollinating Mastodon with new discussions.",
+    "message": "คุณตอบกลับโพสต์ของผู้อื่นบ่อย ๆ และจุดประกายบทสนทนาใหม่ ๆ ทั่ว Mastodon"
+  },
+  "annual_report.summary.archetype.replier.name": {
+    "source": "The Butterfly",
+    "message": "ผีเสื้อ"
+  },
+  "annual_report.summary.archetype.reveal": {
+    "source": "Reveal my archetype",
+    "message": "เปิดดูตัวตนของฉัน"
+  },
+  "annual_report.summary.archetype.reveal_description": {
+    "source": "Thanks for being part of Mastodon! Time to find out which archetype you embodied in {year}.",
+    "message": "ขอบคุณที่เป็นส่วนหนึ่งของ Mastodon! มาดูกันว่าในปี {year} คุณเป็นคนแบบไหน"
+  },
+  "annual_report.summary.archetype.title_public": {
+    "source": "{name}'s archetype",
+    "message": "ตัวตนของ {name}"
+  },
+  "annual_report.summary.archetype.title_self": {
+    "source": "Your archetype",
+    "message": "ตัวตนของคุณ"
+  },
+  "annual_report.summary.copy_link": {
+    "source": "Copy link",
+    "message": "คัดลอกลิงก์"
+  },
+  "annual_report.summary.highlighted_post.boost_count": {
+    "source": "This post was boosted {count, plural, one {once} other {# times}}.",
+    "message": "โพสต์นี้ถูกบูสต์ {count, plural, other {# ครั้ง}}"
+  },
+  "annual_report.summary.highlighted_post.favourite_count": {
+    "source": "This post was favorited {count, plural, one {once} other {# times}}.",
+    "message": "โพสต์นี้ถูกเพิ่มเป็นรายการโปรด {count, plural, other {# ครั้ง}}"
+  },
+  "annual_report.summary.highlighted_post.reply_count": {
+    "source": "This post got {count, plural, one {one reply} other {# replies}}.",
+    "message": "โพสต์นี้ได้รับการตอบกลับ {count, plural, other {# ครั้ง}}"
+  },
+  "annual_report.summary.highlighted_post.title": {
+    "source": "Most popular post",
+    "message": "โพสต์ยอดนิยมที่สุด"
+  },
+  "annual_report.summary.most_used_hashtag.used_count": {
+    "source": "You included this hashtag in {count, plural, one {one post} other {# posts}}.",
+    "message": "คุณใช้แฮชแท็กนี้ใน {count, plural, other {# โพสต์}}"
+  },
+  "annual_report.summary.most_used_hashtag.used_count_public": {
+    "source": "{name} included this hashtag in {count, plural, one {one post} other {# posts}}.",
+    "message": "{name} ใช้แฮชแท็กนี้ใน {count, plural, other {# โพสต์}}"
+  },
+  "annual_report.summary.percentile.text": {
+    "source": "<topLabel>That puts you in the top</topLabel><percentage></percentage><bottomLabel>of {domain} users.</bottomLabel>",
+    "message": "<topLabel>คุณอยู่ในกลุ่มอันดับสูงสุด</topLabel><percentage></percentage><bottomLabel>ของผู้ใช้ {domain}</bottomLabel>"
+  },
+  "annual_report.summary.share_elsewhere": {
+    "source": "Share elsewhere",
+    "message": "แชร์ที่อื่น"
+  },
+  "annual_report.summary.share_message": {
+    "source": "I got the {archetype} archetype!",
+    "message": "ฉันได้ตัวตนแบบ “{archetype}” !"
+  },
+  "annual_report.summary.share_on_mastodon": {
+    "source": "Share on Mastodon",
+    "message": "แชร์บน Mastodon"
+  },
+  "block_modal.no_collections": {
+    "source": "Neither of you can add each other to collections. You'll be automatically removed from each others' existing collections, if applicable.",
+    "message": "คุณทั้งสองฝ่ายจะเพิ่มอีกฝ่ายลงในคอลเลกชันไม่ได้ หากเคยเพิ่มไว้ ระบบจะนำอีกฝ่ายออกจากคอลเลกชันให้โดยอัตโนมัติ"
+  },
+  "block_modal.they_cant_mention": {
+    "source": "You can't mention, follow, or quote each other.",
+    "message": "คุณทั้งสองฝ่ายจะกล่าวถึง ติดตาม หรืออ้างถึงโพสต์ของอีกฝ่ายไม่ได้"
+  },
+  "block_modal.they_cant_see_posts": {
+    "source": "They can't see your content and you won't see theirs.",
+    "message": "อีกฝ่ายจะไม่เห็นเนื้อหาของคุณ และคุณจะไม่เห็นเนื้อหาของอีกฝ่าย"
+  },
+  "block_modal.you_wont_see_mentions": {
+    "source": "You won't see posts from others that mention them.",
+    "message": "คุณจะไม่เห็นโพสต์ของคนอื่นที่กล่าวถึงอีกฝ่าย"
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "callout.dismiss": {
+    "source": "Dismiss",
+    "message": "ปิด"
+  },
+  "carousel.current": {
+    "source": "<sr>Slide</sr> {current, number} / {max, number}",
+    "message": "<sr>สไลด์</sr> {current, number} / {max, number}"
+  },
+  "carousel.slide": {
+    "source": "Slide {current, number} of {max, number}",
+    "message": "สไลด์ {current, number} จาก {max, number}"
+  },
+  "character_counter.recommended": {
+    "source": "{currentLength}/{maxLength} recommended characters",
+    "message": "{currentLength}/{maxLength} อักขระตามที่แนะนำ"
+  },
+  "character_counter.required": {
+    "source": "{currentLength}/{maxLength} characters",
+    "message": "{currentLength}/{maxLength} อักขระ"
+  },
+  "collection.share_modal.share_link_label": {
+    "source": "Share link",
+    "message": "ลิงก์สำหรับแชร์"
+  },
+  "collection.share_modal.share_via_post": {
+    "source": "Post on Mastodon",
+    "message": "โพสต์บน Mastodon"
+  },
+  "collection.share_modal.share_via_system": {
+    "source": "Share to…",
+    "message": "แชร์ไปยัง…"
+  },
+  "collection.share_modal.title": {
+    "source": "Share collection",
+    "message": "แชร์คอลเลกชัน"
+  },
+  "collection.share_modal.title_new": {
+    "source": "Share your new collection!",
+    "message": "แชร์คอลเลกชันใหม่ของคุณ!"
+  },
+  "collection.share_template_other": {
+    "source": "Check out this cool collection:",
+    "message": "ลองดูคอลเลกชันนี้:"
+  },
+  "collection.share_template_own": {
+    "source": "Check out my new collection:",
+    "message": "ลองดูคอลเลกชันใหม่ของฉัน:"
+  },
+  "collections.account_count": {
+    "source": "{count, plural, one {# account} other {# accounts}}",
+    "message": "{count, plural, other {# บัญชี}}"
+  },
+  "collections.accounts.empty_description": {
+    "source": "Add up to {count} accounts",
+    "message": "เพิ่มได้สูงสุด {count} บัญชี"
+  },
+  "collections.accounts.empty_editor_title": {
+    "source": "No one is in this collection yet",
+    "message": "ยังไม่มีใครในคอลเลกชันนี้"
+  },
+  "collections.accounts.empty_title": {
+    "source": "This collection is empty",
+    "message": "คอลเลกชันนี้ว่างเปล่า"
+  },
+  "collections.add_to_collection": {
+    "source": "Add {name} to collections",
+    "message": "เพิ่ม {name} ลงในคอลเลกชัน"
+  },
+  "collections.block_collection_owner": {
+    "source": "Block account",
+    "message": "บล็อกบัญชี"
+  },
+  "collections.by_account": {
+    "source": "by {account_handle}",
+    "message": "โดย {account_handle}"
+  },
+  "collections.collection_description": {
+    "source": "Description",
+    "message": "คำอธิบาย"
+  },
+  "collections.collection_language": {
+    "source": "Language",
+    "message": "ภาษา"
+  },
+  "collections.collection_language_none": {
+    "source": "None",
+    "message": "ไม่ระบุ"
+  },
+  "collections.collection_topic": {
+    "source": "Topic",
+    "message": "หัวข้อ"
+  },
+  "collections.confirm_account_removal": {
+    "source": "Are you sure you want to remove this account from this collection?",
+    "message": "คุณต้องการนำบัญชีนี้ออกจากคอลเลกชันหรือไม่?"
+  },
+  "collections.content_warning": {
+    "source": "Content warning",
+    "message": "คำเตือนเนื้อหา"
+  },
+  "collections.continue": {
+    "source": "Continue",
+    "message": "ดำเนินการต่อ"
+  },
+  "collections.copy_link": {
+    "source": "Copy link",
+    "message": "คัดลอกลิงก์"
+  },
+  "collections.copy_link_confirmation": {
+    "source": "Copied collection link to clipboard",
+    "message": "คัดลอกลิงก์คอลเลกชันไปยังคลิปบอร์ดแล้ว"
+  },
+  "collections.create_collection": {
+    "source": "Create collection",
+    "message": "สร้างคอลเลกชัน"
+  },
+  "collections.create_new_collection": {
+    "source": "Create new collection",
+    "message": "สร้างคอลเลกชันใหม่"
+  },
+  "collections.create.accounts_title": {
+    "source": "Who will you feature in this collection?",
+    "message": "คุณจะแนะนำใครในคอลเลกชันนี้?"
+  },
+  "collections.create.basic_details_title": {
+    "source": "Basic details",
+    "message": "รายละเอียดพื้นฐาน"
+  },
+  "collections.create.steps": {
+    "source": "Step {step}/{total}",
+    "message": "ขั้นตอน {step}/{total}"
+  },
+  "collections.delete_collection": {
+    "source": "Delete collection",
+    "message": "ลบคอลเลกชัน"
+  },
+  "collections.description_length_hint": {
+    "source": "100 characters limit",
+    "message": "จำกัด 100 อักขระ"
+  },
+  "collections.detail.author_added_you_on_date": {
+    "source": "{author} added you on {date}",
+    "message": "{author} เพิ่มคุณเมื่อ {date}"
+  },
+  "collections.detail.loading": {
+    "source": "Loading collection…",
+    "message": "กำลังโหลดคอลเลกชัน…"
+  },
+  "collections.detail.revoke_inclusion": {
+    "source": "Remove me",
+    "message": "นำฉันออก"
+  },
+  "collections.detail.sensitive_content": {
+    "source": "Sensitive content",
+    "message": "เนื้อหาละเอียดอ่อน"
+  },
+  "collections.detail.sensitive_note": {
+    "source": "The description and accounts may not be suitable for all viewers.",
+    "message": "คำอธิบายและบัญชีในคอลเลกชันอาจไม่เหมาะกับผู้ชมทุกคน"
+  },
+  "collections.detail.share": {
+    "source": "Share this collection",
+    "message": "แชร์คอลเลกชันนี้"
+  },
+  "collections.detail.you_are_in_this_collection": {
+    "source": "You're featured in this collection",
+    "message": "คอลเลกชันนี้แนะนำบัญชีของคุณ"
+  },
+  "collections.edit_details": {
+    "source": "Edit details",
+    "message": "แก้ไขรายละเอียด"
+  },
+  "collections.error_loading_collections": {
+    "source": "There was an error when trying to load these collections.",
+    "message": "เกิดข้อผิดพลาดขณะโหลดคอลเลกชันเหล่านี้"
+  },
+  "collections.hidden_accounts_description": {
+    "source": "You’ve blocked or muted {count, plural, one {this user} other {these users}}",
+    "message": "{count, plural, other {คุณบล็อกหรือปิดเสียงบัญชีเหล่านี้ไว้}}"
+  },
+  "collections.hidden_accounts_link": {
+    "source": "{count, plural, one {# hidden account} other {# hidden accounts}}",
+    "message": "{count, plural, other {บัญชีที่ซ่อนอยู่ # บัญชี}}"
+  },
+  "collections.hints.accounts_counter": {
+    "source": "{count}/{max} accounts",
+    "message": "{count}/{max} บัญชี"
+  },
+  "collections.last_updated_at": {
+    "source": "Last updated: {date}",
+    "message": "อัปเดตล่าสุด: {date}"
+  },
+  "collections.list.collections_with_count": {
+    "source": "{count, plural, one {# Collection} other {# Collections}}",
+    "message": "{count, plural, other {# คอลเลกชัน}}"
+  },
+  "collections.list.created_by_author": {
+    "source": "Created by {name}",
+    "message": "สร้างโดย {name}"
+  },
+  "collections.list.created_by_you": {
+    "source": "Created by you",
+    "message": "สร้างโดยคุณ"
+  },
+  "collections.list.featuring_you": {
+    "source": "Featuring you",
+    "message": "คอลเลกชันที่แนะนำคุณ"
+  },
+  "collections.manage_accounts": {
+    "source": "Manage accounts",
+    "message": "จัดการบัญชี"
+  },
+  "collections.mark_as_sensitive": {
+    "source": "Mark as sensitive",
+    "message": "ทำเครื่องหมายว่ามีเนื้อหาละเอียดอ่อน"
+  },
+  "collections.mark_as_sensitive_hint": {
+    "source": "Hides the collection's description and accounts behind a content warning. The collection name will still be visible.",
+    "message": "ซ่อนคำอธิบายและบัญชีในคอลเลกชันไว้หลังคำเตือนเนื้อหา ชื่อคอลเลกชันยังคงมองเห็นได้"
+  },
+  "collections.maximum_collection_count_description": {
+    "source": "Your server allows creation of up to {count} collections.",
+    "message": "เซิร์ฟเวอร์ของคุณอนุญาตให้สร้างได้สูงสุด {count} คอลเลกชัน"
+  },
+  "collections.maximum_collection_count_reached": {
+    "source": "You have created the maximum number of collections",
+    "message": "คุณสร้างคอลเลกชันถึงจำนวนสูงสุดแล้ว"
+  },
+  "collections.name_length_hint": {
+    "source": "40 characters limit",
+    "message": "จำกัด 40 อักขระ"
+  },
+  "collections.new_collection": {
+    "source": "New collection",
+    "message": "คอลเลกชันใหม่"
+  },
+  "collections.pending_accounts.message": {
+    "source": "Accounts may appear as pending when we’re awaiting a response from the user or their server. Only you can see pending accounts.",
+    "message": "บัญชีอาจแสดงสถานะรอดำเนินการระหว่างรอการตอบกลับจากผู้ใช้หรือเซิร์ฟเวอร์ของผู้ใช้ เฉพาะคุณเท่านั้นที่เห็นบัญชีเหล่านี้"
+  },
+  "collections.pending_accounts.title": {
+    "source": "Why am I seeing pending accounts?",
+    "message": "ทำไมฉันจึงเห็นบัญชีที่รอดำเนินการ?"
+  },
+  "collections.remove_account": {
+    "source": "Remove",
+    "message": "นำออก"
+  },
+  "collections.report_collection": {
+    "source": "Report this collection",
+    "message": "รายงานคอลเลกชันนี้"
+  },
+  "collections.revoke_collection_inclusion": {
+    "source": "Remove myself from this collection",
+    "message": "นำฉันออกจากคอลเลกชันนี้"
+  },
+  "collections.revoke_inclusion.confirmation": {
+    "source": "You've been removed from \"{collection}\"",
+    "message": "นำคุณออกจาก “{collection}” แล้ว"
+  },
+  "collections.revoke_inclusion.error": {
+    "source": "There was an error, please try again later.",
+    "message": "เกิดข้อผิดพลาด โปรดลองอีกครั้งในภายหลัง"
+  },
+  "collections.search_accounts_label": {
+    "source": "Search for an account to add",
+    "message": "ค้นหาบัญชีที่จะเพิ่ม"
+  },
+  "collections.search_accounts_max_reached": {
+    "source": "You have added the maximum number of accounts",
+    "message": "คุณเพิ่มบัญชีถึงจำนวนสูงสุดแล้ว"
+  },
+  "collections.sensitive": {
+    "source": "Sensitive",
+    "message": "เนื้อหาละเอียดอ่อน"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "แชร์"
+  },
+  "collections.sort_alphabetical": {
+    "source": "Alphabetical",
+    "message": "ตามตัวอักษร"
+  },
+  "collections.sort_by": {
+    "source": "Sort by:",
+    "message": "จัดเรียงตาม:"
+  },
+  "collections.sort_date_added": {
+    "source": "Date added",
+    "message": "วันที่เพิ่ม"
+  },
+  "collections.sort_last_active": {
+    "source": "Last active",
+    "message": "ใช้งานล่าสุด"
+  },
+  "collections.sort_most_followers": {
+    "source": "Most followers",
+    "message": "ผู้ติดตามมากที่สุด"
+  },
+  "collections.suggestions.can_not_add": {
+    "source": "Can’t be added",
+    "message": "เพิ่มไม่ได้"
+  },
+  "collections.suggestions.can_not_add_desc": {
+    "source": "These accounts may have opted out of discovery, or they might be on a server that doesn’t support collections.",
+    "message": "บัญชีเหล่านี้อาจปิดการแนะนำบัญชี หรืออาจอยู่บนเซิร์ฟเวอร์ที่ไม่รองรับคอลเลกชัน"
+  },
+  "collections.suggestions.must_follow": {
+    "source": "Must follow first",
+    "message": "ต้องติดตามก่อน"
+  },
+  "collections.suggestions.must_follow_desc": {
+    "source": "These accounts review all follow requests. Followers can add them to collections.",
+    "message": "บัญชีเหล่านี้จะพิจารณาคำขอติดตามทุกคำขอ ผู้ติดตามสามารถเพิ่มบัญชีเหล่านี้ไปยังคอลเลกชันได้"
+  },
+  "collections.topic_hint": {
+    "source": "Add a hashtag that helps others understand the main topic of this collection.",
+    "message": "เพิ่มแฮชแท็กเพื่อช่วยให้ผู้อื่นเข้าใจหัวข้อหลักของคอลเลกชันนี้"
+  },
+  "collections.topic_special_chars_hint": {
+    "source": "Special characters will be removed when saving",
+    "message": "อักขระพิเศษจะถูกลบเมื่อบันทึก"
+  },
+  "collections.unlisted_collections_description": {
+    "source": "These don’t appear on your profile to others. Anyone with the link can discover them.",
+    "message": "ผู้อื่นจะไม่เห็นคอลเลกชันเหล่านี้ในโปรไฟล์ของคุณ แต่ใครก็ตามที่มีลิงก์สามารถเปิดดูได้"
+  },
+  "collections.unlisted_collections_with_count": {
+    "source": "Unlisted collections ({count})",
+    "message": "คอลเลกชันที่ไม่แสดงในรายการ ({count})"
+  },
+  "collections.view_collection": {
+    "source": "View collection",
+    "message": "ดูคอลเลกชัน"
+  },
+  "collections.visibility_public_hint": {
+    "source": "Discoverable in search results and other areas where recommendations appear.",
+    "message": "ค้นพบได้จากผลการค้นหาและตำแหน่งอื่นที่มีคำแนะนำ"
+  },
+  "collections.visibility_title": {
+    "source": "Visibility",
+    "message": "การมองเห็น"
+  },
+  "collections.visibility_unlisted": {
+    "source": "Unlisted",
+    "message": "ไม่แสดงในรายการ"
+  },
+  "collections.visibility_unlisted_hint": {
+    "source": "Visible to anyone with a link. Hidden from search results and recommendations.",
+    "message": "ใครก็ตามที่มีลิงก์สามารถดูได้ ซ่อนจากผลการค้นหาและคำแนะนำ"
+  },
+  "column.other_collections": {
+    "source": "Collections by {name}",
+    "message": "คอลเลกชันโดย {name}"
+  },
+  "column.your_collections": {
+    "source": "Your Collections",
+    "message": "คอลเลกชันของคุณ"
+  },
+  "combobox.close_results": {
+    "source": "Close results",
+    "message": "ปิดผลลัพธ์"
+  },
+  "combobox.loading": {
+    "source": "Loading",
+    "message": "กำลังโหลด"
+  },
+  "combobox.no_results_found": {
+    "source": "No results for this search",
+    "message": "ไม่พบผลลัพธ์สำหรับการค้นหานี้"
+  },
+  "combobox.open_results": {
+    "source": "Open results",
+    "message": "เปิดผลลัพธ์"
+  },
+  "combobox.results_available": {
+    "source": "{count, plural, one {# suggestion} other {# suggestions}} available. Use up and down arrow keys to navigate. Press Enter key to select.",
+    "message": "{count, plural, other {มีคำแนะนำ # รายการ}} ใช้ปุ่มลูกศรขึ้นและลงเพื่อเลื่อน กด Enter เพื่อเลือก"
+  },
+  "compose.error.blank_post": {
+    "source": "Post can't be blank.",
+    "message": "โพสต์ต้องไม่ว่างเปล่า"
+  },
+  "confirmations.delete_collection.confirm": {
+    "source": "Delete",
+    "message": "ลบ"
+  },
+  "confirmations.delete_collection.message": {
+    "source": "This action cannot be undone.",
+    "message": "การดำเนินการนี้ย้อนกลับไม่ได้"
+  },
+  "confirmations.delete_collection.title": {
+    "source": "Delete \"{name}\"?",
+    "message": "ลบ “{name}” หรือไม่?"
+  },
+  "confirmations.discard_draft.edit.cancel": {
+    "source": "Resume editing",
+    "message": "กลับไปแก้ไขต่อ"
+  },
+  "confirmations.discard_draft.edit.message": {
+    "source": "Continuing will discard any changes you have made to the post you are currently editing.",
+    "message": "หากดำเนินการต่อ การเปลี่ยนแปลงที่ทำกับโพสต์ที่กำลังแก้ไขจะถูกละทิ้ง"
+  },
+  "confirmations.discard_draft.edit.title": {
+    "source": "Discard changes to your post?",
+    "message": "ละทิ้งการเปลี่ยนแปลงในโพสต์หรือไม่?"
+  },
+  "confirmations.discard_draft.post.cancel": {
+    "source": "Resume draft",
+    "message": "กลับไปเขียนฉบับร่างต่อ"
+  },
+  "confirmations.discard_draft.post.message": {
+    "source": "Continuing will discard the post you are currently composing.",
+    "message": "หากดำเนินการต่อ โพสต์ที่กำลังเขียนจะถูกละทิ้ง"
+  },
+  "confirmations.hide_featured_tab.confirm": {
+    "source": "Hide tab",
+    "message": "ซ่อนแท็บ"
+  },
+  "confirmations.hide_featured_tab.intro": {
+    "source": "You can change this at any time under <i>Edit profile > Profile tab settings</i>.",
+    "message": "เปลี่ยนได้ทุกเมื่อใน <i>แก้ไขโปรไฟล์ → การตั้งค่าแท็บโปรไฟล์</i>"
+  },
+  "confirmations.hide_featured_tab.message": {
+    "source": "This will hide the tab for users on {serverName} and other servers running the latest version of Mastodon. Other displays may vary.",
+    "message": "แท็บนี้จะถูกซ่อนจากผู้ใช้บน {serverName} และเซิร์ฟเวอร์อื่นที่ใช้ Mastodon รุ่นล่าสุด ที่อื่นอาจแสดงผลต่างกัน"
+  },
+  "confirmations.hide_featured_tab.title": {
+    "source": "Hide \"Featured\" tab?",
+    "message": "ซ่อนแท็บ “แนะนำ” หรือไม่?"
+  },
+  "confirmations.private_quote_notify.cancel": {
+    "source": "Back to editing",
+    "message": "กลับไปแก้ไข"
+  },
+  "confirmations.private_quote_notify.do_not_show_again": {
+    "source": "Don't show me this message again",
+    "message": "ไม่ต้องแสดงข้อความนี้อีก"
+  },
+  "confirmations.quiet_post_quote_info.message": {
+    "source": "When quoting a quiet public post, your post will be hidden from trending timelines.",
+    "message": "หากคุณอ้างถึงโพสต์สาธารณะแบบไม่ขึ้นรายการ โพสต์ของคุณจะไม่ปรากฏในไทม์ไลน์ยอดนิยม"
+  },
+  "confirmations.quiet_post_quote_info.title": {
+    "source": "Quoting quiet public posts",
+    "message": "การอ้างถึงโพสต์สาธารณะแบบไม่ขึ้นรายการ"
+  },
+  "confirmations.revoke_collection_inclusion.confirm": {
+    "source": "Remove me",
+    "message": "นำฉันออก"
+  },
+  "confirmations.revoke_collection_inclusion.message": {
+    "source": "The curator won't be able to re-add you to this collection for 24 hours. To prevent them from adding you to collections permanently, you can block them.",
+    "message": "ผู้จัดคอลเลกชันจะเพิ่มคุณกลับเข้าคอลเลกชันนี้ไม่ได้เป็นเวลา 24 ชั่วโมง หากต้องการไม่ให้เพิ่มคุณลงในคอลเลกชันอีก คุณสามารถบล็อกบัญชีดังกล่าวได้"
+  },
+  "confirmations.revoke_collection_inclusion.title": {
+    "source": "Remove yourself from this collection?",
+    "message": "นำตัวคุณออกจากคอลเลกชันนี้หรือไม่?"
+  },
+  "confirmations.revoke_quote.message": {
+    "source": "This action cannot be undone.",
+    "message": "การดำเนินการนี้ย้อนกลับไม่ได้"
+  },
+  "confirmations.withdraw_request.title": {
+    "source": "Withdraw request to follow {name}?",
+    "message": "ถอนคำขอติดตาม {name} หรือไม่?"
+  },
+  "content_warning.show_short": {
+    "source": "Show",
+    "message": "แสดง"
+  },
+  "copy_icon_button.copy_this_text": {
+    "source": "Copy link to clipboard",
+    "message": "คัดลอกลิงก์ไปยังคลิปบอร์ด"
+  },
+  "custom_homepage.about": {
+    "source": "About",
+    "message": "เกี่ยวกับ"
+  },
+  "custom_homepage.about_this_server": {
+    "source": "About this server",
+    "message": "เกี่ยวกับเซิร์ฟเวอร์นี้"
+  },
+  "custom_homepage.administered_by": {
+    "source": "Administered by",
+    "message": "ดูแลโดย"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "ติดต่อ:"
+  },
+  "custom_homepage.these_are_the_latest_posts": {
+    "source": "These are the latest 40 posts from accounts on this server.",
+    "message": "นี่คือ 40 โพสต์ล่าสุดจากบัญชีบนเซิร์ฟเวอร์นี้"
+  },
+  "dismissable_banner.public_timeline": {
+    "source": "These are the most recent public posts from people on the fediverse that people on {domain} follow.",
+    "message": "นี่คือโพสต์สาธารณะล่าสุดจากผู้ใช้ในเฟดิเวิร์สที่คนบน {domain} ติดตาม"
+  },
+  "email_subscriptions.email": {
+    "source": "Email",
+    "message": "อีเมล"
+  },
+  "email_subscriptions.form.action": {
+    "source": "Subscribe",
+    "message": "สมัครรับข่าวสาร"
+  },
+  "email_subscriptions.form.bottom": {
+    "source": "Get posts in your inbox without creating a Mastodon account. Unsubscribe at any time. For more information, refer to the <a>Privacy Policy</a>.",
+    "message": "รับโพสต์ทางอีเมลได้โดยไม่ต้องสร้างบัญชี Mastodon ยกเลิกการสมัครได้ทุกเมื่อ ดูข้อมูลเพิ่มเติมใน<a>นโยบายความเป็นส่วนตัว</a>"
+  },
+  "email_subscriptions.form.title": {
+    "source": "Sign up for email updates from {name}",
+    "message": "สมัครรับข้อมูลอัปเดตจาก {name} ทางอีเมล"
+  },
+  "email_subscriptions.submitted.lead": {
+    "source": "Check your inbox for an email to finish signing up for email updates.",
+    "message": "ตรวจสอบกล่องจดหมายเพื่อดำเนินการสมัครรับข้อมูลทางอีเมลให้เสร็จสิ้น"
+  },
+  "email_subscriptions.submitted.title": {
+    "source": "One more step",
+    "message": "เหลืออีกหนึ่งขั้นตอน"
+  },
+  "email_subscriptions.validation.email.blocked": {
+    "source": "Blocked email provider",
+    "message": "ผู้ให้บริการอีเมลนี้ถูกบล็อก"
+  },
+  "email_subscriptions.validation.email.invalid": {
+    "source": "Invalid email address",
+    "message": "ที่อยู่อีเมลไม่ถูกต้อง"
+  },
+  "empty_column.account_featured_self.no_collections_button": {
+    "source": "Create a collection",
+    "message": "สร้างคอลเลกชัน"
+  },
+  "empty_column.account_featured_self.no_collections_hide_tab": {
+    "source": "Hide this tab instead",
+    "message": "ซ่อนแท็บนี้แทน"
+  },
+  "empty_column.account_featured_self.showcase_accounts": {
+    "source": "Showcase your favorite accounts",
+    "message": "แนะนำบัญชีโปรดของคุณ"
+  },
+  "empty_column.account_featured_self.showcase_accounts_desc": {
+    "source": "Collections are curated lists of accounts to help others discover more of the Fediverse.",
+    "message": "คอลเลกชันคือรายการบัญชีที่คัดสรรมาเพื่อช่วยให้ผู้อื่นค้นพบเฟดิเวิร์สได้มากขึ้น"
+  },
+  "empty_column.account_featured_unknown.other": {
+    "source": "This account hasn’t featured anything yet.",
+    "message": "บัญชีนี้ยังไม่ได้แนะนำอะไร"
+  },
+  "empty_column.account_featured.other": {
+    "source": "{acct} has not featured anything yet.",
+    "message": "{acct} ยังไม่ได้แนะนำอะไร"
+  },
+  "empty_column.collections": {
+    "source": "{acct} has not created any collections yet.",
+    "message": "{acct} ยังไม่ได้สร้างคอลเลกชัน"
+  },
+  "empty_column.collections_self": {
+    "source": "You have not created any collections yet.",
+    "message": "คุณยังไม่ได้สร้างคอลเลกชัน"
+  },
+  "empty_column.collections.featured_in": {
+    "source": "You have not been added to any collections yet.",
+    "message": "ยังไม่มีใครเพิ่มคุณลงในคอลเลกชัน"
+  },
+  "empty_column.collections.featured_in_undiscoverable": {
+    "source": "In order for people to add you to collections, you need to allow featuring in discovery experiences from <link>Preferences > Privacy and reach</link>",
+    "message": "หากต้องการให้ผู้อื่นเพิ่มคุณลงในคอลเลกชัน ให้เปิดอนุญาตการแนะนำบัญชีใน <link>การตั้งค่า → ความเป็นส่วนตัวและการเข้าถึง</link>"
+  },
+  "empty_column.disabled_feed": {
+    "source": "This feed has been disabled by your server administrators.",
+    "message": "ผู้ดูแลเซิร์ฟเวอร์ปิดใช้งานฟีดนี้แล้ว"
+  },
+  "empty_state.no_results": {
+    "source": "No results",
+    "message": "ไม่พบผลลัพธ์"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "featured_tags.suggestions": {
+    "source": "Lately you’ve posted about {items}. Add these as featured hashtags?",
+    "message": "ช่วงนี้คุณโพสต์เกี่ยวกับ {items} ต้องการเพิ่มเป็นแฮชแท็กแนะนำหรือไม่?"
+  },
+  "featured_tags.suggestions.add": {
+    "source": "Add",
+    "message": "เพิ่ม"
+  },
+  "featured_tags.suggestions.added": {
+    "source": "Manage your featured hashtags at any time under <link>Edit Profile > Featured hashtags</link>.",
+    "message": "จัดการแฮชแท็กแนะนำได้ทุกเมื่อที่ <link>แก้ไขโปรไฟล์ → แฮชแท็กแนะนำ</link>"
+  },
+  "featured_tags.suggestions.dismiss": {
+    "source": "No thanks",
+    "message": "ไม่ ขอบคุณ"
+  },
+  "followers.title": {
+    "source": "Following {name}",
+    "message": "ผู้ติดตาม {name}"
+  },
+  "following.title": {
+    "source": "Followed by {name}",
+    "message": "บัญชีที่ {name} ติดตาม"
+  },
+  "footer.about_mastodon": {
+    "source": "About Mastodon",
+    "message": "เกี่ยวกับ Mastodon"
+  },
+  "footer.about_server": {
+    "source": "About {domain}",
+    "message": "เกี่ยวกับ {domain}"
+  },
+  "form_error.blank": {
+    "source": "Field cannot be blank.",
+    "message": "ช่องข้อมูลต้องไม่ว่างเปล่า"
+  },
+  "form_field.optional": {
+    "source": "(optional)",
+    "message": "(ไม่บังคับ)"
+  },
+  "ignore_notifications_modal.bots_title": {
+    "source": "Ignore notifications from bots?",
+    "message": "เพิกเฉยต่อการแจ้งเตือนจากบอตหรือไม่?"
+  },
+  "info_button.what_is_alt_text": {
+    "source": "<h1>What is alt text?</h1> <p>Alt text provides image descriptions for people with vision impairments, low-bandwidth connections, or those seeking extra context.</p> <p>You can improve accessibility and understanding for everyone by writing clear, concise, and objective alt text.</p> <ul> <li>Capture important elements</li> <li>Summarize text in images</li> <li>Use regular sentence structure</li> <li>Avoid redundant information</li> <li>Focus on trends and key findings in complex visuals (like diagrams or maps)</li> </ul>",
+    "message": "<h1>ข้อความทดแทนคืออะไร?</h1><p>ข้อความทดแทนอธิบายภาพสำหรับผู้ที่มีความบกพร่องทางการมองเห็น ผู้ที่ใช้การเชื่อมต่อความเร็วต่ำ หรือผู้ที่ต้องการบริบทเพิ่มเติม</p><p>คุณช่วยให้ทุกคนเข้าถึงและเข้าใจภาพได้ดีขึ้นด้วยข้อความทดแทนที่ชัดเจน กระชับ และเป็นกลาง</p><ul><li>ระบุองค์ประกอบสำคัญ</li><li>สรุปข้อความในภาพ</li><li>ใช้โครงสร้างประโยคตามปกติ</li><li>เลี่ยงรายละเอียดซ้ำซ้อน</li><li>เน้นแนวโน้มและข้อค้นพบสำคัญในภาพที่ซับซ้อน เช่น แผนภาพหรือแผนที่</li></ul>"
+  },
+  "interaction_modal.action": {
+    "source": "To interact with {name}'s post, you need to sign into your account on whatever Mastodon server you use.",
+    "message": "หากต้องการโต้ตอบกับโพสต์ของ {name} ให้เข้าระบบบัญชีของคุณบนเซิร์ฟเวอร์ Mastodon ที่คุณใช้อยู่"
+  },
+  "interaction_modal.action_follow": {
+    "source": "To follow {name}, you need to sign into your account on whatever Mastodon server you use.",
+    "message": "หากต้องการติดตาม {name} ให้เข้าระบบบัญชีของคุณบนเซิร์ฟเวอร์ Mastodon ที่คุณใช้อยู่"
+  },
+  "keyboard_shortcuts.direct": {
+    "source": "Open private mentions column",
+    "message": "เปิดคอลัมน์การกล่าวถึงแบบส่วนตัว"
+  },
+  "keyboard_shortcuts.explore": {
+    "source": "Open trending timeline",
+    "message": "เปิดไทม์ไลน์ยอดนิยม"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.backspace": {
+    "source": "Backspace",
+    "message": "Backspace"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Enter"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "keyboard_shortcuts.keys.page_down": {
+    "source": "Page Down",
+    "message": "Page Down"
+  },
+  "keyboard_shortcuts.keys.page_up": {
+    "source": "Page Up",
+    "message": "Page Up"
+  },
+  "keyboard_shortcuts.top": {
+    "source": "Move to top of list",
+    "message": "ไปยังด้านบนของรายการ"
+  },
+  "keyboard_shortcuts.translate": {
+    "source": "Translate a post",
+    "message": "แปลโพสต์"
+  },
+  "limited_account_hint.title": {
+    "source": "This profile or server has been hidden by the moderators of {domain}.",
+    "message": "ผู้ตรวจสอบของ {domain} ซ่อนโปรไฟล์หรือเซิร์ฟเวอร์นี้ไว้"
+  },
+  "navigation_bar.collections": {
+    "source": "Collections",
+    "message": "คอลเลกชัน"
+  },
+  "navigation_bar.main": {
+    "source": "Main",
+    "message": "หลัก"
+  },
+  "notification.added_to_collection": {
+    "source": "{name} added you to a collection",
+    "message": "{name} เพิ่มคุณลงในคอลเลกชัน"
+  },
+  "notification.annual_report.message": {
+    "source": "Your {year} #Wrapstodon awaits! Unveil your year's highlights and memorable moments on Mastodon!",
+    "message": "พบกับ #Wrapstodon ปี {year} ของคุณ! ย้อนดูไฮไลต์และช่วงเวลาน่าจดจำบน Mastodon ตลอดปี"
+  },
+  "notification.collection_update": {
+    "source": "{name} edited a collection you’re in",
+    "message": "{name} แก้ไขคอลเลกชันที่มีคุณอยู่"
+  },
+  "notifications.column_settings.collections": {
+    "source": "Collections:",
+    "message": "คอลเลกชัน:"
+  },
+  "notifications.filter.collections": {
+    "source": "Collections",
+    "message": "คอลเลกชัน"
+  },
+  "notifications.policy.filter_bots_hint": {
+    "source": "Accounts marked as automated",
+    "message": "บัญชีที่ทำเครื่องหมายว่าทำงานอัตโนมัติ"
+  },
+  "notifications.policy.filter_bots_title": {
+    "source": "Bots",
+    "message": "บอต"
+  },
+  "onboarding.profile.finish": {
+    "source": "Finish",
+    "message": "เสร็จสิ้น"
+  },
+  "privacy.quote.anyone": {
+    "source": "{visibility}, quotes allowed",
+    "message": "{visibility} และอนุญาตให้อ้างถึง"
+  },
+  "quote_error.edit": {
+    "source": "Quotes cannot be added when editing a post.",
+    "message": "ไม่สามารถเพิ่มการอ้างถึงขณะแก้ไขโพสต์ได้"
+  },
+  "quote_error.poll": {
+    "source": "Quoting is not allowed with polls.",
+    "message": "ไม่สามารถอ้างถึงพร้อมกับสร้างโพลได้"
+  },
+  "quote_error.private_mentions": {
+    "source": "Quoting is not allowed with direct mentions.",
+    "message": "ไม่สามารถอ้างถึงพร้อมกับกล่าวถึงแบบส่วนตัวได้"
+  },
+  "quote_error.quote": {
+    "source": "Only one quote at a time is allowed.",
+    "message": "อ้างถึงได้ครั้งละหนึ่งโพสต์เท่านั้น"
+  },
+  "quote_error.unauthorized": {
+    "source": "You are not authorized to quote this post.",
+    "message": "คุณไม่ได้รับอนุญาตให้อ้างถึงโพสต์นี้"
+  },
+  "quote_error.upload": {
+    "source": "Quoting is not allowed with media attachments.",
+    "message": "ไม่สามารถอ้างถึงพร้อมกับแนบสื่อได้"
+  },
+  "remove_quote_hint.message": {
+    "source": "You can do so from the {icon} options menu.",
+    "message": "ทำได้จากเมนูตัวเลือก {icon}"
+  },
+  "remove_quote_hint.title": {
+    "source": "Want to remove your quoted post?",
+    "message": "ต้องการนำโพสต์ที่คุณอ้างถึงออกหรือไม่?"
+  },
+  "report.category.title_account": {
+    "source": "Tell us what's going on with this profile",
+    "message": "บอกเราว่าโปรไฟล์นี้มีปัญหาอะไร"
+  },
+  "report.category.title_collection": {
+    "source": "Tell us what's going on with this collection",
+    "message": "บอกเราว่าคอลเลกชันนี้มีปัญหาอะไร"
+  },
+  "report.category.title_status": {
+    "source": "Tell us what's going on with this post",
+    "message": "บอกเราว่าโพสต์นี้มีปัญหาอะไร"
+  },
+  "report.submission_error": {
+    "source": "Report could not be submitted",
+    "message": "ส่งรายงานไม่ได้"
+  },
+  "report.submission_error_details": {
+    "source": "Please check your network connection and try again later.",
+    "message": "ตรวจสอบการเชื่อมต่อเครือข่ายแล้วลองอีกครั้งในภายหลัง"
+  },
+  "search_results.collections": {
+    "source": "Collections",
+    "message": "คอลเลกชัน"
+  },
+  "search_results.no_search_yet": {
+    "source": "Try searching for posts, profiles or hashtags.",
+    "message": "ลองค้นหาโพสต์ โปรไฟล์ หรือแฮชแท็ก"
+  },
+  "server_banner.more_about_this_server": {
+    "source": "More about this server",
+    "message": "ข้อมูลเพิ่มเติมเกี่ยวกับเซิร์ฟเวอร์นี้"
+  },
+  "skip_links.hotkey": {
+    "source": "<span>Hotkey</span> {hotkey}",
+    "message": "<span>แป้นลัด</span> {hotkey}"
+  },
+  "skip_links.skip_to_content": {
+    "source": "Skip to main content",
+    "message": "ข้ามไปยังเนื้อหาหลัก"
+  },
+  "skip_links.skip_to_navigation": {
+    "source": "Skip to main navigation",
+    "message": "ข้ามไปยังเมนูนำทางหลัก"
+  },
+  "status.all_disabled": {
+    "source": "Boosts and quotes are disabled",
+    "message": "ปิดการบูสต์และการอ้างถึง"
+  },
+  "status.cannot_edit": {
+    "source": "You are not allowed to edit this post",
+    "message": "คุณไม่ได้รับอนุญาตให้แก้ไขโพสต์นี้"
+  },
+  "status.cannot_quote": {
+    "source": "You are not allowed to quote this post",
+    "message": "คุณไม่ได้รับอนุญาตให้อ้างถึงโพสต์นี้"
+  },
+  "status.contains_quote": {
+    "source": "Contains quote",
+    "message": "มีโพสต์ที่อ้างถึง"
+  },
+  "status.context.loading": {
+    "source": "Loading more replies",
+    "message": "กำลังโหลดการตอบกลับเพิ่มเติม"
+  },
+  "status.context.loading_error": {
+    "source": "Couldn't load new replies",
+    "message": "โหลดการตอบกลับใหม่ไม่ได้"
+  },
+  "status.context.loading_success": {
+    "source": "New replies loaded",
+    "message": "โหลดการตอบกลับใหม่แล้ว"
+  },
+  "status.context.more_replies_found": {
+    "source": "More replies found",
+    "message": "พบการตอบกลับเพิ่มเติม"
+  },
+  "status.favourites_count": {
+    "source": "{count, plural, one {{counter} favorite} other {{counter} favorites}}",
+    "message": "{count, plural, other {{counter} รายการโปรด}}"
+  },
+  "status.not_quoted": {
+    "source": "You are not quoted in this post",
+    "message": "ไม่มีการอ้างถึงโพสต์ของคุณในโพสต์นี้"
+  },
+  "status.public_only": {
+    "source": "This post is private",
+    "message": "โพสต์นี้เป็นส่วนตัว"
+  },
+  "status.quote": {
+    "source": "Quote",
+    "message": "อ้างถึง"
+  },
+  "status.quote_error.blocked_account_hint.title": {
+    "source": "This post is hidden because you've blocked @{name}.",
+    "message": "ซ่อนโพสต์นี้เพราะคุณบล็อก @{name}"
+  },
+  "status.quote_error.blocked_domain_hint.title": {
+    "source": "This post is hidden because you've blocked {domain}.",
+    "message": "ซ่อนโพสต์นี้เพราะคุณบล็อก {domain}"
+  },
+  "status.quote_error.filtered": {
+    "source": "Hidden due to one of your filters",
+    "message": "ซ่อนตามตัวกรองที่คุณตั้งไว้"
+  },
+  "status.quote_error.limited_account_hint.title": {
+    "source": "This account has been hidden by the moderators of {domain}.",
+    "message": "ผู้ตรวจสอบของ {domain} ซ่อนบัญชีนี้ไว้"
+  },
+  "status.quote_error.muted_account_hint.title": {
+    "source": "This post is hidden because you've muted @{name}.",
+    "message": "ซ่อนโพสต์นี้เพราะคุณปิดเสียง @{name}"
+  },
+  "status.quote_error.not_available": {
+    "source": "Post unavailable",
+    "message": "ดูโพสต์ไม่ได้"
+  },
+  "status.quote_error.pending_approval": {
+    "source": "Post pending",
+    "message": "โพสต์อยู่ระหว่างรออนุมัติ"
+  },
+  "status.quote_error.pending_approval_popout.body": {
+    "source": "On Mastodon, you can control whether someone can quote you. This post is pending while we're getting the original author's approval.",
+    "message": "บน Mastodon คุณกำหนดได้ว่าใครอ้างถึงโพสต์ของคุณได้ ขณะนี้กำลังรอการอนุมัติจากผู้เขียนโพสต์ต้นฉบับ"
+  },
+  "status.quote_error.revoked": {
+    "source": "Post removed by author",
+    "message": "ผู้เขียนนำโพสต์ออกแล้ว"
+  },
+  "status.quote_manual_review": {
+    "source": "Author will manually review",
+    "message": "ผู้เขียนจะตรวจสอบด้วยตนเอง"
+  },
+  "status.quote_noun": {
+    "source": "Quote",
+    "message": "โพสต์ที่อ้างถึง"
+  },
+  "status.quote_policy_change": {
+    "source": "Change who can quote",
+    "message": "เปลี่ยนผู้ที่สามารถอ้างถึงได้"
+  },
+  "status.quote_private": {
+    "source": "Private posts cannot be quoted",
+    "message": "ไม่สามารถอ้างถึงโพสต์ส่วนตัวได้"
+  },
+  "status.quote.cancel": {
+    "source": "Cancel quote",
+    "message": "ยกเลิกการอ้างถึง"
+  },
+  "status.quotes_count": {
+    "source": "{count, plural, one {{counter} quote} other {{counter} quotes}}",
+    "message": "{count, plural, other {อ้างถึง {counter} ครั้ง}}"
+  },
+  "status.quotes.empty": {
+    "source": "No one has quoted this post yet. When someone does, it will show up here.",
+    "message": "ยังไม่มีใครอ้างถึงโพสต์นี้ เมื่อมีคนอ้างถึง โพสต์นั้นจะปรากฏที่นี่"
+  },
+  "status.quotes.local_other_disclaimer": {
+    "source": "Quotes rejected by the author will not be shown.",
+    "message": "การอ้างถึงที่ผู้เขียนปฏิเสธจะไม่ปรากฏ"
+  },
+  "status.quotes.remote_other_disclaimer": {
+    "source": "Only quotes from {domain} are guaranteed to be shown here. Quotes rejected by the author will not be shown.",
+    "message": "รับประกันว่าจะแสดงเฉพาะการอ้างถึงจาก {domain} การอ้างถึงที่ผู้เขียนปฏิเสธจะไม่ปรากฏ"
+  },
+  "status.reblog_or_quote": {
+    "source": "Boost or quote",
+    "message": "บูสต์หรืออ้างถึง"
+  },
+  "status.reblogs_count": {
+    "source": "{count, plural, one {{counter} boost} other {{counter} boosts}}",
+    "message": "{count, plural, other {บูสต์ {counter} ครั้ง}}"
+  },
+  "status.request_quote": {
+    "source": "Request to quote",
+    "message": "ขออนุญาตอ้างถึง"
+  },
+  "status.revoke_quote": {
+    "source": "Remove my post from @{name}’s post",
+    "message": "นำโพสต์ของฉันออกจากโพสต์ของ @{name}"
+  },
+  "tabs_bar.quick_links": {
+    "source": "Quick links",
+    "message": "ลิงก์ด่วน"
+  },
+  "tag.remove": {
+    "source": "Remove",
+    "message": "นำออก"
+  },
+  "terms_of_service.effective_as_of": {
+    "source": "Effective as of {date}",
+    "message": "มีผลตั้งแต่ {date}"
+  },
+  "terms_of_service.upcoming_changes_on": {
+    "source": "Upcoming changes on {date}",
+    "message": "จะมีการเปลี่ยนแปลงในวันที่ {date}"
+  },
+  "upload_error.quote": {
+    "source": "File upload not allowed with quotes.",
+    "message": "ไม่สามารถอัปโหลดไฟล์พร้อมกับอ้างถึงโพสต์ได้"
+  },
+  "video.skip_backward": {
+    "source": "Skip backward",
+    "message": "ข้ามย้อนกลับ"
+  },
+  "video.skip_forward": {
+    "source": "Skip forward",
+    "message": "ข้ามไปข้างหน้า"
+  },
+  "video.volume_down": {
+    "source": "Volume down",
+    "message": "ลดระดับเสียง"
+  },
+  "video.volume_up": {
+    "source": "Volume up",
+    "message": "เพิ่มระดับเสียง"
+  },
+  "visibility_modal.direct_quote_warning.text": {
+    "source": "If you save the current settings, the embedded quote will be converted to a link.",
+    "message": "หากบันทึกการตั้งค่าปัจจุบัน โพสต์ที่อ้างถึงจะเปลี่ยนเป็นลิงก์"
+  },
+  "visibility_modal.direct_quote_warning.title": {
+    "source": "Quotes can't be embedded in private mentions",
+    "message": "ไม่สามารถฝังโพสต์ที่อ้างถึงในการกล่าวถึงแบบส่วนตัวได้"
+  },
+  "visibility_modal.helper.direct_quoting": {
+    "source": "Private mentions authored on Mastodon can't be quoted by others.",
+    "message": "ผู้อื่นไม่สามารถอ้างถึงโพสต์แบบกล่าวถึงส่วนตัวที่สร้างบน Mastodon ได้"
+  },
+  "visibility_modal.helper.privacy_editing": {
+    "source": "Visibility can't be changed after a post is published.",
+    "message": "เปลี่ยนการมองเห็นไม่ได้หลังจากเผยแพร่โพสต์แล้ว"
+  },
+  "visibility_modal.helper.privacy_private_self_quote": {
+    "source": "Self-quotes of private posts cannot be made public.",
+    "message": "ไม่สามารถเผยแพร่โพสต์ที่อ้างถึงโพสต์ส่วนตัวของคุณเองเป็นสาธารณะได้"
+  },
+  "visibility_modal.helper.private_quoting": {
+    "source": "Follower-only posts authored on Mastodon can't be quoted by others.",
+    "message": "ผู้อื่นไม่สามารถอ้างถึงโพสต์เฉพาะผู้ติดตามที่สร้างบน Mastodon ได้"
+  },
+  "visibility_modal.helper.unlisted_quoting": {
+    "source": "When people quote you, their post will also be hidden from trending timelines.",
+    "message": "เมื่อมีคนอ้างถึงโพสต์ของคุณ โพสต์ของคนนั้นจะไม่ปรากฏในไทม์ไลน์ยอดนิยมเช่นกัน"
+  },
+  "visibility_modal.instructions": {
+    "source": "Control who can interact with this post. You can also apply settings to all future posts by navigating to <link>Preferences > Posting defaults</link>.",
+    "message": "กำหนดว่าใครโต้ตอบกับโพสต์นี้ได้ คุณยังนำการตั้งค่าไปใช้กับโพสต์ในอนาคตทั้งหมดได้ที่ <link>การตั้งค่า → ค่าเริ่มต้นการโพสต์</link>"
+  },
+  "visibility_modal.quote_label": {
+    "source": "Who can quote",
+    "message": "ใครอ้างถึงได้"
+  }
+}

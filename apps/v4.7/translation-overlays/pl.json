@@ -1,0 +1,342 @@
+{
+  "account_edit_tags.help_text": {
+    "source": "Featured hashtags help users discover and interact with your profile. They appear as filters on your Profile page’s Activity view.",
+    "message": "Polecane hashtagi pomagają użytkownikom odkrywać i wchodzić w interakcje z Twoim profilem. Są one wyświetlane jako filtry w widoku aktywności na stronie profilu."
+  },
+  "account_edit.field_edit_modal.link_emoji_warning": {
+    "source": "We recommend against the use of custom emoji in combination with urls. Custom fields containing both will display as text only instead of as a link, in order to prevent user confusion.",
+    "message": "Odradzamy użycie niestandardowych emoji w połączeniu z adresami url. Niestandardowe pola zawierające oba będą wyświetlane jako zwykły tekst zamiast jako link, aby zapobiec dezorientacji użytkowników."
+  },
+  "account_edit.field_reorder_modal.drag_cancel": {
+    "source": "Dragging was cancelled. Field \"{item}\" was dropped.",
+    "message": "Przeciąganie zostało anulowane. Pole \"{item}\" zostało upuszczone."
+  },
+  "account_edit.field_reorder_modal.drag_end": {
+    "source": "Field \"{item}\" was dropped.",
+    "message": "Pole \"{item}\" zostało upuszczone."
+  },
+  "account_edit.field_reorder_modal.drag_instructions": {
+    "source": "To rearrange custom fields, press space or enter. While dragging, use the arrow keys to move the field up or down. Press space or enter again to drop the field in its new position, or press escape to cancel.",
+    "message": "Żeby zmienić kolejność pól niestandardowych, naciśnij spację lub enter. Podczas przeciągania, użyj strzałek do przesunięcia pola w górę lub w dół. Naciśnij ponownie spację lub enter, żeby upuścić pole w nowym miejscu, albo escape, żeby anulować."
+  },
+  "account_edit.field_reorder_modal.drag_move": {
+    "source": "Field \"{item}\" was moved.",
+    "message": "Pole \"{item}\" zostało przeniesione."
+  },
+  "account_edit.field_reorder_modal.drag_over": {
+    "source": "Field \"{item}\" was moved over \"{over}\".",
+    "message": "Pole \"{item}\" zostało przeniesione nad polem \"{over}\"."
+  },
+  "account_edit.field_reorder_modal.drag_start": {
+    "source": "Picked up field \"{item}\".",
+    "message": "Podniesiono pole \"{item}\"."
+  },
+  "account_edit.field_reorder_modal.title": {
+    "source": "Rearrange fields",
+    "message": "Zmień kolejność pól"
+  },
+  "account_edit.verified_modal.details": {
+    "source": "Add credibility to your Mastodon profile by verifying links to personal websites. Here’s how it works:",
+    "message": "Dodaj wiarygodności swojemu profilowi Mastodon poprzez weryfikację linków do osobistych stron internetowych. Oto jak to działa:"
+  },
+  "account_edit.verified_modal.invisible_link.details": {
+    "source": "Add the link to your header. The important part is rel=\"me\" which prevents impersonation on websites with user-generated content. You can even use a link tag in the header of the page instead of {tag}, but the HTML must be accessible without executing JavaScript.",
+    "message": "Dodaj link do twojego nagłówka. Ważną częścią jest rel=\"me\", która zapobiega podszywaniu się na stronach internetowych z zawartością generowaną przez użytkownika. Możesz nawet użyć znacznika link w nagłówku strony zamiast {tag}, ale HTML musi być dostępny bez wykonywania JavaScript."
+  },
+  "account_edit.verified_modal.step1.header": {
+    "source": "Copy the HTML code below and paste into the header of your website",
+    "message": "Skopiuj poniższy kod HTML i wklej go do nagłówka swojej strony"
+  },
+  "account_edit.verified_modal.step2.details": {
+    "source": "If you’ve already added your website as a custom field, you’ll need to delete and re-add it to trigger verification.",
+    "message": "Jeśli już dodałeś swoją stronę jako pole niestandardowe, musisz ją usunąć i dodać ponownie, aby uruchomić weryfikację."
+  },
+  "account_edit.verified_modal.step2.header": {
+    "source": "Add your website as a custom field",
+    "message": "Dodaj swoją stronę jako pole niestandardowe"
+  },
+  "account.badges.admin": {
+    "source": "Admin",
+    "message": "Administrator"
+  },
+  "account.hame.invalid_handle": {
+    "source": "Handle unavailable",
+    "message": "Identyfikator niedostępny"
+  },
+  "account.name.help.invalid_explanation": {
+    "source": "This can happen when a user changes username, and is generally temporary. If this persists, it may be because of an unavailable server or some misconfiguration on their end.",
+    "message": "Może się to zdarzyć, gdy użytkownik zmienia nazwę użytkownika i jest to na ogół tymczasowe. Jeśli się to powtarza, może to być spowodowane niedostępnym serwerem lub błędną konfiguracją po ich stronie."
+  },
+  "account.name.help.invalid_header": {
+    "source": "This user's handle is being updated",
+    "message": "Ten identyfikator użytkownika jest aktualizowany"
+  },
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "annual_report.summary.followers.new_followers": {
+    "source": "{count, plural, one {new follower} other {new followers}}",
+    "message": "{count, plural, one {nowy obserwujący} few {nowych obserwujących} many {nowych obserwujących} other {nowych obserwujących}}"
+  },
+  "annual_report.summary.highlighted_post.boost_count": {
+    "source": "This post was boosted {count, plural, one {once} other {# times}}.",
+    "message": "Ten post został podbity {count, plural, one {raz} few {# razy} many {# razy} other {# razy}}."
+  },
+  "annual_report.summary.most_used_hashtag.used_count": {
+    "source": "You included this hashtag in {count, plural, one {one post} other {# posts}}.",
+    "message": "Dodałeś(-aś) ten hashtag w {count, plural, one {jednym poście} few {# postach} many {# postach} other {# postach}}."
+  },
+  "annual_report.summary.most_used_hashtag.used_count_public": {
+    "source": "{name} included this hashtag in {count, plural, one {one post} other {# posts}}.",
+    "message": "{name} dodał(-a) ten hashtag w {count, plural, one {jednym poście} few {# postach} many {# postach} other {# postach}}."
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "carousel.current": {
+    "source": "<sr>Slide</sr> {current, number} / {max, number}",
+    "message": "<sr>Slajd</sr> {current, number} / {max, number}"
+  },
+  "carousel.slide": {
+    "source": "Slide {current, number} of {max, number}",
+    "message": "Slajd {current, number} z {max, number}"
+  },
+  "character_counter.recommended": {
+    "source": "{currentLength}/{maxLength} recommended characters",
+    "message": "{currentLength}/{maxLength} zalecanych znaków"
+  },
+  "character_counter.required": {
+    "source": "{currentLength}/{maxLength} characters",
+    "message": "{currentLength}/{maxLength} znaków"
+  },
+  "collections.create_new_collection": {
+    "source": "Create new collection",
+    "message": "Utwórz nową kolekcję"
+  },
+  "collections.detail.author_added_you_on_date": {
+    "source": "{author} added you on {date}",
+    "message": "{author} dodał(-a) Cię dnia {date}"
+  },
+  "collections.detail.sensitive_note": {
+    "source": "The description and accounts may not be suitable for all viewers.",
+    "message": "Opis i konta mogą nie być odpowiednie dla wszystkich odbiorców."
+  },
+  "collections.error_loading_collections": {
+    "source": "There was an error when trying to load these collections.",
+    "message": "Podczas próby załadowania kolekcji wystąpił błąd."
+  },
+  "collections.pending_accounts.message": {
+    "source": "Accounts may appear as pending when we’re awaiting a response from the user or their server. Only you can see pending accounts.",
+    "message": "Konta mogą pojawić się jako oczekujące, kiedy czekamy na odpowiedź użytkownika lub jego lub jej serwera. Tylko Ty widzisz oczekujące konta."
+  },
+  "collections.pending_accounts.title": {
+    "source": "Why am I seeing pending accounts?",
+    "message": "Dlaczego widzę oczekujące konta?"
+  },
+  "collections.sensitive": {
+    "source": "Sensitive",
+    "message": "Wrażliwe"
+  },
+  "collections.suggestions.must_follow_desc": {
+    "source": "These accounts review all follow requests. Followers can add them to collections.",
+    "message": "Te konta muszą zatwierdzić wszystkie prośby o obserwowanie. Obserwujący mogą dodawać je do kolekcji."
+  },
+  "collections.unlisted_collections_description": {
+    "source": "These don’t appear on your profile to others. Anyone with the link can discover them.",
+    "message": "Te nie pojawiają się na Twoim profilu dla innych. Każdy z linkiem może je odkryć."
+  },
+  "collections.unlisted_collections_with_count": {
+    "source": "Unlisted collections ({count})",
+    "message": "Niepubliczne kolekcje ({count})"
+  },
+  "combobox.results_available": {
+    "source": "{count, plural, one {# suggestion} other {# suggestions}} available. Use up and down arrow keys to navigate. Press Enter key to select.",
+    "message": "{count, plural, one {# sugestia dostępna} few {# sugestie dostępne} many {# sugestii dostępnych} other {# sugestii dostępnych}}. Użyj strzałek w górę i w dół do nawigacji. Naciśnij klawisz Enter aby wybrać."
+  },
+  "confirmations.hide_featured_tab.intro": {
+    "source": "You can change this at any time under <i>Edit profile > Profile tab settings</i>.",
+    "message": "Możesz to zmienić w dowolnym momencie, opcja <i>Edytuj profil > Ustawienia karty profilu</i>."
+  },
+  "confirmations.hide_featured_tab.message": {
+    "source": "This will hide the tab for users on {serverName} and other servers running the latest version of Mastodon. Other displays may vary.",
+    "message": "To spowoduje ukrycie karty dla użytkowników na {serverName} i innych serwerach z najnowszą wersją Mastodon. W innych miejscach może to wyglądać inaczej."
+  },
+  "confirmations.revoke_collection_inclusion.message": {
+    "source": "The curator won't be able to re-add you to this collection for 24 hours. To prevent them from adding you to collections permanently, you can block them.",
+    "message": "Kurator nie będzie mógł ponownie dodać Cię do tej kolekcji przez 24 godziny. Aby na stałe zapobiec dodawaniu Cię do kolekcji, możesz ich zablokować."
+  },
+  "confirmations.revoke_collection_inclusion.title": {
+    "source": "Remove yourself from this collection?",
+    "message": "Usunąć siebie z tej kolekcji?"
+  },
+  "custom_homepage.about": {
+    "source": "About",
+    "message": "Informacje"
+  },
+  "custom_homepage.about_this_server": {
+    "source": "About this server",
+    "message": "O tym serwerze"
+  },
+  "custom_homepage.administered_by": {
+    "source": "Administered by",
+    "message": "Zarządzana przez"
+  },
+  "custom_homepage.latest_activity": {
+    "source": "Latest activity",
+    "message": "Ostatnia aktywność"
+  },
+  "email_subscriptions.form.action": {
+    "source": "Subscribe",
+    "message": "Subskrybuj"
+  },
+  "email_subscriptions.form.title": {
+    "source": "Sign up for email updates from {name}",
+    "message": "Zapisz się na aktualizacje e-mail od {name}"
+  },
+  "email_subscriptions.submitted.lead": {
+    "source": "Check your inbox for an email to finish signing up for email updates.",
+    "message": "Sprawdź swoją skrzynkę odbiorczą, aby dokończyć rejestrację aktualizacji e-mail."
+  },
+  "email_subscriptions.validation.email.blocked": {
+    "source": "Blocked email provider",
+    "message": "Zablokowany dostawca poczty e-mail"
+  },
+  "empty_column.account_featured_self.no_collections_hide_tab": {
+    "source": "Hide this tab instead",
+    "message": "Zamiast tego ukryj tę kartę"
+  },
+  "empty_column.account_featured_unknown.other": {
+    "source": "This account hasn’t featured anything yet.",
+    "message": "To konto jeszcze nic nie wyróżniło."
+  },
+  "empty_column.account_featured.other": {
+    "source": "{acct} has not featured anything yet.",
+    "message": "{acct} jeszcze nic nie wyróżnił(-a)."
+  },
+  "empty_column.collections": {
+    "source": "{acct} has not created any collections yet.",
+    "message": "{acct} nie utworzył jeszcze żadnych kolekcji."
+  },
+  "empty_column.collections_self": {
+    "source": "You have not created any collections yet.",
+    "message": "Nie utworzyłeś jeszcze żadnych kolekcji."
+  },
+  "error.no_hashtag_feed_access": {
+    "source": "Join or log in to view and follow this hashtag.",
+    "message": "Dołącz lub zaloguj się, aby wyświetlić i obserwować ten hashtag."
+  },
+  "featured_carousel.current": {
+    "source": "<sr>Post</sr> {current, number} / {max, number}",
+    "message": "<sr>Wpis</sr> {current, number} z {max, number}"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "featured_tags.suggestions": {
+    "source": "Lately you’ve posted about {items}. Add these as featured hashtags?",
+    "message": "Ostatnio piszesz o {items}. Dodać je jako wyróżnione hashtagi?"
+  },
+  "featured_tags.suggestions.added": {
+    "source": "Manage your featured hashtags at any time under <link>Edit Profile > Featured hashtags</link>.",
+    "message": "Zarządzaj swoimi polecanymi hashtagami w dowolnym momencie w <link>Edytuj profil > Wyróżnione hashtagi</link>."
+  },
+  "followers.hide_other_followers": {
+    "source": "This user has chosen to not make their other followers visible",
+    "message": "Ten użytkownik ukrył pozostałe obserwowane konta"
+  },
+  "footer.status": {
+    "source": "Status",
+    "message": "Status"
+  },
+  "form_error.blank": {
+    "source": "Field cannot be blank.",
+    "message": "Pole nie może być puste."
+  },
+  "keyboard_shortcuts.direct": {
+    "source": "Open private mentions column",
+    "message": "Otwórz wiadomości"
+  },
+  "keyboard_shortcuts.explore": {
+    "source": "Open trending timeline",
+    "message": "Otwórz popularną oś czasu"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.backspace": {
+    "source": "Backspace",
+    "message": "Backspace"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Enter"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "keyboard_shortcuts.keys.page_down": {
+    "source": "Page Down",
+    "message": "Page Down"
+  },
+  "keyboard_shortcuts.keys.page_up": {
+    "source": "Page Up",
+    "message": "Page Up"
+  },
+  "navigation_bar.main": {
+    "source": "Main",
+    "message": "Strona główna"
+  },
+  "notification.added_to_collection": {
+    "source": "{name} added you to a collection",
+    "message": "{name} dodał Cię do kolekcji"
+  },
+  "notification.collection_update": {
+    "source": "{name} edited a collection you’re in",
+    "message": "{name} edytował(a) kolekcję, w której jesteś"
+  },
+  "notifications.group": {
+    "source": "{count} notifications",
+    "message": "{count, plural, one {# powiadomienie} few {# powiadomienia} many {# powiadomień} other {# powiadomienia}}"
+  },
+  "notifications.policy.filter_bots_hint": {
+    "source": "Accounts marked as automated",
+    "message": "Konta oznaczone jako zautomatyzowane"
+  },
+  "notifications.policy.filter_bots_title": {
+    "source": "Bots",
+    "message": "Botów"
+  },
+  "report_notification.attached_statuses": {
+    "source": "{count, plural, one {{count} post} other {{count} posts}} attached",
+    "message": "{count, plural, one {Załączono # wpis} few {Załączono # wpisy} many {Załączono # wpisów} other {Załączono # wpisu}}"
+  },
+  "report_notification.categories.spam": {
+    "source": "Spam",
+    "message": "Spam"
+  },
+  "report_notification.categories.spam_sentence": {
+    "source": "spam",
+    "message": "spam"
+  },
+  "report.categories.spam": {
+    "source": "Spam",
+    "message": "Spam"
+  },
+  "skip_links.hotkey": {
+    "source": "<span>Hotkey</span> {hotkey}",
+    "message": "<span>Skrót klawiszowy</span> {hotkey}"
+  },
+  "status.not_quoted": {
+    "source": "You are not quoted in this post",
+    "message": "Nie możesz zacytować tego wpisu"
+  },
+  "tabs_bar.menu": {
+    "source": "Menu",
+    "message": "Menu"
+  }
+}

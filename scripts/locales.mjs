@@ -2,6 +2,7 @@ import {build} from 'esbuild';
 import {existsSync,readdirSync,readFileSync,writeFileSync} from 'node:fs';
 import {resolve} from 'node:path';
 import {createRequire} from 'node:module';
+import {translationBackports} from './translation-campaign.mjs';
 const require=createRequire(import.meta.url);
 const frameworkRequire=createRequire(require.resolve('react-intl/package.json'));
 const MessageFormat=frameworkRequire('intl-messageformat');
@@ -26,16 +27,19 @@ export function readCatalog(path) {
 // locale data, upstream custom data, and finally English formatting data.
 export function localeInventory(version) {
   const root=resolve(`${frontendRoot(version)}/mastodon/locales`);
-  return readdirSync(root).filter(name=>name.endsWith('.json') && name!=='defaultMessages.json' && !name.startsWith('whitelist_')).sort().map(name=>{
-    const code=name.slice(0,-5),base=code.split('-')[0];
-    const candidates=[resolve(`node_modules/react-intl/locale-data/${base}.js`),`${root}/locale-data/${base}.js`,resolve('node_modules/react-intl/locale-data/en.js')];
-    const data=candidates.find(existsSync);
-    const missingPlural=!readFileSync(data,'utf8').includes('pluralRuleFunction');
-    let label=code,dir='ltr';
-    try {label=new Intl.DisplayNames([code],{type:'language'}).of(code);} catch {}
-    try {if(['Arab','Hebr','Thaa','Nkoo','Adlm','Syrc'].includes(new Intl.Locale(code).maximize().script)) dir='rtl';} catch {}
-    return {code,label,dir,data,missingPlural,messages:`${root}/${name}`,formattingFallback:missingPlural || (data===candidates[2] && base!=='en')};
-  });
+  return readdirSync(root).filter(name=>name.endsWith('.json') && name!=='defaultMessages.json' && !name.startsWith('whitelist_')).sort()
+    .map(name=>describeLocale(root,name.slice(0,-5)));
+}
+
+function describeLocale(root,code) {
+  const base=code.split('-')[0];
+  const candidates=[resolve(`node_modules/react-intl/locale-data/${base}.js`),`${root}/locale-data/${base}.js`,resolve('node_modules/react-intl/locale-data/en.js')];
+  const data=candidates.find(existsSync);
+  const missingPlural=!readFileSync(data,'utf8').includes('pluralRuleFunction');
+  let label=code,dir='ltr';
+  try {label=new Intl.DisplayNames([code],{type:'language'}).of(code);} catch {}
+  try {if(['Arab','Hebr','Thaa','Nkoo','Adlm','Syrc'].includes(new Intl.Locale(code).maximize().script)) dir='rtl';} catch {}
+  return {code,label,dir,data,missingPlural,messages:`${root}/${code}.json`,formattingFallback:missingPlural || (data===candidates[2] && base!=='en')};
 }
 
 // ICU argument names used anywhere in a message, including inside plural/select
@@ -100,6 +104,7 @@ export function validateOverrides({code,overrides,upstreamEnglish}) {
   for(const [key,entry] of Object.entries(overrides)) {
     if(!(key in upstreamEnglish)) {errors.push(`${code}: ${key} is not an upstream message`);continue;}
     if(!entry || typeof entry.message!=='string' || !entry.message.trim()) {errors.push(`${code}: ${key} has no message`);continue;}
+    if(Object.hasOwn(entry,'source') && entry.source!==upstreamEnglish[key]) errors.push(`${code}: ${key} English source changed`);
     if(typeof entry.reason!=='string' || !entry.reason.trim()) errors.push(`${code}: ${key} has no reason`);
     const problem=formatterError(entry.message);
     if(problem) {errors.push(`${code}: ${key} does not parse: ${problem}`);continue;}
@@ -127,10 +132,10 @@ export function loadAdapterCatalogs(versions) {
   return {english,translations};
 }
 
-export function loadOverrides(version) {
+export function loadOverrides(version,inventory=localeInventory(version)) {
   const root=`apps/${version}/locale-overrides`;
   if(!existsSync(root)) return {};
-  const codes=new Set(localeInventory(version).map(item=>item.code));
+  const codes=new Set(inventory.map(item=>item.code));
   const english=upstreamEnglish(version);
   const result={},errors=[];
   for(const name of readdirSync(root).filter(name=>name.endsWith('.json')).sort()) {
@@ -144,11 +149,53 @@ export function loadOverrides(version) {
   return result;
 }
 
-export async function buildLocales(version,out,adapter=loadAdapterCatalogs([version])) {
+function backportedCatalogs(version,historical) {
+  const versions=['v1','v2','v3','v4','v4.3','v4.7','v5'];
+  const english=upstreamEnglish(version);
+  const missingCodes=localeInventory('v5').map(item=>item.code).filter(code=>!historical.has(code));
+  const catalogs=new Map(missingCodes.map(code=>[code,{}]));
+  // Prefer the closest release's wording. A shared ID is only reusable if
+  // its English source is identical and the translation fits the old formatter.
+  for(const donor of versions.slice(versions.indexOf(version)+1)) {
+    const donorEnglish=upstreamEnglish(donor);
+    const shared=Object.fromEntries(Object.entries(english).filter(([key,text])=>donorEnglish[key]===text));
+    const root=resolve(frontendRoot(donor),'mastodon/locales');
+    for(const [code,messages] of catalogs) {
+      const path=`${root}/${code}.json`;
+      if(!existsSync(path)) continue;
+      for(const [key,text] of Object.entries(readCatalog(path).messages)) {
+        if(shared[key] && !messages[key] && text!==shared[key] && sameArguments(text,shared[key])) messages[key]=text;
+      }
+    }
+  }
+  for(const [code,messages] of catalogs) {
+    if(!Object.keys(messages).length) {catalogs.delete(code);continue;}
+    // Keep the older base-language translation for keys a regional catalog
+    // doesn't cover. Other uncovered keys use the normal English fallback.
+    const base=code.split('-')[0];
+    catalogs.set(code,{...historical.get(base)?.messages,...messages});
+  }
+  return catalogs;
+}
+
+export async function buildLocales(version,out,adapter=loadAdapterCatalogs([version]),campaign) {
   const inventory=localeInventory(version);
-  const overrides=loadOverrides(version);
   const prepared=new Map(inventory.map(item=>[item.code,readCatalog(item.messages)]));
   if(prepared.get('en').invalid.length || prepared.get('en').empty.length) throw new Error('Invalid English fallback catalog: '+version);
+  const root=resolve(frontendRoot(version),'mastodon/locales');
+  for(const [code,messages] of backportedCatalogs(version,prepared)) {
+    inventory.push({...describeLocale(root,code),backported:true});
+    prepared.set(code,{messages,invalid:[],empty:[]});
+  }
+  inventory.sort((a,b)=>a.code.localeCompare(b.code,'en'));
+  const overrides=loadOverrides(version,inventory);
+  const english=prepared.get('en').messages;
+  const approved=new Map(inventory.map(({code})=>{
+    const additions=campaign && translationBackports(campaign,english,code,prepared.get(code).messages,
+      (text,source)=>campaign.compatible(text,source) && !formatterError(text) && sameArguments(text,source));
+    return [code,{...additions,...overrides[code]}];
+  }));
+  const adapterFor=({code,backported})=>adapter.translations[code] || (backported && adapter.translations[code.split('-')[0]]) || {};
   await build({entryPoints:Object.fromEntries(inventory.map(item=>[item.code,`catalog:${item.code}`])),outdir:`${out}/locales`,bundle:true,format:'esm',minify:true,plugins:[{
     name:'original-locale-packs',setup(builder) {
       builder.onResolve({filter:/^catalog:/},args=>({path:args.path.slice(8),namespace:'catalog'}));
@@ -162,14 +209,18 @@ export async function buildLocales(version,out,adapter=loadAdapterCatalogs([vers
           : `import localeData from ${JSON.stringify(item.data)};`;
         // Upstream messages stay exactly as validated. Overrides and adapter
         // labels travel separately and are merged after them at runtime.
-        const extra=`const overrides=${JSON.stringify(overrides[item.code] || {})}; const adapterMessages=${JSON.stringify(adapter.translations[item.code] || {})};`;
+        const extra=`const overrides=${JSON.stringify(approved.get(item.code))}; const adapterMessages=${JSON.stringify(adapterFor(item))};`;
         return {contents:`const messages=${JSON.stringify(prepared.get(item.code).messages)}; ${extra} ${data} export {messages,overrides,adapterMessages,localeData};`,resolveDir:process.cwd()};
       });
     },
   }]});
-  const catalogs=inventory.map(({code,label,dir,formattingFallback})=>({code,label,dir,formattingFallback}));
+  const catalogs=inventory.map(({code,label,dir,formattingFallback,backported})=>({code,label,dir,formattingFallback,backported}));
   writeFileSync(`${out}/locales/manifest.json`,JSON.stringify(catalogs,null,2)+'\n');
-  writeFileSync(`${out}/locales/validation.json`,JSON.stringify(Object.fromEntries([...prepared].map(([code,{invalid,empty}])=>[code,{invalid,empty,overridden:Object.keys(overrides[code] || {}).sort(),adapterTranslated:Object.keys(adapter.translations[code] || {}).length}])),null,2)+'\n');
+  writeFileSync(`${out}/locales/validation.json`,JSON.stringify(Object.fromEntries(inventory.map(item=>{
+    const {code}=item;
+    const {invalid,empty}=prepared.get(code);
+    return [code,{invalid,empty,overridden:Object.keys(approved.get(code)).sort(),adapterTranslated:Object.keys(adapterFor(item)).length}];
+  })),null,2)+'\n');
   return {name:'historical-locale-inventory',setup(builder) {
     builder.onResolve({filter:/^old-mastodon:locales$/},()=>({path:version,namespace:'locale-inventory'}));
     builder.onLoad({filter:/.*/,namespace:'locale-inventory'},()=>({contents:`export default ${JSON.stringify(catalogs)};`}));

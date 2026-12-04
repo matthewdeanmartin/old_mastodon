@@ -1,0 +1,62 @@
+{
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "featured_carousel.current": {
+    "source": "<sr>Post</sr> {current, number} / {max, number}",
+    "message": "<sr>Post</sr> {current, number} / {max, number}"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.backspace": {
+    "source": "Backspace",
+    "message": "Backspace"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Enter"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "keyboard_shortcuts.keys.page_down": {
+    "source": "Page Down",
+    "message": "Page Down"
+  },
+  "keyboard_shortcuts.keys.page_up": {
+    "source": "Page Up",
+    "message": "Page Up"
+  },
+  "relative_time.minutes": {
+    "source": "{number}m",
+    "message": "{number}m"
+  },
+  "report_notification.attached_statuses": {
+    "source": "{count, plural, one {{count} post} other {{count} posts}} attached",
+    "message": "{count, plural, one {Tha # phost an cois na h-aithisge} two {Tha # phost an cois na h-aithisge} few {Tha # postaichean an cois na h-aithisge} other {Tha # post an cois na h-aithisge}}"
+  },
+  "units.short.billion": {
+    "source": "{count}B",
+    "message": "{count} bn"
+  },
+  "units.short.million": {
+    "source": "{count}M",
+    "message": "{count} M"
+  },
+  "units.short.thousand": {
+    "source": "{count}K",
+    "message": "{count} mìle"
+  }
+}

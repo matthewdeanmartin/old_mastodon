@@ -1,0 +1,137 @@
+{
+  "account.block_domain": {
+    "source": "Hide everything from {domain}",
+    "message": "Sembunyikan segalanya dari {domain}",
+    "reason": "Reused v2 translation for identical English text."
+  },
+  "account.disclaimer_full": {
+    "source": "Information below may reflect the user's profile incompletely.",
+    "message": "Informasi di bawah ini mungkin tidak mencerminkan profil pengguna secara lengkap.",
+    "reason": "Translated historical wording."
+  },
+  "account.unblock_domain": {
+    "source": "Unhide {domain}",
+    "message": "Tampilkan {domain}",
+    "reason": "Reused v2 translation for identical English text."
+  },
+  "account.view_full_profile": {
+    "source": "View full profile",
+    "message": "Lihat profil lengkap",
+    "reason": "Translated historical wording."
+  },
+  "bundle_column_error.body": {
+    "source": "Something went wrong while loading this component.",
+    "message": "Kesalahan terjadi saat memuat komponen ini.",
+    "reason": "Reused v4.3 translation for identical English text."
+  },
+  "bundle_column_error.title": {
+    "source": "Network error",
+    "message": "Kesalahan jaringan",
+    "reason": "Reused v3 translation for identical English text."
+  },
+  "bundle_modal_error.message": {
+    "source": "Something went wrong while loading this component.",
+    "message": "Kesalahan terjadi saat memuat komponen ini.",
+    "reason": "Reused v4.3 translation for identical English text."
+  },
+  "compose_form.publish": {
+    "source": "Toot",
+    "message": "Kirim toot",
+    "reason": "Reused v3 translation for identical English text."
+  },
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Reused v4 translation for identical English text."
+  },
+  "confirmations.domain_block.confirm": {
+    "source": "Hide entire domain",
+    "message": "Sembunyikan keseluruhan domain",
+    "reason": "Reused v2 translation for identical English text."
+  },
+  "confirmations.domain_block.message": {
+    "source": "Are you really, really sure you want to block the entire {domain}? In most cases a few targeted blocks or mutes are sufficient and preferable.",
+    "message": "Anda benar-benar yakin ingin memblokir seluruh {domain}? Dalam kebanyakan kasus, lebih baik cukup blokir atau bisukan beberapa akun tertentu.",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.unfollow.message": {
+    "source": "Are you sure you want to unfollow {name}?",
+    "message": "Apakah Anda ingin berhenti mengikuti {name}?",
+    "reason": "Reused v4.3 translation for identical English text."
+  },
+  "embed.instructions": {
+    "source": "Embed this status on your website by copying the code below.",
+    "message": "Sematkan status ini di website anda dengan menyalin kode di bawah ini.",
+    "reason": "Reused v2 translation for identical English text."
+  },
+  "empty_column.home.inactivity": {
+    "source": "Your home feed is empty. If you have been inactive for a while, it will be regenerated for you soon.",
+    "message": "Linimasa beranda Anda kosong. Jika Anda sudah lama tidak aktif, linimasa akan dibuat ulang dalam waktu dekat.",
+    "reason": "Translated historical wording."
+  },
+  "getting_started.appsshort": {
+    "source": "Apps",
+    "message": "Aplikasi",
+    "reason": "Translated historical wording."
+  },
+  "getting_started.faq": {
+    "source": "FAQ",
+    "message": "Tanya jawab",
+    "reason": "Translated historical wording."
+  },
+  "getting_started.userguide": {
+    "source": "User Guide",
+    "message": "Panduan pengguna",
+    "reason": "Translated historical wording."
+  },
+  "navigation_bar.pins": {
+    "source": "Pinned toots",
+    "message": "Toot tersemat",
+    "reason": "Reused v2 translation for identical English text."
+  },
+  "notification.mention": {
+    "source": "{name} mentioned you",
+    "message": "{name} menyebut Anda",
+    "reason": "Reused v4 translation for identical English text."
+  },
+  "notifications.column_settings.push_meta": {
+    "source": "This device",
+    "message": "Perangkat ini",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.page_six.appetoot": {
+    "source": "Bon Appetoot!",
+    "message": "Selamat menikmati toot!",
+    "reason": "Translated historical wording."
+  },
+  "onboarding.page_six.apps_available": {
+    "source": "There are {apps} available for iOS, Android and other platforms.",
+    "message": "Ada {apps} yang tersedia untuk iOS, Android, dan platform lainnya.",
+    "reason": "Translated historical wording."
+  },
+  "standalone.public_title": {
+    "source": "A look inside...",
+    "message": "Sekilas dari dalam…",
+    "reason": "Translated historical wording."
+  },
+  "status.embed": {
+    "source": "Embed",
+    "message": "Tanam",
+    "reason": "Reused v4 translation for identical English text."
+  },
+  "upload_form.undo": {
+    "source": "Undo",
+    "message": "Urungkan",
+    "reason": "Translated historical wording."
+  },
+  "video.mute": {
+    "source": "Mute sound",
+    "message": "Bisukan suara",
+    "reason": "Reused v4.3 translation for identical English text."
+  },
+  "video.unmute": {
+    "source": "Unmute sound",
+    "message": "Bunyikan suara",
+    "reason": "Reused v4.3 translation for identical English text."
+  }
+}

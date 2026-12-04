@@ -1,0 +1,532 @@
+{
+  "account.badges.bot": {
+    "source": "Bot",
+    "message": "Tài khoản tự động",
+    "reason": "Reused v4 translation for identical English text."
+  },
+  "account.block_domain": {
+    "source": "Hide everything from {domain}",
+    "message": "Ẩn mọi nội dung từ {domain}",
+    "reason": "Translated historical wording."
+  },
+  "account.domain_blocked": {
+    "source": "Domain hidden",
+    "message": "Đã ẩn tên miền",
+    "reason": "Translated historical wording."
+  },
+  "account.follows": {
+    "source": "Follows",
+    "message": "Đang theo dõi",
+    "reason": "Translated historical wording."
+  },
+  "account.posts": {
+    "source": "Toots",
+    "message": "Bài đăng",
+    "reason": "Translated historical wording."
+  },
+  "account.posts_with_replies": {
+    "source": "Toots and replies",
+    "message": "Bài đăng và phản hồi",
+    "reason": "Translated historical wording."
+  },
+  "account.unblock_domain": {
+    "source": "Unhide {domain}",
+    "message": "Bỏ ẩn {domain}",
+    "reason": "Translated historical wording."
+  },
+  "column.domain_blocks": {
+    "source": "Hidden domains",
+    "message": "Tên miền đã ẩn",
+    "reason": "Translated historical wording."
+  },
+  "column.pins": {
+    "source": "Pinned toots",
+    "message": "Bài đăng đã ghim",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.direct_message_warning": {
+    "source": "This toot will only be sent to the mentioned users.",
+    "message": "Bài đăng này chỉ được gửi cho những người được nhắc đến.",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.hashtag_warning": {
+    "source": "This toot won't be listed under any hashtag as it is unlisted. Only public toots can be searched by hashtag.",
+    "message": "Bài đăng này sẽ không xuất hiện dưới bất kỳ thẻ chủ đề nào vì không được liệt kê. Chỉ bài đăng công khai mới có thể được tìm theo thẻ.",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Reused v4 translation for identical English text."
+  },
+  "compose_form.sensitive.hide": {
+    "source": "Mark media as sensitive",
+    "message": "Đánh dấu nội dung đa phương tiện là nhạy cảm",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.marked": {
+    "source": "Media is marked as sensitive",
+    "message": "Nội dung đa phương tiện đã được đánh dấu là nhạy cảm",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.unmarked": {
+    "source": "Media is not marked as sensitive",
+    "message": "Nội dung đa phương tiện chưa được đánh dấu là nhạy cảm",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.spoiler.marked": {
+    "source": "Text is hidden behind warning",
+    "message": "Văn bản được ẩn sau cảnh báo nội dung",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.spoiler.unmarked": {
+    "source": "Text is not hidden",
+    "message": "Văn bản không bị ẩn",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.delete.message": {
+    "source": "Are you sure you want to delete this status?",
+    "message": "Bạn có chắc chắn muốn xóa bài đăng này không?",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.domain_block.confirm": {
+    "source": "Hide entire domain",
+    "message": "Ẩn toàn bộ tên miền",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.redraft.message": {
+    "source": "Are you sure you want to delete this status and re-draft it? Favourites and boosts will be lost, and replies to the original post will be orphaned.",
+    "message": "Bạn có chắc chắn muốn xóa bài đăng này và chuyển lại thành bản nháp không? Các lượt yêu thích và chia sẻ lại sẽ mất, còn các phản hồi sẽ không còn liên kết với bài đăng gốc.",
+    "reason": "Translated historical wording."
+  },
+  "embed.instructions": {
+    "source": "Embed this status on your website by copying the code below.",
+    "message": "Sao chép mã dưới đây để nhúng bài đăng này vào trang web của bạn.",
+    "reason": "Translated historical wording."
+  },
+  "emoji_button.not_found": {
+    "source": "No emojos!! (╯°□°）╯︵ ┻━┻",
+    "message": "Không tìm thấy biểu tượng cảm xúc! (╯°□°）╯︵ ┻━┻",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.account_timeline": {
+    "source": "No toots here!",
+    "message": "Chưa có bài đăng nào ở đây!",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.domain_blocks": {
+    "source": "There are no hidden domains yet.",
+    "message": "Chưa có tên miền nào bị ẩn.",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.favourited_statuses": {
+    "source": "You don't have any favourite toots yet. When you favourite one, it will show up here.",
+    "message": "Bạn chưa có bài đăng yêu thích nào. Khi bạn đánh dấu một bài là yêu thích, bài đó sẽ xuất hiện ở đây.",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.favourites": {
+    "source": "No one has favourited this toot yet. When someone does, they will show up here.",
+    "message": "Chưa có ai đánh dấu bài đăng này là yêu thích. Khi có người làm vậy, họ sẽ xuất hiện ở đây.",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Visit {public} or use search to get started and meet other users.",
+    "message": "Dòng thời gian trang chủ đang trống! Hãy xem {public} hoặc dùng tính năng tìm kiếm để làm quen và gặp gỡ người dùng khác.",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.home.public_timeline": {
+    "source": "the public timeline",
+    "message": "dòng thời gian công khai",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.list": {
+    "source": "There is nothing in this list yet. When members of this list post new statuses, they will appear here.",
+    "message": "Danh sách này còn trống. Khi thành viên đăng bài mới, các bài đó sẽ xuất hiện ở đây.",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.notifications": {
+    "source": "You don't have any notifications yet. Interact with others to start the conversation.",
+    "message": "Bạn chưa có thông báo nào. Hãy tương tác với người khác để bắt đầu trò chuyện.",
+    "reason": "Translated historical wording."
+  },
+  "getting_started.security": {
+    "source": "Security",
+    "message": "Bảo mật",
+    "reason": "Translated historical wording."
+  },
+  "introduction.federation.action": {
+    "source": "Next",
+    "message": "Tiếp theo",
+    "reason": "Translated historical wording."
+  },
+  "introduction.federation.federated.headline": {
+    "source": "Federated",
+    "message": "Liên hợp",
+    "reason": "Translated historical wording."
+  },
+  "introduction.federation.federated.text": {
+    "source": "Public posts from other servers of the fediverse will appear in the federated timeline.",
+    "message": "Các bài đăng công khai từ những máy chủ khác trong Fediverse sẽ xuất hiện trên dòng thời gian liên hợp.",
+    "reason": "Translated historical wording."
+  },
+  "introduction.federation.home.headline": {
+    "source": "Home",
+    "message": "Trang chủ",
+    "reason": "Translated historical wording."
+  },
+  "introduction.federation.home.text": {
+    "source": "Posts from people you follow will appear in your home feed. You can follow anyone on any server!",
+    "message": "Bài đăng của những người bạn theo dõi sẽ xuất hiện trên trang chủ. Bạn có thể theo dõi bất kỳ ai trên bất kỳ máy chủ nào!",
+    "reason": "Translated historical wording."
+  },
+  "introduction.federation.local.headline": {
+    "source": "Local",
+    "message": "Cục bộ",
+    "reason": "Translated historical wording."
+  },
+  "introduction.federation.local.text": {
+    "source": "Public posts from people on the same server as you will appear in the local timeline.",
+    "message": "Các bài đăng công khai của người dùng trên cùng máy chủ với bạn sẽ xuất hiện trên dòng thời gian cục bộ.",
+    "reason": "Translated historical wording."
+  },
+  "introduction.interactions.action": {
+    "source": "Finish tutorial!",
+    "message": "Kết thúc hướng dẫn!",
+    "reason": "Translated historical wording."
+  },
+  "introduction.interactions.favourite.headline": {
+    "source": "Favourite",
+    "message": "Yêu thích",
+    "reason": "Translated historical wording."
+  },
+  "introduction.interactions.favourite.text": {
+    "source": "You can save a toot for later, and let the author know that you liked it, by favouriting it.",
+    "message": "Đánh dấu bài đăng là yêu thích để lưu xem sau và cho tác giả biết bạn thích bài đó.",
+    "reason": "Translated historical wording."
+  },
+  "introduction.interactions.reblog.headline": {
+    "source": "Boost",
+    "message": "Chia sẻ lại",
+    "reason": "Translated historical wording."
+  },
+  "introduction.interactions.reblog.text": {
+    "source": "You can share other people's toots with your followers by boosting them.",
+    "message": "Bạn có thể chia sẻ lại bài đăng của người khác cho những người theo dõi mình.",
+    "reason": "Translated historical wording."
+  },
+  "introduction.interactions.reply.headline": {
+    "source": "Reply",
+    "message": "Phản hồi",
+    "reason": "Translated historical wording."
+  },
+  "introduction.interactions.reply.text": {
+    "source": "You can reply to other people's and your own toots, which will chain them together in a conversation.",
+    "message": "Bạn có thể phản hồi bài đăng của người khác hoặc của chính mình. Các phản hồi sẽ nối thành một cuộc trò chuyện.",
+    "reason": "Translated historical wording."
+  },
+  "introduction.welcome.action": {
+    "source": "Let's go!",
+    "message": "Bắt đầu thôi!",
+    "reason": "Translated historical wording."
+  },
+  "introduction.welcome.headline": {
+    "source": "First steps",
+    "message": "Những bước đầu tiên",
+    "reason": "Translated historical wording."
+  },
+  "introduction.welcome.text": {
+    "source": "Welcome to the fediverse! In a few moments, you'll be able to broadcast messages and talk to your friends across a wide variety of servers. But this server, {domain}, is special—it hosts your profile, so remember its name.",
+    "message": "Chào mừng bạn đến với Fediverse! Chẳng bao lâu nữa bạn sẽ có thể đăng bài và trò chuyện với bạn bè trên nhiều máy chủ. Máy chủ {domain} là nơi lưu hồ sơ của bạn, nên hãy nhớ tên máy chủ này.",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.back": {
+    "source": "to navigate back",
+    "message": "quay lại",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.blocked": {
+    "source": "to open blocked users list",
+    "message": "mở danh sách người dùng đã chặn",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.boost": {
+    "source": "to boost",
+    "message": "chia sẻ lại",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.column": {
+    "source": "to focus a status in one of the columns",
+    "message": "đưa tiêu điểm đến một bài đăng trong các cột",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.compose": {
+    "source": "to focus the compose textarea",
+    "message": "đưa tiêu điểm vào ô soạn thảo",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.down": {
+    "source": "to move down in the list",
+    "message": "di chuyển xuống trong danh sách",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.enter": {
+    "source": "to open status",
+    "message": "mở bài đăng",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.favourite": {
+    "source": "to favourite",
+    "message": "đánh dấu yêu thích",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.favourites": {
+    "source": "to open favourites list",
+    "message": "mở danh sách bài yêu thích",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.federated": {
+    "source": "to open federated timeline",
+    "message": "mở dòng thời gian liên hợp",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.home": {
+    "source": "to open home timeline",
+    "message": "mở dòng thời gian trang chủ",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.legend": {
+    "source": "to display this legend",
+    "message": "hiện hướng dẫn phím tắt này",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.local": {
+    "source": "to open local timeline",
+    "message": "mở dòng thời gian cục bộ",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.mention": {
+    "source": "to mention author",
+    "message": "nhắc đến tác giả",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.muted": {
+    "source": "to open muted users list",
+    "message": "mở danh sách người dùng đã tắt tiếng",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.my_profile": {
+    "source": "to open your profile",
+    "message": "mở hồ sơ của bạn",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.notifications": {
+    "source": "to open notifications column",
+    "message": "mở cột thông báo",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.pinned": {
+    "source": "to open pinned toots list",
+    "message": "mở danh sách bài đăng đã ghim",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.profile": {
+    "source": "to open author's profile",
+    "message": "mở hồ sơ của tác giả",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.reply": {
+    "source": "to reply",
+    "message": "phản hồi",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.requests": {
+    "source": "to open follow requests list",
+    "message": "mở danh sách yêu cầu theo dõi",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.search": {
+    "source": "to focus search",
+    "message": "đưa tiêu điểm vào ô tìm kiếm",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.start": {
+    "source": "to open \"get started\" column",
+    "message": "mở cột bắt đầu",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.toggle_hidden": {
+    "source": "to show/hide text behind CW",
+    "message": "hiện hoặc ẩn văn bản sau cảnh báo nội dung",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.toggle_sensitivity": {
+    "source": "to show/hide media",
+    "message": "hiện hoặc ẩn nội dung đa phương tiện",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.toot": {
+    "source": "to start a brand new toot",
+    "message": "bắt đầu soạn bài đăng mới",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.unfocus": {
+    "source": "to un-focus compose textarea/search",
+    "message": "bỏ tiêu điểm khỏi ô soạn thảo hoặc tìm kiếm",
+    "reason": "Translated historical wording."
+  },
+  "keyboard_shortcuts.up": {
+    "source": "to move up in the list",
+    "message": "di chuyển lên trong danh sách",
+    "reason": "Translated historical wording."
+  },
+  "lightbox.view_context": {
+    "source": "View context",
+    "message": "Xem ngữ cảnh",
+    "reason": "Translated historical wording."
+  },
+  "media_gallery.toggle_visible": {
+    "source": "Toggle visibility",
+    "message": "Đổi chế độ hiển thị",
+    "reason": "Translated historical wording."
+  },
+  "navigation_bar.compose": {
+    "source": "Compose new toot",
+    "message": "Soạn bài đăng mới",
+    "reason": "Translated historical wording."
+  },
+  "navigation_bar.domain_blocks": {
+    "source": "Hidden domains",
+    "message": "Tên miền đã ẩn",
+    "reason": "Translated historical wording."
+  },
+  "navigation_bar.pins": {
+    "source": "Pinned toots",
+    "message": "Bài đăng đã ghim",
+    "reason": "Translated historical wording."
+  },
+  "navigation_bar.profile_directory": {
+    "source": "Profile directory",
+    "message": "Danh mục hồ sơ",
+    "reason": "Translated historical wording."
+  },
+  "notification.favourite": {
+    "source": "{name} favourited your status",
+    "message": "{name} đã đánh dấu bài đăng của bạn là yêu thích",
+    "reason": "Translated historical wording."
+  },
+  "notification.reblog": {
+    "source": "{name} boosted your status",
+    "message": "{name} đã chia sẻ lại bài đăng của bạn",
+    "reason": "Translated historical wording."
+  },
+  "notifications.column_settings.filter_bar.show": {
+    "source": "Show",
+    "message": "Hiện",
+    "reason": "Translated historical wording."
+  },
+  "privacy.change": {
+    "source": "Adjust status privacy",
+    "message": "Điều chỉnh quyền riêng tư của bài đăng",
+    "reason": "Translated historical wording."
+  },
+  "privacy.direct.long": {
+    "source": "Post to mentioned users only",
+    "message": "Chỉ gửi cho những người được nhắc đến",
+    "reason": "Translated historical wording."
+  },
+  "privacy.direct.short": {
+    "source": "Direct",
+    "message": "Trực tiếp",
+    "reason": "Translated historical wording."
+  },
+  "privacy.private.long": {
+    "source": "Post to followers only",
+    "message": "Chỉ đăng cho những người theo dõi",
+    "reason": "Translated historical wording."
+  },
+  "privacy.private.short": {
+    "source": "Followers-only",
+    "message": "Chỉ người theo dõi",
+    "reason": "Translated historical wording."
+  },
+  "privacy.public.long": {
+    "source": "Post to public timelines",
+    "message": "Đăng lên dòng thời gian công khai",
+    "reason": "Translated historical wording."
+  },
+  "privacy.unlisted.long": {
+    "source": "Do not post to public timelines",
+    "message": "Không đăng lên dòng thời gian công khai",
+    "reason": "Translated historical wording."
+  },
+  "report.hint": {
+    "source": "The report will be sent to your server moderators. You can provide an explanation of why you are reporting this account below:",
+    "message": "Báo cáo sẽ được gửi đến người kiểm duyệt máy chủ của bạn. Bạn có thể giải thích lý do báo cáo tài khoản này bên dưới:",
+    "reason": "Translated historical wording."
+  },
+  "search_popout.tips.full_text": {
+    "source": "Simple text returns statuses you have written, favourited, boosted, or have been mentioned in, as well as matching usernames, display names, and hashtags.",
+    "message": "Tìm kiếm văn bản trả về các bài bạn đã viết, đánh dấu yêu thích, chia sẻ lại hoặc có nhắc đến bạn, cùng với tên người dùng, tên hiển thị và thẻ chủ đề phù hợp.",
+    "reason": "Translated historical wording."
+  },
+  "search_popout.tips.hashtag": {
+    "source": "hashtag",
+    "message": "thẻ chủ đề",
+    "reason": "Reused v4 translation for identical English text."
+  },
+  "search_popout.tips.status": {
+    "source": "status",
+    "message": "bài đăng",
+    "reason": "Translated historical wording."
+  },
+  "search_results.statuses": {
+    "source": "Toots",
+    "message": "Bài đăng",
+    "reason": "Translated historical wording."
+  },
+  "status.admin_status": {
+    "source": "Open this status in the moderation interface",
+    "message": "Mở bài đăng này trong giao diện kiểm duyệt",
+    "reason": "Translated historical wording."
+  },
+  "status.copy": {
+    "source": "Copy link to status",
+    "message": "Sao chép liên kết đến bài đăng",
+    "reason": "Translated historical wording."
+  },
+  "status.open": {
+    "source": "Expand this status",
+    "message": "Mở rộng bài đăng này",
+    "reason": "Translated historical wording."
+  },
+  "status.pinned": {
+    "source": "Pinned toot",
+    "message": "Bài đăng đã ghim",
+    "reason": "Translated historical wording."
+  },
+  "status.reblog_private": {
+    "source": "Boost to original audience",
+    "message": "Chia sẻ lại cho đối tượng ban đầu",
+    "reason": "Translated historical wording."
+  },
+  "status.reblogs.empty": {
+    "source": "No one has boosted this toot yet. When someone does, they will show up here.",
+    "message": "Chưa có ai chia sẻ lại bài đăng này. Khi có người làm vậy, họ sẽ xuất hiện ở đây.",
+    "reason": "Translated historical wording."
+  },
+  "trends.count_by_accounts": {
+    "source": "{count} {rawCount, plural, one {person} other {people}} talking",
+    "message": "{count} {rawCount, plural, other {người đang thảo luận}}",
+    "reason": "Translated historical wording."
+  },
+  "upload_button.label": {
+    "source": "Add media ({formats})",
+    "message": "Thêm nội dung đa phương tiện ({formats})",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.focus": {
+    "source": "Change preview",
+    "message": "Đổi ảnh xem trước",
+    "reason": "Translated historical wording."
+  }
+}

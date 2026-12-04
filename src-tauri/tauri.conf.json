@@ -1,0 +1,29 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Old Mastodon",
+  "identifier": "io.github.matthewdeanmartin.oldmastodon",
+  "version": "1.0.0",
+  "build": {
+    "beforeBuildCommand": "npm run desktop:prepare",
+    "frontendDist": "../.desktop-assets"
+  },
+  "app": {
+    "windows": [{
+      "title": "Old Mastodon",
+      "create": false,
+      "url": "old_mastodon/index.html",
+      "useHttpsScheme": true,
+      "width": 1100,
+      "height": 800
+    }],
+    "security": {
+      "capabilities": [],
+      "csp": "object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'; script-src 'self' 'wasm-unsafe-eval'",
+      "dangerousDisableAssetCspModification": true,
+      "headers": {
+        "Permissions-Policy": "accelerometer=(), gyroscope=(), magnetometer=(), geolocation=(), camera=(), microphone=()"
+      }
+    }
+  },
+  "bundle": { "active": true, "targets": ["nsis"], "icon": ["icons/icon.ico"] }
+}

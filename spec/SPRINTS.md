@@ -178,9 +178,9 @@ and v1 timeline-reopening races. Original interfaces remain separate.
 ## Sprint 13 — adapter translations and session isolation
 
 In progress: [detailed scope](SPRINT_13.md). Move the port's own labels into a
-shared adapter catalog that adds to the upstream catalogs and never replaces
-them, for a separate translation agent to fill. Review session and preference
-isolation in code.
+shared adapter catalog that adds to the upstream catalogs. Use the
+[translation workflow](../ops/TRANSLATION_HANDOFF.md) to fill gaps. Review
+session and preference isolation in code.
 
 ## Sprint 14 — work against the current server
 

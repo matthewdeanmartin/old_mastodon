@@ -1,0 +1,46 @@
+{
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up.",
+    "message": "Tá d’amlíne baile folamh! Lean tuilleadh daoine chun í a líonadh."
+  },
+  "featured_carousel.current": {
+    "source": "<sr>Post</sr> {current, number} / {max, number}",
+    "message": "<sr>Postáil</sr> {current, number} / {max, number}"
+  },
+  "featured_carousel.slide": {
+    "source": "Post {current, number} of {max, number}",
+    "message": "Postáil {current, number} as {max, number}"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "relative_time.seconds": {
+    "source": "{number}s",
+    "message": "{number}soic"
+  },
+  "units.short.billion": {
+    "source": "{count}B",
+    "message": "{count}bn"
+  },
+  "units.short.million": {
+    "source": "{count}M",
+    "message": "{count}m"
+  }
+}

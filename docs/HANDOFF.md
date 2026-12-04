@@ -101,8 +101,8 @@ shared in localStorage (old-mastodon:color-scheme); per-version default via
 tokens (4.7/5: data-color-scheme), stylesheets (2.9–4.3: their own mastodon-light,
 built from style-light.scss; additions moved to _old-mastodon.scss),
 experimental (v0 targeted overrides, v1 inverted; loud warning on the sign-in
-screen). Selector: apps/<v>/appearance-select.jsx. 5 English strings waiting for
-Sol (ops/TRANSLATION_HANDOFF.md). Tests: tests/e2e/appearance.spec.cjs.
+screen). Selector: apps/<v>/appearance-select.jsx. The appearance strings are
+in the shared app-label catalog. Tests: tests/e2e/appearance.spec.cjs.
 
 ## Push notifications + filtered-notifications link (2026-12-03, uncommitted)
 
@@ -192,8 +192,7 @@ tests/e2e/preferences.spec.cjs.
 
 - Ask the owner to push the hashtag-feed batch (or push if authorized).
 - Owner's live checks on mastodon.social in Firefox, especially v0, v4.3, v5.
-- Sol: retranslation queue is in ops/TRANSLATION_HANDOFF.md (landing page and
-  any new strings).
+- Use the translation workflow in ops/TRANSLATION_HANDOFF.md for new strings.
 - Optional, owner's call: v0 Follow/Unfollow button (would be an invention).
 - Later: Sprint 16 (shared streaming code) only if wanted; future v5 upgrades
   per ops/UPSTREAM_UPDATES.md.

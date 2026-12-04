@@ -1,0 +1,3486 @@
+{
+  "about.default_locale": {
+    "source": "Default",
+    "message": "မူရင်း"
+  },
+  "about.disclaimer": {
+    "source": "Mastodon is free, open-source software, and a trademark of Mastodon GmbH.",
+    "message": "Mastodon သည် အခမဲ့၊ open-source ဆော့ဖ်ဝဲလ်ဖြစ်ပြီး Mastodon GmbH ၏ ကုန်အမှတ်တံဆိပ်တစ်ခုဖြစ်သည်။"
+  },
+  "about.language_label": {
+    "source": "Language",
+    "message": "ဘာသာစကား"
+  },
+  "account_edit_tags.add_tag": {
+    "source": "Add #{tagName}",
+    "message": "#{tagName} ထည့်ပါ"
+  },
+  "account_edit_tags.column_title": {
+    "source": "Edit Tags",
+    "message": "တက်ဂ်များ ပြင်ဆင်ခြင်း"
+  },
+  "account_edit_tags.help_text": {
+    "source": "Featured hashtags help users discover and interact with your profile. They appear as filters on your Profile page’s Activity view.",
+    "message": "အထူးပြုလုပ်ထားတဲ့ hashtag များက သုံးစွဲသူတွေဟာ သင့်ပရိုဖိုင်ကို ရှာဖွေတွေ့ရှိပြီး အပြန်အလှန်ဆက်ဆံနိုင်ဖို့ ကူညီပေးပါတယ်။ ဒါတွေဟာ သင့် Profile စာမျက်နှာရဲ့ Activity ကြည့်ရှုမှုမှာ filter အနေနဲ့ ပေါ်လာပါလိမ့်မယ်။"
+  },
+  "account_edit_tags.max_tags_reached": {
+    "source": "You have reached the maximum number of featured hashtags.",
+    "message": "အထူးပြုလုပ်ထားတဲ့ hashtag အရေအတွက် အများဆုံးကို ရောက်ရှိသွားပါပြီ။"
+  },
+  "account_edit_tags.search_placeholder": {
+    "source": "Enter a hashtag…",
+    "message": "ဟက်ရှ်တဂ်တစ်ခု ထည့်ပါ…"
+  },
+  "account_edit_tags.suggestions": {
+    "source": "Suggestions:",
+    "message": "အကြံပြုချက်များ:"
+  },
+  "account_edit_tags.tag_status_count": {
+    "source": "{count, plural, one {# post} other {# posts}}",
+    "message": "{count, plural, one {# ပို့စ်} other {# ပို့စ်များ}}"
+  },
+  "account_edit.advanced_settings.bot_hint": {
+    "source": "Signal to others that the account mainly performs automated actions and might not be monitored",
+    "message": "အကောင့်သည် အလိုအလျောက် လုပ်ဆောင်မှုများသာ ပြုလုပ်ကြောင်းနှင့် စောင့်ကြည့်မည်မဟုတ်ကြောင်း အခြားသူများကို အသိပေးခြင်း"
+  },
+  "account_edit.advanced_settings.bot_label": {
+    "source": "Automated account",
+    "message": "အလိုအလျောက် အကောင့်"
+  },
+  "account_edit.advanced_settings.title": {
+    "source": "Advanced settings",
+    "message": "အဆင့်မြင့် ဆက်တင်များ"
+  },
+  "account_edit.bio_modal.add_title": {
+    "source": "Add bio",
+    "message": "အကြောင်းအရာထည့်မည်"
+  },
+  "account_edit.bio_modal.edit_title": {
+    "source": "Edit bio",
+    "message": "အကြောင်းအရာပြင်ဆင်မည်"
+  },
+  "account_edit.bio.add_label": {
+    "source": "Add bio",
+    "message": "Bio ထည့်ရန်"
+  },
+  "account_edit.bio.edit_label": {
+    "source": "Edit bio",
+    "message": "Bio တည်းဖြတ်မည်"
+  },
+  "account_edit.bio.placeholder": {
+    "source": "Add a short introduction to help others identify you.",
+    "message": "သင့်ကို အခြားသူများ သိရှိနိုင်ရန် အကျဉ်းချုပ် မိတ်ဆက်စကား ထည့်ပါ။"
+  },
+  "account_edit.bio.title": {
+    "source": "Bio",
+    "message": "အကြောင်းအရာ (Bio)"
+  },
+  "account_edit.column_button": {
+    "source": "Done",
+    "message": "ပြီးပြီ"
+  },
+  "account_edit.column_title": {
+    "source": "Edit Profile",
+    "message": "ပရိုဖိုင် ပြင်ဆင်ရန်"
+  },
+  "account_edit.custom_fields.add_label": {
+    "source": "Add field",
+    "message": "ကွက်လပ်ထည့်မည်"
+  },
+  "account_edit.custom_fields.edit_label": {
+    "source": "Edit field",
+    "message": "ကွက်လပ်ပြင်မည်"
+  },
+  "account_edit.custom_fields.placeholder": {
+    "source": "Add your pronouns, external links, or anything else you’d like to share.",
+    "message": "သင့်ကိုယ်ကို ဖော်ပြလိုသော နာမ်စားများ၊ အပြင်လင့်ခ်များ သို့မဟုတ် အခြားအရာများကို ထည့်ပါ။"
+  },
+  "account_edit.custom_fields.reorder_button": {
+    "source": "Reorder fields",
+    "message": "ကွက်လပ်များ ပြန်စီစဉ်မည်"
+  },
+  "account_edit.custom_fields.tip_content": {
+    "source": "You can easily add credibility to your Mastodon account by verifying links to any websites you own.",
+    "message": "သင်ပိုင်ဆိုင်သည့် ဝဘ်ဆိုဒ်များနှင့် လင့်ခ်များကို အတည်ပြုခြင်းဖြင့် သင့် Mastodon အကောင့်ကို ယုံကြည်မှု ပိုရစေရန် အလွယ်တကူ လုပ်ဆောင်နိုင်ပါသည်။"
+  },
+  "account_edit.custom_fields.tip_title": {
+    "source": "Tip: Adding verified links",
+    "message": "အကြံပြုချက်- အတည်ပြုထားသော လင့်ခ်များ ထည့်ခြင်း"
+  },
+  "account_edit.custom_fields.title": {
+    "source": "Custom fields",
+    "message": "ကိုယ်ပိုင် ကွက်လပ်များ"
+  },
+  "account_edit.custom_fields.verified_hint": {
+    "source": "How do I add a verified link?",
+    "message": "အတည်ပြုထားသော လင့်ခ်ကို မည်သို့ထည့်ရမည်နည်း။"
+  },
+  "account_edit.display_name.add_label": {
+    "source": "Add display name",
+    "message": "ပြသလိုသည့် အမည် ထည့်ရန်"
+  },
+  "account_edit.display_name.edit_label": {
+    "source": "Edit display name",
+    "message": "ပြသလိုသည့် အမည် ပြင်ဆင်ရန်"
+  },
+  "account_edit.display_name.placeholder": {
+    "source": "Your display name is how your name appears on your profile and in timelines.",
+    "message": "သင့်ပြသလိုသည့် အမည်သည် သင့်ပရိုဖိုင်နှင့် timeline များပေါ်တွင် ပေါ်လာမည့် နာမည်ဖြစ်သည်။"
+  },
+  "account_edit.display_name.title": {
+    "source": "Display name",
+    "message": "ပြသမည့်အမည်"
+  },
+  "account_edit.featured_hashtags.edit_label": {
+    "source": "Add hashtags",
+    "message": "hashtag များထည့်ရန်"
+  },
+  "account_edit.featured_hashtags.placeholder": {
+    "source": "Help others identify, and have quick access to, your favorite topics.",
+    "message": "သင့်ကြိုက်နှစ်သက်ရာ ခေါင်းစဉ်များကို အခြားသူများ သိရှိနိုင်စေရန်နှင့် လျင်မြန်စွာ ဝင်ရောက်ကြည့်ရှုနိုင်ရန် ကူညီပါ။"
+  },
+  "account_edit.featured_hashtags.title": {
+    "source": "Featured hashtags",
+    "message": "ထူးခြားသော hashtag များ"
+  },
+  "account_edit.field_actions.delete": {
+    "source": "Delete field",
+    "message": "ကွက်လပ် ဖယ်ရှားမည်"
+  },
+  "account_edit.field_actions.edit": {
+    "source": "Edit field",
+    "message": "ကွက်လပ် တည်းဖြတ်ရန်"
+  },
+  "account_edit.field_delete_modal.confirm": {
+    "source": "Are you sure you want to delete this custom field? This action can’t be undone.",
+    "message": "ဤကိုယ်ပိုင်ကွက်လပ်ကို ဖျက်လိုပါသလား။ ဤလုပ်ဆောင်ချက်ကို ပြန်ရုပ်မရနိုင်ပါ။"
+  },
+  "account_edit.field_delete_modal.delete_button": {
+    "source": "Delete",
+    "message": "ဖယ်ရှားမည်"
+  },
+  "account_edit.field_delete_modal.title": {
+    "source": "Delete custom field?",
+    "message": "ကိုယ်ပိုင်ကွက်လပ် ဖျက်လိုပါသလား?"
+  },
+  "account_edit.field_edit_modal.add_title": {
+    "source": "Add custom field",
+    "message": "ကိုယ်ပိုင်ကွက်လပ် ထည့်ရန်"
+  },
+  "account_edit.field_edit_modal.discard_confirm": {
+    "source": "Discard",
+    "message": "စွန့်လွှတ်မည်"
+  },
+  "account_edit.field_edit_modal.discard_message": {
+    "source": "You have unsaved changes. Are you sure you want to discard them?",
+    "message": "သင်သိမ်းဆည်းခြင်းမပြုရသေးသော ပြောင်းလဲမှုများ ရှိပါသည်။ ၎င်းတို့ကို စွန့်လွှတ်လိုပါသလား?"
+  },
+  "account_edit.field_edit_modal.edit_title": {
+    "source": "Edit custom field",
+    "message": "ကိုယ်ပိုင်ကွက်လပ် တည်းဖြတ်ရန်"
+  },
+  "account_edit.field_edit_modal.length_warning": {
+    "source": "Recommended character limit exceeded. Mobile users might not see your field in full.",
+    "message": "အကြံပြုထားသော အက္ခရာ ကန့်သတ်ချက် ကျော်လွန်သွားပါသည်။ မိုဘိုင်းအသုံးပြုသူများသည် သင့်ကွက်လပ်ကို အပြည့်အစုံ မြင်ရမည်မဟုတ်ပါ။"
+  },
+  "account_edit.field_edit_modal.link_emoji_warning": {
+    "source": "We recommend against the use of custom emoji in combination with urls. Custom fields containing both will display as text only instead of as a link, in order to prevent user confusion.",
+    "message": "URL များနှင့် ပေါင်းစပ်၍ ကိုယ်ပိုင် emoji များကို အသုံးပြုခြင်းကို ကျွန်ုပ်တို့ မထောက်ခံပါ။ နှစ်ခုလုံးပါဝင်သော ကိုယ်ပိုင်ကွက်လပ်များသည် အသုံးပြုသူများ ရှုပ်ထွေးမှုမှ ကာကွယ်ရန် လင့်ခ်အဖြစ်မပြဘဲ စာသားအဖြစ်သာ ပြသမည်ဖြစ်သည်။"
+  },
+  "account_edit.field_edit_modal.name_hint": {
+    "source": "E.g. “Personal website”",
+    "message": "ဥပမာ- “ကိုယ်ရေးဝက်ဘ်ဆိုက်”"
+  },
+  "account_edit.field_edit_modal.name_label": {
+    "source": "Label",
+    "message": "အမည်"
+  },
+  "account_edit.field_edit_modal.url_warning": {
+    "source": "To add a link, please include {protocol} at the beginning.",
+    "message": "လင့်ခ်တစ်ခုထည့်ရန်၊ ကျေးဇူးပြု၍ အစတွင် {protocol} ကို ထည့်ပါ။"
+  },
+  "account_edit.field_edit_modal.value_hint": {
+    "source": "E.g. “https://example.me”",
+    "message": "ဥပမာ- “https://example.me”"
+  },
+  "account_edit.field_edit_modal.value_label": {
+    "source": "Value",
+    "message": "တန်ဖိုး"
+  },
+  "account_edit.field_reorder_modal.drag_cancel": {
+    "source": "Dragging was cancelled. Field \"{item}\" was dropped.",
+    "message": "ဆွဲခြင်းကို ပယ်ရုပ်ခဲ့ပါသည်။ \"{item}\" က ကျသွားပါသည်။"
+  },
+  "account_edit.field_reorder_modal.drag_end": {
+    "source": "Field \"{item}\" was dropped.",
+    "message": "\"{item}\" ကို ကျသွားပါသည်။"
+  },
+  "account_edit.field_reorder_modal.drag_instructions": {
+    "source": "To rearrange custom fields, press space or enter. While dragging, use the arrow keys to move the field up or down. Press space or enter again to drop the field in its new position, or press escape to cancel.",
+    "message": "စိတ်ကြိုက်ကွက်လပ်များကို ပြန်စီစဉ်ရန်၊ space သို့မဟုတ် enter ခလုတ်ကို နှိပ်ပါ။ ဆွဲနေစဉ်၊ ကွက်လပ်ကို အပေါ်သို့ သို့မဟုတ် အောက်သို့ ရွှေ့ရန် မြှားခလုတ်များကို အသုံးပြုပါ။ ကွက်လပ်ကို နေရာသစ်တွင် ချထားရန် space သို့မဟုတ် enter ကို ထပ်မံနှိပ်ပါ၊ သို့မဟုတ် ပယ်ဖျက်ရန် escape ကို နှိပ်ပါ။"
+  },
+  "account_edit.field_reorder_modal.drag_move": {
+    "source": "Field \"{item}\" was moved.",
+    "message": "\"{item}\" ကို ရွှေ့ပြောင်းခဲ့ပါသည်။"
+  },
+  "account_edit.field_reorder_modal.drag_over": {
+    "source": "Field \"{item}\" was moved over \"{over}\".",
+    "message": "\"{item}\" ကို \"{over}\" အပေါ်သို့ ရွှေ့ပြောင်းခဲ့ပါသည်။"
+  },
+  "account_edit.field_reorder_modal.drag_start": {
+    "source": "Picked up field \"{item}\".",
+    "message": "\"{item}\" ကွက်လပ်ကို ကောက်ယူခဲ့ပါသည်။"
+  },
+  "account_edit.field_reorder_modal.handle_label": {
+    "source": "Drag field \"{item}\"",
+    "message": "\"{item}\" ကွက်လပ်ကို ဆွဲပါ"
+  },
+  "account_edit.field_reorder_modal.title": {
+    "source": "Rearrange fields",
+    "message": "ကွက်လပ်များကို ပြန်စီစဉ်ခြင်း"
+  },
+  "account_edit.image_alt_modal.add_title": {
+    "source": "Add alt text",
+    "message": "အခြားဖော်ပြချက်ထည့်ရန်"
+  },
+  "account_edit.image_alt_modal.details_content": {
+    "source": "DO: <ul> <li>Describe yourself as pictured</li> <li>Use third person language (e.g. “Alex” instead of “me”)</li> <li>Be succinct – a few words is often enough</li> </ul> DON’T: <ul> <li>Start with “Photo of” – it’s redundant for screen readers</li> </ul> EXAMPLE: <ul> <li>“Alex wearing a green shirt and glasses”</li> </ul>",
+    "message": "လုပ်ဆောင်ရမည်- <ul > <li>ဓာတ်ပုံထဲမှ မိမိကိုယ်ကို ဖော်ပြပါ</li> <li>တတိယပုဂ္ဂိုလ်စကားလုံးများကို အသုံးပြုပါ (ဥပမာ- “ငါ”အစား “အဲလက်စ်”)</li> <li>အတိုချုပ်ပါ – စကားအနည်းငယ်သာ လုံလောက်ပါသည်။</li> </ul> မလုပ်ရမည်- <ul > <li>“ဓာတ်ပုံတစ်ခု” ဟု မစပါနှင့် – screen reader များအတွက် အပိုဆောင်းဖြစ်ပါသည်။</li> </ul> ဥပမာ- <ul > <li>“အစိမ်းရောင်ရှပ်အင်္ကျီနှင့် မျက်မှန်တပ်ထားသော အဲလက်စ်”</li> </ul>"
+  },
+  "account_edit.image_alt_modal.details_title": {
+    "source": "Tips: Alt text for profile photos",
+    "message": "အကြံပြုချက်များ: ပရိုဖိုင်ဓာတ်ပုံများအတွက် Alt စာသား"
+  },
+  "account_edit.image_alt_modal.edit_title": {
+    "source": "Edit alt text",
+    "message": "Alt စာသားကို တည်းဖြတ်ပါ"
+  },
+  "account_edit.image_alt_modal.text_hint": {
+    "source": "Alt text helps screen reader users to understand your content.",
+    "message": "Alt text သည် screen reader အသုံးပြုသူများအား သင်၏အကြောင်းအရာကို နားလည်စေရန် ကူညီပေးပါသည်။"
+  },
+  "account_edit.image_alt_modal.text_label": {
+    "source": "Alt text",
+    "message": "အစားထိုးစာသား"
+  },
+  "account_edit.image_delete_modal.confirm": {
+    "source": "Are you sure you want to delete this image? This action can’t be undone.",
+    "message": "ဤပုံရိပ်ကို ဖျက်လိုပါသလား။ ဤလုပ်ဆောင်ချက်ကို ပြန်လည်ရုပ်သိမ်း၍မရပါ။"
+  },
+  "account_edit.image_delete_modal.delete_button": {
+    "source": "Delete",
+    "message": "ဖျက်မည်"
+  },
+  "account_edit.image_delete_modal.title": {
+    "source": "Delete image?",
+    "message": "ပုံရိပ် ဖျက်မည်လား။"
+  },
+  "account_edit.image_edit.add_button": {
+    "source": "Add image",
+    "message": "ပုံရိပ်ထည့်ရန်"
+  },
+  "account_edit.image_edit.alt_add_button": {
+    "source": "Add alt text",
+    "message": "Alt text ထည့်ရန်"
+  },
+  "account_edit.image_edit.alt_edit_button": {
+    "source": "Edit alt text",
+    "message": "Alt text တည်းဖြတ်မည်"
+  },
+  "account_edit.image_edit.remove_button": {
+    "source": "Remove image",
+    "message": "ပုံရိပ်ဖယ်ရှားမည်"
+  },
+  "account_edit.image_edit.replace_button": {
+    "source": "Replace image",
+    "message": "ပုံရိပ်အစားထိုးရန်"
+  },
+  "account_edit.item_list.delete": {
+    "source": "Delete {name}",
+    "message": "{name} ကို ဖျက်မည်"
+  },
+  "account_edit.item_list.edit": {
+    "source": "Edit {name}",
+    "message": "{name} ကို တည်းဖြတ်မည်"
+  },
+  "account_edit.name_modal.add_title": {
+    "source": "Add display name",
+    "message": "ပြသလိုသော အမည်ထည့်ရန်"
+  },
+  "account_edit.name_modal.edit_title": {
+    "source": "Edit display name",
+    "message": "ပြသလိုသော အမည်ကို တည်းဖြတ်မည်"
+  },
+  "account_edit.profile_tab.button_label": {
+    "source": "Customize",
+    "message": "စိတ်ကြယ်မှုပြုလုပ်ရန်"
+  },
+  "account_edit.profile_tab.hint.description": {
+    "source": "These settings customize what users see on {server} in the official apps, but they may not apply to users on other servers and 3rd party apps.",
+    "message": "ဤဆက်တင်များသည် {server} တွင် အသုံးပြုသူများ မြင်ရမည့်အရာများကို စိတ်ကြယ်မှုပြုလုပ်ပေးသော်လည်း အခြားဆာဗာများနှင့် တတိယပါတီ အက်ပ်များရှိ အသုံးပြုသူများအတွက် မသက်ဆိုင်နိုင်ပါ။"
+  },
+  "account_edit.profile_tab.hint.title": {
+    "source": "Displays still vary",
+    "message": "ပြသမှုများသည် မတူညီနိုင်ပါ"
+  },
+  "account_edit.profile_tab.show_featured.description": {
+    "source": "‘Featured’ is an optional tab where you can showcase other accounts.",
+    "message": "‘Featured’ သည် အခြားအကောင့်များကို ပြသနိုင်သော ရွေးချယ်စရာ tab တစ်ခုဖြစ်သည်။"
+  },
+  "account_edit.profile_tab.show_featured.title": {
+    "source": "Show ‘Featured’ tab",
+    "message": "‘Featured’ tab ကို ပြသမည်"
+  },
+  "account_edit.profile_tab.show_media_replies.description": {
+    "source": "When enabled, Media tab shows both your posts and replies to other people’s posts.",
+    "message": "ဖွင့်ထားပါက Media tab သည် သင်၏ ပို့စ်များနှင့် အခြားသူများ၏ ပို့စ်များအပေါ် မှတ်ချက်ပေးမှုများကို နှစ်ခုလုံးကို ပြသပါလိမ့်မည်။"
+  },
+  "account_edit.profile_tab.show_media_replies.title": {
+    "source": "Include replies on ‘Media’ tab",
+    "message": "‘Media’ tab တွင် မှတ်ချက်များကို ထည့်သွင်းရန်"
+  },
+  "account_edit.profile_tab.show_media.description": {
+    "source": "‘Media’ is an optional tab that shows your posts containing images or videos.",
+    "message": "‘Media’ သည် ပုံများ သို့မဟုတ် ဗီဒီယိုပါဝင်သော သင်၏ ပို့စ်များကို ပြသသည့် ရွေးချယ်စရာ tab တစ်ခုဖြစ်သည်။"
+  },
+  "account_edit.profile_tab.show_media.title": {
+    "source": "Show ‘Media’ tab",
+    "message": "‘Media’ tab ကို ပြသမည်"
+  },
+  "account_edit.profile_tab.show_relations.description": {
+    "source": "Shows accounts you follow and followers to other users in your profile. People will still be able to see if you are following them.",
+    "message": "သင့်ပရိုဖိုင်ရှိ သင်လိုက် Following လုပ်ထားသော အကောင့်များနှင့် သင့်ကို Follow လုပ်သူများကို ပြသသည်။ လူများက သင်သူတို့ကို လိုက်နေခြင်း ရှိ၊ မရှိ မြင်နိုင်ဆဲ ဖြစ်ပါသည်။"
+  },
+  "account_edit.profile_tab.show_relations.title": {
+    "source": "Show ‘Followers’ and ‘Following’",
+    "message": "‘Followers’ နှင့် ‘Following’ ကို ပြသမည်"
+  },
+  "account_edit.profile_tab.subtitle": {
+    "source": "Customize how your profile is displayed.",
+    "message": "သင့်ပရိုဖိုင်ကို မည်သို့ပြသမည်ကို စိတ်ကြိုက်ပြင်ဆင်ပါ။"
+  },
+  "account_edit.profile_tab.title": {
+    "source": "Profile display settings",
+    "message": "ပရိုဖိုင်ပြသမှု ဆက်တင်များ"
+  },
+  "account_edit.save": {
+    "source": "Save",
+    "message": "သိမ်းပါ"
+  },
+  "account_edit.upload_modal.back": {
+    "source": "Back",
+    "message": "နောက်သို့"
+  },
+  "account_edit.upload_modal.done": {
+    "source": "Done",
+    "message": "ပြီးပြီ"
+  },
+  "account_edit.upload_modal.next": {
+    "source": "Next",
+    "message": "ရှေ့သို့"
+  },
+  "account_edit.upload_modal.step_crop.zoom": {
+    "source": "Zoom",
+    "message": "ချဲ့ရန်"
+  },
+  "account_edit.upload_modal.step_upload.button": {
+    "source": "Browse files",
+    "message": "ဖိုင်များကို ရှာဖွေမည်"
+  },
+  "account_edit.upload_modal.step_upload.dragging": {
+    "source": "Drop to upload",
+    "message": "တင်ရန် ချထားပါ"
+  },
+  "account_edit.upload_modal.step_upload.header": {
+    "source": "Choose an image",
+    "message": "ပုံတစ်ပုံ ရွေးချယ်ပါ"
+  },
+  "account_edit.upload_modal.step_upload.hint": {
+    "source": "WEBP, PNG, GIF or JPG format, up to {limit}MB.{br}Image will be scaled to {width}x{height}px.",
+    "message": "WEBP, PNG, GIF သို့မဟုတ် JPG ပုံစံ၊ {limit}MB အထိ။{br}ပုံကို {width}x{height}px အတိုင်း အရွယ်အစားချဲ့မည်။"
+  },
+  "account_edit.upload_modal.title_add.avatar": {
+    "source": "Add profile photo",
+    "message": "ပရိုဖိုင်ဓာတ်ပုံ ထည့်ရန်"
+  },
+  "account_edit.upload_modal.title_add.header": {
+    "source": "Add cover photo",
+    "message": "အပေါ်ပိုင်း ဓာတ်ပုံ (Cover Photo) ထည့်ရန်"
+  },
+  "account_edit.upload_modal.title_replace.avatar": {
+    "source": "Replace profile photo",
+    "message": "ပရိုဖိုင်ဓာတ်ပုံ အစားထိုးမည်"
+  },
+  "account_edit.upload_modal.title_replace.header": {
+    "source": "Replace cover photo",
+    "message": "အပေါ်ပိုင်း ဓာတ်ပုံ (Cover Photo) အစားထိုးမည်"
+  },
+  "account_edit.verified_modal.details": {
+    "source": "Add credibility to your Mastodon profile by verifying links to personal websites. Here’s how it works:",
+    "message": "သင့် Mastodon ပရိုဖိုင်ကို ကိုယ်ပိုင်ဝက်ဘ်ဆိုက်များသို့ လင့်ခ်ချိတ်ခြင်းဖြင့် ယုံကြည်မှုကို တည်ဆောက်ပါ။ ဘယ်လိုအလုပ်လုပ်လဲဆိုတာ အောက်မှာ ကြည့်ပါ-"
+  },
+  "account_edit.verified_modal.invisible_link.details": {
+    "source": "Add the link to your header. The important part is rel=\"me\" which prevents impersonation on websites with user-generated content. You can even use a link tag in the header of the page instead of {tag}, but the HTML must be accessible without executing JavaScript.",
+    "message": "သင့်ရဲ့ အပေါ်ပိုင်း (header) အတွက် လင့်ခ်ကို ထည့်ပါ။ အရေးကြီးတဲ့အပိုင်းက rel=\"me\" ဖြစ်ပြီး ဒါဟာ ဝဘ်ဆိုက်တွေမှာ အသုံးပြုသူတွေ ဖန်တီးထားတဲ့ အကြောင်းအရာတွေနဲ့ ပတ်သက်ပြီး အယောင်ဆောင်တာကို ကာကွယ်ပေးပါတယ်။ {tag} ကို အစား စာမျက်နှာရဲ့ header မှာ link tag တစ်ခု သုံးနိုင်ပေမယ့်၊ JavaScript မလုပ်ဘဲ ရရှိနိုင်ရပါမယ်။"
+  },
+  "account_edit.verified_modal.invisible_link.summary": {
+    "source": "How do I make the link invisible?",
+    "message": "လင့်ခ်ကို ဘယ်လို မြင်ရအောင် ဖျောက်ထားမလဲ?"
+  },
+  "account_edit.verified_modal.step1.header": {
+    "source": "Copy the HTML code below and paste into the header of your website",
+    "message": "အောက်က HTML ကုဒ်ကို ကူးယူပြီး သင့်ဝဘ်ဆိုက်ရဲ့ header မှာ ကပ်ထည့်ပါ"
+  },
+  "account_edit.verified_modal.step2.details": {
+    "source": "If you’ve already added your website as a custom field, you’ll need to delete and re-add it to trigger verification.",
+    "message": "သင့်ဝက်ဘ်ဆိုက်ကို custom field အနေနဲ့ ထည့်ထားပြီးသားဆိုရင်၊ စစ်ဆေးမှု (verification) ကို ပြန်လည်လုပ်ဆောင်ဖို့ ဒါကို ဖျက်ပြီး ပြန်ထည့်ရပါလိမ့်မယ်။"
+  },
+  "account_edit.verified_modal.step2.header": {
+    "source": "Add your website as a custom field",
+    "message": "သင့်ဝက်ဘ်ဆိုက်ကို custom field အနေနဲ့ ထည့်ရန်"
+  },
+  "account_edit.verified_modal.title": {
+    "source": "How to add a verified link",
+    "message": "စစ်ဆေးထားတဲ့ လင့်ခ် ဘယ်လိုထည့်မလဲ"
+  },
+  "account_list.hidden_notice": {
+    "source": "This is only visible to you. To show this list to others, go to <link>{page} > {modal} > {field}</link>.",
+    "message": "ဤအရာသည် သင့်အတွက်သာ မြင်ရပါသည်။ ဤစာရင်းကို အခြားသူများအား ပြသလိုပါက <link>{page} > {modal} > {field}</link> သို့ သွားပါ။"
+  },
+  "account_list.total": {
+    "source": "{total, plural, one {# account} other {# accounts}}",
+    "message": "{total, plural, one {# အကောင့်} other {# အကောင့်များ}}"
+  },
+  "account.account_note_header": {
+    "source": "Personal note",
+    "message": "ကိုယ်ပိုင် မှတ်စု"
+  },
+  "account.activity": {
+    "source": "Activity",
+    "message": "လုပ်ဆောင်ချက်"
+  },
+  "account.add_note": {
+    "source": "Add a personal note",
+    "message": "ကိုယ်ပိုင် မှတ်စုထည့်ရန်"
+  },
+  "account.badges.admin": {
+    "source": "Admin",
+    "message": "အုပ်ချုပ်သူ"
+  },
+  "account.badges.blocked": {
+    "source": "Blocked",
+    "message": "ပိတ်ဆို့ခံရသည်"
+  },
+  "account.badges.domain_blocked": {
+    "source": "Blocked domain",
+    "message": "ဒိုမိန်း ပိတ်ဆို့ခံရသည်"
+  },
+  "account.badges.muted": {
+    "source": "Muted",
+    "message": "တိတ်ဆိတ်စေသည်"
+  },
+  "account.badges.muted_until": {
+    "source": "Muted until {until}",
+    "message": "{until} အထိ တိတ်ဆိတ်စေသည်"
+  },
+  "account.edit_note": {
+    "source": "Edit personal note",
+    "message": "ကိုယ်ပိုင် မှတ်စုကို ပြင်ရန်"
+  },
+  "account.edit_profile_short": {
+    "source": "Edit",
+    "message": "ပြင်ရန်"
+  },
+  "account.familiar_followers_many": {
+    "source": "Followed by {name1}, {name2}, and {othersCount, plural, one {one other you know} other {# others you know}}",
+    "message": "{name1}၊ {name2} နှင့် သင်သိသော {othersCount, plural, one {အခြားတစ်ဦး} other {အခြား # ဦး}} က နောက်လိုက်ထားသည်"
+  },
+  "account.familiar_followers_one": {
+    "source": "Followed by {name1}",
+    "message": "{name1} က နောက်လိုက်ထားသည်"
+  },
+  "account.familiar_followers_two": {
+    "source": "Followed by {name1} and {name2}",
+    "message": "{name1} နှင့် {name2} က နောက်လိုက်ထားသည်"
+  },
+  "account.featured": {
+    "source": "Featured",
+    "message": "ထူးခြားသော"
+  },
+  "account.featured.accounts": {
+    "source": "Profiles",
+    "message": "ပရိုဖိုင်များ"
+  },
+  "account.featured.collections": {
+    "source": "Collections",
+    "message": "စုစည်းမှုများ"
+  },
+  "account.featured.new_collection": {
+    "source": "New collection",
+    "message": "စုစည်းမှုအသစ်"
+  },
+  "account.field_overflow": {
+    "source": "Show full content",
+    "message": "အကြောင်းအရာ အပြည့်အစုံ ပြရန်"
+  },
+  "account.filters.all": {
+    "source": "All activity",
+    "message": "လှုပ်ရှားမှုအားလုံး"
+  },
+  "account.filters.boosts_toggle": {
+    "source": "Show boosts",
+    "message": "Boost များ ပြရန်"
+  },
+  "account.filters.posts_boosts": {
+    "source": "Posts and boosts",
+    "message": "ပို့စ်များနှင့် Boost များ"
+  },
+  "account.filters.posts_only": {
+    "source": "Posts",
+    "message": "ပို့စ်များသာ"
+  },
+  "account.filters.posts_replies": {
+    "source": "Posts and replies",
+    "message": "ပို့စ်များနှင့် အကြောင်းပြန်ချက်များ"
+  },
+  "account.filters.replies_toggle": {
+    "source": "Show replies",
+    "message": "အကြောင်းပြန်ချက်များ ပြရန်"
+  },
+  "account.follow_back": {
+    "source": "Follow back",
+    "message": "ပြန်လည် နောက်လိုက်ရန်"
+  },
+  "account.follow_back_short": {
+    "source": "Follow back",
+    "message": "ပြန်လည် နောက်လိုက်ရန်"
+  },
+  "account.follow_request": {
+    "source": "Request to follow",
+    "message": "နောက်လိုက်ခွင့်တောင်းခြင်း"
+  },
+  "account.follow_request_cancel": {
+    "source": "Cancel request",
+    "message": "တောင်းဆိုမှု ပယ်ဖျက်ရန်"
+  },
+  "account.follow_request_cancel_short": {
+    "source": "Cancel",
+    "message": "ပယ်ဖျက်မည်"
+  },
+  "account.follow_request_short": {
+    "source": "Request",
+    "message": "တောင်းဆိုရန်"
+  },
+  "account.followers_counter": {
+    "source": "{count, plural, one {{counter} follower} other {{counter} followers}}",
+    "message": "{count, plural, one {နောက်လိုက် {counter} ဦး} other {နောက်လိုက် {counter} ဦး}}"
+  },
+  "account.followers_you_know_counter": {
+    "source": "{counter} you know",
+    "message": "သိတဲ့သူ {counter} ဦး"
+  },
+  "account.following_counter": {
+    "source": "{count, plural, one {{counter} following} other {{counter} following}}",
+    "message": "{count, plural, one {လူ {counter} ဦးကို နောက်လိုက်ထားသည်} other {လူ {counter} ဦးကို နောက်လိုက်ထားသည်}}"
+  },
+  "account.follows_you": {
+    "source": "Follows you",
+    "message": "သင့်ကို နောက်လိုက်ထားသည်"
+  },
+  "account.hame.invalid_handle": {
+    "source": "Handle unavailable",
+    "message": "Handle မရရှိနိုင်ပါ"
+  },
+  "account.join_modal.day": {
+    "source": "Day",
+    "message": "ရက်"
+  },
+  "account.join_modal.me": {
+    "source": "You joined {server} on",
+    "message": "သင် {server} သို့ ဝင်ရောက်ခဲ့သည့်နေ့မှာ"
+  },
+  "account.join_modal.me_anniversary": {
+    "source": "Happy Fediversary! You joined {server} on",
+    "message": "ဖက်ဒီဗာ့စ် နှစ်ပတ်လည်နေ့ ပျော်ရွှင်ပါစေ။ သင် {server} သို့ ဝင်ရောက်ခဲ့သည့်နေ့မှာ"
+  },
+  "account.join_modal.me_today": {
+    "source": "It’s your first day on {server}!",
+    "message": "{server} မှာ သင့်ရဲ့ ပထမဆုံးနေ့လေးပါ!"
+  },
+  "account.join_modal.other": {
+    "source": "{name} joined {server} on",
+    "message": "{name} က {server} သို့ ဝင်ရောက်ခဲ့သည့်နေ့မှာ"
+  },
+  "account.join_modal.other_today": {
+    "source": "It’s {name}’s first day on {server}!",
+    "message": "{name} ရဲ့ {server} မှာ ပထမဆုံးနေ့လေးပါ!"
+  },
+  "account.join_modal.share.celebrate": {
+    "source": "Share a celebratory post",
+    "message": "ကျင်းပမှု ပို့စ်တစ်ခု တင်ပါ"
+  },
+  "account.join_modal.share.intro": {
+    "source": "Share an intro post",
+    "message": "အကြောင်းအရာ မိတ်ဆက် ပို့စ်တင်ပါ"
+  },
+  "account.join_modal.share.welcome": {
+    "source": "Share a welcome post",
+    "message": "ကြိုဆိုရေး ပို့စ်တင်ပါ"
+  },
+  "account.join_modal.years": {
+    "source": "{number, plural, one {year} other {years}}",
+    "message": "{number, plural, one {နှစ်} other {# နှစ်}}"
+  },
+  "account.last_active": {
+    "source": "Last active",
+    "message": "နောက်ဆုံး အချိန်က"
+  },
+  "account.menu.add_to_collection": {
+    "source": "Add to collection…",
+    "message": "စုစည်းမှုထဲသို့ ထည့်ရန်…"
+  },
+  "account.menu.add_to_list": {
+    "source": "Add to list…",
+    "message": "စာရင်းထဲသို့ ထည့်မည်…"
+  },
+  "account.menu.block": {
+    "source": "Block account",
+    "message": "အကောင့်ကို ပိတ်ဆို့မည်"
+  },
+  "account.menu.block_domain": {
+    "source": "Block {domain}",
+    "message": "{domain} ကို ပိတ်ဆို့မည်"
+  },
+  "account.menu.copied": {
+    "source": "Copied account link to clipboard",
+    "message": "အကောင့်လင့်ခ်ကို ကော်ပီထစ်ခဲ့ပါသည်"
+  },
+  "account.menu.copy": {
+    "source": "Copy link",
+    "message": "လင့်ခ်ကို ကူးယူရန်"
+  },
+  "account.menu.direct": {
+    "source": "Privately mention",
+    "message": "ကိုယ်တိုင်သတိပေးမည်"
+  },
+  "account.menu.hide_reblogs": {
+    "source": "Hide boosts in timeline",
+    "message": "အချိန်ဇယားမှ မြှင့်တင်မှုများကို ဖျောက်ထားမည်"
+  },
+  "account.menu.mention": {
+    "source": "Mention",
+    "message": "သတိပေးမည်"
+  },
+  "account.menu.mute": {
+    "source": "Mute account",
+    "message": "အကောင့်ကို တိတ်ဆိတ်စေမည်"
+  },
+  "account.menu.note.description": {
+    "source": "Visible only to you",
+    "message": "သင့်အတွက်သာ မြင်ရသည်"
+  },
+  "account.menu.open_original_page": {
+    "source": "View on {domain}",
+    "message": "{domain} တွင် ကြည့်ရန်"
+  },
+  "account.menu.open_original_page_no_domain": {
+    "source": "View on original server",
+    "message": "မူရင်း ဆာဗာတွင် ကြည့်ရန်"
+  },
+  "account.menu.remove_follower": {
+    "source": "Remove follower",
+    "message": "နောက်လိုက်ကို ဖယ်ရှားမည်"
+  },
+  "account.menu.report": {
+    "source": "Report account",
+    "message": "အကောင့်ကို တိုင်ကြားမည်"
+  },
+  "account.menu.share": {
+    "source": "Share…",
+    "message": "မျှဝေမည်…"
+  },
+  "account.menu.show_reblogs": {
+    "source": "Show boosts in timeline",
+    "message": "အချိန်ဇယားတွင် မြှင့်တင်မှုများကို ပြသရန်"
+  },
+  "account.menu.unblock": {
+    "source": "Unblock account",
+    "message": "အကောင့်ပိတ်ဆို့မှုကို ရုပ်သိမ်းရန်"
+  },
+  "account.menu.unblock_domain": {
+    "source": "Unblock {domain}",
+    "message": "{domain} ပိတ်ဆို့မှုကို ရုပ်သိမ်းရန်"
+  },
+  "account.menu.unmute": {
+    "source": "Unmute account",
+    "message": "အကောင့်ကို တိတ်ဆိတ်မှု ပြန်လည်ပေးမည်"
+  },
+  "account.mutual": {
+    "source": "You follow each other",
+    "message": "သင်တို့နှစ်ဦး အပြန်အလှန် Follow လုပ်ထားသည်"
+  },
+  "account.name_info": {
+    "source": "What does this mean?",
+    "message": "ဒါက ဘာကိုဆိုလိုတာလဲ?"
+  },
+  "account.name.copy": {
+    "source": "Copy handle",
+    "message": "handle ကို ကူးယူပါ"
+  },
+  "account.name.help.domain": {
+    "source": "{domain} is the server that hosts the user’s profile and posts.",
+    "message": "{domain} သည် အသုံးပြုသူ၏ ပရိုဖိုင်နှင့် ပို့စ်များကို လက်ခံကျင်းပေးသည့် ဆာဗာ ဖြစ်သည်။"
+  },
+  "account.name.help.domain_self": {
+    "source": "{domain} is your server that hosts your profile and posts.",
+    "message": "{domain} သည် သင့်ပရိုဖိုင်နှင့် ပို့စ်များကို လက်ခံကျင်းပေးသည့် သင့်ဆာဗာ ဖြစ်သည်။"
+  },
+  "account.name.help.footer": {
+    "source": "Just like you can send emails to people using different email providers, you can interact with people on other Mastodon servers, and with anyone on other Fediverse apps.",
+    "message": "မတူညီသော အီးမေးလ်ဝန်ဆောင်မှုများမှ လူများထံသို့ အီးမေးလ်များ ပေးပို့နိုင်သကဲ့သို့၊ သင်သည် အခြား Mastodon ဆာဗာများရှိ လူများနှင့်၊ အခြား Fediverse အက်ပ်များရှိ မည်သူနှင့်မဆို အပြန်အလှန်ဆက်ဆံနိုင်ပါသည်။"
+  },
+  "account.name.help.header": {
+    "source": "A handle is like an email address",
+    "message": "Handle တစ်ခုသည် အီးမေးလ်လိပ်စာကဲ့သို့ ဖြစ်သည်။"
+  },
+  "account.name.help.invalid_explanation": {
+    "source": "This can happen when a user changes username, and is generally temporary. If this persists, it may be because of an unavailable server or some misconfiguration on their end.",
+    "message": "အသုံးပြုသူတစ်ဦးမှ အမည်ပြောင်းလဲသည့်အခါ ဤအရာမျိုး ဖြစ်ပေါ်နိုင်ပြီး ယေဘုယျအားဖြင့် ခေတ္တသာ ဖြစ်ပါသည်။ ၎င်းသည် ဆက်လက်တည်မြဲပါက၊ ရရှိနိုင်ခြင်းမရှိသော ဆာဗာတစ်ခု သို့မဟုတ် သူတို့ဘက်မှ အချို့သော စနစ်လွဲမှုများကြောင့် ဖြစ်နိုင်သည်။"
+  },
+  "account.name.help.invalid_header": {
+    "source": "This user's handle is being updated",
+    "message": "ဤအသုံးပြုသူ၏ handle ကို အဆင့်မြှင့်နေပါသည်။"
+  },
+  "account.name.help.username": {
+    "source": "{username} is this account’s username on their server. Someone on another server might have the same username.",
+    "message": "၎င်းတို့၏ဆာဗာပေါ်တွင် ဤအကောင့်၏ အသုံးပြုသူအမည်မှာ {username} ဖြစ်သည်။ အခြားဆာဗာတစ်ခုတွင် အမည်တူသူ ရှိနိုင်သည်။"
+  },
+  "account.name.help.username_self": {
+    "source": "{username} is your username on this server. Someone on another server might have the same username.",
+    "message": "ဤဆာဗာပေါ်တွင် သင့်အသုံးပြုသူအမည်မှာ {username} ဖြစ်သည်။"
+  },
+  "account.node_modal.callout": {
+    "source": "Personal notes are visible only to you.",
+    "message": "ကိုယ်ပိုင်မှတ်စုများသည် သင့်အတွက်သာ မြင်ရပါသည်။"
+  },
+  "account.node_modal.edit_title": {
+    "source": "Edit personal note",
+    "message": "ကိုယ်ပိုင်မှတ်စုကို တည်းဖြတ်ပါ"
+  },
+  "account.node_modal.error_unknown": {
+    "source": "Could not save the note",
+    "message": "မှတ်စုကို သိမ်းဆည်း၍မရပါ"
+  },
+  "account.node_modal.field_label": {
+    "source": "Personal Note",
+    "message": "ကိုယ်ပိုင်မှတ်စု"
+  },
+  "account.node_modal.save": {
+    "source": "Save",
+    "message": "သိမ်းမည်"
+  },
+  "account.node_modal.title": {
+    "source": "Add a personal note",
+    "message": "ကိုယ်ပိုင်မှတ်စုတစ်ခုထည့်ရန်"
+  },
+  "account.note.edit_button": {
+    "source": "Edit",
+    "message": "တည်းဖြတ်မည်"
+  },
+  "account.note.title": {
+    "source": "Personal note (visible only to you)",
+    "message": "ကိုယ်ပိုင်မှတ်စု (သင့်ကိုသာ မြင်ရသည်)"
+  },
+  "account.pending": {
+    "source": "Pending",
+    "message": "စောင့်ဆိုင်းနေသည်"
+  },
+  "account.remove_from_followers": {
+    "source": "Remove {name} from followers",
+    "message": "{name} ကို နောက်လိုက်စာရင်းမှ ဖယ်ရှားရန်"
+  },
+  "account.statuses_counter": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}}",
+    "message": "{count, plural, one {ပို့စ် {counter} ခု} other {ပို့စ် {counter} ခု}}"
+  },
+  "account.timeline.pinned": {
+    "source": "Pinned",
+    "message": "မြုပ်နှံထားသည်"
+  },
+  "account.timeline.pinned.view_all": {
+    "source": "View all pinned posts",
+    "message": "မြုပ်နှံထားသော ပို့စ်အားလုံးကို ကြည့်ရန်"
+  },
+  "account.unblock_domain_short": {
+    "source": "Unblock",
+    "message": "ပိတ်ဆို့မှု ရုပ်သိမ်းရန်"
+  },
+  "alert.need_reload.message": {
+    "source": "Mastodon has been updated. Some things may not work correctly until you reload the page.",
+    "message": "Mastodon ကို အဆင့်မြှင့်ထားပါသည်။ စာမျက်နှာကို ပြန်လည်တင်သည်အထိ အရာအချို့သည် မှန်ကန်စွာ အလုပ်မလုပ်နိုင်ပါ။"
+  },
+  "alt_text_badge.title": {
+    "source": "Alt text",
+    "message": "အစားထိုးစာသား"
+  },
+  "alt_text_modal.add_alt_text": {
+    "source": "Add alt text",
+    "message": "Alt text ထည့်ရန်"
+  },
+  "alt_text_modal.add_text_from_image": {
+    "source": "Add text from image",
+    "message": "ပုံမှ စာသားထည့်ရန်"
+  },
+  "alt_text_modal.cancel": {
+    "source": "Cancel",
+    "message": "ပယ်ဖျက်မည်"
+  },
+  "alt_text_modal.change_thumbnail": {
+    "source": "Change thumbnail",
+    "message": "Thumbnail ပြောင်းပါ"
+  },
+  "alt_text_modal.describe_for_people_with_hearing_impairments": {
+    "source": "Describe this for people with hearing impairments…",
+    "message": "ကြားရသူများအတွက် ဤအရာကို ဖော်ပြပါ…"
+  },
+  "alt_text_modal.describe_for_people_with_visual_impairments": {
+    "source": "Describe this for people with visual impairments…",
+    "message": "အမြင်အာရုံချို့တဲ့သူများအတွက် ဤအရာကို ဖော်ပြပါ…"
+  },
+  "alt_text_modal.done": {
+    "source": "Done",
+    "message": "ပြီးပြီ"
+  },
+  "annual_report.announcement.action_build": {
+    "source": "Build my Wrapstodon",
+    "message": "ကျွန်ုပ်၏ Wrapstodon ကို တည်ဆောက်မည်"
+  },
+  "annual_report.announcement.action_dismiss": {
+    "source": "No thanks",
+    "message": "မလိုပါ"
+  },
+  "annual_report.announcement.action_view": {
+    "source": "View my Wrapstodon",
+    "message": "ကျွန်ုပ်၏ Wrapstodon ကို ကြည့်ရန်"
+  },
+  "annual_report.announcement.description": {
+    "source": "Discover more about your engagement on Mastodon over the past year.",
+    "message": "လွန်ခဲ့သောနှစ်အတွင်း Mastodon ပေါ်ရှိ သင့်ပါဝင်မှုအကြောင်းကို ပိုမိုသိရှိလိုက်ပါ။"
+  },
+  "annual_report.announcement.title": {
+    "source": "Wrapstodon {year} has arrived",
+    "message": "Wrapstodon {year} ရောက်ရှိလာပါပြီ"
+  },
+  "annual_report.nav_item.badge": {
+    "source": "New",
+    "message": "အသစ်"
+  },
+  "annual_report.shared_page.donate": {
+    "source": "Donate",
+    "message": "လှူဒါန်းရန်"
+  },
+  "annual_report.shared_page.footer": {
+    "source": "Generated with {heart} by the Mastodon team",
+    "message": "Mastodon အဖွဲ့မှ {heart} ဖြင့် ဖန်တီးထားသည်"
+  },
+  "annual_report.shared_page.footer_server_info": {
+    "source": "{username} uses {domain}, one of many communities powered by Mastodon.",
+    "message": "{username} သည် Mastodon မှ စွမ်းအားပေးထားသော လူမှုအသိုင်းအဝိုင်းများထဲမှ တစ်ခုဖြစ်သည့် {domain} ကို အသုံးပြုပါသည်။"
+  },
+  "annual_report.summary.archetype.booster.desc_public": {
+    "source": "{name} stayed on the hunt for posts to boost, amplifying other creators with perfect aim.",
+    "message": "{name} သည် ပို့စ်များကို မြှင့်တင်ရန် လိုက်လံရှာဖွေခဲ့ပြီး၊ စီစဉ်ညွှန်ကြားမှုအပြည့်ဖြင့် ဖန်တီးသူအခြားသူများကို အားပေးမြှင့်တင်ပေးခဲ့ပါသည်။"
+  },
+  "annual_report.summary.archetype.booster.desc_self": {
+    "source": "You stayed on the hunt for posts to boost, amplifying other creators with perfect aim.",
+    "message": "သင်သည် ပို့စ်များကို မြှင့်တင်ရန် လိုက်လံရှာဖွေခဲ့ပြီး၊ စီစဉ်ညွှန်ကြားမှုအပြည့်ဖြင့် ဖန်တီးသူအခြားသူများကို အားပေးမြှင့်တင်ပေးခဲ့ပါသည်။"
+  },
+  "annual_report.summary.archetype.booster.name": {
+    "source": "The Archer",
+    "message": "မြှားပစ်သမား"
+  },
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "annual_report.summary.archetype.lurker.desc_public": {
+    "source": "We know {name} was out there, somewhere, enjoying Mastodon in their own quiet way.",
+    "message": "{name} သည် မည်သည့်နေရာတွင်မဆို ရှိနေပြီး Mastodon ကို မိမိကိုယ်တိုင် တိတ်ဆိတ်စွာ ပျော်ရွှင်နေသည်ကို ကျွန်ုပ်တို့ သိပါသည်။"
+  },
+  "annual_report.summary.archetype.lurker.desc_self": {
+    "source": "We know you were out there, somewhere, enjoying Mastodon in your own quiet way.",
+    "message": "သင်သည် မည်သည့်နေရာတွင်မဆို ရှိနေပြီး Mastodon ကို မိမိကိုယ်တိုင် တိတ်ဆိတ်စွာ ပျော်ရွှင်နေသည်ကို ကျွန်ုပ်တို့ သိပါသည်။"
+  },
+  "annual_report.summary.archetype.lurker.name": {
+    "source": "The Stoic",
+    "message": "တည်ငြိမ်သူ"
+  },
+  "annual_report.summary.archetype.oracle.desc_public": {
+    "source": "{name} created new posts more than replies, keeping Mastodon fresh and future-facing.",
+    "message": "{name} သည် အကြောင်းပြန်မှုများထက် ပိုမိုသော ပို့စ်အသစ်များကို ဖန်တီးခဲ့ပြီး Mastodon ကို ခေတ်မီပြီး အနာဂတ်ကို ဦးတည်စေခဲ့ပါသည်။"
+  },
+  "annual_report.summary.archetype.oracle.desc_self": {
+    "source": "You created new posts more than replies, keeping Mastodon fresh and future-facing.",
+    "message": "သင်သည် အကြောင်းပြန်မှုများထက် ပိုမိုသော ပို့စ်အသစ်များကို ဖန်တီးခဲ့ပြီး Mastodon ကို ခေတ်မီပြီး အနာဂတ်ကို ဦးတည်စေခဲ့ပါသည်။"
+  },
+  "annual_report.summary.archetype.oracle.name": {
+    "source": "The Oracle",
+    "message": "နက္ခတ်ဗေဒကျင့်သူ"
+  },
+  "annual_report.summary.archetype.pollster.desc_public": {
+    "source": "{name} created more polls than other post types, cultivating curiosity on Mastodon.",
+    "message": "{name} သည် အခြားပို့စ်အမျိုးအစားများထက် စစ်တမ်းကောက်ယူမှုများကို ပိုမိုဖန်တီးခဲ့ပြီး Mastodon တွင် သိလိုစိတ်ကို မြှင့်တင်ပေးခဲ့ပါသည်။"
+  },
+  "annual_report.summary.archetype.pollster.desc_self": {
+    "source": "You created more polls than other post types, cultivating curiosity on Mastodon.",
+    "message": "သင်သည် အခြားပို့စ်အမျိုးအစားများထက် စစ်တမ်းကောက်ယူမှုများကို ပိုမိုဖန်တီးခဲ့ပြီး Mastodon တွင် သိလိုစိတ်ကို မြှင့်တင်ပေးခဲ့ပါသည်။"
+  },
+  "annual_report.summary.archetype.pollster.name": {
+    "source": "The Wonderer",
+    "message": "အံ့အားသင့်သူ"
+  },
+  "annual_report.summary.archetype.replier.desc_public": {
+    "source": "{name} frequently replied to other people’s posts, pollinating Mastodon with new discussions.",
+    "message": "{name} သည် အခြားသူများ၏ ပို့စ်များကို မကြာခဏ ပြန်လည်ဖြေကြားခဲ့ပြီး Mastodon ကို ဆွေးနွေးမှုသစ်များဖြင့် ပေါရိုတင်ပေးခဲ့သည်။"
+  },
+  "annual_report.summary.archetype.replier.desc_self": {
+    "source": "You frequently replied to other people’s posts, pollinating Mastodon with new discussions.",
+    "message": "သင်သည် အခြားသူများ၏ ပို့စ်များကို မကြာခဏ ပြန်လည်ဖြေကြားခဲ့ပြီး Mastodon ကို ဆွေးနွေးမှုသစ်များဖြင့် ပေါရိုတင်ပေးခဲ့သည်။"
+  },
+  "annual_report.summary.archetype.replier.name": {
+    "source": "The Butterfly",
+    "message": "လိပ်ပြာ"
+  },
+  "annual_report.summary.archetype.reveal": {
+    "source": "Reveal my archetype",
+    "message": "ကျွန်ုပ်၏ အစစ်အမှန်ပုံစံကို ဖော်ထုတ်မည်"
+  },
+  "annual_report.summary.archetype.reveal_description": {
+    "source": "Thanks for being part of Mastodon! Time to find out which archetype you embodied in {year}.",
+    "message": "Mastodon တွင် ပါဝင်ကျေးဇူးတင်ပါသည်။ {year} ခုနှစ်အတွင်း သင်ကိုယ်စားပြုခဲ့သော ပုံစံကို သိရှိရန်အချိန်တန်ပါပြီ။"
+  },
+  "annual_report.summary.archetype.title_public": {
+    "source": "{name}'s archetype",
+    "message": "{name} ၏ အစစ်အမှန်ပုံစံ"
+  },
+  "annual_report.summary.archetype.title_self": {
+    "source": "Your archetype",
+    "message": "သင့်အစစ်အမှန်ပုံစံ"
+  },
+  "annual_report.summary.close": {
+    "source": "Close",
+    "message": "ပိတ်ပါ"
+  },
+  "annual_report.summary.copy_link": {
+    "source": "Copy link",
+    "message": "လင့်ခ်ကို ကူးယူမည်"
+  },
+  "annual_report.summary.followers.new_followers": {
+    "source": "{count, plural, one {new follower} other {new followers}}",
+    "message": "{count, plural, one {နောက်လိုက်သစ် ၁ ဦး} other {# ဦးသော နောက်လိုက်များ}}"
+  },
+  "annual_report.summary.highlighted_post.boost_count": {
+    "source": "This post was boosted {count, plural, one {once} other {# times}}.",
+    "message": "ဤပို့စ်သည် {count, plural, one {တစ်ကြိမ်} other {# ကြိမ်}} မြှင့်တင်ခဲ့သည်။"
+  },
+  "annual_report.summary.highlighted_post.favourite_count": {
+    "source": "This post was favorited {count, plural, one {once} other {# times}}.",
+    "message": "ဤပို့စ်ကို {count, plural, one {အကြိုက်ဆုံး ၁ ခု} other {# ခု}} အဖြစ် မှတ်သားခဲ့သည်။"
+  },
+  "annual_report.summary.highlighted_post.reply_count": {
+    "source": "This post got {count, plural, one {one reply} other {# replies}}.",
+    "message": "ဤပို့စ်သည် {count, plural, one {တုံ့ပြန်မှု ၁ ခု} other {# ခုသော တုံ့ပြန်မှုများ}} ရရှိခဲ့သည်။"
+  },
+  "annual_report.summary.highlighted_post.title": {
+    "source": "Most popular post",
+    "message": "အရေပဆုံး ပို့စ်"
+  },
+  "annual_report.summary.most_used_app.most_used_app": {
+    "source": "most used app",
+    "message": "အသုံးအများဆုံး အက်ပ်"
+  },
+  "annual_report.summary.most_used_hashtag.most_used_hashtag": {
+    "source": "most used hashtag",
+    "message": "အသုံးအများဆုံး Hashtag"
+  },
+  "annual_report.summary.most_used_hashtag.used_count": {
+    "source": "You included this hashtag in {count, plural, one {one post} other {# posts}}.",
+    "message": "ဤဟက်ရှ်တက်ကို {count, plural, one {ပို့စ်တစ်ခုတွင်} other {ပို့စ် # ခုတွင်}} သင်ထည့်သွင်းခဲ့သည်။"
+  },
+  "annual_report.summary.most_used_hashtag.used_count_public": {
+    "source": "{name} included this hashtag in {count, plural, one {one post} other {# posts}}.",
+    "message": "{name} သည် ဤဟက်ရှ်တက်ကို {count, plural, one {ပို့စ်တစ်ခုတွင်} other {ပို့စ် # ခုတွင်}} ထည့်သွင်းခဲ့သည်။"
+  },
+  "annual_report.summary.new_posts.new_posts": {
+    "source": "new posts",
+    "message": "ပို့စ်အသစ်များ"
+  },
+  "annual_report.summary.percentile.text": {
+    "source": "<topLabel>That puts you in the top</topLabel><percentage></percentage><bottomLabel>of {domain} users.</bottomLabel>",
+    "message": "<topLabel>သင့်ကို ထိပ်ဆုံး</topLabel><percentage></percentage><bottomLabel>{domain} အသုံးပြုသူများထဲတွင် ရှိစေပါသည်။</bottomLabel>"
+  },
+  "annual_report.summary.percentile.we_wont_tell_bernie": {
+    "source": "We won't tell Bernie.",
+    "message": "ဘားနီကို ကျွန်ုပ်တို့ မပြောပြပါဘူး။"
+  },
+  "annual_report.summary.share_elsewhere": {
+    "source": "Share elsewhere",
+    "message": "အခြားနေရာများတွင် မျှဝေရန်"
+  },
+  "annual_report.summary.share_message": {
+    "source": "I got the {archetype} archetype!",
+    "message": "ကျွန်တော် {archetype} ပုံစံရခဲ့ပြီ။"
+  },
+  "annual_report.summary.share_on_mastodon": {
+    "source": "Share on Mastodon",
+    "message": "Mastodon တွင် မျှဝေမည်"
+  },
+  "block_modal.no_collections": {
+    "source": "Neither of you can add each other to collections. You'll be automatically removed from each others' existing collections, if applicable.",
+    "message": "နှစ်ဦးလုံးက တစ်ယောက်ကိုတစ်ယောက် စုစည်းမှုတွေထဲ ထည့်လို့မရပါဘူး။ အကယ်၍ သင့်မှာ ရှိပြီးသား စုစည်းမှုတွေရှိရင်လည်း အလိုအလျောက် ဖယ်ရှားခံရမှာပါ။"
+  },
+  "block_modal.remote_users_caveat": {
+    "source": "We will ask the server {domain} to respect your decision. However, compliance is not guaranteed since some servers may handle blocks differently. Public posts may still be visible to non-logged-in users.",
+    "message": "ကျွန်ုပ်တို့သည် ဆာဗာ {domain} ကို သင့်ဆုံးဖြတ်ချက်ကို လေးစားရန် တောင်းဆိုပါမည်။ သို့သော်၊ အချို့ဆာဗာများသည် ပိတ်ဆို့ခြင်းများကို မတူညီစွာ ကိုင်တွယ်နိုင်သောကြောင့် လိုက်နာမှုမှာ အာမခံချက်မပေးနိုင်ပါ။ လူသိရှင်ကြား ပို့စ်များသည် အကောင့်မဝင်ဘဲ အသုံးပြုသူများအတွက် မြင်ရနေဦးမည်။"
+  },
+  "block_modal.show_less": {
+    "source": "Show less",
+    "message": "လျှော့ပြရန်"
+  },
+  "block_modal.show_more": {
+    "source": "Show more",
+    "message": "ပိုပြရန်"
+  },
+  "block_modal.they_cant_mention": {
+    "source": "You can't mention, follow, or quote each other.",
+    "message": "အချင်းချင်း ဖော်ပြ၍မရ၊ နောက်လိုက်၍မရ၊ ကိုးကား၍မရပါ။"
+  },
+  "block_modal.they_cant_see_posts": {
+    "source": "They can't see your content and you won't see theirs.",
+    "message": "သူတို့က သင့်ရဲ့ အကြောင်းအရာတွေကို မမြင်ရပါဘူး၊ သင်လည်း သူတို့ရဲ့ အကြောင်းအရာတွေကို မမြင်ရပါဘူး။"
+  },
+  "block_modal.they_will_know": {
+    "source": "They can see that they're blocked.",
+    "message": "သူတို့ ပိတ်ဆို့ခံရတယ်ဆိုတာ သိနိုင်ပါတယ်။"
+  },
+  "block_modal.title": {
+    "source": "Block user?",
+    "message": "အသုံးပြုသူကို ပိတ်ဆို့မည်လား။"
+  },
+  "block_modal.you_wont_see_mentions": {
+    "source": "You won't see posts from others that mention them.",
+    "message": "သူတို့ကို ဖော်ပြထားတဲ့ အခြားသူတွေရဲ့ ပို့စ်တွေကို သင် မမြင်ရပါဘူး။"
+  },
+  "boost_modal.reblog": {
+    "source": "Boost post?",
+    "message": "ပို့စ်ကို မြှင့်တင်မလား။"
+  },
+  "boost_modal.undo_reblog": {
+    "source": "Unboost post?",
+    "message": "ပို့စ်မြှင့်တင်ခြင်းကို ပြန်လည်ဖျက်မည်လား။"
+  },
+  "bundle_modal_error.message": {
+    "source": "Something went wrong while loading this screen.",
+    "message": "ဤမျက်နှာပြင်ကို တင်နေစဉ် တစ်ခုခု မှားယွင်းခဲ့ပါသည်။"
+  },
+  "callout.dismiss": {
+    "source": "Dismiss",
+    "message": "ပယ်ရန်"
+  },
+  "carousel.current": {
+    "source": "<sr>Slide</sr> {current, number} / {max, number}",
+    "message": "<sr>စာရွက်</sr> {current, number} / {max, number}"
+  },
+  "carousel.slide": {
+    "source": "Slide {current, number} of {max, number}",
+    "message": "{max, number} ခုအနက် စာရွက် {current, number}"
+  },
+  "character_counter.recommended": {
+    "source": "{currentLength}/{maxLength} recommended characters",
+    "message": "အကြံပြုထားသော အက္ခရာများ: {currentLength}/{maxLength}"
+  },
+  "character_counter.required": {
+    "source": "{currentLength}/{maxLength} characters",
+    "message": "လိုအပ်သော အက္ခရာများ: {currentLength}/{maxLength}"
+  },
+  "collection.share_modal.share_link_label": {
+    "source": "Share link",
+    "message": "လင့်ခ်ကို မျှဝေမည်"
+  },
+  "collection.share_modal.share_via_post": {
+    "source": "Post on Mastodon",
+    "message": "Mastodon ပေါ်တွင် ပို့စ်တင်ရန်"
+  },
+  "collection.share_modal.share_via_system": {
+    "source": "Share to…",
+    "message": "...သို့ မျှဝေရန်"
+  },
+  "collection.share_modal.title": {
+    "source": "Share collection",
+    "message": "စုစည်းမှုတစ်ခုကို မျှဝေခြင်း"
+  },
+  "collection.share_modal.title_new": {
+    "source": "Share your new collection!",
+    "message": "သင့်ရဲ့ စုစည်းမှုကို အသစ်မျှဝေပါ!"
+  },
+  "collection.share_template_other": {
+    "source": "Check out this cool collection:",
+    "message": "ဒီစိတ်ဝင်စားစရာ စုစည်းမှုကို ကြည့်ပါဦး:"
+  },
+  "collection.share_template_own": {
+    "source": "Check out my new collection:",
+    "message": "ကျွန်တော့်ရဲ့ စုစည်းမှုအသစ်ကို ကြည့်ပါဦး:"
+  },
+  "collections.account_count": {
+    "source": "{count, plural, one {# account} other {# accounts}}",
+    "message": "{count, plural, one {# အကောင့်} other {# အကောင့်များ}}"
+  },
+  "collections.accounts.empty_description": {
+    "source": "Add up to {count} accounts",
+    "message": "{count} အထိ အကောင့်များ ထည့်ရန်"
+  },
+  "collections.accounts.empty_editor_title": {
+    "source": "No one is in this collection yet",
+    "message": "ဤစုစည်းမှုတွင် မည်သူမျှ မရှိသေးပါ"
+  },
+  "collections.accounts.empty_title": {
+    "source": "This collection is empty",
+    "message": "ဤစုစည်းမှုသည် ဗလာဖြစ်နေသည်"
+  },
+  "collections.add_to_collection": {
+    "source": "Add {name} to collections",
+    "message": "{name} ကို စုစည်းမှုများသို့ ထည့်ရန်"
+  },
+  "collections.block_collection_owner": {
+    "source": "Block account",
+    "message": "အကောင့်ကို ပိတ်ဆို့မည်"
+  },
+  "collections.by_account": {
+    "source": "by {account_handle}",
+    "message": "{account_handle} မှ"
+  },
+  "collections.collection_description": {
+    "source": "Description",
+    "message": "ဖော်ပြချက်"
+  },
+  "collections.collection_language": {
+    "source": "Language",
+    "message": "ဘာသာစကား"
+  },
+  "collections.collection_language_none": {
+    "source": "None",
+    "message": "မရှိပါ"
+  },
+  "collections.collection_name": {
+    "source": "Name",
+    "message": "အမည်"
+  },
+  "collections.collection_topic": {
+    "source": "Topic",
+    "message": "ခေါင်းစဉ်"
+  },
+  "collections.confirm_account_removal": {
+    "source": "Are you sure you want to remove this account from this collection?",
+    "message": "ဤအကောင့်ကို ဤစုစည်းမှုမှ ဖယ်ရှားရန် သေချာပါသလား။"
+  },
+  "collections.content_warning": {
+    "source": "Content warning",
+    "message": "အကြောင်းအရာဆိုင်ရာ သတိပေးချက်"
+  },
+  "collections.continue": {
+    "source": "Continue",
+    "message": "ဆက်လက်လုပ်ဆောင်မည်"
+  },
+  "collections.copy_link": {
+    "source": "Copy link",
+    "message": "လင့်ခ် ကူးယူမည်"
+  },
+  "collections.copy_link_confirmation": {
+    "source": "Copied collection link to clipboard",
+    "message": "စုစည်းမှု လင့်ခ်ကို ကလစ်ဘုတ်သို့ ကူးယူပြီးပါပြီ"
+  },
+  "collections.create_collection": {
+    "source": "Create collection",
+    "message": "စုစည်းမှု ဖန်တီးမည်"
+  },
+  "collections.create_new_collection": {
+    "source": "Create new collection",
+    "message": "စုစည်းမှု အသစ် ဖန်တီးမည်"
+  },
+  "collections.create.accounts_title": {
+    "source": "Who will you feature in this collection?",
+    "message": "ဒီစုစည်းမှုမှာ ဘယ်သူတွေကို ထည့်သွင်းမလဲ။"
+  },
+  "collections.create.basic_details_title": {
+    "source": "Basic details",
+    "message": "အခြေခံ အချက်အလက်များ"
+  },
+  "collections.create.steps": {
+    "source": "Step {step}/{total}",
+    "message": "အဆင့် {step}/{total}"
+  },
+  "collections.delete_collection": {
+    "source": "Delete collection",
+    "message": "စုစည်းမှု ဖျက်မည်"
+  },
+  "collections.description_length_hint": {
+    "source": "100 characters limit",
+    "message": "အကန့်အနှုန်း ၁၀၀ စာလုံး"
+  },
+  "collections.detail.author_added_you_on_date": {
+    "source": "{author} added you on {date}",
+    "message": "{author} က {date} မှာ သင့်ကို ထည့်ပေးခဲ့သည်"
+  },
+  "collections.detail.loading": {
+    "source": "Loading collection…",
+    "message": "စုစည်းမှုများ တင်နေပါသည်…"
+  },
+  "collections.detail.revoke_inclusion": {
+    "source": "Remove me",
+    "message": "ကျွန်ုပ်အား ဖယ်ရှားမည်"
+  },
+  "collections.detail.sensitive_content": {
+    "source": "Sensitive content",
+    "message": "အထိခိုက်လွယ်သော အကြောင်းအရာ"
+  },
+  "collections.detail.sensitive_note": {
+    "source": "The description and accounts may not be suitable for all viewers.",
+    "message": "ဖော်ပြချက်နှင့် အကောင့်များသည် ကြည့်ရှုသူတိုင်းအတွက် သင့်လျော်မည် မဟုတ်ပါ။"
+  },
+  "collections.detail.share": {
+    "source": "Share this collection",
+    "message": "ဒီစုစည်းမှုကို မျှဝေမည်"
+  },
+  "collections.detail.you_are_in_this_collection": {
+    "source": "You're featured in this collection",
+    "message": "သင်သည် ဒီစုစည်းမှုမှာ ပါဝင်နေပါတယ်"
+  },
+  "collections.edit_details": {
+    "source": "Edit details",
+    "message": "အသေးစိတ် ပြင်ဆင်ရန်"
+  },
+  "collections.error_loading_collections": {
+    "source": "There was an error when trying to load these collections.",
+    "message": "ဒီစုစည်းမှုတွေကို တင်ဖို့ အမှားတစ်ခု ဖြစ်ခဲ့ပါတယ်။"
+  },
+  "collections.hidden_accounts_description": {
+    "source": "You’ve blocked or muted {count, plural, one {this user} other {these users}}",
+    "message": "သင်သည် {count, plural, one {ဤအသုံးပြုသူကို} other {ဤအသုံးပြုသူများကို}} ပိတ်ဆို့ထားခြင်း သို့မဟုတ် တိတ်ဆိတ်စေထားပါသည်။"
+  },
+  "collections.hidden_accounts_link": {
+    "source": "{count, plural, one {# hidden account} other {# hidden accounts}}",
+    "message": "{count, plural, one {# ဝှက်ထားသော အကောင့်} other {# ဝှက်ထားသော အကောင့်များ}}"
+  },
+  "collections.hints.accounts_counter": {
+    "source": "{count}/{max} accounts",
+    "message": "{count}/{max} အကောင့်များ"
+  },
+  "collections.last_updated_at": {
+    "source": "Last updated: {date}",
+    "message": "နောက်ဆုံးအပ်ဒိတ်လုပ်ချိန်: {date}"
+  },
+  "collections.list.collections_with_count": {
+    "source": "{count, plural, one {# Collection} other {# Collections}}",
+    "message": "{count, plural, one {# စုစည်းမှု} other {# စုစည်းမှုများ}}"
+  },
+  "collections.list.created_by_author": {
+    "source": "Created by {name}",
+    "message": "{name} မှ ဖန်တီးသည်"
+  },
+  "collections.list.created_by_you": {
+    "source": "Created by you",
+    "message": "သင့်မှ ဖန်တီးသည်"
+  },
+  "collections.list.featuring_you": {
+    "source": "Featuring you",
+    "message": "သင့်ကို အသားပေးဖော်ပြသည်"
+  },
+  "collections.manage_accounts": {
+    "source": "Manage accounts",
+    "message": "အကောင့်များကို စီမံခန့်ခွဲပါ"
+  },
+  "collections.mark_as_sensitive": {
+    "source": "Mark as sensitive",
+    "message": "အထိခိုက်လွယ်သည်ဟု မှတ်သားမည်"
+  },
+  "collections.mark_as_sensitive_hint": {
+    "source": "Hides the collection's description and accounts behind a content warning. The collection name will still be visible.",
+    "message": "စုစည်းမှု၏ ဖော်ပြချက်နှင့် အကောင့်များကို အကြောင်းအရာသတိပေးချက်နောက်ကွယ်တွင် ဝှက်ထားသည်။ စုစည်းမှုအမည်ကိုမူ မြင်ရပါလိမ့်မည်။"
+  },
+  "collections.maximum_collection_count_description": {
+    "source": "Your server allows creation of up to {count} collections.",
+    "message": "သင့်ဆာဗာသည် {count} အထိ စုစည်းမှုများ ဖန်တီးခွင့်ပြုပါသည်။"
+  },
+  "collections.maximum_collection_count_reached": {
+    "source": "You have created the maximum number of collections",
+    "message": "သင်သည် စုစည်းမှုအများဆုံးအရေအတွက်ကို ရောက်ရှိပါပြီ"
+  },
+  "collections.name_length_hint": {
+    "source": "40 characters limit",
+    "message": "စာလုံးရေ ကန့်သတ်ချက်- ၄၀ ခါရံ"
+  },
+  "collections.new_collection": {
+    "source": "New collection",
+    "message": "စုစည်းမှုအသစ်"
+  },
+  "collections.pending_accounts.message": {
+    "source": "Accounts may appear as pending when we’re awaiting a response from the user or their server. Only you can see pending accounts.",
+    "message": "အသုံးပြုသူထံမှ သို့မဟုတ် ၎င်းတို့၏ဆာဗာမှ အကြောင်းပြန်ကြားမှုကို စောင့်နေချိန်များတွင် အကောင့်များသည် ပယ်ချထားသည်ဟု မြင်ရနိုင်ပါသည်။ ပယ်ချထားသော အကောင့်များကို သင်သာ မြင်နိုင်ပါသည်။"
+  },
+  "collections.pending_accounts.title": {
+    "source": "Why am I seeing pending accounts?",
+    "message": "ကျွန်ုပ် ဘာကြောင့် စောင့်ဆိုင်းနေတဲ့ အကောင့်တွေကို မြင်ရတာလဲ။"
+  },
+  "collections.remove_account": {
+    "source": "Remove",
+    "message": "ဖယ်ရှားမည်"
+  },
+  "collections.report_collection": {
+    "source": "Report this collection",
+    "message": "ဤစုစည်းမှုကို တိုင်ကြားရန်"
+  },
+  "collections.revoke_collection_inclusion": {
+    "source": "Remove myself from this collection",
+    "message": "ဤစုစည်းမှုမှ ကျွန်ုပ်ကိုယ်တိုင် ဖယ်ရှားပါ"
+  },
+  "collections.revoke_inclusion.confirmation": {
+    "source": "You've been removed from \"{collection}\"",
+    "message": "သင်သည် \"{collection}\" မှ ဖယ်ရှားလိုက်ပါပြီ။"
+  },
+  "collections.revoke_inclusion.error": {
+    "source": "There was an error, please try again later.",
+    "message": "အမှားတစ်ခု ဖြစ်ပွားခဲ့ပါသည်။ နောက်ကျ၍ ပြန်လည်ကြိုးစားပါ။"
+  },
+  "collections.search_accounts_label": {
+    "source": "Search for an account to add",
+    "message": "ထည့်ရန် အကောင့်ကို ရှာဖွေပါ"
+  },
+  "collections.search_accounts_max_reached": {
+    "source": "You have added the maximum number of accounts",
+    "message": "သင်သည် အများဆုံး အကောင့်အရေအတွက်သို့ ရောက်ရှိပါပြီ။"
+  },
+  "collections.sensitive": {
+    "source": "Sensitive",
+    "message": "အထိခိုက်လွယ်သော"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "မျှဝေ"
+  },
+  "collections.sort_alphabetical": {
+    "source": "Alphabetical",
+    "message": "အက္ခရာစဉ်"
+  },
+  "collections.sort_by": {
+    "source": "Sort by:",
+    "message": "စစ်ထုတ်ရန်:"
+  },
+  "collections.sort_date_added": {
+    "source": "Date added",
+    "message": "ထည့်သွင်းသည့်ရက်"
+  },
+  "collections.sort_last_active": {
+    "source": "Last active",
+    "message": "နောက်ဆုံးလှုပ်ရှားမှု"
+  },
+  "collections.sort_most_followers": {
+    "source": "Most followers",
+    "message": "အများဆုံး နောက်လိုက်များ"
+  },
+  "collections.suggestions.can_not_add": {
+    "source": "Can’t be added",
+    "message": "ထည့်၍မရပါ"
+  },
+  "collections.suggestions.can_not_add_desc": {
+    "source": "These accounts may have opted out of discovery, or they might be on a server that doesn’t support collections.",
+    "message": "ဤအကောင့်များသည် ရှာဖွေတွေ့ရှိမှုမှ စိတ်ကြိုက်နုတ်ထားခြင်း သို့မဟုတ် စုစည်းမှုများကို မပံ့ပိုးသော ဆာဗာတစ်ခုပေါ်တွင် ရှိနေနိုင်ပါသည်။"
+  },
+  "collections.suggestions.must_follow": {
+    "source": "Must follow first",
+    "message": "အမြဲလိုက်သင့်သူများ"
+  },
+  "collections.suggestions.must_follow_desc": {
+    "source": "These accounts review all follow requests. Followers can add them to collections.",
+    "message": "ဤအကောင့်များသည် လိုက်နာရန် တောင်းဆိုမှုအားလုံးကို ပြန်လည်သုံးသပ်ပါသည်။ နောက်လိုက်များသည် ၎င်းတို့ကို စုစည်းမှုများတွင် ထည့်နိုင်သည်။"
+  },
+  "collections.topic_hint": {
+    "source": "Add a hashtag that helps others understand the main topic of this collection.",
+    "message": "ဤစုစည်းမှု၏ အဓိကခေါင်းစဉ်ကို အခြားသူများ နားလည်စေရန် ဟက်ရှ်တဂ်တစ်ခုထည့်ပါ။"
+  },
+  "collections.topic_special_chars_hint": {
+    "source": "Special characters will be removed when saving",
+    "message": "သိမ်းဆည်းသည့်အခါ အထူးအက္ခရာများကို ဖယ်ရှားမည်။"
+  },
+  "collections.unlisted_collections_description": {
+    "source": "These don’t appear on your profile to others. Anyone with the link can discover them.",
+    "message": "ဤအရာများသည် သင့်ပရိုဖိုင်ပေါ်တွင် အခြားသူများ မြင်ရမည်မဟုတ်ပါ။ လင့်ခ်ရှိသူတိုင်း တွေ့ရှိနိုင်သည်။"
+  },
+  "collections.unlisted_collections_with_count": {
+    "source": "Unlisted collections ({count})",
+    "message": "စာရင်းမပါသော စုစည်းမှုများ ({count})"
+  },
+  "collections.view_collection": {
+    "source": "View collection",
+    "message": "စုစည်းမှုကို ကြည့်ရန်"
+  },
+  "collections.visibility_public": {
+    "source": "Public",
+    "message": "အများသိမြင်"
+  },
+  "collections.visibility_public_hint": {
+    "source": "Discoverable in search results and other areas where recommendations appear.",
+    "message": "ရှာဖွေမှုရလဒ်များနှင့် အကြံပြုချက်များ ပေါ်လာသည့် အခြားနေရာများတွင် တွေ့ရှိနိုင်သည်။"
+  },
+  "collections.visibility_title": {
+    "source": "Visibility",
+    "message": "မြင်နိုင်စွမ်း"
+  },
+  "collections.visibility_unlisted": {
+    "source": "Unlisted",
+    "message": "စာရင်းမပါ"
+  },
+  "collections.visibility_unlisted_hint": {
+    "source": "Visible to anyone with a link. Hidden from search results and recommendations.",
+    "message": "လင့်ခ်ရှိသူတိုင်း မြင်ရသည်။ ရှာဖွေမှုရလဒ်များနှင့် အကြံပြုချက်များမှ ဖုံးကွယ်ထားသည်။"
+  },
+  "column_search.cancel": {
+    "source": "Cancel",
+    "message": "ပယ်ဖျက်မည်"
+  },
+  "column.create_list": {
+    "source": "Create list",
+    "message": "စာရင်းအသစ် ဖန်တီးရန်"
+  },
+  "column.edit_list": {
+    "source": "Edit list",
+    "message": "စာရင်း တည်းဖြတ်မည်"
+  },
+  "column.favourites": {
+    "source": "Favorites",
+    "message": "အနှစ်သက်ဆုံး"
+  },
+  "column.firehose_local": {
+    "source": "Live feed for this server",
+    "message": "ဤဆာဗာအတွက် တိုက်ရိုက်ထုတ်လွှင့်မှု"
+  },
+  "column.firehose_singular": {
+    "source": "Live feed",
+    "message": "တိုက်ရိုက်ထုတ်လွှင့်မှု"
+  },
+  "column.list_members": {
+    "source": "Manage list members",
+    "message": "စာရင်းအဖွဲ့ဝင်များကို စီမံခန့်ခွဲမည်"
+  },
+  "column.other_collections": {
+    "source": "Collections by {name}",
+    "message": "{name} မှ စုစည်းမှုများ"
+  },
+  "column.your_collections": {
+    "source": "Your Collections",
+    "message": "သင့်စုစည်းမှုများ"
+  },
+  "combobox.close_results": {
+    "source": "Close results",
+    "message": "ရလဒ်များကို ပိတ်ရန်"
+  },
+  "combobox.loading": {
+    "source": "Loading",
+    "message": "တင်နေသည်..."
+  },
+  "combobox.no_results_found": {
+    "source": "No results for this search",
+    "message": "ဤရှာဖွေမှုအတွက် ရလဒ်မရှိပါ"
+  },
+  "combobox.open_results": {
+    "source": "Open results",
+    "message": "ရလဒ်များကို ဖွင့်မည်"
+  },
+  "combobox.results_available": {
+    "source": "{count, plural, one {# suggestion} other {# suggestions}} available. Use up and down arrow keys to navigate. Press Enter key to select.",
+    "message": "{count, plural, one {# အကြံပြုချက်} other {# အကြံပြုချက်များ}} ရှိပါသည်။ လှုပ်ရှားရန် အပေါ်/အောက် မြားများကို အသုံးပြုပါ။ ရွေးချယ်ရန် Enter ခလုတ်ကို နှိပ်ပါ။"
+  },
+  "compose_form.lock_disclaimer": {
+    "source": "Your account is not {locked}. Anyone can follow you to view your follower-only posts.",
+    "message": "သင့်အကောင့်သည် {locked} မဟုတ်ပါ။ သင့်နောက်လိုက်များမှ သင်၏ နောက်လိုက်အတွက်သာရှိသော ပို့စ်များကို ကြည့်ရှုနိုင်ပါသည်။"
+  },
+  "compose_form.poll.multiple": {
+    "source": "Multiple choice",
+    "message": "ရွေးချယ်စရာ အများအပြား"
+  },
+  "compose_form.poll.option_placeholder": {
+    "source": "Option {number}",
+    "message": "ရွေးချယ်မှု {number}"
+  },
+  "compose_form.poll.single": {
+    "source": "Single choice",
+    "message": "ရွေးချယ်စရာ တစ်ခုတည်း"
+  },
+  "compose_form.poll.type": {
+    "source": "Style",
+    "message": "ပုံစံ"
+  },
+  "compose_form.publish": {
+    "source": "Post",
+    "message": "ပို့စ်တင်မည်"
+  },
+  "compose_form.reply": {
+    "source": "Reply",
+    "message": "ပြန်လည်ဖြေကြားမည်"
+  },
+  "compose_form.save_changes": {
+    "source": "Update",
+    "message": "ပြင်ဆင်မှုများ သိမ်းမည်"
+  },
+  "compose_form.spoiler_placeholder": {
+    "source": "Content warning (optional)",
+    "message": "အကြောင်းအရာ သတိပေးချက် (ရွေးချယ်နိုင်သည်)"
+  },
+  "compose.error.blank_post": {
+    "source": "Post can't be blank.",
+    "message": "ပို့စ်သည် ဗလာဖြစ်၍မရပါ။"
+  },
+  "confirmations.delete_collection.confirm": {
+    "source": "Delete",
+    "message": "ဖျက်ရန်"
+  },
+  "confirmations.delete_collection.message": {
+    "source": "This action cannot be undone.",
+    "message": "ဤလုပ်ဆောင်မှုကို ပြန်လည်ရုပ်သိမ်း၍မရပါ။"
+  },
+  "confirmations.delete_collection.title": {
+    "source": "Delete \"{name}\"?",
+    "message": "\"{name}\" ကို ဖျက်မည်လား။"
+  },
+  "confirmations.delete_list.title": {
+    "source": "Delete list?",
+    "message": "စာရင်းကို ဖျက်မည်လား။"
+  },
+  "confirmations.delete.title": {
+    "source": "Delete post?",
+    "message": "ပို့စ်ကို ဖျက်မည်လား။"
+  },
+  "confirmations.discard_draft.confirm": {
+    "source": "Discard and continue",
+    "message": "စွန့်ပစ်ပြီး ဆက်လက်လုပ်ဆောင်ရန်"
+  },
+  "confirmations.discard_draft.edit.cancel": {
+    "source": "Resume editing",
+    "message": "တည်းဖြတ်ခြင်းကို ပြန်လည်စတင်ရန်"
+  },
+  "confirmations.discard_draft.edit.message": {
+    "source": "Continuing will discard any changes you have made to the post you are currently editing.",
+    "message": "ဆက်လက်လုပ်ဆောင်ပါက သင်အခုပြင်နေသည့် ပို့စ်၏ ပြောင်းလဲမှုအားလုံးကို စွန့်ပစ်မည်ဖြစ်သည်။"
+  },
+  "confirmations.discard_draft.edit.title": {
+    "source": "Discard changes to your post?",
+    "message": "သင့်ပို့စ်၏ ပြောင်းလဲမှုများကို စွန့်ပစ်မလား။"
+  },
+  "confirmations.discard_draft.post.cancel": {
+    "source": "Resume draft",
+    "message": "မူကြမ်းကို ဆက်လက်ထားရှိရန်"
+  },
+  "confirmations.discard_draft.post.message": {
+    "source": "Continuing will discard the post you are currently composing.",
+    "message": "ဆက်လက်လုပ်ဆောင်ပါက သင်အခုရေးနေသည့် ပို့စ်ကို စွန့်ပစ်မည်ဖြစ်သည်။"
+  },
+  "confirmations.discard_draft.post.title": {
+    "source": "Discard your draft post?",
+    "message": "သင့်မူကြမ်းပို့စ်ကို စွန့်ပစ်မလား။"
+  },
+  "confirmations.follow_to_list.confirm": {
+    "source": "Follow and add to list",
+    "message": "နောက်လိုက်ပြီး စာရင်းထဲထည့်ရန်"
+  },
+  "confirmations.follow_to_list.message": {
+    "source": "You need to be following {name} to add them to a list.",
+    "message": "{name} ကို စာရင်းထဲ ထည့်ရန် ၎င်းကို နောက်လိုက်ထားရမည်။"
+  },
+  "confirmations.follow_to_list.title": {
+    "source": "Follow user?",
+    "message": "အသုံးပြုသူကို နောက်လိုက်မလား။"
+  },
+  "confirmations.hide_featured_tab.confirm": {
+    "source": "Hide tab",
+    "message": "ခေါင်းစဉ်ဖျောက်မည်"
+  },
+  "confirmations.hide_featured_tab.intro": {
+    "source": "You can change this at any time under <i>Edit profile > Profile tab settings</i>.",
+    "message": "<i>Edit profile > Profile tab settings</i> အောက်မှာ ဘယ်အချိန်မဆို ပြောင်းလဲနိုင်ပါတယ်။"
+  },
+  "confirmations.hide_featured_tab.message": {
+    "source": "This will hide the tab for users on {serverName} and other servers running the latest version of Mastodon. Other displays may vary.",
+    "message": "ဒါက {serverName} နဲ့ Mastodon ရဲ့ နောက်ဆုံးဗားရှင်းကို run နေတဲ့ တခြားဆာဗာတွေပေါ်က ခေါင်းစဉ်ကို ဖျောက်ပါလိမ့်မယ်။ အခြားပြသမှုတွေ ကွဲလွဲနိုင်ပါတယ်။"
+  },
+  "confirmations.hide_featured_tab.title": {
+    "source": "Hide \"Featured\" tab?",
+    "message": "\"Featured\" ခေါင်းစဉ်ကို ဖျောက်မလား?"
+  },
+  "confirmations.logout.title": {
+    "source": "Log out?",
+    "message": "ထွက်မည်လား?"
+  },
+  "confirmations.missing_alt_text.confirm": {
+    "source": "Add alt text",
+    "message": "Alt text ထည့်ရန်"
+  },
+  "confirmations.missing_alt_text.message": {
+    "source": "Your post contains media without alt text. Adding descriptions helps make your content accessible to more people.",
+    "message": "သင့်ပို့စ်မှာ alt text မပါတဲ့ မီဒီယာ ပါဝင်ပါတယ်။ ဖော်ပြချက်တွေ ထည့်ပေးခြင်းက သင့်အကြောင်းအရာကို လူပိုများစွာအတွက် အသုံးပြုနိုင်စေဖို့ ကူညီပေးပါတယ်။"
+  },
+  "confirmations.missing_alt_text.secondary": {
+    "source": "Post anyway",
+    "message": "ဘယ်လိုပဲဖြစ်ဖြစ် ပို့စ်တင်မည်"
+  },
+  "confirmations.missing_alt_text.title": {
+    "source": "Add alt text?",
+    "message": "Alt text ထည့်မလား?"
+  },
+  "confirmations.private_quote_notify.cancel": {
+    "source": "Back to editing",
+    "message": "တည်းဖြတ်ရန်သို့ ပြန်သွားမည်"
+  },
+  "confirmations.private_quote_notify.confirm": {
+    "source": "Publish post",
+    "message": "ပို့စ်တင်ပါ"
+  },
+  "confirmations.private_quote_notify.do_not_show_again": {
+    "source": "Don't show me this message again",
+    "message": "ဒီအသိပေးချက်ကို နောက်ထပ်မပြပါနဲ့"
+  },
+  "confirmations.private_quote_notify.message": {
+    "source": "The person you are quoting and other mentions will be notified and will be able to view your post, even if they're not following you.",
+    "message": "သင် ကိုးကားထားတဲ့သူနဲ့ အခြား mention လုပ်ထားသူတွေကို အကြောင်းကြားမှာဖြစ်ပြီး သူတို့က သင့်ကို follow မလုပ်ထားရင်တောင် သင့်ပို့စ်ကို ကြည့်နိုင်မှာ ဖြစ်ပါတယ်။"
+  },
+  "confirmations.private_quote_notify.title": {
+    "source": "Share with followers and mentioned users?",
+    "message": "Follow လုပ်သူတွေနဲ့ Mention လုပ်ထားသူတွေကို မျှဝေမလား?"
+  },
+  "confirmations.quiet_post_quote_info.dismiss": {
+    "source": "Don't remind me again",
+    "message": "နောက်တစ်ခါ မသတိပေးပါနဲ့"
+  },
+  "confirmations.quiet_post_quote_info.got_it": {
+    "source": "Got it",
+    "message": "ရပါပြီ"
+  },
+  "confirmations.quiet_post_quote_info.message": {
+    "source": "When quoting a quiet public post, your post will be hidden from trending timelines.",
+    "message": "တိတ်ဆိတ်တဲ့ အများသုံး ပို့စ်ကို ကိုးကားတဲ့အခါ၊ သင့်ပို့စ်ဟာ ခေတ်စားနေတဲ့ timeline တွေကနေ ဖုံးကွယ်သွားပါလိမ့်မယ်။"
+  },
+  "confirmations.quiet_post_quote_info.title": {
+    "source": "Quoting quiet public posts",
+    "message": "တိတ်ဆိတ်တဲ့ အများသုံး ပို့စ်များကို ကိုးကားခြင်း"
+  },
+  "confirmations.redraft.title": {
+    "source": "Delete & redraft post?",
+    "message": "ပို့စ်ကို ဖျက်ပြီး ပြန်ရေးမလား။"
+  },
+  "confirmations.remove_from_followers.confirm": {
+    "source": "Remove follower",
+    "message": "နောက်လိုက်ဖြုတ်မည်"
+  },
+  "confirmations.remove_from_followers.message": {
+    "source": "{name} will stop following you. Are you sure you want to proceed?",
+    "message": "{name} သည် သင့်ကို နောက်လိုက်တော့မည် မဟုတ်ပါ။ ဆက်လုပ်လိုသည်မှာ သေချာပါသလား။"
+  },
+  "confirmations.remove_from_followers.title": {
+    "source": "Remove follower?",
+    "message": "နောက်လိုက်ဖြုတ်မလား။"
+  },
+  "confirmations.revoke_collection_inclusion.confirm": {
+    "source": "Remove me",
+    "message": "ကျွန်ုပ်ကိုယ်တိုင် ဖယ်ရှားမည်"
+  },
+  "confirmations.revoke_collection_inclusion.message": {
+    "source": "The curator won't be able to re-add you to this collection for 24 hours. To prevent them from adding you to collections permanently, you can block them.",
+    "message": "စုစည်းသူက ၂၄ နာရီအတွင်း ဒီစုစည်းမှုထဲကို သင့်ကို ပြန်ထည့်နိုင်မှာ မဟုတ်ပါဘူး။ သူတို့က အမြဲတမ်း စုစည်းမှုတွေထဲ ထည့်တာမျိုး မလုပ်နိုင်အောင် ပိတ်ဆို့ထားနိုင်ပါတယ်။"
+  },
+  "confirmations.revoke_collection_inclusion.title": {
+    "source": "Remove yourself from this collection?",
+    "message": "ဒီစုစည်းမှုကနေ ကိုယ့်ကိုယ်ကိုယ် ဖယ်ရှားမလား။"
+  },
+  "confirmations.revoke_quote.confirm": {
+    "source": "Remove post",
+    "message": "ပို့စ်ကို ဖယ်ရှားမည်"
+  },
+  "confirmations.revoke_quote.message": {
+    "source": "This action cannot be undone.",
+    "message": "ဒီလုပ်ဆောင်ချက်ကို ပြန်ရုပ်မှာ မဟုတ်ပါဘူး။"
+  },
+  "confirmations.revoke_quote.title": {
+    "source": "Remove post?",
+    "message": "ပို့စ်ကို ဖယ်ရှားမလား။"
+  },
+  "confirmations.unblock.confirm": {
+    "source": "Unblock",
+    "message": "ပိတ်ဆို့မှု ရုပ်သိမ်းရန်"
+  },
+  "confirmations.unblock.title": {
+    "source": "Unblock {name}?",
+    "message": "{name} ကို ပိတ်ဆို့မှု ရုပ်သိမ်းမည်လား။"
+  },
+  "confirmations.unfollow.title": {
+    "source": "Unfollow {name}?",
+    "message": "{name} ကို နောက်လိုက်ခြင်း ရပ်မလား။"
+  },
+  "confirmations.withdraw_request.confirm": {
+    "source": "Withdraw request",
+    "message": "နုတ်ထွက်ခွင့် တောင်းဆိုခြင်း"
+  },
+  "confirmations.withdraw_request.title": {
+    "source": "Withdraw request to follow {name}?",
+    "message": "{name} ကို စောင့်ကြည့်ရန် နုတ်ထွက်ခွင့် တောင်းသလား။"
+  },
+  "content_warning.hide": {
+    "source": "Hide post",
+    "message": "ပို့စ်ကို ဖျောက်ထားမည်"
+  },
+  "content_warning.show": {
+    "source": "Show anyway",
+    "message": "ဘယ်လိုပဲဖြစ်ဖြစ် ပြသပါ"
+  },
+  "content_warning.show_more": {
+    "source": "Show more",
+    "message": "ပိုမိုပြသရန်"
+  },
+  "content_warning.show_short": {
+    "source": "Show",
+    "message": "ပြသမည်"
+  },
+  "conversation.with": {
+    "source": "With {names}",
+    "message": "{names} နှင့်"
+  },
+  "copy_icon_button.copy_this_text": {
+    "source": "Copy link to clipboard",
+    "message": "လင့်ခ်ကို ကော်ပီဘုတ်သို့ ကူးယူပါ"
+  },
+  "custom_homepage.about": {
+    "source": "About",
+    "message": "အကြောင်း"
+  },
+  "custom_homepage.about_this_server": {
+    "source": "About this server",
+    "message": "ဤဆာဗာအကြောင်း"
+  },
+  "custom_homepage.administered_by": {
+    "source": "Administered by",
+    "message": "စီမံခန့်ခွဲသူ:"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "ဆက်သွယ်ရန်:"
+  },
+  "custom_homepage.latest_activity": {
+    "source": "Latest activity",
+    "message": "နောက်ဆုံးလှုပ်ရှားမှုများ"
+  },
+  "custom_homepage.these_are_the_latest_posts": {
+    "source": "These are the latest 40 posts from accounts on this server.",
+    "message": "ဤသည်မှာ ဤဆာဗာရှိ အကောင့်များမှ နောက်ဆုံး ပို့စ် (၄၀) ခု ဖြစ်သည်။"
+  },
+  "dismissable_banner.public_timeline": {
+    "source": "These are the most recent public posts from people on the fediverse that people on {domain} follow.",
+    "message": "{domain} ရှိသူများ စောင့်ကြည့်နေသည့် fediverse မှ လူများ၏ နောက်ဆုံးပေါ် အများသုံး ပို့စ်များ။"
+  },
+  "domain_block_modal.block": {
+    "source": "Block server",
+    "message": "ဆာဗာကို ပိတ်ပင်ပါ"
+  },
+  "domain_block_modal.block_account_instead": {
+    "source": "Block @{name} instead",
+    "message": "ဆာဗာအစား @{name} ကို ပိတ်ဆို့ရန်"
+  },
+  "domain_block_modal.they_can_interact_with_old_posts": {
+    "source": "People from this server can interact with your old posts.",
+    "message": "ဤဆာဗာမှ လူများက သင့်ရဲ့ ပို့စ်ဟောင်းတွေကို အပြန်အလှန်ဆက်ဆံနိုင်ပါလိမ့်မယ်။"
+  },
+  "domain_block_modal.they_cant_follow": {
+    "source": "Nobody from this server can follow you.",
+    "message": "ဤဆာဗာမှ မည်သူမျှ သင့်ကို နောက်လိုက်၍ မရပါ။"
+  },
+  "domain_block_modal.they_wont_know": {
+    "source": "They won't know they've been blocked.",
+    "message": "ပိတ်ဆို့ခံထားရသည်ကို ၎င်းတို့ သိမည်မဟုတ်ပါ။"
+  },
+  "domain_block_modal.title": {
+    "source": "Block domain?",
+    "message": "ဒိုမိန်းကို ပိတ်ဆို့မလား။"
+  },
+  "domain_block_modal.you_will_lose_num_followers": {
+    "source": "You will lose {followersCount, plural, one {{followersCountDisplay} follower} other {{followersCountDisplay} followers}} and {followingCount, plural, one {{followingCountDisplay} person you follow} other {{followingCountDisplay} people you follow}}.",
+    "message": "{followersCount, plural, one {နောက်လိုက် {followersCountDisplay} ဦး} other {နောက်လိုက် {followersCountDisplay} ဦး}} နှင့် သင် နောက်လိုက်ထားသူ {followingCount, plural, one {{followingCountDisplay} ဦး} other {{followingCountDisplay} ဦး}} ဆုံးရှုံးမည်။"
+  },
+  "domain_block_modal.you_will_lose_relationships": {
+    "source": "You will lose all followers and people you follow from this server.",
+    "message": "ဤဆာဗာမှ သင့်နောက်လိုက်များနှင့် သင် နောက်လိုက်ထားသူများ အားလုံးကို ဆုံးရှုံးမည်။"
+  },
+  "domain_block_modal.you_wont_see_posts": {
+    "source": "You won't see posts or notifications from users on this server.",
+    "message": "ဤဆာဗာရှိ အသုံးပြုသူများထံမှ ပို့စ်များနှင့် အသိပေးချက်များကို သင်မမြင်ရတော့ပါ။"
+  },
+  "dropdown.empty": {
+    "source": "Select an option",
+    "message": "ရွေးချယ်စရာတစ်ခုကို ရွေးပါ"
+  },
+  "email_subscriptions.email": {
+    "source": "Email",
+    "message": "အီးမေးလ်"
+  },
+  "email_subscriptions.form.action": {
+    "source": "Subscribe",
+    "message": "စာရင်းသွင်းမည်"
+  },
+  "email_subscriptions.form.bottom": {
+    "source": "Get posts in your inbox without creating a Mastodon account. Unsubscribe at any time. For more information, refer to the <a>Privacy Policy</a>.",
+    "message": "Mastodon အကောင့် မဖွင့်ဘဲ သင့်ရဲ့ Inbox မှာ ပို့စ်တွေ ရယူပါ။ ဘယ်အချိန်မဆို စာရင်းမှ ထွက်နိုင်ပါတယ်။ အသေးစိတ်သိရှိလိုပါက <a>ကိုယ်ရေးလုံခြုံမှုဆိုင်ရာ မူဝါဒ (Privacy Policy)</a> ကို ကြည့်ရှုပါ။"
+  },
+  "email_subscriptions.form.title": {
+    "source": "Sign up for email updates from {name}",
+    "message": "{name} မှ အီးမေးလ်အပ်ဒိတ်များအတွက် စာရင်းသွင်းရန်"
+  },
+  "email_subscriptions.submitted.lead": {
+    "source": "Check your inbox for an email to finish signing up for email updates.",
+    "message": "အီးမေးလ်အပ်ဒိတ်များအတွက် စာရင်းသွင်းခြင်းကို အပြီးသတ်ရန် သင့်ရဲ့ Inbox ကို စစ်ဆေးပါ။"
+  },
+  "email_subscriptions.submitted.title": {
+    "source": "One more step",
+    "message": "နောက်တစ်ဆင့် ကျန်ပါသေးသည်"
+  },
+  "email_subscriptions.validation.email.blocked": {
+    "source": "Blocked email provider",
+    "message": "ပိတ်ဆို့ထားသော အီးမေးလ်ပေးသူ"
+  },
+  "email_subscriptions.validation.email.invalid": {
+    "source": "Invalid email address",
+    "message": "မှားယွင်းသော အီးမေးလ်လိပ်စာ"
+  },
+  "emoji_button.flags": {
+    "source": "Flags",
+    "message": "အလံများ"
+  },
+  "emoji_button.objects": {
+    "source": "Objects",
+    "message": "အရာဝတ္ထုများ"
+  },
+  "empty_column.account_featured_self.no_collections_button": {
+    "source": "Create a collection",
+    "message": "စုစည်းမှုတစ်ခု ဖန်တီးရန်"
+  },
+  "empty_column.account_featured_self.no_collections_hide_tab": {
+    "source": "Hide this tab instead",
+    "message": "အစား ဤအကန့်ကို ဖုံးကွယ်မည်"
+  },
+  "empty_column.account_featured_self.showcase_accounts": {
+    "source": "Showcase your favorite accounts",
+    "message": "သင်နှစ်သက်သော အကောင့်များကို ပြသပါ"
+  },
+  "empty_column.account_featured_self.showcase_accounts_desc": {
+    "source": "Collections are curated lists of accounts to help others discover more of the Fediverse.",
+    "message": "စုစည်းမှုများသည် Fediverse မှ ပိုမိုရှာဖွေတွေ့ရှိနိုင်ရန် ရွေးချယ်ထားသော အကောင့်များ စာရင်းများ ဖြစ်သည်။"
+  },
+  "empty_column.account_featured_unknown.other": {
+    "source": "This account hasn’t featured anything yet.",
+    "message": "ဤအကောင့်သည် ဘာမှ မတင်ပြရသေးပါ။"
+  },
+  "empty_column.account_featured.other": {
+    "source": "{acct} has not featured anything yet.",
+    "message": "{acct} က ဘာမှ မတင်ပြရသေးပါဘူး။"
+  },
+  "empty_column.account_hides_collections": {
+    "source": "This user has chosen to not make this information available",
+    "message": "ဤအသုံးပြုသူသည် ဤအချက်အလက်ကို ရရှိနိုင်စေရန် မလိုလားပါ။"
+  },
+  "empty_column.collections": {
+    "source": "{acct} has not created any collections yet.",
+    "message": "{acct} က စုစည်းမှုများ တစ်ခုမျှ မဖန်တီးရသေးပါ။"
+  },
+  "empty_column.collections_self": {
+    "source": "You have not created any collections yet.",
+    "message": "သင်သည် စုစည်းမှုများ တစ်ခုမျှ မဖန်တီးရသေးပါ။"
+  },
+  "empty_column.collections.featured_in": {
+    "source": "You have not been added to any collections yet.",
+    "message": "သင့်အား စုစည်းမှုများတွင် ထည့်သွင်းခြင်း မရှိသေးပါ။"
+  },
+  "empty_column.collections.featured_in_undiscoverable": {
+    "source": "In order for people to add you to collections, you need to allow featuring in discovery experiences from <link>Preferences > Privacy and reach</link>",
+    "message": "လူများက သင့်ကို စုစည်းမှုများတွင် ထည့်နိုင်ရန်၊ သင်သည် <link>Preferences > Privacy and reach</link> မှ ရှာဖွေတွေ့ရှိမှု အတွေ့အကြုံများမှ ပြသခွင့်ကို ခွင့်ပြုရပါမည်။"
+  },
+  "empty_column.disabled_feed": {
+    "source": "This feed has been disabled by your server administrators.",
+    "message": "ဤစာကြောင်းလိုင်းကို သင့်ဆာဗာ အုပ်ချုပ်သူများက ပိတ်ထားပါသည်။"
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up.",
+    "message": "သင့်အိမ်စာကြောင်းလိုင်းမှာ ဗလာကျွံနေပါပြီ! ၎င်းကို ပြည့်စေရန် လူအများအပြားကို Follow လုပ်ပါ။"
+  },
+  "empty_column.notification_requests": {
+    "source": "All clear! There is nothing here. When you receive new notifications, they will appear here according to your settings.",
+    "message": "ရှင်းပါတယ်! ဘာမှမရှိပါဘူး။ အသိပေးချက်အသစ်တွေ ရလာရင် သင့်ရဲ့ စီမံခန့်ခွဲမှုပေါ်မူတည်ပြီး ဒီမှာ ပေါ်လာပါလိမ့်မယ်။"
+  },
+  "empty_state.no_results": {
+    "source": "No results",
+    "message": "ရလဒ် မတွေ့ပါ"
+  },
+  "error.no_hashtag_feed_access": {
+    "source": "Join or log in to view and follow this hashtag.",
+    "message": "ဤဟက်ရှ်တက်ကို ကြည့်ရှု၍ နောက်လိုက်ရန် အကောင့်ဖွင့်ပါ သို့မဟုတ် ဝင်ရောက်ပါ။"
+  },
+  "explore.title": {
+    "source": "Trending",
+    "message": "ရေပန်းစားနေသည်"
+  },
+  "featured_carousel.current": {
+    "source": "<sr>Post</sr> {current, number} / {max, number}",
+    "message": "<sr>ပို့စ်</sr> {current, number} / {max, number}"
+  },
+  "featured_carousel.header": {
+    "source": "{count, plural, one {Pinned Post} other {Pinned Posts}}",
+    "message": "{count, plural, one {မြှုပ်ထားသော ပို့စ်} other {မြှုပ်ထားသော ပို့စ်များ}}"
+  },
+  "featured_carousel.slide": {
+    "source": "Post {current, number} of {max, number}",
+    "message": "ပို့စ် {current, number} မှ {max, number}"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "featured_tags.suggestions": {
+    "source": "Lately you’ve posted about {items}. Add these as featured hashtags?",
+    "message": "မကြာသေးခင်က သင် {items} အကြောင်း ပို့ခဲ့ပါတယ်။ ဒါတွေကို featured hashtags အဖြစ် ထည့်မှာလား။"
+  },
+  "featured_tags.suggestions.add": {
+    "source": "Add",
+    "message": "ထည့်ရန်"
+  },
+  "featured_tags.suggestions.added": {
+    "source": "Manage your featured hashtags at any time under <link>Edit Profile > Featured hashtags</link>.",
+    "message": "သင့်ရဲ့ featured hashtags တွေကို ဘယ်အချိန်မဆို <link>Profile ကို ပြင်ပါ > Featured hashtags</link> မှာ စီမံခန့်ခွဲနိုင်ပါတယ်။"
+  },
+  "featured_tags.suggestions.dismiss": {
+    "source": "No thanks",
+    "message": "ကျေးဇူးတင်ပါတယ်"
+  },
+  "filter_warning.matches_filter": {
+    "source": "Matches filter “<span>{title}</span>”",
+    "message": "“<span>{title}</span>” filter နဲ့ ကိုက်ညီသည်"
+  },
+  "filtered_notifications_banner.pending_requests": {
+    "source": "From {count, plural, =0 {no one} one {one person} other {# people}} you may know",
+    "message": "သင်သိနိုင်သူ {count, plural, =0 {ဘယ်သူမှမရှိ} one {တစ်ဦး} other {# ဦး}} ဆီကနေ"
+  },
+  "filtered_notifications_banner.title": {
+    "source": "Filtered notifications",
+    "message": "စစ်ထုတ်ထားသော အသိပေးချက်များ"
+  },
+  "follow_suggestions.curated_suggestion": {
+    "source": "Staff pick",
+    "message": "ဝန်ထမ်း ရွေးချယ်မှု"
+  },
+  "follow_suggestions.dismiss": {
+    "source": "Don't show again",
+    "message": "နောက်ထပ် မပြပါနဲ့"
+  },
+  "follow_suggestions.featured_longer": {
+    "source": "Hand-picked by the {domain} team",
+    "message": "{domain} အဖွဲ့မှ ရွေးချယ်ထားသည်"
+  },
+  "follow_suggestions.friends_of_friends_longer": {
+    "source": "Popular among people you follow",
+    "message": "သင်လိုက်နာသူများကြား လူကြိုက်များသည်"
+  },
+  "follow_suggestions.hints.featured": {
+    "source": "This profile has been hand-picked by the {domain} team.",
+    "message": "ဤပရိုဖိုင်ကို {domain} အဖွဲ့က ကိုယ်တိုင်ရွေးချယ်ထားပါသည်။"
+  },
+  "follow_suggestions.hints.friends_of_friends": {
+    "source": "This profile is popular among the people you follow.",
+    "message": "ဤပရိုဖိုင်သည် သင်လိုက်နာသူများကြား လူကြိုက်များပါသည်။"
+  },
+  "follow_suggestions.hints.most_followed": {
+    "source": "This profile is one of the most followed on {domain}.",
+    "message": "ဤပရိုဖိုင်သည် {domain} တွင် အများဆုံးလိုက်နာသူများထဲမှ တစ်ခုဖြစ်သည်။"
+  },
+  "follow_suggestions.hints.most_interactions": {
+    "source": "This profile has been recently getting a lot of attention on {domain}.",
+    "message": "ဤပရိုဖိုင်သည် {domain} တွင် မကြာသေးမီက အာရုံစိုက်မှု များစွာ ရရှိနေပါသည်။"
+  },
+  "follow_suggestions.hints.similar_to_recently_followed": {
+    "source": "This profile is similar to the profiles you have most recently followed.",
+    "message": "ဤပရိုဖိုင်သည် သင်အခုမှလိုက်နာခဲ့သည့် ပရိုဖိုင်များနှင့် ဆင်တူသည်။"
+  },
+  "follow_suggestions.personalized_suggestion": {
+    "source": "Personalized suggestion",
+    "message": "ကိုယ်ပိုင် အကြံပြုချက်"
+  },
+  "follow_suggestions.popular_suggestion": {
+    "source": "Popular suggestion",
+    "message": "လူကြိုက်များသော အကြံပြုချက်"
+  },
+  "follow_suggestions.popular_suggestion_longer": {
+    "source": "Popular on {domain}",
+    "message": "{domain} တွင် လူကြိုက်များသည်"
+  },
+  "follow_suggestions.similar_to_recently_followed_longer": {
+    "source": "Similar to profiles you recently followed",
+    "message": "မကြာသေးမီက လိုက်နာခဲ့သည့် ပရိုဖိုင်များနှင့် ဆင်တူသည်"
+  },
+  "follow_suggestions.view_all": {
+    "source": "View all",
+    "message": "အားလုံးကြည့်ရန်"
+  },
+  "follow_suggestions.who_to_follow": {
+    "source": "Who to follow",
+    "message": "မည်သူများကို လိုက်နာသင့်သနည်း"
+  },
+  "followers.hide_other_followers": {
+    "source": "This user has chosen to not make their other followers visible",
+    "message": "ဤအသုံးပြုသူသည် သူ၏ အခြားနောက်လိုက်များကို ပြသလိုခြင်း မရှိပါ"
+  },
+  "followers.title": {
+    "source": "Following {name}",
+    "message": "{name} ကို စောင့်ကြည့်နေသည်"
+  },
+  "following.hide_other_following": {
+    "source": "This user has chosen to not make the rest of who they follow visible",
+    "message": "ဤအသုံးပြုသူသည် သူလိုက်နာသူများ ကျန်အုပ်စုကို ပြသလိုခြင်း မရှိပါ"
+  },
+  "following.title": {
+    "source": "Followed by {name}",
+    "message": "{name} မှ နောက်လိုက်ထားသည်"
+  },
+  "footer.about_mastodon": {
+    "source": "About Mastodon",
+    "message": "Mastodon အကြောင်း"
+  },
+  "footer.about_server": {
+    "source": "About {domain}",
+    "message": "{domain} အကြောင်း"
+  },
+  "footer.about_this_server": {
+    "source": "About",
+    "message": "အကြောင်း"
+  },
+  "footer.terms_of_service": {
+    "source": "Terms of service",
+    "message": "ဝန်ဆောင်မှုစည်းကမ်းသတ်မှတ်ချက်များ"
+  },
+  "form_error.blank": {
+    "source": "Field cannot be blank.",
+    "message": "လယ်ခင်းကို ဗလာထား၍မရပါ။"
+  },
+  "form_field.optional": {
+    "source": "(optional)",
+    "message": "(ရွေးချယ်နိုင်သည်)"
+  },
+  "hashtag.admin_moderation": {
+    "source": "Open moderation interface for #{name}",
+    "message": "#{name} အတွက် အကြောင်းအရာ စီမံခန့်ခွဲမှု မျက်နှာပြင်ဖွင့်ရန်"
+  },
+  "hashtag.browse": {
+    "source": "Browse posts in #{hashtag}",
+    "message": "#{hashtag} ရှိ ပို့စ်များကို ကြည့်ရှုပါ"
+  },
+  "hashtag.browse_from_account": {
+    "source": "Browse posts from @{name} in #{hashtag}",
+    "message": "#{hashtag} ရှိ @{name} မှ ပို့စ်များကို ကြည့်ရှုပါ"
+  },
+  "hashtag.counter_by_accounts": {
+    "source": "{count, plural, one {{counter} participant} other {{counter} participants}}",
+    "message": "{count, plural, one {ပါဝင်သူ {counter} ဦး} other {ပါဝင်သူ {counter} ဦး}}"
+  },
+  "hashtag.counter_by_uses": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}}",
+    "message": "{count, plural, one {ပို့စ် {counter} ခု} other {ပို့စ် {counter} ခု}}"
+  },
+  "hashtag.counter_by_uses_today": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}} today",
+    "message": "ယနေ့ {count, plural, one {ပို့စ် {counter} ခု} other {ပို့စ် {counter} ခု}}"
+  },
+  "hashtag.feature": {
+    "source": "Feature on profile",
+    "message": "ပရိုဖိုင်တွင် အထူးတင်ဆက်ရန်"
+  },
+  "hashtag.mute": {
+    "source": "Mute #{hashtag}",
+    "message": "#{hashtag} ကို တိတ်ဆိတ်စေရန်"
+  },
+  "hashtag.unfeature": {
+    "source": "Don't feature on profile",
+    "message": "ပရိုဖိုင်တွင် အထူးတင်ဆက်ခြင်း မပြုပါနဲ့"
+  },
+  "hints.profiles.followers_may_be_missing": {
+    "source": "Followers for this profile may be missing.",
+    "message": "ဤကိုယ်ရေးစာမျက်နှာ၏ နောက်လိုက်အချို့ မပေါ်နိုင်ပါ။"
+  },
+  "hints.profiles.follows_may_be_missing": {
+    "source": "Follows for this profile may be missing.",
+    "message": "ဤကိုယ်ရေးစာမျက်နှာက နောက်လိုက်ထားသူအချို့ မပေါ်နိုင်ပါ။"
+  },
+  "hints.profiles.posts_may_be_missing": {
+    "source": "Some posts from this profile may be missing.",
+    "message": "ဤပရိုဖိုင်မှ ပို့စ်အချို့ ပျောက်နေနိုင်သည်။"
+  },
+  "hints.profiles.see_more_followers": {
+    "source": "See more followers on {domain}",
+    "message": "{domain} တွင် နောက်လိုက်များကို အခြားကြည့်ရန်"
+  },
+  "hints.profiles.see_more_follows": {
+    "source": "See more follows on {domain}",
+    "message": "{domain} တွင် စောင့်ကြည့်သူများ အခြားကြည့်ရန်"
+  },
+  "hints.profiles.see_more_posts": {
+    "source": "See more posts on {domain}",
+    "message": "{domain} တွင် ပို့စ်အများအပြား ကြည့်ရန်"
+  },
+  "home.column_settings.show_quotes": {
+    "source": "Show quotes",
+    "message": "ကိုးကားချက်များကို ပြသမည်"
+  },
+  "ignore_notifications_modal.bots_title": {
+    "source": "Ignore notifications from bots?",
+    "message": "Bot များမှ အသိပေးချက်များကို လျစ်လျူရှုမလား။"
+  },
+  "ignore_notifications_modal.disclaimer": {
+    "source": "Mastodon cannot inform users that you've ignored their notifications. Ignoring notifications will not stop the messages themselves from being sent.",
+    "message": "Mastodon သည် သင်၏အသိပေးချက်များကို လျစ်လျူရှုကြောင်း အသုံးပြုသူများအား အကြောင်းကြားနိုင်မည်မဟုတ်ပါ။ အသိပေးချက်များကို လျစ်လျူရှုခြင်းသည် မက်ဆေ့ချ်များ ပေးပို့ခြင်းကို ရပ်တန့်စေမည်မဟုတ်ပါ။"
+  },
+  "ignore_notifications_modal.filter_instead": {
+    "source": "Filter instead",
+    "message": "အစား စစ်ထုတ်ရန်"
+  },
+  "ignore_notifications_modal.filter_to_act_users": {
+    "source": "You'll still be able to accept, reject, or report users",
+    "message": "အသုံးပြုသူများကို လက်ခံရန်၊ ငြင်းပယ်ရန် သို့မဟုတ် အစီရင်ခံရန် သင်ယခုလည်း လုပ်ဆောင်နိုင်ပါသေးသည်။"
+  },
+  "ignore_notifications_modal.filter_to_avoid_confusion": {
+    "source": "Filtering helps avoid potential confusion",
+    "message": "စစ်ထုတ်ခြင်းသည် ဖြစ်ပေါ်လာနိုင်သော ရှုပ်ထွေးမှုများကို ရှောင်ရှားရန် ကူညီပေးပါသည်။"
+  },
+  "ignore_notifications_modal.filter_to_review_separately": {
+    "source": "You can review filtered notifications separately",
+    "message": "သင်သည် စစ်ထုတ်ထားသော အသိပေးချက်များကို သီးသန့်ပြန်လည်သုံးသပ်နိုင်သည်။"
+  },
+  "ignore_notifications_modal.ignore": {
+    "source": "Ignore notifications",
+    "message": "အသိပေးချက်များကို လျစ်လျူရှုမည်"
+  },
+  "ignore_notifications_modal.limited_accounts_title": {
+    "source": "Ignore notifications from moderated accounts?",
+    "message": "ထိန်းချုပ်ထားသော အကောင့်များမှ အသိပေးချက်များကို လျစ်လျူရှုမလား။"
+  },
+  "ignore_notifications_modal.new_accounts_title": {
+    "source": "Ignore notifications from new accounts?",
+    "message": "အကောင့်အသစ်များမှ အသိပေးချက်များကို လျစ်လျူရှုမလား။"
+  },
+  "ignore_notifications_modal.not_followers_title": {
+    "source": "Ignore notifications from people not following you?",
+    "message": "သင့်ကို နောက်လိုက်မထားသူများထံမှ အသိပေးချက်များကို လျစ်လျူရှုမလား။"
+  },
+  "ignore_notifications_modal.not_following_title": {
+    "source": "Ignore notifications from people you don't follow?",
+    "message": "သင် နောက်လိုက်မထားသူများထံမှ အသိပေးချက်များကို လျစ်လျူရှုမလား။"
+  },
+  "ignore_notifications_modal.private_mentions_title": {
+    "source": "Ignore notifications from unsolicited Private Mentions?",
+    "message": "တောင်းဆိုထားခြင်းမရှိသော သီးသန့်ဖော်ပြချက်များမှ အသိပေးချက်များကို လျစ်လျူရှုမလား။"
+  },
+  "info_button.label": {
+    "source": "Help",
+    "message": "အကူအညီ"
+  },
+  "info_button.what_is_alt_text": {
+    "source": "<h1>What is alt text?</h1> <p>Alt text provides image descriptions for people with vision impairments, low-bandwidth connections, or those seeking extra context.</p> <p>You can improve accessibility and understanding for everyone by writing clear, concise, and objective alt text.</p> <ul> <li>Capture important elements</li> <li>Summarize text in images</li> <li>Use regular sentence structure</li> <li>Avoid redundant information</li> <li>Focus on trends and key findings in complex visuals (like diagrams or maps)</li> </ul>",
+    "message": "<h1>အစားထိုးစာသားဆိုသည်မှာ ဘာလဲ။</h1> <p>အစားထိုးစာသားသည် အမြင်အာရုံချို့ယွင်းသူများ၊ အင်တာနက်လိုင်းနှေးသူများနှင့် နောက်ခံအကြောင်းအရာ ပိုမိုသိလိုသူများအတွက် ပုံများကို ဖော်ပြပေးသည်။</p> <p>ရှင်းလင်း၊ တိုတောင်းပြီး အချက်အလက်ကို ဦးစားပေးသော အစားထိုးစာသား ရေးခြင်းဖြင့် လူတိုင်း ပိုမိုလွယ်ကူစွာ ဝင်ရောက်နားလည်နိုင်စေပါသည်။</p> <ul> <li>အရေးကြီးသည့်အချက်များကို ဖော်ပြပါ</li> <li>ပုံထဲရှိ စာသားကို အကျဉ်းချုပ်ပါ</li> <li>ပုံမှန်ဝါကျတည်ဆောက်ပုံကို အသုံးပြုပါ</li> <li>ထပ်နေသော အချက်အလက်ကို ရှောင်ကြဉ်ပါ</li> <li>ပုံကြမ်းနှင့် မြေပုံကဲ့သို့ ရှုပ်ထွေးသောပုံများတွင် အလားအလာနှင့် အဓိကတွေ့ရှိချက်များကို အာရုံစိုက်ပါ</li> </ul>"
+  },
+  "interaction_modal.action": {
+    "source": "To interact with {name}'s post, you need to sign into your account on whatever Mastodon server you use.",
+    "message": "{name} ၏ ပို့စ်နှင့် အပြန်အလှန်ဆက်သွယ်ရန် သင်အသုံးပြုသော Mastodon ဆာဗာရှိ သင့်အကောင့်သို့ ဝင်ရောက်ပါ။"
+  },
+  "interaction_modal.action_follow": {
+    "source": "To follow {name}, you need to sign into your account on whatever Mastodon server you use.",
+    "message": "{name} ကို နောက်လိုက်ရန် သင်အသုံးပြုသော Mastodon ဆာဗာရှိ သင့်အကောင့်သို့ ဝင်ရောက်ပါ။"
+  },
+  "interaction_modal.go": {
+    "source": "Go",
+    "message": "သွားရန်"
+  },
+  "interaction_modal.no_account_yet": {
+    "source": "Don't have an account yet?",
+    "message": "အကောင့်မရှိသေးဘူးလား။"
+  },
+  "interaction_modal.title": {
+    "source": "Sign in to continue",
+    "message": "ဆက်လုပ်ရန် အကောင့်ဝင်ပါ"
+  },
+  "interaction_modal.username_prompt": {
+    "source": "E.g. {example}",
+    "message": "ဥပမာ {example}"
+  },
+  "intervals.full.days": {
+    "source": "{number, plural, one {# day} other {# days}}",
+    "message": "{number, plural, one {# ရက်} other {# ရက်}}"
+  },
+  "intervals.full.hours": {
+    "source": "{number, plural, one {# hour} other {# hours}}",
+    "message": "{number, plural, one {# နာရီ} other {# နာရီ}}"
+  },
+  "intervals.full.minutes": {
+    "source": "{number, plural, one {# minute} other {# minutes}}",
+    "message": "{number, plural, one {# မိနစ်} other {# မိနစ်}}"
+  },
+  "keyboard_shortcuts.direct": {
+    "source": "Open private mentions column",
+    "message": "သီးသန့်ဖော်ပြချက် ကော်လံကို ဖွင့်ရန်"
+  },
+  "keyboard_shortcuts.explore": {
+    "source": "Open trending timeline",
+    "message": "ရေပန်းစားသည့် အချိန်လိုင်းကို ဖွင့်ရန်"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.backspace": {
+    "source": "Backspace",
+    "message": "Backspace"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Enter"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "keyboard_shortcuts.keys.page_down": {
+    "source": "Page Down",
+    "message": "Page Down"
+  },
+  "keyboard_shortcuts.keys.page_up": {
+    "source": "Page Up",
+    "message": "Page Up"
+  },
+  "keyboard_shortcuts.load_more": {
+    "source": "Focus \"Load more\" button",
+    "message": "“နောက်ထပ်ရယူပါ” ခလုတ်သို့ ရွှေ့ရန်"
+  },
+  "keyboard_shortcuts.quote": {
+    "source": "Quote post",
+    "message": "ပို့စ်ကို ကိုးကားရန်"
+  },
+  "keyboard_shortcuts.top": {
+    "source": "Move to top of list",
+    "message": "စာရင်းထိပ်သို့ ရွှေ့ရန်"
+  },
+  "keyboard_shortcuts.translate": {
+    "source": "Translate a post",
+    "message": "ပို့စ်ကို ဘာသာပြန်ရန်"
+  },
+  "learn_more_link.got_it": {
+    "source": "Got it",
+    "message": "နားလည်ပါပြီ"
+  },
+  "learn_more_link.learn_more": {
+    "source": "Learn more",
+    "message": "ပိုမိုလေ့လာရန်"
+  },
+  "lightbox.zoom_in": {
+    "source": "Zoom to actual size",
+    "message": "မူလအရွယ်အစားအတိုင်း ချဲ့ရန်"
+  },
+  "lightbox.zoom_out": {
+    "source": "Zoom to fit",
+    "message": "မြင်ကွင်းနှင့် အံဝင်အောင် ချိန်ရန်"
+  },
+  "limited_account_hint.title": {
+    "source": "This profile or server has been hidden by the moderators of {domain}.",
+    "message": "ဤကိုယ်ရေးစာမျက်နှာ သို့မဟုတ် ဆာဗာကို {domain} ၏ စိစစ်ထိန်းသိမ်းသူများက ဖျောက်ထားသည်။"
+  },
+  "link_preview.more_from_author": {
+    "source": "More from {name}",
+    "message": "{name} ထံမှ နောက်ထပ်ကြည့်ရန်"
+  },
+  "link_preview.shares": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}}",
+    "message": "{count, plural, one {ပို့စ် {counter} ခု} other {ပို့စ် {counter} ခု}}"
+  },
+  "lists.add_member": {
+    "source": "Add",
+    "message": "ထည့်ရန်"
+  },
+  "lists.add_to_list": {
+    "source": "Add to list",
+    "message": "စာရင်းထဲသို့ ထည့်ရန်"
+  },
+  "lists.add_to_lists": {
+    "source": "Add {name} to lists",
+    "message": "{name} ကို စာရင်းများထဲသို့ ထည့်ရန်"
+  },
+  "lists.create": {
+    "source": "Create",
+    "message": "ဖန်တီးရန်"
+  },
+  "lists.create_a_list_to_organize": {
+    "source": "Create a new list to organize your Home feed",
+    "message": "မူလစာမျက်နှာ ဖိဒ်ကို စီစဉ်ရန် စာရင်းအသစ် ဖန်တီးပါ"
+  },
+  "lists.create_list": {
+    "source": "Create list",
+    "message": "စာရင်းဖန်တီးရန်"
+  },
+  "lists.done": {
+    "source": "Done",
+    "message": "ပြီးပြီ"
+  },
+  "lists.exclusive": {
+    "source": "Hide members in Home",
+    "message": "မူလစာမျက်နှာတွင် အဖွဲ့ဝင်များကို ဖျောက်ထားရန်"
+  },
+  "lists.exclusive_hint": {
+    "source": "If someone is on this list, hide them in your Home feed to avoid seeing their posts twice.",
+    "message": "ဤစာရင်းထဲတွင် ပါဝင်သူ၏ ပို့စ်များ နှစ်ခါမပေါ်စေရန် မူလစာမျက်နှာ ဖိဒ်တွင် ၎င်းကို ဖျောက်ထားပါ။"
+  },
+  "lists.find_users_to_add": {
+    "source": "Find users to add",
+    "message": "ထည့်သွင်းမည့်သူများကို ရှာရန်"
+  },
+  "lists.list_members_count": {
+    "source": "{count, plural, one {# member} other {# members}}",
+    "message": "{count, plural, one {အဖွဲ့ဝင် # ဦး} other {အဖွဲ့ဝင် # ဦး}}"
+  },
+  "lists.list_name": {
+    "source": "List name",
+    "message": "စာရင်းအမည်"
+  },
+  "lists.new_list_name": {
+    "source": "New list name",
+    "message": "စာရင်းအသစ်၏ အမည်"
+  },
+  "lists.no_lists_yet": {
+    "source": "No lists yet.",
+    "message": "စာရင်း မရှိသေးပါ။"
+  },
+  "lists.no_members_yet": {
+    "source": "No members yet.",
+    "message": "အဖွဲ့ဝင် မရှိသေးပါ။"
+  },
+  "lists.no_results_found": {
+    "source": "No results found.",
+    "message": "ရလဒ် မတွေ့ပါ။"
+  },
+  "lists.remove_member": {
+    "source": "Remove",
+    "message": "ဖယ်ရှားရန်"
+  },
+  "lists.save": {
+    "source": "Save",
+    "message": "သိမ်းရန်"
+  },
+  "lists.search": {
+    "source": "Search",
+    "message": "ရှာရန်"
+  },
+  "lists.show_replies_to": {
+    "source": "Include replies from list members to",
+    "message": "စာရင်းအဖွဲ့ဝင်များက ဤသူများကို ပြန်ကြားသည့်စာများ ထည့်သွင်းရန်"
+  },
+  "load_pending": {
+    "source": "{count, plural, one {# new item} other {# new items}}",
+    "message": "{count, plural, one {အသစ် # ခု} other {အသစ် # ခု}}"
+  },
+  "media_gallery.hide": {
+    "source": "Hide",
+    "message": "ဖျောက်ရန်"
+  },
+  "mute_modal.hide_from_notifications": {
+    "source": "Hide from notifications",
+    "message": "အသိပေးချက်များတွင် ဖျောက်ရန်"
+  },
+  "mute_modal.hide_options": {
+    "source": "Hide options",
+    "message": "ရွေးချယ်စရာများ ဖျောက်ရန်"
+  },
+  "mute_modal.indefinite": {
+    "source": "Until I unmute them",
+    "message": "အသံပိတ်ထားခြင်းကို ကျွန်ုပ် ပြန်ဖြေသည့်အထိ"
+  },
+  "mute_modal.show_options": {
+    "source": "Show options",
+    "message": "ရွေးချယ်စရာများ ပြရန်"
+  },
+  "mute_modal.they_can_mention_and_follow": {
+    "source": "They can mention and follow you, but you won't see them.",
+    "message": "၎င်းတို့က သင့်ကို ဖော်ပြနိုင်၊ နောက်လိုက်နိုင်သော်လည်း သင်က ၎င်းတို့ကို မမြင်ရပါ။"
+  },
+  "mute_modal.they_wont_know": {
+    "source": "They won't know they've been muted.",
+    "message": "အသံပိတ်ခံထားရသည်ကို ၎င်းတို့ သိမည် မဟုတ်ပါ။"
+  },
+  "mute_modal.title": {
+    "source": "Mute user?",
+    "message": "ဤအသုံးပြုသူကို အသံပိတ်မလား။"
+  },
+  "mute_modal.you_wont_see_mentions": {
+    "source": "You won't see posts that mention them.",
+    "message": "၎င်းတို့ကို ဖော်ပြထားသည့် ပို့စ်များကို သင် မမြင်ရပါ။"
+  },
+  "mute_modal.you_wont_see_posts": {
+    "source": "They can still see your posts, but you won't see theirs.",
+    "message": "၎င်းတို့က သင့်ပို့စ်များကို မြင်နိုင်ဆဲဖြစ်သော်လည်း သင်က ၎င်းတို့၏ ပို့စ်များကို မမြင်ရပါ။"
+  },
+  "navigation_bar.account_settings": {
+    "source": "Password and security",
+    "message": "စကားဝှက်နှင့် လုံခြုံရေး"
+  },
+  "navigation_bar.administration": {
+    "source": "Administration",
+    "message": "စီမံခန့်ခွဲမှု"
+  },
+  "navigation_bar.automated_deletion": {
+    "source": "Automated post deletion",
+    "message": "ပို့စ်များ အလိုအလျောက် ဖျက်ခြင်း"
+  },
+  "navigation_bar.collections": {
+    "source": "Collections",
+    "message": "စုစည်းမှုများ"
+  },
+  "navigation_bar.favourites": {
+    "source": "Favorites",
+    "message": "နှစ်သက်ရာများ"
+  },
+  "navigation_bar.import_export": {
+    "source": "Import and export",
+    "message": "တင်သွင်းခြင်းနှင့် ထုတ်ယူခြင်း"
+  },
+  "navigation_bar.live_feed_local": {
+    "source": "Live feed (local)",
+    "message": "တိုက်ရိုက်ဖိဒ် (ဤဆာဗာ)"
+  },
+  "navigation_bar.live_feed_public": {
+    "source": "Live feed (public)",
+    "message": "တိုက်ရိုက်ဖိဒ် (အများသုံး)"
+  },
+  "navigation_bar.main": {
+    "source": "Main",
+    "message": "ပင်မ"
+  },
+  "navigation_bar.moderation": {
+    "source": "Moderation",
+    "message": "စိစစ်ထိန်းသိမ်းမှု"
+  },
+  "navigation_bar.more": {
+    "source": "More",
+    "message": "နောက်ထပ်"
+  },
+  "navigation_bar.privacy_and_reach": {
+    "source": "Privacy and reach",
+    "message": "ကိုယ်ရေးလုံခြုံမှုနှင့် ပျံ့နှံ့ရောက်ရှိမှု"
+  },
+  "navigation_bar.search_trends": {
+    "source": "Search / Trending",
+    "message": "ရှာဖွေရန် / ရေပန်းစားနေသည်များ"
+  },
+  "navigation_panel.collapse_followed_tags": {
+    "source": "Collapse followed hashtags menu",
+    "message": "နောက်လိုက်ထားသည့် ဟက်ရှ်တက်များ မီနူးကို ခေါက်ရန်"
+  },
+  "navigation_panel.collapse_lists": {
+    "source": "Collapse list menu",
+    "message": "စာရင်းမီနူးကို ခေါက်ရန်"
+  },
+  "navigation_panel.expand_followed_tags": {
+    "source": "Expand followed hashtags menu",
+    "message": "နောက်လိုက်ထားသည့် ဟက်ရှ်တက်များ မီနူးကို ဖြန့်ရန်"
+  },
+  "navigation_panel.expand_lists": {
+    "source": "Expand list menu",
+    "message": "စာရင်းမီနူးကို ဖြန့်ရန်"
+  },
+  "notification_requests.accept": {
+    "source": "Accept",
+    "message": "လက်ခံရန်"
+  },
+  "notification_requests.accept_multiple": {
+    "source": "{count, plural, one {Accept # request…} other {Accept # requests…}}",
+    "message": "{count, plural, one {တောင်းဆိုမှု # ခုကို လက်ခံရန်…} other {တောင်းဆိုမှု # ခုကို လက်ခံရန်…}}"
+  },
+  "notification_requests.confirm_accept_multiple.button": {
+    "source": "{count, plural, one {Accept request} other {Accept requests}}",
+    "message": "{count, plural, one {တောင်းဆိုမှုကို လက်ခံရန်} other {တောင်းဆိုမှုများကို လက်ခံရန်}}"
+  },
+  "notification_requests.confirm_accept_multiple.message": {
+    "source": "You are about to accept {count, plural, one {one notification request} other {# notification requests}}. Are you sure you want to proceed?",
+    "message": "{count, plural, one {အသိပေးချက် တောင်းဆိုမှုတစ်ခုကို} other {အသိပေးချက် တောင်းဆိုမှု # ခုကို}} လက်ခံတော့မည်။ ဆက်လုပ်လိုသည်မှာ သေချာပါသလား။"
+  },
+  "notification_requests.confirm_accept_multiple.title": {
+    "source": "Accept notification requests?",
+    "message": "အသိပေးချက် တောင်းဆိုမှုများကို လက်ခံမလား။"
+  },
+  "notification_requests.confirm_dismiss_multiple.button": {
+    "source": "{count, plural, one {Dismiss request} other {Dismiss requests}}",
+    "message": "{count, plural, one {တောင်းဆိုမှုကို ပယ်ရန်} other {တောင်းဆိုမှုများကို ပယ်ရန်}}"
+  },
+  "notification_requests.confirm_dismiss_multiple.message": {
+    "source": "You are about to dismiss {count, plural, one {one notification request} other {# notification requests}}. You won't be able to easily access {count, plural, one {it} other {them}} again. Are you sure you want to proceed?",
+    "message": "{count, plural, one {အသိပေးချက် တောင်းဆိုမှုတစ်ခုကို} other {အသိပေးချက် တောင်းဆိုမှု # ခုကို}} ပယ်တော့မည်။ {count, plural, one {၎င်းကို} other {၎င်းတို့ကို}} အလွယ်တကူ ပြန်ဖွင့်၍ ရတော့မည် မဟုတ်ပါ။ ဆက်လုပ်လိုသည်မှာ သေချာပါသလား။"
+  },
+  "notification_requests.confirm_dismiss_multiple.title": {
+    "source": "Dismiss notification requests?",
+    "message": "အသိပေးချက် တောင်းဆိုမှုများကို ပယ်မလား။"
+  },
+  "notification_requests.dismiss": {
+    "source": "Dismiss",
+    "message": "ပယ်ရန်"
+  },
+  "notification_requests.dismiss_multiple": {
+    "source": "{count, plural, one {Dismiss # request…} other {Dismiss # requests…}}",
+    "message": "{count, plural, one {တောင်းဆိုမှု # ခုကို ပယ်ရန်…} other {တောင်းဆိုမှု # ခုကို ပယ်ရန်…}}"
+  },
+  "notification_requests.edit_selection": {
+    "source": "Edit",
+    "message": "ပြင်ဆင်ရန်"
+  },
+  "notification_requests.exit_selection": {
+    "source": "Done",
+    "message": "ပြီးပြီ"
+  },
+  "notification_requests.explainer_for_limited_account": {
+    "source": "Notifications from this account have been filtered because the account has been limited by a moderator.",
+    "message": "စိစစ်ထိန်းသိမ်းသူက အကောင့်ကို ကန့်သတ်ထားသဖြင့် ဤအကောင့်ထံမှ အသိပေးချက်များကို စစ်ထုတ်ထားသည်။"
+  },
+  "notification_requests.explainer_for_limited_remote_account": {
+    "source": "Notifications from this account have been filtered because the account or its server has been limited by a moderator.",
+    "message": "စိစစ်ထိန်းသိမ်းသူက ဤအကောင့် သို့မဟုတ် ၎င်း၏ဆာဗာကို ကန့်သတ်ထားသဖြင့် အကောင့်၏ အသိပေးချက်များကို စစ်ထုတ်ထားသည်။"
+  },
+  "notification_requests.maximize": {
+    "source": "Maximize",
+    "message": "ချဲ့ရန်"
+  },
+  "notification_requests.minimize_banner": {
+    "source": "Minimize filtered notifications banner",
+    "message": "စစ်ထုတ်ထားသည့် အသိပေးချက် ဆိုင်းဘုတ်ကို ချုံ့ရန်"
+  },
+  "notification_requests.notifications_from": {
+    "source": "Notifications from {name}",
+    "message": "{name} ထံမှ အသိပေးချက်များ"
+  },
+  "notification_requests.title": {
+    "source": "Filtered notifications",
+    "message": "စစ်ထုတ်ထားသည့် အသိပေးချက်များ"
+  },
+  "notification_requests.view": {
+    "source": "View notifications",
+    "message": "အသိပေးချက်များကို ကြည့်ရန်"
+  },
+  "notification.added_to_collection": {
+    "source": "{name} added you to a collection",
+    "message": "{name} က သင့်ကို စုစည်းမှုတစ်ခုတွင် ထည့်သွင်းခဲ့သည်"
+  },
+  "notification.admin.report_account": {
+    "source": "{name} reported {count, plural, one {one post} other {# posts}} from {target} for {category}",
+    "message": "{name} က {target} ၏ {count, plural, one {ပို့စ်တစ်ခုကို} other {ပို့စ် # ခုကို}} {category} အကြောင်းပြချက်ဖြင့် တိုင်ကြားခဲ့သည်"
+  },
+  "notification.admin.report_account_other": {
+    "source": "{name} reported {count, plural, one {one post} other {# posts}} from {target}",
+    "message": "{name} က {target} ၏ {count, plural, one {ပို့စ်တစ်ခုကို} other {ပို့စ် # ခုကို}} တိုင်ကြားခဲ့သည်"
+  },
+  "notification.admin.report_statuses": {
+    "source": "{name} reported {target} for {category}",
+    "message": "{name} က {target} ကို {category} အကြောင်းပြချက်ဖြင့် တိုင်ကြားခဲ့သည်"
+  },
+  "notification.admin.report_statuses_other": {
+    "source": "{name} reported {target}",
+    "message": "{name} က {target} ကို တိုင်ကြားခဲ့သည်"
+  },
+  "notification.admin.sign_up.name_and_others": {
+    "source": "{name} and {count, plural, one {# other} other {# others}} signed up",
+    "message": "{name} နှင့် {count, plural, one {အခြား # ဦး} other {အခြား # ဦး}} စာရင်းသွင်းခဲ့သည်"
+  },
+  "notification.annual_report.message": {
+    "source": "Your {year} #Wrapstodon awaits! Unveil your year's highlights and memorable moments on Mastodon!",
+    "message": "သင့်အတွက် {year} #Wrapstodon ရောက်ပါပြီ။ Mastodon ပေါ်ရှိ ယခုနှစ်၏ ထူးခြားချက်များနှင့် အမှတ်ရစရာများကို ကြည့်ရှုလိုက်ပါ။"
+  },
+  "notification.annual_report.view": {
+    "source": "View #Wrapstodon",
+    "message": "#Wrapstodon ကြည့်ရန်"
+  },
+  "notification.collection_update": {
+    "source": "{name} edited a collection you’re in",
+    "message": "{name} က သင်ပါဝင်သော စုစည်းမှုကို ပြင်ဆင်ခဲ့သည်"
+  },
+  "notification.favourite_pm": {
+    "source": "{name} favorited your private mention",
+    "message": "{name} က သင့်သီးသန့်ဖော်ပြချက်ကို နှစ်သက်ခဲ့သည်"
+  },
+  "notification.favourite_pm.name_and_others_with_link": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> favorited your private mention",
+    "message": "{name} နှင့် <a>{count, plural, one {အခြား # ဦး} other {အခြား # ဦး}}</a> က သင့်သီးသန့်ဖော်ပြချက်ကို နှစ်သက်ခဲ့သည်"
+  },
+  "notification.favourite.name_and_others_with_link": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> favorited your post",
+    "message": "{name} နှင့် <a>{count, plural, one {အခြား # ဦး} other {အခြား # ဦး}}</a> က သင့်ပို့စ်ကို နှစ်သက်ခဲ့သည်"
+  },
+  "notification.follow_request.name_and_others": {
+    "source": "{name} and {count, plural, one {# other} other {# others}} has requested to follow you",
+    "message": "{name} နှင့် {count, plural, one {အခြား # ဦး} other {အခြား # ဦး}} က သင့်အား နောက်လိုက်ရန် တောင်းဆိုထားသည်"
+  },
+  "notification.follow.name_and_others": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> followed you",
+    "message": "{name} နှင့် <a>{count, plural, one {အခြား # ဦး} other {အခြား # ဦး}}</a> က သင့်ကို နောက်လိုက်ခဲ့သည်"
+  },
+  "notification.label.mention": {
+    "source": "Mention",
+    "message": "ဖော်ပြချက်"
+  },
+  "notification.label.private_mention": {
+    "source": "Private mention",
+    "message": "သီးသန့်ဖော်ပြချက်"
+  },
+  "notification.label.private_reply": {
+    "source": "Private reply",
+    "message": "သီးသန့်ပြန်ကြားချက်"
+  },
+  "notification.label.quote": {
+    "source": "{name} quoted your post",
+    "message": "{name} က သင့်ပို့စ်ကို ကိုးကားခဲ့သည်"
+  },
+  "notification.label.reply": {
+    "source": "Reply",
+    "message": "ပြန်ကြားချက်"
+  },
+  "notification.mention": {
+    "source": "Mention",
+    "message": "ဖော်ပြချက်"
+  },
+  "notification.mentioned_you": {
+    "source": "{name} mentioned you",
+    "message": "{name} က သင့်ကို ဖော်ပြခဲ့သည်"
+  },
+  "notification.moderation_warning": {
+    "source": "You have received a moderation warning",
+    "message": "စိစစ်ထိန်းသိမ်းရေး သတိပေးချက် ရရှိထားသည်"
+  },
+  "notification.moderation_warning.action_delete_statuses": {
+    "source": "Some of your posts have been removed.",
+    "message": "သင့်ပို့စ်အချို့ကို ဖယ်ရှားထားသည်။"
+  },
+  "notification.moderation_warning.action_disable": {
+    "source": "Your account has been disabled.",
+    "message": "သင့်အကောင့်ကို ပိတ်ထားသည်။"
+  },
+  "notification.moderation_warning.action_mark_statuses_as_sensitive": {
+    "source": "Some of your posts have been marked as sensitive.",
+    "message": "သင့်ပို့စ်အချို့ကို ထိရှလွယ်သော အကြောင်းအရာအဖြစ် သတ်မှတ်ထားသည်။"
+  },
+  "notification.moderation_warning.action_none": {
+    "source": "Your account has received a moderation warning.",
+    "message": "သင့်အကောင့်သည် စိစစ်ထိန်းသိမ်းရေး သတိပေးချက် ရရှိထားသည်။"
+  },
+  "notification.moderation_warning.action_sensitive": {
+    "source": "Your posts will be marked as sensitive from now on.",
+    "message": "ယခုမှစ၍ သင့်ပို့စ်များကို ထိရှလွယ်သော အကြောင်းအရာဟု သတ်မှတ်မည်။"
+  },
+  "notification.moderation_warning.action_silence": {
+    "source": "Your account has been limited.",
+    "message": "သင့်အကောင့်ကို ကန့်သတ်ထားသည်။"
+  },
+  "notification.moderation_warning.action_suspend": {
+    "source": "Your account has been suspended.",
+    "message": "သင့်အကောင့်ကို ဆိုင်းငံ့ထားသည်။"
+  },
+  "notification.moderation-warning.learn_more": {
+    "source": "Learn more",
+    "message": "ပိုမိုလေ့လာရန်"
+  },
+  "notification.poll": {
+    "source": "A poll you voted in has ended",
+    "message": "သင် မဲပေးခဲ့သော စစ်တမ်းတစ်ခု ပြီးဆုံးသွားသည်"
+  },
+  "notification.quoted_update": {
+    "source": "{name} edited a post you have quoted",
+    "message": "သင်ကိုးကားထားသော ပို့စ်တစ်ခုကို {name} က ပြင်ဆင်ခဲ့သည်"
+  },
+  "notification.reblog.name_and_others_with_link": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> boosted your post",
+    "message": "{name} နှင့် <a>{count, plural, one {အခြား # ဦး} other {အခြား # ဦး}}</a> က သင့်ပို့စ်ကို ပြန်မျှဝေခဲ့သည်"
+  },
+  "notification.relationships_severance_event": {
+    "source": "Lost connections with {name}",
+    "message": "{name} နှင့် ဆက်သွယ်မှု ပြတ်တောက်သွားသည်"
+  },
+  "notification.relationships_severance_event.account_suspension": {
+    "source": "An admin from {from} has suspended {target}, which means you can no longer receive updates from them or interact with them.",
+    "message": "{from} မှ စီမံခန့်ခွဲသူတစ်ဦးက {target} ကို ဆိုင်းငံ့ထားသည်။ ယခုအခါ ၎င်းထံမှ သတင်းအသစ် မရနိုင်တော့ဘဲ အပြန်အလှန် ဆက်သွယ်၍လည်း မရနိုင်တော့ပါ။"
+  },
+  "notification.relationships_severance_event.domain_block": {
+    "source": "An admin from {from} has blocked {target}, including {followersCount} of your followers and {followingCount, plural, one {# account} other {# accounts}} you follow.",
+    "message": "{from} မှ စီမံခန့်ခွဲသူတစ်ဦးက {target} ကို ပိတ်ဆို့ထားသည်။ ၎င်းတွင် သင့်နောက်လိုက် {followersCount} ဦးနှင့် သင် နောက်လိုက်ထားသော {followingCount, plural, one {အကောင့် # ခု} other {အကောင့် # ခု}} ပါဝင်သည်။"
+  },
+  "notification.relationships_severance_event.learn_more": {
+    "source": "Learn more",
+    "message": "ပိုမိုလေ့လာရန်"
+  },
+  "notification.relationships_severance_event.user_domain_block": {
+    "source": "You have blocked {target}, removing {followersCount} of your followers and {followingCount, plural, one {# account} other {# accounts}} you follow.",
+    "message": "သင် {target} ကို ပိတ်ဆို့လိုက်သဖြင့် သင့်နောက်လိုက် {followersCount} ဦးနှင့် သင် နောက်လိုက်ထားသော {followingCount, plural, one {အကောင့် # ခု} other {အကောင့် # ခု}} ဖယ်ရှားခံရသည်။"
+  },
+  "notifications.clear_title": {
+    "source": "Clear notifications?",
+    "message": "အသိပေးချက်များကို ရှင်းမလား။"
+  },
+  "notifications.column_settings.collections": {
+    "source": "Collections:",
+    "message": "စုစည်းမှုများ-"
+  },
+  "notifications.column_settings.favourite": {
+    "source": "Favorites:",
+    "message": "နှစ်သက်ရာများ-"
+  },
+  "notifications.column_settings.filter_bar.advanced": {
+    "source": "Display all categories",
+    "message": "အမျိုးအစားအားလုံးကို ပြရန်"
+  },
+  "notifications.column_settings.filter_bar.category": {
+    "source": "Quick filter bar",
+    "message": "အမြန်စစ်ထုတ်ဘား"
+  },
+  "notifications.column_settings.group": {
+    "source": "Group",
+    "message": "အုပ်စုဖွဲ့ရန်"
+  },
+  "notifications.column_settings.quote": {
+    "source": "Quotes:",
+    "message": "ကိုးကားချက်များ-"
+  },
+  "notifications.filter.collections": {
+    "source": "Collections",
+    "message": "စုစည်းမှုများ"
+  },
+  "notifications.filter.favourites": {
+    "source": "Favorites",
+    "message": "နှစ်သက်ရာများ"
+  },
+  "notifications.policy.accept": {
+    "source": "Accept",
+    "message": "လက်ခံရန်"
+  },
+  "notifications.policy.accept_hint": {
+    "source": "Show in notifications",
+    "message": "အသိပေးချက်များတွင် ပြရန်"
+  },
+  "notifications.policy.drop": {
+    "source": "Ignore",
+    "message": "လျစ်လျူရှုရန်"
+  },
+  "notifications.policy.drop_hint": {
+    "source": "Send to the void, never to be seen again",
+    "message": "နောက်တစ်ကြိမ် မမြင်ရတော့အောင် ဖယ်ရှားရန်"
+  },
+  "notifications.policy.filter": {
+    "source": "Filter",
+    "message": "စစ်ထုတ်ရန်"
+  },
+  "notifications.policy.filter_bots_hint": {
+    "source": "Accounts marked as automated",
+    "message": "အလိုအလျောက် အကောင့်အဖြစ် သတ်မှတ်ထားသည်များ"
+  },
+  "notifications.policy.filter_bots_title": {
+    "source": "Bots",
+    "message": "အလိုအလျောက် အကောင့်များ"
+  },
+  "notifications.policy.filter_hint": {
+    "source": "Send to filtered notifications inbox",
+    "message": "စစ်ထုတ်ထားသည့် အသိပေးချက် ဝင်စာပုံးသို့ ပို့ရန်"
+  },
+  "notifications.policy.filter_limited_accounts_hint": {
+    "source": "Limited by server moderators",
+    "message": "ဆာဗာ၏ စိစစ်ထိန်းသိမ်းသူများက ကန့်သတ်ထားသည်များ"
+  },
+  "notifications.policy.filter_limited_accounts_title": {
+    "source": "Moderated accounts",
+    "message": "စိစစ်ထိန်းသိမ်းထားသော အကောင့်များ"
+  },
+  "notifications.policy.filter_new_accounts_title": {
+    "source": "New accounts",
+    "message": "အကောင့်အသစ်များ"
+  },
+  "notifications.policy.filter_new_accounts.hint": {
+    "source": "Created within the past {days, plural, one {one day} other {# days}}",
+    "message": "ပြီးခဲ့သော {days, plural, one {တစ်ရက်အတွင်း} other {# ရက်အတွင်း}} ဖန်တီးထားသော အကောင့်များ"
+  },
+  "notifications.policy.filter_not_followers_hint": {
+    "source": "Including people who have been following you fewer than {days, plural, one {one day} other {# days}}",
+    "message": "သင့်ကို နောက်လိုက်သည်မှာ {days, plural, one {တစ်ရက်} other {# ရက်}} မပြည့်သေးသူများ အပါအဝင်"
+  },
+  "notifications.policy.filter_not_followers_title": {
+    "source": "People not following you",
+    "message": "သင့်ကို နောက်လိုက်မထားသူများ"
+  },
+  "notifications.policy.filter_not_following_hint": {
+    "source": "Until you manually approve them",
+    "message": "သင်ကိုယ်တိုင် အတည်ပြုသည့်အထိ"
+  },
+  "notifications.policy.filter_not_following_title": {
+    "source": "People you don't follow",
+    "message": "သင် နောက်လိုက်မထားသူများ"
+  },
+  "notifications.policy.filter_private_mentions_hint": {
+    "source": "Filtered unless it's in reply to your own mention or if you follow the sender",
+    "message": "သင်၏ ဖော်ပြချက်ကို ပြန်ကြားခြင်း သို့မဟုတ် သင် နောက်လိုက်ထားသူထံမှ မဟုတ်ပါက စစ်ထုတ်မည်"
+  },
+  "notifications.policy.filter_private_mentions_title": {
+    "source": "Unsolicited private mentions",
+    "message": "မတောင်းဆိုထားသော သီးသန့်ဖော်ပြချက်များ"
+  },
+  "notifications.policy.title": {
+    "source": "Manage notifications from…",
+    "message": "ဤသူများထံမှ အသိပေးချက်များကို စီမံရန်…"
+  },
+  "onboarding.follows.back": {
+    "source": "Back",
+    "message": "နောက်သို့"
+  },
+  "onboarding.follows.next": {
+    "source": "Next: Setup your profile",
+    "message": "နောက်တစ်ဆင့် - သင့်ကိုယ်ရေးစာမျက်နှာကို ပြင်ဆင်ပါ"
+  },
+  "onboarding.follows.search": {
+    "source": "Search",
+    "message": "ရှာရန်"
+  },
+  "onboarding.follows.title": {
+    "source": "Follow people to get started",
+    "message": "စတင်ရန် လူအချို့ကို နောက်လိုက်ပါ"
+  },
+  "onboarding.profile.discoverable_hint": {
+    "source": "When you opt in to discoverability on Mastodon, your posts may appear in search results and trending, and your profile may be suggested to people with similar interests to you.",
+    "message": "Mastodon ပေါ်တွင် သင့်ကို ရှာတွေ့နိုင်ရန် ခွင့်ပြုလျှင် သင့်ပို့စ်များသည် ရှာဖွေမှုရလဒ်များနှင့် ရေပန်းစားကဏ္ဍတွင် ပေါ်နိုင်သည်။ သင်နှင့် စိတ်ဝင်စားမှုတူသူများကိုလည်း သင့်ကိုယ်ရေးစာမျက်နှာအား အကြံပြုနိုင်သည်။"
+  },
+  "onboarding.profile.finish": {
+    "source": "Finish",
+    "message": "ပြီးဆုံးရန်"
+  },
+  "onboarding.profile.note_hint": {
+    "source": "You can @mention other people or #hashtags…",
+    "message": "အခြားသူများကို @ဖော်ပြနိုင်၊ #ဟက်ရှ်တက် ထည့်နိုင်သည်…"
+  },
+  "onboarding.profile.upload_header": {
+    "source": "Upload profile header",
+    "message": "ကိုယ်ရေးစာမျက်နှာ မျက်နှာဖုံးပုံ တင်ရန်"
+  },
+  "poll.total_people": {
+    "source": "{count, plural, one {# person} other {# people}}",
+    "message": "{count, plural, one {လူ # ဦး} other {လူ # ဦး}}"
+  },
+  "poll.total_votes": {
+    "source": "{count, plural, one {# vote} other {# votes}}",
+    "message": "{count, plural, one {မဲ # မဲ} other {မဲ # မဲ}}"
+  },
+  "poll.votes": {
+    "source": "{votes, plural, one {# vote} other {# votes}}",
+    "message": "{votes, plural, one {မဲ # မဲ} other {မဲ # မဲ}}"
+  },
+  "privacy.direct.long": {
+    "source": "Everyone mentioned in the post",
+    "message": "ပို့စ်ထဲတွင် ဖော်ပြထားသူအားလုံး"
+  },
+  "privacy.direct.short": {
+    "source": "Private mention",
+    "message": "သီးသန့်ဖော်ပြချက်"
+  },
+  "privacy.private.long": {
+    "source": "Only your followers",
+    "message": "သင့်နောက်လိုက်များသာ"
+  },
+  "privacy.private.short": {
+    "source": "Followers",
+    "message": "စောင့်ကြည့်သူများ"
+  },
+  "privacy.public.long": {
+    "source": "Anyone on and off Mastodon",
+    "message": "Mastodon ပေါ်ရှိသူနှင့် မရှိသူ မည်သူမဆို"
+  },
+  "privacy.quote.anyone": {
+    "source": "{visibility}, quotes allowed",
+    "message": "{visibility}၊ ကိုးကားခွင့်ရှိသည်"
+  },
+  "privacy.quote.disabled": {
+    "source": "{visibility}, quotes disabled",
+    "message": "{visibility}၊ ကိုးကားခွင့် ပိတ်ထားသည်"
+  },
+  "privacy.quote.limited": {
+    "source": "{visibility}, quotes limited",
+    "message": "{visibility}၊ ကိုးကားခွင့် ကန့်သတ်ထားသည်"
+  },
+  "privacy.unlisted.additional": {
+    "source": "This behaves exactly like public, except the post will not appear in live feeds or hashtags, explore, or Mastodon search, even if you are opted-in account-wide.",
+    "message": "အများသုံးပို့စ်နှင့် တူညီစွာ လုပ်ဆောင်သည်။ သို့သော် အကောင့်တစ်ခုလုံးအတွက် ရှာတွေ့နိုင်အောင် ဖွင့်ထားလျှင်ပင် ဤပို့စ်သည် တိုက်ရိုက်ဖိဒ်၊ ဟက်ရှ်တက်၊ စူးစမ်းရန်ကဏ္ဍနှင့် Mastodon ရှာဖွေမှုတွင် မပေါ်ပါ။"
+  },
+  "privacy.unlisted.long": {
+    "source": "Hidden from Mastodon search results, trending, and public timelines",
+    "message": "Mastodon ရှာဖွေမှုရလဒ်၊ ရေပန်းစားကဏ္ဍနှင့် အများသုံးအချိန်လိုင်းများတွင် မပေါ်ပါ"
+  },
+  "privacy.unlisted.short": {
+    "source": "Quiet public",
+    "message": "ဖြန့်ဝေမှုကန့်သတ်ထားသည့် အများသုံးပို့စ်"
+  },
+  "quote_error.edit": {
+    "source": "Quotes cannot be added when editing a post.",
+    "message": "ပို့စ်ကို ပြင်ဆင်နေစဉ် ကိုးကားချက် ထည့်၍မရပါ။"
+  },
+  "quote_error.poll": {
+    "source": "Quoting is not allowed with polls.",
+    "message": "စစ်တမ်းနှင့်အတူ ကိုးကား၍မရပါ။"
+  },
+  "quote_error.private_mentions": {
+    "source": "Quoting is not allowed with direct mentions.",
+    "message": "သီးသန့်ဖော်ပြချက်နှင့်အတူ ကိုးကား၍မရပါ။"
+  },
+  "quote_error.quote": {
+    "source": "Only one quote at a time is allowed.",
+    "message": "တစ်ကြိမ်လျှင် ကိုးကားချက်တစ်ခုသာ ထည့်နိုင်သည်။"
+  },
+  "quote_error.unauthorized": {
+    "source": "You are not authorized to quote this post.",
+    "message": "ဤပို့စ်ကို ကိုးကားရန် သင့်တွင် ခွင့်မရှိပါ။"
+  },
+  "quote_error.upload": {
+    "source": "Quoting is not allowed with media attachments.",
+    "message": "မီဒီယာ ပူးတွဲချက်များနှင့်အတူ ကိုးကား၍မရပါ။"
+  },
+  "regeneration_indicator.please_stand_by": {
+    "source": "Please stand by.",
+    "message": "ခဏစောင့်ပါ။"
+  },
+  "regeneration_indicator.preparing_your_home_feed": {
+    "source": "Preparing your home feed…",
+    "message": "သင့်မူလစာမျက်နှာ ဖိဒ်ကို ပြင်ဆင်နေသည်…"
+  },
+  "relative_time.days": {
+    "source": "{number}d",
+    "message": "{number} ရက်"
+  },
+  "relative_time.full.days": {
+    "source": "{number, plural, one {# day} other {# days}} ago",
+    "message": "လွန်ခဲ့သော {number, plural, one {# ရက်} other {# ရက်}}"
+  },
+  "relative_time.full.hours": {
+    "source": "{number, plural, one {# hour} other {# hours}} ago",
+    "message": "လွန်ခဲ့သော {number, plural, one {# နာရီ} other {# နာရီ}}"
+  },
+  "relative_time.full.minutes": {
+    "source": "{number, plural, one {# minute} other {# minutes}} ago",
+    "message": "လွန်ခဲ့သော {number, plural, one {# မိနစ်} other {# မိနစ်}}"
+  },
+  "relative_time.full.seconds": {
+    "source": "{number, plural, one {# second} other {# seconds}} ago",
+    "message": "လွန်ခဲ့သော {number, plural, one {# စက္ကန့်} other {# စက္ကန့်}}"
+  },
+  "relative_time.hours": {
+    "source": "{number}h",
+    "message": "{number} နာရီ"
+  },
+  "relative_time.minutes": {
+    "source": "{number}m",
+    "message": "{number} မိနစ်"
+  },
+  "relative_time.seconds": {
+    "source": "{number}s",
+    "message": "{number} စက္ကန့်"
+  },
+  "remove_quote_hint.button_label": {
+    "source": "Got it",
+    "message": "နားလည်ပါပြီ"
+  },
+  "remove_quote_hint.message": {
+    "source": "You can do so from the {icon} options menu.",
+    "message": "{icon} ရွေးချယ်စရာ မီနူးမှ ၎င်းကို လုပ်ဆောင်နိုင်သည်။"
+  },
+  "remove_quote_hint.title": {
+    "source": "Want to remove your quoted post?",
+    "message": "ကိုးကားခံထားရသော သင့်ပို့စ်ကို ဖယ်ရှားလိုပါသလား။"
+  },
+  "reply_indicator.attachments": {
+    "source": "{count, plural, one {# attachment} other {# attachments}}",
+    "message": "{count, plural, one {ပူးတွဲချက် # ခု} other {ပူးတွဲချက် # ခု}}"
+  },
+  "reply_indicator.poll": {
+    "source": "Poll",
+    "message": "စစ်တမ်း"
+  },
+  "report_notification.attached_statuses": {
+    "source": "{count, plural, one {{count} post} other {{count} posts}} attached",
+    "message": "{count, plural, one {ပို့စ် {count} ခု} other {ပို့စ် {count} ခု}} ပူးတွဲထားသည်"
+  },
+  "report_notification.categories.legal_sentence": {
+    "source": "illegal content",
+    "message": "ဥပဒေနှင့်မညီသော အကြောင်းအရာ"
+  },
+  "report_notification.categories.other_sentence": {
+    "source": "other",
+    "message": "အခြား"
+  },
+  "report_notification.categories.spam": {
+    "source": "Spam",
+    "message": "စပမ်း"
+  },
+  "report_notification.categories.spam_sentence": {
+    "source": "spam",
+    "message": "စပမ်း"
+  },
+  "report_notification.categories.violation_sentence": {
+    "source": "rule violation",
+    "message": "စည်းမျဉ်းချိုးဖောက်မှု"
+  },
+  "report.category.title_account": {
+    "source": "Tell us what's going on with this profile",
+    "message": "ဤကိုယ်ရေးစာမျက်နှာတွင် မည်သည့်ပြဿနာ ရှိသည်ကို ပြောပြပါ"
+  },
+  "report.category.title_collection": {
+    "source": "Tell us what's going on with this collection",
+    "message": "ဤစုစည်းမှုတွင် မည်သည့်ပြဿနာ ရှိသည်ကို ပြောပြပါ"
+  },
+  "report.category.title_status": {
+    "source": "Tell us what's going on with this post",
+    "message": "ဤပို့စ်တွင် မည်သည့်ပြဿနာ ရှိသည်ကို ပြောပြပါ"
+  },
+  "report.submission_error": {
+    "source": "Report could not be submitted",
+    "message": "တိုင်ကြားချက်ကို မပေးပို့နိုင်ပါ"
+  },
+  "report.submission_error_details": {
+    "source": "Please check your network connection and try again later.",
+    "message": "သင့်ကွန်ရက် ချိတ်ဆက်မှုကို စစ်ဆေးပြီး နောက်မှ ထပ်ကြိုးစားပါ။"
+  },
+  "search_results.collections": {
+    "source": "Collections",
+    "message": "စုစည်းမှုများ"
+  },
+  "search_results.no_results": {
+    "source": "No results.",
+    "message": "ရလဒ် မတွေ့ပါ။"
+  },
+  "search_results.no_search_yet": {
+    "source": "Try searching for posts, profiles or hashtags.",
+    "message": "ပို့စ်၊ ကိုယ်ရေးစာမျက်နှာ သို့မဟုတ် ဟက်ရှ်တက်တို့ကို ရှာကြည့်ပါ။"
+  },
+  "search_results.title": {
+    "source": "Search for \"{q}\"",
+    "message": "“{q}” ကို ရှာရန်"
+  },
+  "search.clear": {
+    "source": "Clear search",
+    "message": "ရှာဖွေမှုကို ရှင်းရန်"
+  },
+  "server_banner.is_one_of_many": {
+    "source": "{domain} is one of the many independent Mastodon servers you can use to participate in the fediverse.",
+    "message": "{domain} သည် ဖက်ဒီဗာ့စ်တွင် ပါဝင်ရန် အသုံးပြုနိုင်သည့် သီးခြား Mastodon ဆာဗာများအနက် တစ်ခုဖြစ်သည်။"
+  },
+  "server_banner.more_about_this_server": {
+    "source": "More about this server",
+    "message": "ဤဆာဗာအကြောင်း ပိုမိုလေ့လာရန်"
+  },
+  "sign_in_banner.follow_anyone": {
+    "source": "Follow anyone across the fediverse and see it all in chronological order. No algorithms, ads, or clickbait in sight.",
+    "message": "ဖက်ဒီဗာ့စ်တစ်လွှားမှ မည်သူ့ကိုမဆို နောက်လိုက်ပြီး ပို့စ်အားလုံးကို အချိန်အစဉ်လိုက် ကြည့်ပါ။ အယ်လ်ဂိုရီသမ်၊ ကြော်ငြာ၊ နှိပ်ချင်အောင် လှုံ့ဆော်သည့် ခေါင်းစဉ်များ မရှိပါ။"
+  },
+  "sign_in_banner.mastodon_is": {
+    "source": "Mastodon is the best way to keep up with what's happening.",
+    "message": "ဖြစ်ပျက်နေသည်များကို သိရှိနိုင်ရန် Mastodon သည် အကောင်းဆုံးနည်းလမ်းဖြစ်သည်။"
+  },
+  "skip_links.hotkey": {
+    "source": "<span>Hotkey</span> {hotkey}",
+    "message": "<span>ဖြတ်လမ်းကီး</span> {hotkey}"
+  },
+  "skip_links.skip_to_content": {
+    "source": "Skip to main content",
+    "message": "အဓိက အကြောင်းအရာသို့ ကျော်သွားရန်"
+  },
+  "skip_links.skip_to_navigation": {
+    "source": "Skip to main navigation",
+    "message": "အဓိက လမ်းညွှန်သို့ ကျော်သွားရန်"
+  },
+  "status.all_disabled": {
+    "source": "Boosts and quotes are disabled",
+    "message": "ပြန်မျှဝေခြင်းနှင့် ကိုးကားခြင်းကို ပိတ်ထားသည်"
+  },
+  "status.cancel_reblog_private": {
+    "source": "Unboost",
+    "message": "ပြန်မျှဝေမှု ရုပ်သိမ်းရန်"
+  },
+  "status.cannot_edit": {
+    "source": "You are not allowed to edit this post",
+    "message": "သင့်တွင် ဤပို့စ်ကို ပြင်ဆင်ခွင့် မရှိပါ"
+  },
+  "status.cannot_quote": {
+    "source": "You are not allowed to quote this post",
+    "message": "သင့်တွင် ဤပို့စ်ကို ကိုးကားခွင့် မရှိပါ"
+  },
+  "status.contains_quote": {
+    "source": "Contains quote",
+    "message": "ကိုးကားချက် ပါဝင်သည်"
+  },
+  "status.context.loading": {
+    "source": "Loading more replies",
+    "message": "နောက်ထပ်ပြန်ကြားချက်များ ရယူနေသည်"
+  },
+  "status.context.loading_error": {
+    "source": "Couldn't load new replies",
+    "message": "ပြန်ကြားချက်အသစ်များကို ရယူ၍မရပါ"
+  },
+  "status.context.loading_success": {
+    "source": "New replies loaded",
+    "message": "ပြန်ကြားချက်အသစ်များ ရယူပြီးပါပြီ"
+  },
+  "status.context.more_replies_found": {
+    "source": "More replies found",
+    "message": "နောက်ထပ်ပြန်ကြားချက်များ တွေ့သည်"
+  },
+  "status.context.retry": {
+    "source": "Retry",
+    "message": "ထပ်ကြိုးစားရန်"
+  },
+  "status.context.show": {
+    "source": "Show",
+    "message": "ပြရန်"
+  },
+  "status.continued_thread": {
+    "source": "Continued thread",
+    "message": "ဆက်လက်ဆွေးနွေးချက်"
+  },
+  "status.delete.success": {
+    "source": "Post deleted",
+    "message": "ပို့စ်ကို ဖျက်ပြီးပါပြီ"
+  },
+  "status.edited": {
+    "source": "Last edited {date}",
+    "message": "နောက်ဆုံး ပြင်ဆင်သည့်နေ့ {date}"
+  },
+  "status.embed": {
+    "source": "Get embed code",
+    "message": "မြှုပ်သွင်းကုဒ် ရယူရန်"
+  },
+  "status.favourite": {
+    "source": "Favorite",
+    "message": "နှစ်သက်ရန်"
+  },
+  "status.favourites_count": {
+    "source": "{count, plural, one {{counter} favorite} other {{counter} favorites}}",
+    "message": "{count, plural, one {နှစ်သက်မှု {counter} ခု} other {နှစ်သက်မှု {counter} ခု}}"
+  },
+  "status.not_quoted": {
+    "source": "You are not quoted in this post",
+    "message": "ဤပို့စ်တွင် သင့်ကို ကိုးကားမထားပါ"
+  },
+  "status.public_only": {
+    "source": "This post is private",
+    "message": "ဤပို့စ်သည် သီးသန့်ဖြစ်သည်"
+  },
+  "status.quote": {
+    "source": "Quote",
+    "message": "ကိုးကားရန်"
+  },
+  "status.quote_error.blocked_account_hint.title": {
+    "source": "This post is hidden because you've blocked @{name}.",
+    "message": "သင် @{name} ကို ပိတ်ဆို့ထားသဖြင့် ဤပို့စ်ကို ဖျောက်ထားသည်။"
+  },
+  "status.quote_error.blocked_domain_hint.title": {
+    "source": "This post is hidden because you've blocked {domain}.",
+    "message": "သင် {domain} ကို ပိတ်ဆို့ထားသဖြင့် ဤပို့စ်ကို ဖျောက်ထားသည်။"
+  },
+  "status.quote_error.filtered": {
+    "source": "Hidden due to one of your filters",
+    "message": "သင့်စစ်ထုတ်ချက်တစ်ခုကြောင့် ဖျောက်ထားသည်"
+  },
+  "status.quote_error.limited_account_hint.action": {
+    "source": "Show anyway",
+    "message": "သို့သော် ပြရန်"
+  },
+  "status.quote_error.limited_account_hint.title": {
+    "source": "This account has been hidden by the moderators of {domain}.",
+    "message": "ဤအကောင့်ကို {domain} ၏ စိစစ်ထိန်းသိမ်းသူများက ဖျောက်ထားသည်။"
+  },
+  "status.quote_error.muted_account_hint.title": {
+    "source": "This post is hidden because you've muted @{name}.",
+    "message": "သင် @{name} ကို အသံပိတ်ထားသဖြင့် ဤပို့စ်ကို ဖျောက်ထားသည်။"
+  },
+  "status.quote_error.not_available": {
+    "source": "Post unavailable",
+    "message": "ပို့စ်ကို မရနိုင်ပါ"
+  },
+  "status.quote_error.pending_approval": {
+    "source": "Post pending",
+    "message": "ပို့စ်ကို အတည်ပြုရန် စောင့်ဆိုင်းနေသည်"
+  },
+  "status.quote_error.pending_approval_popout.body": {
+    "source": "On Mastodon, you can control whether someone can quote you. This post is pending while we're getting the original author's approval.",
+    "message": "Mastodon တွင် အခြားသူများက သင့်ကို ကိုးကားနိုင်မနိုင် ထိန်းချုပ်နိုင်သည်။ မူရင်းရေးသားသူ၏ ခွင့်ပြုချက်ကို ရယူနေစဉ် ဤပို့စ်ကို ဆိုင်းငံ့ထားသည်။"
+  },
+  "status.quote_error.revoked": {
+    "source": "Post removed by author",
+    "message": "ရေးသားသူက ပို့စ်ကို ဖယ်ရှားထားသည်"
+  },
+  "status.quote_followers_only": {
+    "source": "Only followers can quote this post",
+    "message": "နောက်လိုက်များသာ ဤပို့စ်ကို ကိုးကားနိုင်သည်"
+  },
+  "status.quote_manual_review": {
+    "source": "Author will manually review",
+    "message": "ရေးသားသူက ကိုယ်တိုင် စစ်ဆေးမည်"
+  },
+  "status.quote_noun": {
+    "source": "Quote",
+    "message": "ကိုးကားချက်"
+  },
+  "status.quote_policy_change": {
+    "source": "Change who can quote",
+    "message": "ကိုးကားနိုင်သူကို ပြောင်းရန်"
+  },
+  "status.quote_post_author": {
+    "source": "Quoted a post by @{name}",
+    "message": "@{name} ၏ ပို့စ်ကို ကိုးကားခဲ့သည်"
+  },
+  "status.quote_private": {
+    "source": "Private posts cannot be quoted",
+    "message": "သီးသန့်ပို့စ်များကို ကိုးကား၍မရပါ"
+  },
+  "status.quote.cancel": {
+    "source": "Cancel quote",
+    "message": "ကိုးကားမှု ပယ်ဖျက်ရန်"
+  },
+  "status.quotes_count": {
+    "source": "{count, plural, one {{counter} quote} other {{counter} quotes}}",
+    "message": "{count, plural, one {ကိုးကားချက် {counter} ခု} other {ကိုးကားချက် {counter} ခု}}"
+  },
+  "status.quotes.empty": {
+    "source": "No one has quoted this post yet. When someone does, it will show up here.",
+    "message": "ဤပို့စ်ကို မည်သူမျှ မကိုးကားသေးပါ။ တစ်စုံတစ်ဦး ကိုးကားလျှင် ဤနေရာ၌ ပေါ်မည်။"
+  },
+  "status.quotes.local_other_disclaimer": {
+    "source": "Quotes rejected by the author will not be shown.",
+    "message": "ရေးသားသူ ငြင်းပယ်သော ကိုးကားချက်များကို ပြမည်မဟုတ်ပါ။"
+  },
+  "status.quotes.remote_other_disclaimer": {
+    "source": "Only quotes from {domain} are guaranteed to be shown here. Quotes rejected by the author will not be shown.",
+    "message": "{domain} မှ ကိုးကားချက်များသာ ဤနေရာတွင် ပေါ်မည်ဟု အာမခံနိုင်သည်။ ရေးသားသူ ငြင်းပယ်သော ကိုးကားချက်များကို ပြမည်မဟုတ်ပါ။"
+  },
+  "status.reblog": {
+    "source": "Boost",
+    "message": "ပြန်မျှဝေရန်"
+  },
+  "status.reblog_or_quote": {
+    "source": "Boost or quote",
+    "message": "ပြန်မျှဝေရန် သို့မဟုတ် ကိုးကားရန်"
+  },
+  "status.reblog_private": {
+    "source": "Share again with your followers",
+    "message": "သင့်နောက်လိုက်များထံ ပြန်မျှဝေရန်"
+  },
+  "status.reblogs_count": {
+    "source": "{count, plural, one {{counter} boost} other {{counter} boosts}}",
+    "message": "{count, plural, one {ပြန်မျှဝေမှု {counter} ခု} other {ပြန်မျှဝေမှု {counter} ခု}}"
+  },
+  "status.remove_favourite": {
+    "source": "Remove from favorites",
+    "message": "နှစ်သက်ရာများမှ ဖယ်ရှားရန်"
+  },
+  "status.remove_quote": {
+    "source": "Remove",
+    "message": "ဖယ်ရှားရန်"
+  },
+  "status.replied_in_thread": {
+    "source": "Replied in thread",
+    "message": "ဆွေးနွေးချက်ထဲတွင် ပြန်ကြားခဲ့သည်"
+  },
+  "status.request_quote": {
+    "source": "Request to quote",
+    "message": "ကိုးကားရန် တောင်းဆိုရန်"
+  },
+  "status.revoke_quote": {
+    "source": "Remove my post from @{name}’s post",
+    "message": "@{name} ၏ ပို့စ်မှ ကျွန်ုပ်၏ပို့စ်ကို ဖယ်ရှားရန်"
+  },
+  "status.title.with_attachments": {
+    "source": "{user} posted {attachmentCount, plural, one {an attachment} other {{attachmentCount} attachments}}",
+    "message": "{user} က {attachmentCount, plural, one {ပူးတွဲချက်တစ်ခု} other {ပူးတွဲချက် {attachmentCount} ခု}} တင်ခဲ့သည်"
+  },
+  "tabs_bar.menu": {
+    "source": "Menu",
+    "message": "မီနူး"
+  },
+  "tabs_bar.publish": {
+    "source": "New Post",
+    "message": "ပို့စ်အသစ်"
+  },
+  "tabs_bar.quick_links": {
+    "source": "Quick links",
+    "message": "အမြန်လင့်ခ်များ"
+  },
+  "tabs_bar.search": {
+    "source": "Search",
+    "message": "ရှာရန်"
+  },
+  "tag.remove": {
+    "source": "Remove",
+    "message": "ဖယ်ရှားရန်"
+  },
+  "terms_of_service.effective_as_of": {
+    "source": "Effective as of {date}",
+    "message": "{date} မှ စတင်အကျိုးသက်ရောက်သည်"
+  },
+  "terms_of_service.title": {
+    "source": "Terms of Service",
+    "message": "ဝန်ဆောင်မှု စည်းမျဉ်းများ"
+  },
+  "terms_of_service.upcoming_changes_on": {
+    "source": "Upcoming changes on {date}",
+    "message": "{date} တွင် ပြောင်းလဲမည့်အချက်များ"
+  },
+  "time_remaining.days": {
+    "source": "{number, plural, one {# day} other {# days}} left",
+    "message": "{number, plural, one {# ရက်} other {# ရက်}} ကျန်သည်"
+  },
+  "time_remaining.hours": {
+    "source": "{number, plural, one {# hour} other {# hours}} left",
+    "message": "{number, plural, one {# နာရီ} other {# နာရီ}} ကျန်သည်"
+  },
+  "time_remaining.minutes": {
+    "source": "{number, plural, one {# minute} other {# minutes}} left",
+    "message": "{number, plural, one {# မိနစ်} other {# မိနစ်}} ကျန်သည်"
+  },
+  "time_remaining.seconds": {
+    "source": "{number, plural, one {# second} other {# seconds}} left",
+    "message": "{number, plural, one {# စက္ကန့်} other {# စက္ကန့်}} ကျန်သည်"
+  },
+  "trends.counter_by_accounts": {
+    "source": "{count, plural, one {{counter} person} other {{counter} people}} in the past {days, plural, one {day} other {{days} days}}",
+    "message": "ပြီးခဲ့သည့် {days, plural, one {တစ်ရက်အတွင်း} other {{days} ရက်အတွင်း}} {count, plural, one {လူ {counter} ဦး} other {လူ {counter} ဦး}}"
+  },
+  "units.short.billion": {
+    "source": "{count}B",
+    "message": "ဘီလီယံ {count}"
+  },
+  "units.short.million": {
+    "source": "{count}M",
+    "message": "သန်း {count}"
+  },
+  "units.short.thousand": {
+    "source": "{count}K",
+    "message": "ထောင် {count}"
+  },
+  "upload_error.quote": {
+    "source": "File upload not allowed with quotes.",
+    "message": "ကိုးကားချက်များနှင့်အတူ ဖိုင်တင်ခွင့် မရှိပါ။"
+  },
+  "upload_form.drag_and_drop.instructions": {
+    "source": "To pick up a media attachment, press space or enter. While dragging, use the arrow keys to move the media attachment in any given direction. Press space or enter again to drop the media attachment in its new position, or press escape to cancel.",
+    "message": "မီဒီယာပူးတွဲချက်ကို ကိုင်ရန် Space သို့မဟုတ် Enter နှိပ်ပါ။ ဆွဲရွှေ့နေစဉ် ပူးတွဲချက်ကို မြားကီးများဖြင့် လိုရာဘက် ရွှေ့ပါ။ နေရာသစ်တွင် ချရန် Space သို့မဟုတ် Enter ထပ်နှိပ်ပါ။ ပယ်ဖျက်ရန် Esc နှိပ်ပါ။"
+  },
+  "upload_form.drag_and_drop.on_drag_cancel": {
+    "source": "Dragging was cancelled. Media attachment {item} was dropped.",
+    "message": "ဆွဲရွှေ့ခြင်းကို ပယ်ဖျက်လိုက်သည်။ မီဒီယာပူးတွဲချက် {item} ကို လွှတ်လိုက်သည်။"
+  },
+  "upload_form.drag_and_drop.on_drag_end": {
+    "source": "Media attachment {item} was dropped.",
+    "message": "မီဒီယာပူးတွဲချက် {item} ကို ချလိုက်သည်။"
+  },
+  "upload_form.drag_and_drop.on_drag_over": {
+    "source": "Media attachment {item} was moved.",
+    "message": "မီဒီယာပူးတွဲချက် {item} ကို ရွှေ့လိုက်သည်။"
+  },
+  "upload_form.drag_and_drop.on_drag_start": {
+    "source": "Picked up media attachment {item}.",
+    "message": "မီဒီယာပူးတွဲချက် {item} ကို ကိုင်လိုက်သည်။"
+  },
+  "video.mute": {
+    "source": "Mute",
+    "message": "အသံပိတ်ရန်"
+  },
+  "video.skip_backward": {
+    "source": "Skip backward",
+    "message": "နောက်သို့ ကျော်ရန်"
+  },
+  "video.skip_forward": {
+    "source": "Skip forward",
+    "message": "ရှေ့သို့ ကျော်ရန်"
+  },
+  "video.unmute": {
+    "source": "Unmute",
+    "message": "အသံဖွင့်ရန်"
+  },
+  "video.volume_down": {
+    "source": "Volume down",
+    "message": "အသံလျှော့ရန်"
+  },
+  "video.volume_up": {
+    "source": "Volume up",
+    "message": "အသံမြှင့်ရန်"
+  },
+  "visibility_modal.button_title": {
+    "source": "Set visibility",
+    "message": "မြင်နိုင်သူ သတ်မှတ်ရန်"
+  },
+  "visibility_modal.direct_quote_warning.text": {
+    "source": "If you save the current settings, the embedded quote will be converted to a link.",
+    "message": "လက်ရှိဆက်တင်ကို သိမ်းလျှင် မြှုပ်သွင်းထားသော ကိုးကားချက်ကို လင့်ခ်အဖြစ် ပြောင်းမည်။"
+  },
+  "visibility_modal.direct_quote_warning.title": {
+    "source": "Quotes can't be embedded in private mentions",
+    "message": "သီးသန့်ဖော်ပြချက်များတွင် ကိုးကားချက်များကို မြှုပ်သွင်း၍မရပါ"
+  },
+  "visibility_modal.header": {
+    "source": "Visibility and interaction",
+    "message": "မြင်နိုင်မှုနှင့် အပြန်အလှန်ဆက်သွယ်မှု"
+  },
+  "visibility_modal.helper.direct_quoting": {
+    "source": "Private mentions authored on Mastodon can't be quoted by others.",
+    "message": "Mastodon ပေါ်တွင် ရေးသားခဲ့သော သီးသန့်ဖော်ပြချက်များကို အခြားသူများ ကိုးကား၍မရပါ။"
+  },
+  "visibility_modal.helper.privacy_editing": {
+    "source": "Visibility can't be changed after a post is published.",
+    "message": "ပို့စ်တင်ပြီးနောက် မြင်နိုင်သူကို ပြောင်းလဲ၍မရပါ။"
+  },
+  "visibility_modal.helper.privacy_private_self_quote": {
+    "source": "Self-quotes of private posts cannot be made public.",
+    "message": "ကိုယ်ပိုင် သီးသန့်ပို့စ်ကို မိမိကိုယ်တိုင် ကိုးကားထားလျှင် အများမြင်အောင် ပြုလုပ်၍မရပါ။"
+  },
+  "visibility_modal.helper.private_quoting": {
+    "source": "Follower-only posts authored on Mastodon can't be quoted by others.",
+    "message": "Mastodon ပေါ်တွင် နောက်လိုက်များအတွက်သာ ရေးသားခဲ့သော ပို့စ်များကို အခြားသူများ ကိုးကား၍မရပါ။"
+  },
+  "visibility_modal.helper.unlisted_quoting": {
+    "source": "When people quote you, their post will also be hidden from trending timelines.",
+    "message": "အခြားသူများ သင့်ကို ကိုးကားသောအခါ ၎င်းတို့၏ ပို့စ်ကိုလည်း ရေပန်းစားသည့် အချိန်လိုင်းများတွင် ဖျောက်ထားမည်။"
+  },
+  "visibility_modal.instructions": {
+    "source": "Control who can interact with this post. You can also apply settings to all future posts by navigating to <link>Preferences > Posting defaults</link>.",
+    "message": "ဤပို့စ်နှင့် အပြန်အလှန် ဆက်သွယ်နိုင်သူကို သတ်မှတ်ပါ။ <link>စိတ်ကြိုက်ရွေးချယ်မှုများ > ပို့စ်တင်ခြင်း ပုံသေဆက်တင်များ</link> သို့ သွား၍ နောင်တင်မည့် ပို့စ်အားလုံးတွင်လည်း သတ်မှတ်နိုင်သည်။"
+  },
+  "visibility_modal.privacy_label": {
+    "source": "Visibility",
+    "message": "မြင်နိုင်မှု"
+  },
+  "visibility_modal.quote_followers": {
+    "source": "Followers only",
+    "message": "နောက်လိုက်များသာ"
+  },
+  "visibility_modal.quote_label": {
+    "source": "Who can quote",
+    "message": "ကိုးကားနိုင်သူ"
+  },
+  "visibility_modal.quote_nobody": {
+    "source": "Just me",
+    "message": "ကျွန်ုပ်တစ်ဦးတည်း"
+  },
+  "visibility_modal.quote_public": {
+    "source": "Anyone",
+    "message": "မည်သူမဆို"
+  },
+  "visibility_modal.save": {
+    "source": "Save",
+    "message": "သိမ်းရန်"
+  }
+}

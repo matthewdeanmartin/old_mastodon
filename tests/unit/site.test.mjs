@@ -15,12 +15,15 @@ test('landing page English catalog matches the page text',()=>{
   assert.ok(english.browser_language);
 });
 
-test('landing page translations only fill known keys with real text',()=>{
+test('landing page translations cover every key and preserve placeholders',()=>{
+  const placeholders=text=>Array.from(text.matchAll(/\{(\w+)\}/g),match=>match[1]).sort();
   for(const name of readdirSync('site/messages').filter(name=>name.endsWith('.json') && name!=='en.json')) {
     const messages=JSON.parse(readFileSync(`site/messages/${name}`,'utf8'));
-    for(const [key,value] of Object.entries(messages)) {
-      assert.ok(key in english,`${name}: "${key}" is not an English key`);
-      assert.ok(typeof value==='string' && value.trim(),`${name}: "${key}" is empty`);
+    assert.deepEqual(Object.keys(messages).sort(),Object.keys(english).sort(),name);
+    for(const [key,value] of Object.entries(english)) {
+      const translated=messages[key];
+      assert.ok(typeof translated==='string' && translated.trim(),`${name}: "${key}" is empty`);
+      assert.deepEqual(placeholders(translated),placeholders(value),`${name}: "${key}" has different placeholders`);
     }
   }
 });

@@ -26,6 +26,9 @@ sign-in that skips the server address and the Authorize screen, follow
 git clone https://github.com/matthewdeanmartin/old_mastodon.git
 cd old_mastodon
 npm ci
+npm run install:v4.3
+npm run install:v4.7
+npm run install:v5
 npm run build
 ```
 
@@ -44,6 +47,8 @@ in `scripts/build.mjs`, the app entry points (`apps/v*/main.jsx`) and the picker
   and check that every version loads its assets and completes sign-in.
 
 ## Try it locally
+
+For an end-user installation from a portable archive, follow the [localhost user guide](LOCALHOST.md).
 
 ```sh
 npm run serve
@@ -72,6 +77,11 @@ Upload `dist/` so that it is served under `/old_mastodon/`. The host needs:
 - Directory URLs (`.../v2/`) that serve `index.html`. Don't add SPA rewrites that
   strip the `code` and `state` query parameters from the OAuth callback.
 - Normal MIME types for `.js`, `.css`, `.wasm` and the image formats.
+
+The generated HTML carries the same [Content Security Policy](../SECURITY.md#content-security-policy)
+as GitHub Pages. If your host can set HTTP response headers, add
+`Content-Security-Policy: frame-ancestors 'none'` to prevent other sites from
+framing your copy. A header policy and the HTML policy are both enforced.
 
 ## After deploying
 

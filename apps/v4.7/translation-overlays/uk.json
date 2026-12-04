@@ -1,0 +1,1530 @@
+{
+  "about.disclaimer": {
+    "source": "Mastodon is free, open-source software, and a trademark of Mastodon GmbH.",
+    "message": "Mastodon — вільне програмне забезпечення з відкритим вихідним кодом і торговельна марка Mastodon GmbH."
+  },
+  "account_edit_tags.add_tag": {
+    "source": "Add #{tagName}",
+    "message": "Додати #{tagName}"
+  },
+  "account_edit_tags.column_title": {
+    "source": "Edit Tags",
+    "message": "Редагувати хештеґи"
+  },
+  "account_edit_tags.help_text": {
+    "source": "Featured hashtags help users discover and interact with your profile. They appear as filters on your Profile page’s Activity view.",
+    "message": "Вибрані хештеґи допомагають людям знаходити ваш профіль і взаємодіяти з ним. Вони з’являються як фільтри в розділі активності профілю."
+  },
+  "account_edit_tags.max_tags_reached": {
+    "source": "You have reached the maximum number of featured hashtags.",
+    "message": "Ви досягли максимальної кількості вибраних хештеґів."
+  },
+  "account_edit_tags.search_placeholder": {
+    "source": "Enter a hashtag…",
+    "message": "Введіть хештеґ…"
+  },
+  "account_edit.advanced_settings.bot_hint": {
+    "source": "Signal to others that the account mainly performs automated actions and might not be monitored",
+    "message": "Повідомте іншим, що цей обліковий запис переважно діє автоматично і що людина може за ним не стежити."
+  },
+  "account_edit.advanced_settings.bot_label": {
+    "source": "Automated account",
+    "message": "Автоматизований обліковий запис"
+  },
+  "account_edit.advanced_settings.title": {
+    "source": "Advanced settings",
+    "message": "Розширені налаштування"
+  },
+  "account_edit.bio_modal.add_title": {
+    "source": "Add bio",
+    "message": "Додати опис профілю"
+  },
+  "account_edit.bio_modal.edit_title": {
+    "source": "Edit bio",
+    "message": "Редагувати опис профілю"
+  },
+  "account_edit.bio.add_label": {
+    "source": "Add bio",
+    "message": "Додати опис профілю"
+  },
+  "account_edit.bio.edit_label": {
+    "source": "Edit bio",
+    "message": "Редагувати опис профілю"
+  },
+  "account_edit.bio.placeholder": {
+    "source": "Add a short introduction to help others identify you.",
+    "message": "Коротко розкажіть про себе, щоб іншим було легше вас упізнати."
+  },
+  "account_edit.bio.title": {
+    "source": "Bio",
+    "message": "Опис профілю"
+  },
+  "account_edit.column_button": {
+    "source": "Done",
+    "message": "Готово"
+  },
+  "account_edit.column_title": {
+    "source": "Edit Profile",
+    "message": "Редагувати профіль"
+  },
+  "account_edit.custom_fields.add_label": {
+    "source": "Add field",
+    "message": "Додати поле"
+  },
+  "account_edit.custom_fields.edit_label": {
+    "source": "Edit field",
+    "message": "Редагувати поле"
+  },
+  "account_edit.custom_fields.placeholder": {
+    "source": "Add your pronouns, external links, or anything else you’d like to share.",
+    "message": "Додайте свої займенники, зовнішні посилання або іншу інформацію, якою хочете поділитися."
+  },
+  "account_edit.custom_fields.reorder_button": {
+    "source": "Reorder fields",
+    "message": "Змінити порядок полів"
+  },
+  "account_edit.custom_fields.tip_content": {
+    "source": "You can easily add credibility to your Mastodon account by verifying links to any websites you own.",
+    "message": "Ви можете підвищити довіру до свого облікового запису Mastodon, підтвердивши посилання на власні сайти."
+  },
+  "account_edit.custom_fields.tip_title": {
+    "source": "Tip: Adding verified links",
+    "message": "Порада щодо додавання підтверджених посилань"
+  },
+  "account_edit.custom_fields.title": {
+    "source": "Custom fields",
+    "message": "Користувацькі поля"
+  },
+  "account_edit.custom_fields.verified_hint": {
+    "source": "How do I add a verified link?",
+    "message": "Як додати підтверджене посилання?"
+  },
+  "account_edit.display_name.add_label": {
+    "source": "Add display name",
+    "message": "Додати відображуване ім’я"
+  },
+  "account_edit.display_name.edit_label": {
+    "source": "Edit display name",
+    "message": "Редагувати відображуване ім’я"
+  },
+  "account_edit.display_name.placeholder": {
+    "source": "Your display name is how your name appears on your profile and in timelines.",
+    "message": "Це ім’я відображається у вашому профілі та стрічках."
+  },
+  "account_edit.display_name.title": {
+    "source": "Display name",
+    "message": "Відображуване ім’я"
+  },
+  "account_edit.featured_hashtags.edit_label": {
+    "source": "Add hashtags",
+    "message": "Додати хештеґи"
+  },
+  "account_edit.featured_hashtags.placeholder": {
+    "source": "Help others identify, and have quick access to, your favorite topics.",
+    "message": "Допоможіть іншим швидко знайти теми, які вас цікавлять."
+  },
+  "account_edit.featured_hashtags.title": {
+    "source": "Featured hashtags",
+    "message": "Вибрані хештеґи"
+  },
+  "account_edit.field_actions.delete": {
+    "source": "Delete field",
+    "message": "Видалити поле"
+  },
+  "account_edit.field_actions.edit": {
+    "source": "Edit field",
+    "message": "Редагувати поле"
+  },
+  "account_edit.field_delete_modal.confirm": {
+    "source": "Are you sure you want to delete this custom field? This action can’t be undone.",
+    "message": "Ви справді хочете видалити це користувацьке поле? Цю дію неможливо скасувати."
+  },
+  "account_edit.field_delete_modal.delete_button": {
+    "source": "Delete",
+    "message": "Видалити"
+  },
+  "account_edit.field_delete_modal.title": {
+    "source": "Delete custom field?",
+    "message": "Видалити користувацьке поле?"
+  },
+  "account_edit.field_edit_modal.add_title": {
+    "source": "Add custom field",
+    "message": "Додати користувацьке поле"
+  },
+  "account_edit.field_edit_modal.discard_confirm": {
+    "source": "Discard",
+    "message": "Відхилити зміни"
+  },
+  "account_edit.field_edit_modal.discard_message": {
+    "source": "You have unsaved changes. Are you sure you want to discard them?",
+    "message": "У вас є незбережені зміни. Ви справді хочете їх відхилити?"
+  },
+  "account_edit.field_edit_modal.edit_title": {
+    "source": "Edit custom field",
+    "message": "Редагувати користувацьке поле"
+  },
+  "account_edit.field_edit_modal.length_warning": {
+    "source": "Recommended character limit exceeded. Mobile users might not see your field in full.",
+    "message": "Перевищено рекомендовану кількість символів. На мобільних пристроях поле може відображатися не повністю."
+  },
+  "account_edit.field_edit_modal.link_emoji_warning": {
+    "source": "We recommend against the use of custom emoji in combination with urls. Custom fields containing both will display as text only instead of as a link, in order to prevent user confusion.",
+    "message": "Радимо не використовувати власні емодзі разом з адресами сайтів. Щоб уникнути плутанини, поля з емодзі та адресою відображатимуться як звичайний текст."
+  },
+  "account_edit.field_edit_modal.name_hint": {
+    "source": "E.g. “Personal website”",
+    "message": "Наприклад, «Особистий сайт»"
+  },
+  "account_edit.field_edit_modal.name_label": {
+    "source": "Label",
+    "message": "Назва"
+  },
+  "account_edit.field_edit_modal.url_warning": {
+    "source": "To add a link, please include {protocol} at the beginning.",
+    "message": "Щоб додати посилання, укажіть {protocol} на початку."
+  },
+  "account_edit.field_edit_modal.value_hint": {
+    "source": "E.g. “https://example.me”",
+    "message": "Наприклад, «https://example.me»"
+  },
+  "account_edit.field_edit_modal.value_label": {
+    "source": "Value",
+    "message": "Значення"
+  },
+  "account_edit.field_reorder_modal.drag_cancel": {
+    "source": "Dragging was cancelled. Field \"{item}\" was dropped.",
+    "message": "Перетягування скасовано. Поле «{item}» відпущено."
+  },
+  "account_edit.field_reorder_modal.drag_end": {
+    "source": "Field \"{item}\" was dropped.",
+    "message": "Поле «{item}» відпущено."
+  },
+  "account_edit.field_reorder_modal.drag_instructions": {
+    "source": "To rearrange custom fields, press space or enter. While dragging, use the arrow keys to move the field up or down. Press space or enter again to drop the field in its new position, or press escape to cancel.",
+    "message": "Щоб змінити порядок полів, натисніть пробіл або Enter. Під час перетягування переміщуйте поле стрілками вгору або вниз. Натисніть пробіл або Enter ще раз, щоб залишити поле на новому місці, або Esc, щоб скасувати."
+  },
+  "account_edit.field_reorder_modal.drag_move": {
+    "source": "Field \"{item}\" was moved.",
+    "message": "Поле «{item}» переміщено."
+  },
+  "account_edit.field_reorder_modal.drag_over": {
+    "source": "Field \"{item}\" was moved over \"{over}\".",
+    "message": "Поле «{item}» переміщено на позицію поля «{over}»."
+  },
+  "account_edit.field_reorder_modal.drag_start": {
+    "source": "Picked up field \"{item}\".",
+    "message": "Вибрано поле «{item}»."
+  },
+  "account_edit.field_reorder_modal.handle_label": {
+    "source": "Drag field \"{item}\"",
+    "message": "Перетягнути поле «{item}»"
+  },
+  "account_edit.field_reorder_modal.title": {
+    "source": "Rearrange fields",
+    "message": "Змінити порядок полів"
+  },
+  "account_edit.image_alt_modal.add_title": {
+    "source": "Add alt text",
+    "message": "Додати альтернативний текст"
+  },
+  "account_edit.image_alt_modal.details_content": {
+    "source": "DO: <ul> <li>Describe yourself as pictured</li> <li>Use third person language (e.g. “Alex” instead of “me”)</li> <li>Be succinct – a few words is often enough</li> </ul> DON’T: <ul> <li>Start with “Photo of” – it’s redundant for screen readers</li> </ul> EXAMPLE: <ul> <li>“Alex wearing a green shirt and glasses”</li> </ul>",
+    "message": "ВАРТО: <ul><li>Опишіть себе так, як вас видно на фото</li><li>Пишіть від третьої особи (наприклад, «Саша» замість «я»)</li><li>Пишіть стисло. Часто досить кількох слів</li></ul> НЕ ВАРТО: <ul><li>Починати зі слів «Фото, на якому…» — для програм зчитування з екрана це зайве</li></ul> ПРИКЛАД: <ul><li>«Саша в зеленій сорочці й окулярах»</li></ul>"
+  },
+  "account_edit.image_alt_modal.details_title": {
+    "source": "Tips: Alt text for profile photos",
+    "message": "Поради щодо альтернативного тексту для фото профілю"
+  },
+  "account_edit.image_alt_modal.edit_title": {
+    "source": "Edit alt text",
+    "message": "Редагувати альтернативний текст"
+  },
+  "account_edit.image_alt_modal.text_hint": {
+    "source": "Alt text helps screen reader users to understand your content.",
+    "message": "Альтернативний текст допомагає людям, які користуються програмами зчитування з екрана, зрозуміти вміст."
+  },
+  "account_edit.image_alt_modal.text_label": {
+    "source": "Alt text",
+    "message": "Альтернативний текст"
+  },
+  "account_edit.image_delete_modal.confirm": {
+    "source": "Are you sure you want to delete this image? This action can’t be undone.",
+    "message": "Ви справді хочете видалити це зображення? Цю дію неможливо скасувати."
+  },
+  "account_edit.image_delete_modal.delete_button": {
+    "source": "Delete",
+    "message": "Видалити"
+  },
+  "account_edit.image_delete_modal.title": {
+    "source": "Delete image?",
+    "message": "Видалити зображення?"
+  },
+  "account_edit.image_edit.add_button": {
+    "source": "Add image",
+    "message": "Додати зображення"
+  },
+  "account_edit.image_edit.alt_add_button": {
+    "source": "Add alt text",
+    "message": "Додати альтернативний текст"
+  },
+  "account_edit.image_edit.alt_edit_button": {
+    "source": "Edit alt text",
+    "message": "Редагувати альтернативний текст"
+  },
+  "account_edit.image_edit.remove_button": {
+    "source": "Remove image",
+    "message": "Видалити зображення"
+  },
+  "account_edit.image_edit.replace_button": {
+    "source": "Replace image",
+    "message": "Замінити зображення"
+  },
+  "account_edit.item_list.delete": {
+    "source": "Delete {name}",
+    "message": "Видалити {name}"
+  },
+  "account_edit.item_list.edit": {
+    "source": "Edit {name}",
+    "message": "Редагувати {name}"
+  },
+  "account_edit.name_modal.add_title": {
+    "source": "Add display name",
+    "message": "Додати відображуване ім’я"
+  },
+  "account_edit.name_modal.edit_title": {
+    "source": "Edit display name",
+    "message": "Редагувати відображуване ім’я"
+  },
+  "account_edit.profile_tab.button_label": {
+    "source": "Customize",
+    "message": "Налаштувати"
+  },
+  "account_edit.profile_tab.hint.description": {
+    "source": "These settings customize what users see on {server} in the official apps, but they may not apply to users on other servers and 3rd party apps.",
+    "message": "Ці налаштування визначають, що користувачі {server} бачать в офіційних застосунках. На інших серверах і в сторонніх застосунках вигляд може відрізнятися."
+  },
+  "account_edit.profile_tab.hint.title": {
+    "source": "Displays still vary",
+    "message": "Вигляд може відрізнятися"
+  },
+  "account_edit.profile_tab.show_featured.description": {
+    "source": "‘Featured’ is an optional tab where you can showcase other accounts.",
+    "message": "«Вибране» — необов’язкова вкладка, на якій можна показати інші облікові записи."
+  },
+  "account_edit.profile_tab.show_featured.title": {
+    "source": "Show ‘Featured’ tab",
+    "message": "Показувати вкладку «Вибране»"
+  },
+  "account_edit.profile_tab.show_media_replies.description": {
+    "source": "When enabled, Media tab shows both your posts and replies to other people’s posts.",
+    "message": "Якщо ввімкнено, вкладка «Медіа» показує ваші дописи й відповіді на чужі дописи."
+  },
+  "account_edit.profile_tab.show_media_replies.title": {
+    "source": "Include replies on ‘Media’ tab",
+    "message": "Показувати відповіді на вкладці «Медіа»"
+  },
+  "account_edit.profile_tab.show_media.description": {
+    "source": "‘Media’ is an optional tab that shows your posts containing images or videos.",
+    "message": "«Медіа» — необов’язкова вкладка з вашими дописами, які містять зображення чи відео."
+  },
+  "account_edit.profile_tab.show_media.title": {
+    "source": "Show ‘Media’ tab",
+    "message": "Показувати вкладку «Медіа»"
+  },
+  "account_edit.profile_tab.show_relations.description": {
+    "source": "Shows accounts you follow and followers to other users in your profile. People will still be able to see if you are following them.",
+    "message": "Інші користувачі бачитимуть у вашому профілі, на кого ви підписані й хто підписаний на вас. Кожен і далі зможе бачити, чи підписані ви саме на нього."
+  },
+  "account_edit.profile_tab.show_relations.title": {
+    "source": "Show ‘Followers’ and ‘Following’",
+    "message": "Показувати «Підписники» й «Підписки»"
+  },
+  "account_edit.profile_tab.subtitle": {
+    "source": "Customize how your profile is displayed.",
+    "message": "Налаштуйте вигляд свого профілю."
+  },
+  "account_edit.profile_tab.title": {
+    "source": "Profile display settings",
+    "message": "Налаштування відображення профілю"
+  },
+  "account_edit.upload_modal.back": {
+    "source": "Back",
+    "message": "Назад"
+  },
+  "account_edit.upload_modal.done": {
+    "source": "Done",
+    "message": "Готово"
+  },
+  "account_edit.upload_modal.next": {
+    "source": "Next",
+    "message": "Далі"
+  },
+  "account_edit.upload_modal.step_crop.zoom": {
+    "source": "Zoom",
+    "message": "Масштаб"
+  },
+  "account_edit.upload_modal.step_upload.button": {
+    "source": "Browse files",
+    "message": "Оглянути файли"
+  },
+  "account_edit.upload_modal.step_upload.dragging": {
+    "source": "Drop to upload",
+    "message": "Відпустіть, щоб завантажити"
+  },
+  "account_edit.upload_modal.step_upload.header": {
+    "source": "Choose an image",
+    "message": "Вибрати зображення"
+  },
+  "account_edit.upload_modal.step_upload.hint": {
+    "source": "WEBP, PNG, GIF or JPG format, up to {limit}MB.{br}Image will be scaled to {width}x{height}px.",
+    "message": "WEBP, PNG, GIF або JPG, до {limit} МБ.{br}Розмір зображення буде змінено до {width} × {height} пікселів."
+  },
+  "account_edit.upload_modal.title_add.avatar": {
+    "source": "Add profile photo",
+    "message": "Додати фото профілю"
+  },
+  "account_edit.upload_modal.title_add.header": {
+    "source": "Add cover photo",
+    "message": "Додати обкладинку"
+  },
+  "account_edit.upload_modal.title_replace.avatar": {
+    "source": "Replace profile photo",
+    "message": "Замінити фото профілю"
+  },
+  "account_edit.upload_modal.title_replace.header": {
+    "source": "Replace cover photo",
+    "message": "Замінити обкладинку"
+  },
+  "account_edit.verified_modal.details": {
+    "source": "Add credibility to your Mastodon profile by verifying links to personal websites. Here’s how it works:",
+    "message": "Підтвердьте посилання на свої сайти, щоб підвищити довіру до профілю Mastodon. Ось як це працює:"
+  },
+  "account_edit.verified_modal.invisible_link.details": {
+    "source": "Add the link to your header. The important part is rel=\"me\" which prevents impersonation on websites with user-generated content. You can even use a link tag in the header of the page instead of {tag}, but the HTML must be accessible without executing JavaScript.",
+    "message": "Додайте посилання в заголовок сторінки. Атрибут rel=\"me\" допомагає запобігти підміні особи на сайтах із користувацьким вмістом. Замість {tag} можна використати елемент посилання в заголовку сторінки. HTML має бути доступним без виконання JavaScript."
+  },
+  "account_edit.verified_modal.invisible_link.summary": {
+    "source": "How do I make the link invisible?",
+    "message": "Як зробити посилання невидимим?"
+  },
+  "account_edit.verified_modal.step1.header": {
+    "source": "Copy the HTML code below and paste into the header of your website",
+    "message": "Скопіюйте наведений нижче HTML-код і вставте його в заголовок сайту"
+  },
+  "account_edit.verified_modal.step2.details": {
+    "source": "If you’ve already added your website as a custom field, you’ll need to delete and re-add it to trigger verification.",
+    "message": "Якщо ви вже додали сайт як користувацьке поле, видаліть його й додайте знову, щоб запустити перевірку."
+  },
+  "account_edit.verified_modal.step2.header": {
+    "source": "Add your website as a custom field",
+    "message": "Додайте свій сайт як користувацьке поле"
+  },
+  "account_edit.verified_modal.title": {
+    "source": "How to add a verified link",
+    "message": "Як додати підтверджене посилання"
+  },
+  "account_list.hidden_notice": {
+    "source": "This is only visible to you. To show this list to others, go to <link>{page} > {modal} > {field}</link>.",
+    "message": "Цей список бачите лише ви. Щоб показати його іншим, перейдіть до <link>{page} → {modal} → {field}</link>."
+  },
+  "account_list.total": {
+    "source": "{total, plural, one {# account} other {# accounts}}",
+    "message": "{total, plural, one {# обліковий запис} few {# облікові записи} many {# облікових записів} other {# облікового запису}}"
+  },
+  "account.badges.muted": {
+    "source": "Muted",
+    "message": "Заглушено"
+  },
+  "account.badges.muted_until": {
+    "source": "Muted until {until}",
+    "message": "Заглушено до {until}"
+  },
+  "account.featured.collections": {
+    "source": "Collections",
+    "message": "Колекції"
+  },
+  "account.featured.new_collection": {
+    "source": "New collection",
+    "message": "Нова колекція"
+  },
+  "account.followers_you_know_counter": {
+    "source": "{counter} you know",
+    "message": "Знайомих: {counter}"
+  },
+  "account.hame.invalid_handle": {
+    "source": "Handle unavailable",
+    "message": "Ім’я облікового запису недоступне"
+  },
+  "account.join_modal.day": {
+    "source": "Day",
+    "message": "День"
+  },
+  "account.join_modal.me": {
+    "source": "You joined {server} on",
+    "message": "Ви приєдналися до {server}"
+  },
+  "account.join_modal.me_anniversary": {
+    "source": "Happy Fediversary! You joined {server} on",
+    "message": "З річницею у Федіверсі! Ви приєдналися до {server}"
+  },
+  "account.join_modal.me_today": {
+    "source": "It’s your first day on {server}!",
+    "message": "Сьогодні ваш перший день на {server}!"
+  },
+  "account.join_modal.other": {
+    "source": "{name} joined {server} on",
+    "message": "{name} приєднався(-лася) до {server}"
+  },
+  "account.join_modal.other_today": {
+    "source": "It’s {name}’s first day on {server}!",
+    "message": "Сьогодні в {name} перший день на {server}!"
+  },
+  "account.join_modal.share.celebrate": {
+    "source": "Share a celebratory post",
+    "message": "Поділитися святковим дописом"
+  },
+  "account.join_modal.share.intro": {
+    "source": "Share an intro post",
+    "message": "Поділитися дописом-знайомством"
+  },
+  "account.join_modal.share.welcome": {
+    "source": "Share a welcome post",
+    "message": "Поділитися вітальним дописом"
+  },
+  "account.join_modal.years": {
+    "source": "{number, plural, one {year} other {years}}",
+    "message": "{number, plural, one {рік} few {роки} many {років} other {року}}"
+  },
+  "account.last_active": {
+    "source": "Last active",
+    "message": "Остання активність"
+  },
+  "account.menu.add_to_collection": {
+    "source": "Add to collection…",
+    "message": "Додати до колекції…"
+  },
+  "account.menu.hide_reblogs": {
+    "source": "Hide boosts in timeline",
+    "message": "Приховати поширення у стрічці"
+  },
+  "account.menu.mute": {
+    "source": "Mute account",
+    "message": "Приглушити обліковий запис"
+  },
+  "account.menu.open_original_page_no_domain": {
+    "source": "View on original server",
+    "message": "Переглянути на сервері, де це опубліковано"
+  },
+  "account.menu.show_reblogs": {
+    "source": "Show boosts in timeline",
+    "message": "Показувати поширення у стрічці"
+  },
+  "account.menu.unmute": {
+    "source": "Unmute account",
+    "message": "Скасувати приглушення облікового запису"
+  },
+  "account.name_info": {
+    "source": "What does this mean?",
+    "message": "Що це означає?"
+  },
+  "account.name.copy": {
+    "source": "Copy handle",
+    "message": "Скопіювати адресу облікового запису"
+  },
+  "account.name.help.domain": {
+    "source": "{domain} is the server that hosts the user’s profile and posts.",
+    "message": "{domain} — це сервер, на якому розміщено профіль і дописи користувача."
+  },
+  "account.name.help.domain_self": {
+    "source": "{domain} is your server that hosts your profile and posts.",
+    "message": "{domain} — це ваш сервер, на якому розміщено ваш профіль і дописи."
+  },
+  "account.name.help.footer": {
+    "source": "Just like you can send emails to people using different email providers, you can interact with people on other Mastodon servers, and with anyone on other Fediverse apps.",
+    "message": "Так само, як можна надсилати листи користувачам інших поштових служб, ви можете спілкуватися з людьми на інших серверах Mastodon і в інших застосунках Федіверсу."
+  },
+  "account.name.help.header": {
+    "source": "A handle is like an email address",
+    "message": "Адреса облікового запису схожа на адресу електронної пошти"
+  },
+  "account.name.help.invalid_explanation": {
+    "source": "This can happen when a user changes username, and is generally temporary. If this persists, it may be because of an unavailable server or some misconfiguration on their end.",
+    "message": "Таке трапляється, коли користувач змінює ім’я, і зазвичай це тимчасово. Якщо проблема не зникає, можливо, сервер недоступний або його неправильно налаштовано."
+  },
+  "account.name.help.invalid_header": {
+    "source": "This user's handle is being updated",
+    "message": "Адреса цього облікового запису оновлюється"
+  },
+  "account.name.help.username": {
+    "source": "{username} is this account’s username on their server. Someone on another server might have the same username.",
+    "message": "{username} — це ім’я користувача на його сервері. На іншому сервері хтось може мати таке саме ім’я."
+  },
+  "account.name.help.username_self": {
+    "source": "{username} is your username on this server. Someone on another server might have the same username.",
+    "message": "{username} — це ваше ім’я користувача на цьому сервері. На іншому сервері хтось може мати таке саме ім’я."
+  },
+  "account.node_modal.callout": {
+    "source": "Personal notes are visible only to you.",
+    "message": "Особисті нотатки бачите лише ви."
+  },
+  "account.node_modal.edit_title": {
+    "source": "Edit personal note",
+    "message": "Редагувати особисту нотатку"
+  },
+  "account.node_modal.error_unknown": {
+    "source": "Could not save the note",
+    "message": "Не вдалося зберегти нотатку"
+  },
+  "account.node_modal.field_label": {
+    "source": "Personal Note",
+    "message": "Особиста нотатка"
+  },
+  "account.node_modal.title": {
+    "source": "Add a personal note",
+    "message": "Додати особисту нотатку"
+  },
+  "account.note.edit_button": {
+    "source": "Edit",
+    "message": "Редагувати"
+  },
+  "account.note.title": {
+    "source": "Personal note (visible only to you)",
+    "message": "Особиста нотатка (видима тільки вам)"
+  },
+  "account.pending": {
+    "source": "Pending",
+    "message": "Очікує"
+  },
+  "account.timeline.pinned": {
+    "source": "Pinned",
+    "message": "Закріплено"
+  },
+  "account.timeline.pinned.view_all": {
+    "source": "View all pinned posts",
+    "message": "Переглянути всі закріплені дописи"
+  },
+  "alert.need_reload.message": {
+    "source": "Mastodon has been updated. Some things may not work correctly until you reload the page.",
+    "message": "Mastodon оновлено. Деякі функції можуть працювати неправильно, доки ви не перезавантажите сторінку."
+  },
+  "annual_report.announcement.action_build": {
+    "source": "Build my Wrapstodon",
+    "message": "Створити мій Wrapstodon"
+  },
+  "annual_report.announcement.action_view": {
+    "source": "View my Wrapstodon",
+    "message": "Переглянути мій Wrapstodon"
+  },
+  "annual_report.announcement.description": {
+    "source": "Discover more about your engagement on Mastodon over the past year.",
+    "message": "Дізнайтеся більше про свою активність у Mastodon за минулий рік."
+  },
+  "annual_report.announcement.title": {
+    "source": "Wrapstodon {year} has arrived",
+    "message": "Wrapstodon за {year} рік уже тут"
+  },
+  "annual_report.shared_page.footer": {
+    "source": "Generated with {heart} by the Mastodon team",
+    "message": "Створено з {heart} командою Mastodon"
+  },
+  "annual_report.shared_page.footer_server_info": {
+    "source": "{username} uses {domain}, one of many communities powered by Mastodon.",
+    "message": "{username} користується {domain} — однією з багатьох спільнот на Mastodon."
+  },
+  "annual_report.summary.archetype.booster.desc_public": {
+    "source": "{name} stayed on the hunt for posts to boost, amplifying other creators with perfect aim.",
+    "message": "{name} влучно добирав(-ла) дописи для поширення й допомагав(-ла) іншим авторам знаходити нових читачів."
+  },
+  "annual_report.summary.archetype.booster.desc_self": {
+    "source": "You stayed on the hunt for posts to boost, amplifying other creators with perfect aim.",
+    "message": "Ви влучно добирали дописи для поширення й допомагали іншим авторам знаходити нових читачів."
+  },
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "annual_report.summary.archetype.lurker.desc_public": {
+    "source": "We know {name} was out there, somewhere, enjoying Mastodon in their own quiet way.",
+    "message": "Ми знаємо, що десь там {name} тихо насолоджувався(-лася) Mastodon по-своєму."
+  },
+  "annual_report.summary.archetype.lurker.desc_self": {
+    "source": "We know you were out there, somewhere, enjoying Mastodon in your own quiet way.",
+    "message": "Ми знаємо, що десь там ви тихо насолоджувалися Mastodon по-своєму."
+  },
+  "annual_report.summary.archetype.oracle.desc_public": {
+    "source": "{name} created new posts more than replies, keeping Mastodon fresh and future-facing.",
+    "message": "{name} публікував(-ла) більше нових дописів, ніж відповідей, і приносив(-ла) в Mastodon свіжі ідеї."
+  },
+  "annual_report.summary.archetype.oracle.desc_self": {
+    "source": "You created new posts more than replies, keeping Mastodon fresh and future-facing.",
+    "message": "Ви публікували більше нових дописів, ніж відповідей, і приносили в Mastodon свіжі ідеї."
+  },
+  "annual_report.summary.archetype.pollster.desc_public": {
+    "source": "{name} created more polls than other post types, cultivating curiosity on Mastodon.",
+    "message": "{name} створював(-ла) більше опитувань, ніж дописів інших типів, і пробуджував(-ла) цікавість у Mastodon."
+  },
+  "annual_report.summary.archetype.pollster.desc_self": {
+    "source": "You created more polls than other post types, cultivating curiosity on Mastodon.",
+    "message": "Ви створювали більше опитувань, ніж дописів інших типів, і пробуджували цікавість у Mastodon."
+  },
+  "annual_report.summary.archetype.replier.desc_public": {
+    "source": "{name} frequently replied to other people’s posts, pollinating Mastodon with new discussions.",
+    "message": "{name} часто відповідав(-ла) на чужі дописи, поширюючи нові обговорення, мов метелик пилок."
+  },
+  "annual_report.summary.archetype.replier.desc_self": {
+    "source": "You frequently replied to other people’s posts, pollinating Mastodon with new discussions.",
+    "message": "Ви часто відповідали на чужі дописи, поширюючи нові обговорення, мов метелик пилок."
+  },
+  "annual_report.summary.archetype.reveal": {
+    "source": "Reveal my archetype",
+    "message": "Показати мій архетип"
+  },
+  "annual_report.summary.archetype.reveal_description": {
+    "source": "Thanks for being part of Mastodon! Time to find out which archetype you embodied in {year}.",
+    "message": "Дякуємо, що ви з Mastodon! Дізнайтеся, який архетип ви втілювали у {year} році."
+  },
+  "annual_report.summary.most_used_hashtag.used_count": {
+    "source": "You included this hashtag in {count, plural, one {one post} other {# posts}}.",
+    "message": "Ви використали цей хештеґ у {count, plural, one {# дописі} few {# дописах} many {# дописах} other {# допису}}."
+  },
+  "annual_report.summary.most_used_hashtag.used_count_public": {
+    "source": "{name} included this hashtag in {count, plural, one {one post} other {# posts}}.",
+    "message": "{name} використав(-ла) цей хештеґ у {count, plural, one {# дописі} few {# дописах} many {# дописах} other {# допису}}."
+  },
+  "annual_report.summary.percentile.text": {
+    "source": "<topLabel>That puts you in the top</topLabel><percentage></percentage><bottomLabel>of {domain} users.</bottomLabel>",
+    "message": "<topLabel>Ви увійшли до найактивніших</topLabel><percentage></percentage><bottomLabel>користувачів {domain}.</bottomLabel>"
+  },
+  "annual_report.summary.share_elsewhere": {
+    "source": "Share elsewhere",
+    "message": "Поділитися деінде"
+  },
+  "annual_report.summary.share_message": {
+    "source": "I got the {archetype} archetype!",
+    "message": "Мій архетип — {archetype}!"
+  },
+  "annual_report.summary.share_on_mastodon": {
+    "source": "Share on Mastodon",
+    "message": "Поділитися в Mastodon"
+  },
+  "block_modal.no_collections": {
+    "source": "Neither of you can add each other to collections. You'll be automatically removed from each others' existing collections, if applicable.",
+    "message": "Ви не зможете додавати одне одного до колекцій. Якщо ви вже є в колекціях одне одного, вас буде автоматично видалено з них."
+  },
+  "block_modal.they_cant_mention": {
+    "source": "You can't mention, follow, or quote each other.",
+    "message": "Ви не зможете згадувати чи цитувати одне одного або підписуватися одне на одного."
+  },
+  "block_modal.they_cant_see_posts": {
+    "source": "They can't see your content and you won't see theirs.",
+    "message": "Ця людина не бачитиме ваших дописів, а ви — її дописів."
+  },
+  "block_modal.you_wont_see_mentions": {
+    "source": "You won't see posts from others that mention them.",
+    "message": "Ви не бачитимете дописів інших людей, у яких згадується цей обліковий запис."
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "callout.dismiss": {
+    "source": "Dismiss",
+    "message": "Закрити"
+  },
+  "carousel.current": {
+    "source": "<sr>Slide</sr> {current, number} / {max, number}",
+    "message": "<sr>Слайд</sr> {current, number} з {max, number}"
+  },
+  "carousel.slide": {
+    "source": "Slide {current, number} of {max, number}",
+    "message": "Слайд {current, number} з {max, number}"
+  },
+  "character_counter.recommended": {
+    "source": "{currentLength}/{maxLength} recommended characters",
+    "message": "{currentLength} із рекомендованих {maxLength} символів"
+  },
+  "character_counter.required": {
+    "source": "{currentLength}/{maxLength} characters",
+    "message": "{currentLength}/{maxLength} символів"
+  },
+  "collection.share_modal.share_link_label": {
+    "source": "Share link",
+    "message": "Посилання для поширення"
+  },
+  "collection.share_modal.share_via_post": {
+    "source": "Post on Mastodon",
+    "message": "Опублікувати в Mastodon"
+  },
+  "collection.share_modal.share_via_system": {
+    "source": "Share to…",
+    "message": "Поділитися через…"
+  },
+  "collection.share_modal.title": {
+    "source": "Share collection",
+    "message": "Поділитися колекцією"
+  },
+  "collection.share_modal.title_new": {
+    "source": "Share your new collection!",
+    "message": "Поділіться своєю новою колекцією!"
+  },
+  "collection.share_template_other": {
+    "source": "Check out this cool collection:",
+    "message": "Погляньте на цю цікаву колекцію:"
+  },
+  "collection.share_template_own": {
+    "source": "Check out my new collection:",
+    "message": "Погляньте на мою нову колекцію:"
+  },
+  "collections.account_count": {
+    "source": "{count, plural, one {# account} other {# accounts}}",
+    "message": "{count, plural, one {# обліковий запис} few {# облікові записи} many {# облікових записів} other {# облікового запису}}"
+  },
+  "collections.accounts.empty_description": {
+    "source": "Add up to {count} accounts",
+    "message": "Можна додати до {count} облікових записів"
+  },
+  "collections.accounts.empty_editor_title": {
+    "source": "No one is in this collection yet",
+    "message": "У цій колекції ще нікого немає"
+  },
+  "collections.accounts.empty_title": {
+    "source": "This collection is empty",
+    "message": "Ця колекція порожня"
+  },
+  "collections.add_to_collection": {
+    "source": "Add {name} to collections",
+    "message": "Додати {name} до колекцій"
+  },
+  "collections.block_collection_owner": {
+    "source": "Block account",
+    "message": "Заблокувати обліковий запис"
+  },
+  "collections.by_account": {
+    "source": "by {account_handle}",
+    "message": "від {account_handle}"
+  },
+  "collections.collection_description": {
+    "source": "Description",
+    "message": "Опис"
+  },
+  "collections.collection_language": {
+    "source": "Language",
+    "message": "Мова"
+  },
+  "collections.collection_language_none": {
+    "source": "None",
+    "message": "Не вибрано"
+  },
+  "collections.collection_name": {
+    "source": "Name",
+    "message": "Назва"
+  },
+  "collections.collection_topic": {
+    "source": "Topic",
+    "message": "Тема"
+  },
+  "collections.confirm_account_removal": {
+    "source": "Are you sure you want to remove this account from this collection?",
+    "message": "Ви справді хочете вилучити цей обліковий запис із колекції?"
+  },
+  "collections.content_warning": {
+    "source": "Content warning",
+    "message": "Попередження про вміст"
+  },
+  "collections.continue": {
+    "source": "Continue",
+    "message": "Продовжити"
+  },
+  "collections.copy_link": {
+    "source": "Copy link",
+    "message": "Скопіювати посилання"
+  },
+  "collections.copy_link_confirmation": {
+    "source": "Copied collection link to clipboard",
+    "message": "Посилання на колекцію скопійовано в буфер обміну"
+  },
+  "collections.create_collection": {
+    "source": "Create collection",
+    "message": "Створити колекцію"
+  },
+  "collections.create_new_collection": {
+    "source": "Create new collection",
+    "message": "Створити нову колекцію"
+  },
+  "collections.create.accounts_title": {
+    "source": "Who will you feature in this collection?",
+    "message": "Кого ви хочете представити в цій колекції?"
+  },
+  "collections.create.basic_details_title": {
+    "source": "Basic details",
+    "message": "Основні відомості"
+  },
+  "collections.create.steps": {
+    "source": "Step {step}/{total}",
+    "message": "Крок {step}/{total}"
+  },
+  "collections.delete_collection": {
+    "source": "Delete collection",
+    "message": "Видалити колекцію"
+  },
+  "collections.description_length_hint": {
+    "source": "100 characters limit",
+    "message": "До 100 символів"
+  },
+  "collections.detail.author_added_you_on_date": {
+    "source": "{author} added you on {date}",
+    "message": "{author} додав(-ла) вас {date}"
+  },
+  "collections.detail.loading": {
+    "source": "Loading collection…",
+    "message": "Завантаження колекції…"
+  },
+  "collections.detail.revoke_inclusion": {
+    "source": "Remove me",
+    "message": "Вилучити мене"
+  },
+  "collections.detail.sensitive_content": {
+    "source": "Sensitive content",
+    "message": "Чутливий вміст"
+  },
+  "collections.detail.sensitive_note": {
+    "source": "The description and accounts may not be suitable for all viewers.",
+    "message": "Опис і облікові записи можуть підходити не всім глядачам."
+  },
+  "collections.detail.share": {
+    "source": "Share this collection",
+    "message": "Поділитися цією колекцією"
+  },
+  "collections.detail.you_are_in_this_collection": {
+    "source": "You're featured in this collection",
+    "message": "Ви є в цій колекції"
+  },
+  "collections.error_loading_collections": {
+    "source": "There was an error when trying to load these collections.",
+    "message": "Сталася помилка під час завантаження колекцій."
+  },
+  "collections.hidden_accounts_description": {
+    "source": "You’ve blocked or muted {count, plural, one {this user} other {these users}}",
+    "message": "{count, plural, one {Ви заблокували або приглушили цей обліковий запис} other {Ви заблокували або приглушили ці облікові записи}}"
+  },
+  "collections.hidden_accounts_link": {
+    "source": "{count, plural, one {# hidden account} other {# hidden accounts}}",
+    "message": "{count, plural, one {# прихований обліковий запис} few {# приховані облікові записи} many {# прихованих облікових записів} other {# прихованого облікового запису}}"
+  },
+  "collections.hints.accounts_counter": {
+    "source": "{count}/{max} accounts",
+    "message": "{count}/{max} облікових записів"
+  },
+  "collections.last_updated_at": {
+    "source": "Last updated: {date}",
+    "message": "Востаннє оновлено: {date}"
+  },
+  "collections.list.collections_with_count": {
+    "source": "{count, plural, one {# Collection} other {# Collections}}",
+    "message": "{count, plural, one {# колекція} few {# колекції} many {# колекцій} other {# колекції}}"
+  },
+  "collections.list.created_by_author": {
+    "source": "Created by {name}",
+    "message": "Автор: {name}"
+  },
+  "collections.list.created_by_you": {
+    "source": "Created by you",
+    "message": "Створено вами"
+  },
+  "collections.list.featuring_you": {
+    "source": "Featuring you",
+    "message": "Колекції, у яких ви є"
+  },
+  "collections.manage_accounts": {
+    "source": "Manage accounts",
+    "message": "Керувати обліковими записами"
+  },
+  "collections.mark_as_sensitive": {
+    "source": "Mark as sensitive",
+    "message": "Позначити як чутливий вміст"
+  },
+  "collections.mark_as_sensitive_hint": {
+    "source": "Hides the collection's description and accounts behind a content warning. The collection name will still be visible.",
+    "message": "Ховає опис і облікові записи колекції за попередженням про вміст. Назва колекції залишається видимою."
+  },
+  "collections.maximum_collection_count_description": {
+    "source": "Your server allows creation of up to {count} collections.",
+    "message": "На вашому сервері можна створити до {count} колекцій."
+  },
+  "collections.maximum_collection_count_reached": {
+    "source": "You have created the maximum number of collections",
+    "message": "Ви створили максимально дозволену кількість колекцій"
+  },
+  "collections.name_length_hint": {
+    "source": "40 characters limit",
+    "message": "До 40 символів"
+  },
+  "collections.new_collection": {
+    "source": "New collection",
+    "message": "Нова колекція"
+  },
+  "collections.pending_accounts.message": {
+    "source": "Accounts may appear as pending when we’re awaiting a response from the user or their server. Only you can see pending accounts.",
+    "message": "Обліковий запис може відображатися як такий, що очікує, поки ми чекаємо відповіді від користувача або його сервера. Ці облікові записи бачите лише ви."
+  },
+  "collections.pending_accounts.title": {
+    "source": "Why am I seeing pending accounts?",
+    "message": "Чому деякі облікові записи очікують?"
+  },
+  "collections.remove_account": {
+    "source": "Remove",
+    "message": "Вилучити"
+  },
+  "collections.report_collection": {
+    "source": "Report this collection",
+    "message": "Поскаржитися на колекцію"
+  },
+  "collections.revoke_collection_inclusion": {
+    "source": "Remove myself from this collection",
+    "message": "Вилучити себе з цієї колекції"
+  },
+  "collections.revoke_inclusion.confirmation": {
+    "source": "You've been removed from \"{collection}\"",
+    "message": "Вас вилучено з колекції «{collection}»"
+  },
+  "collections.revoke_inclusion.error": {
+    "source": "There was an error, please try again later.",
+    "message": "Сталася помилка. Спробуйте ще раз пізніше."
+  },
+  "collections.search_accounts_label": {
+    "source": "Search for an account to add",
+    "message": "Знайти обліковий запис, щоб додати"
+  },
+  "collections.search_accounts_max_reached": {
+    "source": "You have added the maximum number of accounts",
+    "message": "Ви додали максимально дозволену кількість облікових записів"
+  },
+  "collections.sensitive": {
+    "source": "Sensitive",
+    "message": "Чутливий вміст"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "Поділитися"
+  },
+  "collections.sort_alphabetical": {
+    "source": "Alphabetical",
+    "message": "За абеткою"
+  },
+  "collections.sort_by": {
+    "source": "Sort by:",
+    "message": "Сортувати за:"
+  },
+  "collections.sort_date_added": {
+    "source": "Date added",
+    "message": "Датою додавання"
+  },
+  "collections.sort_last_active": {
+    "source": "Last active",
+    "message": "Останньою активністю"
+  },
+  "collections.sort_most_followers": {
+    "source": "Most followers",
+    "message": "Кількістю підписників"
+  },
+  "collections.suggestions.can_not_add": {
+    "source": "Can’t be added",
+    "message": "Не можна додати"
+  },
+  "collections.suggestions.can_not_add_desc": {
+    "source": "These accounts may have opted out of discovery, or they might be on a server that doesn’t support collections.",
+    "message": "Власники цих облікових записів могли вимкнути появу в рекомендаціях або користуватися сервером, який не підтримує колекцій."
+  },
+  "collections.suggestions.must_follow": {
+    "source": "Must follow first",
+    "message": "Спочатку підпишіться"
+  },
+  "collections.suggestions.must_follow_desc": {
+    "source": "These accounts review all follow requests. Followers can add them to collections.",
+    "message": "Власники цих облікових записів схвалюють усі запити на підписку. Підписники можуть додавати їх до колекцій."
+  },
+  "collections.topic_hint": {
+    "source": "Add a hashtag that helps others understand the main topic of this collection.",
+    "message": "Додайте хештеґ, щоб іншим було легше зрозуміти основну тему колекції."
+  },
+  "collections.topic_special_chars_hint": {
+    "source": "Special characters will be removed when saving",
+    "message": "Під час збереження спеціальні символи буде вилучено"
+  },
+  "collections.unlisted_collections_description": {
+    "source": "These don’t appear on your profile to others. Anyone with the link can discover them.",
+    "message": "Інші не побачать цих колекцій у вашому профілі. Будь-хто з посиланням зможе їх відкрити."
+  },
+  "collections.unlisted_collections_with_count": {
+    "source": "Unlisted collections ({count})",
+    "message": "Колекції поза списком ({count})"
+  },
+  "collections.view_collection": {
+    "source": "View collection",
+    "message": "Переглянути колекцію"
+  },
+  "collections.visibility_public": {
+    "source": "Public",
+    "message": "Публічна"
+  },
+  "collections.visibility_public_hint": {
+    "source": "Discoverable in search results and other areas where recommendations appear.",
+    "message": "Доступна в результатах пошуку та інших місцях, де показуються рекомендації."
+  },
+  "collections.visibility_title": {
+    "source": "Visibility",
+    "message": "Видимість"
+  },
+  "collections.visibility_unlisted": {
+    "source": "Unlisted",
+    "message": "Поза списком"
+  },
+  "collections.visibility_unlisted_hint": {
+    "source": "Visible to anyone with a link. Hidden from search results and recommendations.",
+    "message": "Видима всім, у кого є посилання. Прихована в результатах пошуку та рекомендаціях."
+  },
+  "column.firehose_local": {
+    "source": "Live feed for this server",
+    "message": "Стрічка цього сервера в реальному часі"
+  },
+  "column.firehose_singular": {
+    "source": "Live feed",
+    "message": "Стрічка в реальному часі"
+  },
+  "column.other_collections": {
+    "source": "Collections by {name}",
+    "message": "Колекції від {name}"
+  },
+  "column.your_collections": {
+    "source": "Your Collections",
+    "message": "Ваші колекції"
+  },
+  "combobox.close_results": {
+    "source": "Close results",
+    "message": "Закрити результати"
+  },
+  "combobox.loading": {
+    "source": "Loading",
+    "message": "Завантаження"
+  },
+  "combobox.no_results_found": {
+    "source": "No results for this search",
+    "message": "Нічого не знайдено"
+  },
+  "combobox.open_results": {
+    "source": "Open results",
+    "message": "Відкрити результати"
+  },
+  "combobox.results_available": {
+    "source": "{count, plural, one {# suggestion} other {# suggestions}} available. Use up and down arrow keys to navigate. Press Enter key to select.",
+    "message": "{count, plural, one {Доступна # пропозиція} few {Доступні # пропозиції} many {Доступно # пропозицій} other {Доступно # пропозиції}}. Переходьте між ними стрілками вгору й униз. Щоб вибрати, натисніть Enter."
+  },
+  "confirmations.delete_collection.message": {
+    "source": "This action cannot be undone.",
+    "message": "Цю дію не можна скасувати."
+  },
+  "confirmations.delete_collection.title": {
+    "source": "Delete \"{name}\"?",
+    "message": "Видалити «{name}»?"
+  },
+  "confirmations.discard_draft.edit.message": {
+    "source": "Continuing will discard any changes you have made to the post you are currently editing.",
+    "message": "Якщо продовжити, зміни в дописі, який ви зараз редагуєте, буде відхилено."
+  },
+  "confirmations.discard_draft.edit.title": {
+    "source": "Discard changes to your post?",
+    "message": "Відхилити зміни в дописі?"
+  },
+  "confirmations.discard_draft.post.cancel": {
+    "source": "Resume draft",
+    "message": "Повернутися до чернетки"
+  },
+  "confirmations.discard_draft.post.message": {
+    "source": "Continuing will discard the post you are currently composing.",
+    "message": "Якщо продовжити, допис, який ви зараз пишете, буде відхилено."
+  },
+  "confirmations.discard_draft.post.title": {
+    "source": "Discard your draft post?",
+    "message": "Відхилити чернетку допису?"
+  },
+  "confirmations.hide_featured_tab.confirm": {
+    "source": "Hide tab",
+    "message": "Приховати вкладку"
+  },
+  "confirmations.hide_featured_tab.intro": {
+    "source": "You can change this at any time under <i>Edit profile > Profile tab settings</i>.",
+    "message": "Ви можете будь-коли змінити це в розділі <i>Редагувати профіль → Налаштування вкладок профілю</i>."
+  },
+  "confirmations.hide_featured_tab.message": {
+    "source": "This will hide the tab for users on {serverName} and other servers running the latest version of Mastodon. Other displays may vary.",
+    "message": "Вкладка зникне для користувачів {serverName} та інших серверів з останньою версією Mastodon. На решті серверів вигляд може відрізнятися."
+  },
+  "confirmations.hide_featured_tab.title": {
+    "source": "Hide \"Featured\" tab?",
+    "message": "Приховати вкладку «Вибране»?"
+  },
+  "confirmations.revoke_collection_inclusion.confirm": {
+    "source": "Remove me",
+    "message": "Вилучити мене"
+  },
+  "confirmations.revoke_collection_inclusion.message": {
+    "source": "The curator won't be able to re-add you to this collection for 24 hours. To prevent them from adding you to collections permanently, you can block them.",
+    "message": "Автор колекції не зможе знову додати вас до неї протягом 24 годин. Щоб назавжди заборонити йому додавати вас до колекцій, заблокуйте його."
+  },
+  "confirmations.revoke_collection_inclusion.title": {
+    "source": "Remove yourself from this collection?",
+    "message": "Вилучити себе з цієї колекції?"
+  },
+  "content_warning.show_short": {
+    "source": "Show",
+    "message": "Показати"
+  },
+  "copy_icon_button.copy_this_text": {
+    "source": "Copy link to clipboard",
+    "message": "Скопіювати посилання в буфер обміну"
+  },
+  "custom_homepage.about": {
+    "source": "About",
+    "message": "Про сайт"
+  },
+  "custom_homepage.about_this_server": {
+    "source": "About this server",
+    "message": "Про цей сервер"
+  },
+  "custom_homepage.administered_by": {
+    "source": "Administered by",
+    "message": "Адмініструє"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "Контакти:"
+  },
+  "custom_homepage.latest_activity": {
+    "source": "Latest activity",
+    "message": "Остання активність"
+  },
+  "custom_homepage.these_are_the_latest_posts": {
+    "source": "These are the latest 40 posts from accounts on this server.",
+    "message": "Ось 40 останніх дописів з облікових записів цього сервера."
+  },
+  "email_subscriptions.email": {
+    "source": "Email",
+    "message": "Електронна пошта"
+  },
+  "email_subscriptions.form.action": {
+    "source": "Subscribe",
+    "message": "Підписатися"
+  },
+  "email_subscriptions.form.bottom": {
+    "source": "Get posts in your inbox without creating a Mastodon account. Unsubscribe at any time. For more information, refer to the <a>Privacy Policy</a>.",
+    "message": "Отримуйте дописи електронною поштою без облікового запису Mastodon. Відписатися можна будь-коли. Докладніше дивіться в <a>політиці конфіденційності</a>."
+  },
+  "email_subscriptions.form.title": {
+    "source": "Sign up for email updates from {name}",
+    "message": "Підписатися на оновлення від {name} електронною поштою"
+  },
+  "email_subscriptions.submitted.lead": {
+    "source": "Check your inbox for an email to finish signing up for email updates.",
+    "message": "Перевірте вхідні листи, щоб завершити підписку на оновлення електронною поштою."
+  },
+  "email_subscriptions.submitted.title": {
+    "source": "One more step",
+    "message": "Ще один крок"
+  },
+  "email_subscriptions.validation.email.blocked": {
+    "source": "Blocked email provider",
+    "message": "Поштового провайдера заблоковано"
+  },
+  "email_subscriptions.validation.email.invalid": {
+    "source": "Invalid email address",
+    "message": "Недійсна адреса електронної пошти"
+  },
+  "empty_column.account_featured_self.no_collections_button": {
+    "source": "Create a collection",
+    "message": "Створити колекцію"
+  },
+  "empty_column.account_featured_self.no_collections_hide_tab": {
+    "source": "Hide this tab instead",
+    "message": "Приховати цю вкладку натомість"
+  },
+  "empty_column.account_featured_self.showcase_accounts": {
+    "source": "Showcase your favorite accounts",
+    "message": "Покажіть свої улюблені облікові записи"
+  },
+  "empty_column.account_featured_self.showcase_accounts_desc": {
+    "source": "Collections are curated lists of accounts to help others discover more of the Fediverse.",
+    "message": "Колекції — це добірки облікових записів, які допомагають іншим відкривати більше цікавого у Федіверсі."
+  },
+  "empty_column.account_featured_unknown.other": {
+    "source": "This account hasn’t featured anything yet.",
+    "message": "У цьому обліковому записі ще нічого не додано до вибраного."
+  },
+  "empty_column.account_featured.other": {
+    "source": "{acct} has not featured anything yet.",
+    "message": "{acct} ще нічого не додав(-ла) до вибраного."
+  },
+  "empty_column.collections": {
+    "source": "{acct} has not created any collections yet.",
+    "message": "{acct} ще не створив(-ла) жодної колекції."
+  },
+  "empty_column.collections_self": {
+    "source": "You have not created any collections yet.",
+    "message": "Ви ще не створили жодної колекції."
+  },
+  "empty_column.collections.featured_in": {
+    "source": "You have not been added to any collections yet.",
+    "message": "Вас ще не додано до жодної колекції."
+  },
+  "empty_column.collections.featured_in_undiscoverable": {
+    "source": "In order for people to add you to collections, you need to allow featuring in discovery experiences from <link>Preferences > Privacy and reach</link>",
+    "message": "Щоб інші могли додавати вас до колекцій, дозвольте показувати ваш обліковий запис у рекомендаціях у розділі <link>Налаштування → Конфіденційність і охоплення</link>."
+  },
+  "empty_column.disabled_feed": {
+    "source": "This feed has been disabled by your server administrators.",
+    "message": "Адміністратори вашого сервера вимкнули цю стрічку."
+  },
+  "empty_state.no_results": {
+    "source": "No results",
+    "message": "Нічого не знайдено"
+  },
+  "error.no_hashtag_feed_access": {
+    "source": "Join or log in to view and follow this hashtag.",
+    "message": "Зареєструйтеся або ввійдіть, щоб переглядати цей хештеґ і підписатися на нього."
+  },
+  "featured_carousel.current": {
+    "source": "<sr>Post</sr> {current, number} / {max, number}",
+    "message": "<sr>Допис</sr> {current, number} з {max, number}"
+  },
+  "featured_carousel.header": {
+    "source": "{count, plural, one {Pinned Post} other {Pinned Posts}}",
+    "message": "{count, plural, one {Закріплений допис} other {Закріплені дописи}}"
+  },
+  "featured_carousel.slide": {
+    "source": "Post {current, number} of {max, number}",
+    "message": "Допис {current, number} з {max, number}"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "featured_tags.suggestions": {
+    "source": "Lately you’ve posted about {items}. Add these as featured hashtags?",
+    "message": "Ви нещодавно писали про {items}. Додати ці хештеґи до вибраних?"
+  },
+  "featured_tags.suggestions.add": {
+    "source": "Add",
+    "message": "Додати"
+  },
+  "featured_tags.suggestions.added": {
+    "source": "Manage your featured hashtags at any time under <link>Edit Profile > Featured hashtags</link>.",
+    "message": "Керувати вибраними хештеґами можна будь-коли в розділі <link>Редагувати профіль → Вибрані хештеґи</link>."
+  },
+  "featured_tags.suggestions.dismiss": {
+    "source": "No thanks",
+    "message": "Ні, дякую"
+  },
+  "followers.hide_other_followers": {
+    "source": "This user has chosen to not make their other followers visible",
+    "message": "Цей користувач вирішив приховати решту своїх підписників."
+  },
+  "followers.title": {
+    "source": "Following {name}",
+    "message": "Підписники {name}"
+  },
+  "following.hide_other_following": {
+    "source": "This user has chosen to not make the rest of who they follow visible",
+    "message": "Цей користувач вирішив приховати решту облікових записів, на які він підписаний."
+  },
+  "following.title": {
+    "source": "Followed by {name}",
+    "message": "Підписки {name}"
+  },
+  "form_error.blank": {
+    "source": "Field cannot be blank.",
+    "message": "Поле не може бути порожнім."
+  },
+  "form_field.optional": {
+    "source": "(optional)",
+    "message": "(необов’язково)"
+  },
+  "hashtag.browse": {
+    "source": "Browse posts in #{hashtag}",
+    "message": "Переглянути дописи з хештеґом #{hashtag}"
+  },
+  "hashtag.browse_from_account": {
+    "source": "Browse posts from @{name} in #{hashtag}",
+    "message": "Переглянути дописи від @{name} з хештеґом #{hashtag}"
+  },
+  "hashtag.feature": {
+    "source": "Feature on profile",
+    "message": "Додати до вибраного в профілі"
+  },
+  "hashtag.unfeature": {
+    "source": "Don't feature on profile",
+    "message": "Прибрати з вибраного у профілі"
+  },
+  "ignore_notifications_modal.bots_title": {
+    "source": "Ignore notifications from bots?",
+    "message": "Ігнорувати сповіщення від ботів?"
+  },
+  "interaction_modal.action_follow": {
+    "source": "To follow {name}, you need to sign into your account on whatever Mastodon server you use.",
+    "message": "Щоб підписатися на {name}, увійдіть у свій обліковий запис на сервері Mastodon, яким ви користуєтеся."
+  },
+  "keyboard_shortcuts.direct": {
+    "source": "Open private mentions column",
+    "message": "Відкрити стовпець приватних згадок"
+  },
+  "keyboard_shortcuts.explore": {
+    "source": "Open trending timeline",
+    "message": "Відкрити стрічку популярного"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.backspace": {
+    "source": "Backspace",
+    "message": "Backspace"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Enter"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "keyboard_shortcuts.keys.page_down": {
+    "source": "Page Down",
+    "message": "Page Down"
+  },
+  "keyboard_shortcuts.keys.page_up": {
+    "source": "Page Up",
+    "message": "Page Up"
+  },
+  "keyboard_shortcuts.top": {
+    "source": "Move to top of list",
+    "message": "Перейти на початок списку"
+  },
+  "keyboard_shortcuts.translate": {
+    "source": "Translate a post",
+    "message": "Перекласти допис"
+  },
+  "limited_account_hint.title": {
+    "source": "This profile or server has been hidden by the moderators of {domain}.",
+    "message": "Модератори {domain} приховали цей профіль або сервер."
+  },
+  "lists.list_members_count": {
+    "source": "{count, plural, one {# member} other {# members}}",
+    "message": "{count, plural, one {# учасник} few {# учасники} many {# учасників} other {# учасника}}"
+  },
+  "navigation_bar.collections": {
+    "source": "Collections",
+    "message": "Колекції"
+  },
+  "navigation_bar.main": {
+    "source": "Main",
+    "message": "Основне"
+  },
+  "notification.added_to_collection": {
+    "source": "{name} added you to a collection",
+    "message": "{name} додав(-ла) вас до колекції"
+  },
+  "notification.collection_update": {
+    "source": "{name} edited a collection you’re in",
+    "message": "{name} відредагував(-ла) колекцію, до якої вас додано"
+  },
+  "notifications.column_settings.collections": {
+    "source": "Collections:",
+    "message": "Колекції:"
+  },
+  "notifications.filter.collections": {
+    "source": "Collections",
+    "message": "Колекції"
+  },
+  "notifications.policy.filter_bots_hint": {
+    "source": "Accounts marked as automated",
+    "message": "Облікові записи, позначені як автоматизовані"
+  },
+  "notifications.policy.filter_bots_title": {
+    "source": "Bots",
+    "message": "Боти"
+  },
+  "onboarding.follows.next": {
+    "source": "Next: Setup your profile",
+    "message": "Далі: налаштуйте профіль"
+  },
+  "onboarding.profile.finish": {
+    "source": "Finish",
+    "message": "Завершити"
+  },
+  "privacy.quote.anyone": {
+    "source": "{visibility}, quotes allowed",
+    "message": "{visibility}, цитування дозволено"
+  },
+  "report.category.title_account": {
+    "source": "Tell us what's going on with this profile",
+    "message": "Розкажіть, що не так із цим профілем"
+  },
+  "report.category.title_collection": {
+    "source": "Tell us what's going on with this collection",
+    "message": "Розкажіть, що не так із цією колекцією"
+  },
+  "report.category.title_status": {
+    "source": "Tell us what's going on with this post",
+    "message": "Розкажіть, що не так із цим дописом"
+  },
+  "report.submission_error": {
+    "source": "Report could not be submitted",
+    "message": "Не вдалося надіслати скаргу"
+  },
+  "report.submission_error_details": {
+    "source": "Please check your network connection and try again later.",
+    "message": "Перевірте з’єднання з мережею та спробуйте ще раз пізніше."
+  },
+  "search_results.collections": {
+    "source": "Collections",
+    "message": "Колекції"
+  },
+  "server_banner.more_about_this_server": {
+    "source": "More about this server",
+    "message": "Докладніше про цей сервер"
+  },
+  "skip_links.hotkey": {
+    "source": "<span>Hotkey</span> {hotkey}",
+    "message": "<span>Клавіатурне скорочення</span> {hotkey}"
+  },
+  "skip_links.skip_to_content": {
+    "source": "Skip to main content",
+    "message": "Перейти до основного вмісту"
+  },
+  "skip_links.skip_to_navigation": {
+    "source": "Skip to main navigation",
+    "message": "Перейти до головного меню"
+  },
+  "status.cannot_edit": {
+    "source": "You are not allowed to edit this post",
+    "message": "Ви не можете редагувати цей допис"
+  },
+  "status.edited_x_times": {
+    "source": "Edited {count, plural, one {{count} time} other {{count} times}}",
+    "message": "Відредаговано {count, plural, one {# раз} few {# рази} many {# разів} other {# разу}}"
+  },
+  "status.not_quoted": {
+    "source": "You are not quoted in this post",
+    "message": "У цьому дописі вас не цитують"
+  },
+  "status.public_only": {
+    "source": "This post is private",
+    "message": "Цей допис приватний"
+  },
+  "status.title.with_attachments": {
+    "source": "{user} posted {attachmentCount, plural, one {an attachment} other {{attachmentCount} attachments}}",
+    "message": "{user} опублікував(-ла) {attachmentCount, plural, one {вкладення} few {# вкладення} many {# вкладень} other {# вкладення}}"
+  },
+  "tabs_bar.quick_links": {
+    "source": "Quick links",
+    "message": "Швидкі посилання"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.backspace": {
+    "source": "Backspace",
+    "message": "倒退鍵"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Enter"
+  },
+  "keyboard_shortcuts.keys.page_down": {
+    "source": "Page Down",
+    "message": "Page Down"
+  },
+  "keyboard_shortcuts.keys.page_up": {
+    "source": "Page Up",
+    "message": "Page Up"
+  },
+  "units.short.billion": {
+    "source": "{count}B",
+    "message": "{count} 十億"
+  },
+  "units.short.million": {
+    "source": "{count}M",
+    "message": "{count} 百萬"
+  },
+  "units.short.thousand": {
+    "source": "{count}K",
+    "message": "{count} 千"
+  }
+}

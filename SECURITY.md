@@ -9,9 +9,9 @@ belong with [the Mastodon project](https://github.com/mastodon/mastodon/security
 
 ## How this site is exposed
 
-Old Mastodon is static HTML and JavaScript. It has no server, stores nothing
-server-side, and talks only to the Mastodon server you sign in to. Your access
-token stays in that browser tab (`sessionStorage`). Almost all Mastodon security
+Old Mastodon is static HTML and JavaScript. It has no application server and
+sends your access token only to your signed-in Mastodon server. The token is
+stored in your browser. Almost all Mastodon security
 fixes are server-side (federation, authentication, SSRF, admin), so they protect
 you through **your server being up to date**, whichever interface you use here.
 
@@ -92,6 +92,25 @@ compare `dist/v4.3/meta.json` (or `dist/v4.7/packages.json`, `dist/v5/packages.j
 
 ## Known limits
 
-- There is no Content-Security-Policy, as GitHub Pages cannot send headers.
 - The dependency versions bundled into each old interface are pinned and are
   not routinely upgraded; `npm audit` covers the shared toolchain.
+
+## Content Security Policy
+
+The build adds an enforcing CSP meta tag to the picker, settings, OAuth callback
+and every client version. Scripts must come from the site's origin. Inline
+scripts, JavaScript `eval`, plugins, injected base URLs and native form
+submissions are blocked. The picker, settings and callback have no permission
+to make outbound API requests.
+
+Client pages allow HTTPS and WSS to reach user-selected Mastodon servers and
+their streaming hosts. HTTP and WS connections are limited to `localhost` and
+`127.0.0.1` for local servers. HTTPS images, media and iframes support remote
+attachments and embeds. The clients allow inline styles for legacy layouts, and
+versions with image OCR allow blob workers and WebAssembly compilation.
+
+The policy limits which code can execute in the page. The broad connection
+permissions mean that JavaScript already running on the site could send data
+to other HTTPS hosts. A self-host that controls its HTTP headers can add
+`Content-Security-Policy: frame-ancestors 'none'` to prevent other sites from
+embedding Old Mastodon. Browsers enforce that directive only in response headers.

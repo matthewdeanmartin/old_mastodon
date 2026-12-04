@@ -59,7 +59,8 @@ for(const version of Object.keys(counts)) {
   });
   test(`${version} preference order skips unsupported languages and matches a regional French locale`,async({page})=>{
     await page.addInitScript(()=>Object.defineProperty(navigator,'languages',{get:()=>['xx-ZZ','fr-CA','ru-RU']}));
-    await login(page,version,'fr');await home(page,version,'fr');
+    await login(page,version,'fr');
+    await expect(page.locator('html')).toHaveAttribute('lang','fr-CA');
   });
   test(`${version} a missing language asset falls back without losing the login`,async({page})=>{
     await login(page,version);await home(page,version,'ru');

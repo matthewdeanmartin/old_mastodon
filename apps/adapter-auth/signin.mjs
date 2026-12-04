@@ -26,7 +26,7 @@ const local = {
 const parse = text => { try { return JSON.parse(text || 'null'); } catch { return null; } };
 
 // The page every sign-in returns to (one address to register with a server).
-export const callbackUrl = () => new URL('../signed-in/', location.href).href;
+export const callbackUrl = () => globalThis.oldMastodonDesktopCallback ?? new URL('../signed-in/', location.href).href;
 
 // "Stay signed in on this browser": the person's choice, else the hosted copy's
 // default (`shared_sign_in` in old-mastodon.json), else on.

@@ -8,8 +8,12 @@ import { buildLocales, frontendRoot, loadAdapterCatalogs } from './locales.mjs';
 import { buildV0 } from './build-v0.mjs';
 import { buildV43 } from './build-v43.mjs';
 import { buildVite } from './build-v5.mjs';
+import { loadTranslationCampaign } from './translation-campaign.mjs';
+import { addContentSecurityPolicies } from './content-security-policy.mjs';
 const versions = JSON.parse(readFileSync('sources.json', 'utf8')).versions;
 const adapterCatalogs = loadAdapterCatalogs(Object.keys(versions));
+const adapterLanguages = Object.keys(adapterCatalogs.translations);
+const translationCampaign = loadTranslationCampaign();
 for (const version of Object.keys(versions)) {
   if (['v0', 'v4.3', 'v4.7', 'v5'].includes(version)) continue; // Built separately below.
   const out = `dist/${version}`;
@@ -37,7 +41,7 @@ for (const version of Object.keys(versions)) {
     cpSync('node_modules/emojione/assets/svg', `${out}/emoji`, {recursive:true});
     cpSync('node_modules/emojione/assets/png', `${out}/emoji`, {recursive:true});
   }
-  const localesPlugin=await buildLocales(version,out,adapterCatalogs);
+  const localesPlugin=await buildLocales(version,out,adapterCatalogs,translationCampaign);
   await build({ entryPoints: [`${app}/main.jsx`], bundle: true, outfile: `${out}/app.js`, loader: { '.js': 'jsx', '.svg':'file', '.png':'file', '.jpg':'file' }, assetNames:'assets/[name]-[hash]', define: { 'process.env.NODE_ENV': '"production"', 'process.env.CDN_HOST':JSON.stringify(`/old_mastodon/${version}`) }, minify: !process.env.OLD_MASTODON_DEBUG,
     keepNames: true,
     plugins: [localesPlugin, version === 'v1' ? v1Compat() : modernCompat(version)],
@@ -45,12 +49,16 @@ for (const version of Object.keys(versions)) {
   writeFileSync(`${out}/index.html`, readFileSync(`${app}/index.html`, 'utf8').replaceAll('href="./style', 'href="./styles/style'));
   console.log(`Built ${version} (${versions[version].tag})`);
 }
-await buildV0();
-await buildV43();
+await buildV0(adapterLanguages);
+await buildV43(translationCampaign);
 buildVite('v4.7');
 buildVite('v5');
 cpSync('LICENSE', 'dist/LICENSE');
 cpSync('site/index.html', 'dist/index.html');
+for (const asset of ['install.js', 'app.webmanifest']) cpSync(`site/${asset}`, `dist/${asset}`);
+for (const icon of ['android-chrome-192x192.png', 'android-chrome-512x512.png', 'apple-touch-icon-180x180.png']) {
+  cpSync(`upstream/v4/app/javascript/icons/${icon}`, `dist/${icon}`);
+}
 cpSync('site/picker.css', 'dist/picker.css');
 // Push notifications: one service worker for the whole site (apps/adapter-push).
 cpSync('site/push-sw.js', 'dist/push-sw.js');
@@ -61,13 +69,17 @@ cpSync('site/signed-in', 'dist/signed-in', { recursive: true });
 // Client settings (site/settings): the page, and its script bundled with the shared modules it uses.
 mkdirSync('dist/settings', { recursive: true });
 cpSync('site/settings/index.html', 'dist/settings/index.html');
+cpSync('site/settings/settings.css', 'dist/settings/settings.css');
 // Every interface language any version has (its own catalogs), for the language choice.
 const interfaceLanguages = new Set();
 for (const version of Object.keys(versions).filter(version => version !== 'v0')) {
   const dir = `${frontendRoot(version)}/mastodon/locales`;
   for (const file of readdirSync(dir)) if (file.endsWith('.json') && file !== 'defaultMessages.json' && !file.startsWith('whitelist_')) interfaceLanguages.add(file.slice(0, -5));
 }
-await build({ entryPoints: ['site/settings/settings.mjs'], bundle: true, format: 'esm', outfile: 'dist/settings/settings.js', minify: true, target: 'es2022', loader: { '.json': 'json' }, define: { __OLD_MASTODON_LANGUAGES__: JSON.stringify([...interfaceLanguages].sort()) } });
+await build({ entryPoints: ['site/settings/settings.mjs'], bundle: true, format: 'esm', outfile: 'dist/settings/settings.js', minify: true, target: 'es2022', loader: { '.json': 'json' }, define: {
+  __OLD_MASTODON_LANGUAGES__: JSON.stringify([...interfaceLanguages].sort()),
+  __OLD_MASTODON_ADAPTER_LANGUAGES__: JSON.stringify(['en', ...adapterLanguages]),
+} });
 cpSync('site/previews', 'dist/previews', { recursive: true });
 // The landing page's elephant: the waving one from 4.x's empty screens, with
 // its light-theme ground shadow darkened for the dark page.
@@ -79,4 +91,5 @@ const siteLanguages={name:'site-languages',setup(builder) {
   builder.onLoad({filter:/.*/,namespace:'site-languages'},()=>({contents:`export default ${JSON.stringify(readdirSync('site/messages').filter(name=>name.endsWith('.json')).map(name=>name.slice(0,-5)).sort())};`,loader:'js'}));
 }};
 await build({entryPoints:['site/picker.js'],bundle:true,format:'esm',outfile:'dist/picker.js',minify:true,plugins:[siteLanguages]});
+addContentSecurityPolicies(Object.keys(versions));
 writeFileSync('dist/.nojekyll', '');

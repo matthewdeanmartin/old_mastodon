@@ -1,0 +1,32 @@
+{
+  "account.badges.bot": {
+    "source": "Bot",
+    "message": "בוט",
+    "reason": "Reused v4 translation for identical English text."
+  },
+  "compose_form.publish": {
+    "source": "Toot",
+    "message": "Kirim toot",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Reused v4 translation for identical English text."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up. {suggestions}",
+    "message": "Linimasa beranda Anda kosong! Ikuti lebih banyak orang agar kiriman mereka muncul di sini. {suggestions}",
+    "reason": "Reused v4 translation for identical English text."
+  },
+  "media_gallery.toggle_visible": {
+    "source": "{number, plural, one {Hide image} other {Hide images}}",
+    "message": "{number, plural, other {Sembunyikan gambar}}",
+    "reason": "Reused v4 translation for identical English text."
+  },
+  "navigation_bar.personal": {
+    "source": "Personal",
+    "message": "Pribadi",
+    "reason": "Reused v4.3 translation for identical English text."
+  }
+}

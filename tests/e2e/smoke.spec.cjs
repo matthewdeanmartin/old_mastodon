@@ -89,8 +89,8 @@ for (const [version, openSignOut] of Object.entries(signOut)) {
   });
 }
 
-// The local layout switch really changes 4.3, 4.7 and 5.0 to multi-column (they
-// need the initialPath the server used to send).
+// The layout chosen in Client settings really changes 4.3, 4.7 and 5.0 to
+// multi-column (they need the initialPath the server used to send).
 for (const version of ['v4.3', 'v4.7', 'v5']) {
   test(`@smoke ${version} switches to the multi-column layout`, async ({ page }) => {
     await page.setViewportSize({ width: 1400, height: 900 });
@@ -99,7 +99,9 @@ for (const version of ['v4.3', 'v4.7', 'v5']) {
     await page.getByRole('button', { name: 'Sign in', exact: true }).click();
     await page.getByRole('button', { name: /testuser/i }).click();
     await expect(ready[version](page)).toBeVisible();
-    await page.getByRole('button', { name: 'Use multi-column layout' }).first().click();
+    await page.goto('settings/?from=' + version);
+    await page.getByLabel('Layout').selectOption('advanced');
+    await page.goto(version + '/');
     await page.goto(page.url().split('#')[0] + '#/home');
     await page.reload();
     await expect(page.locator('body')).toHaveClass(/layout-multiple-columns/);
@@ -108,7 +110,7 @@ for (const version of ['v4.3', 'v4.7', 'v5']) {
     // 5.0 collapses its menu in multi-column mode; the footer line is inside it.
     const expand = page.getByRole('button', { name: 'Expand Menu' });
     if (await expand.count()) await expand.click();
-    await expect(page.getByRole('button', { name: 'Use single-column layout' }).first()).toBeAttached();
+    await expect(page.locator('.pages-version-links').getByRole('link', { name: 'Client settings' }).first()).toBeAttached();
   });
 }
 

@@ -8,10 +8,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Client settings: one page, linked from the landing page, to change appearance, layout, staying signed in and notifications for every version at any time, with a link to your server's own settings.
 - The landing page says who runs the site.
+- Client settings has Mastodon's website-only settings (reduce motion, confirm before boosting, deleting or unfollowing, alt text reminder, quick boosting, swiping, blurred previews, slow mode, image cropping, trends, hover cards, counts in timelines, emoji style), which no API exposes. Each changes only the versions that originally had it.
 
 ### Changed
 - Links to pages on your server show each version's original labels again, without the added "opens on your server" text.
 - The landing page introduction is shorter.
+- Each version's footer is now just Client settings and Other versions; the language and layout choices moved to Client settings, which also offers language.
+- The landing page is more compact, and the language list's first choice reads "Browser's language".
+- v2–v4 reduce motion only when your device asks for it, as 4.3 and later already did, instead of always.
 
 ## [0.3.0] - 2026-12-03
 ### Added

@@ -1,10 +1,9 @@
 {
   "description": "Mastodon hesabınızı eski bir Mastodon sürümünün web arayüzüyle kullanın.",
+  "managed_by": "Yöneten:",
   "page_title": "Old Mastodon: Mastodon’un eski görünümü",
   "settings_blurb": "Görünüm, düzen, oturumu açık tutma ve bildirimler, tüm sürümler için. Bu tarayıcıda saklanır.",
   "settings_link": "İstemci ayarları",
-  "tagline": "Mastodon hesabınızı eski bir Mastodon sürümünün web arayüzüyle kullanın.",
-  "how_it_works": "Bir sürüm seçin ve kendi Mastodon sunucunuzda oturum açın.",
   "pick_version": "Bir sürüm seçin",
   "v0_when": "2016 · Mastodon 0.1",
   "v0_what": "Çok sütunlu görünümden önce: 2016'nın orijinal sayfaları, kendi şablonları ve stilleriyle yeniden oluşturuldu.",
@@ -40,10 +39,8 @@
   "credits": "Mastodon’un açık kaynak koduyla oluşturulmuştur. Telif hakkı Mastodon’a katkıda bulunanlara aittir.",
   "project_links": "Proje bağlantıları",
   "language": "Dil",
-  "browser_language": "Tarayıcımla aynı",
-  "preview_hint": "Nasıl göründüğünü görmek için bir sürümün üzerine gelin.",
+  "browser_language": "Tarayıcı dili",
   "preview_caption": "{version}, uydurma örnek gönderilerle.",
   "guest_intro": "Sadece bakıyor musunuz? Giriş yapmadan mastodon.social'a göz atın:",
-  "guest_note": "(v1–v3 her zaman hesap gerektirir.)",
-  "who_manages": "Bunu kim yönetiyor?"
+  "guest_note": "(v1–v3 her zaman hesap gerektirir.)"
 }

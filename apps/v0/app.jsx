@@ -61,8 +61,8 @@ export const Logo = ({ dim }) => (
 // This site's own line, shown in each footer.
 const VersionLinks = () => (
   <span className="pages-version-links">
-    Old Mastodon: <a href="../">{t('old_mastodon.footer.other_versions')}</a>
-    {' · '}<a href="https://github.com/matthewdeanmartin/old_mastodon" rel="noopener noreferrer" target="_blank">{t('old_mastodon.footer.source')}</a>
+    Old Mastodon: <a href="../settings/?from=v0">{t('old_mastodon.settings.title')}</a>
+    {' · '}<a href="../">{t('old_mastodon.footer.other_versions')}</a>
   </span>
 );
 

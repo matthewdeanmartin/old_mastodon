@@ -86,10 +86,10 @@ the calls once the mock is fixed. The owner will re-enable them.
 ## Layout on the sign-in screen (2026-12-03, uncommitted)
 
 v2–v5: apps/<v>/layout-select.jsx + apps/adapter-layout/layout.mjs. Choice kept
-in localStorage (old-mastodon:layout); a choice made at sign-in is written into
-that version's settings.pagesAdvancedLayout (what the footer switch reads), else
-the footer setting wins, else the version's default (multi-column v2–v4, single
-v4.3+). Footer unchanged. 3 English strings for Sol. Tests:
+in localStorage (old-mastodon:layout); when set it always wins and is written into
+that version's settings.pagesAdvancedLayout, else the version's default
+(multi-column v2–v4, single v4.3+). The footer switches are gone: layout and
+language are changed in Client settings. Tests:
 tests/e2e/layout-choice.spec.cjs. README has a short "Why it may not look like
 your usual Mastodon" section.
 
@@ -142,6 +142,26 @@ hostile-content.spec.cjs. Found a real XSS in v4.3 via hostile bios/fields;
 fixed with apps/adapter-safety/server-data.mjs at every version's boundary
 (api.js normalizeResponse v1–v4, server-defaults.js v4.3–v5, v0 api.js,
 session.js json()). Full run: 63 unit, 262 browser (~7 min).
+
+## Client settings and minimal footers (2026-12-03, uncommitted)
+
+site/settings (bundled to dist/settings/settings.js): Language (site-wide
+old-mastodon:locale; clears the per-version keys and reloads), Appearance,
+Layout, Stay signed in, Notifications, link to the server's settings. Every
+version's footer is now just "Old Mastodon: Client settings · Other versions"
+(links ../settings/?from=<v>), plus the "language couldn't be loaded" notice
+when that happens; the layout-switch.jsx files were deleted. The sign-in screens
+keep their Language/Layout/Appearance choices. The page shows the language of
+the version it was opened from.
+
+Mastodon's website-only settings: apps/adapter-settings/web-settings.mjs lists
+them (id, versions that read it, meta key if different, options). Stored in
+localStorage 'old-mastodon:web-settings' only when chosen; each main.jsx spreads
+webSettings('<v>') over its initial-state meta (4.3+ also uses it for the
+reduce-motion classes). Nothing chosen = the version's own value. Client
+settings lists only the version's settings when opened with ?from=<v>. Strings:
+old_mastodon.web.* in all 27 catalogs. Tests: tests/unit/web-settings.test.mjs,
+the last test in tests/e2e/client-settings.spec.cjs.
 
 ## Hosted mode (2026-12-03, uncommitted)
 

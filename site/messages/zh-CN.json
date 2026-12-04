@@ -1,10 +1,9 @@
 {
   "description": "用你的 Mastodon 账号体验早期版本的网页界面。",
+  "managed_by": "维护者：",
   "page_title": "Old Mastodon：Mastodon 从前的样子",
   "settings_blurb": "外观、布局、保持登录和通知，适用于所有版本。保存在此浏览器中。",
   "settings_link": "客户端设置",
-  "tagline": "用你的 Mastodon 账号体验早期版本的网页界面。",
-  "how_it_works": "选一个版本，然后登录自己的 Mastodon 服务器。",
   "pick_version": "选择版本",
   "v0_when": "2016 · Mastodon 0.1",
   "v0_what": "多栏界面之前：2016 年的原始页面，依据当年的模板和样式重建。",
@@ -40,10 +39,8 @@
   "credits": "本站基于 Mastodon 的开源代码。版权归 Mastodon 的贡献者所有。",
   "project_links": "项目链接",
   "language": "语言",
-  "browser_language": "与浏览器设置相同",
-  "preview_hint": "将指针移到某个版本上，即可查看它的样子。",
+  "browser_language": "浏览器语言",
   "preview_caption": "{version}，使用虚构的示例嘟文。",
   "guest_intro": "只是看看？无需登录即可浏览 mastodon.social：",
-  "guest_note": "（v1–v3 始终需要账号。）",
-  "who_manages": "谁在维护这个网站？"
+  "guest_note": "（v1–v3 始终需要账号。）"
 }

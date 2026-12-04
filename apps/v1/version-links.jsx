@@ -1,8 +1,10 @@
 import React from 'react';
-import LanguageSelect from './language-select';
 import { t } from '../adapter-i18n/intl.mjs';
+import { languageError } from './locale';
 
-// One compact line in the original footer: this site's own controls.
+// One compact line in the original footer: Client settings (language, layout,
+// appearance...) and the other versions; and, if the chosen language couldn't be
+// loaded, the notice that says so.
 export default function VersionLinks() {
-  return <p className="pages-version-links"><strong>Old Mastodon</strong>:{' '}<a href="../">{t('old_mastodon.footer.other_versions')}</a>{' · '}<a href="https://github.com/matthewdeanmartin/old_mastodon" rel="noopener noreferrer" target="_blank">{t('old_mastodon.footer.source')}</a>{' · '}<LanguageSelect compact /></p>;
+  return <p className="pages-version-links"><strong>Old Mastodon</strong>:{' '}<a href="../settings/?from=v1">{t('old_mastodon.settings.title')}</a>{' · '}<a href="../">{t('old_mastodon.footer.other_versions')}</a>{languageError && <span role="status"> {t('old_mastodon.language.unavailable')} <button onClick={()=>location.reload()}>{t('old_mastodon.language.retry')}</button></span>}</p>;
 }

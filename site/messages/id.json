@@ -1,10 +1,9 @@
 {
   "description": "Gunakan akun Mastodon Anda dengan tampilan web dari versi Mastodon yang lebih lama.",
+  "managed_by": "Dikelola oleh",
   "page_title": "Old Mastodon: Mastodon seperti dulu",
   "settings_blurb": "Tampilan, tata letak, tetap masuk, dan notifikasi, untuk semua versi. Disimpan di peramban ini.",
   "settings_link": "Pengaturan klien",
-  "tagline": "Gunakan akun Mastodon Anda dengan tampilan web dari versi Mastodon yang lebih lama.",
-  "how_it_works": "Pilih versi dan masuk ke server Mastodon Anda sendiri.",
   "pick_version": "Pilih versi",
   "v0_when": "2016 · Mastodon 0.1",
   "v0_what": "Sebelum tampilan banyak kolom: halaman asli tahun 2016, dibangun ulang dari templat dan gayanya sendiri.",
@@ -40,10 +39,8 @@
   "credits": "Dibuat dari kode sumber terbuka Mastodon. Hak cipta dimiliki para kontributor Mastodon.",
   "project_links": "Tautan proyek",
   "language": "Bahasa",
-  "browser_language": "Sama seperti peramban saya",
-  "preview_hint": "Arahkan penunjuk ke sebuah versi untuk melihat tampilannya.",
+  "browser_language": "Bahasa peramban",
   "preview_caption": "{version}, dengan contoh kiriman rekaan.",
   "guest_intro": "Hanya ingin melihat-lihat? Jelajahi mastodon.social tanpa masuk:",
-  "guest_note": "(v1–v3 selalu memerlukan akun.)",
-  "who_manages": "Siapa pengelolanya?"
+  "guest_note": "(v1–v3 selalu memerlukan akun.)"
 }

@@ -7,16 +7,32 @@ import { LAYOUTS, chooseLayout, clearLayoutChoice, layoutChoice } from '../../ap
 import { setStaySignedIn, sharedSignIn, staySignedIn } from '../../apps/adapter-auth/signin.mjs';
 import { hostedConfig } from '../../apps/hosted/hosted.mjs';
 import { disablePush, pushSupported } from '../../apps/adapter-push/push.mjs';
+import { WEB_SETTINGS, chooseWebSetting, versionRange, webSettingChoice } from '../../apps/adapter-settings/web-settings.mjs';
 
 const VERSIONS = ['v0', 'v1', 'v2', 'v3', 'v4', 'v4.3', 'v4.7', 'v5'];
 const CATALOGS = ['ar', 'bn', 'de', 'en', 'es', 'es-AR', 'es-MX', 'fa', 'fr', 'hi', 'id', 'ja', 'ko', 'mr', 'pa', 'pt-BR', 'pt-PT', 'ru', 'ta', 'te', 'th', 'tr', 'ur', 'vi', 'zh-CN', 'zh-HK', 'zh-TW'];
 const RTL = ['ar', 'fa', 'ur'];
+// Every interface language any version has (collected by scripts/build.mjs).
+const LANGUAGES = typeof __OLD_MASTODON_LANGUAGES__ === 'undefined' ? [] : __OLD_MASTODON_LANGUAGES__;
+const nativeName = code => {
+  try { return new Intl.DisplayNames([code], { type: 'language' }).of(code) || code; } catch { return code; }
+};
+// What's chosen now: on the version you came from (its sign-in screen), else site-wide.
+const chosenLanguage = version => { try { return (version && localStorage.getItem(`old-mastodon:${version}:locale`)) || localStorage.getItem('old-mastodon:locale') || ''; } catch { return ''; } };
+// The site-wide choice wins over choices an older footer saved per version.
+function chooseSiteLanguage(code) {
+  try {
+    if (code) localStorage.setItem('old-mastodon:locale', code);
+    else localStorage.removeItem('old-mastodon:locale');
+    for (const version of VERSIONS) localStorage.removeItem(`old-mastodon:${version}:locale`);
+  } catch { /* Ignore. */ }
+  location.reload();
+}
 
-// The same language as the rest of the site: the saved choice, else the browser's.
-function language() {
-  let saved = '';
-  try { saved = localStorage.getItem('old-mastodon:locale') || ''; } catch { /* Ignore. */ }
-  for (const preference of [saved, ...(navigator.languages || [navigator.language])]) {
+// The same language as the version you came from (a choice made on its sign-in
+// screen), else the site-wide choice, else the browser's.
+function language(version) {
+  for (const preference of [chosenLanguage(version), ...(navigator.languages || [navigator.language])]) {
     const code = String(preference || '').replace(/_/g, '-').toLowerCase();
     if (!code) continue;
     const exact = CATALOGS.find(item => item.toLowerCase() === code);
@@ -51,15 +67,15 @@ async function notificationsOn() {
 }
 
 async function render() {
-  const code = language();
+  const from = new URLSearchParams(location.search).get('from');
+  const version = VERSIONS.includes(from) ? from : null;
+  const code = language(version);
   if (code !== 'en') setAdapterLocale(code, (await import(`../../apps/adapter-i18n/messages/${code}.json`)).default);
   document.documentElement.lang = code;
   document.documentElement.dir = RTL.includes(code) ? 'rtl' : 'ltr';
   document.title = t('old_mastodon.settings.title');
   await hostedConfig();
 
-  const from = new URLSearchParams(location.search).get('from');
-  const version = VERSIONS.includes(from) ? from : null;
   let tabSession = null;
   try { tabSession = version ? JSON.parse(sessionStorage.getItem(`old-mastodon:${version}:session`) || 'null') : null; } catch { /* Ignore. */ }
   const signedIn = tabSession?.token ? tabSession : sharedSignIn();
@@ -72,12 +88,24 @@ async function render() {
     element('h1', { text: t('old_mastodon.settings.title') }),
     element('p', { class: 'intro', text: t('old_mastodon.settings.intro') }),
 
+    // Interface language for every version: the same site-wide choice as the landing
+    // page's picker (each version shows its closest catalog, else English).
+    select(t('old_mastodon.language.label'), chosenLanguage(version), [['', t('old_mastodon.language.browser_preference')], ...LANGUAGES.map(code => [code, nativeName(code)]).sort((a, b) => a[1].localeCompare(b[1]))], chooseSiteLanguage),
+
     // Nothing chosen yet: each version uses its own default (dark for the old ones).
     appearance && select(t('old_mastodon.appearance.label'), appearance.chosen() || '', [['', t('old_mastodon.layout.original')], ...appearance.choices.map(choice => [choice, t(`old_mastodon.appearance.${choice}`)])], value => (value ? appearance.set(value) : appearance.clear())),
 
     element('div', { class: 'setting-group' },
       select(t('old_mastodon.layout.label'), layoutChoice() || '', [['', t('old_mastodon.layout.original')], ...LAYOUTS.map(layout => [layout, t(`old_mastodon.layout.${layout}`)])], value => (value ? chooseLayout(value) : clearLayoutChoice())),
       element('p', { class: 'hint', text: t('old_mastodon.settings.layout_scope') })),
+
+    // Mastodon's website-only settings (no API has them): the ones the version you
+    // came from read, else all of them. Each takes effect when a version next loads.
+    element('h2', { text: t('old_mastodon.web.title') }),
+    element('p', { class: 'hint', text: t('old_mastodon.web.intro') }),
+    ...WEB_SETTINGS.filter(setting => !version || setting.versions.includes(version)).map(setting => element('div', { class: 'setting-group' },
+      select(t(`old_mastodon.web.${setting.id}`), webSettingChoice(setting.id), [['', t('old_mastodon.layout.original')], ...setting.options.map(option => [option, t(option === 'true' ? 'old_mastodon.web.on' : option === 'false' ? 'old_mastodon.web.off' : `old_mastodon.web.${setting.id}.${option}`)])], value => chooseWebSetting(setting.id, value)),
+      element('p', { class: 'hint', text: t('old_mastodon.web.used_by', { versions: versionRange(setting.versions) }) }))),
 
     element('h2', { text: t('old_mastodon.settings.signing_in') }),
     element('p', { text: server ? t('old_mastodon.settings.signed_in_to', { server }) : t('old_mastodon.settings.not_signed_in') }),

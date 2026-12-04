@@ -1,6 +1,7 @@
 import LanguageSelect from './language-select';
 import AppearanceSelect from './appearance-select';
 import LayoutSelect from './layout-select';
+import { webSettings } from '../adapter-settings/web-settings.mjs';
 import { startLayout } from '../adapter-layout/layout.mjs';
 import {t} from '../adapter-i18n/intl.mjs';
 import { defaultServer } from '../hosted/hosted.mjs';
@@ -69,10 +70,11 @@ initializeLocale().then(() => {
   const assetBase = new URL('./',location.href.split('#')[0]).pathname.replace(/\/$/,'');
   const initial = {
     meta:{domain:new URL(session.origin).host,...(account ? {me:account.id,access_token:session.token} : {}),locale,streaming_api_base_url:session.origin,
-      advanced_layout:advanced,reduce_motion:true,auto_play_gif:pref('reading:autoplay:gifs',false),display_media:displayMedia,expand_spoilers:pref('reading:expand:spoilers',false),
+      advanced_layout:advanced,reduce_motion:matchMedia('(prefers-reduced-motion: reduce)').matches,auto_play_gif:pref('reading:autoplay:gifs',false),display_media:displayMedia,expand_spoilers:pref('reading:expand:spoilers',false),
       unfollow_modal:false,boost_modal:false,delete_modal:true,search_enabled:true,invites_enabled:false,
       repository:'matthewdeanmartin/old_mastodon',source_url:'https://github.com/matthewdeanmartin/old_mastodon',version:'4.0.15',
-      mascot:assetBase+'/images/elephant_ui_plane.svg',profile_directory:false,is_staff:false,use_blurhash:false,use_pending_items:false,trends:!account,timeline_preview:!!account || publicFeeds,crop_images:true,disable_swiping:false,title:'Old Mastodon v4'},
+      mascot:assetBase+'/images/elephant_ui_plane.svg',profile_directory:false,is_staff:false,use_blurhash:false,use_pending_items:false,trends:!account,timeline_preview:!!account || publicFeeds,crop_images:true,disable_swiping:false,title:'Old Mastodon v4',
+      ...webSettings('v4')},
     accounts:account ? {[account.id]:account} : {},
     media_attachments:{accept_content_types:['image/jpeg','image/png','image/gif','image/webp','video/mp4','video/webm','audio/mpeg']},
     compose:{default_privacy:pref('posting:default:visibility',account?.source?.privacy || 'public'),default_sensitive:pref('posting:default:sensitive',account?.source?.sensitive || false),default_language:pref('posting:default:language',account?.source?.language || locale)},

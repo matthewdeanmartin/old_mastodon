@@ -2,6 +2,7 @@ import LanguageSelect from './language-select';
 import AppearanceSelect from './appearance-select';
 import {t} from '../adapter-i18n/intl.mjs';
 import { defaultServer } from '../hosted/hosted.mjs';
+import { webSettings } from '../adapter-settings/web-settings.mjs';
 import { askForPush, enablePush, pushSupported } from '../adapter-push/push.mjs';
 import { setStaySignedIn, staySignedIn } from '../adapter-auth/signin.mjs';
 import {initializeLocale,locale,messages} from './locale';
@@ -60,7 +61,7 @@ initializeLocale().then(() => {
   let settings = {};
   try { settings = JSON.parse(localStorage.getItem(settingsKey()) || '{}'); } catch { /* Invalid local preferences use upstream defaults. */ }
   store.dispatch({type:'STORE_HYDRATE', state:fromJS({
-    meta:{me:account.id,access_token:session.token,locale,streaming_api_base_url:session.origin,auto_play_gif:pref('reading:autoplay:gifs',false)},
+    meta:{me:account.id,access_token:session.token,locale,streaming_api_base_url:session.origin,auto_play_gif:pref('reading:autoplay:gifs',false),...webSettings('v1')},
     accounts:{[account.id]:account},
     media_attachments:{accept_content_types:['image/jpeg','image/png','image/gif','image/webp','video/mp4','video/webm']},
     compose:{me:account.id,default_privacy:pref('posting:default:visibility',account.source?.privacy || 'public'),default_sensitive:pref('posting:default:sensitive',account.source?.sensitive || false)},

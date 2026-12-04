@@ -20,14 +20,20 @@ for (const version of ['v2','v3','v4']) {
     await page.reload();
     await expect(page.locator('.column-header').filter({hasText:'Local timeline'})).toBeVisible();
     await expect(page.getByText(text,{exact:true}).first()).toBeVisible();
-    await page.getByRole('link',{name:'Getting started',exact:true}).first().click();
-    await page.getByRole('button',{name:'Use single-column layout',exact:true}).click();
+    // Layout is chosen in Client settings (the footer links there).
+    const layout=async value=>{
+      const back=page.url();
+      await page.goto('settings/?from='+version);
+      await page.getByLabel('Layout').selectOption(value);
+      await page.goto(back);
+    };
+    await layout('single');
     await expect(page.locator('.navigation-panel')).toBeVisible();
     await expect(page.locator('.drawer')).toHaveCount(0);
     await page.locator('.navigation-panel').getByRole('link',{name:/Home$/}).click();
     await expect(page.getByText(text,{exact:true}).first()).toBeVisible();
     await page.screenshot({path:info.outputPath(`${version}-original-single.png`),fullPage:version !== 'v4',animations:'disabled'});
-    await page.getByRole('button',{name:'Use multi-column layout',exact:true}).click();
+    await layout('advanced');
     await expect(page.locator('.drawer')).toBeVisible();
     await page.setViewportSize({width:390,height:844});
     await expect(page.locator('.drawer')).toHaveCount(0);

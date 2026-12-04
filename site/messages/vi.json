@@ -1,10 +1,9 @@
 {
   "description": "Dùng tài khoản Mastodon của bạn với giao diện web của một phiên bản cũ hơn.",
+  "managed_by": "Quản lý bởi",
   "page_title": "Old Mastodon: Mastodon như ngày trước",
   "settings_blurb": "Giao diện, bố cục, duy trì đăng nhập và thông báo cho mọi phiên bản. Được lưu trong trình duyệt này.",
   "settings_link": "Cài đặt máy khách",
-  "tagline": "Dùng tài khoản Mastodon của bạn với giao diện web của một phiên bản cũ hơn.",
-  "how_it_works": "Chọn một phiên bản rồi đăng nhập trên máy chủ Mastodon của bạn.",
   "pick_version": "Chọn phiên bản",
   "v0_when": "2016 · Mastodon 0.1",
   "v0_what": "Trước giao diện nhiều cột: các trang gốc năm 2016, được dựng lại từ chính mẫu và kiểu dáng của chúng.",
@@ -40,10 +39,8 @@
   "credits": "Được xây dựng từ mã nguồn mở của Mastodon. Bản quyền thuộc về những người đóng góp cho Mastodon.",
   "project_links": "Liên kết dự án",
   "language": "Ngôn ngữ",
-  "browser_language": "Giống trình duyệt của tôi",
-  "preview_hint": "Trỏ vào một phiên bản để xem nó trông như thế nào.",
+  "browser_language": "Ngôn ngữ của trình duyệt",
   "preview_caption": "{version}, với các bài đăng mẫu được tạo ra.",
   "guest_intro": "Chỉ muốn xem thử? Duyệt mastodon.social mà không cần đăng nhập:",
-  "guest_note": "(v1–v3 luôn cần tài khoản.)",
-  "who_manages": "Ai quản lý trang này?"
+  "guest_note": "(v1–v3 luôn cần tài khoản.)"
 }

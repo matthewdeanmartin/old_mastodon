@@ -8,8 +8,9 @@ The maintainer notes that used to be in the README. For hosting your own copy, s
 All four versions mount their complete copied upstream applications, with their
 original composers, navigation, dialogs and styles. V2–v4 keep both their
 single-column and advanced (multi-column) layouts. Each version has its own
-adapters. Live streaming reconnects and falls back to polling. V2–v4 have a local
-layout switch in Getting started or the navigation footer. The server's own
+adapters. Live streaming reconnects and falls back to polling. Layout (v2–v5),
+language and appearance are chosen on the sign-in screen or in Client settings
+(site/settings), which every version's footer links to. The server's own
 advanced-web-interface checkbox does not control this client. See
 [layout and hardening notes](../ops/HARDENING.md). Security backports are listed in [SECURITY.md](../SECURITY.md).
 

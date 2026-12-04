@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync, cpSync, readFileSync, readdirSync, existsSync
 import { resolve } from 'node:path';
 import { v1Compat } from './v1-compat.mjs';
 import { modernCompat } from './modern-compat.mjs';
-import { buildLocales, loadAdapterCatalogs } from './locales.mjs';
+import { buildLocales, frontendRoot, loadAdapterCatalogs } from './locales.mjs';
 import { buildV0 } from './build-v0.mjs';
 import { buildV43 } from './build-v43.mjs';
 import { buildVite } from './build-v5.mjs';
@@ -61,7 +61,13 @@ cpSync('site/signed-in', 'dist/signed-in', { recursive: true });
 // Client settings (site/settings): the page, and its script bundled with the shared modules it uses.
 mkdirSync('dist/settings', { recursive: true });
 cpSync('site/settings/index.html', 'dist/settings/index.html');
-await build({ entryPoints: ['site/settings/settings.mjs'], bundle: true, format: 'esm', outfile: 'dist/settings/settings.js', minify: true, target: 'es2022', loader: { '.json': 'json' } });
+// Every interface language any version has (its own catalogs), for the language choice.
+const interfaceLanguages = new Set();
+for (const version of Object.keys(versions).filter(version => version !== 'v0')) {
+  const dir = `${frontendRoot(version)}/mastodon/locales`;
+  for (const file of readdirSync(dir)) if (file.endsWith('.json') && file !== 'defaultMessages.json' && !file.startsWith('whitelist_')) interfaceLanguages.add(file.slice(0, -5));
+}
+await build({ entryPoints: ['site/settings/settings.mjs'], bundle: true, format: 'esm', outfile: 'dist/settings/settings.js', minify: true, target: 'es2022', loader: { '.json': 'json' }, define: { __OLD_MASTODON_LANGUAGES__: JSON.stringify([...interfaceLanguages].sort()) } });
 cpSync('site/previews', 'dist/previews', { recursive: true });
 // The landing page's elephant: the waving one from 4.x's empty screens, with
 // its light-theme ground shadow darkened for the dark page.

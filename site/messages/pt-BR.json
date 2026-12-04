@@ -1,10 +1,9 @@
 {
   "description": "Use sua conta do Mastodon com a interface web de uma versão anterior.",
+  "managed_by": "Mantido por",
   "page_title": "Old Mastodon: o Mastodon como era antes",
   "settings_blurb": "Aparência, layout, continuar conectado e notificações, para todas as versões. Guardadas neste navegador.",
   "settings_link": "Configurações do cliente",
-  "tagline": "Use sua conta do Mastodon com a interface web de uma versão anterior.",
-  "how_it_works": "Escolha uma versão e entre no seu próprio servidor Mastodon.",
   "pick_version": "Escolha uma versão",
   "v0_when": "2016 · Mastodon 0.1",
   "v0_what": "Antes do layout de várias colunas: as páginas originais de 2016, reconstruídas a partir dos próprios modelos e estilos.",
@@ -40,10 +39,8 @@
   "credits": "Este site foi criado com o código aberto do Mastodon. Os direitos autorais pertencem a quem contribui com o Mastodon.",
   "project_links": "Links do projeto",
   "language": "Idioma",
-  "browser_language": "Igual ao meu navegador",
-  "preview_hint": "Aponte para uma versão para ver como ela é.",
+  "browser_language": "Idioma do navegador",
   "preview_caption": "{version}, com publicações de exemplo inventadas.",
   "guest_intro": "Só dando uma olhada? Navegue pelo mastodon.social sem entrar:",
-  "guest_note": "(v1–v3 sempre exigem uma conta.)",
-  "who_manages": "Quem mantém isto?"
+  "guest_note": "(v1–v3 sempre exigem uma conta.)"
 }

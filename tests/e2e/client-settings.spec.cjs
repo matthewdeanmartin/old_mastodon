@@ -56,3 +56,20 @@ test('it shows who is signed in, links to the server settings, and keeps "Stay s
   await page.goto('v2/?sign_in');
   await expect(page.getByLabel('Stay signed in on this browser')).not.toBeChecked();
 });
+
+test("Mastodon's website settings chosen there reach the versions that read them", async ({ page }) => {
+  await page.goto('settings/?from=v4.7');
+  // Only 4.7's own settings are listed when you come from 4.7.
+  await expect(page.getByLabel('Show confirmation dialog before unfollowing someone')).toHaveCount(0);
+  await page.getByLabel('Show confirmation dialog before boosting').selectOption('true');
+  await page.getByLabel('Emoji style').selectOption('native');
+  await page.goto('v4.7/');
+  await page.getByLabel('Your Mastodon server').fill(origin);
+  await page.getByRole('button', { name: 'Sign in', exact: true }).click();
+  await page.getByRole('button', { name: /testuser/i }).click();
+  await expect(page.locator('.compose-form textarea').last()).toBeVisible();
+  const meta = await page.evaluate(() => JSON.parse(document.getElementById('initial-state').textContent).meta);
+  expect(meta.boost_modal).toBe(true);
+  expect(meta.emoji_style).toBe('native');
+  expect(meta.delete_modal).toBe(true); // Not chosen: the version's own value.
+});

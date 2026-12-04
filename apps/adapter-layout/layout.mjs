@@ -1,11 +1,9 @@
-// The sign-in screen's Layout choice (Single column / Advanced, multi-column),
-// for v2–v5. Mastodon keeps "advanced web interface" as a server setting that no
-// API exposes, so it's chosen here and remembered in this browser for every
-// version. Each version's own footer switch (settings.pagesAdvancedLayout, per
-// version and account) keeps working; a choice made on the sign-in screen
-// overrides it for that sign-in.
+// Layout (Single column / Advanced, multi-column) for v2–v5. Mastodon keeps
+// "advanced web interface" as a server setting that no API exposes, so it's
+// chosen here instead: in Client settings, or on a version's sign-in screen.
+// The choice is kept in this browser and used by every version; with none, each
+// version uses its own original default.
 const KEY = 'old-mastodon:layout';
-const CHOSEN_KEY = 'old-mastodon:layout-chosen';
 export const LAYOUTS = ['single', 'advanced'];
 
 export function layoutChoice() {
@@ -15,29 +13,35 @@ export function layoutChoice() {
   } catch { return null; }
 }
 
-// Back to each version's original default (Client settings' "Each version's
-// original" option). Versions keep any layout their own footer switch saved.
-export function clearLayoutChoice() {
-  try { localStorage.removeItem(KEY); sessionStorage.removeItem(CHOSEN_KEY); } catch { /* Ignore. */ }
-}
-
-// From the sign-in screen's select: remember it, and apply it at this sign-in.
 export function chooseLayout(value) {
   if (!LAYOUTS.includes(value)) return;
   try { localStorage.setItem(KEY, value); } catch { /* This tab only. */ }
-  try { sessionStorage.setItem(CHOSEN_KEY, '1'); } catch { /* Ignore. */ }
+}
+
+// Back to each version's original default: also forgets the layout written into
+// each version's saved settings (old-mastodon:<v>:settings:<server>:<account>).
+export function clearLayoutChoice() {
+  try {
+    localStorage.removeItem(KEY);
+    for (let i = localStorage.length - 1; i >= 0; i -= 1) {
+      const key = localStorage.key(i);
+      if (!/^old-mastodon:[^:]+:settings:/.test(key)) continue;
+      const settings = JSON.parse(localStorage.getItem(key) || '{}');
+      if (!('pagesAdvancedLayout' in settings)) continue;
+      delete settings.pagesAdvancedLayout;
+      localStorage.setItem(key, JSON.stringify(settings));
+    }
+  } catch { /* Ignore. */ }
 }
 
 // At start-up, with the version's saved settings: whether to use the advanced
-// (multi-column) layout. Writes the result into settings.pagesAdvancedLayout
-// (which the footer switch reads) and returns { advanced, changed }; save the
-// settings when `changed`.
+// (multi-column) layout. The browser-wide choice wins; it is also written into
+// settings.pagesAdvancedLayout (which the original app reads). Returns
+// { advanced, changed }; save the settings when `changed`.
 export function startLayout(settings, versionDefaultAdvanced) {
   const choice = layoutChoice();
   let changed = false;
-  let chosenNow = false;
-  try { chosenNow = sessionStorage.getItem(CHOSEN_KEY) === '1'; sessionStorage.removeItem(CHOSEN_KEY); } catch { /* Ignore. */ }
-  if (choice && (chosenNow || typeof settings.pagesAdvancedLayout !== 'boolean')) {
+  if (choice) {
     const advanced = choice === 'advanced';
     changed = settings.pagesAdvancedLayout !== advanced;
     settings.pagesAdvancedLayout = advanced;

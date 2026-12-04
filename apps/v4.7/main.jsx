@@ -16,6 +16,7 @@ import { setStaySignedIn, staySignedIn } from '../adapter-auth/signin.mjs';
 import LanguageSelect from './language-select';
 import AppearanceSelect from './appearance-select';
 import LayoutSelect from './layout-select';
+import { webSettings } from '../adapter-settings/web-settings.mjs';
 import { startLayout } from '../adapter-layout/layout.mjs';
 import { initializeLocale, locale } from './locale';
 import { startServerLinks } from './server-links';
@@ -96,7 +97,9 @@ async function start(session) {
   if (layout.changed) { try { localStorage.setItem(settingsKey(), JSON.stringify(settings)); } catch { /* This tab only. */ } }
   const advanced = layout.advanced;
   const timelines = instance?.configuration?.timelines_access ?? {};
-  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Mastodon's website-only settings chosen in Client settings (no API has them).
+  const web = webSettings('v4.7');
+  const reduceMotion = web.reduce_motion ?? matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Mastodon's own HTTP clients have no base URL; point them at the server.
   axios.defaults.baseURL = session.origin;
@@ -142,6 +145,7 @@ async function start(session) {
       terms_of_service_enabled: false,
       emoji_style: 'auto',
       wrapstodon: null,
+      ...web,
     },
     accounts: account ? { [account.id]: account } : {},
     compose: {

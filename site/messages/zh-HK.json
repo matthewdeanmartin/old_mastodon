@@ -1,10 +1,9 @@
 {
   "description": "使用你的 Mastodon 帳戶體驗舊版網頁介面。",
+  "managed_by": "維護者：",
   "page_title": "Old Mastodon：Mastodon 從前的模樣",
   "settings_blurb": "外觀、版面、保持登入和通知，適用於所有版本。儲存在此瀏覽器中。",
   "settings_link": "用戶端設定",
-  "tagline": "使用你的 Mastodon 帳戶體驗舊版網頁介面。",
-  "how_it_works": "選擇版本，然後登入自己的 Mastodon 伺服器。",
   "pick_version": "選擇版本",
   "v0_when": "2016 · Mastodon 0.1",
   "v0_what": "多欄介面之前：2016 年的原始頁面，依據當年的範本和樣式重建。",
@@ -40,10 +39,8 @@
   "credits": "本站基於 Mastodon 的開放源碼。版權屬於 Mastodon 的貢獻者。",
   "project_links": "項目連結",
   "language": "語言",
-  "browser_language": "與瀏覽器設定相同",
-  "preview_hint": "將滑鼠指標移到某個版本上，即可查看它的樣子。",
+  "browser_language": "瀏覽器語言",
   "preview_caption": "{version}，使用虛構的範例嘟文。",
   "guest_intro": "只是看看？不用登入即可瀏覽 mastodon.social：",
-  "guest_note": "（v1–v3 一直都需要帳戶。）",
-  "who_manages": "誰在維護這個網站？"
+  "guest_note": "（v1–v3 一直都需要帳戶。）"
 }

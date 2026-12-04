@@ -1,5 +1,5 @@
 // Layout on the sign-in screen (v2–v5): Single column / Advanced (multi-column),
-// remembered for every version; each version's footer switch still works.
+// remembered for every version, and changed later in Client settings.
 const { test, expect } = require('@playwright/test');
 const origin = 'http://127.0.0.1:3199';
 
@@ -10,8 +10,8 @@ async function signIn(page, version, layout) {
   await page.getByRole('button', { name: 'Sign in', exact: true }).click();
   await page.getByRole('button', { name: /testuser/i }).click();
 }
-// The footer link names the layout you'd switch *to*.
-const footer = page => page.getByRole('button', { name: /^Use (multi|single)-column layout$/ }).first();
+// v2–v4: single column has the navigation panel; multi-column has the drawer.
+const single = async page => { await expect(page.locator('.navigation-panel')).toBeVisible(); await expect(page.locator('.drawer')).toHaveCount(0); };
 
 test('each version offers its own original default', async ({ page }) => {
   for (const [version, expected] of [['v2', 'advanced'], ['v4', 'advanced'], ['v4.3', 'single'], ['v5', 'single']]) {
@@ -32,19 +32,21 @@ test('choosing Advanced at sign-in opens 4.7 in the multi-column layout', async 
 });
 
 test('choosing Single column at sign-in opens v2 single-column, and the choice carries to other versions', async ({ page }) => {
+  await page.setViewportSize({ width: 1400, height: 900 });
   await signIn(page, 'v2', 'single');
-  await expect(footer(page)).toHaveText('Use multi-column layout');
+  await single(page);
   // Another version (already signed in: one sign-in for the whole site) uses the same choice.
   await page.goto('v3/');
-  await expect(footer(page)).toHaveText('Use multi-column layout');
+  await single(page);
 });
 
-test('the footer switch still changes the layout afterwards, and it sticks', async ({ page }) => {
+test('Client settings (linked from the footer) changes the layout afterwards, and it sticks', async ({ page }) => {
   await page.setViewportSize({ width: 1400, height: 900 });
   await signIn(page, 'v4.7', 'single');
   await expect(page.locator('body')).not.toHaveClass(/layout-multiple-columns/);
-  await footer(page).click();
-  await expect(footer(page)).toHaveText('Use single-column layout');
+  await page.locator('.pages-version-links').getByRole('link', { name: 'Client settings' }).click();
+  await page.getByLabel('Layout').selectOption('advanced');
+  await page.getByRole('link', { name: 'Back to Old Mastodon v4.7' }).click();
   // 4.3+ rebuild into columns when loaded on a timeline (as in smoke.spec.cjs).
   await page.goto(page.url().split('#')[0] + '#/home');
   await page.reload();

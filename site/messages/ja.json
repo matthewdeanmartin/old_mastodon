@@ -1,10 +1,9 @@
 {
   "description": "以前のバージョンのウェブ画面で、お使いの Mastodon アカウントを使えます。",
+  "managed_by": "運営:",
   "page_title": "Old Mastodon：昔の見た目で使う Mastodon",
   "settings_blurb": "外観、レイアウト、ログイン状態の保持、通知を全バージョン共通で。このブラウザに保存されます。",
   "settings_link": "クライアント設定",
-  "tagline": "以前のバージョンのウェブ画面で、お使いの Mastodon アカウントを使えます。",
-  "how_it_works": "バージョンを選び、ご利用の Mastodon サーバーでログインしてください。",
   "pick_version": "バージョンを選ぶ",
   "v0_when": "2016 · Mastodon 0.1",
   "v0_what": "マルチカラム表示より前：2016年当時のオリジナルのページを、当時のテンプレートとスタイルから再現。",
@@ -40,10 +39,8 @@
   "credits": "Mastodon のオープンソースコードをもとに作られています。著作権は Mastodon の貢献者に帰属します。",
   "project_links": "プロジェクトのリンク",
   "language": "言語",
-  "browser_language": "ブラウザーと同じ",
-  "preview_hint": "バージョンにポインターを合わせると、見た目を確認できます。",
+  "browser_language": "ブラウザの言語",
   "preview_caption": "{version}（架空の投稿例を表示）",
   "guest_intro": "ちょっと見てみたい？ ログインせずに mastodon.social を閲覧できます：",
-  "guest_note": "（v1〜v3 は常にアカウントが必要です。）",
-  "who_manages": "運営しているのは？"
+  "guest_note": "（v1〜v3 は常にアカウントが必要です。）"
 }

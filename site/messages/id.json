@@ -1,8 +1,10 @@
 {
   "description": "Gunakan akun Mastodon Anda dengan tampilan web dari versi Mastodon yang lebih lama.",
   "page_title": "Old Mastodon: Mastodon seperti dulu",
+  "settings_blurb": "Tampilan, tata letak, tetap masuk, dan notifikasi, untuk semua versi. Disimpan di peramban ini.",
+  "settings_link": "Pengaturan klien",
   "tagline": "Gunakan akun Mastodon Anda dengan tampilan web dari versi Mastodon yang lebih lama.",
-  "how_it_works": "Pilih versi dan masuk ke server Mastodon Anda sendiri. Kiriman, akun yang Anda ikuti, dan pengaturan tetap ada di server Anda. Tidak ada yang disimpan di sini.",
+  "how_it_works": "Pilih versi dan masuk ke server Mastodon Anda sendiri.",
   "pick_version": "Pilih versi",
   "v0_when": "2016 · Mastodon 0.1",
   "v0_what": "Sebelum tampilan banyak kolom: halaman asli tahun 2016, dibangun ulang dari templat dan gayanya sendiri.",
@@ -29,7 +31,7 @@
   "v5_what": "Desain terbaru Mastodon.",
   "v5_cta": "Buka v5",
   "good_to_know": "Yang perlu diketahui",
-  "tip_server_links": "Beberapa hal, seperti mengedit profil atau pengaturan akun, tetap dilakukan di server Anda. Tautannya bertuliskan “dibuka di server Anda”.",
+  "tip_server_links": "Beberapa hal, seperti menyunting profil atau pengaturan akun, tetap dilakukan di server Anda: tautan tersebut membuka halaman server Anda sendiri.",
   "tip_controls": "Untuk mengganti versi, mengubah tata letak, atau memilih bahasa tampilan, gunakan “Old Mastodon” di bagian bawah menu.",
   "tip_sign_out": "Anda masuk secara terpisah di setiap versi. Keluar hanya mengakhiri sesi di tab ini. Untuk mencabut akses sepenuhnya, buka pengaturan server Anda dan hapus “Old Mastodon” dari aplikasi yang diberi izin.",
   "affiliation": "Situs ini tidak berafiliasi dengan atau didukung oleh Mastodon GmbH maupun Mastodon Inc.",
@@ -42,5 +44,6 @@
   "preview_hint": "Arahkan penunjuk ke sebuah versi untuk melihat tampilannya.",
   "preview_caption": "{version}, dengan contoh kiriman rekaan.",
   "guest_intro": "Hanya ingin melihat-lihat? Jelajahi mastodon.social tanpa masuk:",
-  "guest_note": "(v1–v3 selalu memerlukan akun.)"
+  "guest_note": "(v1–v3 selalu memerlukan akun.)",
+  "who_manages": "Siapa pengelolanya?"
 }

@@ -1,8 +1,10 @@
 {
   "description": "Use your Mastodon account with the web interface from an earlier version of Mastodon.",
   "page_title": "Old Mastodon: Mastodon the way it used to look",
+  "settings_blurb": "Appearance, layout, staying signed in and notifications, for every version. Kept in this browser.",
+  "settings_link": "Client settings",
   "tagline": "Use your Mastodon account with the web interface from an earlier version of Mastodon.",
-  "how_it_works": "Pick a version and sign in with your own Mastodon server. Your posts, follows and settings stay on your server; nothing is stored here.",
+  "how_it_works": "Pick a version and sign in with your own Mastodon server.",
   "pick_version": "Pick a version",
   "v0_when": "2016 · Mastodon 0.1",
   "v0_what": "Before the multi-column deck: the original 2016 pages, rebuilt from their own templates and styles.",
@@ -29,7 +31,7 @@
   "v5_what": "The newest Mastodon design.",
   "v5_cta": "Open v5",
   "good_to_know": "Good to know",
-  "tip_server_links": "Some things, like editing your profile or account settings, still happen on your server. Those links say “opens on your server”.",
+  "tip_server_links": "Some things, like editing your profile or account settings, still happen on your server: those links open your server's own pages.",
   "tip_controls": "To switch to another version, change the layout or pick a display language, use the “Old Mastodon” line at the bottom of the menu.",
   "tip_sign_out": "Each version signs in separately. Signing out only signs out this browser tab. To remove access completely, go to your server’s settings and remove “Old Mastodon” from your authorized apps.",
   "affiliation": "This site is not affiliated with or endorsed by Mastodon GmbH or Mastodon Inc.",
@@ -42,5 +44,6 @@
   "preview_hint": "Point at a version to see what it looks like.",
   "preview_caption": "{version}, with made-up example posts.",
   "guest_intro": "Just looking? Browse mastodon.social without signing in:",
-  "guest_note": "(v1–v3 always need an account.)"
+  "guest_note": "(v1–v3 always need an account.)",
+  "who_manages": "Who manages this?"
 }

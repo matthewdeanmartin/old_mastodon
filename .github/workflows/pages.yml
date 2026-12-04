@@ -55,6 +55,12 @@ jobs:
         env:
           SUITE: ${{ inputs.full && 'test:e2e' || 'test:smoke' }}
         run: npm run "$SUITE"
+      # The public copy isn't a hosted one: say so, so the hosted-mode check finds a
+      # file instead of a 404. (Self-hosted builds don't get this file; see
+      # docs/HOSTED_MODE.md.)
+      - name: Mark the public copy as not hosted
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: echo '{"hosted": false}' > dist/old-mastodon.json
       - uses: actions/upload-pages-artifact@v5.0.0
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:

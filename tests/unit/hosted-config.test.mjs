@@ -38,6 +38,14 @@ test('a valid config is used, with the documented defaults', async () => {
   assert.equal(defaultServer('mastodon.social'), 'example.social');
 });
 
+test('the public copy file {"hosted": false} means no hosted mode, without a warning', async () => {
+  let warned = false;
+  console.warn = () => { warned = true; };
+  const { hostedConfig } = await withConfig({ hosted: false });
+  assert.equal(await hostedConfig(), null);
+  assert.equal(warned, false);
+});
+
 test('no config file means no hosted mode', async () => {
   const { hostedConfig, defaultServer } = await withConfig('Not found', { status: 404 });
   assert.equal(await hostedConfig(), null);

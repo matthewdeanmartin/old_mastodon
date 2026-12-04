@@ -1,8 +1,10 @@
 {
   "description": "Use sua conta do Mastodon com a interface web de uma versão anterior.",
   "page_title": "Old Mastodon: o Mastodon como era antes",
+  "settings_blurb": "Aparência, layout, continuar conectado e notificações, para todas as versões. Guardadas neste navegador.",
+  "settings_link": "Configurações do cliente",
   "tagline": "Use sua conta do Mastodon com a interface web de uma versão anterior.",
-  "how_it_works": "Escolha uma versão e entre no seu próprio servidor Mastodon. Suas publicações, as contas que você segue e suas configurações ficam no seu servidor. Nada é armazenado aqui.",
+  "how_it_works": "Escolha uma versão e entre no seu próprio servidor Mastodon.",
   "pick_version": "Escolha uma versão",
   "v0_when": "2016 · Mastodon 0.1",
   "v0_what": "Antes do layout de várias colunas: as páginas originais de 2016, reconstruídas a partir dos próprios modelos e estilos.",
@@ -29,7 +31,7 @@
   "v5_what": "O visual mais recente do Mastodon.",
   "v5_cta": "Abrir v5",
   "good_to_know": "Bom saber",
-  "tip_server_links": "Algumas ações, como editar o perfil ou as configurações da conta, ainda são feitas no seu servidor. Esses links mostram «abre no seu servidor».",
+  "tip_server_links": "Algumas coisas, como editar seu perfil ou as configurações da conta, continuam no seu servidor: esses links abrem as páginas do próprio servidor.",
   "tip_controls": "Para mudar de versão, de layout ou de idioma de exibição, use a opção «Old Mastodon» no fim do menu.",
   "tip_sign_out": "Você entra separadamente em cada versão. Sair encerra a sessão só nesta aba. Para revogar o acesso por completo, abra as configurações do seu servidor e remova «Old Mastodon» dos aplicativos autorizados.",
   "affiliation": "Este site não é afiliado nem endossado pela Mastodon GmbH ou pela Mastodon Inc.",
@@ -42,5 +44,6 @@
   "preview_hint": "Aponte para uma versão para ver como ela é.",
   "preview_caption": "{version}, com publicações de exemplo inventadas.",
   "guest_intro": "Só dando uma olhada? Navegue pelo mastodon.social sem entrar:",
-  "guest_note": "(v1–v3 sempre exigem uma conta.)"
+  "guest_note": "(v1–v3 sempre exigem uma conta.)",
+  "who_manages": "Quem mantém isto?"
 }

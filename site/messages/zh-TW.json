@@ -1,8 +1,10 @@
 {
   "description": "使用你的 Mastodon 帳號體驗舊版的網頁介面。",
   "page_title": "Old Mastodon：Mastodon 從前的樣子",
+  "settings_blurb": "外觀、版面配置、保持登入和通知，適用於所有版本。儲存在此瀏覽器中。",
+  "settings_link": "用戶端設定",
   "tagline": "使用你的 Mastodon 帳號體驗舊版的網頁介面。",
-  "how_it_works": "選擇一個版本，然後登入自己的 Mastodon 伺服器。你的貼文、追蹤和設定都留在你的伺服器上，本站不會儲存這些內容。",
+  "how_it_works": "選擇一個版本，然後登入自己的 Mastodon 伺服器。",
   "pick_version": "選擇版本",
   "v0_when": "2016 · Mastodon 0.1",
   "v0_what": "多欄介面之前：2016 年的原始頁面，依據當年的範本和樣式重建。",
@@ -29,7 +31,7 @@
   "v5_what": "Mastodon 的最新設計。",
   "v5_cta": "開啟 v5",
   "good_to_know": "使用須知",
-  "tip_server_links": "編輯個人資料或更改帳號設定等操作，仍在你的伺服器上完成。這類連結會標明「在你的伺服器上開啟」。",
+  "tip_server_links": "有些事情，例如編輯個人檔案或帳號設定，仍在你的伺服器上進行：這些連結會開啟伺服器自己的頁面。",
   "tip_controls": "若要切換版本、變更版面配置或選擇顯示語言，請使用選單底部的「Old Mastodon」項目。",
   "tip_sign_out": "每個版本都需要個別登入。登出只會結束目前瀏覽器分頁的工作階段。若要完全撤銷存取權限，請在伺服器設定的已授權應用程式清單中移除「Old Mastodon」。",
   "affiliation": "本站與 Mastodon GmbH 或 Mastodon Inc. 無關，也未獲兩者認可。",
@@ -42,5 +44,6 @@
   "preview_hint": "將游標移到某個版本上，即可查看它的樣子。",
   "preview_caption": "{version}，使用虛構的範例嘟文。",
   "guest_intro": "只是看看？不用登入即可瀏覽 mastodon.social：",
-  "guest_note": "（v1–v3 一直都需要帳號。）"
+  "guest_note": "（v1–v3 一直都需要帳號。）",
+  "who_manages": "誰在維護這個網站？"
 }

@@ -147,7 +147,7 @@ class GettingStarted extends ImmutablePureComponent {
     if (!multiColumn) {
       navItems.push(
         <ColumnSubheading key='header-settings' text={intl.formatMessage(messages.settings_subheading)} />,
-        <ColumnLink key='preferences' icon='gears' text={intl.formatMessage(messages.preferences) + ' — ' + serverHint()} href={instanceUrl('/settings/preferences')} />,
+        <ColumnLink key='preferences' icon='gears' text={intl.formatMessage(messages.preferences)} href={instanceUrl('/settings/preferences')} />,
       );
 
       height += 34 + 48;

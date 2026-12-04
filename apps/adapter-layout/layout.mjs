@@ -15,6 +15,12 @@ export function layoutChoice() {
   } catch { return null; }
 }
 
+// Back to each version's original default (Client settings' "Each version's
+// original" option). Versions keep any layout their own footer switch saved.
+export function clearLayoutChoice() {
+  try { localStorage.removeItem(KEY); sessionStorage.removeItem(CHOSEN_KEY); } catch { /* Ignore. */ }
+}
+
 // From the sign-in screen's select: remember it, and apply it at this sign-in.
 export function chooseLayout(value) {
   if (!LAYOUTS.includes(value)) return;

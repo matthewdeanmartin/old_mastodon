@@ -42,3 +42,10 @@ nav { display:flex; flex-wrap:wrap; gap:24px; }
 @media(max-width:700px) { header { display:block; } .mascot { display:none; } }
 @media(prefers-reduced-motion:reduce) { .card, .card span:last-child::after { transition:none; } .card:hover, .card:focus-visible { transform:none; } }
 @media(max-width:520px) { main { padding:32px 20px; } .versions { grid-template-columns:1fr; } }
+/* Client settings: one prominent way in, from the landing page. */
+.settings-callout { display:flex; align-items:center; gap:18px; margin:-16px 0 40px; padding:18px 22px; border:2px solid #8c8dff; border-radius:14px; background:linear-gradient(135deg,#2f2b55,#262a35); color:inherit; text-decoration:none; box-shadow:0 6px 18px rgba(0,0,0,.2); transition:transform .15s ease, box-shadow .15s ease; }
+.settings-callout:hover, .settings-callout:focus-visible { transform:translateY(-2px); box-shadow:0 12px 28px rgba(0,0,0,.32); }
+.settings-callout__icon { flex:none; color:#b7c9ff; }
+.settings-callout__title { display:block; font-size:1.35rem; font-weight:800; color:#b7c9ff; }
+.settings-callout__text { display:block; color:#c5cddd; margin-top:2px; }
+@media(prefers-reduced-motion:reduce) { .settings-callout { transition:none; } .settings-callout:hover { transform:none; } }

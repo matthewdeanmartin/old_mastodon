@@ -34,6 +34,9 @@ async function load() {
   if (!response.ok) return null;
   try {
     const data = await response.json();
+    // The public GitHub Pages copy publishes {"hosted": false}, so the check
+    // finds a file (no 404 in the console) and quietly stays unhosted.
+    if (data?.hosted === false) return null;
     const server = serverOrigin(String(data?.server || ''));
     if (!server) throw new Error('"server" must be the https address of a Mastodon server');
     if (typeof data.client_id !== 'string' || !data.client_id) throw new Error('"client_id" is missing');

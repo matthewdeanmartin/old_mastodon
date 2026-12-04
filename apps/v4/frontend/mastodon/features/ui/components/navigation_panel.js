@@ -91,7 +91,7 @@ class NavigationPanel extends React.Component {
 
             <hr />
 
-            <ColumnLink transparent href={instanceUrl('/settings/preferences')} icon='cog' text={intl.formatMessage(messages.preferences) + ' — ' + serverHint()} />
+            <ColumnLink transparent href={instanceUrl('/settings/preferences')} icon='cog' text={intl.formatMessage(messages.preferences)} />
           </React.Fragment>
         )}
 

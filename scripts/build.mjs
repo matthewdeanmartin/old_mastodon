@@ -58,6 +58,10 @@ cpSync('site/push-sw.js', 'dist/push-sw.js');
 cpSync('site/appearance.js', 'dist/appearance.js');
 // The one page every sign-in returns to (apps/adapter-auth/signin.mjs).
 cpSync('site/signed-in', 'dist/signed-in', { recursive: true });
+// Client settings (site/settings): the page, and its script bundled with the shared modules it uses.
+mkdirSync('dist/settings', { recursive: true });
+cpSync('site/settings/index.html', 'dist/settings/index.html');
+await build({ entryPoints: ['site/settings/settings.mjs'], bundle: true, format: 'esm', outfile: 'dist/settings/settings.js', minify: true, target: 'es2022', loader: { '.json': 'json' } });
 cpSync('site/previews', 'dist/previews', { recursive: true });
 // The landing page's elephant: the waving one from 4.x's empty screens, with
 // its light-theme ground shadow darkened for the dark page.

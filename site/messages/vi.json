@@ -1,8 +1,10 @@
 {
   "description": "Dùng tài khoản Mastodon của bạn với giao diện web của một phiên bản cũ hơn.",
   "page_title": "Old Mastodon: Mastodon như ngày trước",
+  "settings_blurb": "Giao diện, bố cục, duy trì đăng nhập và thông báo cho mọi phiên bản. Được lưu trong trình duyệt này.",
+  "settings_link": "Cài đặt máy khách",
   "tagline": "Dùng tài khoản Mastodon của bạn với giao diện web của một phiên bản cũ hơn.",
-  "how_it_works": "Chọn một phiên bản rồi đăng nhập trên máy chủ Mastodon của bạn. Bài đăng, tài khoản bạn theo dõi và các thiết lập vẫn ở trên máy chủ của bạn. Trang này không lưu chúng.",
+  "how_it_works": "Chọn một phiên bản rồi đăng nhập trên máy chủ Mastodon của bạn.",
   "pick_version": "Chọn phiên bản",
   "v0_when": "2016 · Mastodon 0.1",
   "v0_what": "Trước giao diện nhiều cột: các trang gốc năm 2016, được dựng lại từ chính mẫu và kiểu dáng của chúng.",
@@ -29,7 +31,7 @@
   "v5_what": "Thiết kế mới nhất của Mastodon.",
   "v5_cta": "Mở v5",
   "good_to_know": "Thông tin cần biết",
-  "tip_server_links": "Một số việc như chỉnh sửa hồ sơ hoặc thiết lập tài khoản vẫn được thực hiện trên máy chủ của bạn. Các liên kết đó có ghi “mở trên máy chủ của bạn”.",
+  "tip_server_links": "Một số việc, như sửa hồ sơ hay cài đặt tài khoản, vẫn làm trên máy chủ của bạn: các liên kết đó mở trang của chính máy chủ.",
   "tip_controls": "Để đổi phiên bản, thay bố cục hoặc chọn ngôn ngữ hiển thị, hãy dùng mục “Old Mastodon” ở cuối menu.",
   "tip_sign_out": "Bạn đăng nhập riêng cho từng phiên bản. Đăng xuất chỉ kết thúc phiên trong thẻ trình duyệt này. Để thu hồi hoàn toàn quyền truy cập, hãy mở thiết lập trên máy chủ và xóa “Old Mastodon” khỏi danh sách ứng dụng được cấp quyền.",
   "affiliation": "Trang này không liên kết với Mastodon GmbH hay Mastodon Inc. và không được hai công ty này bảo trợ.",
@@ -42,5 +44,6 @@
   "preview_hint": "Trỏ vào một phiên bản để xem nó trông như thế nào.",
   "preview_caption": "{version}, với các bài đăng mẫu được tạo ra.",
   "guest_intro": "Chỉ muốn xem thử? Duyệt mastodon.social mà không cần đăng nhập:",
-  "guest_note": "(v1–v3 luôn cần tài khoản.)"
+  "guest_note": "(v1–v3 luôn cần tài khoản.)",
+  "who_manages": "Ai quản lý trang này?"
 }

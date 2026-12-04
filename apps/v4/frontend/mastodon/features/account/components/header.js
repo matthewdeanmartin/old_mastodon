@@ -224,8 +224,8 @@ class Header extends ImmutablePureComponent {
     }
 
     if (account.get('id') === me) {
-      menu.push({ text: intl.formatMessage(messages.edit_profile) + ' — ' + serverHint(), href: instanceUrl('/settings/profile') });
-      menu.push({ text: intl.formatMessage(messages.preferences) + ' — ' + serverHint(), href: instanceUrl('/settings/preferences') });
+      menu.push({ text: intl.formatMessage(messages.edit_profile), href: instanceUrl('/settings/profile') });
+      menu.push({ text: intl.formatMessage(messages.preferences), href: instanceUrl('/settings/preferences') });
       menu.push({ text: intl.formatMessage(messages.pins), to: '/pinned' });
       menu.push(null);
       menu.push({ text: intl.formatMessage(messages.follow_requests), to: '/follow_requests' });
@@ -280,7 +280,7 @@ class Header extends ImmutablePureComponent {
 
     if (account.get('id') !== me && (this.context.identity.permissions & PERMISSION_MANAGE_USERS) === PERMISSION_MANAGE_USERS) {
       menu.push(null);
-      menu.push({ text: intl.formatMessage(messages.admin_account, { name: account.get('username') }) + ' — ' + serverHint(), href: instanceUrl(`/admin/accounts/${account.get('id')}`) });
+      menu.push({ text: intl.formatMessage(messages.admin_account, { name: account.get('username') }), href: instanceUrl(`/admin/accounts/${account.get('id')}`) });
     }
 
     const content         = { __html: account.get('note_emojified') };

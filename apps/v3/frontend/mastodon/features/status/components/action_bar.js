@@ -251,8 +251,8 @@ class ActionBar extends React.PureComponent {
 
       if (isStaff) {
         menu.push(null);
-        menu.push({ text: intl.formatMessage(messages.admin_account, { name: status.getIn(['account', 'username']) }) + ' — ' + serverHint(), href: instanceUrl(`/admin/accounts/${status.getIn(['account', 'id'])}`) });
-        menu.push({ text: intl.formatMessage(messages.admin_status) + ' — ' + serverHint(), href: instanceUrl(`/admin/accounts/${status.getIn(['account', 'id'])}/statuses?id=${status.get('id')}`) });
+        menu.push({ text: intl.formatMessage(messages.admin_account, { name: status.getIn(['account', 'username']) }), href: instanceUrl(`/admin/accounts/${status.getIn(['account', 'id'])}`) });
+        menu.push({ text: intl.formatMessage(messages.admin_status), href: instanceUrl(`/admin/accounts/${status.getIn(['account', 'id'])}/statuses?id=${status.get('id')}`) });
       }
     }
 

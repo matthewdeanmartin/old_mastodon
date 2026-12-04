@@ -89,8 +89,8 @@ export default class GettingStarted extends ImmutablePureComponent {
           <ColumnSubheading text={intl.formatMessage(messages.navigation_subheading)} />
           {navItems}
           <ColumnSubheading text={intl.formatMessage(messages.settings_subheading)} />
-          <ColumnLink icon='book' text={intl.formatMessage(messages.info) + ' — ' + t('old_mastodon.server_link.hint')} href={instanceUrl('/about')} />
-          <ColumnLink icon='cog' text={intl.formatMessage(messages.preferences) + ' — ' + t('old_mastodon.server_link.hint')} href={instanceUrl('/settings/preferences')} />
+          <ColumnLink icon='book' text={intl.formatMessage(messages.info)} href={instanceUrl('/about')} />
+          <ColumnLink icon='cog' text={intl.formatMessage(messages.preferences)} href={instanceUrl('/settings/preferences')} />
           <ColumnLink icon='sign-out' text={intl.formatMessage(messages.sign_out)} href='#' onClick={event => { event.preventDefault(); logout(); }} method='delete' />
         </div>
 

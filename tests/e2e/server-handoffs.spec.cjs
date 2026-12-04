@@ -12,7 +12,7 @@ for (const version of ['v1','v2','v3','v4']) for (const host of ['127.0.0.1','lo
     await page.getByRole('button',{name:/testuser/i}).click();
     // The original Preferences link must point at the selected server.
     await expect(page.locator(`a[href="${origin}/settings/preferences"]`).first()).toBeAttached();
-    await expect(page.getByRole('link',{name:/Edit profile.*opens on your server/}).first()).toHaveAttribute('href',origin+'/settings/profile');
+    await expect(page.getByRole('link',{name:/^Edit profile/}).first()).toHaveAttribute('href',origin+'/settings/profile');
     const row=page.locator('.status').filter({hasText:text});
     await row.getByRole('button',{name:'More',exact:true}).click();
     await page.getByRole('button',{name:'Embed',exact:true}).click();
@@ -20,7 +20,7 @@ for (const version of ['v1','v2','v3','v4']) for (const host of ['127.0.0.1','lo
     await page.locator('.embed-modal').getByRole('button',{name:'Close',exact:true}).click();
     const notifications=page.locator('.column').filter({has:page.locator('.column-header').filter({hasText:'Notifications'})});
     await notifications.getByRole('button',{name:'Show settings',exact:true}).click();
-    await expect(notifications.getByRole('link',{name:/Push notifications and sounds.*opens on your server/})).toHaveAttribute('href',origin+'/settings/preferences/notifications');
+    await expect(notifications.getByRole('link',{name:/^Push notifications and sounds/})).toHaveAttribute('href',origin+'/settings/preferences/notifications');
     expect(privateRequests).toEqual([]);
   });
 }

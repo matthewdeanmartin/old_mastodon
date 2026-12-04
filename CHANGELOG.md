@@ -1,18 +1,20 @@
 # Changelog
+All notable changes to this project will be documented in this file.
 
-All notable changes to Old Mastodon are recorded here.
-
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
-The site has no tagged releases: GitHub Pages publishes whatever is pushed. The
-version numbers below are labels for each day's published state, reconstructed
-after the fact.
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+### Added
+- Client settings: one page, linked from the landing page, to change appearance, layout, staying signed in and notifications for every version at any time, with a link to your server's own settings.
+- The landing page says who runs the site.
+
+### Changed
+- Links to pages on your server show each version's original labels again, without the added "opens on your server" text.
+- The landing page introduction is shorter.
 
 ## [0.3.0] - 2026-12-03
-
 ### Added
-
 - Your Mastodon preferences now carry over: showing sensitive media, opening content warnings, GIF autoplay, and your default post visibility, sensitivity, language and quote setting.
 - Hosted mode: a Mastodon server's admin can host Old Mastodon for their users, with sign-in that skips the server address and the Authorize screen. Setup guide in docs/HOSTED_MODE.md.
 - Push notifications: tick "Send notifications to this browser" on the sign-in screen (v1–v5) to get notifications even with no tab open. Signing out turns them off.
@@ -23,47 +25,37 @@ after the fact.
 - The README explains which of your settings carry over from your server and which can't.
 
 ### Changed
-
 - Signing out in any version signs you out of all of them and revokes the sign-in on your server.
 - Signing in again no longer shows your server's Authorize screen each time: Old Mastodon reuses the app it registered with your server.
 
 ### Fixed
-
 - Typing something that isn't a server address on the sign-in screen showed a raw browser error instead of "use https".
 - v1's sign-in screen couldn't scroll, so on short windows its bottom links were out of reach.
 
 ### Security
-
 - A hostile server could run script in v4.3 through a profile bio or field, and script links survived in some places in v1 and v4.7. Every version now cleans everything a server sends before showing it.
 
 ## [0.2.0] - 2026-12-02
-
 ### Added
-
 - v0: Mastodon 0.1 from August 2016, rebuilt from its original pages: home timeline with posting, profiles, threads, followers and following, and its Edit profile page. It can be browsed without an account, has a link back to your home timeline, and opens hashtags and mentions inside the app.
 - v4.7 (Mastodon 4.7.7), the last 4.x: quote posts, collections and the Featured tab on profiles.
 - The landing page shows all eight versions in two rows, with a screenshot preview that pops up beside the card you point at, and Mastodon's waving elephant.
 
 ### Changed
-
 - v5 moved from Mastodon 5.0.0-beta.1 to the final 5.0.0.
 
 ### Fixed
-
 - YouTube and other embedded videos in link previews didn't play.
 - The "multi-column layout" switch had no effect in v4.3 and v5.
 - Missing loading and error pictures in v4.3 and v5.
 - Boost counts showed "NaN" on posts from servers that don't report quote counts.
 
 ### Security
-
 - Backported fixes from later Mastodon releases: a reply loop that could freeze the thread view in v2, emoji that could carry markup in v1 and v2, link-preview embed code reduced to a plain video frame in v1–v4, and a custom emoji that failed to load being requested endlessly in v4.7.
 - Libraries with known vulnerabilities updated within their versions: v4.3's dependencies, and v4.7's axios.
 
 ## [0.1.0] - 2026-12-01
-
 ### Added
-
 - A landing page to pick a version, with a screenshot of each, and a language picker that follows your browser.
 - v1 (Mastodon 1.6.1), v2 (2.9.4), v3 (3.5.19) and v4 (4.0.15): each the original interface of that release, working with today's Mastodon servers. Sign in with your own server; read timelines, post with content warnings and media, boost, favourite, follow, and use lists, search and notifications as each version did.
 - v4.3 (Mastodon 4.3.23), the big 2024 redesign, and v5 (Mastodon 5.0.0-beta.1).
@@ -73,6 +65,5 @@ after the fact.
 - Links to pages only your server can show (settings, admin) are labelled "opens on your server".
 
 ### Fixed
-
 - Posts didn't load in v5 when a server left out fields newer Mastodon versions always send.
 - In v4.3 and v5 the sign-out confirmation closed by itself before you could confirm.

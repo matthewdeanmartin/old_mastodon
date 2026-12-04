@@ -1,8 +1,10 @@
 {
   "description": "Usa a tua conta Mastodon com a interface web de uma versão anterior.",
   "page_title": "Old Mastodon: o Mastodon de outros tempos",
+  "settings_blurb": "Aspeto, esquema, manter sessão iniciada e notificações, para todas as versões. Guardadas neste navegador.",
+  "settings_link": "Definições do cliente",
   "tagline": "Usa a tua conta Mastodon com a interface web de uma versão anterior.",
-  "how_it_works": "Escolhe uma versão e inicia sessão no teu próprio servidor Mastodon. As tuas publicações, as contas que segues e as tuas definições ficam no teu servidor. Aqui não se guarda nada.",
+  "how_it_works": "Escolhe uma versão e inicia sessão no teu próprio servidor Mastodon.",
   "pick_version": "Escolhe uma versão",
   "v0_when": "2016 · Mastodon 0.1",
   "v0_what": "Antes da vista de várias colunas: as páginas originais de 2016, reconstruídas a partir dos seus próprios modelos e estilos.",
@@ -29,7 +31,7 @@
   "v5_what": "O aspeto mais recente do Mastodon.",
   "v5_cta": "Abrir v5",
   "good_to_know": "Convém saber",
-  "tip_server_links": "Algumas ações, como editar o perfil ou as definições da conta, continuam a ser feitas no teu servidor. Essas ligações têm a indicação «abre no teu servidor».",
+  "tip_server_links": "Algumas coisas, como editar o seu perfil ou as definições da conta, continuam no seu servidor: essas ligações abrem as páginas do próprio servidor.",
   "tip_controls": "Para mudar de versão, disposição ou idioma de apresentação, usa a opção «Old Mastodon» no fim do menu.",
   "tip_sign_out": "Cada versão tem um início de sessão separado. Terminar sessão só afeta este separador. Para retirar o acesso por completo, abre as definições do teu servidor e retira «Old Mastodon» das aplicações autorizadas.",
   "affiliation": "Este site não é afiliado nem apoiado pela Mastodon GmbH ou pela Mastodon Inc.",
@@ -42,5 +44,6 @@
   "preview_hint": "Aponta para uma versão para veres como é.",
   "preview_caption": "{version}, com publicações de exemplo fictícias.",
   "guest_intro": "Só queres espreitar? Explora o mastodon.social sem iniciar sessão:",
-  "guest_note": "(v1–v3 precisam sempre de uma conta.)"
+  "guest_note": "(v1–v3 precisam sempre de uma conta.)",
+  "who_manages": "Quem gere isto?"
 }

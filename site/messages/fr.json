@@ -1,8 +1,10 @@
 {
   "description": "Utilisez votre compte Mastodon avec l’interface web d’une ancienne version de Mastodon.",
   "page_title": "Old Mastodon : Mastodon comme autrefois",
+  "settings_blurb": "Apparence, disposition, rester connecté et notifications, pour toutes les versions. Conservés dans ce navigateur.",
+  "settings_link": "Réglages du client",
   "tagline": "Utilisez votre compte Mastodon avec l’interface web d’une ancienne version de Mastodon.",
-  "how_it_works": "Choisissez une version et connectez-vous à votre propre serveur Mastodon. Vos publications, abonnements et réglages restent sur votre serveur. Rien n’est stocké ici.",
+  "how_it_works": "Choisissez une version et connectez-vous à votre propre serveur Mastodon.",
   "pick_version": "Choisir une version",
   "v0_when": "2016 · Mastodon 0.1",
   "v0_what": "Avant l’affichage en plusieurs colonnes : les pages d’origine de 2016, reconstruites à partir de leurs propres modèles et styles.",
@@ -29,7 +31,7 @@
   "v5_what": "L’apparence la plus récente de Mastodon.",
   "v5_cta": "Ouvrir v5",
   "good_to_know": "Bon à savoir",
-  "tip_server_links": "Certaines actions, comme modifier votre profil ou les réglages de votre compte, se font toujours sur votre serveur. Ces liens portent la mention « s’ouvre sur votre serveur ».",
+  "tip_server_links": "Certaines choses, comme modifier votre profil ou les réglages de votre compte, se font sur votre serveur : ces liens ouvrent les pages de votre serveur.",
   "tip_controls": "Pour changer de version, de disposition ou de langue d’affichage, utilisez la ligne « Old Mastodon » en bas du menu.",
   "tip_sign_out": "Chaque version a sa propre connexion. Vous déconnecter ferme seulement la session dans cet onglet. Pour retirer complètement l’accès, ouvrez les réglages de votre serveur et retirez « Old Mastodon » de vos applications autorisées.",
   "affiliation": "Ce site n’est ni affilié à Mastodon GmbH ou à Mastodon Inc., ni approuvé par ces sociétés.",
@@ -42,5 +44,6 @@
   "preview_hint": "Survolez une version pour voir à quoi elle ressemble.",
   "preview_caption": "{version}, avec des publications d’exemple fictives.",
   "guest_intro": "Juste pour voir ? Parcourez mastodon.social sans vous connecter :",
-  "guest_note": "(v1–v3 nécessitent toujours un compte.)"
+  "guest_note": "(v1–v3 nécessitent toujours un compte.)",
+  "who_manages": "Qui gère ce site ?"
 }

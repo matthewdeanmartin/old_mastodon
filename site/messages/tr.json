@@ -1,8 +1,10 @@
 {
   "description": "Mastodon hesabınızı eski bir Mastodon sürümünün web arayüzüyle kullanın.",
   "page_title": "Old Mastodon: Mastodon’un eski görünümü",
+  "settings_blurb": "Görünüm, düzen, oturumu açık tutma ve bildirimler, tüm sürümler için. Bu tarayıcıda saklanır.",
+  "settings_link": "İstemci ayarları",
   "tagline": "Mastodon hesabınızı eski bir Mastodon sürümünün web arayüzüyle kullanın.",
-  "how_it_works": "Bir sürüm seçin ve kendi Mastodon sunucunuzda oturum açın. Gönderileriniz, takip ettiğiniz hesaplar ve ayarlarınız sunucunuzda kalır. Burada hiçbir şey saklanmaz.",
+  "how_it_works": "Bir sürüm seçin ve kendi Mastodon sunucunuzda oturum açın.",
   "pick_version": "Bir sürüm seçin",
   "v0_when": "2016 · Mastodon 0.1",
   "v0_what": "Çok sütunlu görünümden önce: 2016'nın orijinal sayfaları, kendi şablonları ve stilleriyle yeniden oluşturuldu.",
@@ -29,7 +31,7 @@
   "v5_what": "En yeni Mastodon tasarımı.",
   "v5_cta": "v5 sürümünü aç",
   "good_to_know": "Bilmenizde yarar var",
-  "tip_server_links": "Profilinizi veya hesap ayarlarınızı düzenlemek gibi bazı işlemler hâlâ kendi sunucunuzda yapılır. Bu bağlantılarda “sunucunuzda açılır” yazar.",
+  "tip_server_links": "Profilinizi veya hesap ayarlarınızı düzenlemek gibi bazı şeyler sunucunuzda yapılır: bu bağlantılar sunucunuzun kendi sayfalarını açar.",
   "tip_controls": "Başka bir sürüme geçmek, düzeni değiştirmek veya görüntüleme dilini seçmek için menünün altındaki “Old Mastodon” satırını kullanın.",
   "tip_sign_out": "Her sürümde ayrı oturum açılır. Oturumu kapatmak yalnızca bu tarayıcı sekmesindeki oturumu sonlandırır. Erişimi tamamen kaldırmak için sunucu ayarlarınızdaki yetkili uygulamalardan “Old Mastodon”u kaldırın.",
   "affiliation": "Bu site Mastodon GmbH veya Mastodon Inc. ile bağlantılı değildir ve bu şirketlerce onaylanmamıştır.",
@@ -42,5 +44,6 @@
   "preview_hint": "Nasıl göründüğünü görmek için bir sürümün üzerine gelin.",
   "preview_caption": "{version}, uydurma örnek gönderilerle.",
   "guest_intro": "Sadece bakıyor musunuz? Giriş yapmadan mastodon.social'a göz atın:",
-  "guest_note": "(v1–v3 her zaman hesap gerektirir.)"
+  "guest_note": "(v1–v3 her zaman hesap gerektirir.)",
+  "who_manages": "Bunu kim yönetiyor?"
 }

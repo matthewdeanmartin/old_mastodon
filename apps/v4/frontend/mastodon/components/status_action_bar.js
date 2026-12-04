@@ -314,8 +314,8 @@ class StatusActionBar extends ImmutablePureComponent {
 
       if ((this.context.identity.permissions & PERMISSION_MANAGE_USERS) === PERMISSION_MANAGE_USERS) {
         menu.push(null);
-        menu.push({ text: intl.formatMessage(messages.admin_account, { name: account.get('username') }) + ' — ' + serverHint(), href: instanceUrl(`/admin/accounts/${status.getIn(['account', 'id'])}`) });
-        menu.push({ text: intl.formatMessage(messages.admin_status) + ' — ' + serverHint(), href: instanceUrl(`/admin/accounts/${status.getIn(['account', 'id'])}/statuses/${status.get('id')}`) });
+        menu.push({ text: intl.formatMessage(messages.admin_account, { name: account.get('username') }), href: instanceUrl(`/admin/accounts/${status.getIn(['account', 'id'])}`) });
+        menu.push({ text: intl.formatMessage(messages.admin_status), href: instanceUrl(`/admin/accounts/${status.getIn(['account', 'id'])}/statuses/${status.get('id')}`) });
       }
     }
 

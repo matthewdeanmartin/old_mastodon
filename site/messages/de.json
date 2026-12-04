@@ -1,8 +1,10 @@
 {
   "description": "Nutze dein Mastodon-Konto mit der Weboberfläche einer früheren Mastodon-Version.",
   "page_title": "Old Mastodon: So sah Mastodon früher aus",
+  "settings_blurb": "Darstellung, Layout, angemeldet bleiben und Benachrichtigungen, für alle Versionen. In diesem Browser gespeichert.",
+  "settings_link": "Client-Einstellungen",
   "tagline": "Nutze dein Mastodon-Konto mit der Weboberfläche einer früheren Mastodon-Version.",
-  "how_it_works": "Wähle eine Version und melde dich bei deinem Mastodon-Server an. Deine Beiträge, gefolgten Konten und Einstellungen bleiben auf deinem Server. Hier wird nichts gespeichert.",
+  "how_it_works": "Wähle eine Version und melde dich bei deinem Mastodon-Server an.",
   "pick_version": "Version auswählen",
   "v0_when": "2016 · Mastodon 0.1",
   "v0_what": "Vor der mehrspaltigen Ansicht: die ursprünglichen Seiten von 2016, nachgebaut aus ihren eigenen Vorlagen und Stilen.",
@@ -29,7 +31,7 @@
   "v5_what": "Das neueste Mastodon-Design.",
   "v5_cta": "v5 öffnen",
   "good_to_know": "Gut zu wissen",
-  "tip_server_links": "Manche Dinge, etwa das Bearbeiten deines Profils oder deiner Kontoeinstellungen, erledigst du weiterhin auf deinem Server. Diese Links tragen den Hinweis „wird auf deinem Server geöffnet“.",
+  "tip_server_links": "Manches, etwa das Bearbeiten deines Profils oder deiner Kontoeinstellungen, geschieht weiterhin auf deinem Server: Diese Links öffnen die Seiten deines Servers.",
   "tip_controls": "Um die Version, die Ansicht oder die Anzeigesprache zu ändern, nutze den Eintrag „Old Mastodon“ unten im Menü.",
   "tip_sign_out": "Du meldest dich bei jeder Version separat an. Beim Abmelden wird nur die Sitzung in diesem Browser-Tab beendet. Um den Zugriff ganz zu widerrufen, entferne „Old Mastodon“ in den Einstellungen deines Servers aus den autorisierten Apps.",
   "affiliation": "Diese Website steht in keiner Verbindung zur Mastodon GmbH oder zu Mastodon Inc. und wird von ihnen nicht unterstützt.",
@@ -42,5 +44,6 @@
   "preview_hint": "Zeige auf eine Version, um zu sehen, wie sie aussieht.",
   "preview_caption": "{version}, mit erfundenen Beispielbeiträgen.",
   "guest_intro": "Nur mal schauen? Stöbere ohne Anmeldung auf mastodon.social:",
-  "guest_note": "(v1–v3 brauchen immer ein Konto.)"
+  "guest_note": "(v1–v3 brauchen immer ein Konto.)",
+  "who_manages": "Wer betreut das?"
 }

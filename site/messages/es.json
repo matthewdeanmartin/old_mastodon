@@ -1,8 +1,10 @@
 {
   "description": "Usa tu cuenta de Mastodon con la interfaz web de una versión anterior.",
   "page_title": "Old Mastodon: Mastodon como antes",
+  "settings_blurb": "Apariencia, diseño, mantener la sesión y notificaciones, para todas las versiones. Se guardan en este navegador.",
+  "settings_link": "Ajustes del cliente",
   "tagline": "Usa tu cuenta de Mastodon con la interfaz web de una versión anterior.",
-  "how_it_works": "Elige una versión e inicia sesión en tu propio servidor de Mastodon. Tus publicaciones, las cuentas que sigues y tus ajustes se quedan en tu servidor. Aquí no se guarda nada.",
+  "how_it_works": "Elige una versión e inicia sesión en tu propio servidor de Mastodon.",
   "pick_version": "Elige una versión",
   "v0_when": "2016 · Mastodon 0.1",
   "v0_what": "Antes de la vista de varias columnas: las páginas originales de 2016, reconstruidas a partir de sus propias plantillas y estilos.",
@@ -29,7 +31,7 @@
   "v5_what": "El diseño más reciente de Mastodon.",
   "v5_cta": "Abrir v5",
   "good_to_know": "Conviene saber",
-  "tip_server_links": "Algunas acciones, como editar tu perfil o los ajustes de tu cuenta, todavía se hacen en tu servidor. Esos enlaces indican «se abre en tu servidor».",
+  "tip_server_links": "Algunas cosas, como editar tu perfil o los ajustes de tu cuenta, se hacen en tu servidor: esos enlaces abren las páginas de tu servidor.",
   "tip_controls": "Para cambiar de versión, de diseño o de idioma de visualización, usa la opción «Old Mastodon» al final del menú.",
   "tip_sign_out": "Se inicia sesión por separado en cada versión. Al cerrar sesión, solo se cierra en esta pestaña. Para retirar el acceso por completo, abre los ajustes de tu servidor y quita «Old Mastodon» de tus aplicaciones autorizadas.",
   "affiliation": "Este sitio no está afiliado a Mastodon GmbH ni a Mastodon Inc., y ninguna de esas empresas lo respalda.",
@@ -42,5 +44,6 @@
   "preview_hint": "Señala una versión para ver cómo se ve.",
   "preview_caption": "{version}, con publicaciones de ejemplo inventadas.",
   "guest_intro": "¿Solo quieres echar un vistazo? Navega por mastodon.social sin iniciar sesión:",
-  "guest_note": "(v1–v3 siempre necesitan una cuenta.)"
+  "guest_note": "(v1–v3 siempre necesitan una cuenta.)",
+  "who_manages": "¿Quién gestiona esto?"
 }

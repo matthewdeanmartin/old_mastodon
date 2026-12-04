@@ -1,0 +1,107 @@
+// Client settings: the choices Old Mastodon keeps in this browser, for every
+// version, in one place you can come back to (the sign-in screen offers some of
+// them too). Your server's own settings stay on your server; this page links to
+// them. Linked from the landing page; settings/?from=v4.7 also links back to v4.7.
+import { setAdapterLocale, t } from '../../apps/adapter-i18n/intl.mjs';
+import { LAYOUTS, chooseLayout, clearLayoutChoice, layoutChoice } from '../../apps/adapter-layout/layout.mjs';
+import { setStaySignedIn, sharedSignIn, staySignedIn } from '../../apps/adapter-auth/signin.mjs';
+import { hostedConfig } from '../../apps/hosted/hosted.mjs';
+import { disablePush, pushSupported } from '../../apps/adapter-push/push.mjs';
+
+const VERSIONS = ['v0', 'v1', 'v2', 'v3', 'v4', 'v4.3', 'v4.7', 'v5'];
+const CATALOGS = ['ar', 'bn', 'de', 'en', 'es', 'es-AR', 'es-MX', 'fa', 'fr', 'hi', 'id', 'ja', 'ko', 'mr', 'pa', 'pt-BR', 'pt-PT', 'ru', 'ta', 'te', 'th', 'tr', 'ur', 'vi', 'zh-CN', 'zh-HK', 'zh-TW'];
+const RTL = ['ar', 'fa', 'ur'];
+
+// The same language as the rest of the site: the saved choice, else the browser's.
+function language() {
+  let saved = '';
+  try { saved = localStorage.getItem('old-mastodon:locale') || ''; } catch { /* Ignore. */ }
+  for (const preference of [saved, ...(navigator.languages || [navigator.language])]) {
+    const code = String(preference || '').replace(/_/g, '-').toLowerCase();
+    if (!code) continue;
+    const exact = CATALOGS.find(item => item.toLowerCase() === code);
+    if (exact) return exact;
+    if (code.startsWith('zh-')) return code.includes('-hk') ? 'zh-HK' : (code.includes('-hant') || code.includes('-tw')) ? 'zh-TW' : 'zh-CN';
+    const base = code.split('-')[0];
+    if (base === 'pt') return 'pt-PT';
+    const match = CATALOGS.find(item => item.toLowerCase().split('-')[0] === base);
+    if (match) return match;
+  }
+  return 'en';
+}
+
+const element = (tag, attributes = {}, ...children) => {
+  const node = document.createElement(tag);
+  for (const [key, value] of Object.entries(attributes)) {
+    if (key === 'text') node.textContent = value;
+    else if (key.startsWith('on')) node.addEventListener(key.slice(2), value);
+    else if (value !== undefined && value !== false) node.setAttribute(key, value === true ? '' : value);
+  }
+  node.append(...children.filter(Boolean));
+  return node;
+};
+const select = (label, value, options, onChange) => element('label', { class: 'setting' }, element('span', { text: label }),
+  element('select', { onchange: event => onChange(event.target.value) }, ...options.map(([optionValue, optionLabel]) => element('option', { value: optionValue, text: optionLabel, selected: optionValue === value }))));
+
+async function notificationsOn() {
+  try {
+    const registration = await navigator.serviceWorker.getRegistration(new URL('../', location.href).pathname);
+    return !!(await registration?.pushManager.getSubscription());
+  } catch { return false; }
+}
+
+async function render() {
+  const code = language();
+  if (code !== 'en') setAdapterLocale(code, (await import(`../../apps/adapter-i18n/messages/${code}.json`)).default);
+  document.documentElement.lang = code;
+  document.documentElement.dir = RTL.includes(code) ? 'rtl' : 'ltr';
+  document.title = t('old_mastodon.settings.title');
+  await hostedConfig();
+
+  const from = new URLSearchParams(location.search).get('from');
+  const version = VERSIONS.includes(from) ? from : null;
+  let tabSession = null;
+  try { tabSession = version ? JSON.parse(sessionStorage.getItem(`old-mastodon:${version}:session`) || 'null') : null; } catch { /* Ignore. */ }
+  const signedIn = tabSession?.token ? tabSession : sharedSignIn();
+  const server = signedIn?.origin ? new URL(signedIn.origin).host : null;
+  const appearance = window.oldMastodonAppearance;
+
+  const main = document.querySelector('main');
+  main.replaceChildren(...[
+    version ? element('a', { class: 'back', href: `../${version}/`, text: t('old_mastodon.settings.back', { version }) }) : element('a', { class: 'back', href: '../', text: t('old_mastodon.sign_in.choose_version') }),
+    element('h1', { text: t('old_mastodon.settings.title') }),
+    element('p', { class: 'intro', text: t('old_mastodon.settings.intro') }),
+
+    // Nothing chosen yet: each version uses its own default (dark for the old ones).
+    appearance && select(t('old_mastodon.appearance.label'), appearance.chosen() || '', [['', t('old_mastodon.layout.original')], ...appearance.choices.map(choice => [choice, t(`old_mastodon.appearance.${choice}`)])], value => (value ? appearance.set(value) : appearance.clear())),
+
+    element('div', { class: 'setting-group' },
+      select(t('old_mastodon.layout.label'), layoutChoice() || '', [['', t('old_mastodon.layout.original')], ...LAYOUTS.map(layout => [layout, t(`old_mastodon.layout.${layout}`)])], value => (value ? chooseLayout(value) : clearLayoutChoice())),
+      element('p', { class: 'hint', text: t('old_mastodon.settings.layout_scope') })),
+
+    element('h2', { text: t('old_mastodon.settings.signing_in') }),
+    element('p', { text: server ? t('old_mastodon.settings.signed_in_to', { server }) : t('old_mastodon.settings.not_signed_in') }),
+    element('label', { class: 'setting check' }, element('input', { type: 'checkbox', checked: staySignedIn(), onchange: event => setStaySignedIn(event.target.checked) }), element('span', { text: t('old_mastodon.sign_in.stay') })),
+
+    pushSupported() && element('h2', { text: t('old_mastodon.settings.notifications') }),
+    pushSupported() && element('div', { id: 'notifications' }),
+
+    server && element('h2', { text: t('old_mastodon.settings.server_settings') }),
+    server && element('p', {}, element('a', { href: `${signedIn.origin}/settings/preferences`, rel: 'noopener', title: t('old_mastodon.server_link.hint') }, `${t('old_mastodon.settings.server_settings')} ↗`)),
+  ].filter(Boolean)); // Sections that don't apply are left out.
+
+  if (pushSupported()) {
+    const box = document.getElementById('notifications');
+    const show = async () => {
+      if (await notificationsOn()) {
+        box.replaceChildren(element('p', { text: t('old_mastodon.settings.notifications_on') }),
+          element('button', { type: 'button', class: 'button', text: t('old_mastodon.settings.turn_off'), onclick: () => { disablePush(signedIn || {}); setTimeout(show, 500); } }));
+      } else {
+        box.replaceChildren(element('p', { text: t('old_mastodon.settings.notifications_off') }));
+      }
+    };
+    await show();
+  }
+}
+
+render();

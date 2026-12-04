@@ -42,6 +42,12 @@
   window.oldMastodonAppearance = {
     choices: CHOICES,
     get: choice,
+    // The person's own choice, or null (each version's default applies).
+    chosen: stored,
+    clear: function () {
+      try { localStorage.removeItem(KEY); } catch (error) { /* Nothing stored. */ }
+      apply();
+    },
     set: function (value) {
       if (CHOICES.indexOf(value) < 0) return;
       try { localStorage.setItem(KEY, value); } catch (error) { /* This page only. */ }

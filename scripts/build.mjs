@@ -35,6 +35,10 @@ for (const version of Object.keys(versions)) {
     mkdirSync(`${out}/assets`, {recursive:true});
     cpSync('node_modules/tesseract.js-core/tesseract-core.wasm', `${out}/assets/tesseract-core.wasm`);
   }
+  if (version === 'v4') {
+    // These two upstream images are identical in 4.0 and 4.3.
+    for (const image of ['oops.gif', 'oops.png']) cpSync(`upstream/v4.3/public/${image}`, `${out}/${image}`);
+  }
   if (version === 'v1') {
     cpSync('apps/v1/frontend/fonts', `${out}/fonts`, {recursive:true});
     cpSync('node_modules/font-awesome/fonts', `${out}/fonts`, {recursive:true});
@@ -42,7 +46,7 @@ for (const version of Object.keys(versions)) {
     cpSync('node_modules/emojione/assets/png', `${out}/emoji`, {recursive:true});
   }
   const localesPlugin=await buildLocales(version,out,adapterCatalogs,translationCampaign);
-  await build({ entryPoints: [`${app}/main.jsx`], bundle: true, outfile: `${out}/app.js`, loader: { '.js': 'jsx', '.svg':'file', '.png':'file', '.jpg':'file' }, assetNames:'assets/[name]-[hash]', define: { 'process.env.NODE_ENV': '"production"', 'process.env.CDN_HOST':JSON.stringify(`/old_mastodon/${version}`) }, minify: !process.env.OLD_MASTODON_DEBUG,
+  await build({ entryPoints: [`${app}/main.jsx`], bundle: true, outfile: `${out}/app.js`, loader: { '.js': 'jsx', '.svg':'file', '.png':'file', '.jpg':'file' }, assetNames:'assets/[name]-[hash]', define: { 'process.env.NODE_ENV': '"production"', 'process.env.CDN_HOST':JSON.stringify('.') }, minify: !process.env.OLD_MASTODON_DEBUG,
     keepNames: true,
     plugins: [localesPlugin, version === 'v1' ? v1Compat() : modernCompat(version)],
   });
@@ -51,10 +55,23 @@ for (const version of Object.keys(versions)) {
 }
 await buildV0(adapterLanguages);
 await buildV43(translationCampaign);
+// The 4.0 and 4.3 form styles resolve images/void.png from the stylesheet.
+for (const version of ['v4', 'v4.3']) {
+  cpSync(`dist/${version}/images/void.png`, `dist/${version}/styles/images/void.png`);
+}
 buildVite('v4.7');
 buildVite('v5');
+// Rails served this same-origin iframe for guest interactions.
+for (const version of ['v4.3', 'v4.7', 'v5']) {
+  await build({
+    entryPoints: [`apps/${version}/app/javascript/entrypoints/remote_interaction_helper.ts`],
+    bundle: true, minify: true, outfile: `dist/${version}/remote-interaction.js`,
+  });
+  cpSync('site/remote-interaction.html', `dist/${version}/remote-interaction.html`);
+}
 cpSync('LICENSE', 'dist/LICENSE');
 cpSync('site/index.html', 'dist/index.html');
+cpSync('site/old-mastodon.json', 'dist/old-mastodon.json', { force: false });
 for (const asset of ['install.js', 'app.webmanifest']) cpSync(`site/${asset}`, `dist/${asset}`);
 for (const icon of ['android-chrome-192x192.png', 'android-chrome-512x512.png', 'apple-touch-icon-180x180.png']) {
   cpSync(`upstream/v4/app/javascript/icons/${icon}`, `dist/${icon}`);

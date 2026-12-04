@@ -1,7 +1,6 @@
 // Hosted mode (docs/HOSTED_MODE.md): an admin's copy with old-mastodon.json next
 // to the versions. The test serves that file itself and registers the "admin's"
-// app with the mock first, as the admin would in the Rails console. Without the
-// file (the GitHub Pages copy) every other spec covers the ordinary sign-in.
+// app with the mock first, as the admin would in the Rails console.
 const { test, expect } = require('@playwright/test');
 const origin = 'http://127.0.0.1:3199';
 const site = 'http://127.0.0.1:4187/old_mastodon';
@@ -42,7 +41,7 @@ async function host(context, config) {
 for (const version of versions) {
   test(`${version} goes straight to the hosted server's sign-in with the admin's app`, async ({ context, page, request }) => {
     const app = await adminApp(request);
-    const registered = await host(context, { server: origin, client_id: app.client_id, client_secret: app.client_secret });
+    const registered = await host(context, { hosted: true, server: origin, client_id: app.client_id, client_secret: app.client_secret });
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
     await page.goto(`${version}/`);
@@ -93,10 +92,14 @@ test('a shared sign-in that stopped working is dropped and signs in again', asyn
   expect(shared.token).not.toBe('revoked-token');
 });
 
-test('without old-mastodon.json the ordinary sign-in screen is shown', async ({ page }) => {
+test('the shipped config disables hosted mode and shows ordinary sign-in', async ({ page }) => {
   const registered = [];
   page.on('request', request => { if (request.url() === `${origin}/api/v1/apps`) registered.push(request.url()); });
+  const configResponse = page.waitForResponse(`${site}/old-mastodon.json`);
   await page.goto('v4.7/');
+  const config = await configResponse;
+  expect(config.ok()).toBe(true);
+  expect(await config.json()).toEqual({ hosted: false });
   await expect(page.getByLabel('Your Mastodon server')).toHaveValue('mastodon.social');
   expect(registered).toEqual([]);
 });

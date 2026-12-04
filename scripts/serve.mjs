@@ -1,18 +1,39 @@
 import { createServer } from 'node:http';
-import { readFile } from 'node:fs/promises';
+import { readFile, stat } from 'node:fs/promises';
 import { resolve, extname, sep } from 'node:path';
+import { pathToFileURL } from 'node:url';
 const root = resolve('dist');
-createServer(async (req, res) => {
-  try {
-    const url = new URL(req.url, 'http://localhost');
-    if (!url.pathname.startsWith('/old_mastodon/')) { res.writeHead(404).end(); return; }
-    let path = decodeURIComponent(url.pathname.slice('/old_mastodon/'.length));
-    if (path.endsWith('/') || !path) path += 'index.html';
-    const file = resolve(root, path);
-    if (!file.startsWith(root + sep)) { res.writeHead(403).end(); return; }
-    const data = await readFile(file);
-    res.setHeader('Permissions-Policy', 'accelerometer=(), gyroscope=(), magnetometer=()');
-    res.setHeader('Content-Type', ({'.webmanifest':'application/manifest+json','.html':'text/html', '.js':'text/javascript', '.css':'text/css', '.png':'image/png', '.svg':'image/svg+xml'})[extname(file)] || 'application/octet-stream');
-    res.end(data);
-  } catch { res.writeHead(404).end('Not found'); }
-}).listen(4187, '127.0.0.1');
+const contentTypes = {
+  '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript',
+  '.json': 'application/json', '.webmanifest': 'application/manifest+json',
+  '.png': 'image/png', '.svg': 'image/svg+xml', '.gif': 'image/gif',
+  '.woff': 'font/woff', '.woff2': 'font/woff2', '.wasm': 'application/wasm',
+  '.ogg': 'audio/ogg', '.mp3': 'audio/mpeg',
+};
+
+export function createStaticServer(mount = '/old_mastodon/') {
+  const prefix = new URL(mount, 'http://localhost').pathname.replace(/\/?$/, '/');
+  return createServer(async (req, res) => {
+    try {
+      const url = new URL(req.url, 'http://localhost');
+      if (!url.pathname.startsWith(prefix) && url.pathname !== prefix.slice(0, -1)) { res.writeHead(404).end(); return; }
+      let file = resolve(root, decodeURIComponent(url.pathname.slice(prefix.length)));
+      if (file !== root && !file.startsWith(root + sep)) { res.writeHead(403).end(); return; }
+      if ((await stat(file)).isDirectory()) {
+        if (!url.pathname.endsWith('/')) {
+          res.writeHead(308, { Location: url.pathname + '/' + url.search }).end();
+          return;
+        }
+        file = resolve(file, 'index.html');
+      }
+      const data = await readFile(file);
+      res.setHeader('Permissions-Policy', 'accelerometer=(), gyroscope=(), magnetometer=()');
+      res.setHeader('Content-Type', contentTypes[extname(file)] || 'application/octet-stream');
+      res.end(data);
+    } catch { res.writeHead(404).end('Not found'); }
+  });
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  createStaticServer(process.argv[2]).listen(4187, '127.0.0.1');
+}

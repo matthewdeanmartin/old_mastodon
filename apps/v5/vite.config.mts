@@ -1,4 +1,4 @@
-// Builds the Mastodon 5.0 interface as a static app under /old_mastodon/v5/.
+// Builds the Mastodon 5.0 interface as a relocatable static app.
 // Based on upstream's vite.config.mts (upstream/v5), keeping the plugins the
 // frontend source needs and dropping the Rails-specific ones (asset manifest,
 // themes manifest, service worker, gzip, legacy polyfills).
@@ -19,7 +19,7 @@ const cssAliasClasses: ReadonlyArray<string> = ['components', 'features'];
 
 export default defineConfig({
   root: here,
-  base: '/old_mastodon/v5/',
+  base: './',
   envDir: here,
   define: { __OLD_MASTODON_UPSTREAM_VERSION__: JSON.stringify(upstreamTag.replace(/^v/, '')) },
   resolve: {

@@ -82,8 +82,9 @@ export async function buildV43(campaign) {
   const result = await build({
     entryPoints: { app: resolve(app, 'main.jsx') },
     bundle: true, splitting: true, format: 'esm', outdir: out,
-    chunkNames: 'chunks/[name]-[hash]', assetNames: 'assets/[name]-[hash]',
-    publicPath: `/old_mastodon/${VERSION}/`,
+    // File-loader URLs are used by the document (images and OCR workers).
+    // Keep the importing chunks beside index.html so both resolve ./assets/.
+    chunkNames: '[name]-[hash]', assetNames: 'assets/[name]-[hash]',
     loader: { '.js': 'jsx', '.png': 'file', '.jpg': 'file', '.gif': 'file', '.svg': 'file', '.woff': 'file', '.woff2': 'file', '.mp3': 'file', '.ogg': 'file', '.wasm': 'file' },
     jsx: 'automatic',
     define: { 'process.env.NODE_ENV': '"production"' },

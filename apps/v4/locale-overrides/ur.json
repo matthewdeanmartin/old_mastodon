@@ -4,6 +4,11 @@
     "message": "میسٹادان مفت، اوپن سورس سافٹ ویئر ہے، اور میسٹادان غیر منافع بخش کا ٹریڈ مارک ہے۔",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "account.cancel_follow_request": {
+    "source": "Withdraw follow request",
+    "message": "پیروی کی درخواست واپس لیں",
+    "reason": "Translated historical wording."
+  },
   "account.featured_tags.last_status_at": {
     "source": "Last post on {date}",
     "message": "آخری پوسٹ {date} کو",
@@ -19,15 +24,100 @@
     "message": "{name} کے نمایاں ہیش ٹیگز",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "column.direct": {
+    "source": "Direct messages",
+    "message": "براہ راست پیغامات",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.publish": {
+    "source": "Publish",
+    "message": "شائع کریں",
+    "reason": "Translated historical wording."
+  },
   "compose_form.publish_loud": {
     "source": "{publish}!",
     "message": "{publish}!",
     "reason": "Shared symbol, name, or key label."
   },
+  "compose_form.save_changes": {
+    "source": "Save changes",
+    "message": "تبدیلیاں محفوظ کریں",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.hide": {
+    "source": "{count, plural, one {Mark media as sensitive} other {Mark media as sensitive}}",
+    "message": "{count, plural, one {میڈیا کو حساس کے طور پر نشان زد کریں} other {میڈیا کو حساس کے طور پر نشان زد کریں}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.marked": {
+    "source": "{count, plural, one {Media is marked as sensitive} other {Media is marked as sensitive}}",
+    "message": "{count, plural, one {میڈیا کو حساس کے طور پر نشان زد کیا گیا ہے} other {میڈیا کو حساس کے طور پر نشان زد کیا گیا ہے}}",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.cancel_follow_request.confirm": {
+    "source": "Withdraw request",
+    "message": "درخواست واپس لیں",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.cancel_follow_request.message": {
+    "source": "Are you sure you want to withdraw your request to follow {name}?",
+    "message": "{name} کی پیروی کرنے کی اپنی درخواست واپس لینا چاہتے ہیں؟",
+    "reason": "Translated historical wording."
+  },
+  "copypaste.copy": {
+    "source": "Copy",
+    "message": "کاپی کریں",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_links": {
+    "source": "These news stories are being talked about by people on this and other servers of the decentralized network right now.",
+    "message": "یہ خبریں اس اور غیر مرکزی نیٹ ورک کے دیگر سرورز پر لوگ بات کر رہے ہیں۔",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_statuses": {
+    "source": "These posts from this and other servers in the decentralized network are gaining traction on this server right now.",
+    "message": "غیر مرکزی نیٹ ورک میں اس اور دیگر سرورز سے یہ پوسٹس فی الحال اس سرور پر مقبول ہو رہی ہیں۔",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_tags": {
+    "source": "These hashtags are gaining traction among people on this and other servers of the decentralized network right now.",
+    "message": "غیر مرکزی نیٹ ورک کے اس اور دیگر سرورز کے لوگوں میں یہ ہیش ٹیگز فی الحال مقبول ہو رہے ہیں۔",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.public_timeline": {
+    "source": "These are the most recent public posts from people on this and other servers of the decentralized network that this server knows about.",
+    "message": "یہ غیر مرکزی نیٹ ورک کے اس اور دیگر سرورز کے لوگوں کی سب سے حالیہ عوامی پوسٹس ہیں جو یہ سرور جانتا ہے۔",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.direct": {
+    "source": "You don't have any direct messages yet. When you send or receive one, it will show up here.",
+    "message": "آپ کے پاس ابھی کوئی براہ راست پیغامات نہیں ہیں۔ جب آپ بھیجیں گے یا وصول کریں گے، تو یہ یہاں ظاہر ہوگا۔",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.follow_recommendations": {
+    "source": "Looks like no suggestions could be generated for you. You can try using search to look for people you might know or explore trending hashtags.",
+    "message": "ایسا لگتا ہے کہ آپ کے لیے کوئی تجاویز تیار نہیں ہو سکی۔ آپ جاننے والے لوگوں کو تلاش کرنے کے لیے سرچ استعمال کر سکتے ہیں یا ٹرینڈنگ ہیش ٹیگز دیکھ سکتے ہیں۔",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up. {suggestions}",
+    "message": "آپ کی ہوم ٹائم لائن خالی ہے! اسے بھرنے کے لیے مزید لوگوں کی پیروی کریں۔ {suggestions}",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.home.suggestions": {
+    "source": "See some suggestions",
+    "message": "کچھ تجاویز دیکھیں",
+    "reason": "Translated historical wording."
+  },
   "explore.search_results": {
     "source": "Search results",
     "message": "تلاش کے نتائج",
     "reason": "Reused v4.3 translation for identical English source."
+  },
+  "explore.suggested_follows": {
+    "source": "For you",
+    "message": "آپ کے لیے",
+    "reason": "Translated historical wording."
   },
   "explore.title": {
     "source": "Explore",
@@ -39,6 +129,16 @@
     "message": "ہو گیا",
     "reason": "Reused v4.7 translation for identical English wording."
   },
+  "follow_recommendations.heading": {
+    "source": "Follow people you'd like to see posts from! Here are some suggestions.",
+    "message": "ان ایسے لوگوں کو فالو کریں جن کے پوسٹ آپ دیکھنا پسند کریں گے! یہاں کچھ تجاویز ہیں۔",
+    "reason": "Translated historical wording."
+  },
+  "follow_recommendations.lead": {
+    "source": "Posts from people you follow will show up in chronological order on your home feed. Don't be afraid to make mistakes, you can unfollow people just as easily any time!",
+    "message": "آپ جو لوگ فالو کرتے ہیں ان کے پوسٹ آپ کی خانہ فیڈ میں ترتیب وار نظر آئیں گے۔ غلطی کرنے سے نہ ڈریں، آپ کسی بھی وقت آسانی سے لوگوں کو ان فالو کر سکتے ہیں!",
+    "reason": "Translated historical wording."
+  },
   "footer.invite": {
     "source": "Invite people",
     "message": "لوگوں کو دعوت دیں",
@@ -48,6 +148,11 @@
     "source": "Saved",
     "message": "محفوظ ہو گیا",
     "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.favourite": {
+    "source": "With an account on Mastodon, you can favourite this post to let the author know you appreciate it and save it for later.",
+    "message": "ماسٹوڈن پر اکاؤنٹ کے ساتھ، آپ مصنف کو بتانے اور اسے بعد میں محفوظ کرنے کے لیے اس پوسٹ کو پسند کر سکتے ہیں۔",
+    "reason": "Translated historical wording."
   },
   "interaction_modal.description.follow": {
     "source": "With an account on Mastodon, you can follow {name} to receive their posts in your home feed.",
@@ -64,6 +169,21 @@
     "message": "ماسٹوڈون اکاؤنٹ سے آپ اس پوسٹ کا جواب دے سکتے ہیں۔",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "interaction_modal.other_server_instructions": {
+    "source": "Copy and paste this URL into the search field of your favourite Mastodon app or the web interface of your Mastodon server.",
+    "message": "اس یو آر ایل کو اپنے پسندیدہ ماسٹوڈن ایپ کی سرچ فیلڈ یا اپنے ماسٹوڈن سرور کے ویب انٹرفیس میں کاپی پیسٹ کریں۔",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.preamble": {
+    "source": "Since Mastodon is decentralized, you can use your existing account hosted by another Mastodon server or compatible platform if you don't have an account on this one.",
+    "message": "چونکہ ماسٹوڈن غیر مرکزی ہے، اگر آپ کے پاس اس پر اکاؤنٹ نہیں ہے تو آپ کسی دوسرے ماسٹوڈن سرور یا مطابقت پذیر پلیٹ فارم سے ہوسٹ کیا گیا اپنے موجودہ اکاؤنٹ استعمال کر سکتے ہیں۔",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.title.favourite": {
+    "source": "Favourite {name}'s post",
+    "message": "{name} کی پوسٹ کو پسند کریں",
+    "reason": "Translated historical wording."
+  },
   "interaction_modal.title.follow": {
     "source": "Follow {name}",
     "message": "{name} کو فالو کریں",
@@ -78,6 +198,21 @@
     "source": "Reply to {name}'s post",
     "message": "{name} کی پوسٹ کا جواب دیں",
     "reason": "Reused v4.3 translation for identical English source."
+  },
+  "keyboard_shortcuts.direct": {
+    "source": "to open direct messages column",
+    "message": "براہ راست پیغامات کا کالم کھولنے کے لیے",
+    "reason": "Translated historical wording."
+  },
+  "lightbox.compress": {
+    "source": "Compress image view box",
+    "message": "تصویر دیکھنے کے باکس کو کمپریس کریں",
+    "reason": "Translated historical wording."
+  },
+  "lightbox.expand": {
+    "source": "Expand image view box",
+    "message": "تصویر دیکھنے کے باکس کو پھیلائیں",
+    "reason": "Translated historical wording."
   },
   "limited_account_hint.title": {
     "source": "This profile has been hidden by the moderators of {domain}.",
@@ -124,10 +259,75 @@
     "message": "آپ کی فہرستیں",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "loading_indicator.label": {
+    "source": "Loading...",
+    "message": "لوڈ ہو رہا...",
+    "reason": "Translated historical wording."
+  },
+  "media_gallery.toggle_visible": {
+    "source": "{number, plural, one {Hide image} other {Hide images}}",
+    "message": "{number, plural, one {تصویر چھپائیں} other {تصاویر چھپائیں}}",
+    "reason": "Translated historical wording."
+  },
+  "missing_indicator.label": {
+    "source": "Not found",
+    "message": "نہیں ملا",
+    "reason": "Translated historical wording."
+  },
+  "missing_indicator.sublabel": {
+    "source": "This resource could not be found",
+    "message": "یہ وسائل نہیں مل سکے۔",
+    "reason": "Translated historical wording."
+  },
+  "mute_modal.duration": {
+    "source": "Duration",
+    "message": "مدت",
+    "reason": "Translated historical wording."
+  },
+  "mute_modal.hide_notifications": {
+    "source": "Hide notifications from this user?",
+    "message": "کیا اس صارف کی نوٹیفیکیشنز چھپائیں؟",
+    "reason": "Translated historical wording."
+  },
+  "navigation_bar.direct": {
+    "source": "Direct messages",
+    "message": "براہ راست پیغامات",
+    "reason": "Translated historical wording."
+  },
   "navigation_bar.explore": {
     "source": "Explore",
     "message": "دریافت کریں",
     "reason": "Reused v4.3 translation for identical English source."
+  },
+  "not_signed_in_indicator.not_signed_in": {
+    "source": "You need to sign in to access this resource.",
+    "message": "اس وسائل تک رسائی کے لیے آپ کو سائن ان کرنے کی ضرورت ہے۔",
+    "reason": "Translated historical wording."
+  },
+  "notifications.column_settings.filter_bar.show_bar": {
+    "source": "Show filter bar",
+    "message": "فلٹر بار دکھائیں",
+    "reason": "Translated historical wording."
+  },
+  "notifications.filter.favourites": {
+    "source": "Favourites",
+    "message": "پسند کردہ",
+    "reason": "Translated historical wording."
+  },
+  "privacy.public.long": {
+    "source": "Visible for all",
+    "message": "سب کے لیے نظر آئے",
+    "reason": "Translated historical wording."
+  },
+  "privacy.unlisted.long": {
+    "source": "Visible for all, but opted-out of discovery features",
+    "message": "سب کے لیے نظر آئے، لیکن دریافت خصوصیات سے مستثنیٰ",
+    "reason": "Translated historical wording."
+  },
+  "privacy.unlisted.short": {
+    "source": "Unlisted",
+    "message": "غیر درج",
+    "reason": "Translated historical wording."
   },
   "regeneration_indicator.label": {
     "source": "Loading…",
@@ -154,6 +354,31 @@
     "message": "پوسٹ",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "search_popout.search_format": {
+    "source": "Advanced search format",
+    "message": "اعلیٰ درجے کی تلاش کا فارمیٹ",
+    "reason": "Translated historical wording."
+  },
+  "search_popout.tips.hashtag": {
+    "source": "hashtag",
+    "message": "ہیش ٹیگ",
+    "reason": "Translated historical wording."
+  },
+  "search_popout.tips.text": {
+    "source": "Simple text returns matching display names, usernames and hashtags",
+    "message": "سادہ متن مطابقت پذیر ڈسپلے نام، صارف نام اور ہیش ٹیگز واپس کرتا ہے",
+    "reason": "Translated historical wording."
+  },
+  "search_popout.tips.user": {
+    "source": "user",
+    "message": "صارف",
+    "reason": "Translated historical wording."
+  },
+  "search_results.accounts": {
+    "source": "People",
+    "message": "لوگ",
+    "reason": "Translated historical wording."
+  },
   "search_results.nothing_found": {
     "source": "Could not find anything for these search terms",
     "message": "ان تلاش کے الفاظ سے کچھ نہیں ملا",
@@ -164,10 +389,135 @@
     "message": "{q} تلاش کریں",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "search_results.total": {
+    "source": "{count, number} {count, plural, one {result} other {results}}",
+    "message": "{count, number} {count, plural, one {# نتیجہ} other {# نتائج}}",
+    "reason": "Translated historical wording."
+  },
+  "server_banner.introduction": {
+    "source": "{domain} is part of the decentralized social network powered by {mastodon}.",
+    "message": "{domain}، جو کہ {mastodon} سے چلنے والے غیر مرکزی سوشل نیٹ ورک کا حصہ ہے۔",
+    "reason": "Translated historical wording."
+  },
+  "server_banner.learn_more": {
+    "source": "Learn more",
+    "message": "مزید جانیں",
+    "reason": "Translated historical wording."
+  },
+  "sign_in_banner.sign_in": {
+    "source": "Sign in",
+    "message": "لاگ ان کریں",
+    "reason": "Translated historical wording."
+  },
+  "sign_in_banner.text": {
+    "source": "Sign in to follow profiles or hashtags, favourite, share and reply to posts, or interact from your account on a different server.",
+    "message": "پروفائل یا ہیش ٹیگز کو فالو کرنے، پسند کرنے، پوسٹس شیئر کرنے اور ریپلائی کرنے، یا کسی دوسرے سرور سے اپنے اکاؤنٹ کے ذریعے بات چیت کرنے کے لیے لاگ ان کریں۔",
+    "reason": "Translated historical wording."
+  },
+  "status.direct": {
+    "source": "Direct message @{name}",
+    "message": "@{name} کو براہ راست پیغام",
+    "reason": "Translated historical wording."
+  },
+  "status.edited": {
+    "source": "Edited {date}",
+    "message": "ترمیم کیا گیا {date}",
+    "reason": "Translated historical wording."
+  },
+  "status.embed": {
+    "source": "Embed",
+    "message": "ایمبیڈ کریں",
+    "reason": "Translated historical wording."
+  },
+  "status.favourite": {
+    "source": "Favourite",
+    "message": "پسند کردہ",
+    "reason": "Translated historical wording."
+  },
+  "status.filtered": {
+    "source": "Filtered",
+    "message": "فلٹر شدہ",
+    "reason": "Translated historical wording."
+  },
+  "status.hide": {
+    "source": "Hide toot",
+    "message": "ٹوٹ چھپائیں",
+    "reason": "Translated historical wording."
+  },
   "status.reblog_private": {
     "source": "Boost with original visibility",
     "message": "اصل مرئیت کے ساتھ بوسٹ کریں",
     "reason": "Reused v4.3 translation for identical English source."
+  },
+  "status.show_filter_reason": {
+    "source": "Show anyway",
+    "message": "کسی بھی صورت میں دکھائیں",
+    "reason": "Translated historical wording."
+  },
+  "status.show_less": {
+    "source": "Show less",
+    "message": "کم دکھائیں",
+    "reason": "Translated historical wording."
+  },
+  "status.show_more": {
+    "source": "Show more",
+    "message": "زیادہ دکھائیں",
+    "reason": "Translated historical wording."
+  },
+  "status.uncached_media_warning": {
+    "source": "Not available",
+    "message": "دستیاب نہیں",
+    "reason": "Translated historical wording."
+  },
+  "suggestions.dismiss": {
+    "source": "Dismiss suggestion",
+    "message": "تجویز مسترد کریں",
+    "reason": "Translated historical wording."
+  },
+  "suggestions.header": {
+    "source": "You might be interested in…",
+    "message": "آپ کو یہ پسند آ سکتا ہے…",
+    "reason": "Translated historical wording."
+  },
+  "tabs_bar.federated_timeline": {
+    "source": "Federated",
+    "message": "فیڈریٹڈ",
+    "reason": "Translated historical wording."
+  },
+  "tabs_bar.local_timeline": {
+    "source": "Local",
+    "message": "مقامی",
+    "reason": "Translated historical wording."
+  },
+  "timeline_hint.remote_resource_not_displayed": {
+    "source": "{resource} from other servers are not displayed.",
+    "message": "{resource} دوسرے سرورز سے نہیں دکھائے جا رہے۔",
+    "reason": "Translated historical wording."
+  },
+  "timeline_hint.resources.followers": {
+    "source": "Followers",
+    "message": "فالو کرنے والے",
+    "reason": "Translated historical wording."
+  },
+  "timeline_hint.resources.follows": {
+    "source": "Follows",
+    "message": "فالوز",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.audio_description": {
+    "source": "Describe for people with hearing loss",
+    "message": "سننے کی صلاحیت میں کمی والے افراد کے لیے بیان کریں",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.description": {
+    "source": "Describe for the visually impaired",
+    "message": "بصری طور پر معذوروں کے لیے بیان کریں",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.description_missing": {
+    "source": "No description added",
+    "message": "کوئی تفصیل شامل نہیں کی گئی",
+    "reason": "Translated historical wording."
   },
   "upload_form.thumbnail": {
     "source": "Change thumbnail",
@@ -178,6 +528,11 @@
     "source": "Delete",
     "message": "ڈیلیٹ",
     "reason": "Reused v4.7 translation for identical English wording."
+  },
+  "upload_form.video_description": {
+    "source": "Describe for people with hearing loss or visual impairment",
+    "message": "سننے یا بصری کمزوری والے افراد کے لیے بیان کریں",
+    "reason": "Translated historical wording."
   },
   "upload_modal.analyzing_picture": {
     "source": "Analyzing picture…",

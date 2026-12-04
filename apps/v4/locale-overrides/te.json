@@ -4,6 +4,21 @@
     "message": "Mastodon స్వేచ్ఛా, ఓపెన్ సోర్స్ సాఫ్ట్‌వేర్. ఇది Mastodon gGmbH ట్రేడ్‌మార్క్.",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "account.account_note_header": {
+    "source": "Note",
+    "message": "నోట్",
+    "reason": "Translated historical wording."
+  },
+  "account.browse_more_on_origin_server": {
+    "source": "Browse more on the original profile",
+    "message": "అసలు ప్రొఫైల్‌లో మరిన్ని చూడండి",
+    "reason": "Translated historical wording."
+  },
+  "account.cancel_follow_request": {
+    "source": "Withdraw follow request",
+    "message": "అనుసరించే అభ్యర్థనను ఉపసంహరించు",
+    "reason": "Translated historical wording."
+  },
   "account.featured_tags.last_status_at": {
     "source": "Last post on {date}",
     "message": "చివరి పోస్ట్: {date}",
@@ -19,15 +34,120 @@
     "message": "{name} ప్రత్యేకంగా చూపిస్తున్న హ్యాష్‌ట్యాగ్‌లు",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "autosuggest_hashtag.per_week": {
+    "source": "{count} per week",
+    "message": "{count} ప్రతి వారం",
+    "reason": "Translated historical wording."
+  },
+  "column.direct": {
+    "source": "Direct messages",
+    "message": "డైరెక్ట్ సందేశాలు",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.publish": {
+    "source": "Publish",
+    "message": "ప్రచురించు",
+    "reason": "Translated historical wording."
+  },
   "compose_form.publish_loud": {
     "source": "{publish}!",
     "message": "{publish}!",
     "reason": "Shared symbol, name, or key label."
   },
+  "compose_form.save_changes": {
+    "source": "Save changes",
+    "message": "మార్పులు సేవ్ చేయి",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.hide": {
+    "source": "{count, plural, one {Mark media as sensitive} other {Mark media as sensitive}}",
+    "message": "{count, plural, one {మీడియాను సున్నితమని గుర్తించండి} other {మీడియాను సున్నితమని గుర్తించండి}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.marked": {
+    "source": "{count, plural, one {Media is marked as sensitive} other {Media is marked as sensitive}}",
+    "message": "{count, plural, one {మీడియా సున్నితమని గుర్తించబడింది} other {మీడియా సున్నితమని గుర్తించబడింది}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.unmarked": {
+    "source": "{count, plural, one {Media is not marked as sensitive} other {Media is not marked as sensitive}}",
+    "message": "{count, plural, one {మీడియా సున్నితమని గుర్తించబడలేదు} other {మీడియా సున్నితమని గుర్తించబడలేదు}}",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.block.block_and_report": {
+    "source": "Block & Report",
+    "message": "బ్లాక్ & రిపోర్ట్",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.cancel_follow_request.confirm": {
+    "source": "Withdraw request",
+    "message": "అభ్యర్థనను ఉపసంహరించు",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.cancel_follow_request.message": {
+    "source": "Are you sure you want to withdraw your request to follow {name}?",
+    "message": "{name}ని అనుసరించే మీ అభ్యర్థనను ఉపసంహరించుకోవాలనుకుంటున్నారా?",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.mute.explanation": {
+    "source": "This will hide posts from them and posts mentioning them, but it will still allow them to see your posts and follow you.",
+    "message": "ఇది వారి నుండి పోస్టులు మరియు వారిని ప్రస్తావించే పోస్టులను దాచిపెడుతుంది, కానీ వారు ఇప్పటికీ మీ పోస్టులను చూడటానికి మరియు మిమ్మల్ని అనుసరించడానికి అనుమతిస్తుంది.",
+    "reason": "Translated historical wording."
+  },
+  "copypaste.copy": {
+    "source": "Copy",
+    "message": "కాపీ చేయి",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_links": {
+    "source": "These news stories are being talked about by people on this and other servers of the decentralized network right now.",
+    "message": "ఈ వార్తా కథనాలు ప్రస్తుతం ఈ మరియు వికేంద్రీకృత నెట్‌వర్క్‌లోని ఇతర సర్వర్‌లలో ప్రజలచే చర్చించబడుతున్నాయి.",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_statuses": {
+    "source": "These posts from this and other servers in the decentralized network are gaining traction on this server right now.",
+    "message": "ఈ మరియు ఇతర సర్వర్ల నుండి వికేంద్రీకృత నెట్‌వర్క్‌లోని పోస్టులు ప్రస్తుతం ఈ సర్వర్‌లో ప్రాచుర్యం పొందుతున్నాయి.",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_tags": {
+    "source": "These hashtags are gaining traction among people on this and other servers of the decentralized network right now.",
+    "message": "వికేంద్రీకృత నెట్‌వర్క్‌లోని ఈ మరియు ఇతర సర్వర్లలో ఉన్న వ్యక్తుల మధ్య ఈ హ్యాష్‌ట్యాగ్‌లు ప్రస్తుతం ప్రాచుర్యం పొందుతున్నాయి.",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.public_timeline": {
+    "source": "These are the most recent public posts from people on this and other servers of the decentralized network that this server knows about.",
+    "message": "ఇవి వికేంద్రీకృత నెట్‌వర్క్‌లోని ఈ మరియు ఇతర సర్వర్ల నుండి ప్రజల యొక్క అత్యంత ఇటీవలి పబ్లిక్ పోస్టులు, వీటి గురించి ఈ సర్వర్కు తెలుసు.",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.direct": {
+    "source": "You don't have any direct messages yet. When you send or receive one, it will show up here.",
+    "message": "మీ వద్ద ఇంకా డైరెక్ట్ మెసేజ్‌లు లేవు. మీరు ఒకటి పంపినా లేదా అందుకున్నా, అది ఇక్కడ కనిపిస్తుంది.",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.follow_recommendations": {
+    "source": "Looks like no suggestions could be generated for you. You can try using search to look for people you might know or explore trending hashtags.",
+    "message": "మీ కోసం ఎలాంటి సూచనలను రూపొందించలేదని అనిపిస్తోంది. మీరు మీకు తెలిసిన వ్యక్తులను కనుగొనడానికి శోధనను ఉపయోగించవచ్చు లేదా ట్రెండింగ్ హ్యాష్‌ట్యాగ్‌లను అన్వేషించవచ్చు.",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up. {suggestions}",
+    "message": "మీ హోమ్ టైమ్‌లైన్ ఖాళీగా ఉంది! నింపడానికి మరికొంత మందిని అనుసరించండి. {suggestions}",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.home.suggestions": {
+    "source": "See some suggestions",
+    "message": "కొన్ని సూచనలు చూడండి",
+    "reason": "Translated historical wording."
+  },
   "explore.search_results": {
     "source": "Search results",
     "message": "శోధన ఫలితాలు",
     "reason": "Reused v4.3 translation for identical English source."
+  },
+  "explore.suggested_follows": {
+    "source": "For you",
+    "message": "మీకోసం",
+    "reason": "Translated historical wording."
   },
   "explore.title": {
     "source": "Explore",
@@ -39,6 +159,16 @@
     "message": "పూర్తయింది",
     "reason": "Reused v4.7 translation for identical English wording."
   },
+  "follow_recommendations.heading": {
+    "source": "Follow people you'd like to see posts from! Here are some suggestions.",
+    "message": "పోస్టులు చూడాలనుకునే వారిని అనుసరించండి! ఇక్కడ కొన్ని సూచనలు ఉన్నాయి.",
+    "reason": "Translated historical wording."
+  },
+  "follow_recommendations.lead": {
+    "source": "Posts from people you follow will show up in chronological order on your home feed. Don't be afraid to make mistakes, you can unfollow people just as easily any time!",
+    "message": "మీరు అనుసరించే వ్యక్తుల పోస్టులు మీ హోమ్ ఫీడ్‌లో క్రోనలాజికల్ ఆర్డర్‌లో కనిపిస్తాయి. తప్పు చేయడానికి భయపడవద్దు, మీరు ఎప్పుడైనా సులభంగా వారిని అనుసరించడం మానేయవచ్చు!",
+    "reason": "Translated historical wording."
+  },
   "footer.invite": {
     "source": "Invite people",
     "message": "వ్యక్తులను ఆహ్వానించండి",
@@ -48,6 +178,11 @@
     "source": "Saved",
     "message": "భద్రపరిచాం",
     "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.favourite": {
+    "source": "With an account on Mastodon, you can favourite this post to let the author know you appreciate it and save it for later.",
+    "message": "మాస్టడోన్‌ ఖాతాతో, రచయితకు మీరు దీనిని అభినందిస్తున్నారని మరియు తర్వాత సేవ్ చేసుకోవడానికి వీలుగా ఈ పోస్ట్‌ను ఇష్టపడవచ్చు.",
+    "reason": "Translated historical wording."
   },
   "interaction_modal.description.follow": {
     "source": "With an account on Mastodon, you can follow {name} to receive their posts in your home feed.",
@@ -64,6 +199,21 @@
     "message": "Mastodon ఖాతాతో ఈ పోస్టుకు జవాబివ్వవచ్చు.",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "interaction_modal.other_server_instructions": {
+    "source": "Copy and paste this URL into the search field of your favourite Mastodon app or the web interface of your Mastodon server.",
+    "message": "ఈ URL ని మీ అభిమాన మాస్టడోన్ యాప్ యొక్క శోధన ఫీల్డ్‌లో లేదా మీ మాస్టడోన్ సర్వర్ యొక్క వెబ్ ఇంటర్‌ఫేస్‌లో కాపీ చేసి పేస్ట్ చేయండి.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.preamble": {
+    "source": "Since Mastodon is decentralized, you can use your existing account hosted by another Mastodon server or compatible platform if you don't have an account on this one.",
+    "message": "మాస్టడోన్ వికేంద్రీకృతమైనది కాబట్టి, మీకు ఈ సర్వర్‌లో ఖాతా లేకపోతే మీరు మరొక మాస్టడోన్ సర్వర్ లేదా అనుకూల వేదిక ద్వారా హోస్ట్ చేయబడిన మీ ప్రస్తుత ఖాతాను ఉపయోగించవచ్చు.",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.title.favourite": {
+    "source": "Favourite {name}'s post",
+    "message": "{name} యొక్క పోస్ట్‌ను ఇష్టపడండి",
+    "reason": "Translated historical wording."
+  },
   "interaction_modal.title.follow": {
     "source": "Follow {name}",
     "message": "{name} ను అనుసరించండి",
@@ -79,6 +229,21 @@
     "message": "{name} పోస్టుకు జవాబివ్వండి",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "keyboard_shortcuts.direct": {
+    "source": "to open direct messages column",
+    "message": "డైరెక్ట్ మెసేజ్‌లు కాలమ్‌ను తెరవడానికి",
+    "reason": "Translated historical wording."
+  },
+  "lightbox.compress": {
+    "source": "Compress image view box",
+    "message": "చిత్ర వీక్షణ పెట్టెను కుదించండి",
+    "reason": "Translated historical wording."
+  },
+  "lightbox.expand": {
+    "source": "Expand image view box",
+    "message": "చిత్ర వీక్షణ పెట్టెను విస్తరించండి",
+    "reason": "Translated historical wording."
+  },
   "limited_account_hint.title": {
     "source": "This profile has been hidden by the moderators of {domain}.",
     "message": "ఈ ప్రొఫైల్‌ను {domain} మోడరేటర్లు దాచారు.",
@@ -89,10 +254,50 @@
     "message": "వీరికి ఇచ్చిన జవాబులను చూపించండి:",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "media_gallery.toggle_visible": {
+    "source": "{number, plural, one {Hide image} other {Hide images}}",
+    "message": "{number, plural, one {చిత్రాన్ని దాచండి} other {చిత్రాలను దాచండి}}",
+    "reason": "Translated historical wording."
+  },
+  "mute_modal.duration": {
+    "source": "Duration",
+    "message": "వ్యవధి",
+    "reason": "Translated historical wording."
+  },
+  "mute_modal.indefinite": {
+    "source": "Indefinite",
+    "message": "నిర్దిష్ట కాలం",
+    "reason": "Translated historical wording."
+  },
+  "navigation_bar.direct": {
+    "source": "Direct messages",
+    "message": "డైరెక్ట్ సందేశాలు",
+    "reason": "Translated historical wording."
+  },
   "navigation_bar.explore": {
     "source": "Explore",
     "message": "అన్వేషించండి",
     "reason": "Reused v4.3 translation for identical English source."
+  },
+  "not_signed_in_indicator.not_signed_in": {
+    "source": "You need to sign in to access this resource.",
+    "message": "ఈ వనరును యాక్సెస్ చేయడానికి మీరు సైన్ ఇన్ అవ్వాలి.",
+    "reason": "Translated historical wording."
+  },
+  "notifications.column_settings.filter_bar.show_bar": {
+    "source": "Show filter bar",
+    "message": "ఫిల్టర్ బార్ చూపించు",
+    "reason": "Translated historical wording."
+  },
+  "privacy.public.long": {
+    "source": "Visible for all",
+    "message": "అందరికీ కనిపిస్తుంది",
+    "reason": "Translated historical wording."
+  },
+  "privacy.unlisted.long": {
+    "source": "Visible for all, but opted-out of discovery features",
+    "message": "అందరికీ కనిపిస్తుంది, కానీ డిస్కవరీ ఫీచర్లు నుండి మినహాయించబడింది",
+    "reason": "Translated historical wording."
   },
   "report.category.title": {
     "source": "Tell us what's going on with this {type}",
@@ -119,10 +324,85 @@
     "message": "{q}",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "search_results.total": {
+    "source": "{count, number} {count, plural, one {result} other {results}}",
+    "message": "{count, number} {count, plural, one {ఫలితం} other {ఫలితాలు}}",
+    "reason": "Translated historical wording."
+  },
+  "server_banner.introduction": {
+    "source": "{domain} is part of the decentralized social network powered by {mastodon}.",
+    "message": "{domain} అనేది {mastodon} ద్వారా నడిచే వికేంద్రీకృత సోషల్ నెట్‌వర్క్‌లో భాగం.",
+    "reason": "Translated historical wording."
+  },
+  "server_banner.learn_more": {
+    "source": "Learn more",
+    "message": "మరింత తెలుసుకోండి",
+    "reason": "Translated historical wording."
+  },
+  "sign_in_banner.sign_in": {
+    "source": "Sign in",
+    "message": "సైన్ ఇన్ చేయండి",
+    "reason": "Translated historical wording."
+  },
+  "sign_in_banner.text": {
+    "source": "Sign in to follow profiles or hashtags, favourite, share and reply to posts, or interact from your account on a different server.",
+    "message": "ప్రొఫైల్‌లు లేదా హ్యాష్‌ట్యాగ్‌లను అనుసరించడానికి, ఇష్టపడటానికి, పోస్టులకు షేర్ చేయడానికి మరియు రిప్లై చేయడానికి, లేదా వేరే సర్వర్‌లోని మీ ఖాతా నుండి ఇంటరాక్ట్ అవ్వడానికి సైన్ ఇన్ చేయండి.",
+    "reason": "Translated historical wording."
+  },
+  "status.edited": {
+    "source": "Edited {date}",
+    "message": "సరిదిద్దబడింది {date}",
+    "reason": "Translated historical wording."
+  },
+  "status.hide": {
+    "source": "Hide toot",
+    "message": "టూట్‌ను దాచండి",
+    "reason": "Translated historical wording."
+  },
+  "status.show_filter_reason": {
+    "source": "Show anyway",
+    "message": "ఏదేమైనా చూపించు",
+    "reason": "Translated historical wording."
+  },
+  "status.uncached_media_warning": {
+    "source": "Not available",
+    "message": "అందుబాటులో లేదు",
+    "reason": "Translated historical wording."
+  },
+  "timeline_hint.remote_resource_not_displayed": {
+    "source": "{resource} from other servers are not displayed.",
+    "message": "ఇతర సర్వర్ల నుండి {resource} ప్రదర్శించబడలేదు.",
+    "reason": "Translated historical wording."
+  },
+  "timeline_hint.resources.followers": {
+    "source": "Followers",
+    "message": "అను seguidores",
+    "reason": "Translated historical wording."
+  },
+  "timeline_hint.resources.follows": {
+    "source": "Follows",
+    "message": "అనుసరించినవి",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.audio_description": {
+    "source": "Describe for people with hearing loss",
+    "message": "శ్రవణ లోపం ఉన్నవారి కోసం వివరించండి",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.description_missing": {
+    "source": "No description added",
+    "message": "ఎలాంటి వివరణ జోడించబడలేదు",
+    "reason": "Translated historical wording."
+  },
   "upload_form.thumbnail": {
     "source": "Change thumbnail",
     "message": "సూక్ష్మచిత్రాన్ని మార్చండి",
     "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_form.video_description": {
+    "source": "Describe for people with hearing loss or visual impairment",
+    "message": "శ్రవణ లోపం లేదా దృష్టి లోపం ఉన్నవారి కోసం వివరించండి",
+    "reason": "Translated historical wording."
   },
   "upload_modal.analyzing_picture": {
     "source": "Analyzing picture…",

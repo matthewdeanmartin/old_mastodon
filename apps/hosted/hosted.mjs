@@ -1,7 +1,7 @@
 // Hosted mode: for a Mastodon server's admin who hosts Old Mastodon for their
 // own users (see docs/HOSTED_MODE.md). It is switched on by an
-// `old-mastodon.json` file next to the version folders. Without that file, as on
-// the public GitHub Pages copy, nothing here changes how sign-in works.
+// configured `old-mastodon.json` file next to the version folders. Standard
+// builds ship with hosted mode disabled.
 //
 // With it, every version:
 // - signs in to that server with the admin's pre-registered OAuth app instead of
@@ -34,8 +34,7 @@ async function load() {
   if (!response.ok) return null;
   try {
     const data = await response.json();
-    // The public GitHub Pages copy publishes {"hosted": false}, so the check
-    // finds a file (no 404 in the console) and quietly stays unhosted.
+    // Standard builds disable hosted mode with {"hosted": false}.
     if (data?.hosted === false) return null;
     const server = serverOrigin(String(data?.server || ''));
     if (!server) throw new Error('"server" must be the https address of a Mastodon server');

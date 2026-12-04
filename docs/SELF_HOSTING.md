@@ -6,8 +6,9 @@ Host your own copy only if you want to control the build, change it, or keep
 using it if the public copy goes away.
 
 The output is static HTML, JavaScript and CSS. No server-side code runs and no
-secrets are compiled in. Each sign-in registers a fresh OAuth app on the chosen
-Mastodon server, with its callback set to the page's own URL.
+secrets are compiled in. With ordinary sign-in, the browser registers or reuses
+an OAuth app on your Mastodon server. It sets the callback to this site's
+`signed-in/` page automatically.
 
 If you run a Mastodon server and want to host Old Mastodon for its users, with
 sign-in that skips the server address and the Authorize screen, follow
@@ -32,19 +33,17 @@ npm run install:v5
 npm run build
 ```
 
-The site is written to `dist/`: a version picker at the root and one app each in
-`v1/` through `v4/`.
+The site is written to `dist/`. Copy the whole directory, including
+`old-mastodon.json`, which defaults to ordinary sign-in with
+`{"hosted": false}`.
 
-## The `/old_mastodon/` path
+## Choose a URL
 
-The build assumes it is served under the `/old_mastodon/` path prefix. Asset URLs
-in `scripts/build.mjs`, the app entry points (`apps/v*/main.jsx`) and the picker
-(`site/index.html`) all use that path. You have two options:
-
-- **Serve it at `/old_mastodon/`.** For example, copy `dist/` to
-  `https://example.com/old_mastodon/`. This needs no code changes.
-- **Use a different path.** Replace `/old_mastodon/` in the files above, rebuild,
-  and check that every version loads its assets and completes sign-in.
+Serve the contents of `dist/` at the domain root or any directory, such as
+`/old_mastodon/` or `/tools/social/`. The same build works at each URL. Keep
+the directory structure intact and let the server redirect directory URLs to
+their trailing-slash form. If you move an installation that uses hosted mode,
+update the registered OAuth callback to the new site's `signed-in/` URL.
 
 ## Try it locally
 
@@ -54,13 +53,13 @@ For an end-user installation from a portable archive, follow the [localhost user
 npm run serve
 ```
 
-Open http://127.0.0.1:4187/old_mastodon/ . The local server only serves the
-`/old_mastodon/` prefix, so stray root-relative paths fail visibly.
+Open http://127.0.0.1:4187/old_mastodon/ . To use a different local URL,
+run `npm run serve -- /` for the root or `npm run serve -- /tools/social/`
+for a subdirectory.
 
 ## GitHub Pages (fork)
 
-1. Fork the repository and keep the name `old_mastodon`, so the Pages URL is
-   `https://<you>.github.io/old_mastodon/`.
+1. Fork the repository. Its project Pages URL is `https://<you>.github.io/<repository>/`.
 2. In the fork's settings, set Pages to deploy from **GitHub Actions**.
 3. Push to `main`. `.github/workflows/pages.yml` builds the site, runs the
    browser tests against a pinned mastodon_mock, and publishes only if they pass.
@@ -70,7 +69,7 @@ verification and rollback checklist is in [ops/DEPLOY.md](../ops/DEPLOY.md).
 
 ## Any other static host
 
-Upload `dist/` so that it is served under `/old_mastodon/`. The host needs:
+Upload the contents of `dist/` to the chosen directory. The host needs:
 
 - HTTPS. The OAuth authorization code comes back to the page in its URL, and the
   page sends it, with the PKCE verifier, to the Mastodon server.

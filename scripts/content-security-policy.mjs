@@ -24,16 +24,20 @@ export function addContentSecurityPolicies(versions) {
   const siteAssets = ["style-src 'self'", "img-src 'self'"];
   writePolicy('dist/index.html', [...siteAssets, "manifest-src 'self'"]);
   writePolicy('dist/settings/index.html', siteAssets);
-  writePolicy('dist/signed-in/index.html');
+  writePolicy('dist/signed-in/index.html', ["img-src 'self'"]);
   for (const version of versions) {
     const ocr = ocrVersions.has(version);
+    const interactionHelper = ['v4.3', 'v4.7', 'v5'].includes(version);
+    if (interactionHelper) {
+      writePolicy(`dist/${version}/remote-interaction.html`, ['connect-src https:']);
+    }
     writePolicy(`dist/${version}/index.html`, [
       `connect-src 'self' https: wss: ${loopbackHttp} ${loopbackWs}${ocr ? ' blob:' : ''}`,
       "style-src 'self' 'unsafe-inline'", // Legacy UI and runtime component styles.
       `img-src 'self' https: ${loopbackHttp} data: blob:`,
       `media-src 'self' https: ${loopbackHttp} blob: data:`,
       "font-src 'self' data:",
-      'frame-src https:', // Link previews and remote interaction dialogs.
+      interactionHelper ? "frame-src 'self' https:" : "frame-src https:", // Link previews and remote interaction dialogs.
       ocr ? "worker-src 'self' blob:" : "worker-src 'self'",
     ], ocr ? "'self' 'wasm-unsafe-eval'" : "'self'");
   }

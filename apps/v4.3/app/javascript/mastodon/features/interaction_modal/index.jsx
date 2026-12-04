@@ -281,7 +281,7 @@ class LoginForm extends React.PureComponent {
         <iframe
           ref={this.setIFrameRef}
           style={{display: 'none'}}
-          src='/remote_interaction_helper'
+          src='./remote-interaction.html'
           sandbox='allow-scripts allow-same-origin'
           title='remote interaction helper'
         />

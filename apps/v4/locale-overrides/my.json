@@ -4,6 +4,31 @@
     "message": "Mastodon သည် အခမဲ့ဖြစ်ပြီး open-source software နှင့် Mastodon gGmbH ၏ ကုန်အမှတ်တံဆိပ်တစ်ခုဖြစ်သည်။.",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "account.account_note_header": {
+    "source": "Note",
+    "message": "မှတ်ချက်",
+    "reason": "Translated historical wording."
+  },
+  "account.badges.bot": {
+    "source": "Bot",
+    "message": "ဘော့တ်",
+    "reason": "Translated historical wording."
+  },
+  "account.browse_more_on_origin_server": {
+    "source": "Browse more on the original profile",
+    "message": "မူရင်းပရိုဖိုင်တွင် ပိုမိုကြည့်ရှုရန်",
+    "reason": "Translated historical wording."
+  },
+  "account.cancel_follow_request": {
+    "source": "Withdraw follow request",
+    "message": "စောင့်ကြည့်မှုတောင်းဆိုခြင်းကို ရုပ်သိမ်းမည်",
+    "reason": "Translated historical wording."
+  },
+  "account.direct": {
+    "source": "Direct message @{name}",
+    "message": "@{name} သို့ တိုက်ရိုက်စာပို့မည်",
+    "reason": "Translated historical wording."
+  },
   "account.domain_blocked": {
     "source": "Domain blocked",
     "message": "ဒိုမိန်း ပိတ်ပင်ထားခဲ့သည်",
@@ -24,6 +49,21 @@
     "message": "{name} ၏ အထူးဖော်ပြထားသော ဟက်ရှ်တက်ဂ်များ",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "account.followers_counter": {
+    "source": "{count, plural, one {{counter} Follower} other {{counter} Followers}}",
+    "message": "{count, plural, one {{counter} နောက်လိုက်} other {{counter} နောက်လိုက်များ}}",
+    "reason": "Translated historical wording."
+  },
+  "account.following_counter": {
+    "source": "{count, plural, one {{counter} Following} other {{counter} Following}}",
+    "message": "{count, plural, one {{counter} စောင့်ကြည့်နေသည်} other {{counter} စောင့်ကြည့်နေသူများ}}",
+    "reason": "Translated historical wording."
+  },
+  "account.mute_notifications": {
+    "source": "Mute notifications from @{name}",
+    "message": "@{name} မှ အသိပေးချက်များကို တိတ်ဆိတ်စေမည်",
+    "reason": "Translated historical wording."
+  },
   "account.posts_with_replies": {
     "source": "Posts and replies",
     "message": "ပို့စ်နှင့် ရီပလိုင်းများ",
@@ -34,15 +74,125 @@
     "message": "ခွင့်ပြုချက်စောင့်နေသည်။ ဖော်လိုးပယ်ဖျက်ရန်နှိပ်ပါ",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "account.statuses_counter": {
+    "source": "{count, plural, one {{counter} Post} other {{counter} Posts}}",
+    "message": "{count, plural, one {{counter} ပို့စ်} other {{counter} ပို့စ်များ}}",
+    "reason": "Translated historical wording."
+  },
+  "account.unmute_notifications": {
+    "source": "Unmute notifications from @{name}",
+    "message": "@{name} မှ အသိပေးချက်များကို ပြန်ဖွင့်မည်",
+    "reason": "Translated historical wording."
+  },
+  "autosuggest_hashtag.per_week": {
+    "source": "{count} per week",
+    "message": "အပတ်စဉ် {count}",
+    "reason": "Translated historical wording."
+  },
   "bundle_modal_error.message": {
     "source": "Something went wrong while loading this component.",
     "message": "ဤဝက်ဘ်စာမျက်နှာအား ဖွင့်နေစဥ် အမှားတစ်ခု ဖြစ်ပေါ်ခဲ့သည်။",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "column.direct": {
+    "source": "Direct messages",
+    "message": "တိုက်ရိုက်စာများ",
+    "reason": "Translated historical wording."
+  },
+  "column.favourites": {
+    "source": "Favourites",
+    "message": "နှစ်သက်သည်များ",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.hashtag_warning": {
+    "source": "This post won't be listed under any hashtag as it is unlisted. Only public posts can be searched by hashtag.",
+    "message": "ဤပို့စ်သည် စာရင်းမပါသောကြောင့် မည်သည့် hashtag အောက်တွင်မှ ဖော်ပြမည်မဟုတ်ပါ။ Hashtag ဖြင့် ရှာဖွေနိုင်သည်မှာ အများသိ ပို့စ်များသာ ဖြစ်ပါသည်။",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.poll.add_option": {
+    "source": "Add a choice",
+    "message": "ရွေးချယ်မှုတစ်ခု ထည့်ရန်",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.poll.option_placeholder": {
+    "source": "Choice {number}",
+    "message": "ရွေးချယ်မှု {number}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.poll.remove_option": {
+    "source": "Remove this choice",
+    "message": "ဤရွေးချယ်မှုကို ဖယ်ရှားမည်",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.publish": {
+    "source": "Publish",
+    "message": "ထုတ်ဝေမည်",
+    "reason": "Translated historical wording."
+  },
   "compose_form.publish_loud": {
     "source": "{publish}!",
     "message": "{publish}!",
     "reason": "Shared symbol, name, or key label."
+  },
+  "compose_form.save_changes": {
+    "source": "Save changes",
+    "message": "အပြောင်းအလဲများကို သိမ်းမည်",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.hide": {
+    "source": "{count, plural, one {Mark media as sensitive} other {Mark media as sensitive}}",
+    "message": "{count, plural, one {မီဒီယာကို အထိခိုက်လွယ်သည်ဟု သတ်မှတ်ရန်} other {မီဒီယာကို အထိခိုက်လွယ်သည်ဟု သတ်မှတ်ရန်}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.marked": {
+    "source": "{count, plural, one {Media is marked as sensitive} other {Media is marked as sensitive}}",
+    "message": "{count, plural, one {မီဒီယာသည် အထိခိုက်လွယ်သည်ဟု သတ်မှတ်ထားသည်} other {မီဒီယာသည် အထိခိုက်လွယ်သည်ဟု သတ်မှတ်ထားသည်}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.sensitive.unmarked": {
+    "source": "{count, plural, one {Media is not marked as sensitive} other {Media is not marked as sensitive}}",
+    "message": "{count, plural, one {မီဒီယာသည် အထိခိုက်လွယ်သည်ဟု မသတ်မှတ်ရသေးပါ} other {မီဒီယာသည် အထိခိုက်လွယ်သည်ဟု မသတ်မှတ်ရသေးပါ}}",
+    "reason": "Translated historical wording."
+  },
+  "compose_form.spoiler_placeholder": {
+    "source": "Write your warning here",
+    "message": "သင့်ရဲ့ သတိပေးစကားကို ဒီမှာ ရေးပါ။",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.block.block_and_report": {
+    "source": "Block & Report",
+    "message": "ပိတ်ဆို့မည် & အစီရင်ခံမည်",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.block.message": {
+    "source": "Are you sure you want to block {name}?",
+    "message": "{name} ကို ပိတ်ဆို့လိုပါသလား။",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.cancel_follow_request.confirm": {
+    "source": "Withdraw request",
+    "message": "တောင်းဆိုမှုကို ပြန်ရုပ်သိမ်းရန်",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.cancel_follow_request.message": {
+    "source": "Are you sure you want to withdraw your request to follow {name}?",
+    "message": "{name} ကို စောင့်ကြည့်ခွင့် တောင်းဆိုမှုမှ ပြန်ရုပ်သိမ်းလိုပါသလား။",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.domain_block.message": {
+    "source": "Are you really, really sure you want to block the entire {domain}? In most cases a few targeted blocks or mutes are sufficient and preferable. You will not see content from that domain in any public timelines or your notifications. Your followers from that domain will be removed.",
+    "message": "{domain} အားလုံးကို တကယ်ပဲ ပိတ်ဆို့ချင်ပါရဲ့လား။ အများစုသော အခြေအနေများတွင် ရည်ရွယ်သည့် ပိတ်ဆို့မှုအနည်းငယ် သို့မဟုတ် တိတ်ဆိတ်ခြင်းများသည် လုံလောက်ပြီး ပိုမိုနှစ်သက်ဖွယ်ကောင်းပါသည်။ ဤဒိုမိန်းမှ အကြောင်းအရာများကို မည်သည့်အများသုံးအချိန်ဇယားများ သို့မဟုတ် သင့်အသိပေးချက်များတွင်မျှ သင်မြင်ရမည်မဟုတ်ပါ။ ထိုဒိုမိန်းမှ သင့်နောက်လိုက်များသည် ဖယ်ရှားခံရပါလိမ့်မည်။",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.mute.explanation": {
+    "source": "This will hide posts from them and posts mentioning them, but it will still allow them to see your posts and follow you.",
+    "message": "၎င်းသည် သူတို့ထံမှ ပို့စ်များနှင့် သူတို့ကို ကိုးကားသည့် ပို့စ်များကို ဖျောက်ထားလိမ့်မည်၊ သို့သော်လည်း ၎င်းတို့သည် သင့်ပို့စ်များကို မြင်နိုင်ပြီး သင့်ကို စောင့်ကြည့်နေခွင့် ရှိပါသေးသည်။",
+    "reason": "Translated historical wording."
+  },
+  "confirmations.mute.message": {
+    "source": "Are you sure you want to mute {name}?",
+    "message": "{name} ကို တိတ်ဆိတ်စေလိုပါသလား။",
+    "reason": "Translated historical wording."
   },
   "confirmations.reply.message": {
     "source": "Replying now will overwrite the message you are currently composing. Are you sure you want to proceed?",
@@ -54,6 +204,56 @@
     "message": "{name} ကို စောင်ကြည့်ခြင်းအား ပယ်ဖျက်မည်မှာသေချာပါသလား။",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "copypaste.copy": {
+    "source": "Copy",
+    "message": "ကူးယူရန်",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_links": {
+    "source": "These news stories are being talked about by people on this and other servers of the decentralized network right now.",
+    "message": "ဤသတင်းများသည် ယခုအခါ ဒီနှင့် အခြားသော ဗဟိုချုပ်ကိုင်မှုမရှိသည့် ကွန်ရက်၏ ဆာဗာများမှ လူများက ပြောဆိုနေကြပါသည်။",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.explore_statuses": {
+    "source": "These posts from this and other servers in the decentralized network are gaining traction on this server right now.",
+    "message": "ဒီနှင့် အခြားသော ဗဟိုချုပ်ကိုင်မှုမရှိသည့် ကွန်ရက်ရှိ ဆာဗာများမှ ဤပို့စ်များသည် ယခုအခါ ဒီဆာဗာတွင် စိတ်ဝင်စားမှုကို ရရှိလာနေပါသည်။",
+    "reason": "Translated historical wording."
+  },
+  "dismissable_banner.public_timeline": {
+    "source": "These are the most recent public posts from people on this and other servers of the decentralized network that this server knows about.",
+    "message": "ဤအရာများသည် ဤဆာဗာသိရှိထားသည့် ဗဟိုချုပ်ကိုင်မှုမရှိသည့် ကွန်ရက်၏ ဒီနှင့် အခြားသော ဆာဗာများမှ လူများ၏ နောက်ဆုံးပေါ် အများသုံးပို့စ်များ ဖြစ်သည်။",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.direct": {
+    "source": "You don't have any direct messages yet. When you send or receive one, it will show up here.",
+    "message": "သင့်မှာ တိုက်ရိုက်စာ မရှိသေးပါ။ သင် ပို့သည် သို့မဟုတ် လက်ခံရရှိသည့်အခါ ဤနေရာတွင် ပေါ်လာပါလိမ့်မည်။",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.favourited_statuses": {
+    "source": "You don't have any favourite posts yet. When you favourite one, it will show up here.",
+    "message": "သင့်နှစ်သက်သည့် ပို့စ်များ မရှိသေးပါ။ တစ်ခုကို နှစ်သက်လိုက်ပါက ဤနေရာတွင် ပေါ်လာမည်။",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.favourites": {
+    "source": "No one has favourited this post yet. When someone does, they will show up here.",
+    "message": "ဤပို့စ်ကို မည်သူမျှ နှစ်သက်ခြင်းမပြုရသေးပါ။ တစ်စုံတစ်ယောက်က လုပ်သည်နှင့် ဤနေရာတွင် ပေါ်လာလိမ့်မည်။",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.follow_recommendations": {
+    "source": "Looks like no suggestions could be generated for you. You can try using search to look for people you might know or explore trending hashtags.",
+    "message": "သင့်အတွက် အကြံပြုချက်များ မထုတ်ပေးနိုင်ပုံရသည်။ သင်သိနိုင်သောသူများကို ရှာဖွေရန် သို့မဟုတ် ခေတ်စားနေသော hashtag များကို ကြည့်ရှုရန် ရှာဖွေခြင်းကို စမ်းကြည့်နိုင်သည်။",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up. {suggestions}",
+    "message": "သင့်ပင်မစာမျက်နှာ အလွတ်ပါ! ၎င်းကို ပြည့်စေရန် လူအများ ပိုမိုစောင့်ကြည့်ပါ။ {suggestions}",
+    "reason": "Translated historical wording."
+  },
+  "empty_column.home.suggestions": {
+    "source": "See some suggestions",
+    "message": "အကြံပြုချက်အချို့ ကြည့်ရှုပါ",
+    "reason": "Translated historical wording."
+  },
   "empty_column.lists": {
     "source": "You don't have any lists yet. When you create one, it will show up here.",
     "message": "သင့်တွင် List မရှိသေးပါ။ List အသစ်ဖွင့်လျှင် ဤနေရာတွင်ကြည့်ရှုနိုင်မည်",
@@ -63,6 +263,11 @@
     "source": "Search results",
     "message": "ရှာဖွေမှုရလဒ်များ",
     "reason": "Reused v4.3 translation for identical English source."
+  },
+  "explore.suggested_follows": {
+    "source": "For you",
+    "message": "သင့်အတွက်",
+    "reason": "Translated historical wording."
   },
   "explore.title": {
     "source": "Explore",
@@ -74,6 +279,16 @@
     "message": "ပြီးပြီ",
     "reason": "Reused v4.7 translation for identical English wording."
   },
+  "follow_recommendations.heading": {
+    "source": "Follow people you'd like to see posts from! Here are some suggestions.",
+    "message": "သင်၏ ပို့စ်များကို မြင်လိုသောသူများကို စောင့်ကြည့်ရန်! အကြံပြုချက်အချို့ ရှိပါသည်။",
+    "reason": "Translated historical wording."
+  },
+  "follow_recommendations.lead": {
+    "source": "Posts from people you follow will show up in chronological order on your home feed. Don't be afraid to make mistakes, you can unfollow people just as easily any time!",
+    "message": "သင်စောင့်ကြည့်နေသည့်သူများထံမှ ပို့စ်များသည် သင့်ပင်မစာမျက်နှာတွင် အချိန်စဉ်အလိုက် ပေါ်လာမည်။ မှားယွင်းမှာကို မကြောက်ပါနှင့်၊ သင်သည် မည်သည့်အချိန်မဆို လူများကို စောင့်ကြည့်ခြင်းမှ ဖယ်ရှားနိုင်ပါသည်။!",
+    "reason": "Translated historical wording."
+  },
   "footer.invite": {
     "source": "Invite people",
     "message": "လူများကို ဖိတ်ပါ",
@@ -83,6 +298,16 @@
     "source": "Saved",
     "message": "သိမ်းဆည်းထားပြီး",
     "reason": "Reused v4.3 translation for identical English source."
+  },
+  "home.column_settings.basic": {
+    "source": "Basic",
+    "message": "အခြေခံ",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.description.favourite": {
+    "source": "With an account on Mastodon, you can favourite this post to let the author know you appreciate it and save it for later.",
+    "message": "Mastodon တွင် အကောင့်ရှိခြင်းဖြင့်၊ စာရေးသူအား သင်နှစ်သက်ကြောင်း သိစေရန်နှင့် နောက်ကျအသုံးပြုရန်အတွက် ဤပို့စ်ကို နှစ်သက်နိုင်သည်။",
+    "reason": "Translated historical wording."
   },
   "interaction_modal.description.follow": {
     "source": "With an account on Mastodon, you can follow {name} to receive their posts in your home feed.",
@@ -99,6 +324,21 @@
     "message": "Mastodon အကောင့်တစ်ခုဖြင့် သင် ဤပို့စ်ကို တုံ့ပြန်နိုင်ပါသည်။",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "interaction_modal.other_server_instructions": {
+    "source": "Copy and paste this URL into the search field of your favourite Mastodon app or the web interface of your Mastodon server.",
+    "message": "ဤ URL ကို သင့်အကြိုက်ဆုံး Mastodon အက်ပ်၏ ရှာဖွေမှု ကွက်လပ်ထဲသို့ သို့မဟုတ် သင့် Mastodon ဆာဗာ၏ ဝဘ်အင်တာဖေ့စ်ထဲသို့ ကူးထည့်ပါ။",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.preamble": {
+    "source": "Since Mastodon is decentralized, you can use your existing account hosted by another Mastodon server or compatible platform if you don't have an account on this one.",
+    "message": "Mastodon သည် ဗဟိုချုပ်ကိုင်မှုမရှိသောကြောင့်၊ ဤနေရာတွင် အကောင့်မရှိပါက အခြား Mastodon ဆာဗာ သို့မဟုတ် လိုက်လျောညီထွေဖြစ်သော ပလက်ဖောင်းမှ သင်၏ လက်ရှိအကောင့်ကို အသုံးပြုနိုင်ပါသည်။",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.title.favourite": {
+    "source": "Favourite {name}'s post",
+    "message": "အမည် {name} ၏ ပို့စ်ကို နှစ်သက်ရန်",
+    "reason": "Translated historical wording."
+  },
   "interaction_modal.title.follow": {
     "source": "Follow {name}",
     "message": "{name} ကို စောင့်ကြည့်မယ်",
@@ -113,6 +353,21 @@
     "source": "Reply to {name}'s post",
     "message": "{name} ၏ ပို့စ်ကို စာပြန်မယ်",
     "reason": "Reused v4.3 translation for identical English source."
+  },
+  "keyboard_shortcuts.direct": {
+    "source": "to open direct messages column",
+    "message": "တိုက်ရိုက်မက်ဆေ့ခ်ျများ ကဏ္ဍကို ဖွင့်ရန်",
+    "reason": "Translated historical wording."
+  },
+  "lightbox.compress": {
+    "source": "Compress image view box",
+    "message": "ပုံမြင်ကွင်း ဘောက်စ်ကို ကျုံ့ပါ",
+    "reason": "Translated historical wording."
+  },
+  "lightbox.expand": {
+    "source": "Expand image view box",
+    "message": "ပုံမြင်ကွင်း ဘောက်စ်ကို ချဲ့ထွင်ပါ",
+    "reason": "Translated historical wording."
   },
   "limited_account_hint.title": {
     "source": "This profile has been hidden by the moderators of {domain}.",
@@ -159,6 +414,41 @@
     "message": "သင့်၏စာရင်းများ",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "loading_indicator.label": {
+    "source": "Loading...",
+    "message": "တင်နေသည်...",
+    "reason": "Translated historical wording."
+  },
+  "media_gallery.toggle_visible": {
+    "source": "{number, plural, one {Hide image} other {Hide images}}",
+    "message": "{number, plural, one {ပုံရိပ်ကို ဖျောက်ရန်} other {ပုံရိပ်များကို ဖျောက်ရန်}}",
+    "reason": "Translated historical wording."
+  },
+  "missing_indicator.label": {
+    "source": "Not found",
+    "message": "မတွေ့ပါ",
+    "reason": "Translated historical wording."
+  },
+  "missing_indicator.sublabel": {
+    "source": "This resource could not be found",
+    "message": "ဤအရင်းအမြစ်ကို ရှာမတွေ့ပါ။",
+    "reason": "Translated historical wording."
+  },
+  "mute_modal.duration": {
+    "source": "Duration",
+    "message": "ကြာချိန်",
+    "reason": "Translated historical wording."
+  },
+  "mute_modal.hide_notifications": {
+    "source": "Hide notifications from this user?",
+    "message": "ဤအသုံးပြုသူထံမှ အသိပေးချက်များကို ဖျောက်မည်လား။",
+    "reason": "Translated historical wording."
+  },
+  "mute_modal.indefinite": {
+    "source": "Indefinite",
+    "message": "သတ်မှတ်ကာလမရှိ",
+    "reason": "Translated historical wording."
+  },
   "navigation_bar.community_timeline": {
     "source": "Local timeline",
     "message": "ဒေသစံတော်ချိန်",
@@ -169,6 +459,11 @@
     "message": "ပို့စ်အသစ်ရေးပါ",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "navigation_bar.direct": {
+    "source": "Direct messages",
+    "message": "တိုက်ရိုက်စာများ",
+    "reason": "Translated historical wording."
+  },
   "navigation_bar.discover": {
     "source": "Discover",
     "message": "ရှာဖွေပါ",
@@ -178,6 +473,11 @@
     "source": "Explore",
     "message": "စူးစမ်းရန်",
     "reason": "Reused v4.3 translation for identical English source."
+  },
+  "navigation_bar.favourites": {
+    "source": "Favourites",
+    "message": "နှစ်သက်မှုများ",
+    "reason": "Translated historical wording."
   },
   "navigation_bar.personal": {
     "source": "Personal",
@@ -199,6 +499,61 @@
     "message": "လုံခြုံရေး",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "not_signed_in_indicator.not_signed_in": {
+    "source": "You need to sign in to access this resource.",
+    "message": "ဤအရင်းအမြစ်ကို ဝင်ရောက်ရန် သင် အကောင့်ဝင်ရန် လိုအပ်ပါသည်။",
+    "reason": "Translated historical wording."
+  },
+  "notification.mention": {
+    "source": "{name} mentioned you",
+    "message": "{name} က သင့်ကို ဖော်ပြခဲ့သည်",
+    "reason": "Translated historical wording."
+  },
+  "notification.poll": {
+    "source": "A poll you have voted in has ended",
+    "message": "သင် မဲပေးခဲ့သည့် စစ်တမ်းတစ်ခု ရပ်သွားပါပြီ။",
+    "reason": "Translated historical wording."
+  },
+  "notifications.column_settings.favourite": {
+    "source": "Favourites:",
+    "message": "နှစ်သက်မှုများ:",
+    "reason": "Translated historical wording."
+  },
+  "notifications.column_settings.filter_bar.show_bar": {
+    "source": "Show filter bar",
+    "message": "စစ်ထုတ်ဘား ပြသရန်",
+    "reason": "Translated historical wording."
+  },
+  "notifications.filter.favourites": {
+    "source": "Favourites",
+    "message": "နှစ်သက်မှုများ",
+    "reason": "Translated historical wording."
+  },
+  "privacy.direct.long": {
+    "source": "Visible for mentioned users only",
+    "message": "ဖော်ပြခံရသူများအတွက်သာ မြင်ရမည်",
+    "reason": "Translated historical wording."
+  },
+  "privacy.private.long": {
+    "source": "Visible for followers only",
+    "message": "နောက်လိုက်များအတွက်သာ မြင်ရမည်",
+    "reason": "Translated historical wording."
+  },
+  "privacy.public.long": {
+    "source": "Visible for all",
+    "message": "အားလုံးအတွက် မြင်ရမည်",
+    "reason": "Translated historical wording."
+  },
+  "privacy.unlisted.long": {
+    "source": "Visible for all, but opted-out of discovery features",
+    "message": "အားလုံးအတွက် မြင်ရသော်လည်း ရှာဖွေတွေ့ရှိမှုအင်္ဂါရပ်များမှ ရွေးချယ်ထားသည်",
+    "reason": "Translated historical wording."
+  },
+  "privacy.unlisted.short": {
+    "source": "Unlisted",
+    "message": "စာရင်းမပါ",
+    "reason": "Translated historical wording."
+  },
   "regeneration_indicator.label": {
     "source": "Loading…",
     "message": "လုပ်ဆောင်နေသည်…",
@@ -219,15 +574,100 @@
     "message": "ပို့စ်",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "search_popout.search_format": {
+    "source": "Advanced search format",
+    "message": "အဆင့်မြင့် ရှာဖွေမှု ပုံစံ",
+    "reason": "Translated historical wording."
+  },
+  "search_popout.tips.hashtag": {
+    "source": "hashtag",
+    "message": "ဟက်ရှ်တဂ်",
+    "reason": "Translated historical wording."
+  },
+  "search_popout.tips.text": {
+    "source": "Simple text returns matching display names, usernames and hashtags",
+    "message": "ရိုးရှင်းသော စာသားသည် ကိုက်ညီသည့် ပြသနာမည်များ၊ အသုံးပြုသူအမည်များနှင့် #hashtags များကို ပြန်ပေးပါသည်",
+    "reason": "Translated historical wording."
+  },
+  "search_popout.tips.user": {
+    "source": "user",
+    "message": "အသုံးပြုသူ",
+    "reason": "Translated historical wording."
+  },
+  "search_results.accounts": {
+    "source": "People",
+    "message": "လူများ",
+    "reason": "Translated historical wording."
+  },
   "search_results.nothing_found": {
     "source": "Could not find anything for these search terms",
     "message": "ရှာဖွေလိုသောအရာမရှိပါ",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "search_results.statuses_fts_disabled": {
+    "source": "Searching posts by their content is not enabled on this Mastodon server.",
+    "message": "ဤ Mastodon ဆာဗာတွင် ပို့စ်များကို အကြောင်းအရာဖြင့် ရှာဖွေခြင်းကို ခွင့်မပြုပါ။",
+    "reason": "Translated historical wording."
+  },
   "search_results.title": {
     "source": "Search for {q}",
     "message": "{q} ကို ရှာပါ",
     "reason": "Reused v4.3 translation for identical English source."
+  },
+  "search_results.total": {
+    "source": "{count, number} {count, plural, one {result} other {results}}",
+    "message": "{count, number} {count, plural, one {ရလဒ်တစ်ခု} other {ရလဒ်များ}}",
+    "reason": "Translated historical wording."
+  },
+  "server_banner.introduction": {
+    "source": "{domain} is part of the decentralized social network powered by {mastodon}.",
+    "message": "{domain} သည် {mastodon} မှ စွမ်းအားပေးထားသော ဗဟိုချုပ်ကိုင်မှုမဲ့ လူမှုကွန်ရက်၏ အစိတ်အပိုင်းဖြစ်သည်။",
+    "reason": "Translated historical wording."
+  },
+  "server_banner.learn_more": {
+    "source": "Learn more",
+    "message": "ပိုမိုလေ့လာရန်",
+    "reason": "Translated historical wording."
+  },
+  "sign_in_banner.sign_in": {
+    "source": "Sign in",
+    "message": "ဝင်ရောက်ရန်",
+    "reason": "Translated historical wording."
+  },
+  "sign_in_banner.text": {
+    "source": "Sign in to follow profiles or hashtags, favourite, share and reply to posts, or interact from your account on a different server.",
+    "message": "ပရိုဖိုင်များ သို့မဟုတ် #hashtags များကို စောင့်ကြည့်ရန်၊ နှစ်သက်ရန်၊ ပို့စ်များအား ဝေမျှရန်နှင့် ပြန်လည်ဖြေကြားရန်၊ သို့မဟုတ် အခြားဆာဗာမှ သင်၏အကောင့်ဖြင့် အပြန်အလှန်ဆက်သွယ်ရန် ဝင်ရောက်ပါ။",
+    "reason": "Translated historical wording."
+  },
+  "status.direct": {
+    "source": "Direct message @{name}",
+    "message": "@{name} ကို တိုက်ရိုက်မက်ဆေ့ခ်ျပေးမည်",
+    "reason": "Translated historical wording."
+  },
+  "status.edited": {
+    "source": "Edited {date}",
+    "message": "{date} တွင် ပြင်ဆင်ထားသည်",
+    "reason": "Translated historical wording."
+  },
+  "status.embed": {
+    "source": "Embed",
+    "message": "ထည့်သွင်းမှု",
+    "reason": "Translated historical wording."
+  },
+  "status.favourite": {
+    "source": "Favourite",
+    "message": "နှစ်သက်ရန်",
+    "reason": "Translated historical wording."
+  },
+  "status.filtered": {
+    "source": "Filtered",
+    "message": "စစ်ထုတ်ထားသည်",
+    "reason": "Translated historical wording."
+  },
+  "status.hide": {
+    "source": "Hide toot",
+    "message": "ပို့စ်ကို ဖျောက်မည်",
+    "reason": "Translated historical wording."
   },
   "status.pinned": {
     "source": "Pinned post",
@@ -239,10 +679,95 @@
     "message": "မူရင်းပုံစံဖြင့် Boost လုပ်ပါ",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "status.show_filter_reason": {
+    "source": "Show anyway",
+    "message": "ဘယ်လိုပဲဖြစ်ဖြစ် ပြသပါ",
+    "reason": "Translated historical wording."
+  },
+  "status.show_less": {
+    "source": "Show less",
+    "message": "ပို၍ဖော်ပြရန်နည်း",
+    "reason": "Translated historical wording."
+  },
+  "status.show_more": {
+    "source": "Show more",
+    "message": "ပို၍ဖော်ပြမည်",
+    "reason": "Translated historical wording."
+  },
+  "status.uncached_media_warning": {
+    "source": "Not available",
+    "message": "ရရှိနိုင်ခြင်းမရှိပါ",
+    "reason": "Translated historical wording."
+  },
+  "suggestions.dismiss": {
+    "source": "Dismiss suggestion",
+    "message": "အကြံပြုချက်ကို ပယ်ချမည်",
+    "reason": "Translated historical wording."
+  },
+  "suggestions.header": {
+    "source": "You might be interested in…",
+    "message": "သင့်စိတ်ဝင်စားဖွယ်ရာများ…",
+    "reason": "Translated historical wording."
+  },
+  "tabs_bar.federated_timeline": {
+    "source": "Federated",
+    "message": "ပေါင်းစပ်ထားသော",
+    "reason": "Translated historical wording."
+  },
+  "tabs_bar.local_timeline": {
+    "source": "Local",
+    "message": "ဒေသတွင်း",
+    "reason": "Translated historical wording."
+  },
+  "timeline_hint.remote_resource_not_displayed": {
+    "source": "{resource} from other servers are not displayed.",
+    "message": "{resource} ကို အခြားဆာဗာများမှ ပြသမည်မဟုတ်ပါ။",
+    "reason": "Translated historical wording."
+  },
+  "timeline_hint.resources.followers": {
+    "source": "Followers",
+    "message": "နောက်လိုက်များ",
+    "reason": "Translated historical wording."
+  },
+  "timeline_hint.resources.follows": {
+    "source": "Follows",
+    "message": "လိုက်following များ",
+    "reason": "Translated historical wording."
+  },
+  "timeline_hint.resources.statuses": {
+    "source": "Older posts",
+    "message": "ပိုမိုအစောပိုင်းပို့စ်များ",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.audio_description": {
+    "source": "Describe for people with hearing loss",
+    "message": "ကြားရမှုဆုံးရှုံးသူများအတွက် ဖော်ပြချက်ပေးပါ",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.description": {
+    "source": "Describe for the visually impaired",
+    "message": "အမြင်အာရုံချို့တဲ့သူများအတွက် ဖော်ပြချက်ပေးပါ",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.description_missing": {
+    "source": "No description added",
+    "message": "ဖော်ပြချက်မထည့်ရသေးပါ",
+    "reason": "Translated historical wording."
+  },
   "upload_form.thumbnail": {
     "source": "Change thumbnail",
     "message": "ပုံသေးကို ပြောင်းပါ",
     "reason": "Reused v4.3 translation for identical English source."
+  },
+  "upload_form.undo": {
+    "source": "Delete",
+    "message": "ဖျက်မည်",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.video_description": {
+    "source": "Describe for people with hearing loss or visual impairment",
+    "message": "ကြားမှုဆုံးရှုံးခြင်း သို့မဟုတ် အမြင်အာရုံချို့တဲ့သူများအတွက် ဖော်ပြချက်ပေးပါ",
+    "reason": "Translated historical wording."
   },
   "upload_modal.analyzing_picture": {
     "source": "Analyzing picture…",

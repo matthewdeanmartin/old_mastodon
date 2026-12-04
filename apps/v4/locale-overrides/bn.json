@@ -119,15 +119,35 @@
     "message": "অনুসন্ধানের ফলাফল",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "explore.suggested_follows": {
+    "source": "For you",
+    "message": "আপনার জন্য",
+    "reason": "Translated historical wording."
+  },
   "explore.title": {
     "source": "Explore",
     "message": "পরিব্রাজন",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "follow_recommendations.heading": {
+    "source": "Follow people you'd like to see posts from! Here are some suggestions.",
+    "message": "যাদের পোস্ট দেখতে চান তাদের অনুসরণ করুন! এখানে কিছু পরামর্শ দেওয়া হলো।",
+    "reason": "Translated historical wording."
+  },
+  "follow_recommendations.lead": {
+    "source": "Posts from people you follow will show up in chronological order on your home feed. Don't be afraid to make mistakes, you can unfollow people just as easily any time!",
+    "message": "আপনি যাদের অনুসরণ করেন, তাদের পোস্টগুলো আপনার হোম ফিডে ক্রমানুসারে দেখাবে। ভুল করতে ভয় পাবেন না, আপনি যেকোনো সময় সহজেই কাউকে আনফলো করতে পারেন!",
+    "reason": "Translated historical wording."
+  },
   "footer.invite": {
     "source": "Invite people",
     "message": "কাউকে আমন্ত্রণ জানান",
     "reason": "Reused v4.3 translation for identical English source."
+  },
+  "interaction_modal.description.favourite": {
+    "source": "With an account on Mastodon, you can favourite this post to let the author know you appreciate it and save it for later.",
+    "message": "মাস্টোডনে একটি অ্যাকাউন্ট দিয়ে, আপনি এই পোস্টটি ফেভারিট করে লেখককে জানাতে পারেন যে আপনি এটি পছন্দ করেছেন এবং পরে সেভ করে রাখতে পারেন।",
+    "reason": "Translated historical wording."
   },
   "interaction_modal.description.follow": {
     "source": "With an account on Mastodon, you can follow {name} to receive their posts in your home feed.",
@@ -144,6 +164,21 @@
     "message": "মাস্টোডনে অ্যাকাউন্ট থাকলে, আপনি এই পোস্টে উত্তর দিতে পারেন।",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "interaction_modal.other_server_instructions": {
+    "source": "Copy and paste this URL into the search field of your favourite Mastodon app or the web interface of your Mastodon server.",
+    "message": "এই URL টি আপনার পছন্দের মাস্টোডন অ্যাপের সার্চ ফিল্ডে বা আপনার মাস্টোডন সার্ভারের ওয়েব ইন্টারফেসে কপি-পেস্ট করুন।",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.preamble": {
+    "source": "Since Mastodon is decentralized, you can use your existing account hosted by another Mastodon server or compatible platform if you don't have an account on this one.",
+    "message": "যেহেতু মাস্টোডন বিকেন্দ্রীভূত, তাই এই প্ল্যাটফর্মে অ্যাকাউন্ট না থাকলেও আপনি অন্য কোনো মাস্টোডন সার্ভার বা সামঞ্জস্যপূর্ণ প্ল্যাটফর্ম দ্বারা হোস্ট করা আপনার বিদ্যমান অ্যাকাউন্ট ব্যবহার করতে পারেন।",
+    "reason": "Translated historical wording."
+  },
+  "interaction_modal.title.favourite": {
+    "source": "Favourite {name}'s post",
+    "message": "পছন্দের {name}-এর পোস্ট",
+    "reason": "Translated historical wording."
+  },
   "interaction_modal.title.follow": {
     "source": "Follow {name}",
     "message": "{name}-কে অনুসরণ করুন",
@@ -159,6 +194,21 @@
     "message": "{name}-এর পোস্টে উত্তর দিন",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "keyboard_shortcuts.direct": {
+    "source": "to open direct messages column",
+    "message": "সরাসরি বার্তা কলাম খোলার জন্য",
+    "reason": "Translated historical wording."
+  },
+  "lightbox.compress": {
+    "source": "Compress image view box",
+    "message": "ছবি ভিউ বক্স সংকুচিত করুন",
+    "reason": "Translated historical wording."
+  },
+  "lightbox.expand": {
+    "source": "Expand image view box",
+    "message": "ছবি ভিউ বক্স প্রসারিত করুন",
+    "reason": "Translated historical wording."
+  },
   "limited_account_hint.title": {
     "source": "This profile has been hidden by the moderators of {domain}.",
     "message": "{domain}-এর মডারেটররা এই প্রোফাইলটি লুকিয়ে রেখেছেন।",
@@ -169,10 +219,45 @@
     "message": "উত্তর দেখান:",
     "reason": "Reused v4.3 translation for identical English source."
   },
+  "media_gallery.toggle_visible": {
+    "source": "{number, plural, one {Hide image} other {Hide images}}",
+    "message": "{number, plural, one {ছবিটি লুকান} other {ছবিগুলো লুকান}}",
+    "reason": "Translated historical wording."
+  },
+  "mute_modal.indefinite": {
+    "source": "Indefinite",
+    "message": "অনির্দিষ্টকাল",
+    "reason": "Translated historical wording."
+  },
+  "navigation_bar.direct": {
+    "source": "Direct messages",
+    "message": "সরাসরি বার্তা",
+    "reason": "Translated historical wording."
+  },
   "navigation_bar.explore": {
     "source": "Explore",
     "message": "পরিব্রাজন",
     "reason": "Reused v4.3 translation for identical English source."
+  },
+  "not_signed_in_indicator.not_signed_in": {
+    "source": "You need to sign in to access this resource.",
+    "message": "এই রিসোর্স অ্যাক্সেস করতে আপনাকে সাইন ইন করতে হবে।",
+    "reason": "Translated historical wording."
+  },
+  "notifications.column_settings.filter_bar.show_bar": {
+    "source": "Show filter bar",
+    "message": "ফিল্টার বার দেখান",
+    "reason": "Translated historical wording."
+  },
+  "privacy.public.long": {
+    "source": "Visible for all",
+    "message": "সকলের জন্য দৃশ্যমান",
+    "reason": "Translated historical wording."
+  },
+  "privacy.unlisted.long": {
+    "source": "Visible for all, but opted-out of discovery features",
+    "message": "সকলের জন্য দৃশ্যমান, তবে আবিষ্কার বৈশিষ্ট্য থেকে অপসারিত",
+    "reason": "Translated historical wording."
   },
   "report.category.title": {
     "source": "Tell us what's going on with this {type}",
@@ -198,6 +283,46 @@
     "source": "Search for {q}",
     "message": "{q} অনুসন্ধান করুন",
     "reason": "Reused v4.3 translation for identical English source."
+  },
+  "server_banner.introduction": {
+    "source": "{domain} is part of the decentralized social network powered by {mastodon}.",
+    "message": "{domain} হলো {mastodon} দ্বারা চালিত বিকেন্দ্রীভূত সামাজিক নেটওয়ার্কের অংশ।",
+    "reason": "Translated historical wording."
+  },
+  "server_banner.learn_more": {
+    "source": "Learn more",
+    "message": "আরও জানুন",
+    "reason": "Translated historical wording."
+  },
+  "sign_in_banner.sign_in": {
+    "source": "Sign in",
+    "message": "সাইন ইন করুন",
+    "reason": "Translated historical wording."
+  },
+  "sign_in_banner.text": {
+    "source": "Sign in to follow profiles or hashtags, favourite, share and reply to posts, or interact from your account on a different server.",
+    "message": "প্রোফাইল বা হ্যাশট্যাগ অনুসরণ করতে, পোস্ট পছন্দ করতে, শেয়ার করতে এবং উত্তর দিতে, অথবা অন্য সার্ভারে আপনার অ্যাকাউন্ট থেকে ইন্টারঅ্যাক্ট করতে সাইন ইন করুন।",
+    "reason": "Translated historical wording."
+  },
+  "status.edited": {
+    "source": "Edited {date}",
+    "message": "সম্পাদিত {date}",
+    "reason": "Translated historical wording."
+  },
+  "status.hide": {
+    "source": "Hide toot",
+    "message": "টুটটি লুকান",
+    "reason": "Translated historical wording."
+  },
+  "status.show_filter_reason": {
+    "source": "Show anyway",
+    "message": "যাই হোক দেখান",
+    "reason": "Translated historical wording."
+  },
+  "upload_form.description_missing": {
+    "source": "No description added",
+    "message": "কোনো বিবরণ যোগ করা হয়নি",
+    "reason": "Translated historical wording."
   },
   "upload_modal.applying": {
     "source": "Applying…",

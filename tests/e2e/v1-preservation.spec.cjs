@@ -36,8 +36,7 @@ test('original column pinning, movement and removal survive reload', async ({pag
 
 test('server links leave Pages and original emoji assets load locally', async ({page},info) => {
   const missing=[];
-  // old-mastodon.json is optional (hosted mode only), so its absence is expected.
-  page.on('response',response=>{if(response.status()>=400 && !response.url().endsWith('/old-mastodon.json')) missing.push(response.url());});
+  page.on('response',response=>{if(response.status()>=400) missing.push(response.url());});
   await login(page);
   await expect(page.getByRole('link',{name:'Preferences',exact:true}).first()).toHaveAttribute('href',origin+'/settings/preferences');
   await expect(page.getByRole('link',{name:/^Edit profile/})).toHaveAttribute('href',origin+'/settings/profile');

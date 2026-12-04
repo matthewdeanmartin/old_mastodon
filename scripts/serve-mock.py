@@ -25,7 +25,7 @@ def create_app(config: MastodonMockConfig) -> FastAPI:
     app = original_create_app(config)
     # The pinned mock's fault middleware sits outside its normal CORS layer.
     # Let browser tests observe real injected 429/503 responses, not CORS errors.
-    app.add_middleware(CORSMiddleware, allow_origins=["http://127.0.0.1:4187"],
+    app.add_middleware(CORSMiddleware, allow_origins=["http://127.0.0.1:4187", "http://127.0.0.1:4188"],
                        allow_methods=["*"], allow_headers=["*"],
                        expose_headers=["Link", "Retry-After", "X-RateLimit-Reset"])
     app.add_middleware(ProtocolTokenBridge)

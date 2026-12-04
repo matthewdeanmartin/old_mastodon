@@ -3,9 +3,8 @@
 This guide is for the admin of a Mastodon server who wants to offer Old Mastodon
 to their own users, with sign-in as smooth as Mastodon's own web app.
 
-The public copy on GitHub Pages works with any server, but each person has to
-type their server's address and approve the app on Mastodon's "Authorize" screen,
-once per version and browser tab. In **hosted mode**, your copy knows your server
+On the public GitHub Pages copy, people choose their Mastodon server and
+authorize the app there. In **hosted mode**, your copy knows your server
 and uses an app you registered and marked as trusted. Someone already logged in
 to your server just sees a brief redirect and lands in the interface. Nothing to
 type, nothing to approve.
@@ -58,8 +57,8 @@ The site is in `dist/`. Copy it so that it is served at
 `/old_mastodon/` and the versions at `/old_mastodon/v0/` through
 `/old_mastodon/v5/`.
 
-The build expects the `/old_mastodon/` path. To use another path, see "The
-`/old_mastodon/` path" in [SELF_HOSTING.md](SELF_HOSTING.md).
+You can serve the same build at the domain root or any subdirectory. Use
+the chosen site's full URL for the OAuth callback in step 2.
 
 ## 2. Register the app on your server
 
@@ -100,14 +99,15 @@ What this does:
   Authorized apps**. As with Mastodon's own web app, they can't revoke a
   superapp there; you can, in step 6.
 
-## 3. Add `old-mastodon.json`
+## 3. Configure `old-mastodon.json`
 
-Create `old-mastodon.json` in the site's root folder, next to the version
-folders, so it is served at
+The build ships `old-mastodon.json` with `{"hosted": false}`. Edit the file
+next to the version folders so it is served at
 `https://old.example.social/old_mastodon/old-mastodon.json`:
 
 ```json
 {
+  "hosted": true,
   "server": "https://example.social",
   "client_id": "paste client_id here",
   "client_secret": "paste client_secret here",
@@ -118,6 +118,7 @@ folders, so it is served at
 
 | Setting | Meaning |
 |---|---|
+| `hosted` | Set to `true` to enable hosted mode with the server and app below. |
 | `server` | Your Mastodon server's address: `https://` and the domain, nothing else. |
 | `client_id`, `client_secret` | From step 2. |
 | `auto_sign_in` | `true` (default): open the server's sign-in straight away. `false`: show the sign-in screen with your server filled in, and sign in when the user clicks **Sign in**. That screen is also where people can turn on browser notifications, so choose `false` if you want to offer them. |
@@ -181,8 +182,8 @@ in your browser."
   app.update!(redirect_uri: app.redirect_uri + "\nhttps://old.example.social/old_mastodon/signed-in/")
   ```
 
-- **Back to the ordinary sign-in:** delete `old-mastodon.json`. The site then
-  behaves like the GitHub Pages copy.
+- **Back to the ordinary sign-in:** replace the contents of
+  `old-mastodon.json` with `{"hosted": false}`.
 - **Bring back the Authorize screen:** `app.update!(superapp: false)`.
 - **An app created before notifications were supported:** allow them with
   `app.update!(scopes: 'read write follow push')`. Without that, signing in
@@ -195,7 +196,7 @@ in your browser."
 
 | What you see | Likely cause |
 |---|---|
-| The ordinary sign-in screen with `mastodon.social` filled in | `old-mastodon.json` isn't found or isn't valid. Open its address in a browser: it must load as JSON. The browser console says why a file was ignored. |
+| The ordinary sign-in screen with `mastodon.social` filled in | Check the URL of `old-mastodon.json`. It must load as JSON with hosted mode enabled and the server and app details from step 3. The browser console explains malformed settings. |
 | Mastodon says "The redirect uri included is not valid" | The app's redirect address isn't exactly `https://old.example.social/old_mastodon/signed-in/` (check `https` vs `http`, the path, the trailing `/`), or the app was registered before the shared sign-in (see step 6). |
 | Mastodon says "Client authentication failed" or the sign-in fails after the redirect | `client_id` or `client_secret` doesn't match the app. Print them again: `Doorkeeper::Application.find_by!(name: 'Old Mastodon').then { puts _1.uid, _1.secret }`. |
 | The Authorize screen still appears | The app isn't a superapp: `app.update!(superapp: true)`. |
@@ -205,8 +206,8 @@ in your browser."
 ## How it works
 
 **Old Mastodon's side.** Each version loads `../old-mastodon.json` when it
-starts. Without the file, nothing changes: the public GitHub Pages copy has no
-such file. With it, a sign-in to the configured server uses your app (the
+starts. The default file selects ordinary sign-in. With hosted mode enabled, a
+sign-in to the configured server uses your app (the
 ordinary sign-in registers one app per server through `POST /api/v1/apps`, and
 reuses it), and, with `auto_sign_in`, starts right away. The sign-in is OAuth 2
 with PKCE, so Old Mastodon never sees a password, and afterwards it talks only

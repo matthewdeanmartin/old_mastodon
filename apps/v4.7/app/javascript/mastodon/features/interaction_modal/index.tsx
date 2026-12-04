@@ -119,7 +119,7 @@ const sendToFrame = (
   intent: string,
 ): void => {
   if (valueToDomain(value.trim()) === localDomain) {
-    window.location.href = '/auth/sign_in';
+    window.location.href = '?sign_in';
     return;
   }
 
@@ -348,7 +348,7 @@ const LoginForm: React.FC<{
       <iframe
         ref={iframeRef}
         style={{ display: 'none' }}
-        src='/remote_interaction_helper'
+        src='./remote-interaction.html'
         sandbox='allow-scripts allow-same-origin'
         title='remote interaction helper'
       />

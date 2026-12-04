@@ -8,6 +8,7 @@ try {
   // A deployed superapp's registered HTTPS callback belongs to its web host.
   const hostedConfig = resolve('dist/old-mastodon.json');
   cpSync('dist', site, { recursive: true, filter: file => resolve(file) !== hostedConfig });
+  cpSync('site/old-mastodon.json', resolve(site, 'old-mastodon.json'));
   const index = resolve(site, 'index.html');
   const html = readFileSync(index, 'utf8');
   writeFileSync(index, html.replace(/<div id="install-app"[\s\S]*?<\/details>\s*<\/div>/, '')

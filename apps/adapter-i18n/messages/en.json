@@ -1,4 +1,10 @@
 {
+  "old_mastodon.update.updating": "Reloading to get the latest client files…",
+  "old_mastodon.update.draft": "Part of the client couldn’t load. Finish or copy your draft before reloading.",
+  "old_mastodon.update.offline": "This part of the client is unavailable offline. Reconnect before reloading.",
+  "old_mastodon.update.retry": "Part of the client still couldn’t load. You can try reloading this page.",
+  "old_mastodon.update.reload": "Reload",
+  "old_mastodon.update.dismiss": "Dismiss",
   "old_mastodon.transfer.title": "Import and export preferences",
   "old_mastodon.transfer.dropbox": "Connect Dropbox",
   "old_mastodon.transfer.scope": "Includes appearance, layout, language and website preferences. Sign-in details and notification subscriptions stay on this device. Importing a file replaces the included preferences.",

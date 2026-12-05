@@ -166,6 +166,7 @@
     "mastodon/features/ui/components/bundle_column_error.jsx": "Load the error image (/oops.gif) from this app's folder instead of the site root.",
     "mastodon/features/ui/components/embed_modal.tsx": "Replace the private /api/web/embeds call with a short dialog linking to the selected server.",
     "mastodon/features/ui/components/link_footer.jsx": "Add the compact Old Mastodon line (other versions, local layout, language) to the original footer.",
+    "mastodon/features/ui/containers/bundle_container.js": "Route caught module-load failures to the deployment recovery banner while completing the normal failed-load action.",
     "mastodon/locales/load_locale.ts": "Import catalogs by relative path so esbuild can bundle them (Webpack resolved the mastodon/ alias).",
     "mastodon/stream.js": "Apply the same missing-field defaults to streamed posts and notifications.",
     "mastodon/utils/log_out.ts": "End the tab-local OAuth session instead of calling the server's cookie-based sign-out."
@@ -181,6 +182,7 @@
     "mastodon/features/emoji/index.ts": "Load emoji data on the main thread; the worker cannot see which server the tab signed in to.",
     "mastodon/features/emoji/loader.ts": "Fetch custom emoji from the selected server instead of this static site.",
     "mastodon/features/interaction_modal/index.tsx": "Load the same-origin remote interaction helper from the version directory.",
+    "mastodon/features/ui/components/bundle.jsx": "Handle a missing lazy route module through the deployment recovery banner before displaying the column fallback.",
     "mastodon/features/ui/components/embed_modal.tsx": "Replace the private /api/web/embeds call with a short dialog linking to the selected server.",
     "mastodon/features/ui/components/link_footer.tsx": "Add the compact Old Mastodon section (other versions, local layout, language) to the original footer.",
     "mastodon/stream.js": "Apply the same missing-field defaults to streamed posts and notifications.",

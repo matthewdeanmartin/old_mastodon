@@ -117,5 +117,16 @@ const layoutMessages = Object.fromEntries(Object.entries({ en: adapterCatalogs.e
 await build({entryPoints:['site/picker.js'],bundle:true,format:'esm',outfile:'dist/picker.js',minify:true,plugins:[siteLanguages],
   define: { __OLD_MASTODON_LAYOUT_MESSAGES__: JSON.stringify(layoutMessages) },
 });
+// A stable, local script must run even if the entry module's own imports fail.
+const recoveryMessages = Object.fromEntries(Object.entries(adapterCatalogs.english).filter(([id]) => id.startsWith('old_mastodon.update.')));
+await build({ entryPoints: ['site/update-recovery.js'], outfile: 'dist/update-recovery.js', minify: true,
+  define: { __RECOVERY_MESSAGES__: JSON.stringify(recoveryMessages) } });
+cpSync('site/update-recovery.css', 'dist/update-recovery.css');
+for (const version of ['v0', 'v1', 'v2', 'v3', 'v4', 'v4.3', 'v4.7']) {
+  const page = `dist/${version}/index.html`;
+  const split = ['v4.3', 'v4.7'].includes(version);
+  const recovery = `<link rel="stylesheet" href="../update-recovery.css"><script src="../update-recovery.js"${split ? ' data-split' : ''}></script>`;
+  writeFileSync(page, readFileSync(page, 'utf8').replace('<script', recovery + '\n<script'));
+}
 addContentSecurityPolicies(Object.keys(versions));
 writeFileSync('dist/.nojekyll', '');

@@ -175,6 +175,7 @@ async function start(session) {
     import('mastodon/store'),
     import('mastodon/actions/notifications'),
   ]);
+  window.oldMastodonUpdate?.useClient(t, () => store.getState().get('compose'));
   root.render(<Mastodon locale={locale} />);
   store.dispatch(setupBrowserNotifications());
 }
@@ -184,4 +185,8 @@ applyLinkedLayout();
 initializeLocale().then(() => restore()).then(session => {
   if (!session) { showLogin(); return; }
   return start(session);
-}).catch(error => { sessionStorage.removeItem('old-mastodon:v4.3:session'); showLogin(error.message); });
+}).catch(error => {
+  if (window.oldMastodonUpdate?.recover(error)) return;
+  sessionStorage.removeItem('old-mastodon:v4.3:session');
+  showLogin(error.message);
+});

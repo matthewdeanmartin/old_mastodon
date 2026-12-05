@@ -12,6 +12,61 @@ committed or published.
 The exception is **v5**, which follows Mastodon's current release line (5.0, 5.1,
 6.x…). Upgrade it when the owner asks, using the procedure below.
 
+As of December 4, 2026, Mastodon's security policy lists versions below 4.4 as
+unsupported and 4.7 as supported. Our v4.3 snapshot stays at v4.3.23 and our
+v4.7 snapshot stays at v4.7.7 until the owner chooses a different source commit.
+A patch release gets its own tag. Rebuilding our adapters can also change the
+client's chunk filenames while the upstream commit stays the same.
+[Upstream support policy](https://github.com/mastodon/mastodon/security/policy)
+
+## Stable branch reviews
+
+Run `npm run check:backports` to compare all eight clients' review checkpoints
+with the official Git branch heads, including untagged commits. Exit 0 means
+the recorded heads still match, 1 means a branch changed, appeared or disappeared,
+and 2 means the check failed. Each changed head has a compare link with both
+endpoints pinned. The check is read-only and runs on demand.
+
+The [checkpoint file](stable-branches.json) records the last upstream SHA
+reviewed for each interface. A null checkpoint means the named branch was absent.
+`sources.json` continues to identify the source actually shipped.
+
+### December 4, 2026
+
+Checked the six published branch heads against their source pins and inspected
+all three post-pin commits. No client backport was required.
+
+| Interface | Upstream branch | Decision |
+| --- | --- | --- |
+| v0, v1 | `stable-0.1`, `stable-1.6` | Neither branch was published. Continue watching both names. |
+| v2, v4.7, v5 | `stable-2.9`, `stable-4.7`, `stable-5.0` | Heads matched the v2.9.4, v4.7.7 and v5.0.0 pins respectively. |
+| v3 | `stable-3.5` | One commit redirected upstream's security support documentation to the current policy. [Upstream diff](https://github.com/mastodon/mastodon/commit/2d6efc80c092401d00881c10e2341fb17d447fac) |
+| v4 | `stable-4.0` | One commit made the same documentation change. [Upstream diff](https://github.com/mastodon/mastodon/commit/2267b46c30b80f308a6cee1d4e2cfb00ba159b38) |
+| v4.3 | `stable-4.3` | Rails now applies its normal media-description length validation only to local attachments. The other changes cover the ActivityPub regression test, Ruby CI dependencies and the translation workflow runner. Old Mastodon displays remote attachments received from the user's server. Its upload editor still sends local descriptions subject to the same limit. [Upstream diff](https://github.com/mastodon/mastodon/commit/5c4cd8cf3c51d0ba91ce2dfb49c386dd40bfbe7e) |
+
+### Reviewing the next commit
+
+1. Use the two full SHAs in the printed compare link. To inspect the whole range
+   in the reference checkout, run the following from this repository in Git Bash,
+   setting `branch`, `start` and `tip` to the branch name and those two SHAs.
+
+   ```bash
+   git -C ../REFERENCE/mastodon fetch origin "refs/heads/$branch"
+   git -C ../REFERENCE/mastodon merge-base --is-ancestor "$start" "$tip"
+   git -C ../REFERENCE/mastodon log --reverse --oneline --name-status "$start..$tip"
+   git -C ../REFERENCE/mastodon diff "$start" "$tip"
+   ```
+
+2. If the ancestry check fails, inspect the divergence before moving the
+   checkpoint. If a branch disappears, retain its last reviewed SHA while
+   investigating. Review server changes for API effects as well as changes to
+   the browser code, assets and dependencies we ship.
+3. Apply relevant fixes to the working client, test them, and record edited
+   upstream files in [the patch ledger](frontend-patches.json). Add a dated
+   decision here for each commit or range, including skipped fixes. Advance
+   `reviewedThrough` only through the last fully resolved commit and rerun the
+   check to catch any pushes that arrived during the review.
+
 ## Upgrading v5 (or v4.3, v4.7) to a newer Mastodon release
 
 Done for 5.0.0-beta.1 → 5.0.0 on 2026-12-02 (about an hour; 527 upstream files

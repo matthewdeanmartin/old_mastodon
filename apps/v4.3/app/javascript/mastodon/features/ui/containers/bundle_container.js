@@ -11,7 +11,7 @@ const mapDispatchToProps = dispatch => ({
     dispatch(fetchBundleSuccess());
   },
   onFetchFail (error) {
-    dispatch(fetchBundleFail(error));
+    dispatch({ ...fetchBundleFail(error), skipAlert: window.oldMastodonUpdate?.recover(error) });
   },
 });
 

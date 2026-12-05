@@ -193,6 +193,7 @@ async function start(session) {
   ]);
   if (reduceMotion) Globals.assign({ skipAnimation: true });
   await initializeEmoji();
+  window.oldMastodonUpdate?.useClient(t, () => store.getState().compose);
   root.render(<StrictMode><Mastodon locale={locale} /></StrictMode>);
   store.dispatch(setupBrowserNotifications());
 }
@@ -202,4 +203,8 @@ applyLinkedLayout();
 initializeLocale().then(() => restore()).then(session => {
   if (!session) { showLogin(); return; }
   return start(session);
-}).catch(error => { sessionStorage.removeItem('old-mastodon:v4.7:session'); showLogin(error.message); });
+}).catch(error => {
+  if (window.oldMastodonUpdate?.recover(error)) return;
+  sessionStorage.removeItem('old-mastodon:v4.7:session');
+  showLogin(error.message);
+});

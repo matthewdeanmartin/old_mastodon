@@ -22,6 +22,14 @@ candidates. Mock coverage does not show full parity with a live server.
 Use [compatibility reports](../ops/MAINTENANCE_AUTOMATION.md) to compare API and
 source changes without rebasing or merging the historical UIs.
 
+The pre-v5 HTML loads a small recovery script before the client entry point.
+v0–v4 ship the application in one bundle. v4.3 and v4.7 also load route chunks
+on demand, so their startup and route-loader catches report module failures
+to the same script. Recovery reloads the current URL once per minute per tab
+and version. A draft, an offline browser, or an unavailable reload guard leaves
+reload under the user's control. See [the frontend patch ledger](../ops/frontend-patches.json)
+and [the browser tests](../tests/e2e/update-recovery.spec.cjs).
+
 ## Local build and tests
 
 ```sh

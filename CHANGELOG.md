@@ -6,6 +6,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 ### Added
+- Maintainers can run `npm run check:backports` to find stable-branch changes since the last [upstream review](ops/UPSTREAM_UPDATES.md#stable-branch-reviews).
 - Client settings can export and import a portable JSON preferences file. Self-hosters can opt into experimental remoteStorage sync, including Dropbox through remoteStorage.js. [Settings sync guide](spec/remotestorage.md)
 - You can build a Windows desktop app or NSIS installer from source. The app includes all eight clients, opens sign-in in your system browser and returns you to the desktop window. [Desktop build guide](spec/TAURI_RUNBOOK.md)
 - Self-hosters can run `make localhost-archive` after installing the build dependencies to create `artifacts/old-mastodon-localhost.tar.gz`. The archive includes the built site and a local server you can start with Node.js. [Localhost guide](docs/LOCALHOST.md)
@@ -26,6 +27,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - v2–v4 reduce motion only when your device asks for it, as 4.3 and later already did, instead of always.
 
 ### Fixed
+- Historical clients recover when a deployment replaces a JavaScript file an open tab still needs. v4.3 and v4.7 reload the current route once, offer a Reload button when a draft is open, and wait for a connection when offline.
 - Self-hosted copies now load client assets from the installation directory at the domain root or under a subdirectory. This fixes missing emoji and error images, and lets guests open the remote interaction dialog in v4.3, v4.7 and v5.
 - v1's FAQ, User Guide and mobile app links in Getting Started and onboarding now open current resources. Its Mastodon contribution links use the upstream repository's current name.
 

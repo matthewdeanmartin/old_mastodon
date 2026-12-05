@@ -13,6 +13,7 @@
     "serve": "node scripts/serve.mjs",
     "test": "node --test tests/unit/*.test.mjs && playwright test --grep @smoke",
     "verify:upstream": "node scripts/verify-upstream.mjs",
+    "check:backports": "node scripts/check-backports.mjs",
     "report:compatibility": "node scripts/compatibility-report.mjs",
     "translations": "node scripts/translation-status.mjs",
     "install:v5": "node scripts/install-workspace.mjs v5",

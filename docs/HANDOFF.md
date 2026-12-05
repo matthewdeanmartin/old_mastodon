@@ -6,6 +6,16 @@ ops/UPSTREAM_UPDATES.md first.
 
 ## Status
 
+### Historical client reload recovery (2026-12-04)
+
+The deployment recovery handler ships with v0 through v4.7. A missing entry
+script or lazy route chunk can trigger one automatic reload. Drafts and repeat
+failures get a manual Reload button. The v4.3 and v4.7 upstream loader edits
+are in [the patch ledger](../ops/frontend-patches.json). Run
+`npx playwright test update-recovery` to exercise a removed status chunk,
+draft preservation, offline use and the reload guard under a subdirectory.
+Tabs opened before this change need one ordinary refresh to pick up the handler.
+
 **Newest (2026-12-02, uncommitted): v4.7 — Mastodon 4.7.7**, the eighth version
 (quote posts, collections, profile Featured tab). Built like v5 (Vite workspace,
 `npm run install:v4.7`); see docs/DEVELOPMENT.md and Sprint 20 in spec/SPRINTS.md.

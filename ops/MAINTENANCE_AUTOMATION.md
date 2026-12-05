@@ -4,6 +4,10 @@ Run from the repository root with the pinned npm dependencies. Reports are local
 ignored artifacts; no command commits, pushes, upgrades a dependency or changes a
 baseline. CI runs the offline inventory after the full test suite.
 
+For untagged upstream fixes, run `npm run check:backports`. The
+[stable branch reviews](UPSTREAM_UPDATES.md#stable-branch-reviews) record
+the exact commits examined and how to resume from them.
+
 ```bash
 npm run report:compatibility
 npm run report:compatibility -- --instance=https://mastodon.social --out=artifacts/server-before.json

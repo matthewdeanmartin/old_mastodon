@@ -1,0 +1,649 @@
+[
+  {
+    "code": "af",
+    "label": "Afrikaans",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "an",
+    "label": "Aragonese",
+    "dir": "ltr",
+    "formattingFallback": true,
+    "backported": true
+  },
+  {
+    "code": "ar",
+    "label": "العربية",
+    "dir": "rtl",
+    "formattingFallback": false
+  },
+  {
+    "code": "ast",
+    "label": "asturianu",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "az",
+    "label": "azərbaycan",
+    "dir": "ltr",
+    "formattingFallback": false,
+    "backported": true
+  },
+  {
+    "code": "be",
+    "label": "беларуская",
+    "dir": "ltr",
+    "formattingFallback": false,
+    "backported": true
+  },
+  {
+    "code": "bg",
+    "label": "български",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "bn",
+    "label": "বাংলা",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "br",
+    "label": "brezhoneg",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "bs",
+    "label": "bosanski",
+    "dir": "ltr",
+    "formattingFallback": false,
+    "backported": true
+  },
+  {
+    "code": "ca",
+    "label": "català",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "ckb",
+    "label": "کوردیی ناوەندی",
+    "dir": "rtl",
+    "formattingFallback": false
+  },
+  {
+    "code": "co",
+    "label": "Corsican",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "cs",
+    "label": "čeština",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "cy",
+    "label": "Cymraeg",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "da",
+    "label": "dansk",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "de",
+    "label": "Deutsch",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "el",
+    "label": "Ελληνικά",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "en",
+    "label": "English",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "en-GB",
+    "label": "British English",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "eo",
+    "label": "Esperanto",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "es",
+    "label": "español",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "es-AR",
+    "label": "español (Argentina)",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "es-MX",
+    "label": "español de México",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "et",
+    "label": "eesti",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "eu",
+    "label": "euskara",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "fa",
+    "label": "فارسی",
+    "dir": "rtl",
+    "formattingFallback": false
+  },
+  {
+    "code": "fi",
+    "label": "suomi",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "fil",
+    "label": "Filipino",
+    "dir": "ltr",
+    "formattingFallback": false,
+    "backported": true
+  },
+  {
+    "code": "fo",
+    "label": "føroyskt",
+    "dir": "ltr",
+    "formattingFallback": false,
+    "backported": true
+  },
+  {
+    "code": "fr",
+    "label": "français",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "fr-CA",
+    "label": "français canadien",
+    "dir": "ltr",
+    "formattingFallback": false,
+    "backported": true
+  },
+  {
+    "code": "fy",
+    "label": "Frysk",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "ga",
+    "label": "Gaeilge",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "gd",
+    "label": "Gàidhlig",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "gl",
+    "label": "galego",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "he",
+    "label": "עברית",
+    "dir": "rtl",
+    "formattingFallback": false
+  },
+  {
+    "code": "hi",
+    "label": "हिन्दी",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "hr",
+    "label": "hrvatski",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "hu",
+    "label": "magyar",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "hy",
+    "label": "հայերեն",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "ia",
+    "label": "interlingua",
+    "dir": "ltr",
+    "formattingFallback": false,
+    "backported": true
+  },
+  {
+    "code": "id",
+    "label": "Indonesia",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "ie",
+    "label": "Interlingue",
+    "dir": "ltr",
+    "formattingFallback": true,
+    "backported": true
+  },
+  {
+    "code": "ig",
+    "label": "Igbo",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "io",
+    "label": "Ido",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "is",
+    "label": "íslenska",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "it",
+    "label": "italiano",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "ja",
+    "label": "日本語",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "ka",
+    "label": "ქართული",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "kab",
+    "label": "Taqbaylit",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "kk",
+    "label": "қазақ тілі",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "kn",
+    "label": "ಕನ್ನಡ",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "ko",
+    "label": "한국어",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "ku",
+    "label": "kurdî (kurmancî)",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "kw",
+    "label": "kernewek",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "la",
+    "label": "Latin",
+    "dir": "ltr",
+    "formattingFallback": true,
+    "backported": true
+  },
+  {
+    "code": "lad",
+    "label": "Ladino",
+    "dir": "rtl",
+    "formattingFallback": true,
+    "backported": true
+  },
+  {
+    "code": "lt",
+    "label": "lietuvių",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "lv",
+    "label": "latviešu",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "mk",
+    "label": "македонски",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "ml",
+    "label": "മലയാളം",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "mr",
+    "label": "मराठी",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "ms",
+    "label": "Melayu",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "my",
+    "label": "မြန်မာ",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "nan-TW",
+    "label": "Min Nan Chinese (Taiwan)",
+    "dir": "ltr",
+    "formattingFallback": true,
+    "backported": true
+  },
+  {
+    "code": "ne",
+    "label": "नेपाली",
+    "dir": "ltr",
+    "formattingFallback": false,
+    "backported": true
+  },
+  {
+    "code": "nl",
+    "label": "Nederlands",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "nn",
+    "label": "norsk nynorsk",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "no",
+    "label": "norsk",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "oc",
+    "label": "occitan",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "pa",
+    "label": "ਪੰਜਾਬੀ",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "pl",
+    "label": "polski",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "pt-BR",
+    "label": "português (Brasil)",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "pt-PT",
+    "label": "português europeu",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "ro",
+    "label": "română",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "ru",
+    "label": "русский",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "ry",
+    "label": "ry",
+    "dir": "ltr",
+    "formattingFallback": true,
+    "backported": true
+  },
+  {
+    "code": "sa",
+    "label": "संस्कृत भाषा",
+    "dir": "ltr",
+    "formattingFallback": true
+  },
+  {
+    "code": "sc",
+    "label": "sardu",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "sco",
+    "label": "Scots",
+    "dir": "ltr",
+    "formattingFallback": true,
+    "backported": true
+  },
+  {
+    "code": "si",
+    "label": "සිංහල",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "sk",
+    "label": "slovenčina",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "sl",
+    "label": "slovenščina",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "sq",
+    "label": "shqip",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "sr",
+    "label": "српски",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "sr-Latn",
+    "label": "srpski (latinica)",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "sv",
+    "label": "svenska",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "szl",
+    "label": "ślōnski",
+    "dir": "ltr",
+    "formattingFallback": true
+  },
+  {
+    "code": "ta",
+    "label": "தமிழ்",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "tai",
+    "label": "tai",
+    "dir": "ltr",
+    "formattingFallback": true
+  },
+  {
+    "code": "te",
+    "label": "తెలుగు",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "th",
+    "label": "ไทย",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "tok",
+    "label": "toki pona",
+    "dir": "ltr",
+    "formattingFallback": true,
+    "backported": true
+  },
+  {
+    "code": "tr",
+    "label": "Türkçe",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "tt",
+    "label": "татар",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "ug",
+    "label": "ئۇيغۇرچە",
+    "dir": "rtl",
+    "formattingFallback": false
+  },
+  {
+    "code": "uk",
+    "label": "українська",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "ur",
+    "label": "اردو",
+    "dir": "rtl",
+    "formattingFallback": false
+  },
+  {
+    "code": "uz",
+    "label": "o‘zbek",
+    "dir": "ltr",
+    "formattingFallback": false,
+    "backported": true
+  },
+  {
+    "code": "vi",
+    "label": "Tiếng Việt",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "zgh",
+    "label": "ⵜⴰⵎⴰⵣⵉⵖⵜ",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "zh-CN",
+    "label": "中文（中国）",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "zh-HK",
+    "label": "中文（中國香港特別行政區）",
+    "dir": "ltr",
+    "formattingFallback": false
+  },
+  {
+    "code": "zh-TW",
+    "label": "中文（台灣）",
+    "dir": "ltr",
+    "formattingFallback": false
+  }
+]

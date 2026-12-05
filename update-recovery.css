@@ -1,0 +1,15 @@
+.old-mastodon-update {
+  position: fixed;
+  z-index: 2147483647;
+  inset-inline: 1rem;
+  bottom: 1rem;
+  margin-inline: auto;
+  max-width: 36rem;
+  padding: .75rem 1rem;
+  border: 1px solid #777;
+  border-radius: .4rem;
+  background: #282c37;
+  color: #fff;
+  font: 1rem/1.4 system-ui, sans-serif;
+}
+.old-mastodon-update button { margin-inline-start: .75rem; font: inherit; cursor: pointer; }

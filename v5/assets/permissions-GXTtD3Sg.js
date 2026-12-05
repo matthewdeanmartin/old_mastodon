@@ -1,0 +1,1 @@
+var e=1048576,t=1024;function n(e){return(e&8)==8}function r(e){return(e&16)==16}var i=(t,n,r)=>{switch(r){case`public`:return!0;case`authenticated`:return t;default:return(n&e)==e}};export{i,r as n,n as r,t};

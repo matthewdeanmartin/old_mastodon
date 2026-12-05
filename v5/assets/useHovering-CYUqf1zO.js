@@ -1,0 +1,1 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{t}from"./react-BWPDF9mI.js";var n=e(t()),r=e=>{let[t,r]=(0,n.useState)(e??!1);return{hovering:t,handleMouseEnter:(0,n.useCallback)(()=>{e||r(!0)},[e]),handleMouseLeave:(0,n.useCallback)(()=>{e||r(!1)},[e])}};export{r as t};

@@ -1,0 +1,1 @@
+var e=``+new URL(`elephant_ui_plane-Cfmrathl.svg`,import.meta.url).href;export{e as t};

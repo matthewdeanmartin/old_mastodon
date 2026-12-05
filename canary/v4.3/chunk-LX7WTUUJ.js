@@ -1,0 +1,1 @@
+import{a as t}from"./chunk-AIBCADE4.js";function a(c){return new Promise((n,d)=>{function r(){let e;try{e=c()}catch(o){d(o);return}typeof e?.then=="function"?e.then(n).catch(d):n()}t(r,"loaded"),["interactive","complete"].includes(document.readyState)?r():document.addEventListener("DOMContentLoaded",r)})}t(a,"ready");export{a};

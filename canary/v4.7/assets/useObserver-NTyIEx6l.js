@@ -1,0 +1,1 @@
+import{o as e}from"./rolldown-runtime-C0FnF6B9.js";import{t}from"./react-C21x__mS.js";var n=e(t());function r(e){let[t]=(0,n.useState)(()=>new ResizeObserver(e));return(0,n.useEffect)(()=>()=>{t.disconnect()},[t]),t}function i(e){let[t]=(0,n.useState)(()=>new MutationObserver(e));return(0,n.useEffect)(()=>()=>{t.disconnect()},[t]),t}export{r as n,i as t};

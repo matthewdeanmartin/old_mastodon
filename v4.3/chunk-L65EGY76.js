@@ -1,0 +1,1 @@
+import{d as t}from"./chunk-L532XSFN.js";import{a as e,g as s}from"./chunk-AIBCADE4.js";var o=s(t()),l=e(({size:r,strokeWidth:c})=>{let n=`0 0 ${r} ${r}`,a=(r-c)/2;return(0,o.jsx)("svg",{width:r,height:r,viewBox:n,className:"circular-progress",role:"progressbar",children:(0,o.jsx)("circle",{fill:"none",cx:r/2,cy:r/2,r:a,strokeWidth:`${c}px`})})},"CircularProgress");export{l as a};

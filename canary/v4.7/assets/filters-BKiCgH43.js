@@ -1,0 +1,1 @@
+var e=e=>{switch(e){case`home`:case`notifications`:case`public`:case`thread`:case`account`:return e;case`detailed`:return`thread`;case`bookmarks`:case`favourites`:return`home`;default:return e.includes(`list:`)?`home`:`public`}};export{e as t};

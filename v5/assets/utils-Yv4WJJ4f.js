@@ -1,0 +1,1 @@
+function e({account:e,id:t}){return`/@${e.acct}/${t}`}function t(e){return{to:{pathname:`/@${e.acct}`,state:{reference:`status`}},title:`@${e.acct}`,"data-id":e.id,"data-hover-card-account":e.id,"data-hover-card-reference":`status`}}function n(e){let t=e?.meta?.original?.width,n=e?.meta?.original?.height;if(t&&n)return`${t} / ${n}`}export{n,e as r,t};

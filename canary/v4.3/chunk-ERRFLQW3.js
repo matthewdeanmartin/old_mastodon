@@ -1,0 +1,1 @@
+import{d as s}from"./chunk-L532XSFN.js";import{a as e,g as n}from"./chunk-AIBCADE4.js";var t=n(s()),a=e(({width:o,height:r})=>(0,t.jsx)("span",{className:"skeleton",style:{width:o,height:r},children:"\u200C"}),"Skeleton");export{a};

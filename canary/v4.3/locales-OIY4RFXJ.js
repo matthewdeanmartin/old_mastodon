@@ -1,0 +1,1 @@
+import{a,b,c,d,e}from"./chunk-SZTFNB7P.js";import"./chunk-VSVFCQVS.js";import"./chunk-DYWYTR7Z.js";import"./chunk-V5YS7PUJ.js";import"./chunk-UX2WJJYG.js";import"./chunk-L532XSFN.js";import"./chunk-AJFHSTWY.js";import"./chunk-JBPQLIZG.js";import"./chunk-AIBCADE4.js";export{e as IntlProvider,b as getLocale,c as isLocaleLoaded,d as loadLocale,a as setLocale};

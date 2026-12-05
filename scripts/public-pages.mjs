@@ -29,6 +29,23 @@ function localizePicker(template, messages, layout) {
     .replace('data-template=""', () => `data-template="${escape(messages.preview_caption)}"`);
 }
 
+export function checkLandingStrings(code, messages, english, layout, template) {
+  const keys = new Set([...Object.keys(english), ...Array.from(
+    template.matchAll(/data-i18n(?:-label)?="([^"]+)"/g), match => match[1])]);
+  const tokens = text => [...text.matchAll(/\{[\w]+\}/g)].map(match => match[0]).sort().join(' ');
+  const errors = [];
+  for (const key of keys) {
+    const value = messages[key];
+    if (typeof value !== 'string' || !value.trim()) errors.push(key + ' is missing or blank');
+    else if (tokens(value) !== tokens(english[key] ?? '')) errors.push(key + ' has incorrect placeholders');
+  }
+  for (const [, name] of template.matchAll(/data-layout-message="([^"]+)"/g)) {
+    const key = 'old_mastodon.layout.' + name;
+    if (typeof layout?.[key] !== 'string' || !layout[key].trim()) errors.push(key + ' is missing or blank');
+  }
+  if (errors.length) throw new Error('Landing page ' + code + ': ' + [...new Set(errors)].join(', '));
+}
+
 function article(title, description, body, footer, root) {
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -63,6 +80,7 @@ ${blocks.join('\n')}</article>`;
 
 export function buildPublicPages(versions, adapterCatalogs, output = 'dist') {
   const template = read('site/index.html');
+  const englishMessages = JSON.parse(read('site/messages/en.json'));
   const languages = readdirSync('site/messages').filter(name => name.endsWith('.json')).map(name => name.slice(0, -5));
   languages.sort((a, b) => languageName(a).localeCompare(languageName(b), 'en'));
   const pickers = {}, comparisons = {};
@@ -83,7 +101,8 @@ export function buildPublicPages(versions, adapterCatalogs, output = 'dist') {
   for (const code of languages) {
     const m = JSON.parse(read(`site/messages/${code}.json`));
     const root = code === 'en' ? './' : '../';
-    const layout = { ...adapterCatalogs.english, ...adapterCatalogs.translations[code] };
+    const layout = code === 'en' ? adapterCatalogs.english : adapterCatalogs.translations[code];
+    checkLandingStrings(code, m, englishMessages, layout, template);
     const options = languages.map(lang => `<option value="${lang}" lang="${lang}"${lang === code ? ' selected' : ''}>${escape(languageName(lang))}</option>`);
     const english = code === 'en' ? '' : ' <small lang="en">(English)</small>';
     const guideLinks = `<a href="./versions/">${escape(m.compare_versions_link)}</a>

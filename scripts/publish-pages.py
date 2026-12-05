@@ -5,6 +5,7 @@ import os
 import re
 import shutil
 import subprocess
+import sys
 import tarfile
 import zipfile
 from html import escape
@@ -134,6 +135,16 @@ def publish_search_urls(site, base):
     ElementTree.ElementTree(sitemap).write(site / "sitemap.xml", encoding="utf-8", xml_declaration=True)
 
 
+def publish_error_page(source, site, base):
+    file = source / "404.html"
+    if file.is_file():  # Older canaries can still be promoted.
+        html = file.read_text(encoding="utf-8")
+        # Pages serves this same document at arbitrarily deep missing URLs.
+        for attr in ("href", "src"):
+            html = html.replace(f'{attr}="./', f'{attr}="{escape(base, quote=True)}')
+        (site / "404.html").write_text(html, encoding="utf-8")
+
+
 def assemble(site, candidate, base=None):
     preview = site / "canary"
     source = candidate if candidate is not None else preview
@@ -164,6 +175,8 @@ def assemble(site, candidate, base=None):
             else:
                 item.unlink()
     shutil.copytree(preview, site, dirs_exist_ok=True, copy_function=copy_to_production)
+    if base:
+        publish_error_page(site, site, base)
     publish_search_urls(site, base)
     verify_build(site)
     return sha
@@ -224,9 +237,14 @@ def main():
     url = api("pages")["html_url"].rstrip("/") + "/"
     published_sha = assemble(site, candidate, url)
     if job is None:
+        publish_error_page(site / "canary", site, url + "canary/")
         (site / "index.html").write_text(
             '<!doctype html><meta name="robots" content="noindex, nofollow"><title>Old Mastodon</title><p>Production has not been published. '
             '<a href="./canary/">Open the canary build</a>.</p>\n', encoding="utf-8")
+    channel = site / "canary" if candidate else site
+    if (channel / "public-pages.json").exists():
+        subprocess.run([sys.executable, "-X", "utf8", "scripts/check-shell.py",
+                        "canary" if candidate else "published", "--site", str(channel), "--base", url], check=True)
     git("add", "--all", "--force", ".", cwd=site)
     # Git's tracked-file sizes exclude the repository database and count both
     # copies when production and canary contain the same blob.

@@ -26,15 +26,15 @@ function SignIn({ error: initialError = '' }) {
     try { startGuest(instance); location.reload(); } catch (failure) { setError(failure.message); }
   };
   return (
-    <div className="container">
+    <main className="container old-mastodon-sign-in">
       <div className="logo-container">
         <h1><Logo dim={200} /><small>Old Mastodon v0 · 2016</small></h1>
       </div>
       <div className="form-container">
         <form onSubmit={submit}>
           <div className="field">
-            <input type="text" required value={instance} onChange={event => setInstance(event.target.value)}
-              placeholder={t('old_mastodon.sign_in.instance')} aria-label={t('old_mastodon.sign_in.instance')} />
+            <label htmlFor="sign-in-server">{t('old_mastodon.sign_in.instance')}</label>
+            <input id="sign-in-server" type="text" required value={instance} onChange={event => setInstance(event.target.value)} />
           </div>
           <label className="old-mastodon-push old-mastodon-stay"><input type="checkbox" defaultChecked={staySignedIn()} onChange={e => setStaySignedIn(e.target.checked)} /> {t('old_mastodon.sign_in.stay')}</label>
           <div className="actions"><button type="submit" disabled={busy}>{t('old_mastodon.sign_in.submit')}</button></div>
@@ -47,7 +47,7 @@ function SignIn({ error: initialError = '' }) {
           <p>{t('old_mastodon.sign_in.subtitle', { version: '0.1 (August 2016)' })} {t('old_mastodon.sign_in.password_note')}</p>
         </div>
       </div>
-    </div>
+    </main>
   );
 }
 

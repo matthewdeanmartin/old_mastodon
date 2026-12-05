@@ -104,6 +104,8 @@ cpSync('site/previews', 'dist/previews', { recursive: true });
 writeFileSync('dist/elephant.svg', readFileSync('upstream/v4.7/app/javascript/images/elephant_ui.svg', 'utf8')
   .replace('var(--color-shadow, #f2f2f7)', 'rgba(0,0,0,.35)'));
 const publicRoutes = buildPublicPages(versions, adapterCatalogs);
+cpSync('site/404.html', 'dist/404.html');
+cpSync('upstream/v4.7/app/javascript/images/elephant_ui_disappointed.svg', 'dist/elephant-lost.svg');
 await build({ entryPoints: ['site/picker.js'], bundle: true, format: 'esm', outfile: 'dist/picker.js', minify: true });
 // A stable, local script must run even if the entry module's own imports fail.
 const recoveryMessages = Object.fromEntries(Object.entries(adapterCatalogs.english).filter(([id]) => id.startsWith('old_mastodon.update.')));

@@ -56,3 +56,5 @@ html.old-mastodon-experimental-light [style*="background-image"] { filter: inver
 // Mastodon 1.6 fixes the page body in place (the app scrolls inside its columns),
 // so a sign-in screen taller than the window would be cut off: let it scroll.
 #app:has(> .login) { overflow-y: auto; }
+
+@import '../../site/sign-in-controls';

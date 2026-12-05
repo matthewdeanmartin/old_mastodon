@@ -56,8 +56,8 @@ const element = (tag, attributes = {}, ...children) => {
   node.append(...children.filter(Boolean));
   return node;
 };
-const select = (label, value, options, onChange) => element('label', { class: 'setting' }, element('span', { text: label }),
-  element('select', { onchange: event => onChange(event.target.value) }, ...options.map(([optionValue, optionLabel]) => element('option', { value: optionValue, text: optionLabel, selected: optionValue === value }))));
+const select = (label, value, options, onChange, descriptionId) => element('label', { class: 'setting' }, element('span', { text: label }),
+  element('select', { 'aria-describedby': descriptionId, onchange: event => onChange(event.target.value) }, ...options.map(([optionValue, optionLabel]) => element('option', { value: optionValue, text: optionLabel, selected: optionValue === value }))));
 
 async function notificationsOn() {
   try {
@@ -102,13 +102,26 @@ async function transferSection(main) {
   const options = remoteStorageOptions();
   if (!options) return;
   const { remotePreferences } = await import('./remote-preferences.js');
-  const status = element('p', { role: 'status' });
-  const address = element('input', { type: 'text', required: true, placeholder: 'you@5apps.com', autocapitalize: 'none', spellcheck: 'false' });
+  const status = element('p', { role: 'status', id: 'storage-status' });
+  const address = element('input', { type: 'text', required: true, placeholder: 'you@5apps.com', autocapitalize: 'none', spellcheck: 'false',
+    oninput: () => {
+      if (address.hasAttribute('aria-invalid')) {
+        address.removeAttribute('aria-invalid');
+        address.removeAttribute('aria-describedby');
+        status.textContent = '';
+      }
+    } });
   const identity = element('p');
   const form = element('form', { onsubmit: event => {
     event.preventDefault();
     const value = address.value.trim();
-    if (!/^[^\s@/:?#]+@[^\s@/?#]+$/u.test(value)) { status.textContent = label('address'); return; }
+    if (!/^[^\s@/:?#]+@[^\s@/?#]+$/u.test(value)) {
+      status.textContent = label('address');
+      address.setAttribute('aria-invalid', 'true');
+      address.setAttribute('aria-describedby', status.id);
+      address.focus();
+      return;
+    }
     status.textContent = label('connecting');
     remote.connect(value);
   } }, element('label', {}, element('span', { text: label('address') }), address),
@@ -162,16 +175,16 @@ async function render() {
     appearance && select(t('old_mastodon.appearance.label'), appearance.chosen() || '', [['', t('old_mastodon.layout.original')], ...appearance.choices.map(choice => [choice, t(`old_mastodon.appearance.${choice}`)])], value => (value ? appearance.set(value) : appearance.clear())),
 
     element('div', { class: 'setting-group' },
-      select(t('old_mastodon.layout.label'), layoutChoice() || '', [['', t('old_mastodon.layout.original')], ...LAYOUTS.map(layout => [layout, t(`old_mastodon.layout.${layout}`)])], value => (value ? chooseLayout(value) : clearLayoutChoice())),
-      element('p', { class: 'hint', text: t('old_mastodon.settings.layout_scope') })),
+      select(t('old_mastodon.layout.label'), layoutChoice() || '', [['', t('old_mastodon.layout.original')], ...LAYOUTS.map(layout => [layout, t(`old_mastodon.layout.${layout}`)])], value => (value ? chooseLayout(value) : clearLayoutChoice()), 'layout-hint'),
+      element('p', { class: 'hint', id: 'layout-hint', text: t('old_mastodon.settings.layout_scope') })),
 
     // Mastodon's website-only settings (no API has them): the ones the version you
     // came from read, else all of them. Each takes effect when a version next loads.
     element('h2', { text: t('old_mastodon.web.title') }),
     element('p', { class: 'hint', text: t('old_mastodon.web.intro') }),
     ...WEB_SETTINGS.filter(setting => !version || setting.versions.includes(version)).map(setting => element('div', { class: 'setting-group' },
-      select(t(`old_mastodon.web.${setting.id}`), webSettingChoice(setting.id), [['', t('old_mastodon.layout.original')], ...setting.options.map(option => [option, t(option === 'true' ? 'old_mastodon.web.on' : option === 'false' ? 'old_mastodon.web.off' : `old_mastodon.web.${setting.id}.${option}`)])], value => chooseWebSetting(setting.id, value)),
-      element('p', { class: 'hint', text: t('old_mastodon.web.used_by', { versions: versionRange(setting.versions) }) }))),
+      select(t(`old_mastodon.web.${setting.id}`), webSettingChoice(setting.id), [['', t('old_mastodon.layout.original')], ...setting.options.map(option => [option, t(option === 'true' ? 'old_mastodon.web.on' : option === 'false' ? 'old_mastodon.web.off' : `old_mastodon.web.${setting.id}.${option}`)])], value => chooseWebSetting(setting.id, value), 'hint-' + setting.id),
+      element('p', { class: 'hint', id: 'hint-' + setting.id, text: t('old_mastodon.web.used_by', { versions: versionRange(setting.versions) }) }))),
 
     element('h2', { text: t('old_mastodon.settings.signing_in') }),
     element('p', { text: server ? t('old_mastodon.settings.signed_in_to', { server }) : t('old_mastodon.settings.not_signed_in') }),

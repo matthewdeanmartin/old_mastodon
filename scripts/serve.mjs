@@ -30,7 +30,11 @@ export function createStaticServer(mount = '/old_mastodon/') {
       res.setHeader('Permissions-Policy', 'accelerometer=(), gyroscope=(), magnetometer=()');
       res.setHeader('Content-Type', contentTypes[extname(file)] || 'application/octet-stream');
       res.end(data);
-    } catch { res.writeHead(404).end('Not found'); }
+    } catch {
+      const template = await readFile(resolve(root, '404.html'), 'utf8').catch(() => '');
+      const html = template.replace(/(href|src)="\.\//g, (_, attr) => attr + '="' + prefix);
+      res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' }).end(html || 'Not found');
+    }
   });
 }
 

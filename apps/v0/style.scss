@@ -46,3 +46,13 @@ html.old-mastodon-experimental-light {
   .footer, .footer .domain { color: #282c37; }
   .pages-public-nav a { color: #3f4a5a; }
 }
+
+// Only the account entry screen adapts the original fixed-width container.
+main.old-mastodon-sign-in {
+  max-width:calc(100% - 2rem);
+  .logo-container, .form-container { max-width:100%; }
+  .form-footer a { display:inline-block; min-height:24px; }
+  .actions button { color:white; background:#236399; }
+  .actions button:hover { background:#194c78; }
+  :is(input, select, button, a):focus-visible { outline:3px solid currentColor; outline-offset:3px; }
+}

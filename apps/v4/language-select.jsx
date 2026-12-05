@@ -8,7 +8,7 @@ export default function LanguageSelect({compact=false}) {
   const preference=languagePreference();
   const select=<select aria-label={t('old_mastodon.language.select')} defaultValue={catalogs.some(item=>item.code===preference)?preference:''} onChange={event=>chooseLanguage(event.target.value)}>
     <option value="">{t('old_mastodon.language.browser_preference')}</option>
-    {catalogs.map(item=><option key={item.code} value={item.code} lang={item.code}>{item.label}</option>)}
+    {catalogs.map(item=><option key={item.code} value={item.code} lang={item.label === item.code ? undefined : item.code}>{item.label}</option>)}
   </select>;
   return <span className={compact?'pages-language-select pages-language-select--compact':'pages-language-select'}>
     {compact ? select : <label>{t('old_mastodon.language.label')} {select}</label>}

@@ -64,9 +64,8 @@ select.addEventListener('change', () => {
 
 // Show a version's screenshot while its card is pointed at or focused. On wide
 // screens with a mouse it floats beside the card's row, on whichever side has
-// more room, so it is visible however far the page is scrolled. The pointer
-// passes through it, so moving across the cards keeps working. (Small and touch
-// screens show a thumbnail inside each card instead.)
+// more room. The reader can move the pointer onto the screenshot to inspect it.
+// Small and touch screens show a thumbnail inside each card instead.
 const preview = document.querySelector('.preview');
 const previewImage = document.querySelector('#preview-image');
 const previewCaption = document.querySelector('#preview-caption');
@@ -75,6 +74,7 @@ const place = card => {
   const row = card.getBoundingClientRect();
   const gap = 12, chrome = 64; // Space for the panel's padding and caption.
   const above = row.top, below = innerHeight - row.bottom;
+  preview.dataset.side = below >= above ? 'below' : 'above';
   if (below >= above) {
     preview.style.top = `${row.bottom + gap}px`;
     preview.style.bottom = 'auto';
@@ -98,6 +98,19 @@ for (const card of document.querySelectorAll('.card[data-preview]')) {
   card.addEventListener('focusin', () => showPreview(card));
   card.addEventListener('focusout', hidePreview);
 }
-document.querySelector('.versions').addEventListener('mouseleave', hidePreview);
-addEventListener('scroll', hidePreview, { passive: true });
+const cards = document.querySelector('.versions');
+cards.addEventListener('mouseleave', event => {
+  if (!preview.contains(event.relatedTarget)) hidePreview();
+});
+preview.addEventListener('mouseleave', event => {
+  if (!cards.contains(event.relatedTarget)) hidePreview();
+});
+addEventListener('scroll', () => {
+  if (!preview.classList.contains('open')) return;
+  // Tabbing or following the skip link can scroll just after focusin.
+  const card = document.activeElement.closest('.card[data-preview]');
+  const bounds = card?.getBoundingClientRect();
+  if (bounds && bounds.bottom > 0 && bounds.top < innerHeight) showPreview(card);
+  else hidePreview();
+}, { passive: true });
 addEventListener('keydown', event => { if (event.key === 'Escape') hidePreview(); });

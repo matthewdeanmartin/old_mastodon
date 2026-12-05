@@ -11,6 +11,7 @@ test: build
 	npm test
 # Everything, including the full browser suite (about 4 minutes).
 test-all: build
+	npm run test:a11y
 	npm run test:unit
 	npm run test:e2e
 serve: build

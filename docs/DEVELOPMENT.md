@@ -41,6 +41,35 @@ npm run serve
 Open http://127.0.0.1:4187/old_mastodon/v1/ . Browser tests use Playwright and the
 sibling `../mastodon_mock` server. See [local development](../ops/LOCAL_DEVELOPMENT.md).
 
+### Shell publication checks
+
+`npm run build` validates picker and comparison messages in every landing-page locale, including the layout labels and named placeholders. The two English guides are outside the translation inventory.
+
+| Command after building | Coverage |
+| --- | --- |
+| `npm run check:links` | Checks local HTML links, fragments, assets, CSS references and manifest destinations under a project Pages mount. Each historical client is a destination at the edge of the shell. |
+| `npm run check:search` | Rehearses canary stamping and production metadata generation against the built HTML. Checks the sitemap, canonical URLs, complete reciprocal language alternates, share previews and the custom 404 at a deep address. Publication also checks the assembled channel against the real Pages base URL. |
+| `npm run check:external-links` | Follows outgoing shell URLs and reports the referring page. Pages builds use `-- --warn-unverified` to block confirmed HTTP 404/410 responses and report connection failures, throttling and access denials separately. The local command exits unsuccessfully for either type of finding. |
+
+For the periodic historical-client review, see the [client link audit](../ops/CLIENT_LINK_AUDIT.md).
+
+### Shell accessibility
+
+`npm run build` checks the emitted shell HTML for a page language, title, main landmark, main heading, image alternatives, unique IDs and valid label references. It reads the public route registry, so new picker locales and guides join the check automatically. Settings, the sign-in return page and the license are also checked.
+
+After building, run `npx playwright install chromium` and `npm run test:a11y`. The browser gate serves the built files locally and needs no Mastodon server or account. A nonempty axe violation report fails the test and identifies the page, rule and affected controls. The Pages workflow runs this gate before uploading a candidate. The release workflow runs it before attaching the localhost archive.
+
+| Surface | Finding and fix |
+| --- | --- |
+| Version picker | Keyboard users can now jump to the version cards. The screenshot stays available when the pointer moves onto it, Escape dismisses it, and keyboard focus stays on the card. The decorative floating copy no longer announces a duplicate caption. |
+| Client settings | Layout and version-specific settings now expose their explanatory text as accessible descriptions. An invalid storage address receives focus and points to its validation message. |
+| Sign-in return | The waiting message now has a main landmark and a heading before the redirect runs. |
+| Project-owned sign-in forms | The 2016 sign-in container overflowed a 320-pixel viewport. The form now fits, has a persistent server label and has larger footer link targets. Button and link contrast were corrected across affected themes. A raw catalog identifier no longer supplies an invalid pronunciation tag. |
+
+The browser suite runs applicable axe WCAG A/AA rules through 2.2 and axe best-practice rules, checks narrow-screen reflow, and drives the skip link, language disclosure, screenshot and update-recovery controls from the keyboard. Version routes are exercised signed out. The tests target the sign-in forms and recovery notice. The historical timelines, composers and other upstream screens are outside the gate.
+
+Screen-reader speech, reading order in a long translation, and usability with magnification still need human review. When changing those flows, try the picker and settings with NVDA or VoiceOver and follow focus through errors and navigation. [W3C accessibility checks](https://www.w3.org/WAI/test-evaluate/easy-checks/) · [Playwright accessibility testing](https://playwright.dev/docs/accessibility-testing)
+
 ### Hosted-mode rehearsal (real Mastodon in Docker)
 
 `make hosted-up`, `make hosted-test`, `make hosted-down` run Mastodon 5.0.0 and a

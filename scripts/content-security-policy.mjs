@@ -22,6 +22,7 @@ function writePolicy(page, sources = [], script = "'self'") {
 
 export function addContentSecurityPolicies(versions, publicRoutes) {
   const siteAssets = ["style-src 'self'", "img-src 'self'"];
+  writePolicy('dist/404.html', siteAssets);
   for (const route of publicRoutes) writePolicy(`dist/${route}index.html`, [...siteAssets, "manifest-src 'self'"]);
   // Settings reads the local hosted config and can unsubscribe from the selected server.
   writePolicy('dist/settings/index.html', [...siteAssets, `connect-src 'self' https: ${loopbackHttp}`]);

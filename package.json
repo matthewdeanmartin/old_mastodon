@@ -9,9 +9,13 @@
   },
   "license": "AGPL-3.0",
   "scripts": {
-    "build": "node scripts/build.mjs",
+    "build": "node scripts/build.mjs && node scripts/check-shell-html.mjs && npm run check:links && npm run check:search",
+    "check:links": "python -X utf8 scripts/check-shell.py links",
+    "check:external-links": "python -X utf8 scripts/check-shell.py external",
+    "check:search": "python -X utf8 scripts/check-shell.py search",
     "serve": "node scripts/serve.mjs",
-    "test": "node --test tests/unit/*.test.mjs && playwright test --grep @smoke",
+    "test": "npm run test:unit && npm run test:a11y && npm run test:smoke",
+    "test:a11y": "playwright test --config playwright.accessibility.config.cjs",
     "verify:upstream": "node scripts/verify-upstream.mjs",
     "check:backports": "node scripts/check-backports.mjs",
     "report:compatibility": "node scripts/compatibility-report.mjs",
@@ -106,6 +110,7 @@
     "@babel/plugin-proposal-decorators": "7.29.7",
     "@babel/plugin-transform-class-properties": "7.29.7",
     "@playwright/test": "1.65.1",
+    "axe-core": "4.14.1",
     "esbuild": "0.28.2",
     "jsdom": "31.0.1",
     "sass": "1.108.2"

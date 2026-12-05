@@ -1,4 +1,5 @@
 {
+  "advanced_installation": "इंस्टॉलेशन के उन्नत विकल्प",
   "description": "अपने Mastodon खाते को Mastodon के किसी पुराने संस्करण के वेब इंटरफ़ेस में इस्तेमाल करें।",
   "managed_by": "संचालक:",
   "page_title": "Old Mastodon: Mastodon का पुराना रूप",

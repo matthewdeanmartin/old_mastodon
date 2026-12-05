@@ -1,4 +1,5 @@
 {
+  "advanced_installation": "ตัวเลือกการติดตั้งขั้นสูง",
   "description": "ใช้บัญชี Mastodon ของคุณกับหน้าตาเว็บจาก Mastodon รุ่นก่อน",
   "managed_by": "ดูแลโดย",
   "page_title": "Old Mastodon: Mastodon ในแบบที่เคยเป็น",

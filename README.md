@@ -10,7 +10,7 @@ the reconstructed 2016 client through Mastodon 5.
 - **[Web](https://matthewdeanmartin.github.io/old_mastodon/)** — Easy. Open it in your browser.
 - **[Fork on GitHub Pages](docs/SELF_HOSTING.md#github-pages-fork)** — You control when Old Mastodon updates.
 - **[Localhost](docs/LOCALHOST.md)** — Harder. You control CSP and Permissions Policy headers.
-- **[PWA](https://matthewdeanmartin.github.io/old_mastodon/)** — Choose **Install Old Mastodon** for an OS launcher and a standalone window.
+- **[PWA](https://matthewdeanmartin.github.io/old_mastodon/)** — Open the site and use your browser's install option. In Safari on iPhone or iPad, choose **Share → Add to Home Screen**.
 - **[Tauri](spec/TAURI_RUNBOOK.md)** — Easy Windows installer with additional sandboxing controls.
 - **[Hosted/SuperApp](docs/HOSTED_MODE.md)** — Difficult. For Mastodon instance administrators only.
 
@@ -60,10 +60,11 @@ rest stay with Mastodon's own website.
 - **Carried over:** showing sensitive media, opening content warnings, GIF
   autoplay, and your default post visibility, language and quote setting.
 - **Not carried over:** light or dark theme, single column or advanced
-  (multi-column) layout, and which columns you had. Pick **Appearance** and
-  **Layout** on the sign-in screen instead; your browser remembers them for every
-  version. The layout can also be switched later from the menu's "Old Mastodon"
-  line.
+  (multi-column) layout, and which columns you had. On the version picker, choose
+  **Use single-column layout** or **Use multi-column layout** on a v2–v5 card.
+  Clicking the version name uses your saved layout or that version's original
+  default. The picker, sign-in screen and **Client settings** share one layout
+  preference in this browser.
 - Nothing you change here changes your settings on your server.
 
 v0 and v1 never had a light theme, so theirs is made up and marked
@@ -88,9 +89,8 @@ At the bottom of each version's menu (Getting started, or the navigation panel
 in v4) there is one extra line, **Old Mastodon**. Use it to:
 
 - open another version;
-- switch between single-column and multi-column layouts (v2–v4). This only
-  affects this browser; your server's "advanced web interface" setting isn't
-  used;
+- change the layout for v2–v5 in **Client settings**, or restore each version's
+  original layout;
 - pick a different display language, if your browser's language isn't the one
   you want.
 

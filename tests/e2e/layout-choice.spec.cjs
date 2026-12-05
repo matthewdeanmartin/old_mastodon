@@ -13,6 +13,36 @@ async function signIn(page, version, layout) {
 // v2–v4: single column has the navigation panel; multi-column has the drawer.
 const single = async page => { await expect(page.locator('.navigation-panel')).toBeVisible(); await expect(page.locator('.drawer')).toHaveCount(0); };
 
+test('version cards launch the chosen layout and share the preference with Client settings', async ({ page }) => {
+  await page.setViewportSize({ width: 1400, height: 900 });
+  await page.goto('./');
+  const card = page.locator('[data-preview="v4.7"]');
+  for (const version of ['v2', 'v3', 'v4', 'v4.3', 'v4.7', 'v5']) {
+    const links = page.locator(`[data-preview="${version}"] .layout-links`);
+    await expect(links.getByRole('link', { name: 'Use single-column layout' })).toHaveAttribute('href', `./${version}/?layout=single`);
+    await expect(links.getByRole('link', { name: 'Use multi-column layout' })).toHaveAttribute('href', `./${version}/?layout=advanced`);
+  }
+  await expect(page.locator('[data-preview="v0"], [data-preview="v1"]').locator('.layout-links')).toHaveCount(0);
+  await card.getByRole('link', { name: 'Use multi-column layout' }).click();
+  await expect(page.getByLabel('Layout')).toHaveValue('advanced');
+  await page.getByLabel('Your Mastodon server').fill(origin);
+  await page.getByRole('button', { name: 'Sign in', exact: true }).click();
+  await page.getByRole('button', { name: /testuser/i }).click();
+  await expect(page.locator('body')).toHaveClass(/layout-multiple-columns/);
+  await page.goto('./');
+  await card.getByRole('link', { name: 'Use single-column layout' }).click();
+  await expect(page.locator('body')).toHaveClass(/layout-single-column/);
+  await expect(page).not.toHaveURL(/layout=/);
+  await page.goto('settings/');
+  await expect(page.getByLabel('Layout')).toHaveValue('single');
+  await page.getByLabel('Layout').selectOption('');
+  await page.goto('./');
+  await card.getByRole('link', { name: 'Open v4.7' }).click();
+  await expect(page.locator('body')).toHaveClass(/layout-single-column/);
+  await page.goto('settings/');
+  await expect(page.getByLabel('Layout')).toHaveValue('');
+});
+
 test('each version offers its own original default', async ({ page }) => {
   for (const [version, expected] of [['v2', 'advanced'], ['v4', 'advanced'], ['v4.3', 'single'], ['v5', 'single']]) {
     await page.goto(`${version}/`);

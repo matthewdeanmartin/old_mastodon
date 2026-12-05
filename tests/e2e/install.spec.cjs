@@ -1,6 +1,6 @@
 const { test, expect } = require('@playwright/test');
 
-test('@smoke picker offers installation and keeps the launcher inside the project', async ({ page, request }) => {
+test('@smoke picker links to the installation guide and keeps the launcher inside the project', async ({ page, request }) => {
   await page.goto('./');
   const manifestURL = await page.locator('link[rel=manifest]').evaluate(link => link.href);
   const manifest = await (await request.get(manifestURL)).json();
@@ -12,14 +12,7 @@ test('@smoke picker offers installation and keeps the launcher inside the projec
     expect(response.ok()).toBeTruthy();
     expect(response.headers()['content-type']).toBe('image/png');
   }
-  await page.evaluate(() => {
-    const event = new Event('beforeinstallprompt', { cancelable: true });
-    event.prompt = () => { window.installPromptShown = true; };
-    window.dispatchEvent(event);
-  });
-  await page.getByRole('button', { name: 'Install Old Mastodon' }).click();
-  expect(await page.evaluate(() => window.installPromptShown)).toBe(true);
-  await expect(page.locator('#install-help')).toBeVisible();
-  await page.evaluate(() => window.dispatchEvent(new Event('appinstalled')));
-  await expect(page.locator('#install-app')).toBeHidden();
+  const guide = page.getByRole('link', { name: 'Advanced Installation Scenarios' });
+  await expect(guide).toBeVisible();
+  await expect(guide).toHaveAttribute('href', 'https://github.com/matthewdeanmartin/old_mastodon/blob/main/README.md#installation-options');
 });

@@ -29,7 +29,7 @@ test.describe('Russian landing page', () => {
     await expect(page.locator('html')).toHaveAttribute('lang','ru');
     await expect(page.getByRole('heading',{name:'Выберите версию'})).toBeVisible();
     for (const version of versions) {
-      await expect(page.locator(`a.card[href="./${version}/"]`)).toBeVisible();
+      await expect(page.locator(`.versions a[href="./${version}/"]`)).toBeVisible();
     }
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy();
     await page.screenshot({path:info.outputPath('picker-russian-mobile.png'),fullPage:true});

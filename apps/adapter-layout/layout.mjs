@@ -1,6 +1,6 @@
 // Layout (Single column / Advanced, multi-column) for v2–v5. Mastodon keeps
 // "advanced web interface" as a server setting that no API exposes, so it's
-// chosen here instead: in Client settings, or on a version's sign-in screen.
+// chosen on the version picker, in Client settings, or on the sign-in screen.
 // The choice is kept in this browser and used by every version; with none, each
 // version uses its own original default.
 const KEY = 'old-mastodon:layout';
@@ -16,6 +16,17 @@ export function layoutChoice() {
 export function chooseLayout(value) {
   if (!LAYOUTS.includes(value)) return;
   try { localStorage.setItem(KEY, value); } catch { /* This tab only. */ }
+}
+
+// Consume the choice before sign-in or session restore. A later reload should
+// respect any new choice the visitor made in Client settings.
+export function applyLinkedLayout() {
+  const url = new URL(location.href);
+  const layout = url.searchParams.get('layout');
+  if (!LAYOUTS.includes(layout)) return;
+  chooseLayout(layout);
+  url.searchParams.delete('layout');
+  history.replaceState(history.state, '', url);
 }
 
 // Back to each version's original default: also forgets the layout written into

@@ -1,4 +1,5 @@
 {
+  "advanced_installation": "高度なインストール方法",
   "description": "以前のバージョンのウェブ画面で、お使いの Mastodon アカウントを使えます。",
   "managed_by": "運営:",
   "page_title": "Old Mastodon：昔の見た目で使う Mastodon",

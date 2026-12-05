@@ -17,7 +17,7 @@ import LanguageSelect from './language-select';
 import AppearanceSelect from './appearance-select';
 import LayoutSelect from './layout-select';
 import { webSettings } from '../adapter-settings/web-settings.mjs';
-import { startLayout } from '../adapter-layout/layout.mjs';
+import { applyLinkedLayout, startLayout } from '../adapter-layout/layout.mjs';
 import { initializeLocale, locale } from './locale';
 import { startServerLinks } from './server-links';
 import { json, signIn, restore, startGuest } from './session';
@@ -198,6 +198,7 @@ async function start(session) {
 }
 
 root.render(<p role="status">{t('old_mastodon.loading')}</p>);
+applyLinkedLayout();
 initializeLocale().then(() => restore()).then(session => {
   if (!session) { showLogin(); return; }
   return start(session);

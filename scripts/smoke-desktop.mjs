@@ -33,7 +33,7 @@ try {
   assert.match(response.headers()['content-security-policy'], /frame-ancestors 'none'/);
   assert.match(response.headers()['permissions-policy'], /accelerometer=\(\)/);
   assert.equal(await page.evaluate(() => document.featurePolicy.allowsFeature('accelerometer')), false);
-  assert.equal(await page.locator('#install-app').count(), 0);
+  assert.equal(await page.locator('a[href$="/README.md#installation-options"]').count(), 1);
   assert.equal(await page.locator('.card[data-preview]').count(), 8);
   const callback = await page.evaluate(() => window.oldMastodonDesktopCallback);
   assert.match(callback, /^http:\/\/127\.0\.0\.1:\d+\/callback$/);

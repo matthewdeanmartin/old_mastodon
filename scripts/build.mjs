@@ -72,7 +72,7 @@ for (const version of ['v4.3', 'v4.7', 'v5']) {
 cpSync('LICENSE', 'dist/LICENSE');
 cpSync('site/index.html', 'dist/index.html');
 cpSync('site/old-mastodon.json', 'dist/old-mastodon.json', { force: false });
-for (const asset of ['install.js', 'app.webmanifest']) cpSync(`site/${asset}`, `dist/${asset}`);
+cpSync('site/app.webmanifest', 'dist/app.webmanifest');
 for (const icon of ['android-chrome-192x192.png', 'android-chrome-512x512.png', 'apple-touch-icon-180x180.png']) {
   cpSync(`upstream/v4/app/javascript/icons/${icon}`, `dist/${icon}`);
 }
@@ -107,6 +107,14 @@ const siteLanguages={name:'site-languages',setup(builder) {
   builder.onResolve({filter:/^old-mastodon:site-languages$/},()=>({path:'site-languages',namespace:'site-languages'}));
   builder.onLoad({filter:/.*/,namespace:'site-languages'},()=>({contents:`export default ${JSON.stringify(readdirSync('site/messages').filter(name=>name.endsWith('.json')).map(name=>name.slice(0,-5)).sort())};`,loader:'js'}));
 }};
-await build({entryPoints:['site/picker.js'],bundle:true,format:'esm',outfile:'dist/picker.js',minify:true,plugins:[siteLanguages]});
+// Use the existing translated layout actions on the cards, too.
+const layoutMessages = Object.fromEntries(Object.entries({ en: adapterCatalogs.english, ...adapterCatalogs.translations })
+  .map(([code, catalog]) => [code, {
+    switch_to_single: catalog['old_mastodon.layout.switch_to_single'],
+    switch_to_multi: catalog['old_mastodon.layout.switch_to_multi'],
+  }]));
+await build({entryPoints:['site/picker.js'],bundle:true,format:'esm',outfile:'dist/picker.js',minify:true,plugins:[siteLanguages],
+  define: { __OLD_MASTODON_LAYOUT_MESSAGES__: JSON.stringify(layoutMessages) },
+});
 addContentSecurityPolicies(Object.keys(versions));
 writeFileSync('dist/.nojekyll', '');

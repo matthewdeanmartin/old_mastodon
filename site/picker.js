@@ -55,6 +55,10 @@ document.documentElement.lang = language;
 document.documentElement.dir = direction(language);
 for (const element of document.querySelectorAll('[data-i18n]')) element.textContent = text(element.dataset.i18n);
 for (const element of document.querySelectorAll('[data-i18n-label]')) element.setAttribute('aria-label', text(element.dataset.i18nLabel));
+const layoutMessages = __OLD_MASTODON_LAYOUT_MESSAGES__[language];
+for (const link of document.querySelectorAll('[data-layout-message]')) {
+  link.textContent = layoutMessages?.[link.dataset.layoutMessage] ?? link.textContent;
+}
 document.querySelector('meta[name="description"]').content = text('description');
 
 // The dropdown: browser default first, then every language by its own name.
@@ -108,8 +112,8 @@ const showPreview = card => {
 const hidePreview = () => preview.classList.remove('open');
 for (const card of document.querySelectorAll('.card[data-preview]')) {
   card.addEventListener('mouseenter', () => showPreview(card));
-  card.addEventListener('focus', () => showPreview(card));
-  card.addEventListener('blur', hidePreview);
+  card.addEventListener('focusin', () => showPreview(card));
+  card.addEventListener('focusout', hidePreview);
 }
 document.querySelector('.versions').addEventListener('mouseleave', hidePreview);
 addEventListener('scroll', hidePreview, { passive: true });

@@ -1,4 +1,5 @@
 {
+  "advanced_installation": "Advanced Installation Scenarios",
   "description": "Use your Mastodon account with the web interface from an earlier version of Mastodon.",
   "managed_by": "Managed by",
   "page_title": "Old Mastodon: Mastodon the way it used to look",

@@ -2,7 +2,7 @@ import LanguageSelect from './language-select';
 import AppearanceSelect from './appearance-select';
 import LayoutSelect from './layout-select';
 import { webSettings } from '../adapter-settings/web-settings.mjs';
-import { startLayout } from '../adapter-layout/layout.mjs';
+import { applyLinkedLayout, startLayout } from '../adapter-layout/layout.mjs';
 import {t} from '../adapter-i18n/intl.mjs';
 import { defaultServer } from '../hosted/hosted.mjs';
 import { askForPush, enablePush, pushSupported } from '../adapter-push/push.mjs';
@@ -36,6 +36,7 @@ class SignIn extends React.Component {
 const showLogin = error => ReactDOM.render(<SignIn error={error}/>,mount);
 const showLoading = () => ReactDOM.render(<p role="status">{t('old_mastodon.loading')}</p>,mount);
 showLoading();
+applyLinkedLayout();
 initializeLocale().then(() => {
   showLoading();
   return restore();

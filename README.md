@@ -94,6 +94,11 @@ in v4) there is one extra line, **Old Mastodon**. Use it to:
 - pick a different display language, if your browser's language isn't the one
   you want.
 
+To move your preferences to another browser, open **Client settings → Export settings file**.
+In the other browser, open **Client settings → Import settings file** and select the JSON file.
+It carries your appearance, layout, languages and website preferences. You sign in separately on each device.
+Self-hosters can also test optional [remoteStorage sync](spec/remotestorage.md).
+
 ## Installation
 
 You don't need to install anything; just use the link above. It works in any

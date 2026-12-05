@@ -6,6 +6,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 ### Added
+- Client settings can export and import a portable JSON preferences file. Self-hosters can opt into experimental remoteStorage sync, including Dropbox through remoteStorage.js. [Settings sync guide](spec/remotestorage.md)
 - You can build a Windows desktop app or NSIS installer from source. The app includes all eight clients, opens sign-in in your system browser and returns you to the desktop window. [Desktop build guide](spec/TAURI_RUNBOOK.md)
 - Self-hosters can run `make localhost-archive` after installing the build dependencies to create `artifacts/old-mastodon-localhost.tar.gz`. The archive includes the built site and a local server you can start with Node.js. [Localhost guide](docs/LOCALHOST.md)
 - The web app can be installed from a supported browser for a home-screen or desktop launcher and a standalone window.

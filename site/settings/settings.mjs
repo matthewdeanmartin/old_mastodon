@@ -5,11 +5,11 @@
 import { setAdapterLocale, t } from '../../apps/adapter-i18n/intl.mjs';
 import { LAYOUTS, chooseLayout, clearLayoutChoice, layoutChoice } from '../../apps/adapter-layout/layout.mjs';
 import { setStaySignedIn, sharedSignIn, staySignedIn } from '../../apps/adapter-auth/signin.mjs';
-import { hostedConfig } from '../../apps/hosted/hosted.mjs';
+import { hostedConfig, remoteStorageOptions } from '../../apps/hosted/hosted.mjs';
 import { disablePush, pushSupported } from '../../apps/adapter-push/push.mjs';
 import { WEB_SETTINGS, chooseWebSetting, versionRange, webSettingChoice } from '../../apps/adapter-settings/web-settings.mjs';
+import { VERSIONS, MAX_FILE_BYTES, UnsupportedFormatVersion, collectPreferences, applyPreferences } from './preferences.mjs';
 
-const VERSIONS = ['v0', 'v1', 'v2', 'v3', 'v4', 'v4.3', 'v4.7', 'v5'];
 const CATALOGS = __OLD_MASTODON_ADAPTER_LANGUAGES__;
 const RTL = ['ar', 'fa', 'ur'];
 // Every interface language any version has (collected by scripts/build.mjs).
@@ -66,6 +66,70 @@ async function notificationsOn() {
   } catch { return false; }
 }
 
+async function transferSection(main) {
+  const label = (key, values) => t('old_mastodon.transfer.' + key, values);
+  const button = (key, onclick) => element('button', { class: 'button', type: 'button', text: label(key), onclick });
+  const fileStatus = element('p', { role: 'status' });
+  const importedKey = 'old-mastodon:preferences-imported';
+  try {
+    if (sessionStorage.getItem(importedKey)) fileStatus.textContent = label('imported');
+    sessionStorage.removeItem(importedKey);
+  } catch { /* The file controls also work without session storage. */ }
+  const file = element('input', { type: 'file', accept: '.json,application/json', onchange: async () => {
+    try {
+      const selected = file.files[0];
+      if (!selected) return;
+      if (selected.size > MAX_FILE_BYTES) throw new Error();
+      applyPreferences(JSON.parse(await selected.text()), LANGUAGES);
+      try { sessionStorage.setItem(importedKey, '1'); } catch { /* Optional confirmation after reload. */ }
+      location.reload();
+    } catch (error) { fileStatus.textContent = label(error instanceof UnsupportedFormatVersion ? 'newer_format' : 'invalid'); }
+    finally { file.value = ''; }
+  } });
+  const exportButton = button('export', () => {
+    try {
+      const blob = new Blob([JSON.stringify(collectPreferences(), null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      element('a', { href: url, download: 'old-mastodon-preferences.json' }).click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      fileStatus.textContent = '';
+    } catch { fileStatus.textContent = label('export_error'); }
+  });
+  const section = element('section', { class: 'transfer' },
+    element('h2', { text: label('title') }), element('p', { text: label('scope') }),
+    exportButton, element('label', { class: 'import-file' }, element('span', { text: label('import') }), file), fileStatus);
+  main.append(section);
+  const options = remoteStorageOptions();
+  if (!options) return;
+  const { remotePreferences } = await import('./remote-preferences.js');
+  const status = element('p', { role: 'status' });
+  const address = element('input', { type: 'text', required: true, placeholder: 'you@5apps.com', autocapitalize: 'none', spellcheck: 'false' });
+  const identity = element('p');
+  const form = element('form', { onsubmit: event => {
+    event.preventDefault();
+    const value = address.value.trim();
+    if (!/^[^\s@/:?#]+@[^\s@/?#]+$/u.test(value)) { status.textContent = label('address'); return; }
+    status.textContent = label('connecting');
+    remote.connect(value);
+  } }, element('label', {}, element('span', { text: label('address') }), address),
+  element('button', { class: 'button', type: 'submit', text: label('connect') }));
+  const controls = element('div', { class: 'transfer-actions', hidden: true },
+    button('restore', () => remote.sync('restore')), button('save', () => remote.sync('save')),
+    button('disconnect', () => remote.disconnect()));
+  if (options.dropboxAppKey) form.append(button('dropbox', () => remote.connectDropbox()));
+  section.append(element('h3', { text: 'remoteStorage' }), element('p', { text: label('sync_hint') }), form, identity, controls, status);
+  const remote = remotePreferences({
+    ...options, languages: LANGUAGES, status: key => { status.textContent = label(key); },
+    restore: data => applyPreferences(data, LANGUAGES),
+    connected(user) { form.hidden = true; controls.hidden = false; identity.textContent = label('connected', { user }); },
+    disconnected() { form.hidden = false; controls.hidden = true; identity.textContent = ''; status.textContent = ''; },
+  });
+  main.addEventListener('change', event => {
+    if (event.target.matches('select')) void remote.sync();
+  });
+  window.addEventListener('focus', () => remote.sync());
+}
+
 async function render() {
   const from = new URLSearchParams(location.search).get('from');
   const version = VERSIONS.includes(from) ? from : null;
@@ -119,6 +183,7 @@ async function render() {
     server && element('h2', { text: t('old_mastodon.settings.server_settings') }),
     server && element('p', {}, element('a', { href: `${signedIn.origin}/settings/preferences`, rel: 'noopener', title: t('old_mastodon.server_link.hint') }, `${t('old_mastodon.settings.server_settings')} ↗`)),
   ].filter(Boolean)); // Sections that don't apply are left out.
+  transferSection(main).catch(() => main.append(element('p', { role: 'status', text: t('old_mastodon.transfer.remote_error') })));
 
   if (pushSupported()) {
     const box = document.getElementById('notifications');

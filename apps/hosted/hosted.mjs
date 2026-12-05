@@ -15,6 +15,8 @@ const configPath = '../old-mastodon.json';
 const signedOutKey = 'old-mastodon:hosted:signed-out';
 let pending;
 let resolved = null;
+let storageOptions = null;
+export const remoteStorageOptions = () => storageOptions;
 
 // An https origin with nothing else (http only for local testing).
 function serverOrigin(value) {
@@ -34,6 +36,9 @@ async function load() {
   if (!response.ok) return null;
   try {
     const data = await response.json();
+    if (data?.remote_storage === true) {
+      storageOptions = { dropboxAppKey: typeof data.dropbox_app_key === 'string' ? data.dropbox_app_key : '' };
+    }
     // Standard builds disable hosted mode with {"hosted": false}.
     if (data?.hosted === false) return null;
     const server = serverOrigin(String(data?.server || ''));

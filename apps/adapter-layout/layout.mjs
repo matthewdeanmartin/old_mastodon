@@ -34,15 +34,20 @@ export function applyLinkedLayout() {
 export function clearLayoutChoice() {
   try {
     localStorage.removeItem(KEY);
-    for (let i = localStorage.length - 1; i >= 0; i -= 1) {
-      const key = localStorage.key(i);
-      if (!/^old-mastodon:[^:]+:settings:/.test(key)) continue;
-      const settings = JSON.parse(localStorage.getItem(key) || '{}');
-      if (!('pagesAdvancedLayout' in settings)) continue;
-      delete settings.pagesAdvancedLayout;
-      localStorage.setItem(key, JSON.stringify(settings));
-    }
+    for (const [key, value] of resetAccountLayouts()) localStorage.setItem(key, value);
   } catch { /* Ignore. */ }
+}
+
+// Also used to prepare an imported layout reset before writing any preferences.
+export function* resetAccountLayouts() {
+  for (let i = 0; i < localStorage.length; i++) {
+    const key = localStorage.key(i);
+    if (!/^old-mastodon:[^:]+:settings:/.test(key)) continue;
+    const settings = JSON.parse(localStorage.getItem(key) || '{}');
+    if (!settings || !Object.hasOwn(settings, 'pagesAdvancedLayout')) continue;
+    delete settings.pagesAdvancedLayout;
+    yield [key, JSON.stringify(settings)];
+  }
 }
 
 // At start-up, with the version's saved settings: whether to use the advanced

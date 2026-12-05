@@ -5,7 +5,8 @@ Use this guide to run a personal copy on your computer. Your browser talks direc
 ## Start your copy
 
 1. Install Node.js 24, which includes the program that serves the local files.
-2. Obtain the portable archive named `old-mastodon-localhost.tar.gz`. Extract it into a folder of its own. Inside that folder you should see `dist`, `scripts` and `LICENSE`. From a terminal you can extract it with `tar -xzf /path/to/old-mastodon-localhost.tar.gz` in an empty folder.
+2. Open [Old Mastodon releases](https://github.com/matthewdeanmartin/old_mastodon/releases) and download **old-mastodon-localhost.tar.gz** under **Assets**. The release workflow attaches it after publication. If there is no release with that file yet, follow the [source build instructions](SELF_HOSTING.md#build) and run `npm run serve` from the checkout. GitHub’s **Source code (tar.gz)** contains the checkout and requires that build.
+   Extract the portable archive into an empty folder with `tar -xzf /path/to/old-mastodon-localhost.tar.gz`. You should see `dist`, `scripts` and `LICENSE`.
 3. Open a terminal in the extracted folder and run:
 
    ```sh

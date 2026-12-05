@@ -1,0 +1,47 @@
+name: Prepare draft release
+on:
+  push:
+    branches: [main]
+    paths: [CHANGELOG.md, .github/workflows/draft-release.yml]
+  workflow_dispatch:
+
+concurrency: old-mastodon-draft
+permissions: {}
+jobs:
+  draft:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v10.4.0
+        with:
+          version: '0.13.10'
+          enable-cache: false
+      - name: Create or refresh the changelog draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          kaclm() { uvx --no-build --from keepachangelog-manager-fork==6.10.1 kaclm "$@"; }
+          kaclm validate
+          notes="$RUNNER_TEMP/release-notes.md"
+          awk '/^## \[Unreleased\]/{found=1; next} /^## / && found {exit} found' CHANGELOG.md > "$notes"
+          if ! grep -Eq '^[*-] ' "$notes"; then
+            echo "No unreleased entries to draft."
+            exit 0
+          fi
+          version=$(kaclm version --reference future)
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          tag="v$version"
+          releases=$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '.[] | [.tag_name, .draft] | @tsv')
+          state=$(awk -v tag="$tag" '$1 == tag {print $2}' <<< "$releases")
+          case "$state" in
+            true) gh release edit "$tag" --target "$GITHUB_SHA" --notes-file "$notes" ;;
+            false) echo "$tag is already published. Skipping draft update." ;;
+            '') gh release create "$tag" --draft --target "$GITHUB_SHA" --title "$tag" --notes-file "$notes" ;;
+          esac

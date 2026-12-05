@@ -21,11 +21,11 @@ uvx --no-build --from keepachangelog-manager-fork==6.10.1 kaclm validate
 
 ## Draft, publish and attach artifacts
 
-Follow the Mawkingbird release sequence when implementing or reviewing Old Mastodon's automation:
+The workflows are `.github/workflows/draft-release.yml` and `.github/workflows/release.yml`.
 
 1. On a changelog update on `main`, the draft workflow validates `[Unreleased]`, derives the proposed version and creates or updates the draft for the reviewed source commit. Keep the development notes under `[Unreleased]` while the draft is open.
 2. The maintainer reviews the proposed version, notes and source commit, then publishes the draft on GitHub.
-3. The intended `release: published` workflow builds from the published tag and attaches `old-mastodon-localhost.tar.gz` to that release. The Windows installer is opt-in and stays out of release builds until the maintainer tests Tauri locally and enables it. Check the public **Assets** list and the download instructions in `docs/LOCALHOST.md`. GitHub's automatic source archives contain the checkout.
-4. Release bookkeeping promotes the changelog entries and records version changes in a follow-up PR. Keep the published tag on its original source commit.
+3. The `release: published` workflow builds from the published source commit and attaches `old-mastodon-localhost.tar.gz` to that release. Tauri stays out of release builds pending the maintainer’s local testing. Check the public **Assets** list and the download instructions in `docs/LOCALHOST.md`. GitHub's automatic source archives contain the checkout.
+4. A separate job proposes the promoted changelog in a follow-up PR. For the bot to open that PR, enable **Allow GitHub Actions to create and approve pull requests** in the repository’s Actions settings. The archive upload runs independently. Keep the published tag on its original source commit.
 
 Check `.github/workflows/` for the stages actually implemented. The Pages workflow deploys the static site. A successful Pages run alone does not establish that a draft, installer or portable download exists. Preparing notes grants no permission to commit, push, dispatch a workflow, create a release, tag or publish.

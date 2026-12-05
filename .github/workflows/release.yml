@@ -1,0 +1,100 @@
+name: Attach localhost archive and record release
+on:
+  release:
+    types: [published]
+
+concurrency: release-${{ github.event.release.id }}
+permissions: {}
+env:
+  RELEASE_TAG: ${{ github.event.release.tag_name }}
+
+jobs:
+  localhost:
+    if: startsWith(github.event.release.tag_name, 'v')
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v7.1.0
+        with:
+          node-version: '24'
+      - run: make install
+      - run: make localhost-archive
+      - run: npm run test:unit
+      - name: Smoke-test the extracted download
+        run: |
+          set -euo pipefail
+          mkdir "$RUNNER_TEMP/portable"
+          tar -xzf artifacts/old-mastodon-localhost.tar.gz -C "$RUNNER_TEMP/portable"
+          cd "$RUNNER_TEMP/portable"
+          node scripts/serve.mjs &
+          trap 'kill "$!"' EXIT
+          base=http://127.0.0.1:4187/old_mastodon
+          curl -fsS --retry 10 --retry-connrefused "$base/" -o /dev/null
+          for version in v0 v1 v2 v3 v4 v4.3 v4.7 v5; do
+            curl -fsS "$base/$version/" -o /dev/null
+          done
+      - name: Attach the portable site to the published release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$RELEASE_TAG" artifacts/old-mastodon-localhost.tar.gz --clobber
+
+  changelog:
+    if: startsWith(github.event.release.tag_name, 'v')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v10.4.0
+        with:
+          version: '0.13.10'
+          enable-cache: false
+      - name: Propose the released changelog
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PUBLISHED_AT: ${{ github.event.release.published_at }}
+        run: |
+          set -euo pipefail
+          [[ "$RELEASE_TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          branch="release/$RELEASE_TAG"
+          prs=$(gh pr list --head "$branch" --base main --state all --json state --jq '.[].state')
+          if grep -Eq '^(OPEN|MERGED)$' <<< "$prs"; then exit 0; fi
+          git config credential.helper '!gh auth git-credential'
+          remote_branch=$(git ls-remote --heads origin "refs/heads/$branch")
+          if [[ -z "$remote_branch" ]]; then
+            git switch -c "$branch"
+            uvx --no-build --from keepachangelog-manager-fork==6.10.1 kaclm release --override-version "${RELEASE_TAG#v}" --yes
+            python - <<'PY'
+          import os
+          import re
+          from pathlib import Path
+          p = Path('CHANGELOG.md')
+          text = p.read_text(encoding='utf-8')
+          version = os.environ['RELEASE_TAG'][1:]
+          date = os.environ['PUBLISHED_AT'][:10]
+          text, count = re.subn(r'^## \[' + re.escape(version) + r'\].*$', f'## [{version}] - {date}', text, flags=re.M)
+          if count != 1:
+              raise ValueError('Expected one promoted release heading')
+          if '## [Unreleased]' not in text.splitlines():
+              text = text.replace(f'## [{version}]', f'## [Unreleased]\n\n## [{version}]', 1)
+          p.write_text(text, encoding='utf-8')
+          PY
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add CHANGELOG.md
+            git commit -m "Record $RELEASE_TAG in the changelog"
+            git push origin "HEAD:refs/heads/$branch"
+          fi
+          gh pr create --base main --head "$branch" --title "Record $RELEASE_TAG in the changelog" \
+            --body "Promotes the notes from the published tag and opens the next Unreleased section."

@@ -6,3 +6,6 @@ main { max-width: 640px; }
 .hint { color: #b4bfda; margin: 0; font-size: 0.95rem; }
 h2 { margin-top: 32px; }
 .button { font: inherit; color: #fff; background: #563acc; border: 0; border-radius: 6px; padding: 6px 14px; cursor: pointer; }
+.transfer form:not([hidden]), .transfer-actions:not([hidden]), .import-file { display:flex; flex-wrap:wrap; align-items:end; gap:8px; margin-block:12px; }
+.transfer label span { display:block; }
+.transfer input { max-width:100%; font:inherit; }

@@ -93,7 +93,8 @@ for (const version of Object.keys(versions).filter(version => version !== 'v0'))
   const dir = `${frontendRoot(version)}/mastodon/locales`;
   for (const file of readdirSync(dir)) if (file.endsWith('.json') && file !== 'defaultMessages.json' && !file.startsWith('whitelist_')) interfaceLanguages.add(file.slice(0, -5));
 }
-await build({ entryPoints: ['site/settings/settings.mjs'], bundle: true, format: 'esm', outfile: 'dist/settings/settings.js', minify: true, target: 'es2022', loader: { '.json': 'json' }, define: {
+await build({ entryPoints: ['site/settings/remote-preferences.js'], bundle: true, format: 'esm', outfile: 'dist/settings/remote-preferences.js', minify: true, target: 'es2022' });
+await build({ entryPoints: ['site/settings/settings.mjs'], external: ['./remote-preferences.js'], bundle: true, format: 'esm', outfile: 'dist/settings/settings.js', minify: true, target: 'es2022', loader: { '.json': 'json' }, define: {
   __OLD_MASTODON_LANGUAGES__: JSON.stringify([...interfaceLanguages].sort()),
   __OLD_MASTODON_ADAPTER_LANGUAGES__: JSON.stringify(['en', ...adapterLanguages]),
 } });

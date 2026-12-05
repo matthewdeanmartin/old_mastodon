@@ -5,7 +5,7 @@
 <link rel="icon" href="../android-chrome-192x192.png"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="使用你的 Mastodon 帳戶體驗舊版網頁介面。"><title data-i18n="page_title">Old Mastodon：Mastodon 從前的模樣</title><link rel="stylesheet" href="../picker.css"><script type="module" src="../picker.js"></script><link rel="manifest" href="../app.webmanifest"><link rel="apple-touch-icon" href="../apple-touch-icon-180x180.png"><meta property="og:type" content="website"><meta property="og:site_name" content="Old Mastodon">
 <meta property="og:title" content="Old Mastodon：Mastodon 從前的模樣"><meta property="og:description" content="使用你的 Mastodon 帳戶體驗舊版網頁介面。">
 <meta name="twitter:card" content="summary_large_image"><!-- public-page-urls --></head>
-<body><main>
+<body><a class="skip-link" href="#versions" data-i18n="pick_version">選擇版本</a><main>
 <header>
 <div class="hero-text">
 <div id="picker-language-control" hidden><label class="picker-language"><span data-i18n="language">語言</span> <select id="site-language"><option value="">瀏覽器語言</option>
@@ -69,7 +69,7 @@
 <img class="mascot" src="../elephant.svg" alt="" width="334" height="353">
 </header>
 <a class="settings-callout" href="../settings/"><svg class="settings-callout__icon" aria-hidden="true" viewBox="0 0 24 24" width="40" height="40"><path fill="currentColor" d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/></svg><span><span class="settings-callout__title" data-i18n="settings_link">用戶端設定</span><span class="settings-callout__text" data-i18n="settings_blurb">外觀、版面、保持登入和通知，適用於所有版本。儲存在此瀏覽器中。</span></span></a>
-<section aria-labelledby="versions"><h2 id="versions" data-i18n="pick_version">選擇版本</h2>
+<section aria-labelledby="versions"><h2 id="versions" tabindex="-1" data-i18n="pick_version">選擇版本</h2>
 <div class="versions">
 <a class="card" href="../v0/" id="version-v0" data-preview="v0"><img class="thumb" src="../previews/v0.jpg" alt="" loading="lazy" width="320" height="200"><span class="version">v0</span><h3 data-i18n="v0_when">2016 · Mastodon 0.1</h3><p data-i18n="v0_what">多欄介面之前：2016 年的原始頁面，依據當年的範本和樣式重建。</p><span data-i18n="v0_cta">開啟 v0</span></a>
 <a class="card" href="../v1/" id="version-v1" data-preview="v1"><img class="thumb" src="../previews/v1.jpg" alt="" loading="lazy" width="320" height="200"><span class="version">v1</span><h3 data-i18n="v1_when">2017 · Mastodon 1.6</h3><p data-i18n="v1_what">原有的多欄介面。</p><span data-i18n="v1_cta">開啟 v1</span></a>
@@ -129,7 +129,7 @@
 </article>
 </div>
 <p class="guest"><span data-i18n="guest_intro">只是看看？不用登入即可瀏覽 mastodon.social：</span> <a href="../v0/?server=mastodon.social">v0</a> · <a href="../v4/?server=mastodon.social">v4</a> · <a href="../v4.3/?server=mastodon.social">v4.3</a> · <a href="../v4.7/?server=mastodon.social">v4.7</a> · <a href="../v5/?server=mastodon.social">v5</a> <span data-i18n="guest_note">（v1–v3 一直都需要帳戶。）</span></p>
-<figure class="preview" aria-live="polite"><img id="preview-image" alt="" width="1280" height="800" hidden><figcaption id="preview-caption" data-template="{version}，使用虛構的範例嘟文。"></figcaption></figure>
+<figure class="preview" aria-hidden="true"><img id="preview-image" alt="" width="1280" height="800" hidden><figcaption id="preview-caption" data-template="{version}，使用虛構的範例嘟文。"></figcaption></figure>
 </section>
 <section aria-labelledby="good-to-know">
 <h2 id="good-to-know" data-i18n="good_to_know">使用須知</h2>

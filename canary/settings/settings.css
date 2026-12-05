@@ -1,7 +1,7 @@
 main { max-width: 640px; }
 .settings-nav { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-bottom: 8px; }
 .setting { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 18px 0 6px; font-size: 1.05rem; }
-.setting select { font: inherit; color: #e8ebf1; background: #282c37; border: 1px solid #4b5265; border-radius: 6px; padding: 4px 8px; }
+.setting select { max-inline-size:100%; font: inherit; color: #e8ebf1; background: #282c37; border: 1px solid #4b5265; border-radius: 6px; padding: 4px 8px; }
 .setting.check { gap: 8px; }
 .hint { color: #b4bfda; margin: 0; font-size: 0.95rem; }
 h2 { margin-top: 32px; }

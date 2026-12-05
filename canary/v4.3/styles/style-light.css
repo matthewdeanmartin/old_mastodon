@@ -15378,3 +15378,22 @@ a.sparkline:hover, a.sparkline:focus, a.sparkline:active {
   font-weight: 700;
   line-height: 1.4;
 }
+
+main.login form .button:not(.button-secondary) {
+  color: #fff;
+  background-color: #235e97;
+}
+
+main.login form .button:not(.button-secondary):hover {
+  background-color: #194b7c;
+}
+
+main.login > a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+main.login :focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}

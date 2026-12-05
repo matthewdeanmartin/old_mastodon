@@ -236,6 +236,11 @@ def main():
         (candidate / "build-commit.txt").write_text(sha + "\n", encoding="utf-8")
     url = api("pages")["html_url"].rstrip("/") + "/"
     published_sha = assemble(site, candidate, url)
+    # Serve ownership files at the project root on both canary updates and promotions.
+    if url == "https://matthewdeanmartin.github.io/old_mastodon/":
+        for file in Path("domain").iterdir():
+            if file.is_file():
+                shutil.copyfile(file, site / file.name)
     if job is None:
         publish_error_page(site / "canary", site, url + "canary/")
         (site / "index.html").write_text(

@@ -56,7 +56,6 @@ nav { display:flex; flex-wrap:wrap; gap:24px; }
 .settings-callout__text { display:block; color:#c5cddd; margin-top:2px; }
 @media(prefers-reduced-motion:reduce) { .settings-callout { transition:none; } .settings-callout:hover { transform:none; } }
 .maintainer { font-size:1.05rem; margin:0; }
-.hero-text .intro:not(.maintainer) { margin:0 0 12px; font-size:1.18rem; }
 footer nav, footer details { margin:12px 0; }
 summary { cursor:pointer; }
 .language-links { display:flex; flex-wrap:wrap; gap:8px 20px; padding:12px 0; }

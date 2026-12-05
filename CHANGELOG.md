@@ -6,12 +6,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 ### Added
+- You can build a Windows desktop app or NSIS installer from source. The app includes all eight clients, opens sign-in in your system browser and returns you to the desktop window. [Desktop build guide](spec/TAURI_RUNBOOK.md)
+- Self-hosters can run `make localhost-archive` after installing the build dependencies to create `artifacts/old-mastodon-localhost.tar.gz`. The archive includes the built site and a local server you can start with Node.js. [Localhost guide](docs/LOCALHOST.md)
+- The web app can be installed from a supported browser for a home-screen or desktop launcher and a standalone window.
 - The version picker opens v2 through v5 directly in single-column or multi-column layout and remembers the choice in Client settings.
-- Client settings: one page, linked from the landing page, to change appearance, layout, staying signed in and notifications for every version at any time, with a link to your server's own settings.
+- Client settings brings appearance, layout, sign-in and notifications together for all versions. You can open your server's own settings or return directly to the version picker.
 - The landing page says who runs the site.
 - Client settings has Mastodon's website-only settings (reduce motion, confirm before boosting, deleting or unfollowing, alt text reminder, quick boosting, swiping, blurred previews, slow mode, image cropping, trends, hover cards, counts in timelines, emoji style), which no API exposes. Each changes only the versions that originally had it.
 
 ### Changed
+- More of the landing page, sign-in and settings screens are translated. v4.7 has expanded translations, and v1–v4.3 reuse matching translations for text that previously fell back to English.
+- Standard web builds include `old-mastodon.json` with hosted mode turned off. Self-hosters can enable sign-in for their own server in that file. [Hosted mode guide](docs/HOSTED_MODE.md)
 - The landing page links to the README’s installation options under “Advanced Installation Scenarios”.
 - Links to pages on your server show each version's original labels again, without the added "opens on your server" text.
 - The landing page introduction is shorter.
@@ -20,7 +25,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - v2–v4 reduce motion only when your device asks for it, as 4.3 and later already did, instead of always.
 
 ### Fixed
+- Self-hosted copies now load client assets from the installation directory at the domain root or under a subdirectory. This fixes missing emoji and error images, and lets guests open the remote interaction dialog in v4.3, v4.7 and v5.
 - v1's FAQ, User Guide and mobile app links in Getting Started and onboarding now open current resources. Its Mastodon contribution links use the upstream repository's current name.
+
+### Security
+- The browser now enforces a Content Security Policy on the picker, sign-in callback, settings and all eight clients. Scripts load from the site's own origin. The localhost server and desktop app also disable access to motion sensors. [Security details](SECURITY.md#content-security-policy)
 
 ## [0.3.0] - 2026-12-03
 ### Added

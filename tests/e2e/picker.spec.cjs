@@ -24,12 +24,15 @@ test('@smoke landing page explains the site and opens every version', async ({pa
 test.describe('Russian landing page', () => {
   test.use({locale:'ru-RU',viewport:{width:390,height:844}});
 
-  test('follows the browser language and remembers a choice from the list', async ({page}, info) => {
+  test('offers the browser language and remembers an explicit choice', async ({page}, info) => {
     await page.goto('./');
+    await expect(page.locator('html')).toHaveAttribute('lang','en');
+    await page.locator('#preferred-language').click();
+    await expect(page).toHaveURL(/\/ru\/$/);
     await expect(page.locator('html')).toHaveAttribute('lang','ru');
     await expect(page.getByRole('heading',{name:'Выберите версию'})).toBeVisible();
     for (const version of versions) {
-      await expect(page.locator(`.versions a[href="./${version}/"]`)).toBeVisible();
+      await expect(page.locator(`.versions a[href="../${version}/"]`)).toBeVisible();
     }
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy();
     await page.screenshot({path:info.outputPath('picker-russian-mobile.png'),fullPage:true});
@@ -50,6 +53,7 @@ test.describe('Russian landing page', () => {
 test('the full language picker fits a narrow viewport and reflects linked and saved choices', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 720 });
   await page.goto('./?lang=my');
+  await expect(page).toHaveURL(/\/my\/$/);
   const picker = page.locator('#site-language');
   const codes = readdirSync('site/messages').filter(file => file.endsWith('.json')).map(file => file.slice(0, -5)).sort();
   await expect(picker).toHaveValue('my');
@@ -63,4 +67,23 @@ test('the full language picker fits a narrow viewport and reflects linked and sa
   await expect(page.locator('html')).toHaveAttribute('lang', 'vi');
   await page.reload();
   await expect(picker).toHaveValue('vi');
+});
+
+test.describe('static public pages', () => {
+  test.use({ javaScriptEnabled: false, locale: 'en-US' });
+  test('Arabic picker, language links and comparison work without JavaScript @smoke', async ({ page }) => {
+    await page.goto('ar/');
+    await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
+    await expect(page.locator('.card')).toHaveCount(8);
+    await page.locator('footer a[href="./versions/"]').click();
+    await expect(page.locator('html')).toHaveAttribute('lang', 'ar');
+    await expect(page.locator('.comparison figure')).toHaveCount(8);
+    await page.locator('summary').click();
+    await page.locator('a[hreflang="ja"]').click();
+    await expect(page.locator('html')).toHaveAttribute('lang', 'ja');
+    await page.locator('a[href="../#version-v4.3"]').click();
+    await expect(page.locator(':target')).toHaveAttribute('data-preview', 'v4.3');
+    await page.locator('footer a[href="../use-the-old-mastodon-interface/"]').click();
+    await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+  });
 });

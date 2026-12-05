@@ -7,9 +7,12 @@ import shutil
 import subprocess
 import tarfile
 import zipfile
+from html import escape
 from pathlib import Path
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
+from urllib.parse import urljoin
+from xml.etree import ElementTree
 
 
 def output(*args, cwd=None):
@@ -71,7 +74,67 @@ def verify_build(site):
             raise ValueError(f"Incomplete Pages build: missing {name}")
 
 
-def assemble(site, candidate):
+CANARY_ROBOTS = b'<meta name="robots" content="noindex, nofollow" data-pages-canary>'
+PUBLIC_URLS = "<!-- public-page-urls -->"
+
+
+def mark_canary(site):
+    # Stamp the deployed preview, including direct app entry points. Removing this
+    # exact byte sequence restores the tested document on promotion.
+    for page in site.rglob("*.html"):
+        html = page.read_bytes()
+        stamped = re.sub(br"<head(?:\s[^>]*)?>", lambda m: m[0] + CANARY_ROBOTS, html, count=1, flags=re.I)
+        if stamped != html:
+            page.write_bytes(stamped)
+
+
+def copy_to_production(source, destination):
+    if Path(source).suffix == ".html":
+        html = Path(source).read_bytes()
+        if CANARY_ROBOTS in html:
+            Path(destination).write_bytes(html.replace(CANARY_ROBOTS, b"", 1))
+            return destination
+    return shutil.copy2(source, destination)
+
+
+def publish_search_urls(site, base):
+    manifest = site / "public-pages.json"
+    if not manifest.exists():  # A previously tested canary can predate public pages.
+        return
+    groups = json.loads(manifest.read_text(encoding="utf-8"))
+    sitemap = ElementTree.Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
+    seen = set()
+    for group in groups:
+        urls = {}
+        for lang, route in group.items():
+            if route in seen or not re.fullmatch(r"(?:[a-z0-9-]+/)*", route) or route.startswith("canary/"):
+                raise ValueError(f"Unexpected public route {route!r}")
+            seen.add(route)
+            urls[lang] = urljoin(base, route)
+        alternates = ""
+        if len(group) > 1:
+            # Use Google's two-letter Tagalog audience code for the Filipino pages.
+            alternate_urls = {("tl" if code == "fil" else code): url for code, url in urls.items()}
+            alternates = "\n".join(
+                f'<link rel="alternate" hreflang="{escape(lang)}" href="{escape(url)}">'
+                for lang, url in {**alternate_urls, "x-default": urls["en"]}.items()
+            )
+        for lang, route in group.items():
+            page = site / route / "index.html"
+            html = page.read_text(encoding="utf-8")
+            if html.count(PUBLIC_URLS) != 1:
+                raise ValueError(f"Missing public URL placeholder in {page}")
+            canonical = escape(urls[lang])
+            image = escape(urljoin(base, "previews/v1.jpg"))
+            head = (f'<link rel="canonical" href="{canonical}">\n<meta property="og:url" content="{canonical}">\n'
+                    f'<meta property="og:image" content="{image}">\n{alternates}')
+            page.write_text(html.replace(PUBLIC_URLS, head), encoding="utf-8")
+            ElementTree.SubElement(ElementTree.SubElement(sitemap, "url"), "loc").text = urls[lang]
+    ElementTree.indent(sitemap)
+    ElementTree.ElementTree(sitemap).write(site / "sitemap.xml", encoding="utf-8", xml_declaration=True)
+
+
+def assemble(site, candidate, base=None):
     preview = site / "canary"
     source = candidate if candidate is not None else preview
     if not source.is_dir():
@@ -84,6 +147,7 @@ def assemble(site, candidate):
     if candidate is not None:
         if any((candidate / name).exists() for name in ("canary", "CNAME")):
             raise ValueError("The candidate contains a reserved Pages path")
+        mark_canary(candidate)
         if preview.exists():
             shutil.rmtree(preview)
         candidate.rename(preview)
@@ -99,7 +163,8 @@ def assemble(site, candidate):
                 shutil.rmtree(item)
             else:
                 item.unlink()
-    shutil.copytree(preview, site, dirs_exist_ok=True)
+    shutil.copytree(preview, site, dirs_exist_ok=True, copy_function=copy_to_production)
+    publish_search_urls(site, base)
     verify_build(site)
     return sha
 
@@ -156,10 +221,11 @@ def main():
         candidate = scratch / "tested-build"
         unpack(artifact, candidate, scratch)
         (candidate / "build-commit.txt").write_text(sha + "\n", encoding="utf-8")
-    published_sha = assemble(site, candidate)
+    url = api("pages")["html_url"].rstrip("/") + "/"
+    published_sha = assemble(site, candidate, url)
     if job is None:
         (site / "index.html").write_text(
-            '<!doctype html><title>Old Mastodon</title><p>Production has not been published. '
+            '<!doctype html><meta name="robots" content="noindex, nofollow"><title>Old Mastodon</title><p>Production has not been published. '
             '<a href="./canary/">Open the canary build</a>.</p>\n', encoding="utf-8")
     git("add", "--all", "--force", ".", cwd=site)
     # Git's tracked-file sizes exclude the repository database and count both
@@ -171,7 +237,6 @@ def main():
     git("-c", "user.name=github-actions[bot]", "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com",
         "commit", "--allow-empty", "-m", f"Pages snapshot {run}/{attempt}", cwd=site)
     git("push", "origin", "HEAD:refs/heads/gh-pages", cwd=site)
-    url = api("pages")["html_url"].rstrip("/") + "/"
     channel_url = url + ("canary/" if artifact else "")
     with Path(os.environ["GITHUB_OUTPUT"]).open("a", encoding="utf-8") as outputs:
         outputs.write(f"channel_url={channel_url}\n")

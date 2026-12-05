@@ -4,7 +4,7 @@ import { resolve, extname, sep } from 'node:path';
 import { pathToFileURL } from 'node:url';
 const root = resolve('dist');
 const contentTypes = {
-  '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript',
+  '.html': 'text/html', '.xml': 'application/xml', '.jpg': 'image/jpeg', '.css': 'text/css', '.js': 'text/javascript',
   '.json': 'application/json', '.webmanifest': 'application/manifest+json',
   '.png': 'image/png', '.svg': 'image/svg+xml', '.gif': 'image/gif',
   '.woff': 'font/woff', '.woff2': 'font/woff2', '.wasm': 'application/wasm',

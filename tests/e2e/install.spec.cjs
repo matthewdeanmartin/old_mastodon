@@ -12,7 +12,10 @@ test('@smoke picker links to the installation guide and keeps the launcher insid
     expect(response.ok()).toBeTruthy();
     expect(response.headers()['content-type']).toBe('image/png');
   }
-  const guide = page.getByRole('link', { name: 'Advanced Installation Scenarios' });
+  const guide = page.locator('footer').getByRole('link', { name: 'Installation options' });
   await expect(guide).toBeVisible();
-  await expect(guide).toHaveAttribute('href', 'https://github.com/matthewdeanmartin/old_mastodon/blob/main/README.md#installation-options');
+  await guide.click();
+  await expect(page.getByRole('heading', { name: 'Old Mastodon installation options' })).toBeVisible();
+  await page.getByRole('link', { name: 'Open Old Mastodon in your browser' }).click();
+  await expect(page.getByRole('heading', { name: 'Pick a version' })).toBeVisible();
 });

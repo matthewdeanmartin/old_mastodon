@@ -10,6 +10,7 @@ import { buildV43 } from './build-v43.mjs';
 import { buildVite } from './build-v5.mjs';
 import { loadTranslationCampaign } from './translation-campaign.mjs';
 import { addContentSecurityPolicies } from './content-security-policy.mjs';
+import { buildPublicPages } from './public-pages.mjs';
 const versions = JSON.parse(readFileSync('sources.json', 'utf8')).versions;
 const adapterCatalogs = loadAdapterCatalogs(Object.keys(versions));
 const adapterLanguages = Object.keys(adapterCatalogs.translations);
@@ -70,7 +71,6 @@ for (const version of ['v4.3', 'v4.7', 'v5']) {
   cpSync('site/remote-interaction.html', `dist/${version}/remote-interaction.html`);
 }
 cpSync('LICENSE', 'dist/LICENSE');
-cpSync('site/index.html', 'dist/index.html');
 cpSync('site/old-mastodon.json', 'dist/old-mastodon.json', { force: false });
 cpSync('site/app.webmanifest', 'dist/app.webmanifest');
 for (const icon of ['android-chrome-192x192.png', 'android-chrome-512x512.png', 'apple-touch-icon-180x180.png']) {
@@ -103,20 +103,8 @@ cpSync('site/previews', 'dist/previews', { recursive: true });
 // its light-theme ground shadow darkened for the dark page.
 writeFileSync('dist/elephant.svg', readFileSync('upstream/v4.7/app/javascript/images/elephant_ui.svg', 'utf8')
   .replace('var(--color-shadow, #f2f2f7)', 'rgba(0,0,0,.35)'));
-// Landing page: languages are the files in site/messages (English is the source).
-const siteLanguages={name:'site-languages',setup(builder) {
-  builder.onResolve({filter:/^old-mastodon:site-languages$/},()=>({path:'site-languages',namespace:'site-languages'}));
-  builder.onLoad({filter:/.*/,namespace:'site-languages'},()=>({contents:`export default ${JSON.stringify(readdirSync('site/messages').filter(name=>name.endsWith('.json')).map(name=>name.slice(0,-5)).sort())};`,loader:'js'}));
-}};
-// Use the existing translated layout actions on the cards, too.
-const layoutMessages = Object.fromEntries(Object.entries({ en: adapterCatalogs.english, ...adapterCatalogs.translations })
-  .map(([code, catalog]) => [code, {
-    switch_to_single: catalog['old_mastodon.layout.switch_to_single'],
-    switch_to_multi: catalog['old_mastodon.layout.switch_to_multi'],
-  }]));
-await build({entryPoints:['site/picker.js'],bundle:true,format:'esm',outfile:'dist/picker.js',minify:true,plugins:[siteLanguages],
-  define: { __OLD_MASTODON_LAYOUT_MESSAGES__: JSON.stringify(layoutMessages) },
-});
+const publicRoutes = buildPublicPages(versions, adapterCatalogs);
+await build({ entryPoints: ['site/picker.js'], bundle: true, format: 'esm', outfile: 'dist/picker.js', minify: true });
 // A stable, local script must run even if the entry module's own imports fail.
 const recoveryMessages = Object.fromEntries(Object.entries(adapterCatalogs.english).filter(([id]) => id.startsWith('old_mastodon.update.')));
 await build({ entryPoints: ['site/update-recovery.js'], outfile: 'dist/update-recovery.js', minify: true,
@@ -128,5 +116,5 @@ for (const version of ['v0', 'v1', 'v2', 'v3', 'v4', 'v4.3', 'v4.7']) {
   const recovery = `<link rel="stylesheet" href="../update-recovery.css"><script src="../update-recovery.js"${split ? ' data-split' : ''}></script>`;
   writeFileSync(page, readFileSync(page, 'utf8').replace('<script', recovery + '\n<script'));
 }
-addContentSecurityPolicies(Object.keys(versions));
+addContentSecurityPolicies(Object.keys(versions), publicRoutes);
 writeFileSync('dist/.nojekyll', '');

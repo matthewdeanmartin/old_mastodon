@@ -5,6 +5,8 @@ the reconstructed 2016 client through Mastodon 5.
 
 **Open it: https://matthewdeanmartin.github.io/old_mastodon/**
 
+[Compare screenshots of all eight interfaces](https://matthewdeanmartin.github.io/old_mastodon/versions/) · [Use the old Mastodon interface](https://matthewdeanmartin.github.io/old_mastodon/use-the-old-mastodon-interface/) · [Installation options](https://matthewdeanmartin.github.io/old_mastodon/install/)
+
 ## Installation options
 
 - **[Web](https://matthewdeanmartin.github.io/old_mastodon/)** — Easy. Open it in your browser.

@@ -4,6 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
+from xml.etree import ElementTree
 
 
 publish = runpy.run_path("scripts/publish-pages.py")
@@ -26,6 +27,43 @@ def contents(root, exclude=()):
 
 
 class PagesPublishing(unittest.TestCase):
+    def test_search_metadata_follows_promotion_and_restores_client_bytes(self):
+        with tempfile.TemporaryDirectory() as work:
+            site, tested = (Path(work) / name for name in ("site", "tested"))
+            build(site, "a" * 40)
+            build(tested, "b" * 40)
+            groups = [{"en": "", "ar": "ar/"}, {"en": "install/"}]
+            (tested / "public-pages.json").write_text(json.dumps(groups), encoding="utf-8")
+            routes = ["", "ar/", "install/"]
+            for route in routes:
+                (tested / route).mkdir(exist_ok=True)
+                (tested / route / "index.html").write_text(
+                    "<html><head><!-- public-page-urls --></head></html>", encoding="utf-8")
+            client = b'<!doctype html>\r\n<html><head>\r\n<title>Mastodon</title></head></html>'
+            (tested / "v4/index.html").write_bytes(client)
+            base = "https://example.github.io/fork/"
+            assemble(site, tested, base)
+            preview = site / "canary"
+            for route in [*routes, "v4/"]:
+                self.assertIn(publish["CANARY_ROBOTS"], (preview / route / "index.html").read_bytes())
+            assemble(site, None, base)
+            self.assertEqual((site / "v4/index.html").read_bytes(), client)
+            self.assertFalse((preview / "sitemap.xml").exists())
+            urls = ElementTree.parse(site / "sitemap.xml").findall(".//{*}loc")
+            self.assertEqual([url.text for url in urls], [base + route for route in routes])
+            for route in routes:
+                html = (site / route / "index.html").read_text(encoding="utf-8")
+                self.assertNotIn("noindex", html)
+                self.assertIn(f'rel="canonical" href="{base}{route}"', html)
+                if route == "install/":
+                    self.assertNotIn('rel="alternate"', html)
+                else:
+                    for lang, target in {"ar": "ar/", "en": "", "x-default": ""}.items():
+                        self.assertIn(f'hreflang="{lang}" href="{base}{target}"', html)
+            # A later rollback/promotion still uses the same tested preview.
+            assemble(site, None, base)
+            self.assertIn(publish["CANARY_ROBOTS"], (preview / "ar/index.html").read_bytes())
+
     def test_canary_and_promotion_preserve_the_other_channel(self):
         with tempfile.TemporaryDirectory() as work:
             site, tested = (Path(work) / name for name in ("pages-site", "tested-build"))

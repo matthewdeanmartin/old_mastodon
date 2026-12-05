@@ -20,9 +20,9 @@ function writePolicy(page, sources = [], script = "'self'") {
   writeFileSync(page, html.replace(charset, `$&\n${meta}\n`));
 }
 
-export function addContentSecurityPolicies(versions) {
+export function addContentSecurityPolicies(versions, publicRoutes) {
   const siteAssets = ["style-src 'self'", "img-src 'self'"];
-  writePolicy('dist/index.html', [...siteAssets, "manifest-src 'self'"]);
+  for (const route of publicRoutes) writePolicy(`dist/${route}index.html`, [...siteAssets, "manifest-src 'self'"]);
   // Settings reads the local hosted config and can unsubscribe from the selected server.
   writePolicy('dist/settings/index.html', [...siteAssets, `connect-src 'self' https: ${loopbackHttp}`]);
   writePolicy('dist/signed-in/index.html', ["img-src 'self'"]);

@@ -97,21 +97,9 @@ six versions.
 
 ### Landing page
 
-The landing page now has a language dropdown and browser detection like the
-apps. Its English text is `site/messages/en.json` (kept identical to
-`site/index.html` by a unit test). Each `site/messages/<code>.json` that exists
-appears in the dropdown automatically, named in its own language; missing keys
-show English.
+Each catalog under `site/messages/` produces a picker and an illustrated comparison. English uses the project root and `versions/`. Other locales use lowercase directories such as `pt-br/` and `pt-br/versions/`. The build renders the full text, native language links and reading direction into HTML. Keep all keys and placeholders from `en.json`. Run `node --test tests/unit/site.test.mjs` to check the catalogs.
 
-The landing page uses the locales under `site/messages/`. The selection
-includes locales with complete v4.7 and adapter coverage, including the
-European batch and Canadian French. Each translation covers the 44 keys
-in `site/messages/en.json`. Run `node --test tests/unit/site.test.mjs` to
-check key and placeholder coverage.
-
-Language order everywhere: a version's own choice, then the landing page's
-choice (`old-mastodon:locale` in the browser), then the browser's languages,
-then English.
+An explicit page URL keeps its language. The picker offers the browser or saved language as a link and recognizes old `?lang=` bookmarks. Selecting a language in the dropdown also sets the shared app preference (`old-mastodon:locale`). Opening a language link alone leaves that preference intact. Inside a client, its version-specific choice takes precedence over the shared preference, browser languages and English fallback.
 
 ### Adding translations
 

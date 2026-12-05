@@ -1,13 +1,7 @@
-// Landing page language: the same rules as the apps. A ?lang= link wins, then a
-// saved choice, then the browser's languages in order, then English. The list holds
-// every language with a file in site/messages/ (built into this script), and
-// untranslated text stays English. A choice made here is also what the apps use
-// unless the visitor picks a language inside a version.
-import codes from 'old-mastodon:site-languages';
-
+// Page text comes from its URL. Only an explicit choice changes the apps' preference.
+const select = document.querySelector('#site-language');
+const codes = [...select.options].map(option => option.value).filter(Boolean);
 const SHARED_KEY = 'old-mastodon:locale';
-const RTL_SCRIPTS = ['Arab', 'Hebr', 'Thaa', 'Nkoo', 'Adlm', 'Syrc'];
-const english = await import('./messages/en.json').then(module => module.default);
 
 function matchLanguage(preference) {
   if (typeof preference !== 'string' || !preference) return null;
@@ -24,59 +18,48 @@ function matchLanguage(preference) {
     if (exact(parent)) return exact(parent);
   }
   const base = code.split('-')[0];
+  if (base === 'tl') return exact('fil');
   if (base === 'pt') return exact('pt-pt') || exact('pt-br');
   return exact(base) || codes.find(item => item.toLowerCase().split('-')[0] === base) || null;
 }
 
-function savedLanguage() {
-  try { return localStorage.getItem(SHARED_KEY) || ''; } catch { return ''; }
+const language = document.documentElement.lang;
+const menu = document.querySelector('.language-links');
+const links = new Map([...menu.querySelectorAll('a[hreflang]')].map(link => [link.hreflang, link]));
+const url = new URL(location.href);
+const requested = matchLanguage(url.searchParams.get('lang'));
+const browserLanguage = (navigator.languages || [navigator.language]).map(matchLanguage).find(Boolean) || 'en';
+
+function visit(code, replace = false) {
+  const next = new URL(links.get(code).href);
+  const params = new URLSearchParams(url.search);
+  params.delete('lang');
+  next.search = params.toString();
+  next.hash = url.hash;
+  if (replace) location.replace(next.href);
+  else location.assign(next.href);
 }
 
-const requested = matchLanguage(new URLSearchParams(location.search).get('lang'));
-const saved = matchLanguage(savedLanguage());
-const language = requested || saved || (navigator.languages || [navigator.language])
-  .map(matchLanguage).find(Boolean) || 'en';
-
-const nativeName = code => {
-  if (code === 'my') return 'မြန်မာ';
-  try { return new Intl.DisplayNames([code], { type: 'language' }).of(code) || code; } catch { return code; }
-};
-const direction = code => {
-  try { return RTL_SCRIPTS.includes(new Intl.Locale(code).maximize().script) ? 'rtl' : 'ltr'; } catch { return 'ltr'; }
-};
-
-let messages = english;
-if (language !== 'en') {
-  try { messages = { ...english, ...(await import(`./messages/${language}.json`)).default }; } catch { /* English */ }
+if (requested) visit(requested, true);
+let saved;
+try { saved = matchLanguage(localStorage.getItem(SHARED_KEY)); } catch { /* Storage is optional. */ }
+const preferred = saved || browserLanguage;
+if (preferred !== language) {
+  const suggestion = document.querySelector('#preferred-language');
+  const link = links.get(preferred);
+  suggestion.href = link.href;
+  suggestion.lang = preferred;
+  suggestion.textContent = link.textContent;
+  suggestion.hidden = false;
 }
-const text = key => messages[key] ?? english[key];
-
-document.documentElement.lang = language;
-document.documentElement.dir = direction(language);
-for (const element of document.querySelectorAll('[data-i18n]')) element.textContent = text(element.dataset.i18n);
-for (const element of document.querySelectorAll('[data-i18n-label]')) element.setAttribute('aria-label', text(element.dataset.i18nLabel));
-const layoutMessages = __OLD_MASTODON_LAYOUT_MESSAGES__[language];
-for (const link of document.querySelectorAll('[data-layout-message]')) {
-  link.textContent = layoutMessages?.[link.dataset.layoutMessage] ?? link.textContent;
-}
-document.querySelector('meta[name="description"]').content = text('description');
-
-// The dropdown: browser default first, then every language by its own name.
-const select = document.querySelector('#site-language');
-select.replaceChildren(
-  new Option(text('browser_language'), ''),
-  ...codes.slice().sort((a, b) => nativeName(a).localeCompare(nativeName(b)))
-    .map(code => Object.assign(new Option(nativeName(code), code), { lang: code })),
-);
-select.value = requested || saved || '';
+select.value = language;
+document.querySelector('#picker-language-control').hidden = false;
 select.addEventListener('change', () => {
   try {
     if (select.value) localStorage.setItem(SHARED_KEY, select.value);
     else localStorage.removeItem(SHARED_KEY);
-  } catch { /* Private browsing: the choice lasts for this page only. */ }
-  const url = new URL(location.href);
-  url.searchParams.delete('lang');
-  location.assign(url.href);
+  } catch { /* The URL still records the page language. */ }
+  visit(select.value || browserLanguage);
 });
 
 // Show a version's screenshot while its card is pointed at or focused. On wide
@@ -103,8 +86,8 @@ const place = card => {
 };
 const showPreview = card => {
   const version = card.dataset.preview;
-  previewImage.src = `./previews/${version}.jpg`;
-  previewImage.alt = text('preview_caption').replace('{version}', `Old Mastodon ${version}`);
+  previewImage.src = card.querySelector('.thumb').src;
+  previewImage.alt = previewCaption.dataset.template.replace('{version}', `Old Mastodon ${version}`);
   previewImage.hidden = false;
   previewCaption.textContent = previewImage.alt;
   if (floating.matches) { place(card); preview.classList.add('open'); }

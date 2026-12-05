@@ -2,7 +2,6 @@
   "description": "Gamitin ang Mastodon account mo sa web interface ng mas lumang bersyon ng Mastodon.",
   "managed_by": "Pinamamahalaan ni",
   "page_title": "Old Mastodon: ang dating hitsura ng Mastodon",
-  "hero_intro": "Pumili mula sa walong bersyon ng web interface ng Mastodon, mula sa muling binuong dashboard noong 2016 hanggang sa Mastodon 5. Gamitin ang dati mo nang account o tingnan ang ilang bersyon nang hindi nagsa-sign in.",
   "compare_versions_link": "Ihambing ang mga interface ng Mastodon",
   "compare_intro": "Ihambing ang mga screenshot ng walong release ng Mastodon. Piliin ang interface na naaalala mo para mahanap ito sa pahina ng pagpili ng bersyon.",
   "compare_v0": "Sa muling binuong dashboard, nasa itaas ng home timeline ang maliit na editor ng post.",

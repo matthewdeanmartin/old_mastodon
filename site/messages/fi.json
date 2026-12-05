@@ -2,7 +2,6 @@
   "description": "Käytä Mastodon-tiliäsi Mastodonin aiemman version verkkokäyttöliittymässä.",
   "managed_by": "Ylläpitäjä",
   "page_title": "Old Mastodon: Mastodon entiseen tapaan",
-  "hero_intro": "Valitse kahdeksasta Mastodonin verkkokäyttöliittymäversiosta, vuoden 2016 uudelleenrakennetusta hallintapaneelista Mastodon 5:een. Käytä nykyistä tiliäsi tai selaa joitakin versioita kirjautumatta sisään.",
   "compare_versions_link": "Vertaa Mastodonin käyttöliittymiä",
   "compare_intro": "Vertaa kahdeksan Mastodon-version kuvakaappauksia. Valitse muistamasi käyttöliittymä, niin löydät sen versionvalintasivulta.",
   "compare_v0": "Uudelleenrakennetussa hallintapaneelissa kotiaikajanan yläpuolella on pieni julkaisueditori.",

@@ -2,7 +2,6 @@
   "description": "Kasuta oma Mastodoni kontot Mastodoni varasema versiooni veebiliideses.",
   "managed_by": "Haldaja",
   "page_title": "Old Mastodon: Mastodon nii, nagu see vanasti välja nägi",
-  "hero_intro": "Vali kaheksa Mastodoni veebiliidese versiooni vahel alates taastatud 2016. aasta juhtpaneelist kuni Mastodon 5-ni. Kasuta oma olemasolevat kontot või sirvi mõnda versiooni sisse logimata.",
   "compare_versions_link": "Võrdle Mastodoni liideseid",
   "compare_intro": "Võrdle kaheksa Mastodoni väljalaske kuvatõmmiseid. Vali liides, mida mäletad, et leida see versioonivalikust.",
   "compare_v0": "Taastatud juhtpaneelil on avalehe ajajoone kohal kompaktne postituse koostaja.",

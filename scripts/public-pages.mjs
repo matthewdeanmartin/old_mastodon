@@ -37,6 +37,30 @@ function article(title, description, body, footer, root) {
 <body><main class="guide">${body}<footer>${footer}</footer></main></body></html>`;
 }
 
+function writeLicensePage(output) {
+  const [titleBlock, ...paragraphs] = read('LICENSE').trim().split(/\r?\n\s*\r?\n/);
+  const [heading, version] = titleBlock.split(/\r?\n/).map(line => line.trim());
+  const sections = new Map([
+    ['Preamble', 'preamble'],
+    ['TERMS AND CONDITIONS', 'terms'],
+    ['How to Apply These Terms to Your New Programs', 'application'],
+  ]);
+  const blocks = paragraphs.map(block => {
+    const text = block.trim();
+    if (sections.has(text)) return `<h2 id="${sections.get(text)}">${escape(text)}</h2>`;
+    const clause = /^(\d+)\. [^\n]+$/.exec(text);
+    if (clause) return `<h3 id="section-${clause[1]}">${escape(text)}</h3>`;
+    return `<p>${escape(text)}</p>`;
+  });
+  const body = `<a href="../">Old Mastodon</a>
+<article id="license-text"><h1>${escape(heading)}</h1><p>${escape(version)}</p>
+${blocks.join('\n')}</article>`;
+  const page = article('AGPLv3 license · Old Mastodon', 'GNU Affero General Public License, version 3.',
+    body, '<a href="../">Back to Old Mastodon</a>', '../');
+  mkdirSync(join(output, 'agpl-3.0'), { recursive: true });
+  writeFileSync(join(output, 'agpl-3.0/index.html'), page);
+}
+
 export function buildPublicPages(versions, adapterCatalogs, output = 'dist') {
   const template = read('site/index.html');
   const languages = readdirSync('site/messages').filter(name => name.endsWith('.json')).map(name => name.slice(0, -5));
@@ -98,5 +122,6 @@ export function buildPublicPages(versions, adapterCatalogs, output = 'dist') {
   }
   // The publisher stamps the actual Pages origin only when promoting these routes.
   writeFileSync(join(output, 'public-pages.json'), JSON.stringify(groups, null, 2) + '\n');
-  return groups.flatMap(group => Object.values(group));
+  writeLicensePage(output);
+  return [...groups.flatMap(group => Object.values(group)), 'agpl-3.0/'];
 }

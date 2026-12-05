@@ -2,7 +2,6 @@
   "description": "Utilisez votre compte Mastodon avec l’interface web d’une ancienne version de Mastodon.",
   "managed_by": "Géré par",
   "page_title": "Old Mastodon : Mastodon comme autrefois",
-  "hero_intro": "Choisissez parmi huit versions de l’interface web de Mastodon, du tableau de bord de 2016 reconstitué à Mastodon 5. Utilisez votre compte actuel ou explorez certaines versions sans vous connecter.",
   "compare_versions_link": "Comparer les interfaces de Mastodon",
   "compare_intro": "Comparez les captures d’écran de huit versions de Mastodon. Choisissez l’interface dont vous vous souvenez pour la retrouver sur la page de sélection des versions.",
   "compare_v0": "Le tableau de bord reconstitué place un éditeur de publication compact au-dessus du fil d’accueil.",

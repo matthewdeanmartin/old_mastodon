@@ -2,7 +2,6 @@
   "description": "Používejte svůj účet Mastodon ve webovém rozhraní některé ze starších verzí Mastodonu.",
   "managed_by": "Spravuje",
   "page_title": "Old Mastodon: jak vypadal Mastodon dříve",
-  "hero_intro": "Vyberte si z osmi verzí webového rozhraní Mastodonu, od obnoveného přehledu z roku 2016 až po Mastodon 5. Použijte svůj stávající účet nebo si některé verze prohlédněte bez přihlášení.",
   "compare_versions_link": "Porovnat rozhraní Mastodonu",
   "compare_intro": "Porovnejte snímky obrazovky z osmi vydání Mastodonu. Vyberte rozhraní, které si pamatujete, a najdete ho na stránce pro výběr verze.",
   "compare_v0": "V obnoveném přehledu je nad domovskou časovou osou kompaktní editor příspěvků.",

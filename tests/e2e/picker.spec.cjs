@@ -71,6 +71,18 @@ test('the full language picker fits a narrow viewport and reflects linked and sa
 
 test.describe('static public pages', () => {
   test.use({ javaScriptEnabled: false, locale: 'en-US' });
+  test('the localized license link opens the complete license as a readable page', async ({ page }) => {
+    const { readFileSync } = require('node:fs');
+    const normalize = text => text.replace(/\s+/g, ' ').trim();
+    await page.setViewportSize({ width: 360, height: 800 });
+    await page.goto('de/');
+    const response = page.waitForResponse(res => res.url().endsWith('/agpl-3.0/') && res.request().isNavigationRequest());
+    await page.locator('footer a[rel="license"]').click();
+    expect((await response).headers()['content-type']).toContain('text/html');
+    expect(normalize(await page.locator('#license-text').innerText())).toBe(normalize(readFileSync('LICENSE', 'utf8')));
+    await expect(page.locator('#license-text h3')).toHaveCount(18);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy();
+  });
   test('Arabic picker, language links and comparison work without JavaScript @smoke', async ({ page }) => {
     await page.goto('ar/');
     await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');

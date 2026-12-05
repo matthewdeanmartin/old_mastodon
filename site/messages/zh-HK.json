@@ -1,6 +1,5 @@
 {
   "description": "使用你的 Mastodon 帳戶體驗舊版網頁介面。",
-  "hero_intro": "由重建的 2016 年控制台到 Mastodon 5，共有八個版本的 Mastodon 網頁介面可供選擇。你可以使用現有帳戶，亦可毋須登入便瀏覽部分版本。",
   "compare_versions_link": "比較 Mastodon 網頁介面",
   "compare_intro": "比較八個 Mastodon 版本的介面截圖。選出你記得的介面，即可在版本選擇頁找到它。",
   "compare_v0": "重建的控制台在主頁時間線上方設有小巧的發文欄。",

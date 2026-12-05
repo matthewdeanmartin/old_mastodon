@@ -2,7 +2,6 @@
   "description": "Usá tu cuenta de Mastodon con la interfaz web de una versión anterior.",
   "managed_by": "Gestionado por",
   "page_title": "Old Mastodon: Mastodon como antes",
-  "hero_intro": "Elegí entre ocho versiones de la interfaz web de Mastodon, desde el panel reconstruido de 2016 hasta Mastodon 5. Usá tu cuenta actual o explorá algunas versiones sin iniciar sesión.",
   "compare_versions_link": "Compará las interfaces de Mastodon",
   "compare_intro": "Compará capturas de pantalla de ocho versiones de Mastodon. Elegí la interfaz que recordás para encontrarla en el selector de versiones.",
   "compare_v0": "En el panel reconstruido, hay un editor de publicaciones compacto encima de la cronología de inicio.",

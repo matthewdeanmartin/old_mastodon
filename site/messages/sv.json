@@ -1,6 +1,5 @@
 {
   "description": "Använd ditt Mastodon-konto med webbgränssnittet från en tidigare version av Mastodon.",
-  "hero_intro": "Välj bland åtta versioner av Mastodons webbgränssnitt, från den återskapade kontrollpanelen från 2016 till Mastodon 5. Använd ditt befintliga konto eller bläddra i vissa versioner utan att logga in.",
   "compare_versions_link": "Jämför Mastodons gränssnitt",
   "compare_intro": "Jämför skärmbilder från åtta Mastodon-versioner. Välj gränssnittet du minns så hittar du det i versionsväljaren.",
   "compare_v0": "På den återskapade kontrollpanelen ligger ett kompakt fält för att skriva inlägg ovanför startflödet.",

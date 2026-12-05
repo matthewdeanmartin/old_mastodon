@@ -1,6 +1,5 @@
 {
   "description": "Mastodon hesabınızı eski bir Mastodon sürümünün web arayüzüyle kullanın.",
-  "hero_intro": "2016’da kullanılan ve yeniden oluşturulan kontrol panelinden Mastodon 5’e kadar sekiz Mastodon web arayüzü sürümünden birini seçin. Mevcut hesabınızı kullanın veya bazı sürümlere oturum açmadan göz atın.",
   "compare_versions_link": "Mastodon arayüzlerini karşılaştırın",
   "compare_intro": "Sekiz Mastodon sürümünün ekran görüntülerini karşılaştırın. Hatırladığınız arayüzü seçerek onu sürüm seçicide bulun.",
   "compare_v0": "Yeniden oluşturulan kontrol panelinde ana sayfa akışının üstünde küçük bir gönderi yazma alanı bulunur.",

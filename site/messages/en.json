@@ -2,7 +2,6 @@
   "description": "Use your Mastodon account with the web interface from an earlier version of Mastodon.",
   "managed_by": "Managed by",
   "page_title": "Old Mastodon: Mastodon the way it used to look",
-  "hero_intro": "Choose from eight versions of Mastodon’s web interface, from the reconstructed 2016 dashboard to Mastodon 5. Use your existing account or browse selected versions without signing in.",
   "compare_versions_link": "Compare the Mastodon interfaces",
   "compare_intro": "Compare screenshots from eight Mastodon releases. Pick the interface you remember to find it on the version picker.",
   "compare_v0": "The reconstructed dashboard has a compact composer above the home timeline.",

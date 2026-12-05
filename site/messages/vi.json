@@ -1,6 +1,5 @@
 {
   "description": "Dùng tài khoản Mastodon của bạn với giao diện web của một phiên bản cũ hơn.",
-  "hero_intro": "Chọn một trong tám phiên bản giao diện web của Mastodon, từ bảng điều khiển năm 2016 được dựng lại đến Mastodon 5. Dùng tài khoản hiện có hoặc duyệt một số phiên bản mà không cần đăng nhập.",
   "compare_versions_link": "So sánh các giao diện Mastodon",
   "compare_intro": "So sánh ảnh chụp màn hình của tám phiên bản Mastodon. Chọn giao diện bạn nhớ để tìm phiên bản đó trong danh sách.",
   "compare_v0": "Bảng điều khiển được dựng lại có khung soạn bài gọn nhẹ nằm phía trên dòng thời gian trang chủ.",

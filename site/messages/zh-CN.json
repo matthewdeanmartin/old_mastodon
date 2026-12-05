@@ -1,6 +1,5 @@
 {
   "description": "用你的 Mastodon 账号体验早期版本的网页界面。",
-  "hero_intro": "从重建的 2016 年控制面板到 Mastodon 5，共有八个版本的 Mastodon 网页界面可供选择。你可以使用现有账号，也可以免登录浏览部分版本。",
   "compare_versions_link": "比较 Mastodon 网页界面",
   "compare_intro": "比较八个 Mastodon 版本的界面截图。选出你记得的界面，即可在版本选择页找到它。",
   "compare_v0": "重建的控制面板在主页时间线上方设有紧凑的发帖框。",

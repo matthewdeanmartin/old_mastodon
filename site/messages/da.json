@@ -2,7 +2,6 @@
   "description": "Brug din Mastodon-konto med webgrænsefladen fra en tidligere version af Mastodon.",
   "managed_by": "Administreres af",
   "page_title": "Old Mastodon: Mastodon, som det så ud før",
-  "hero_intro": "Vælg mellem otte versioner af Mastodons webgrænseflade, fra det genskabte dashboard fra 2016 til Mastodon 5. Brug din eksisterende konto, eller gå på opdagelse i udvalgte versioner uden at logge ind.",
   "compare_versions_link": "Sammenlign Mastodons grænseflader",
   "compare_intro": "Sammenlign skærmbilleder fra otte Mastodon-udgivelser. Vælg den grænseflade, du husker, for at finde den på siden, hvor du vælger version.",
   "compare_v0": "Det genskabte dashboard viser et kompakt skrivefelt over hjemmetidslinjen.",

@@ -23,7 +23,8 @@ function writePolicy(page, sources = [], script = "'self'") {
 export function addContentSecurityPolicies(versions) {
   const siteAssets = ["style-src 'self'", "img-src 'self'"];
   writePolicy('dist/index.html', [...siteAssets, "manifest-src 'self'"]);
-  writePolicy('dist/settings/index.html', siteAssets);
+  // Settings reads the local hosted config and can unsubscribe from the selected server.
+  writePolicy('dist/settings/index.html', [...siteAssets, `connect-src 'self' https: ${loopbackHttp}`]);
   writePolicy('dist/signed-in/index.html', ["img-src 'self'"]);
   for (const version of versions) {
     const ocr = ocrVersions.has(version);

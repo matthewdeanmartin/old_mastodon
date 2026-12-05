@@ -84,7 +84,9 @@ async function render() {
 
   const main = document.querySelector('main');
   main.replaceChildren(...[
-    version ? element('a', { class: 'back', href: `../${version}/`, text: t('old_mastodon.settings.back', { version }) }) : element('a', { class: 'back', href: '../', text: t('old_mastodon.sign_in.choose_version') }),
+    element('nav', { class: 'settings-nav' },
+      version && element('a', { href: `../${version}/`, text: t('old_mastodon.settings.back', { version }) }),
+      element('a', { href: '../', text: t('old_mastodon.sign_in.choose_version') })),
     element('h1', { text: t('old_mastodon.settings.title') }),
     element('p', { class: 'intro', text: t('old_mastodon.settings.intro') }),
 

@@ -16,6 +16,8 @@ the reconstructed 2016 client through Mastodon 5.
 
 See [design principles](DESIGN.md) for the project's goals and constraints, and [contributing](CONTRIBUTING.md) for developer setup.
 
+See [branding and support](BRANDING.md) for operator and project responsibilities and [the CDN inventory](CDNS.md) for where client assets come from.
+
 ## What is it?
 
 Old Mastodon serves the clients as static files. Each version has an adapter

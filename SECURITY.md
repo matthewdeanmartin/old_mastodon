@@ -100,8 +100,9 @@ compare `dist/v4.3/meta.json` (or `dist/v4.7/packages.json`, `dist/v5/packages.j
 The build adds an enforcing CSP meta tag to the picker, settings, OAuth callback
 and every client version. Scripts must come from the site's origin. Inline
 scripts, JavaScript `eval`, plugins, injected base URLs and native form
-submissions are blocked. The picker, settings and callback have no permission
-to make outbound API requests.
+submissions are blocked. The settings page can fetch the site's hosted config
+and contact a selected Mastodon server over HTTPS (or loopback HTTP) when a
+user turns off push notifications. The picker and callback block API requests.
 
 Client pages allow HTTPS and WSS to reach user-selected Mastodon servers and
 their streaming hosts. HTTP and WS connections are limited to `localhost` and

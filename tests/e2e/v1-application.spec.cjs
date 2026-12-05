@@ -15,6 +15,11 @@ test('original columns, composer, navigation and mobile tabs', async ({page,requ
   await expect(page.locator('.column-header').filter({hasText:'Home'})).toBeVisible();
   await expect(page.locator('.column-header').filter({hasText:'Notifications'})).toBeVisible();
   await expect(page.getByRole('heading',{name:'Getting started'})).toBeVisible();
+  const footer = page.locator('.getting-started__footer');
+  await expect(footer.getByRole('link', { name: 'FAQ', exact: true })).toHaveAttribute('href', 'https://fedi.tips/');
+  await expect(footer.getByRole('link', { name: 'User Guide', exact: true })).toHaveAttribute('href', 'https://docs.joinmastodon.org/user/signup/');
+  await expect(footer.getByRole('link', { name: 'Apps', exact: true })).toHaveAttribute('href', 'https://joinmastodon.org/apps');
+  await expect(footer.getByRole('link', { name: 'mastodon/mastodon', exact: true })).toHaveAttribute('href', 'https://github.com/mastodon/mastodon');
   await expect(page.getByText('The original Mastodon UI, connected to the mock server.',{exact:true})).toBeVisible();
   await page.screenshot({path:info.outputPath('original-v1-desktop.png'),fullPage:true,animations:'disabled'});
   await page.getByRole('link',{name:'Local timeline',exact:true}).first().click();

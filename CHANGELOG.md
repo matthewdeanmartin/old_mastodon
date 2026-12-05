@@ -17,6 +17,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The landing page is more compact, and the language list's first choice reads "Browser's language".
 - v2–v4 reduce motion only when your device asks for it, as 4.3 and later already did, instead of always.
 
+### Fixed
+- v1's FAQ, User Guide and mobile app links in Getting Started and onboarding now open current resources. Its Mastodon contribution links use the upstream repository's current name.
+
 ## [0.3.0] - 2026-12-03
 ### Added
 - Your Mastodon preferences now carry over: showing sensitive media, opening content warnings, GIF autoplay, and your default post visibility, sensitivity, language and quote setting.

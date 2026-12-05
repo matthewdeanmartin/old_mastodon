@@ -10,13 +10,32 @@ test('the landing page leads to Client settings, which opens without errors', as
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
   await page.goto('./');
+  const config = page.waitForResponse(response => new URL(response.url()).pathname.endsWith('/old-mastodon.json'));
   await page.getByRole('link', { name: /Client settings/ }).click();
+  expect((await config).ok()).toBeTruthy();
   await expect(page.getByRole('heading', { name: 'Client settings', level: 1 })).toBeVisible();
   await expect(page.getByLabel('Appearance')).toHaveValue('');
   await expect(page.getByLabel('Layout')).toHaveValue('');
   await expect(page.getByText('Not signed in')).toBeVisible();
   await expect(page.locator('main')).not.toContainText('null');
   expect(errors).toEqual([]);
+});
+
+test('the v3 footer and its client settings both lead back to the picker', async ({ page }) => {
+  await page.goto('v3/');
+  await page.getByLabel('Your Mastodon server').fill(origin);
+  await page.getByRole('button', { name: 'Sign in', exact: true }).click();
+  await page.getByRole('button', { name: /testuser/i }).click();
+  await expect(page.locator('.compose-form textarea').last()).toBeVisible();
+  await page.goto('v3/#/getting-started');
+  const footer = page.locator('.getting-started .pages-version-links');
+  await footer.getByRole('link', { name: 'Other versions' }).click();
+  await expect(page.getByRole('heading', { name: 'Pick a version' })).toBeVisible();
+  await page.goBack();
+  await footer.getByRole('link', { name: 'Client settings' }).click();
+  await expect(page.getByRole('link', { name: 'Back to Old Mastodon v3' })).toHaveAttribute('href', '../v3/');
+  await page.getByRole('link', { name: 'Choose a different version' }).click();
+  await expect(page.getByRole('heading', { name: 'Pick a version' })).toBeVisible();
 });
 
 test('appearance and layout chosen there are what the versions use', async ({ page }) => {

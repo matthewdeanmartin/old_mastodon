@@ -1,15 +1,30 @@
 # GitHub Pages
 
-Production URL: https://matthewdeanmartin.github.io/old_mastodon/
+| Channel | URL | How it changes |
+| --- | --- | --- |
+| Canary | [Open canary](https://matthewdeanmartin.github.io/old_mastodon/canary/) | A passing push to `main`, or a manual **Test and publish canary** run on `main`. |
+| Production | [Open production](https://matthewdeanmartin.github.io/old_mastodon/) | **Actions → Publish tested canary to production → Run workflow** on `main`. |
 
-Pages is configured for GitHub Actions. A main-branch push builds static files,
-starts a pinned checkout of mastodon_mock with its uv lock, runs the unit tests and
-the Chromium smoke tests, and publishes only after they pass. The full browser
-suite runs on demand: Actions → Test and publish Pages → Run workflow, with
-"full" ticked. Pull requests test without deploying.
-The deploy job alone receives pages:write and id-token:write.
+## Test on canary and promote
 
-Before an owner-authorized push:
+1. The canary workflow builds all eight clients and runs unit and Chromium smoke tests against the pinned mock server. CI uses the nested `/old_mastodon/canary/` mount. Pull requests run tests only. For the full browser suite, run **Test and publish canary** with **full** checked.
+2. Open canary and check the clients you changed. Test a direct version URL, a hash route after refresh, Client settings and a sign-in round trip. The canary callback is `/old_mastodon/canary/signed-in/`; the production callback is `/old_mastodon/signed-in/`. The manifests and client assets also resolve relative to their installation.
+3. In **Actions → Publish tested canary to production**, click **Run workflow** with the default branch (`main`). It promotes whichever canary is live when the publishing job starts. The run summary records the promoted commit.
+4. Verify the root picker and a client from production. The root `build-commit.txt` identifies the promoted source. The preview stays available at `canary/`.
+
+The two URLs share a browser origin. Preferences, remembered sign-ins and other origin-wide storage can be shared. Use a separate browser profile for canary when testing sign-out, push notifications, or settings changes against a live account.
+
+## How publishing preserves production
+
+Pages serves one complete site artifact. Like Mawkingbird, this repository keeps assembled files on a generated `gh-pages` branch. Keep **Settings → Pages → Source** set to **GitHub Actions**. The publisher uses the repository's `GITHUB_TOKEN` and needs write access to that generated branch. Both channels share one publishing concurrency group.
+
+Each attempt stages a snapshot named for its Actions run ID and attempt. The next publisher restores the snapshot corresponding to the **last successful github-pages deployment**. A failed submission can leave a commit on `gh-pages`; its files do not become the starting point for the next canary. Canary replaces only its subtree. Production copies the tested canary bytes to the root, removing obsolete root files and preserving the canary directory and any root `CNAME`. The combined site must fit the published Pages size limit. [GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits)
+
+**First deployment with this workflow.** For an existing Actions-hosted installation, the publisher downloads the `github-pages` artifact from the exact run that last deployed production. An expired or inaccessible artifact stops migration before deployment. If it has expired, the owner can manually re-run the original production workflow for that exact source to renew its artifact, then re-run the canary publisher. Re-running the legacy workflow itself republishes production. Subsequent publications use the durable snapshot on `gh-pages`. A new fork with no live site starts with a canary link at its root until its first manual promotion.
+
+**Rollback.** Revert the source change on `main`, let the canary build and tests finish, verify it, then run **Publish tested canary to production**. Releasing the localhost archive is a separate workflow. Its changelog-only commit and PR title carry `[skip ci]`. Keep the marker if editing the squash or merge message.
+
+## Local pipeline checks
 
 ```sh
 npm ci
@@ -17,6 +32,8 @@ npm run build
 npm test
 npm run test:e2e
 npm audit
+python -X utf8 -B -m unittest discover -s tests/pages
+OLD_MASTODON_TEST_CANARY=1 npm run test:smoke
 gh actions-lock --verify
 gh actions-lock --verify-local
 actionlint
@@ -24,23 +41,4 @@ uv tool run --no-build --python 3.14 zizmor@1.33.1 --offline --min-confidence me
 git diff --check
 ```
 
-The official gh-actions-lock generator maintains .github/workflows/actions.lock,
-including nested actions. Do not edit it manually. Run `gh actions-lock` and both
-verification commands whenever a workflow dependency changes. No Dependabot is
-configured. Production deploys do not need a repository secret or Mastodon token.
-
-After publication check the root and /v1/ through /v4/, refresh each page, and
-verify each Sign in button reaches the selected instance. The callback is that
-version's canonical directory URL. Do not add SPA routing that consumes OAuth
-query parameters before session restoration. The client creates an app per login,
-uses state and S256 PKCE. All four versions request read/write/follow. Existing read-only sessions
-require fresh authorization.
-
-Owner live check: sign in to mastodon.social, approve the application, verify Home,
-reload, follow the instance settings link, then log out. Repeat for each version.
-Never log tokens, authorization codes, client secrets or private timeline content.
-
-To roll back, use an owner-authorized revert of the offending source change and
-push main to rebuild the prior source. Do not force-push or mutate published tags.
-Re-running a successful older workflow can also rebuild its pinned source commit;
-confirm the commit and resulting deployment in the Actions UI before doing so.
+Run the browser check after installing the dependencies and building `dist/`. The official `gh actions-lock` generator maintains `.github/workflows/actions.lock`.

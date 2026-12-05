@@ -1,0 +1,58 @@
+name: Publish tested canary to production
+on:
+  workflow_call:
+    inputs:
+      candidate:
+        type: string
+        required: true
+  workflow_dispatch:
+
+permissions: {}
+concurrency:
+  group: old-mastodon-pages-publisher
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && (inputs.candidate != '' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      actions: read
+      deployments: read
+      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.site.outputs.channel_url }}
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Assemble the complete site from the live snapshot
+        id: site
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CANDIDATE_ARTIFACT: ${{ inputs.candidate }}
+        run: python -X utf8 scripts/publish-pages.py
+      - uses: actions/upload-pages-artifact@v5.0.0
+        with:
+          name: site-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/pages-site
+          include-hidden-files: true
+      - name: Publish the assembled site
+        id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v5.0.1
+        with:
+          artifact_name: site-${{ github.run_id }}-${{ github.run_attempt }}
+      # Like Mawkingbird, allow for the artifact index lagging a successful upload.
+      - name: Wait for the Pages artifact index
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+      - name: Retry the same Pages artifact
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v5.0.1
+        with:
+          artifact_name: site-${{ github.run_id }}-${{ github.run_attempt }}

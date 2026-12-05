@@ -61,8 +61,11 @@ for a subdirectory.
 
 1. Fork the repository. Its project Pages URL is `https://<you>.github.io/<repository>/`.
 2. In the fork's settings, set Pages to deploy from **GitHub Actions**.
-3. Push to `main`. `.github/workflows/pages.yml` builds the site, runs the
-   browser tests against a pinned mastodon_mock, and publishes only if they pass.
+3. Push to `main`. **Test and publish canary** builds the site, tests it and
+   publishes the preview at `https://<you>.github.io/<repository>/canary/`.
+4. After checking the preview, go to **Actions → Publish tested canary to production**
+   and click **Run workflow** on the default `main` branch. This publishes the live
+   canary files at the project root.
 
 No repository secrets or Mastodon tokens are needed. The maintainer's deployment,
 verification and rollback checklist is in [ops/DEPLOY.md](../ops/DEPLOY.md).

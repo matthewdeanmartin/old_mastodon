@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Main-branch pushes publish a tested preview at `/old_mastodon/canary/`. The manual Pages workflow promotes the live canary to production with its default settings. [Deployment guide](ops/DEPLOY.md)
+- The automated release changelog commit and PR title include `[skip ci]`.
+
 ## [0.4.0] - 2026-12-05
 ### Added
 - Maintainers can run `npm run check:backports` to find stable-branch changes since the last [upstream review](ops/UPSTREAM_UPDATES.md#stable-branch-reviews).

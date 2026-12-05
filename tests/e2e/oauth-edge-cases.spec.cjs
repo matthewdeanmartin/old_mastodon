@@ -4,7 +4,7 @@
 // screen. (versions.spec.cjs covers some of these for v1–v4 only.)
 const { test, expect } = require('@playwright/test');
 const origin = 'http://127.0.0.1:3199';
-const site = 'http://127.0.0.1:4187/old_mastodon';
+const site = require('../fixtures/site.cjs').baseURL.slice(0, -1);
 const versions = ['v0', 'v1', 'v2', 'v3', 'v4', 'v4.3', 'v4.7', 'v5'];
 
 // Watch for any attempt to exchange a code for a token.

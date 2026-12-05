@@ -52,7 +52,7 @@ async function signIn(page, version, { notifications }) {
 }
 
 for (const version of Object.keys(ready)) {
-  test(`${version} turns on push notifications when asked on the sign-in screen`, async ({ context, page }) => {
+  test(`${version} turns on push notifications when asked on the sign-in screen`, async ({ context, page, baseURL }) => {
     skipUntilMockLockFixed(test); // See ./mock-lock.cjs
     await context.grantPermissions(['notifications'], { origin: site });
     await context.addInitScript(fakePushService);
@@ -65,8 +65,8 @@ for (const version of Object.keys(ready)) {
     expect(body.get('subscription[keys][auth]')).toBe('exampleauth');
     expect(body.get('data[alerts][mention]')).toBe('true');
     expect(seen.subscribe[0].auth).toMatch(/^Bearer ./);
-    const scope = await page.evaluate(async () => (await navigator.serviceWorker.getRegistration('/old_mastodon/'))?.scope);
-    expect(scope).toBe(`${site}/old_mastodon/`);
+    const scope = await page.evaluate(async url => (await navigator.serviceWorker.getRegistration(url))?.scope, baseURL);
+    expect(scope).toBe(baseURL);
   });
 }
 

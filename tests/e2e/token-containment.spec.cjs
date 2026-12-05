@@ -5,7 +5,7 @@
 // the page address, a referrer, a cookie or long-lived storage.
 const { test, expect } = require('@playwright/test');
 const origin = 'http://127.0.0.1:3199';
-const site = 'http://127.0.0.1:4187/old_mastodon';
+const site = require('../fixtures/site.cjs').baseURL.slice(0, -1);
 const serverHost = new URL(origin).host;
 
 const ready = {

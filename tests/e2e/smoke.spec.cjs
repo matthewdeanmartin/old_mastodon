@@ -145,6 +145,8 @@ test('@smoke v0 profiles and posts can be browsed without signing in', async ({ 
   page.on('pageerror', error => errors.push(error.message));
   page.on('request', r => { if (r.headers().authorization) errors.push('sent credentials: ' + r.url()); });
   await page.goto(`v0/?server=${encodeURIComponent(origin)}`);
+  // Guest startup consumes ?server and selects the server's contact profile.
+  await expect(page.locator('.card h1.name')).toBeVisible();
   await page.goto(page.url().split('#')[0] + '#/@alice');
   await expect(page.locator('.card h1.name')).toContainText('Alice Example');
   await expect(page.getByText(text, { exact: true })).toBeVisible();

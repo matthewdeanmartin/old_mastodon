@@ -1,4 +1,4 @@
-name: Test and publish Pages
+name: Test and publish canary
 on:
   pull_request:
   push:
@@ -17,6 +17,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      candidate: ${{ steps.candidate.outputs.artifact_id }}
     timeout-minutes: 20
     env:
       PYTHONUTF8: '1'
@@ -41,6 +43,7 @@ jobs:
           path: .test-server
           persist-credentials: false
       - run: npm ci
+      - run: python -X utf8 -B -m unittest discover -s tests/pages
       # Cheapest checks first, so most failures show up within a minute or two.
       - run: npm run report:compatibility
       # Mastodon 4.3 and 5.0 have their own pinned Yarn workspaces; install scripts stay off.
@@ -50,27 +53,30 @@ jobs:
       - run: npm run build
       - run: npm run test:unit
       - run: npx playwright install --with-deps chromium
-      # Pushes run the quick smoke tests; the full suite runs from "Run workflow".
+      # Exercise the nested Pages mount, including sign-in redirects.
       - name: Browser tests
         env:
+          OLD_MASTODON_TEST_CANARY: '1'
           SUITE: ${{ inputs.full && 'test:e2e' || 'test:smoke' }}
         run: npm run "$SUITE"
-      - uses: actions/upload-pages-artifact@v5.0.0
+      - id: candidate
+        uses: actions/upload-pages-artifact@v5.0.0
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:
+          name: tested-canary-${{ github.run_id }}-${{ github.run_attempt }}
           path: dist
-  deploy:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+          include-hidden-files: true
+          retention-days: 7
+  canary:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && needs.build.outputs.candidate != ''
     needs: build
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
+    # Pinned actionlint 1.7.12 recognizes ./ for same-commit reusable workflows.
+    uses: ./.github/workflows/publish-pages.yml # zizmor: ignore[self-repository]
     permissions:
+      contents: write
+      actions: read
+      deployments: read
       pages: write
       id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Publish Pages artifact
-        id: deployment
-        uses: actions/deploy-pages@v5.0.1
+    with:
+      candidate: ${{ needs.build.outputs.candidate }}

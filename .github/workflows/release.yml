@@ -93,8 +93,8 @@ jobs:
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
             git add CHANGELOG.md
-            git commit -m "Record $RELEASE_TAG in the changelog"
+            git commit -m "Record $RELEASE_TAG in the changelog [skip ci]"
             git push origin "HEAD:refs/heads/$branch"
           fi
-          gh pr create --base main --head "$branch" --title "Record $RELEASE_TAG in the changelog" \
+          gh pr create --base main --head "$branch" --title "Record $RELEASE_TAG in the changelog [skip ci]" \
             --body "Promotes the notes from the published tag and opens the next Unreleased section."

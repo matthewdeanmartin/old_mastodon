@@ -56,3 +56,16 @@ nav { display:flex; flex-wrap:wrap; gap:24px; }
 .settings-callout__text { display:block; color:#c5cddd; margin-top:2px; }
 @media(prefers-reduced-motion:reduce) { .settings-callout { transition:none; } .settings-callout:hover { transform:none; } }
 .maintainer { font-size:1.05rem; margin:0; }
+.hero-text .intro:not(.maintainer) { margin:0 0 12px; font-size:1.18rem; }
+footer nav, footer details { margin:12px 0; }
+summary { cursor:pointer; }
+.language-links { display:flex; flex-wrap:wrap; gap:8px 20px; padding:12px 0; }
+.guide { max-width:78ch; padding-block:32px; }
+.guide h1 { font-size:clamp(2rem,5vw,3.25rem); margin-block:16px; }
+.guide:has(.comparison) { max-width:1120px; }
+.comparison { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr)); gap:24px; }
+.comparison section { margin:0; }
+.comparison figure { margin:0 0 8px; }
+.comparison img { display:block; width:100%; height:auto; border-radius:8px; }
+.comparison figcaption { margin-block:8px; }
+.card:target { outline:3px solid #b7c9ff; outline-offset:4px; scroll-margin-block:16px; }

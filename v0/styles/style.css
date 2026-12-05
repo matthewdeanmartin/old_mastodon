@@ -4154,3 +4154,25 @@ html.old-mastodon-experimental-light .footer, html.old-mastodon-experimental-lig
 html.old-mastodon-experimental-light .pages-public-nav a {
   color: #3f4a5a;
 }
+
+main.old-mastodon-sign-in {
+  max-width: calc(100% - 2rem);
+}
+main.old-mastodon-sign-in .logo-container, main.old-mastodon-sign-in .form-container {
+  max-width: 100%;
+}
+main.old-mastodon-sign-in .form-footer a {
+  display: inline-block;
+  min-height: 24px;
+}
+main.old-mastodon-sign-in .actions button {
+  color: white;
+  background: #236399;
+}
+main.old-mastodon-sign-in .actions button:hover {
+  background: #194c78;
+}
+main.old-mastodon-sign-in :is(input, select, button, a):focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}

@@ -9868,3 +9868,22 @@ html.old-mastodon-experimental-light [style*=background-image] {
 #app:has(> .login) {
   overflow-y: auto;
 }
+
+main.login form .button:not(.button-secondary) {
+  color: #fff;
+  background-color: #235e97;
+}
+
+main.login form .button:not(.button-secondary):hover {
+  background-color: #194b7c;
+}
+
+main.login > a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+main.login :focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}

@@ -58,8 +58,20 @@ are changed files under the icon and image folders.
 
 Line counts flag *when* a release changed the look. Screenshots decide whether
 the change makes a new family. The 4.4 and 4.6 work is large by line count, but
-it lands mostly on profiles and secondary screens. The timeline view of 4.3 and
-4.7 still looks the same.
+it lands mostly on profiles and secondary screens.
+
+## Compare in multi-column
+
+Single column hides most of the differences. Judge families from the
+multi-column (advanced) layout. Multi-column captures at 1440×860 against the
+mock, 2026-12-06:
+
+| Step | Multi-column change |
+| --- | --- |
+| 1.6 → 2.9 → 3.5 → 4.0 | Same skeleton: compose drawer with mascot, Home, Notifications, Getting started. Shades only: composer controls, timestamps, stacked names, bookmark icon, purple Publish button. |
+| 4.0 → 4.3 | Same skeleton, new skin: every icon, composer pills, hashtag chips, new palette. New family. |
+| 4.3 → 4.7 | Same skin. The Getting started column gives way to the sidebar navigation; column headers get collapse controls. A shade. |
+| 4.7 → 5.0 | New skeleton: icon rail, no compose drawer, placeholder column, new post action bar. Upstream's 5.0 commits include "Implement new navigation in advanced (multi-column) layout" (#40522) and "Never show Getting started column in advanced UI" (#40529). New family. |
 
 ### Reproduce
 

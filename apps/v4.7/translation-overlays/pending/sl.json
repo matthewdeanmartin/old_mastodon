@@ -1,0 +1,102 @@
+{
+  "account_edit.profile_tab.show_media_replies.title": {
+    "source": "Include replies on ‘Media’ tab",
+    "message": "Vključi odgovore na zavihku »Predstavnost«"
+  },
+  "account_edit.profile_tab.show_relations.title": {
+    "source": "Show ‘Followers’ and ‘Following’",
+    "message": "Prikaži »Sledilci« in »Sledim«"
+  },
+  "account_edit.profile_tab.subtitle": {
+    "source": "Customize how your profile is displayed.",
+    "message": "Prilagodite prikaz svojega profila."
+  },
+  "account_edit.upload_modal.title_add.header": {
+    "source": "Add cover photo",
+    "message": "Dodaj naslovno fotografijo"
+  },
+  "account_edit.upload_modal.title_replace.header": {
+    "source": "Replace cover photo",
+    "message": "Zamenjaj naslovno fotografijo"
+  },
+  "block_modal.they_cant_see_posts": {
+    "source": "They can't see your content and you won't see theirs.",
+    "message": "Ne bodo videli vaše vsebine, vi pa ne njihove."
+  },
+  "block_modal.you_wont_see_mentions": {
+    "source": "You won't see posts from others that mention them.",
+    "message": "Ne boste videli objav drugih oseb, ki jih omenjajo."
+  },
+  "confirmations.hide_featured_tab.confirm": {
+    "source": "Hide tab",
+    "message": "Skrij zavihek"
+  },
+  "confirmations.revoke_collection_inclusion.confirm": {
+    "source": "Remove me",
+    "message": "Odstrani me iz zbirke"
+  },
+  "report.submission_error": {
+    "source": "Report could not be submitted",
+    "message": "Prijave ni bilo mogoče poslati"
+  },
+  "status.cannot_edit": {
+    "source": "You are not allowed to edit this post",
+    "message": "Nimate dovoljenja za urejanje te objave"
+  },
+  "skip_links.skip_to_navigation": {
+    "source": "Skip to main navigation",
+    "message": "Preskoči na glavno navigacijo"
+  },
+  "account_edit.verified_modal.invisible_link.summary": {
+    "source": "How do I make the link invisible?",
+    "message": "Kako naredim povezavo nevidno?"
+  },
+  "account_edit.verified_modal.step2.header": {
+    "source": "Add your website as a custom field",
+    "message": "Dodajte svoje spletno mesto kot polje po meri"
+  },
+  "account_edit.verified_modal.title": {
+    "source": "How to add a verified link",
+    "message": "Kako dodati preverjeno povezavo"
+  },
+  "confirmations.delete_collection.confirm": {
+    "source": "Delete",
+    "message": "Izbriši"
+  },
+  "confirmations.delete_collection.message": {
+    "source": "This action cannot be undone.",
+    "message": "Tega dejanja ni mogoče razveljaviti."
+  },
+  "confirmations.delete_collection.title": {
+    "source": "Delete \"{name}\"?",
+    "message": "Izbrišem »{name}«?"
+  },
+  "confirmations.hide_featured_tab.title": {
+    "source": "Hide \"Featured\" tab?",
+    "message": "Skrijem zavihek »Izpostavljeno«?"
+  },
+  "empty_column.collections": {
+    "source": "{acct} has not created any collections yet.",
+    "message": "Račun {acct} še ni ustvaril nobene zbirke."
+  },
+  "empty_column.collections_self": {
+    "source": "You have not created any collections yet.",
+    "message": "Niste še ustvarili nobene zbirke."
+  },
+  "report.submission_error_details": {
+    "source": "Please check your network connection and try again later.",
+    "message": "Preverite omrežno povezavo in poskusite znova pozneje."
+  },
+  "report.category.title_account": {
+    "source": "Tell us what's going on with this profile",
+    "message": "Povejte nam, kaj je narobe s tem profilom"
+  },
+  "report.category.title_collection": {
+    "source": "Tell us what's going on with this collection",
+    "message": "Povejte nam, kaj je narobe s to zbirko"
+  },
+  "report.category.title_status": {
+    "source": "Tell us what's going on with this post",
+    "message": "Povejte nam, kaj je narobe s to objavo"
+  }
+}

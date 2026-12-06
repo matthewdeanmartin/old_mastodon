@@ -1,0 +1,112 @@
+{
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Translate the historical wording."
+  },
+  "empty_column.direct": {
+    "source": "You don't have any direct messages yet. When you send or receive one, it will show up here.",
+    "message": "Nu ai încă mesaje directe. Mesajele apar aici după ce le trimiți sau le primești.",
+    "reason": "Translate the historical wording."
+  },
+  "explore.search_results": {
+    "source": "Search results",
+    "message": "Rezultatele căutării",
+    "reason": "Translate the historical wording."
+  },
+  "explore.suggested_follows": {
+    "source": "For you",
+    "message": "Pentru tine",
+    "reason": "Translate the historical wording."
+  },
+  "explore.title": {
+    "source": "Explore",
+    "message": "Explorează",
+    "reason": "Translate the historical wording."
+  },
+  "keyboard_shortcuts.direct": {
+    "source": "to open direct messages column",
+    "message": "Deschide coloana cu mesaje directe",
+    "reason": "Translate the historical wording."
+  },
+  "limited_account_hint.title": {
+    "source": "This profile has been hidden by the moderators of your server.",
+    "message": "Acest profil a fost ascuns de moderatorii serverului tău.",
+    "reason": "Translate the historical wording."
+  },
+  "navigation_bar.direct": {
+    "source": "Direct messages",
+    "message": "Mesaje directe",
+    "reason": "Translate the historical wording."
+  },
+  "navigation_bar.explore": {
+    "source": "Explore",
+    "message": "Explorează",
+    "reason": "Translate the historical wording."
+  },
+  "navigation_bar.personal": {
+    "source": "Personal",
+    "message": "Personal",
+    "reason": "Translate the historical wording."
+  },
+  "privacy.public.long": {
+    "source": "Visible for all",
+    "message": "Vizibil pentru toată lumea",
+    "reason": "Translate the historical wording."
+  },
+  "privacy.unlisted.long": {
+    "source": "Visible for all, but opted-out of discovery features",
+    "message": "Vizibil pentru toată lumea, dar exclus din funcțiile de descoperire a conținutului",
+    "reason": "Translate the historical wording."
+  },
+  "report.category.title": {
+    "source": "Tell us what's going on with this {type}",
+    "message": "Descrie problema legată de: {type}",
+    "reason": "Translate the historical wording."
+  },
+  "report.category.title_account": {
+    "source": "profile",
+    "message": "profil",
+    "reason": "Translate the historical wording."
+  },
+  "report.category.title_status": {
+    "source": "post",
+    "message": "postare",
+    "reason": "Translate the historical wording."
+  },
+  "search_popout.tips.hashtag": {
+    "source": "hashtag",
+    "message": "hashtag",
+    "reason": "Translate the historical wording."
+  },
+  "search_results.nothing_found": {
+    "source": "Could not find anything for these search terms",
+    "message": "Nu s-au găsit rezultate pentru acești termeni de căutare",
+    "reason": "Translate the historical wording."
+  },
+  "status.edited": {
+    "source": "Edited {date}",
+    "message": "Editată la {date}",
+    "reason": "Translate the historical wording."
+  },
+  "tabs_bar.local_timeline": {
+    "source": "Local",
+    "message": "Local",
+    "reason": "Translate the historical wording."
+  },
+  "upload_form.description_missing": {
+    "source": "No description added",
+    "message": "Nicio descriere adăugată",
+    "reason": "Translate the historical wording."
+  },
+  "column.direct": {
+    "source": "Direct messages",
+    "message": "Mesaje directe",
+    "reason": "Translate the historical wording."
+  },
+  "compose_form.save_changes": {
+    "source": "Save changes",
+    "message": "Salvează modificările",
+    "reason": "Translate the historical wording."
+  }
+}

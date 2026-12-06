@@ -1,0 +1,102 @@
+{
+  "account_edit.profile_tab.show_media_replies.title": {
+    "source": "Include replies on ‘Media’ tab",
+    "message": "Zahrnúť odpovede na kartu „Médiá“"
+  },
+  "account_edit.profile_tab.show_relations.title": {
+    "source": "Show ‘Followers’ and ‘Following’",
+    "message": "Zobraziť „Sledovatelia“ a „Sledované účty“"
+  },
+  "account_edit.profile_tab.subtitle": {
+    "source": "Customize how your profile is displayed.",
+    "message": "Prispôsobte si zobrazenie svojho profilu."
+  },
+  "account_edit.upload_modal.title_add.header": {
+    "source": "Add cover photo",
+    "message": "Pridať titulnú fotografiu"
+  },
+  "account_edit.upload_modal.title_replace.header": {
+    "source": "Replace cover photo",
+    "message": "Nahradiť titulnú fotografiu"
+  },
+  "block_modal.they_cant_see_posts": {
+    "source": "They can't see your content and you won't see theirs.",
+    "message": "Neuvidia váš obsah a vy neuvidíte ich obsah."
+  },
+  "block_modal.you_wont_see_mentions": {
+    "source": "You won't see posts from others that mention them.",
+    "message": "Neuvidíte príspevky iných ľudí, ktoré ich spomínajú."
+  },
+  "confirmations.hide_featured_tab.confirm": {
+    "source": "Hide tab",
+    "message": "Skryť kartu"
+  },
+  "confirmations.revoke_collection_inclusion.confirm": {
+    "source": "Remove me",
+    "message": "Odstrániť ma z kolekcie"
+  },
+  "report.submission_error": {
+    "source": "Report could not be submitted",
+    "message": "Hlásenie sa nepodarilo odoslať"
+  },
+  "status.cannot_edit": {
+    "source": "You are not allowed to edit this post",
+    "message": "Nemáte povolenie upravovať tento príspevok"
+  },
+  "skip_links.skip_to_navigation": {
+    "source": "Skip to main navigation",
+    "message": "Preskočiť na hlavnú navigáciu"
+  },
+  "account_edit.verified_modal.invisible_link.summary": {
+    "source": "How do I make the link invisible?",
+    "message": "Ako skryjem odkaz?"
+  },
+  "account_edit.verified_modal.step2.header": {
+    "source": "Add your website as a custom field",
+    "message": "Pridajte svoj web ako vlastné pole"
+  },
+  "account_edit.verified_modal.title": {
+    "source": "How to add a verified link",
+    "message": "Ako pridať overený odkaz"
+  },
+  "confirmations.delete_collection.confirm": {
+    "source": "Delete",
+    "message": "Odstrániť"
+  },
+  "confirmations.delete_collection.message": {
+    "source": "This action cannot be undone.",
+    "message": "Túto akciu nemožno vrátiť späť."
+  },
+  "confirmations.delete_collection.title": {
+    "source": "Delete \"{name}\"?",
+    "message": "Odstrániť „{name}“?"
+  },
+  "confirmations.hide_featured_tab.title": {
+    "source": "Hide \"Featured\" tab?",
+    "message": "Skryť kartu „Odporúčané“?"
+  },
+  "empty_column.collections": {
+    "source": "{acct} has not created any collections yet.",
+    "message": "Účet {acct} ešte nevytvoril žiadne kolekcie."
+  },
+  "empty_column.collections_self": {
+    "source": "You have not created any collections yet.",
+    "message": "Ešte ste nevytvorili žiadne kolekcie."
+  },
+  "report.submission_error_details": {
+    "source": "Please check your network connection and try again later.",
+    "message": "Skontrolujte pripojenie k sieti a skúste to znova neskôr."
+  },
+  "report.category.title_account": {
+    "source": "Tell us what's going on with this profile",
+    "message": "Povedzte nám, čo je s týmto profilom v neporiadku"
+  },
+  "report.category.title_collection": {
+    "source": "Tell us what's going on with this collection",
+    "message": "Povedzte nám, čo je s touto kolekciou v neporiadku"
+  },
+  "report.category.title_status": {
+    "source": "Tell us what's going on with this post",
+    "message": "Povedzte nám, čo je s týmto príspevkom v neporiadku"
+  }
+}

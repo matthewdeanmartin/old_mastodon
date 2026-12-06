@@ -1,0 +1,130 @@
+{
+  "account.badges.blocked": {
+    "source": "Blocked",
+    "message": "Blokirano"
+  },
+  "account.badges.muted": {
+    "source": "Muted",
+    "message": "Utišano"
+  },
+  "account.featured.accounts": {
+    "source": "Profiles",
+    "message": "Profili"
+  },
+  "account.filters.boosts_toggle": {
+    "source": "Show boosts",
+    "message": "Pokaži boostove"
+  },
+  "account.filters.replies_toggle": {
+    "source": "Show replies",
+    "message": "Pokaži odgovore"
+  },
+  "account.follow_back_short": {
+    "source": "Follow back",
+    "message": "Slijedi natrag"
+  },
+  "account.follows_you": {
+    "source": "Follows you",
+    "message": "Prati te"
+  },
+  "account_edit.bio.add_label": {
+    "source": "Add bio",
+    "message": "Dodaj biografiju"
+  },
+  "account_edit.bio.edit_label": {
+    "source": "Edit bio",
+    "message": "Uredi biografiju"
+  },
+  "account_edit.image_alt_modal.text_label": {
+    "source": "Alt text",
+    "message": "Alternativni tekst"
+  },
+  "annual_report.summary.copy_link": {
+    "source": "Copy link",
+    "message": "Kopiraj poveznicu"
+  },
+  "collections.block_collection_owner": {
+    "source": "Block account",
+    "message": "Blokiraj račun"
+  },
+  "collections.collection_language": {
+    "source": "Language",
+    "message": "Jezik"
+  },
+  "collections.copy_link": {
+    "source": "Copy link",
+    "message": "Kopiraj poveznicu"
+  },
+  "collections.detail.sensitive_content": {
+    "source": "Sensitive content",
+    "message": "Osjetljiv sadržaj"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "Podijeli"
+  },
+  "column.edit_list": {
+    "source": "Edit list",
+    "message": "Uredi listu"
+  },
+  "compose_form.reply": {
+    "source": "Reply",
+    "message": "Odgovori"
+  },
+  "confirmations.remove_from_followers.confirm": {
+    "source": "Remove follower",
+    "message": "Ukloni pratitelja"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "Kontakt:"
+  },
+  "learn_more_link.learn_more": {
+    "source": "Learn more",
+    "message": "Saznajte više"
+  },
+  "lists.search": {
+    "source": "Search",
+    "message": "Traži"
+  },
+  "navigation_bar.bookmarks": {
+    "source": "Bookmarks",
+    "message": "Knjižne oznake"
+  },
+  "notification.moderation-warning.learn_more": {
+    "source": "Learn more",
+    "message": "Saznajte više"
+  },
+  "notification.relationships_severance_event.learn_more": {
+    "source": "Learn more",
+    "message": "Saznajte više"
+  },
+  "notifications.column_settings.filter_bar.advanced": {
+    "source": "Display all categories",
+    "message": "Prikaži sve kategorije"
+  },
+  "notifications.column_settings.filter_bar.category": {
+    "source": "Quick filter bar",
+    "message": "Brza traka filtera"
+  },
+  "onboarding.follows.search": {
+    "source": "Search",
+    "message": "Traži"
+  },
+  "onboarding.profile.note": {
+    "source": "Bio",
+    "message": "Biografija"
+  },
+  "search_results.hashtags": {
+    "source": "Hashtags",
+    "message": "Hashtagovi"
+  },
+  "status.direct": {
+    "source": "Privately mention @{name}",
+    "message": "Privatno spomeni @{name}"
+  },
+  "tabs_bar.search": {
+    "source": "Search",
+    "message": "Traži"
+  }
+}

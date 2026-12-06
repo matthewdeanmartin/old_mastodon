@@ -1,0 +1,747 @@
+{
+  "account.account_note_header": {
+    "source": "Note",
+    "message": "備註",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "account.badges.bot": {
+    "source": "Bot",
+    "message": "機器人",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "account.browse_more_on_origin_server": {
+    "source": "Browse more on the original profile",
+    "message": "去原本 ê 個人資料頁看較濟",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "account.cancel_follow_request": {
+    "source": "Withdraw follow request",
+    "message": "撤回跟tuè ê 要求",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "account.direct": {
+    "source": "Direct message @{name}",
+    "message": "傳私人訊息予 @{name}",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "account.followers_counter": {
+    "source": "{count, plural, one {{counter} Follower} other {{counter} Followers}}",
+    "message": "Hōo {count, plural, other {{counter} ê lâng}} 跟tuè",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "account.following_counter": {
+    "source": "{count, plural, one {{counter} Following} other {{counter} Following}}",
+    "message": "Leh 跟tuè {count, plural, other {{counter} ê lâng}}",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "account.mute_notifications": {
+    "source": "Mute notifications from @{name}",
+    "message": "共 @{name} ê 通知靜音",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "account.statuses_counter": {
+    "source": "{count, plural, one {{counter} Post} other {{counter} Posts}}",
+    "message": "{count, plural, other {{counter} 篇 PO 文}}",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "account.unmute_notifications": {
+    "source": "Unmute notifications from @{name}",
+    "message": "取消 @{name} ê 通知靜音",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "autosuggest_hashtag.per_week": {
+    "source": "{count} per week",
+    "message": "逐禮拜 {count}",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "bundle_modal_error.message": {
+    "source": "Something went wrong while loading this component.",
+    "message": "載入這个元件 ê 時出問題矣。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "column.direct": {
+    "source": "Direct messages",
+    "message": "私人訊息",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "column.favourites": {
+    "source": "Favourites",
+    "message": "最愛",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "compose_form.hashtag_warning": {
+    "source": "This post won't be listed under any hashtag as it is unlisted. Only public posts can be searched by hashtag.",
+    "message": "這篇 PO 文無列出，所以袂出現佇任何主題標籤。干焦公開 ê PO 文會使用主題標籤揣著。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "compose_form.poll.add_option": {
+    "source": "Add a choice",
+    "message": "加一个選項",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "compose_form.poll.option_placeholder": {
+    "source": "Choice {number}",
+    "message": "選項 {number}",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "compose_form.poll.remove_option": {
+    "source": "Remove this choice",
+    "message": "共這个選項移除",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "compose_form.publish": {
+    "source": "Publish",
+    "message": "PO 文",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}！",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "compose_form.save_changes": {
+    "source": "Save changes",
+    "message": "儲存修改",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "compose_form.sensitive.hide": {
+    "source": "{count, plural, one {Mark media as sensitive} other {Mark media as sensitive}}",
+    "message": "{count, plural, other {共媒體標做敏感內容}}",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "compose_form.sensitive.marked": {
+    "source": "{count, plural, one {Media is marked as sensitive} other {Media is marked as sensitive}}",
+    "message": "{count, plural, other {媒體已經標做敏感內容}}",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "compose_form.sensitive.unmarked": {
+    "source": "{count, plural, one {Media is not marked as sensitive} other {Media is not marked as sensitive}}",
+    "message": "{count, plural, other {媒體無標做敏感內容}}",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "compose_form.spoiler_placeholder": {
+    "source": "Write your warning here",
+    "message": "佇遮寫警告",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "confirmations.block.block_and_report": {
+    "source": "Block & Report",
+    "message": "封鎖佮檢舉",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "confirmations.block.message": {
+    "source": "Are you sure you want to block {name}?",
+    "message": "你敢確定欲封鎖 {name}？",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "confirmations.cancel_follow_request.confirm": {
+    "source": "Withdraw request",
+    "message": "撤回要求",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "confirmations.cancel_follow_request.message": {
+    "source": "Are you sure you want to withdraw your request to follow {name}?",
+    "message": "你敢確定欲撤回跟tuè {name} ê 要求？",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "confirmations.domain_block.confirm": {
+    "source": "Block entire domain",
+    "message": "封鎖規个網域",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "confirmations.domain_block.message": {
+    "source": "Are you really, really sure you want to block the entire {domain}? In most cases a few targeted blocks or mutes are sufficient and preferable. You will not see content from that domain in any public timelines or your notifications. Your followers from that domain will be removed.",
+    "message": "你真正欲封鎖規个 {domain} 網域？大部份情形，干焦封鎖抑是靜音幾个帳號就夠矣，按呢嘛較好。你佇公開動態佮通知攏袂看著這个網域 ê 內容。對這个網域來 ê 跟tuè 者會予人移除。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "confirmations.mute.explanation": {
+    "source": "This will hide posts from them and posts mentioning them, but it will still allow them to see your posts and follow you.",
+    "message": "這會藏起來 in ê PO 文佮提著 in ê PO 文，毋過 in 猶原會使看你 ê PO 文佮跟tuè 你。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "confirmations.mute.message": {
+    "source": "Are you sure you want to mute {name}?",
+    "message": "你敢確定欲共 {name} 靜音？",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "confirmations.redraft.message": {
+    "source": "Are you sure you want to delete this post and re-draft it? Favourites and boosts will be lost, and replies to the original post will be orphaned.",
+    "message": "你敢確定欲刪除這篇 PO 文，閣共轉做草稿？最愛佮分享會無去，原本 PO 文 ê 回覆嘛袂閣連著這篇。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "copypaste.copy": {
+    "source": "Copy",
+    "message": "複製",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "dismissable_banner.explore_links": {
+    "source": "These news stories are being talked about by people on this and other servers of the decentralized network right now.",
+    "message": "這台佮其他去中心化網路伺服器 ê 人，這馬當咧討論這寡新聞。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "dismissable_banner.explore_statuses": {
+    "source": "These posts from this and other servers in the decentralized network are gaining traction on this server right now.",
+    "message": "這寡對這台佮其他去中心化網路伺服器來 ê PO 文，這馬佇這台伺服器愈來愈熱門。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "dismissable_banner.explore_tags": {
+    "source": "These hashtags are gaining traction among people on this and other servers of the decentralized network right now.",
+    "message": "這台佮其他去中心化網路伺服器 ê 人，這馬愈來愈捷用這寡主題標籤。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "dismissable_banner.public_timeline": {
+    "source": "These are the most recent public posts from people on this and other servers of the decentralized network that this server knows about.",
+    "message": "這寡是這台伺服器知影 ê 上新公開 PO 文，來自這台佮其他去中心化網路伺服器 ê 使用者。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "empty_column.direct": {
+    "source": "You don't have any direct messages yet. When you send or receive one, it will show up here.",
+    "message": "你猶無私人訊息。送出抑是收著 ê 訊息會顯示佇遮。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "empty_column.favourited_statuses": {
+    "source": "You don't have any favourite posts yet. When you favourite one, it will show up here.",
+    "message": "你猶無共 PO 文加做最愛。你加 ê 最愛會顯示佇遮。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "empty_column.favourites": {
+    "source": "No one has favourited this post yet. When someone does, they will show up here.",
+    "message": "猶無人共這篇 PO 文加做最愛。若有人加，就會顯示佇遮。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "empty_column.follow_recommendations": {
+    "source": "Looks like no suggestions could be generated for you. You can try using search to look for people you might know or explore trending hashtags.",
+    "message": "這馬揣無通推薦予你 ê 帳號。會使用搜尋揣你可能熟似 ê 人，抑是看熱門主題標籤。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up. {suggestions}",
+    "message": "你 ê 主頁動態猶是空 ê！閣跟tuè 一寡人就會有內容。{suggestions}",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "empty_column.home.suggestions": {
+    "source": "See some suggestions",
+    "message": "看推薦",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "empty_column.lists": {
+    "source": "You don't have any lists yet. When you create one, it will show up here.",
+    "message": "你猶無清單。建立 ê 清單會顯示佇遮。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "explore.search_results": {
+    "source": "Search results",
+    "message": "搜尋結果",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "explore.suggested_follows": {
+    "source": "For you",
+    "message": "推薦予你",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "follow_recommendations.done": {
+    "source": "Done",
+    "message": "完成",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "follow_recommendations.heading": {
+    "source": "Follow people you'd like to see posts from! Here are some suggestions.",
+    "message": "跟tuè 你想欲看 PO 文 ê 人！遮有一寡推薦。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "follow_recommendations.lead": {
+    "source": "Posts from people you follow will show up in chronological order on your home feed. Don't be afraid to make mistakes, you can unfollow people just as easily any time!",
+    "message": "你跟tuè ê 人 ê PO 文會照時間順序顯示佇主頁動態。免驚揀毋著，啥時攏會使取消跟tuè。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "home.column_settings.basic": {
+    "source": "Basic",
+    "message": "基本",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "interaction_modal.description.favourite": {
+    "source": "With an account on Mastodon, you can favourite this post to let the author know you appreciate it and save it for later.",
+    "message": "若有 Mastodon 帳號，你會使共這篇 PO 文加做最愛，予作者知影你佮意，嘛會使留落來後擺看。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "interaction_modal.description.follow": {
+    "source": "With an account on Mastodon, you can follow {name} to receive their posts in your home feed.",
+    "message": "若有 Mastodon 帳號，你會使跟tuè {name}，佇主頁動態看伊 ê PO 文。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "interaction_modal.description.reblog": {
+    "source": "With an account on Mastodon, you can boost this post to share it with your own followers.",
+    "message": "若有 Mastodon 帳號，你會使分享這篇 PO 文予你 ê 跟tuè 者。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "interaction_modal.description.reply": {
+    "source": "With an account on Mastodon, you can respond to this post.",
+    "message": "若有 Mastodon 帳號，你會使回覆這篇 PO 文。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "interaction_modal.other_server_instructions": {
+    "source": "Copy and paste this URL into the search field of your favourite Mastodon app or the web interface of your Mastodon server.",
+    "message": "共這个網址複製起來，貼佇你慣勢用 ê Mastodon 應用程式 ê 搜尋欄，抑是你 ê Mastodon 伺服器 ê 網頁介面。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "interaction_modal.preamble": {
+    "source": "Since Mastodon is decentralized, you can use your existing account hosted by another Mastodon server or compatible platform if you don't have an account on this one.",
+    "message": "Mastodon 是去中心化 ê。若你佇這台無帳號，會使用原本佇別台 Mastodon 伺服器抑是相容平台 ê 帳號。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "interaction_modal.title.favourite": {
+    "source": "Favourite {name}'s post",
+    "message": "共 {name} ê PO 文加做最愛",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "keyboard_shortcuts.direct": {
+    "source": "to open direct messages column",
+    "message": "開啟私人訊息欄",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "keyboard_shortcuts.favourite": {
+    "source": "Favourite post",
+    "message": "共 PO 文加做最愛",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "keyboard_shortcuts.favourites": {
+    "source": "Open favourites list",
+    "message": "開啟最愛清單",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "lightbox.compress": {
+    "source": "Compress image view box",
+    "message": "共圖片檢視縮細",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "lightbox.expand": {
+    "source": "Expand image view box",
+    "message": "共圖片檢視放大",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "lists.account.add": {
+    "source": "Add to list",
+    "message": "加落清單",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "lists.account.remove": {
+    "source": "Remove from list",
+    "message": "對清單移除",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "lists.edit.submit": {
+    "source": "Change title",
+    "message": "改標題",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "lists.new.create": {
+    "source": "Add list",
+    "message": "建立清單",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "lists.new.title_placeholder": {
+    "source": "New list title",
+    "message": "新清單 ê 標題",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "lists.replies_policy.title": {
+    "source": "Show replies to:",
+    "message": "顯示對遮 ê 人 ê 回覆：",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "lists.search": {
+    "source": "Search among people you follow",
+    "message": "佇你跟tuè ê 人內底搜尋",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "lists.subheading": {
+    "source": "Your lists",
+    "message": "你 ê 清單",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "loading_indicator.label": {
+    "source": "Loading...",
+    "message": "當咧載入…",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "media_gallery.toggle_visible": {
+    "source": "{number, plural, one {Hide image} other {Hide images}}",
+    "message": "{number, plural, other {共圖片藏起來}}",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "missing_indicator.label": {
+    "source": "Not found",
+    "message": "揣無",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "missing_indicator.sublabel": {
+    "source": "This resource could not be found",
+    "message": "揣無這項資源",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "mute_modal.hide_notifications": {
+    "source": "Hide notifications from this user?",
+    "message": "欲共這个使用者 ê 通知藏起來無？",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "mute_modal.indefinite": {
+    "source": "Indefinite",
+    "message": "一直靜音",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "navigation_bar.direct": {
+    "source": "Direct messages",
+    "message": "私人訊息",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "navigation_bar.edit_profile": {
+    "source": "Edit profile",
+    "message": "編輯個人資料",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "navigation_bar.favourites": {
+    "source": "Favourites",
+    "message": "最愛",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "not_signed_in_indicator.not_signed_in": {
+    "source": "You need to sign in to access this resource.",
+    "message": "欲看這項資源愛先登入。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "notification.favourite": {
+    "source": "{name} favourited your post",
+    "message": "{name} 共你 ê PO 文加做最愛",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "notification.mention": {
+    "source": "{name} mentioned you",
+    "message": "{name} 提著你",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "notification.poll": {
+    "source": "A poll you have voted in has ended",
+    "message": "你捌投票 ê 投票已經結束矣",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "notifications.column_settings.favourite": {
+    "source": "Favourites:",
+    "message": "最愛：",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "notifications.column_settings.filter_bar.show_bar": {
+    "source": "Show filter bar",
+    "message": "顯示過濾工具列",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "notifications.filter.favourites": {
+    "source": "Favourites",
+    "message": "最愛",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "privacy.direct.long": {
+    "source": "Visible for mentioned users only",
+    "message": "干焦予提著 ê 人看",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "privacy.direct.short": {
+    "source": "Mentioned people only",
+    "message": "干焦提著 ê 人",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "privacy.private.long": {
+    "source": "Visible for followers only",
+    "message": "干焦予你 ê 跟tuè 者看",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "privacy.private.short": {
+    "source": "Followers only",
+    "message": "干焦跟tuè 者",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "privacy.public.long": {
+    "source": "Visible for all",
+    "message": "逐个人攏會使看",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "privacy.unlisted.long": {
+    "source": "Visible for all, but opted-out of discovery features",
+    "message": "逐个人攏會使看，毋過袂出現佇探索功能",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "privacy.unlisted.short": {
+    "source": "Unlisted",
+    "message": "無列出",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "regeneration_indicator.label": {
+    "source": "Loading…",
+    "message": "當咧載入…",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "regeneration_indicator.sublabel": {
+    "source": "Your home feed is being prepared!",
+    "message": "當咧準備你 ê 主頁動態！",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "search_popout.search_format": {
+    "source": "Advanced search format",
+    "message": "進階搜尋格式",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "search_popout.tips.full_text": {
+    "source": "Simple text returns posts you have written, favourited, boosted, or have been mentioned in, as well as matching usernames, display names, and hashtags.",
+    "message": "一般文字會揣著你寫 ê、加做最愛 ê、分享 ê、抑是提著你 ê PO 文，嘛會揣著符合 ê 使用者名、顯示名佮主題標籤。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "search_popout.tips.hashtag": {
+    "source": "hashtag",
+    "message": "主題標籤",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "search_popout.tips.status": {
+    "source": "post",
+    "message": "PO 文",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "search_popout.tips.text": {
+    "source": "Simple text returns matching display names, usernames and hashtags",
+    "message": "一般文字會揣著符合 ê 顯示名、使用者名佮主題標籤",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "search_popout.tips.user": {
+    "source": "user",
+    "message": "使用者",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "search_results.accounts": {
+    "source": "People",
+    "message": "人",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "search_results.nothing_found": {
+    "source": "Could not find anything for these search terms",
+    "message": "用這寡關鍵字揣無任何結果",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "search_results.statuses_fts_disabled": {
+    "source": "Searching posts by their content is not enabled on this Mastodon server.",
+    "message": "這台 Mastodon 伺服器無開啟 PO 文內容搜尋。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "search_results.title": {
+    "source": "Search for {q}",
+    "message": "搜尋 {q}",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "search_results.total": {
+    "source": "{count, number} {count, plural, one {result} other {results}}",
+    "message": "{count, number} {count, plural, other {个結果}}",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "server_banner.introduction": {
+    "source": "{domain} is part of the decentralized social network powered by {mastodon}.",
+    "message": "{domain} 是用 {mastodon} 運作 ê 去中心化社群網路 ê 一部份。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "server_banner.learn_more": {
+    "source": "Learn more",
+    "message": "了解較濟",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "sign_in_banner.sign_in": {
+    "source": "Sign in",
+    "message": "登入",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "sign_in_banner.text": {
+    "source": "Sign in to follow profiles or hashtags, favourite, share and reply to posts, or interact from your account on a different server.",
+    "message": "登入了後，會使跟tuè 個人資料抑是主題標籤、共 PO 文加做最愛、分享佮回覆，嘛會使用你佇別台伺服器 ê 帳號互動。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "status.direct": {
+    "source": "Direct message @{name}",
+    "message": "傳私人訊息予 @{name}",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "status.edited": {
+    "source": "Edited {date}",
+    "message": "{date} 編輯",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "status.embed": {
+    "source": "Embed",
+    "message": "嵌入",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "status.favourite": {
+    "source": "Favourite",
+    "message": "加做最愛",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "status.filtered": {
+    "source": "Filtered",
+    "message": "已經過濾",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "status.hide": {
+    "source": "Hide toot",
+    "message": "共 PO 文藏起來",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "status.pinned": {
+    "source": "Pinned post",
+    "message": "釘起來 ê PO 文",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "status.show_filter_reason": {
+    "source": "Show anyway",
+    "message": "猶是欲顯示",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "status.show_less": {
+    "source": "Show less",
+    "message": "顯示較少",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "status.show_more": {
+    "source": "Show more",
+    "message": "顯示較濟",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "status.uncached_media_warning": {
+    "source": "Not available",
+    "message": "無法度顯示",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "suggestions.dismiss": {
+    "source": "Dismiss suggestion",
+    "message": "關掉推薦",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "suggestions.header": {
+    "source": "You might be interested in…",
+    "message": "你可能有興趣…",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "tabs_bar.federated_timeline": {
+    "source": "Federated",
+    "message": "聯邦",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "tabs_bar.local_timeline": {
+    "source": "Local",
+    "message": "本地",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "timeline_hint.remote_resource_not_displayed": {
+    "source": "{resource} from other servers are not displayed.",
+    "message": "其他伺服器 ê {resource} 袂顯示。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "timeline_hint.resources.followers": {
+    "source": "Followers",
+    "message": "跟tuè 者",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "timeline_hint.resources.follows": {
+    "source": "Follows",
+    "message": "跟tuè ê 人",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "timeline_hint.resources.statuses": {
+    "source": "Older posts",
+    "message": "較早 ê PO 文",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "upload_form.audio_description": {
+    "source": "Describe for people with hearing loss",
+    "message": "寫予聽覺有障礙 ê 人 ê 說明",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "upload_form.description": {
+    "source": "Describe for the visually impaired",
+    "message": "寫予視覺有障礙 ê 人 ê 說明",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "upload_form.description_missing": {
+    "source": "No description added",
+    "message": "猶無加入說明",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "upload_form.thumbnail": {
+    "source": "Change thumbnail",
+    "message": "換縮圖",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "upload_form.undo": {
+    "source": "Delete",
+    "message": "刪除",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "upload_form.video_description": {
+    "source": "Describe for people with hearing loss or visual impairment",
+    "message": "寫予聽覺抑是視覺有障礙 ê 人 ê 說明",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "upload_modal.analyzing_picture": {
+    "source": "Analyzing picture…",
+    "message": "當咧分析圖片…",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "upload_modal.apply": {
+    "source": "Apply",
+    "message": "套用",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "upload_modal.applying": {
+    "source": "Applying…",
+    "message": "當咧套用…",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "upload_modal.choose_image": {
+    "source": "Choose image",
+    "message": "揀圖片",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "upload_modal.description_placeholder": {
+    "source": "A quick brown fox jumps over the lazy dog",
+    "message": "一隻行足緊 ê 棕色狐狸跳過彼隻懶惰 ê 狗",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "upload_modal.detect_text": {
+    "source": "Detect text from picture",
+    "message": "偵測圖片內底 ê 文字",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "upload_modal.edit_media": {
+    "source": "Edit media",
+    "message": "編輯媒體",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "upload_modal.hint": {
+    "source": "Click or drag the circle on the preview to choose the focal point which will always be in view on all thumbnails.",
+    "message": "按一下抑是拖預覽頂懸 ê 圓仔，揀逐張縮圖攏會顯示 ê 焦點。",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "upload_modal.preparing_ocr": {
+    "source": "Preparing OCR…",
+    "message": "當咧準備辨識文字…",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "upload_modal.preview_label": {
+    "source": "Preview ({ratio})",
+    "message": "預覽（{ratio}）",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "video.mute": {
+    "source": "Mute sound",
+    "message": "共聲音關掉",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  },
+  "video.unmute": {
+    "source": "Unmute sound",
+    "message": "閣共聲音掠開",
+    "reason": "Localized historical wording for the Taiwanese Hokkien catalog."
+  }
+}

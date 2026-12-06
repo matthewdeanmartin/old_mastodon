@@ -1,0 +1,102 @@
+{
+  "account_edit.profile_tab.show_media_replies.title": {
+    "source": "Include replies on ‘Media’ tab",
+    "message": "‘मिडिया’ ट्याबमा जवाफहरू समावेश गर्नुहोस्"
+  },
+  "account_edit.profile_tab.show_relations.title": {
+    "source": "Show ‘Followers’ and ‘Following’",
+    "message": "‘फलोअरहरू’ र ‘फलो गरिएका खाताहरू’ देखाउनुहोस्"
+  },
+  "account_edit.profile_tab.subtitle": {
+    "source": "Customize how your profile is displayed.",
+    "message": "आफ्नो प्रोफाइल कसरी देखिन्छ भन्ने मिलाउनुहोस्।"
+  },
+  "account_edit.upload_modal.title_add.header": {
+    "source": "Add cover photo",
+    "message": "कभर फोटो थप्नुहोस्"
+  },
+  "account_edit.upload_modal.title_replace.header": {
+    "source": "Replace cover photo",
+    "message": "कभर फोटो बदल्नुहोस्"
+  },
+  "block_modal.they_cant_see_posts": {
+    "source": "They can't see your content and you won't see theirs.",
+    "message": "उनीहरूले तपाईंको सामग्री देख्न सक्ने छैनन् र तपाईंले पनि उनीहरूको सामग्री देख्नुहुने छैन।"
+  },
+  "block_modal.you_wont_see_mentions": {
+    "source": "You won't see posts from others that mention them.",
+    "message": "अरूले उनीहरूलाई उल्लेख गरेका पोस्टहरू तपाईंले देख्नुहुने छैन।"
+  },
+  "confirmations.hide_featured_tab.confirm": {
+    "source": "Hide tab",
+    "message": "ट्याब लुकाउनुहोस्"
+  },
+  "confirmations.revoke_collection_inclusion.confirm": {
+    "source": "Remove me",
+    "message": "मलाई सङ्ग्रहबाट हटाउनुहोस्"
+  },
+  "report.submission_error": {
+    "source": "Report could not be submitted",
+    "message": "रिपोर्ट पठाउन सकिएन"
+  },
+  "status.cannot_edit": {
+    "source": "You are not allowed to edit this post",
+    "message": "तपाईंलाई यो पोस्ट सम्पादन गर्ने अनुमति छैन"
+  },
+  "skip_links.skip_to_navigation": {
+    "source": "Skip to main navigation",
+    "message": "मुख्य नेभिगेसनमा जानुहोस्"
+  },
+  "account_edit.verified_modal.invisible_link.summary": {
+    "source": "How do I make the link invisible?",
+    "message": "लिङ्कलाई कसरी नदेखिने बनाउने?"
+  },
+  "account_edit.verified_modal.step2.header": {
+    "source": "Add your website as a custom field",
+    "message": "आफ्नो वेबसाइटलाई आफूले थपेको फिल्डका रूपमा राख्नुहोस्"
+  },
+  "account_edit.verified_modal.title": {
+    "source": "How to add a verified link",
+    "message": "प्रमाणित लिङ्क कसरी थप्ने"
+  },
+  "confirmations.delete_collection.confirm": {
+    "source": "Delete",
+    "message": "मेटाउनुहोस्"
+  },
+  "confirmations.delete_collection.message": {
+    "source": "This action cannot be undone.",
+    "message": "यो कार्य उल्ट्याउन सकिँदैन।"
+  },
+  "confirmations.delete_collection.title": {
+    "source": "Delete \"{name}\"?",
+    "message": "‘{name}’ मेटाउने?"
+  },
+  "confirmations.hide_featured_tab.title": {
+    "source": "Hide \"Featured\" tab?",
+    "message": "‘विशेष’ ट्याब लुकाउने?"
+  },
+  "empty_column.collections": {
+    "source": "{acct} has not created any collections yet.",
+    "message": "{acct} ले अझै कुनै सङ्ग्रह बनाएको छैन।"
+  },
+  "empty_column.collections_self": {
+    "source": "You have not created any collections yet.",
+    "message": "तपाईंले अझै कुनै सङ्ग्रह बनाउनुभएको छैन।"
+  },
+  "report.submission_error_details": {
+    "source": "Please check your network connection and try again later.",
+    "message": "आफ्नो नेटवर्क जडान जाँच्नुहोस् र पछि फेरि प्रयास गर्नुहोस्।"
+  },
+  "report.category.title_account": {
+    "source": "Tell us what's going on with this profile",
+    "message": "यो प्रोफाइलमा के समस्या छ, हामीलाई भन्नुहोस्"
+  },
+  "report.category.title_collection": {
+    "source": "Tell us what's going on with this collection",
+    "message": "यो सङ्ग्रहमा के समस्या छ, हामीलाई भन्नुहोस्"
+  },
+  "report.category.title_status": {
+    "source": "Tell us what's going on with this post",
+    "message": "यो पोस्टमा के समस्या छ, हामीलाई भन्नुहोस्"
+  }
+}

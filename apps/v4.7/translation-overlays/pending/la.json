@@ -1,0 +1,70 @@
+{
+  "account.badges.blocked": {
+    "source": "Blocked",
+    "message": "Impeditum est"
+  },
+  "account.badges.muted": {
+    "source": "Muted",
+    "message": "Confutatus"
+  },
+  "account.follow_back_short": {
+    "source": "Follow back",
+    "message": "Sequere retro"
+  },
+  "account.mention": {
+    "source": "Mention @{name}",
+    "message": "Mentionem fac @{name}"
+  },
+  "account.report": {
+    "source": "Report @{name}",
+    "message": "Referre @{name}"
+  },
+  "collections.collection_language": {
+    "source": "Language",
+    "message": "Linguae"
+  },
+  "collections.detail.sensitive_content": {
+    "source": "Sensitive content",
+    "message": "Materia delicata"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "Communica"
+  },
+  "collections.visibility_title": {
+    "source": "Visibility",
+    "message": "Visibilitas"
+  },
+  "compose_form.reply": {
+    "source": "Reply",
+    "message": "Respondere"
+  },
+  "content_warning.show": {
+    "source": "Show anyway",
+    "message": "Monstrā nihilōminus"
+  },
+  "learn_more_link.learn_more": {
+    "source": "Learn more",
+    "message": "Discere plura"
+  },
+  "notification.label.private_mention": {
+    "source": "Private mention",
+    "message": "Mentiō Privāta"
+  },
+  "notification.moderation-warning.learn_more": {
+    "source": "Learn more",
+    "message": "Discere plura"
+  },
+  "notification.relationships_severance_event.learn_more": {
+    "source": "Learn more",
+    "message": "Discere plura"
+  },
+  "privacy.direct.short": {
+    "source": "Private mention",
+    "message": "Mentiō Privāta"
+  },
+  "search_results.accounts": {
+    "source": "Profiles",
+    "message": "Profilia"
+  }
+}

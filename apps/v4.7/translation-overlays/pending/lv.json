@@ -1,0 +1,46 @@
+{
+  "account_edit.bio.add_label": {
+    "source": "Add bio",
+    "message": "Pievienot biogrāfiju"
+  },
+  "account_edit.image_alt_modal.add_title": {
+    "source": "Add alt text",
+    "message": "Pievienot aprakstošo tekstu"
+  },
+  "account_edit.image_alt_modal.text_label": {
+    "source": "Alt text",
+    "message": "Alt teksts"
+  },
+  "account_edit.image_edit.alt_add_button": {
+    "source": "Add alt text",
+    "message": "Pievienot aprakstošo tekstu"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "Kontakts:"
+  },
+  "navigation_bar.collections": {
+    "source": "Collections",
+    "message": "Krājumi"
+  },
+  "notifications.filter.collections": {
+    "source": "Collections",
+    "message": "Krājumi"
+  },
+  "search_results.collections": {
+    "source": "Collections",
+    "message": "Krājumi"
+  },
+  "status.quote_error.limited_account_hint.action": {
+    "source": "Show anyway",
+    "message": "Tomēr rādīt"
+  },
+  "tabs_bar.search": {
+    "source": "Search",
+    "message": "Meklēt"
+  },
+  "visibility_modal.privacy_label": {
+    "source": "Visibility",
+    "message": "Redzamība"
+  }
+}

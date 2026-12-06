@@ -1,0 +1,102 @@
+{
+  "account_edit.profile_tab.show_media_replies.title": {
+    "source": "Include replies on ‘Media’ tab",
+    "message": "Javoblarni «Media» varag‘iga qo‘shish"
+  },
+  "account_edit.profile_tab.show_relations.title": {
+    "source": "Show ‘Followers’ and ‘Following’",
+    "message": "«Kuzatuvchilar» va «Kuzatilayotganlar»ni ko‘rsatish"
+  },
+  "account_edit.profile_tab.subtitle": {
+    "source": "Customize how your profile is displayed.",
+    "message": "Profilingiz qanday ko‘rinishini sozlang."
+  },
+  "account_edit.upload_modal.title_add.header": {
+    "source": "Add cover photo",
+    "message": "Muqova rasmini qo‘shish"
+  },
+  "account_edit.upload_modal.title_replace.header": {
+    "source": "Replace cover photo",
+    "message": "Muqova rasmini almashtirish"
+  },
+  "block_modal.they_cant_see_posts": {
+    "source": "They can't see your content and you won't see theirs.",
+    "message": "Ular kontentingizni ko‘rmaydi, siz ham ularning kontentini ko‘rmaysiz."
+  },
+  "block_modal.you_wont_see_mentions": {
+    "source": "You won't see posts from others that mention them.",
+    "message": "Boshqalarning ular tilga olingan postlarini ko‘rmaysiz."
+  },
+  "confirmations.hide_featured_tab.confirm": {
+    "source": "Hide tab",
+    "message": "Varaqni yashirish"
+  },
+  "confirmations.revoke_collection_inclusion.confirm": {
+    "source": "Remove me",
+    "message": "Meni to‘plamdan olib tashlash"
+  },
+  "report.submission_error": {
+    "source": "Report could not be submitted",
+    "message": "Shikoyatni yuborib bo‘lmadi"
+  },
+  "status.cannot_edit": {
+    "source": "You are not allowed to edit this post",
+    "message": "Bu postni tahrirlashga ruxsatingiz yo‘q"
+  },
+  "skip_links.skip_to_navigation": {
+    "source": "Skip to main navigation",
+    "message": "Asosiy navigatsiyaga o‘tish"
+  },
+  "account_edit.verified_modal.invisible_link.summary": {
+    "source": "How do I make the link invisible?",
+    "message": "Havolani qanday qilib ko‘rinmas qilaman?"
+  },
+  "account_edit.verified_modal.step2.header": {
+    "source": "Add your website as a custom field",
+    "message": "Saytingizni maxsus maydon sifatida qo‘shing"
+  },
+  "account_edit.verified_modal.title": {
+    "source": "How to add a verified link",
+    "message": "Tasdiqlangan havolani qanday qo‘shish mumkin"
+  },
+  "confirmations.delete_collection.confirm": {
+    "source": "Delete",
+    "message": "O‘chirish"
+  },
+  "confirmations.delete_collection.message": {
+    "source": "This action cannot be undone.",
+    "message": "Bu amalni ortga qaytarib bo‘lmaydi."
+  },
+  "confirmations.delete_collection.title": {
+    "source": "Delete \"{name}\"?",
+    "message": "«{name}» o‘chirilsinmi?"
+  },
+  "confirmations.hide_featured_tab.title": {
+    "source": "Hide \"Featured\" tab?",
+    "message": "«Saralangan» varag‘i yashirilsinmi?"
+  },
+  "empty_column.collections": {
+    "source": "{acct} has not created any collections yet.",
+    "message": "{acct} hali birorta to‘plam yaratmagan."
+  },
+  "empty_column.collections_self": {
+    "source": "You have not created any collections yet.",
+    "message": "Siz hali birorta to‘plam yaratmagansiz."
+  },
+  "report.submission_error_details": {
+    "source": "Please check your network connection and try again later.",
+    "message": "Tarmoq ulanishingizni tekshiring va keyinroq qayta urinib ko‘ring."
+  },
+  "report.category.title_account": {
+    "source": "Tell us what's going on with this profile",
+    "message": "Bu profilda qanday muammo borligini bizga ayting"
+  },
+  "report.category.title_collection": {
+    "source": "Tell us what's going on with this collection",
+    "message": "Bu to‘plamda qanday muammo borligini bizga ayting"
+  },
+  "report.category.title_status": {
+    "source": "Tell us what's going on with this post",
+    "message": "Bu postda qanday muammo borligini bizga ayting"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "account.node_modal.edit_title": {
+    "source": "Edit personal note",
+    "message": "Modificar la nòta personala"
+  },
+  "account_edit.bio.title": {
+    "source": "Bio",
+    "message": "Biografia"
+  },
+  "account_edit.image_alt_modal.text_label": {
+    "source": "Alt text",
+    "message": "Tèxt alternatiu"
+  },
+  "collections.block_collection_owner": {
+    "source": "Block account",
+    "message": "Blocar lo compte"
+  },
+  "collections.detail.sensitive_content": {
+    "source": "Sensitive content",
+    "message": "Contengut sensible"
+  },
+  "collections.new_collection": {
+    "source": "New collection",
+    "message": "Colleccion novèla"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "Partejar"
+  },
+  "confirmations.remove_from_followers.confirm": {
+    "source": "Remove follower",
+    "message": "Tirar lo seguidor"
+  },
+  "content_warning.show": {
+    "source": "Show anyway",
+    "message": "Mostrar de tot biais"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "Contacte :"
+  },
+  "navigation_bar.collections": {
+    "source": "Collections",
+    "message": "Colleccions"
+  },
+  "notifications.column_settings.filter_bar.advanced": {
+    "source": "Display all categories",
+    "message": "Mostrar totas las categorias"
+  },
+  "notifications.filter.collections": {
+    "source": "Collections",
+    "message": "Colleccions"
+  },
+  "search_results.collections": {
+    "source": "Collections",
+    "message": "Colleccions"
+  },
+  "status.mention": {
+    "source": "Mention @{name}",
+    "message": "Mencionar @{name}"
+  },
+  "tabs_bar.search": {
+    "source": "Search",
+    "message": "Recèrcas"
+  },
+  "trends.counter_by_accounts": {
+    "source": "{count, plural, one {{counter} person} other {{counter} people}} in the past {days, plural, one {day} other {{days} days}}",
+    "message": "{count, plural, one {{counter} persona} other {{counter} personas}} dins los darrièrs {days, plural, one {jorn} other {{days} jorns}}"
+  }
+}

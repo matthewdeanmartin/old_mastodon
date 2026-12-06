@@ -1,0 +1,90 @@
+{
+  "account.badges.blocked": {
+    "source": "Blocked",
+    "message": "jan li len"
+  },
+  "account.badges.muted": {
+    "source": "Muted",
+    "message": "sina kute ala e jan ni"
+  },
+  "account.filters.boosts_toggle": {
+    "source": "Show boosts",
+    "message": "o lukin e pana toki"
+  },
+  "account.menu.remove_follower": {
+    "source": "Remove follower",
+    "message": "o kama kute ala e jan"
+  },
+  "account_edit.bio.title": {
+    "source": "Bio",
+    "message": "sona sina"
+  },
+  "account_edit.display_name.title": {
+    "source": "Display name",
+    "message": "nimi tawa jan ante"
+  },
+  "account_edit.image_alt_modal.add_title": {
+    "source": "Add alt text",
+    "message": "o pana e toki pi sona lukin"
+  },
+  "account_edit.image_alt_modal.text_label": {
+    "source": "Alt text",
+    "message": "toki pi sona lukin"
+  },
+  "account_edit.image_edit.alt_add_button": {
+    "source": "Add alt text",
+    "message": "o pana e toki pi sona lukin"
+  },
+  "collections.collection_language": {
+    "source": "Language",
+    "message": "toki"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "o pana tawa ante"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "toki:"
+  },
+  "learn_more_link.learn_more": {
+    "source": "Learn more",
+    "message": "o sona"
+  },
+  "navigation_bar.bookmarks": {
+    "source": "Bookmarks",
+    "message": "awen toki"
+  },
+  "navigation_bar.follow_requests": {
+    "source": "Follow requests",
+    "message": "wile kute"
+  },
+  "privacy.direct.short": {
+    "source": "Private mention",
+    "message": "jan li toki e sina lon len"
+  },
+  "status.direct": {
+    "source": "Privately mention @{name}",
+    "message": "o mu len e @{name}"
+  },
+  "status.direct_indicator": {
+    "source": "Private mention",
+    "message": "jan li toki e sina lon len"
+  },
+  "status.mention": {
+    "source": "Mention @{name}",
+    "message": "o mu e @{name}"
+  },
+  "status.reply": {
+    "source": "Reply",
+    "message": "o toki lon ijo ni"
+  },
+  "status.report": {
+    "source": "Report @{name}",
+    "message": "@{name} la o toki e jaki tawa lawa"
+  },
+  "tabs_bar.search": {
+    "source": "Search",
+    "message": "o alasa"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "account.badges.blocked": {
+    "source": "Blocked",
+    "message": "Lettys"
+  },
+  "account.badges.muted": {
+    "source": "Muted",
+    "message": "Tawhes"
+  },
+  "account.filters.boosts_toggle": {
+    "source": "Show boosts",
+    "message": "Diskwedhes kenerthow"
+  },
+  "account.filters.replies_toggle": {
+    "source": "Show replies",
+    "message": "Diskwedhes gorthebow"
+  },
+  "account.follows_you": {
+    "source": "Follows you",
+    "message": "Y'th hol"
+  },
+  "account.requested_follow": {
+    "source": "{name} has requested to follow you",
+    "message": "{name} a bysis agas holya"
+  },
+  "collections.detail.sensitive_content": {
+    "source": "Sensitive content",
+    "message": "Dalgh tender"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "Kevrenna"
+  },
+  "column.edit_list": {
+    "source": "Edit list",
+    "message": "Golegi rol"
+  },
+  "compose_form.reply": {
+    "source": "Reply",
+    "message": "Gorthebi"
+  },
+  "explore.trending_tags": {
+    "source": "Hashtags",
+    "message": "Bòlnosow"
+  },
+  "footer.keyboard_shortcuts": {
+    "source": "Keyboard shortcuts",
+    "message": "Kottfordhow an vysowek"
+  },
+  "learn_more_link.learn_more": {
+    "source": "Learn more",
+    "message": "Dyski moy"
+  },
+  "lists.search": {
+    "source": "Search",
+    "message": "Hwilas"
+  },
+  "navigation_bar.search": {
+    "source": "Search",
+    "message": "Hwilas"
+  },
+  "notification.moderation-warning.learn_more": {
+    "source": "Learn more",
+    "message": "Dyski moy"
+  },
+  "notification.relationships_severance_event.learn_more": {
+    "source": "Learn more",
+    "message": "Dyski moy"
+  },
+  "notifications.column_settings.filter_bar.advanced": {
+    "source": "Display all categories",
+    "message": "Displetya rummow oll"
+  },
+  "notifications.column_settings.filter_bar.category": {
+    "source": "Quick filter bar",
+    "message": "Barr sidhla skav"
+  },
+  "onboarding.follows.search": {
+    "source": "Search",
+    "message": "Hwilas"
+  },
+  "tabs_bar.search": {
+    "source": "Search",
+    "message": "Hwilas"
+  }
+}

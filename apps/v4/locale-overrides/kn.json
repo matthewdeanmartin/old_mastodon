@@ -1,0 +1,782 @@
+{
+  "about.disclaimer": {
+    "source": "Mastodon is free, open-source software, and a trademark of Mastodon gGmbH.",
+    "message": "Mastodon ಮುಕ್ತ ಮೂಲದ ಉಚಿತ ತಂತ್ರಾಂಶ ಮತ್ತು Mastodon gGmbH ಸಂಸ್ಥೆಯ ವಾಣಿಜ್ಯ ಗುರುತು.",
+    "reason": "Translate the historical wording."
+  },
+  "account.badges.bot": {
+    "source": "Bot",
+    "message": "ಬಾಟ್",
+    "reason": "Translate the historical wording."
+  },
+  "account.browse_more_on_origin_server": {
+    "source": "Browse more on the original profile",
+    "message": "ಮೂಲ ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿ ಇನ್ನಷ್ಟು ನೋಡಿ",
+    "reason": "Translate the historical wording."
+  },
+  "account.cancel_follow_request": {
+    "source": "Withdraw follow request",
+    "message": "ಹಿಂಬಾಲಿಸುವ ವಿನಂತಿಯನ್ನು ಹಿಂದಕ್ಕೆ ಪಡೆಯಿರಿ",
+    "reason": "Translate the historical wording."
+  },
+  "account.direct": {
+    "source": "Direct message @{name}",
+    "message": "@{name} ಅವರಿಗೆ ನೇರ ಸಂದೇಶ ಕಳುಹಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "account.featured_tags.last_status_at": {
+    "source": "Last post on {date}",
+    "message": "ಕೊನೆಯ ಪೋಸ್ಟ್ {date} ರಂದು",
+    "reason": "Translate the historical wording."
+  },
+  "account.featured_tags.last_status_never": {
+    "source": "No posts",
+    "message": "ಪೋಸ್ಟ್‌ಗಳಿಲ್ಲ",
+    "reason": "Translate the historical wording."
+  },
+  "account.featured_tags.title": {
+    "source": "{name}'s featured hashtags",
+    "message": "{name} ಎತ್ತಿ ತೋರಿಸಿದ ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್‌ಗಳು",
+    "reason": "Translate the historical wording."
+  },
+  "account.followers_counter": {
+    "source": "{count, plural, one {{counter} Follower} other {{counter} Followers}}",
+    "message": "{count, plural, one {{counter} ಹಿಂಬಾಲಕರು} other {{counter} ಹಿಂಬಾಲಕರು}}",
+    "reason": "Translate the historical wording."
+  },
+  "account.following_counter": {
+    "source": "{count, plural, one {{counter} Following} other {{counter} Following}}",
+    "message": "{count, plural, one {{counter} ಖಾತೆಯನ್ನು ಹಿಂಬಾಲಿಸುತ್ತಿದ್ದಾರೆ} other {{counter} ಖಾತೆಗಳನ್ನು ಹಿಂಬಾಲಿಸುತ್ತಿದ್ದಾರೆ}}",
+    "reason": "Translate the historical wording."
+  },
+  "account.mute_notifications": {
+    "source": "Mute notifications from @{name}",
+    "message": "@{name} ಅವರ ಸೂಚನೆಗಳನ್ನು ಮೌನಗೊಳಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "account.unmute_notifications": {
+    "source": "Unmute notifications from @{name}",
+    "message": "@{name} ಅವರ ಸೂಚನೆಗಳ ಮೌನವನ್ನು ತೆಗೆದುಹಾಕಿ",
+    "reason": "Translate the historical wording."
+  },
+  "autosuggest_hashtag.per_week": {
+    "source": "{count} per week",
+    "message": "ವಾರಕ್ಕೆ {count}",
+    "reason": "Translate the historical wording."
+  },
+  "bundle_modal_error.message": {
+    "source": "Something went wrong while loading this component.",
+    "message": "ಈ ಭಾಗವನ್ನು ಲೋಡ್ ಮಾಡುವಾಗ ದೋಷ ಸಂಭವಿಸಿದೆ.",
+    "reason": "Translate the historical wording."
+  },
+  "column.direct": {
+    "source": "Direct messages",
+    "message": "ನೇರ ಸಂದೇಶಗಳು",
+    "reason": "Translate the historical wording."
+  },
+  "column.favourites": {
+    "source": "Favourites",
+    "message": "ಮೆಚ್ಚಿನ ಪೋಸ್ಟ್‌ಗಳು",
+    "reason": "Translate the historical wording."
+  },
+  "column_subheading.settings": {
+    "source": "Settings",
+    "message": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+    "reason": "Translate the historical wording."
+  },
+  "compose_form.poll.add_option": {
+    "source": "Add a choice",
+    "message": "ಆಯ್ಕೆ ಸೇರಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "compose_form.poll.option_placeholder": {
+    "source": "Choice {number}",
+    "message": "ಆಯ್ಕೆ {number}",
+    "reason": "Translate the historical wording."
+  },
+  "compose_form.poll.remove_option": {
+    "source": "Remove this choice",
+    "message": "ಈ ಆಯ್ಕೆಯನ್ನು ತೆಗೆದುಹಾಕಿ",
+    "reason": "Translate the historical wording."
+  },
+  "compose_form.publish": {
+    "source": "Publish",
+    "message": "ಪ್ರಕಟಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Translate the historical wording."
+  },
+  "compose_form.save_changes": {
+    "source": "Save changes",
+    "message": "ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸಿ",
+    "reason": "Match the translated wording used in Mastodon v4.7."
+  },
+  "compose_form.sensitive.hide": {
+    "source": "{count, plural, one {Mark media as sensitive} other {Mark media as sensitive}}",
+    "message": "{count, plural, one {ಮಾಧ್ಯಮವನ್ನು ಸೂಕ್ಷ್ಮವೆಂದು ಗುರುತಿಸಿ} other {ಮಾಧ್ಯಮವನ್ನು ಸೂಕ್ಷ್ಮವೆಂದು ಗುರುತಿಸಿ}}",
+    "reason": "Translate the historical wording."
+  },
+  "compose_form.sensitive.marked": {
+    "source": "{count, plural, one {Media is marked as sensitive} other {Media is marked as sensitive}}",
+    "message": "{count, plural, one {ಮಾಧ್ಯಮವನ್ನು ಸೂಕ್ಷ್ಮವೆಂದು ಗುರುತಿಸಲಾಗಿದೆ} other {ಮಾಧ್ಯಮವನ್ನು ಸೂಕ್ಷ್ಮವೆಂದು ಗುರುತಿಸಲಾಗಿದೆ}}",
+    "reason": "Translate the historical wording."
+  },
+  "compose_form.sensitive.unmarked": {
+    "source": "{count, plural, one {Media is not marked as sensitive} other {Media is not marked as sensitive}}",
+    "message": "{count, plural, one {ಮಾಧ್ಯಮವನ್ನು ಸೂಕ್ಷ್ಮವೆಂದು ಗುರುತಿಸಿಲ್ಲ} other {ಮಾಧ್ಯಮವನ್ನು ಸೂಕ್ಷ್ಮವೆಂದು ಗುರುತಿಸಿಲ್ಲ}}",
+    "reason": "Translate the historical wording."
+  },
+  "compose_form.spoiler_placeholder": {
+    "source": "Write your warning here",
+    "message": "ನಿಮ್ಮ ಎಚ್ಚರಿಕೆಯನ್ನು ಇಲ್ಲಿ ಬರೆಯಿರಿ",
+    "reason": "Translate the historical wording."
+  },
+  "confirmations.block.block_and_report": {
+    "source": "Block & Report",
+    "message": "ನಿರ್ಬಂಧಿಸಿ ಮತ್ತು ವರದಿ ಮಾಡಿ",
+    "reason": "Translate the historical wording."
+  },
+  "confirmations.block.message": {
+    "source": "Are you sure you want to block {name}?",
+    "message": "{name} ಅವರನ್ನು ನಿರ್ಬಂಧಿಸಲು ಬಯಸುವಿರಾ?",
+    "reason": "Translate the historical wording."
+  },
+  "confirmations.cancel_follow_request.confirm": {
+    "source": "Withdraw request",
+    "message": "ವಿನಂತಿಯನ್ನು ಹಿಂದಕ್ಕೆ ಪಡೆಯಿರಿ",
+    "reason": "Match the translated wording used in Mastodon v4.7."
+  },
+  "confirmations.cancel_follow_request.message": {
+    "source": "Are you sure you want to withdraw your request to follow {name}?",
+    "message": "{name} ಅವರನ್ನು ಹಿಂಬಾಲಿಸುವ ವಿನಂತಿಯನ್ನು ಹಿಂದಕ್ಕೆ ಪಡೆಯಲು ಬಯಸುವಿರಾ?",
+    "reason": "Translate the historical wording."
+  },
+  "confirmations.domain_block.message": {
+    "source": "Are you really, really sure you want to block the entire {domain}? In most cases a few targeted blocks or mutes are sufficient and preferable. You will not see content from that domain in any public timelines or your notifications. Your followers from that domain will be removed.",
+    "message": "ಇಡೀ {domain} ಅನ್ನು ನಿರ್ಬಂಧಿಸಲು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ? ಹೆಚ್ಚಿನ ಸಂದರ್ಭಗಳಲ್ಲಿ ನಿರ್ದಿಷ್ಟ ಖಾತೆಗಳನ್ನು ನಿರ್ಬಂಧಿಸುವುದು ಅಥವಾ ಮೌನಗೊಳಿಸುವುದು ಸಾಕಾಗುತ್ತದೆ. ಅಲ್ಲಿನ ವಿಷಯ ಯಾವುದೇ ಸಾರ್ವಜನಿಕ ಕಾಲಕ್ರಮದಲ್ಲಿ ಅಥವಾ ನಿಮ್ಮ ಸೂಚನೆಗಳಲ್ಲಿ ಕಾಣುವುದಿಲ್ಲ. ಆ ಡೊಮೇನ್‌ನ ನಿಮ್ಮ ಹಿಂಬಾಲಕರನ್ನು ತೆಗೆದುಹಾಕಲಾಗುತ್ತದೆ.",
+    "reason": "Translate the historical wording."
+  },
+  "confirmations.mute.explanation": {
+    "source": "This will hide posts from them and posts mentioning them, but it will still allow them to see your posts and follow you.",
+    "message": "ಅವರ ಪೋಸ್ಟ್‌ಗಳು ಮತ್ತು ಅವರನ್ನು ಪ್ರಸ್ತಾಪಿಸುವ ಪೋಸ್ಟ್‌ಗಳನ್ನು ಇದು ಮರೆಮಾಡುತ್ತದೆ. ಅವರು ನಿಮ್ಮ ಪೋಸ್ಟ್‌ಗಳನ್ನು ನೋಡಬಹುದು ಮತ್ತು ನಿಮ್ಮನ್ನು ಹಿಂಬಾಲಿಸಬಹುದು.",
+    "reason": "Translate the historical wording."
+  },
+  "confirmations.mute.message": {
+    "source": "Are you sure you want to mute {name}?",
+    "message": "{name} ಅವರನ್ನು ಮೌನಗೊಳಿಸಲು ಬಯಸುವಿರಾ?",
+    "reason": "Translate the historical wording."
+  },
+  "confirmations.reply.confirm": {
+    "source": "Reply",
+    "message": "ಪ್ರತ್ಯುತ್ತರಿಸಿ",
+    "reason": "Match the translated wording used in Mastodon v4.7."
+  },
+  "confirmations.reply.message": {
+    "source": "Replying now will overwrite the message you are currently composing. Are you sure you want to proceed?",
+    "message": "ಈಗ ಪ್ರತ್ಯುತ್ತರಿಸಿದರೆ ನೀವು ಬರೆಯುತ್ತಿರುವ ಸಂದೇಶ ಕಳೆದುಹೋಗುತ್ತದೆ. ಮುಂದುವರಿಯಲು ಬಯಸುವಿರಾ?",
+    "reason": "Translate the historical wording."
+  },
+  "confirmations.unfollow.message": {
+    "source": "Are you sure you want to unfollow {name}?",
+    "message": "{name} ಅವರನ್ನು ಹಿಂಬಾಲಿಸುವುದನ್ನು ನಿಲ್ಲಿಸಲು ಬಯಸುವಿರಾ?",
+    "reason": "Translate the historical wording."
+  },
+  "copypaste.copy": {
+    "source": "Copy",
+    "message": "ನಕಲಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "dismissable_banner.explore_links": {
+    "source": "These news stories are being talked about by people on this and other servers of the decentralized network right now.",
+    "message": "ಈ ವಿಕೇಂದ್ರೀಕೃತ ಜಾಲದ ಈ ಸರ್ವರ್ ಮತ್ತು ಇತರ ಸರ್ವರ್‌ಗಳ ಬಳಕೆದಾರರು ಈಗ ಈ ಸುದ್ದಿಗಳ ಬಗ್ಗೆ ಚರ್ಚಿಸುತ್ತಿದ್ದಾರೆ.",
+    "reason": "Translate the historical wording."
+  },
+  "dismissable_banner.explore_statuses": {
+    "source": "These posts from this and other servers in the decentralized network are gaining traction on this server right now.",
+    "message": "ವಿಕೇಂದ್ರೀಕೃತ ಜಾಲದ ಈ ಸರ್ವರ್ ಮತ್ತು ಇತರ ಸರ್ವರ್‌ಗಳ ಈ ಪೋಸ್ಟ್‌ಗಳು ಈಗ ಈ ಸರ್ವರ್‌ನಲ್ಲಿ ಗಮನ ಸೆಳೆಯುತ್ತಿವೆ.",
+    "reason": "Translate the historical wording."
+  },
+  "dismissable_banner.explore_tags": {
+    "source": "These hashtags are gaining traction among people on this and other servers of the decentralized network right now.",
+    "message": "ಈ ವಿಕೇಂದ್ರೀಕೃತ ಜಾಲದ ಈ ಸರ್ವರ್ ಮತ್ತು ಇತರ ಸರ್ವರ್‌ಗಳ ಬಳಕೆದಾರರಲ್ಲಿ ಈ ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್‌ಗಳು ಈಗ ಜನಪ್ರಿಯವಾಗುತ್ತಿವೆ.",
+    "reason": "Translate the historical wording."
+  },
+  "dismissable_banner.public_timeline": {
+    "source": "These are the most recent public posts from people on this and other servers of the decentralized network that this server knows about.",
+    "message": "ಈ ಸರ್ವರ್‌ಗೆ ತಿಳಿದಿರುವ ವಿಕೇಂದ್ರೀಕೃತ ಜಾಲದ ಈ ಸರ್ವರ್ ಮತ್ತು ಇತರ ಸರ್ವರ್‌ಗಳ ಬಳಕೆದಾರರ ಇತ್ತೀಚಿನ ಸಾರ್ವಜನಿಕ ಪೋಸ್ಟ್‌ಗಳು ಇವು.",
+    "reason": "Translate the historical wording."
+  },
+  "empty_column.direct": {
+    "source": "You don't have any direct messages yet. When you send or receive one, it will show up here.",
+    "message": "ನಿಮಗೆ ಇನ್ನೂ ಯಾವುದೇ ನೇರ ಸಂದೇಶಗಳಿಲ್ಲ. ನೀವು ಕಳುಹಿಸುವ ಅಥವಾ ಸ್ವೀಕರಿಸುವ ನೇರ ಸಂದೇಶಗಳು ಇಲ್ಲಿ ಕಾಣುತ್ತವೆ.",
+    "reason": "Translate the historical wording."
+  },
+  "empty_column.follow_recommendations": {
+    "source": "Looks like no suggestions could be generated for you. You can try using search to look for people you might know or explore trending hashtags.",
+    "message": "ನಿಮಗಾಗಿ ಯಾವುದೇ ಸಲಹೆಗಳನ್ನು ಸಿದ್ಧಪಡಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ನಿಮಗೆ ತಿಳಿದಿರಬಹುದಾದವರನ್ನು ಹುಡುಕಿ ಅಥವಾ ಪ್ರವೃತ್ತಿಯಲ್ಲಿರುವ ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್‌ಗಳನ್ನು ನೋಡಿ.",
+    "reason": "Translate the historical wording."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up. {suggestions}",
+    "message": "ನಿಮ್ಮ ಮುಖಪುಟದ ಕಾಲಕ್ರಮ ಖಾಲಿಯಾಗಿದೆ! ಇನ್ನಷ್ಟು ಜನರನ್ನು ಹಿಂಬಾಲಿಸಿ. {suggestions}",
+    "reason": "Translate the historical wording."
+  },
+  "empty_column.home.suggestions": {
+    "source": "See some suggestions",
+    "message": "ಕೆಲವು ಸಲಹೆಗಳನ್ನು ನೋಡಿ",
+    "reason": "Translate the historical wording."
+  },
+  "empty_column.lists": {
+    "source": "You don't have any lists yet. When you create one, it will show up here.",
+    "message": "ನೀವು ಇನ್ನೂ ಯಾವುದೇ ಪಟ್ಟಿಗಳನ್ನು ರಚಿಸಿಲ್ಲ. ಪಟ್ಟಿ ರಚಿಸಿದಾಗ ಅದು ಇಲ್ಲಿ ಕಾಣುತ್ತದೆ.",
+    "reason": "Translate the historical wording."
+  },
+  "explore.search_results": {
+    "source": "Search results",
+    "message": "ಹುಡುಕಾಟದ ಫಲಿತಾಂಶಗಳು",
+    "reason": "Match the translated wording used in Mastodon v4.7."
+  },
+  "explore.suggested_follows": {
+    "source": "For you",
+    "message": "ನಿಮಗಾಗಿ",
+    "reason": "Translate the historical wording."
+  },
+  "explore.title": {
+    "source": "Explore",
+    "message": "ಅನ್ವೇಷಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "follow_recommendations.done": {
+    "source": "Done",
+    "message": "ಮುಗಿದಿದೆ",
+    "reason": "Match the translated wording used in Mastodon v4.7."
+  },
+  "follow_recommendations.heading": {
+    "source": "Follow people you'd like to see posts from! Here are some suggestions.",
+    "message": "ಯಾರ ಪೋಸ್ಟ್‌ಗಳನ್ನು ನೋಡಲು ಬಯಸುತ್ತೀರೋ ಅವರನ್ನು ಹಿಂಬಾಲಿಸಿ! ಇಲ್ಲಿವೆ ಕೆಲವು ಸಲಹೆಗಳು.",
+    "reason": "Translate the historical wording."
+  },
+  "follow_recommendations.lead": {
+    "source": "Posts from people you follow will show up in chronological order on your home feed. Don't be afraid to make mistakes, you can unfollow people just as easily any time!",
+    "message": "ನೀವು ಹಿಂಬಾಲಿಸುವವರ ಪೋಸ್ಟ್‌ಗಳು ಮುಖಪುಟದ ಫೀಡ್‌ನಲ್ಲಿ ಕಾಲಕ್ರಮವಾಗಿ ಕಾಣುತ್ತವೆ. ಯಾರನ್ನಾದರೂ ಹಿಂಬಾಲಿಸುವುದನ್ನು ಯಾವಾಗ ಬೇಕಾದರೂ ಸುಲಭವಾಗಿ ನಿಲ್ಲಿಸಬಹುದು.",
+    "reason": "Translate the historical wording."
+  },
+  "footer.invite": {
+    "source": "Invite people",
+    "message": "ಜನರನ್ನು ಆಹ್ವಾನಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "generic.saved": {
+    "source": "Saved",
+    "message": "ಉಳಿಸಲಾಗಿದೆ",
+    "reason": "Translate the historical wording."
+  },
+  "home.column_settings.basic": {
+    "source": "Basic",
+    "message": "ಮೂಲಭೂತ",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.description.favourite": {
+    "source": "With an account on Mastodon, you can favourite this post to let the author know you appreciate it and save it for later.",
+    "message": "Mastodon ಖಾತೆಯಿದ್ದರೆ ಈ ಪೋಸ್ಟ್‌ಗೆ ಮೆಚ್ಚುಗೆ ನೀಡಿ ಅದು ನಿಮಗೆ ಇಷ್ಟವಾಯಿತು ಎಂದು ಲೇಖಕರಿಗೆ ತಿಳಿಸಬಹುದು ಮತ್ತು ನಂತರಕ್ಕಾಗಿ ಅದನ್ನು ಉಳಿಸಬಹುದು.",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.description.follow": {
+    "source": "With an account on Mastodon, you can follow {name} to receive their posts in your home feed.",
+    "message": "Mastodon ಖಾತೆಯಿದ್ದರೆ {name} ಅವರನ್ನು ಹಿಂಬಾಲಿಸಿ ಅವರ ಪೋಸ್ಟ್‌ಗಳನ್ನು ನಿಮ್ಮ ಮುಖಪುಟದ ಫೀಡ್‌ನಲ್ಲಿ ಪಡೆಯಬಹುದು.",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.description.reblog": {
+    "source": "With an account on Mastodon, you can boost this post to share it with your own followers.",
+    "message": "Mastodon ಖಾತೆಯಿದ್ದರೆ ಈ ಪೋಸ್ಟ್ ಅನ್ನು ನಿಮ್ಮ ಹಿಂಬಾಲಕರೊಂದಿಗೆ ಮರುಹಂಚಿಕೊಳ್ಳಬಹುದು.",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.description.reply": {
+    "source": "With an account on Mastodon, you can respond to this post.",
+    "message": "Mastodon ಖಾತೆಯಿದ್ದರೆ ಈ ಪೋಸ್ಟ್‌ಗೆ ಪ್ರತ್ಯುತ್ತರಿಸಬಹುದು.",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.other_server_instructions": {
+    "source": "Copy and paste this URL into the search field of your favourite Mastodon app or the web interface of your Mastodon server.",
+    "message": "ಈ URL ನಕಲಿಸಿ ನಿಮ್ಮ ಮೆಚ್ಚಿನ Mastodon ಆ್ಯಪ್ ಅಥವಾ ನಿಮ್ಮ Mastodon ಸರ್ವರ್‌ನ ವೆಬ್ ಇಂಟರ್‌ಫೇಸ್‌ನ ಹುಡುಕಾಟದ ಕ್ಷೇತ್ರದಲ್ಲಿ ಅಂಟಿಸಿ.",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.preamble": {
+    "source": "Since Mastodon is decentralized, you can use your existing account hosted by another Mastodon server or compatible platform if you don't have an account on this one.",
+    "message": "Mastodon ವಿಕೇಂದ್ರೀಕೃತವಾಗಿರುವುದರಿಂದ ಈ ಸರ್ವರ್‌ನಲ್ಲಿ ಖಾತೆ ಇಲ್ಲದಿದ್ದರೆ ಬೇರೆ Mastodon ಸರ್ವರ್ ಅಥವಾ ಹೊಂದಾಣಿಕೆಯ ವೇದಿಕೆಯಲ್ಲಿ ಈಗಾಗಲೇ ಇರುವ ನಿಮ್ಮ ಖಾತೆಯನ್ನು ಬಳಸಬಹುದು.",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.title.favourite": {
+    "source": "Favourite {name}'s post",
+    "message": "{name} ಅವರ ಪೋಸ್ಟ್‌ಗೆ ಮೆಚ್ಚುಗೆ ನೀಡಿ",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.title.follow": {
+    "source": "Follow {name}",
+    "message": "{name} ಅವರನ್ನು ಹಿಂಬಾಲಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.title.reblog": {
+    "source": "Boost {name}'s post",
+    "message": "{name} ಅವರ ಪೋಸ್ಟ್ ಮರುಹಂಚಿಕೊಳ್ಳಿ",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.title.reply": {
+    "source": "Reply to {name}'s post",
+    "message": "{name} ಅವರ ಪೋಸ್ಟ್‌ಗೆ ಪ್ರತ್ಯುತ್ತರಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "keyboard_shortcuts.direct": {
+    "source": "to open direct messages column",
+    "message": "ನೇರ ಸಂದೇಶಗಳ ಕಾಲಮ್ ತೆರೆಯಲು",
+    "reason": "Translate the historical wording."
+  },
+  "lightbox.compress": {
+    "source": "Compress image view box",
+    "message": "ಚಿತ್ರ ವೀಕ್ಷಣೆಯ ಪೆಟ್ಟಿಗೆಯನ್ನು ಕುಗ್ಗಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "lightbox.expand": {
+    "source": "Expand image view box",
+    "message": "ಚಿತ್ರ ವೀಕ್ಷಣೆಯ ಪೆಟ್ಟಿಗೆಯನ್ನು ವಿಸ್ತರಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "limited_account_hint.title": {
+    "source": "This profile has been hidden by the moderators of {domain}.",
+    "message": "ಈ ಪ್ರೊಫೈಲ್ ಅನ್ನು {domain} ನ ಮಾಡರೇಟರ್‌ಗಳು ಮರೆಮಾಡಿದ್ದಾರೆ.",
+    "reason": "Translate the historical wording."
+  },
+  "lists.account.add": {
+    "source": "Add to list",
+    "message": "ಪಟ್ಟಿಗೆ ಸೇರಿಸಿ",
+    "reason": "Match the translated wording used in Mastodon v4.7."
+  },
+  "lists.account.remove": {
+    "source": "Remove from list",
+    "message": "ಪಟ್ಟಿಯಿಂದ ತೆಗೆದುಹಾಕಿ",
+    "reason": "Translate the historical wording."
+  },
+  "lists.edit.submit": {
+    "source": "Change title",
+    "message": "ಶೀರ್ಷಿಕೆ ಬದಲಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "lists.new.create": {
+    "source": "Add list",
+    "message": "ಪಟ್ಟಿ ಸೇರಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "lists.new.title_placeholder": {
+    "source": "New list title",
+    "message": "ಹೊಸ ಪಟ್ಟಿಯ ಶೀರ್ಷಿಕೆ",
+    "reason": "Translate the historical wording."
+  },
+  "lists.replies_policy.title": {
+    "source": "Show replies to:",
+    "message": "ಇವರಿಗೆ ನೀಡಿದ ಪ್ರತ್ಯುತ್ತರಗಳನ್ನು ತೋರಿಸಿ:",
+    "reason": "Translate the historical wording."
+  },
+  "lists.search": {
+    "source": "Search among people you follow",
+    "message": "ನೀವು ಹಿಂಬಾಲಿಸುವವರಲ್ಲಿ ಹುಡುಕಿ",
+    "reason": "Translate the historical wording."
+  },
+  "lists.subheading": {
+    "source": "Your lists",
+    "message": "ನಿಮ್ಮ ಪಟ್ಟಿಗಳು",
+    "reason": "Translate the historical wording."
+  },
+  "loading_indicator.label": {
+    "source": "Loading...",
+    "message": "ಲೋಡ್ ಆಗುತ್ತಿದೆ…",
+    "reason": "Translate the historical wording."
+  },
+  "media_gallery.toggle_visible": {
+    "source": "{number, plural, one {Hide image} other {Hide images}}",
+    "message": "{number, plural, one {ಚಿತ್ರವನ್ನು ಮರೆಮಾಡಿ} other {ಚಿತ್ರಗಳನ್ನು ಮರೆಮಾಡಿ}}",
+    "reason": "Translate the historical wording."
+  },
+  "missing_indicator.label": {
+    "source": "Not found",
+    "message": "ಸಿಗಲಿಲ್ಲ",
+    "reason": "Translate the historical wording."
+  },
+  "missing_indicator.sublabel": {
+    "source": "This resource could not be found",
+    "message": "ಈ ಸಂಪನ್ಮೂಲ ಸಿಗಲಿಲ್ಲ",
+    "reason": "Translate the historical wording."
+  },
+  "mute_modal.duration": {
+    "source": "Duration",
+    "message": "ಅವಧಿ",
+    "reason": "Translate the historical wording."
+  },
+  "mute_modal.hide_notifications": {
+    "source": "Hide notifications from this user?",
+    "message": "ಈ ಬಳಕೆದಾರರ ಸೂಚನೆಗಳನ್ನು ಮರೆಮಾಡಬೇಕೇ?",
+    "reason": "Translate the historical wording."
+  },
+  "mute_modal.indefinite": {
+    "source": "Indefinite",
+    "message": "ಅನಿರ್ದಿಷ್ಟ ಅವಧಿ",
+    "reason": "Translate the historical wording."
+  },
+  "navigation_bar.community_timeline": {
+    "source": "Local timeline",
+    "message": "ಸ್ಥಳೀಯ ಕಾಲಕ್ರಮ",
+    "reason": "Match the translated wording used in Mastodon v4.7."
+  },
+  "navigation_bar.direct": {
+    "source": "Direct messages",
+    "message": "ನೇರ ಸಂದೇಶಗಳು",
+    "reason": "Translate the historical wording."
+  },
+  "navigation_bar.discover": {
+    "source": "Discover",
+    "message": "ಅನ್ವೇಷಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "navigation_bar.edit_profile": {
+    "source": "Edit profile",
+    "message": "ಪ್ರೊಫೈಲ್ ಸಂಪಾದಿಸಿ",
+    "reason": "Match the translated wording used in Mastodon v4.7."
+  },
+  "navigation_bar.explore": {
+    "source": "Explore",
+    "message": "ಅನ್ವೇಷಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "navigation_bar.favourites": {
+    "source": "Favourites",
+    "message": "ಮೆಚ್ಚಿನ ಪೋಸ್ಟ್‌ಗಳು",
+    "reason": "Translate the historical wording."
+  },
+  "navigation_bar.personal": {
+    "source": "Personal",
+    "message": "ವೈಯಕ್ತಿಕ",
+    "reason": "Translate the historical wording."
+  },
+  "navigation_bar.public_timeline": {
+    "source": "Federated timeline",
+    "message": "ಫೆಡರೇಟೆಡ್ ಕಾಲಕ್ರಮ",
+    "reason": "Match the translated wording used in Mastodon v4.7."
+  },
+  "navigation_bar.security": {
+    "source": "Security",
+    "message": "ಭದ್ರತೆ",
+    "reason": "Translate the historical wording."
+  },
+  "not_signed_in_indicator.not_signed_in": {
+    "source": "You need to sign in to access this resource.",
+    "message": "ಈ ಸಂಪನ್ಮೂಲವನ್ನು ಪ್ರವೇಶಿಸಲು ಸೈನ್ ಇನ್ ಮಾಡಬೇಕು.",
+    "reason": "Translate the historical wording."
+  },
+  "notification.mention": {
+    "source": "{name} mentioned you",
+    "message": "{name} ನಿಮ್ಮನ್ನು ಪ್ರಸ್ತಾಪಿಸಿದ್ದಾರೆ",
+    "reason": "Match the translated wording used in Mastodon v4.7."
+  },
+  "notification.poll": {
+    "source": "A poll you have voted in has ended",
+    "message": "ನೀವು ಮತ ನೀಡಿದ ಸಮೀಕ್ಷೆ ಮುಕ್ತಾಯಗೊಂಡಿದೆ",
+    "reason": "Translate the historical wording."
+  },
+  "notifications.column_settings.favourite": {
+    "source": "Favourites:",
+    "message": "ಮೆಚ್ಚುಗೆಗಳು:",
+    "reason": "Translate the historical wording."
+  },
+  "notifications.column_settings.filter_bar.show_bar": {
+    "source": "Show filter bar",
+    "message": "ಫಿಲ್ಟರ್ ಪಟ್ಟಿಯನ್ನು ತೋರಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "notifications.filter.favourites": {
+    "source": "Favourites",
+    "message": "ಮೆಚ್ಚುಗೆಗಳು",
+    "reason": "Translate the historical wording."
+  },
+  "privacy.public.long": {
+    "source": "Visible for all",
+    "message": "ಎಲ್ಲರಿಗೂ ಕಾಣುತ್ತದೆ",
+    "reason": "Translate the historical wording."
+  },
+  "privacy.unlisted.long": {
+    "source": "Visible for all, but opted-out of discovery features",
+    "message": "ಎಲ್ಲರಿಗೂ ಕಾಣುತ್ತದೆ, ಆದರೆ ಅನ್ವೇಷಣೆಯ ವೈಶಿಷ್ಟ್ಯಗಳಲ್ಲಿ ಕಾಣುವುದಿಲ್ಲ",
+    "reason": "Translate the historical wording."
+  },
+  "privacy.unlisted.short": {
+    "source": "Unlisted",
+    "message": "ಪಟ್ಟಿಯಲ್ಲಿ ಕಾಣುವುದಿಲ್ಲ",
+    "reason": "Match the translated wording used in Mastodon v4.7."
+  },
+  "regeneration_indicator.label": {
+    "source": "Loading…",
+    "message": "ಲೋಡ್ ಆಗುತ್ತಿದೆ…",
+    "reason": "Match the translated wording used in Mastodon v4.7."
+  },
+  "regeneration_indicator.sublabel": {
+    "source": "Your home feed is being prepared!",
+    "message": "ನಿಮ್ಮ ಮುಖಪುಟದ ಫೀಡ್ ಸಿದ್ಧವಾಗುತ್ತಿದೆ!",
+    "reason": "Translate the historical wording."
+  },
+  "report.category.title": {
+    "source": "Tell us what's going on with this {type}",
+    "message": "ಈ {type} ಕುರಿತು ಏನಾಗುತ್ತಿದೆ ಎಂದು ನಮಗೆ ತಿಳಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "report.category.title_account": {
+    "source": "profile",
+    "message": "ಪ್ರೊಫೈಲ್",
+    "reason": "Translate the historical wording."
+  },
+  "report.category.title_status": {
+    "source": "post",
+    "message": "ಪೋಸ್ಟ್",
+    "reason": "Translate the historical wording."
+  },
+  "search_popout.search_format": {
+    "source": "Advanced search format",
+    "message": "ಸುಧಾರಿತ ಹುಡುಕಾಟದ ಸ್ವರೂಪ",
+    "reason": "Translate the historical wording."
+  },
+  "search_popout.tips.hashtag": {
+    "source": "hashtag",
+    "message": "ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್",
+    "reason": "Translate the historical wording."
+  },
+  "search_popout.tips.text": {
+    "source": "Simple text returns matching display names, usernames and hashtags",
+    "message": "ಸರಳ ಪಠ್ಯದಿಂದ ಹೊಂದುವ ಪ್ರದರ್ಶನ ಹೆಸರುಗಳು, ಬಳಕೆದಾರ ಹೆಸರುಗಳು ಮತ್ತು ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್‌ಗಳನ್ನು ಹುಡುಕಬಹುದು",
+    "reason": "Translate the historical wording."
+  },
+  "search_popout.tips.user": {
+    "source": "user",
+    "message": "ಬಳಕೆದಾರರು",
+    "reason": "Match the translated wording used in Mastodon v4.7."
+  },
+  "search_results.accounts": {
+    "source": "People",
+    "message": "ಜನರು",
+    "reason": "Match the translated wording used in Mastodon v4.7."
+  },
+  "search_results.nothing_found": {
+    "source": "Could not find anything for these search terms",
+    "message": "ಈ ಹುಡುಕಾಟದ ಪದಗಳಿಗೆ ಏನೂ ಸಿಗಲಿಲ್ಲ",
+    "reason": "Translate the historical wording."
+  },
+  "search_results.title": {
+    "source": "Search for {q}",
+    "message": "{q} ಗಾಗಿ ಹುಡುಕಿ",
+    "reason": "Translate the historical wording."
+  },
+  "search_results.total": {
+    "source": "{count, number} {count, plural, one {result} other {results}}",
+    "message": "{count, number} {count, plural, one {ಫಲಿತಾಂಶ} other {ಫಲಿತಾಂಶಗಳು}}",
+    "reason": "Translate the historical wording."
+  },
+  "server_banner.introduction": {
+    "source": "{domain} is part of the decentralized social network powered by {mastodon}.",
+    "message": "{domain} ಎಂಬುದು {mastodon} ಆಧಾರಿತ ವಿಕೇಂದ್ರೀಕೃತ ಸಾಮಾಜಿಕ ಜಾಲದ ಭಾಗವಾಗಿದೆ.",
+    "reason": "Translate the historical wording."
+  },
+  "server_banner.learn_more": {
+    "source": "Learn more",
+    "message": "ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ",
+    "reason": "Match the translated wording used in Mastodon v4.7."
+  },
+  "sign_in_banner.sign_in": {
+    "source": "Sign in",
+    "message": "ಸೈನ್ ಇನ್ ಮಾಡಿ",
+    "reason": "Translate the historical wording."
+  },
+  "sign_in_banner.text": {
+    "source": "Sign in to follow profiles or hashtags, favourite, share and reply to posts, or interact from your account on a different server.",
+    "message": "ಪ್ರೊಫೈಲ್‌ಗಳು ಅಥವಾ ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್‌ಗಳನ್ನು ಹಿಂಬಾಲಿಸಲು, ಪೋಸ್ಟ್‌ಗಳಿಗೆ ಮೆಚ್ಚುಗೆ ನೀಡಲು, ಹಂಚಿಕೊಳ್ಳಲು ಮತ್ತು ಪ್ರತ್ಯುತ್ತರಿಸಲು ಸೈನ್ ಇನ್ ಮಾಡಿ. ಅಥವಾ ಬೇರೆ ಸರ್ವರ್‌ನಲ್ಲಿರುವ ನಿಮ್ಮ ಖಾತೆಯಿಂದ ಸಂವಹನ ನಡೆಸಿ.",
+    "reason": "Translate the historical wording."
+  },
+  "status.direct": {
+    "source": "Direct message @{name}",
+    "message": "@{name} ಅವರಿಗೆ ನೇರ ಸಂದೇಶ ಕಳುಹಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "status.edited": {
+    "source": "Edited {date}",
+    "message": "{date} ರಂದು ಸಂಪಾದಿಸಲಾಗಿದೆ",
+    "reason": "Translate the historical wording."
+  },
+  "status.embed": {
+    "source": "Embed",
+    "message": "ಅಳವಡಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "status.favourite": {
+    "source": "Favourite",
+    "message": "ಮೆಚ್ಚುಗೆ ನೀಡಿ",
+    "reason": "Translate the historical wording."
+  },
+  "status.filtered": {
+    "source": "Filtered",
+    "message": "ಫಿಲ್ಟರ್ ಮಾಡಲಾಗಿದೆ",
+    "reason": "Translate the historical wording."
+  },
+  "status.hide": {
+    "source": "Hide toot",
+    "message": "ಟೂಟ್ ಮರೆಮಾಡಿ",
+    "reason": "Translate the historical wording."
+  },
+  "status.reblog_private": {
+    "source": "Boost with original visibility",
+    "message": "ಮೂಲ ಗೋಚರತೆಯೊಂದಿಗೆ ಮರುಹಂಚಿಕೊಳ್ಳಿ",
+    "reason": "Translate the historical wording."
+  },
+  "status.show_filter_reason": {
+    "source": "Show anyway",
+    "message": "ಹೇಗಾದರೂ ತೋರಿಸಿ",
+    "reason": "Match the translated wording used in Mastodon v4.7."
+  },
+  "status.show_less": {
+    "source": "Show less",
+    "message": "ಕಡಿಮೆ ತೋರಿಸಿ",
+    "reason": "Match the translated wording used in Mastodon v4.7."
+  },
+  "status.show_more": {
+    "source": "Show more",
+    "message": "ಇನ್ನಷ್ಟು ತೋರಿಸಿ",
+    "reason": "Match the translated wording used in Mastodon v4.7."
+  },
+  "status.uncached_media_warning": {
+    "source": "Not available",
+    "message": "ಲಭ್ಯವಿಲ್ಲ",
+    "reason": "Translate the historical wording."
+  },
+  "suggestions.dismiss": {
+    "source": "Dismiss suggestion",
+    "message": "ಸಲಹೆಯನ್ನು ಮುಚ್ಚಿ",
+    "reason": "Translate the historical wording."
+  },
+  "suggestions.header": {
+    "source": "You might be interested in…",
+    "message": "ಇವು ನಿಮಗೆ ಆಸಕ್ತಿಕರವಾಗಿರಬಹುದು…",
+    "reason": "Translate the historical wording."
+  },
+  "tabs_bar.federated_timeline": {
+    "source": "Federated",
+    "message": "ಫೆಡರೇಟೆಡ್",
+    "reason": "Translate the historical wording."
+  },
+  "tabs_bar.local_timeline": {
+    "source": "Local",
+    "message": "ಸ್ಥಳೀಯ",
+    "reason": "Translate the historical wording."
+  },
+  "timeline_hint.remote_resource_not_displayed": {
+    "source": "{resource} from other servers are not displayed.",
+    "message": "ಇತರ ಸರ್ವರ್‌ಗಳ {resource} ಅನ್ನು ತೋರಿಸಲಾಗುವುದಿಲ್ಲ.",
+    "reason": "Translate the historical wording."
+  },
+  "timeline_hint.resources.followers": {
+    "source": "Followers",
+    "message": "ಹಿಂಬಾಲಕರು",
+    "reason": "Match the translated wording used in Mastodon v4.7."
+  },
+  "timeline_hint.resources.follows": {
+    "source": "Follows",
+    "message": "ಹಿಂಬಾಲಿಸುವಿಕೆ",
+    "reason": "Match the translated wording used in Mastodon v4.7."
+  },
+  "upload_form.audio_description": {
+    "source": "Describe for people with hearing loss",
+    "message": "ಶ್ರವಣದೋಷ ಇರುವವರಿಗೆ ವಿವರಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "upload_form.description": {
+    "source": "Describe for the visually impaired",
+    "message": "ದೃಷ್ಟಿದೋಷ ಇರುವವರಿಗೆ ವಿವರಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "upload_form.description_missing": {
+    "source": "No description added",
+    "message": "ಯಾವುದೇ ವಿವರಣೆ ಸೇರಿಸಿಲ್ಲ",
+    "reason": "Translate the historical wording."
+  },
+  "upload_form.thumbnail": {
+    "source": "Change thumbnail",
+    "message": "ಥಂಬ್‌ನೇಲ್ ಬದಲಿಸಿ",
+    "reason": "Match the translated wording used in Mastodon v4.7."
+  },
+  "upload_form.undo": {
+    "source": "Delete",
+    "message": "ಅಳಿಸಿ",
+    "reason": "Match the translated wording used in Mastodon v4.7."
+  },
+  "upload_form.video_description": {
+    "source": "Describe for people with hearing loss or visual impairment",
+    "message": "ಶ್ರವಣದೋಷ ಅಥವಾ ದೃಷ್ಟಿದೋಷ ಇರುವವರಿಗೆ ವಿವರಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "upload_modal.analyzing_picture": {
+    "source": "Analyzing picture…",
+    "message": "ಚಿತ್ರವನ್ನು ವಿಶ್ಲೇಷಿಸಲಾಗುತ್ತಿದೆ…",
+    "reason": "Translate the historical wording."
+  },
+  "upload_modal.apply": {
+    "source": "Apply",
+    "message": "ಅನ್ವಯಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "upload_modal.applying": {
+    "source": "Applying…",
+    "message": "ಅನ್ವಯಿಸಲಾಗುತ್ತಿದೆ…",
+    "reason": "Translate the historical wording."
+  },
+  "upload_modal.choose_image": {
+    "source": "Choose image",
+    "message": "ಚಿತ್ರವನ್ನು ಆರಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "upload_modal.description_placeholder": {
+    "source": "A quick brown fox jumps over the lazy dog",
+    "message": "ಚುರುಕಾದ ಕಂದು ನರಿ ಸೋಮಾರಿ ನಾಯಿಯ ಮೇಲೆ ಹಾರುತ್ತದೆ",
+    "reason": "Translate the historical wording."
+  },
+  "upload_modal.detect_text": {
+    "source": "Detect text from picture",
+    "message": "ಚಿತ್ರದಲ್ಲಿರುವ ಪಠ್ಯವನ್ನು ಗುರುತಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "upload_modal.edit_media": {
+    "source": "Edit media",
+    "message": "ಮಾಧ್ಯಮ ಸಂಪಾದಿಸಿ",
+    "reason": "Translate the historical wording."
+  },
+  "upload_modal.hint": {
+    "source": "Click or drag the circle on the preview to choose the focal point which will always be in view on all thumbnails.",
+    "message": "ಎಲ್ಲ ಥಂಬ್‌ನೇಲ್‌ಗಳಲ್ಲೂ ಕಾಣಬೇಕಾದ ಕೇಂದ್ರೀಕರಣ ಬಿಂದುವನ್ನು ಆಯ್ಕೆ ಮಾಡಲು ಪೂರ್ವವೀಕ್ಷಣೆಯ ವೃತ್ತವನ್ನು ಕ್ಲಿಕ್ ಮಾಡಿ ಅಥವಾ ಎಳೆಯಿರಿ.",
+    "reason": "Translate the historical wording."
+  },
+  "upload_modal.preparing_ocr": {
+    "source": "Preparing OCR…",
+    "message": "ಅಕ್ಷರ ಗುರುತಿಸುವಿಕೆಯನ್ನು ಸಿದ್ಧಪಡಿಸಲಾಗುತ್ತಿದೆ…",
+    "reason": "Translate the historical wording."
+  },
+  "upload_modal.preview_label": {
+    "source": "Preview ({ratio})",
+    "message": "ಪೂರ್ವವೀಕ್ಷಣೆ ({ratio})",
+    "reason": "Translate the historical wording."
+  },
+  "video.mute": {
+    "source": "Mute sound",
+    "message": "ಧ್ವನಿ ಆಫ್ ಮಾಡಿ",
+    "reason": "Translate the historical wording."
+  },
+  "video.unmute": {
+    "source": "Unmute sound",
+    "message": "ಧ್ವನಿ ಆನ್ ಮಾಡಿ",
+    "reason": "Translate the historical wording."
+  }
+}

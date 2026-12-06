@@ -1,0 +1,98 @@
+{
+  "account.filters.boosts_toggle": {
+    "source": "Show boosts",
+    "message": "Прикажи бустирања"
+  },
+  "account.filters.replies_toggle": {
+    "source": "Show replies",
+    "message": "Прикажи одговори"
+  },
+  "account.follows_you": {
+    "source": "Follows you",
+    "message": "Те следи тебе"
+  },
+  "account.node_modal.edit_title": {
+    "source": "Edit personal note",
+    "message": "Измени лична забелешка"
+  },
+  "account.node_modal.title": {
+    "source": "Add a personal note",
+    "message": "Додај лична забелешка"
+  },
+  "collections.collection_language": {
+    "source": "Language",
+    "message": "Јазик"
+  },
+  "collections.new_collection": {
+    "source": "New collection",
+    "message": "Нова колекција"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "Контакт:"
+  },
+  "learn_more_link.learn_more": {
+    "source": "Learn more",
+    "message": "Научи повеќе"
+  },
+  "lists.search": {
+    "source": "Search",
+    "message": "Барај"
+  },
+  "navigation_bar.blocks": {
+    "source": "Blocked users",
+    "message": "Блокирани корисници"
+  },
+  "navigation_bar.collections": {
+    "source": "Collections",
+    "message": "Колекции"
+  },
+  "navigation_bar.search": {
+    "source": "Search",
+    "message": "Барај"
+  },
+  "notification.moderation-warning.learn_more": {
+    "source": "Learn more",
+    "message": "Научи повеќе"
+  },
+  "notification.relationships_severance_event.learn_more": {
+    "source": "Learn more",
+    "message": "Научи повеќе"
+  },
+  "notifications.filter.collections": {
+    "source": "Collections",
+    "message": "Колекции"
+  },
+  "onboarding.follows.search": {
+    "source": "Search",
+    "message": "Барај"
+  },
+  "search_results.accounts": {
+    "source": "Profiles",
+    "message": "Профили"
+  },
+  "search_results.collections": {
+    "source": "Collections",
+    "message": "Колекции"
+  },
+  "status.block": {
+    "source": "Block @{name}",
+    "message": "Блокирај @{name}"
+  },
+  "status.mention": {
+    "source": "Mention @{name}",
+    "message": "Спомни @{name}"
+  },
+  "status.mute": {
+    "source": "Mute @{name}",
+    "message": "Зачути го @{name}"
+  },
+  "status.report": {
+    "source": "Report @{name}",
+    "message": "Пријави @{name}"
+  },
+  "tabs_bar.search": {
+    "source": "Search",
+    "message": "Барај"
+  }
+}

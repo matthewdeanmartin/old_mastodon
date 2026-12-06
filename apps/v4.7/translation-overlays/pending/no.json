@@ -1,0 +1,98 @@
+{
+  "account_edit.profile_tab.show_media_replies.title": {
+    "source": "Include replies on ‘Media’ tab",
+    "message": "Ta med svar på «Medier»-fanen"
+  },
+  "account_edit.profile_tab.show_relations.title": {
+    "source": "Show ‘Followers’ and ‘Following’",
+    "message": "Vis «Følgere» og «Følger»"
+  },
+  "account_edit.profile_tab.subtitle": {
+    "source": "Customize how your profile is displayed.",
+    "message": "Tilpass hvordan profilen din vises."
+  },
+  "account_edit.upload_modal.title_add.header": {
+    "source": "Add cover photo",
+    "message": "Legg til forsidebilde"
+  },
+  "account_edit.upload_modal.title_replace.header": {
+    "source": "Replace cover photo",
+    "message": "Bytt forsidebilde"
+  },
+  "block_modal.they_cant_see_posts": {
+    "source": "They can't see your content and you won't see theirs.",
+    "message": "De kan ikke se innholdet ditt, og du vil ikke se deres."
+  },
+  "block_modal.you_wont_see_mentions": {
+    "source": "You won't see posts from others that mention them.",
+    "message": "Du vil ikke se innlegg fra andre som nevner dem."
+  },
+  "confirmations.hide_featured_tab.confirm": {
+    "source": "Hide tab",
+    "message": "Skjul fanen"
+  },
+  "report.submission_error": {
+    "source": "Report could not be submitted",
+    "message": "Kunne ikke sende inn rapporten"
+  },
+  "status.cannot_edit": {
+    "source": "You are not allowed to edit this post",
+    "message": "Du har ikke tillatelse til å redigere dette innlegget"
+  },
+  "skip_links.skip_to_navigation": {
+    "source": "Skip to main navigation",
+    "message": "Hopp til hovednavigasjonen"
+  },
+  "account_edit.verified_modal.invisible_link.summary": {
+    "source": "How do I make the link invisible?",
+    "message": "Hvordan gjør jeg lenken usynlig?"
+  },
+  "account_edit.verified_modal.step2.header": {
+    "source": "Add your website as a custom field",
+    "message": "Legg til nettstedet ditt som et egendefinert felt"
+  },
+  "account_edit.verified_modal.title": {
+    "source": "How to add a verified link",
+    "message": "Slik legger du til en bekreftet lenke"
+  },
+  "confirmations.delete_collection.confirm": {
+    "source": "Delete",
+    "message": "Slett"
+  },
+  "confirmations.delete_collection.message": {
+    "source": "This action cannot be undone.",
+    "message": "Denne handlingen kan ikke angres."
+  },
+  "confirmations.delete_collection.title": {
+    "source": "Delete \"{name}\"?",
+    "message": "Slette «{name}»?"
+  },
+  "confirmations.hide_featured_tab.title": {
+    "source": "Hide \"Featured\" tab?",
+    "message": "Skjule fanen «Fremhevet»?"
+  },
+  "empty_column.collections": {
+    "source": "{acct} has not created any collections yet.",
+    "message": "{acct} har ikke opprettet noen samlinger ennå."
+  },
+  "empty_column.collections_self": {
+    "source": "You have not created any collections yet.",
+    "message": "Du har ikke opprettet noen samlinger ennå."
+  },
+  "report.submission_error_details": {
+    "source": "Please check your network connection and try again later.",
+    "message": "Sjekk nettverkstilkoblingen din og prøv igjen senere."
+  },
+  "report.category.title_account": {
+    "source": "Tell us what's going on with this profile",
+    "message": "Fortell oss hva som er problemet med denne profilen"
+  },
+  "report.category.title_collection": {
+    "source": "Tell us what's going on with this collection",
+    "message": "Fortell oss hva som er problemet med denne samlingen"
+  },
+  "report.category.title_status": {
+    "source": "Tell us what's going on with this post",
+    "message": "Fortell oss hva som er problemet med dette innlegget"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "account.badges.blocked": {
+    "source": "Blocked",
+    "message": "Dingied"
+  },
+  "account.badges.muted": {
+    "source": "Muted",
+    "message": "Whesht"
+  },
+  "account.filters.boosts_toggle": {
+    "source": "Show boosts",
+    "message": "Shaw boosts"
+  },
+  "account.filters.replies_toggle": {
+    "source": "Show replies",
+    "message": "Shaw replies"
+  },
+  "account.requested_follow": {
+    "source": "{name} has requested to follow you",
+    "message": "{name} is wantin tae follae ye"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "Shaire"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "Contack:"
+  },
+  "learn_more_link.learn_more": {
+    "source": "Learn more",
+    "message": "Lairn mair"
+  },
+  "lists.search": {
+    "source": "Search",
+    "message": "Seirch"
+  },
+  "notification.moderation-warning.learn_more": {
+    "source": "Learn more",
+    "message": "Lairn mair"
+  },
+  "notification.relationships_severance_event.learn_more": {
+    "source": "Learn more",
+    "message": "Lairn mair"
+  },
+  "onboarding.follows.search": {
+    "source": "Search",
+    "message": "Seirch"
+  },
+  "tabs_bar.search": {
+    "source": "Search",
+    "message": "Seirch"
+  }
+}

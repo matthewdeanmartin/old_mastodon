@@ -1,0 +1,74 @@
+{
+  "account.badges.blocked": {
+    "source": "Blocked",
+    "message": "Блокиран"
+  },
+  "account.featured.accounts": {
+    "source": "Profiles",
+    "message": "Профили"
+  },
+  "account.filters.boosts_toggle": {
+    "source": "Show boosts",
+    "message": "Прикажи подржавања"
+  },
+  "account.filters.replies_toggle": {
+    "source": "Show replies",
+    "message": "Прикажи одговоре"
+  },
+  "account.follow_back_short": {
+    "source": "Follow back",
+    "message": "Узврати праћење"
+  },
+  "account.follows_you": {
+    "source": "Follows you",
+    "message": "Прати Вас"
+  },
+  "account_edit.bio.title": {
+    "source": "Bio",
+    "message": "Биографија"
+  },
+  "account_edit.display_name.title": {
+    "source": "Display name",
+    "message": "Име за приказ"
+  },
+  "collections.detail.sensitive_content": {
+    "source": "Sensitive content",
+    "message": "Осетљив садржај"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "Подели"
+  },
+  "column.edit_list": {
+    "source": "Edit list",
+    "message": "Уреди листу"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "Контакт:"
+  },
+  "learn_more_link.learn_more": {
+    "source": "Learn more",
+    "message": "Сазнајте више"
+  },
+  "lists.search": {
+    "source": "Search",
+    "message": "Претрага"
+  },
+  "notification.label.private_mention": {
+    "source": "Private mention",
+    "message": "Приватно помињање"
+  },
+  "onboarding.follows.search": {
+    "source": "Search",
+    "message": "Претрага"
+  },
+  "privacy.direct.short": {
+    "source": "Private mention",
+    "message": "Приватно помињање"
+  },
+  "tabs_bar.search": {
+    "source": "Search",
+    "message": "Претрага"
+  }
+}

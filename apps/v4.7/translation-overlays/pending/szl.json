@@ -1,0 +1,26 @@
+{
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "Kōntakt:"
+  },
+  "navigation_bar.favourites": {
+    "source": "Favorites",
+    "message": "Spamiyntane"
+  },
+  "navigation_bar.followed_tags": {
+    "source": "Followed hashtags",
+    "message": "Torowane etykety"
+  },
+  "search_results.hashtags": {
+    "source": "Hashtags",
+    "message": "Etykety"
+  },
+  "status.block": {
+    "source": "Block @{name}",
+    "message": "Zablokuj @{name}"
+  },
+  "status.mute": {
+    "source": "Mute @{name}",
+    "message": "Wycisz @{name}"
+  }
+}

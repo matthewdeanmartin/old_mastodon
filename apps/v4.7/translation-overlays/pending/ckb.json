@@ -1,0 +1,78 @@
+{
+  "account.badges.blocked": {
+    "source": "Blocked",
+    "message": "بلۆککرا"
+  },
+  "account.badges.muted": {
+    "source": "Muted",
+    "message": "بێ دەنگ"
+  },
+  "account.featured.accounts": {
+    "source": "Profiles",
+    "message": "پرۆفایلەکان"
+  },
+  "account.filters.boosts_toggle": {
+    "source": "Show boosts",
+    "message": "پیشاندانی بەهێزکردن"
+  },
+  "account.filters.replies_toggle": {
+    "source": "Show replies",
+    "message": "وەڵامدانەوەکان پیشان بدە"
+  },
+  "account.follow_back_short": {
+    "source": "Follow back",
+    "message": "فۆڵۆو بکەنەوە"
+  },
+  "collections.detail.sensitive_content": {
+    "source": "Sensitive content",
+    "message": "ناوەڕۆکی هەستیار"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "هاوبەشی بکە"
+  },
+  "column.edit_list": {
+    "source": "Edit list",
+    "message": "دەستکاری لیست"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "پەیوەندی کردن:"
+  },
+  "learn_more_link.learn_more": {
+    "source": "Learn more",
+    "message": "زیاتر فێربه"
+  },
+  "navigation_bar.favourites": {
+    "source": "Favorites",
+    "message": "دڵخوازەکان"
+  },
+  "notification.label.private_mention": {
+    "source": "Private mention",
+    "message": "ئاماژەی تایبەت"
+  },
+  "notification.moderation-warning.learn_more": {
+    "source": "Learn more",
+    "message": "زیاتر فێربه"
+  },
+  "notification.relationships_severance_event.learn_more": {
+    "source": "Learn more",
+    "message": "زیاتر فێربه"
+  },
+  "notifications.column_settings.filter_bar.advanced": {
+    "source": "Display all categories",
+    "message": "هەموو پۆلەکان پیشان بدە"
+  },
+  "notifications.column_settings.filter_bar.category": {
+    "source": "Quick filter bar",
+    "message": "شریتی پاڵێوەری خێرا"
+  },
+  "privacy.direct.short": {
+    "source": "Private mention",
+    "message": "ئاماژەی تایبەت"
+  },
+  "tabs_bar.search": {
+    "source": "Search",
+    "message": "بگەڕێ"
+  }
+}

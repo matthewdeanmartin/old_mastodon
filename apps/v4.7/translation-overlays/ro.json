@@ -1,0 +1,3354 @@
+{
+  "about.contact": {
+    "source": "Contact:",
+    "message": "Contact:"
+  },
+  "about.disclaimer": {
+    "source": "Mastodon is free, open-source software, and a trademark of Mastodon GmbH.",
+    "message": "Mastodon este un program liber și cu sursă deschisă, precum și o marcă comercială a Mastodon GmbH."
+  },
+  "account.badges.admin": {
+    "source": "Admin",
+    "message": "Administrator"
+  },
+  "account.familiar_followers_many": {
+    "source": "Followed by {name1}, {name2}, and {othersCount, plural, one {one other you know} other {# others you know}}",
+    "message": "Urmărit de {name1}, {name2} și încă {othersCount, plural, one {o persoană pe care o cunoști} few {# persoane pe care le cunoști} other {# de persoane pe care le cunoști}}"
+  },
+  "account.familiar_followers_one": {
+    "source": "Followed by {name1}",
+    "message": "Urmărit de {name1}"
+  },
+  "account.familiar_followers_two": {
+    "source": "Followed by {name1} and {name2}",
+    "message": "Urmărit de {name1} și {name2}"
+  },
+  "account.featured": {
+    "source": "Featured",
+    "message": "Evidențiate"
+  },
+  "account.featured.accounts": {
+    "source": "Profiles",
+    "message": "Profiluri"
+  },
+  "account.featured.collections": {
+    "source": "Collections",
+    "message": "Colecții"
+  },
+  "account.featured.new_collection": {
+    "source": "New collection",
+    "message": "Colecție nouă"
+  },
+  "account.field_overflow": {
+    "source": "Show full content",
+    "message": "Afișează conținutul complet"
+  },
+  "account.filters.all": {
+    "source": "All activity",
+    "message": "Toată activitatea"
+  },
+  "account.filters.boosts_toggle": {
+    "source": "Show boosts",
+    "message": "Afișează distribuirile"
+  },
+  "account.filters.posts_boosts": {
+    "source": "Posts and boosts",
+    "message": "Postări și redistribuiri"
+  },
+  "account.filters.posts_only": {
+    "source": "Posts",
+    "message": "Postări"
+  },
+  "account.filters.posts_replies": {
+    "source": "Posts and replies",
+    "message": "Postări și răspunsuri"
+  },
+  "account.filters.replies_toggle": {
+    "source": "Show replies",
+    "message": "Afișează răspunsurile"
+  },
+  "account.follow_back_short": {
+    "source": "Follow back",
+    "message": "Urmăreşte înapoi"
+  },
+  "account.follow_request": {
+    "source": "Request to follow",
+    "message": "Cere să urmărești contul"
+  },
+  "account.follow_request_cancel": {
+    "source": "Cancel request",
+    "message": "Anulează cererea"
+  },
+  "account.follow_request_cancel_short": {
+    "source": "Cancel",
+    "message": "Anulează"
+  },
+  "account.follow_request_short": {
+    "source": "Request",
+    "message": "Cere"
+  },
+  "account.followers_you_know_counter": {
+    "source": "{counter} you know",
+    "message": "{counter} pe care îi cunoști"
+  },
+  "account.follows_you": {
+    "source": "Follows you",
+    "message": "Este abonat la tine"
+  },
+  "account.hame.invalid_handle": {
+    "source": "Handle unavailable",
+    "message": "Identificator indisponibil"
+  },
+  "account.join_modal.day": {
+    "source": "Day",
+    "message": "Zi"
+  },
+  "account.join_modal.me": {
+    "source": "You joined {server} on",
+    "message": "Te-ai alăturat serverului {server} la data de"
+  },
+  "account.join_modal.me_anniversary": {
+    "source": "Happy Fediversary! You joined {server} on",
+    "message": "La mulți ani în fedivers! Te-ai alăturat serverului {server} la data de"
+  },
+  "account.join_modal.me_today": {
+    "source": "It’s your first day on {server}!",
+    "message": "Este prima ta zi pe {server}!"
+  },
+  "account.join_modal.other": {
+    "source": "{name} joined {server} on",
+    "message": "{name} s-a alăturat serverului {server} la data de"
+  },
+  "account.join_modal.other_today": {
+    "source": "It’s {name}’s first day on {server}!",
+    "message": "Este prima zi a lui {name} pe {server}!"
+  },
+  "account.join_modal.share.celebrate": {
+    "source": "Share a celebratory post",
+    "message": "Distribuie o postare aniversară"
+  },
+  "account.join_modal.share.intro": {
+    "source": "Share an intro post",
+    "message": "Distribuie o postare de prezentare"
+  },
+  "account.join_modal.share.welcome": {
+    "source": "Share a welcome post",
+    "message": "Distribuie o postare de bun venit"
+  },
+  "account.join_modal.years": {
+    "source": "{number, plural, one {year} other {years}}",
+    "message": "{number, plural, one {an} other {ani}}"
+  },
+  "account.last_active": {
+    "source": "Last active",
+    "message": "Ultima activitate"
+  },
+  "account.media": {
+    "source": "Media",
+    "message": "Media"
+  },
+  "account.menu.add_to_collection": {
+    "source": "Add to collection…",
+    "message": "Adaugă la o colecție…"
+  },
+  "account.menu.add_to_list": {
+    "source": "Add to list…",
+    "message": "Adaugă la o listă…"
+  },
+  "account.menu.block": {
+    "source": "Block account",
+    "message": "Blochează contul"
+  },
+  "account.menu.block_domain": {
+    "source": "Block {domain}",
+    "message": "Blochează {domain}"
+  },
+  "account.menu.copied": {
+    "source": "Copied account link to clipboard",
+    "message": "Linkul contului a fost copiat în clipboard"
+  },
+  "account.menu.copy": {
+    "source": "Copy link",
+    "message": "Copiază linkul"
+  },
+  "account.menu.direct": {
+    "source": "Privately mention",
+    "message": "Menționează în privat"
+  },
+  "account.menu.hide_reblogs": {
+    "source": "Hide boosts in timeline",
+    "message": "Ascunde redistribuirile din flux"
+  },
+  "account.menu.mention": {
+    "source": "Mention",
+    "message": "Menționează"
+  },
+  "account.menu.mute": {
+    "source": "Mute account",
+    "message": "Treci contul pe silențios"
+  },
+  "account.menu.note.description": {
+    "source": "Visible only to you",
+    "message": "Vizibilă doar pentru tine"
+  },
+  "account.menu.open_original_page": {
+    "source": "View on {domain}",
+    "message": "Vezi pe {domain}"
+  },
+  "account.menu.open_original_page_no_domain": {
+    "source": "View on original server",
+    "message": "Vezi pe serverul original"
+  },
+  "account.menu.remove_follower": {
+    "source": "Remove follower",
+    "message": "Elimină urmăritorul"
+  },
+  "account.menu.report": {
+    "source": "Report account",
+    "message": "Raportează contul"
+  },
+  "account.menu.share": {
+    "source": "Share…",
+    "message": "Distribuie…"
+  },
+  "account.menu.show_reblogs": {
+    "source": "Show boosts in timeline",
+    "message": "Afișează redistribuirile în flux"
+  },
+  "account.menu.unblock": {
+    "source": "Unblock account",
+    "message": "Deblochează contul"
+  },
+  "account.menu.unblock_domain": {
+    "source": "Unblock {domain}",
+    "message": "Deblochează {domain}"
+  },
+  "account.menu.unmute": {
+    "source": "Unmute account",
+    "message": "Scoate contul de pe silențios"
+  },
+  "account.mutual": {
+    "source": "You follow each other",
+    "message": "Vă urmăriți reciproc"
+  },
+  "account.name.copy": {
+    "source": "Copy handle",
+    "message": "Copiază identificatorul"
+  },
+  "account.name.help.domain": {
+    "source": "{domain} is the server that hosts the user’s profile and posts.",
+    "message": "{domain} este serverul care găzduiește profilul și postările utilizatorului."
+  },
+  "account.name.help.domain_self": {
+    "source": "{domain} is your server that hosts your profile and posts.",
+    "message": "{domain} este serverul care găzduiește profilul și postările tale."
+  },
+  "account.name.help.footer": {
+    "source": "Just like you can send emails to people using different email providers, you can interact with people on other Mastodon servers, and with anyone on other Fediverse apps.",
+    "message": "Așa cum poți trimite e-mailuri persoanelor care folosesc alți furnizori de e-mail, poți interacționa cu persoane de pe alte servere Mastodon și din alte aplicații ale fediversului."
+  },
+  "account.name.help.header": {
+    "source": "A handle is like an email address",
+    "message": "Identificatorul seamănă cu o adresă de e-mail"
+  },
+  "account.name.help.invalid_explanation": {
+    "source": "This can happen when a user changes username, and is generally temporary. If this persists, it may be because of an unavailable server or some misconfiguration on their end.",
+    "message": "Acest lucru se poate întâmpla când cineva își schimbă numele de utilizator și este, de obicei, temporar. Dacă problema persistă, serverul poate fi indisponibil sau configurat incorect."
+  },
+  "account.name.help.invalid_header": {
+    "source": "This user's handle is being updated",
+    "message": "Identificatorul utilizatorului se actualizează"
+  },
+  "account.name.help.username": {
+    "source": "{username} is this account’s username on their server. Someone on another server might have the same username.",
+    "message": "{username} este numele de utilizator al acestui cont pe serverul său. Cineva de pe alt server poate avea același nume."
+  },
+  "account.name.help.username_self": {
+    "source": "{username} is your username on this server. Someone on another server might have the same username.",
+    "message": "{username} este numele tău de utilizator pe acest server. Cineva de pe alt server poate avea același nume."
+  },
+  "account.name_info": {
+    "source": "What does this mean?",
+    "message": "Ce înseamnă asta?"
+  },
+  "account.node_modal.callout": {
+    "source": "Personal notes are visible only to you.",
+    "message": "Notele personale sunt vizibile doar pentru tine."
+  },
+  "account.node_modal.edit_title": {
+    "source": "Edit personal note",
+    "message": "Editare notă personală"
+  },
+  "account.node_modal.error_unknown": {
+    "source": "Could not save the note",
+    "message": "Nota nu a putut fi salvată"
+  },
+  "account.node_modal.field_label": {
+    "source": "Personal Note",
+    "message": "Notă personală"
+  },
+  "account.node_modal.save": {
+    "source": "Save",
+    "message": "Salvează"
+  },
+  "account.node_modal.title": {
+    "source": "Add a personal note",
+    "message": "Adaugă o notă personală"
+  },
+  "account.note.edit_button": {
+    "source": "Edit",
+    "message": "Editează"
+  },
+  "account.note.title": {
+    "source": "Personal note (visible only to you)",
+    "message": "Notă personală (vizibilă doar pentru tine)"
+  },
+  "account.pending": {
+    "source": "Pending",
+    "message": "În așteptare"
+  },
+  "account.remove_from_followers": {
+    "source": "Remove {name} from followers",
+    "message": "Elimină contul {name} dintre urmăritori"
+  },
+  "account.timeline.pinned": {
+    "source": "Pinned",
+    "message": "Fixate"
+  },
+  "account.timeline.pinned.view_all": {
+    "source": "View all pinned posts",
+    "message": "Vezi toate postările fixate"
+  },
+  "account.unblock_domain_short": {
+    "source": "Unblock",
+    "message": "Deblochează"
+  },
+  "account_edit.advanced_settings.bot_hint": {
+    "source": "Signal to others that the account mainly performs automated actions and might not be monitored",
+    "message": "Arată-le celorlalți că acest cont execută în principal acțiuni automate și s-ar putea să nu fie monitorizat."
+  },
+  "account_edit.advanced_settings.bot_label": {
+    "source": "Automated account",
+    "message": "Cont automatizat"
+  },
+  "account_edit.advanced_settings.title": {
+    "source": "Advanced settings",
+    "message": "Setări avansate"
+  },
+  "account_edit.bio.add_label": {
+    "source": "Add bio",
+    "message": "Adaugă o biografie"
+  },
+  "account_edit.bio.edit_label": {
+    "source": "Edit bio",
+    "message": "Editează biografia"
+  },
+  "account_edit.bio.placeholder": {
+    "source": "Add a short introduction to help others identify you.",
+    "message": "Scrie o scurtă prezentare pentru ca alții să te poată identifica."
+  },
+  "account_edit.bio.title": {
+    "source": "Bio",
+    "message": "Biografie"
+  },
+  "account_edit.bio_modal.add_title": {
+    "source": "Add bio",
+    "message": "Adaugă o biografie"
+  },
+  "account_edit.bio_modal.edit_title": {
+    "source": "Edit bio",
+    "message": "Editează biografia"
+  },
+  "account_edit.column_button": {
+    "source": "Done",
+    "message": "Gata"
+  },
+  "account_edit.column_title": {
+    "source": "Edit Profile",
+    "message": "Editează profilul"
+  },
+  "account_edit.custom_fields.add_label": {
+    "source": "Add field",
+    "message": "Adaugă un câmp"
+  },
+  "account_edit.custom_fields.edit_label": {
+    "source": "Edit field",
+    "message": "Editează câmpul"
+  },
+  "account_edit.custom_fields.placeholder": {
+    "source": "Add your pronouns, external links, or anything else you’d like to share.",
+    "message": "Adaugă pronumele pe care le folosești, linkuri externe sau orice altceva vrei să distribui."
+  },
+  "account_edit.custom_fields.reorder_button": {
+    "source": "Reorder fields",
+    "message": "Reordonează câmpurile"
+  },
+  "account_edit.custom_fields.tip_content": {
+    "source": "You can easily add credibility to your Mastodon account by verifying links to any websites you own.",
+    "message": "Poți spori credibilitatea contului tău Mastodon prin verificarea linkurilor către site-urile pe care le deții."
+  },
+  "account_edit.custom_fields.tip_title": {
+    "source": "Tip: Adding verified links",
+    "message": "Sfat: adaugă linkuri verificate"
+  },
+  "account_edit.custom_fields.title": {
+    "source": "Custom fields",
+    "message": "Câmpuri personalizate"
+  },
+  "account_edit.custom_fields.verified_hint": {
+    "source": "How do I add a verified link?",
+    "message": "Cum adaug un link verificat?"
+  },
+  "account_edit.display_name.add_label": {
+    "source": "Add display name",
+    "message": "Adaugă numele afișat"
+  },
+  "account_edit.display_name.edit_label": {
+    "source": "Edit display name",
+    "message": "Editează numele afișat"
+  },
+  "account_edit.display_name.placeholder": {
+    "source": "Your display name is how your name appears on your profile and in timelines.",
+    "message": "Acesta este numele care apare pe profilul tău și în fluxuri."
+  },
+  "account_edit.display_name.title": {
+    "source": "Display name",
+    "message": "Nume afișat"
+  },
+  "account_edit.featured_hashtags.edit_label": {
+    "source": "Add hashtags",
+    "message": "Adaugă hashtaguri"
+  },
+  "account_edit.featured_hashtags.placeholder": {
+    "source": "Help others identify, and have quick access to, your favorite topics.",
+    "message": "Ajută-i pe ceilalți să îți descopere și să îți acceseze rapid subiectele preferate."
+  },
+  "account_edit.featured_hashtags.title": {
+    "source": "Featured hashtags",
+    "message": "Hashtaguri evidențiate"
+  },
+  "account_edit.field_actions.delete": {
+    "source": "Delete field",
+    "message": "Șterge câmpul"
+  },
+  "account_edit.field_actions.edit": {
+    "source": "Edit field",
+    "message": "Editează câmpul"
+  },
+  "account_edit.field_delete_modal.confirm": {
+    "source": "Are you sure you want to delete this custom field? This action can’t be undone.",
+    "message": "Sigur vrei să ștergi acest câmp personalizat? Acțiunea nu poate fi anulată."
+  },
+  "account_edit.field_delete_modal.delete_button": {
+    "source": "Delete",
+    "message": "Șterge"
+  },
+  "account_edit.field_delete_modal.title": {
+    "source": "Delete custom field?",
+    "message": "Ștergi câmpul personalizat?"
+  },
+  "account_edit.field_edit_modal.add_title": {
+    "source": "Add custom field",
+    "message": "Adaugă un câmp personalizat"
+  },
+  "account_edit.field_edit_modal.discard_confirm": {
+    "source": "Discard",
+    "message": "Renunță"
+  },
+  "account_edit.field_edit_modal.discard_message": {
+    "source": "You have unsaved changes. Are you sure you want to discard them?",
+    "message": "Ai modificări nesalvate. Sigur vrei să renunți la ele?"
+  },
+  "account_edit.field_edit_modal.edit_title": {
+    "source": "Edit custom field",
+    "message": "Editează câmpul personalizat"
+  },
+  "account_edit.field_edit_modal.length_warning": {
+    "source": "Recommended character limit exceeded. Mobile users might not see your field in full.",
+    "message": "Ai depășit limita recomandată de caractere. Utilizatorii de pe mobil s-ar putea să nu vadă întregul câmp."
+  },
+  "account_edit.field_edit_modal.link_emoji_warning": {
+    "source": "We recommend against the use of custom emoji in combination with urls. Custom fields containing both will display as text only instead of as a link, in order to prevent user confusion.",
+    "message": "Îți recomandăm să nu folosești emoji personalizate împreună cu adrese URL. Pentru a evita confuziile, câmpurile care le conțin pe ambele se afișează ca text simplu, fără link."
+  },
+  "account_edit.field_edit_modal.name_hint": {
+    "source": "E.g. “Personal website”",
+    "message": "De exemplu, „Site personal”"
+  },
+  "account_edit.field_edit_modal.name_label": {
+    "source": "Label",
+    "message": "Etichetă"
+  },
+  "account_edit.field_edit_modal.url_warning": {
+    "source": "To add a link, please include {protocol} at the beginning.",
+    "message": "Pentru a adăuga un link, include {protocol} la început."
+  },
+  "account_edit.field_edit_modal.value_hint": {
+    "source": "E.g. “https://example.me”",
+    "message": "De exemplu, „https://example.me”"
+  },
+  "account_edit.field_edit_modal.value_label": {
+    "source": "Value",
+    "message": "Valoare"
+  },
+  "account_edit.field_reorder_modal.drag_cancel": {
+    "source": "Dragging was cancelled. Field \"{item}\" was dropped.",
+    "message": "Glisarea a fost anulată. Câmpul „{item}” a fost eliberat."
+  },
+  "account_edit.field_reorder_modal.drag_end": {
+    "source": "Field \"{item}\" was dropped.",
+    "message": "Câmpul „{item}” a fost plasat."
+  },
+  "account_edit.field_reorder_modal.drag_instructions": {
+    "source": "To rearrange custom fields, press space or enter. While dragging, use the arrow keys to move the field up or down. Press space or enter again to drop the field in its new position, or press escape to cancel.",
+    "message": "Pentru a reordona câmpurile personalizate, apasă Spațiu sau Enter. În timpul glisării, folosește tastele cu săgeți pentru a muta câmpul în sus sau în jos. Apasă din nou Spațiu sau Enter pentru a-l plasa în noua poziție sau Escape pentru a anula."
+  },
+  "account_edit.field_reorder_modal.drag_move": {
+    "source": "Field \"{item}\" was moved.",
+    "message": "Câmpul „{item}” a fost mutat."
+  },
+  "account_edit.field_reorder_modal.drag_over": {
+    "source": "Field \"{item}\" was moved over \"{over}\".",
+    "message": "Câmpul „{item}” a fost mutat deasupra câmpului „{over}”."
+  },
+  "account_edit.field_reorder_modal.drag_start": {
+    "source": "Picked up field \"{item}\".",
+    "message": "Ai preluat câmpul „{item}”."
+  },
+  "account_edit.field_reorder_modal.handle_label": {
+    "source": "Drag field \"{item}\"",
+    "message": "Glisează câmpul „{item}”"
+  },
+  "account_edit.field_reorder_modal.title": {
+    "source": "Rearrange fields",
+    "message": "Reordonează câmpurile"
+  },
+  "account_edit.image_alt_modal.add_title": {
+    "source": "Add alt text",
+    "message": "Adaugă text alternativ"
+  },
+  "account_edit.image_alt_modal.details_content": {
+    "source": "DO: <ul> <li>Describe yourself as pictured</li> <li>Use third person language (e.g. “Alex” instead of “me”)</li> <li>Be succinct – a few words is often enough</li> </ul> DON’T: <ul> <li>Start with “Photo of” – it’s redundant for screen readers</li> </ul> EXAMPLE: <ul> <li>“Alex wearing a green shirt and glasses”</li> </ul>",
+    "message": "RECOMANDĂRI: <ul> <li>Descrie cum arăți în imagine</li> <li>Folosește persoana a treia (de exemplu, „Alex” în loc de „eu”)</li> <li>Fii concis. Câteva cuvinte sunt adesea suficiente</li> </ul> DE EVITAT: <ul> <li>Nu începe cu „Fotografie cu”, deoarece cititoarele de ecran anunță deja imaginea</li> </ul> EXEMPLU: <ul> <li>„Alex poartă o cămașă verde și ochelari”</li> </ul>"
+  },
+  "account_edit.image_alt_modal.details_title": {
+    "source": "Tips: Alt text for profile photos",
+    "message": "Sfaturi: text alternativ pentru fotografiile de profil"
+  },
+  "account_edit.image_alt_modal.edit_title": {
+    "source": "Edit alt text",
+    "message": "Editează textul alternativ"
+  },
+  "account_edit.image_alt_modal.text_hint": {
+    "source": "Alt text helps screen reader users to understand your content.",
+    "message": "Textul alternativ îi ajută pe cei care folosesc cititoare de ecran să înțeleagă conținutul tău."
+  },
+  "account_edit.image_alt_modal.text_label": {
+    "source": "Alt text",
+    "message": "Text alternativ"
+  },
+  "account_edit.image_delete_modal.confirm": {
+    "source": "Are you sure you want to delete this image? This action can’t be undone.",
+    "message": "Sigur vrei să ștergi această imagine? Acțiunea nu poate fi anulată."
+  },
+  "account_edit.image_delete_modal.delete_button": {
+    "source": "Delete",
+    "message": "Șterge"
+  },
+  "account_edit.image_delete_modal.title": {
+    "source": "Delete image?",
+    "message": "Ștergi imaginea?"
+  },
+  "account_edit.image_edit.add_button": {
+    "source": "Add image",
+    "message": "Adaugă o imagine"
+  },
+  "account_edit.image_edit.alt_add_button": {
+    "source": "Add alt text",
+    "message": "Adaugă text alternativ"
+  },
+  "account_edit.image_edit.alt_edit_button": {
+    "source": "Edit alt text",
+    "message": "Editează textul alternativ"
+  },
+  "account_edit.image_edit.remove_button": {
+    "source": "Remove image",
+    "message": "Elimină imaginea"
+  },
+  "account_edit.image_edit.replace_button": {
+    "source": "Replace image",
+    "message": "Înlocuiește imaginea"
+  },
+  "account_edit.item_list.delete": {
+    "source": "Delete {name}",
+    "message": "Șterge {name}"
+  },
+  "account_edit.item_list.edit": {
+    "source": "Edit {name}",
+    "message": "Editează {name}"
+  },
+  "account_edit.name_modal.add_title": {
+    "source": "Add display name",
+    "message": "Adaugă numele afișat"
+  },
+  "account_edit.name_modal.edit_title": {
+    "source": "Edit display name",
+    "message": "Editează numele afișat"
+  },
+  "account_edit.profile_tab.button_label": {
+    "source": "Customize",
+    "message": "Personalizează"
+  },
+  "account_edit.profile_tab.hint.description": {
+    "source": "These settings customize what users see on {server} in the official apps, but they may not apply to users on other servers and 3rd party apps.",
+    "message": "Aceste setări schimbă ce văd utilizatorii de pe {server} în aplicațiile oficiale, dar s-ar putea să nu se aplice pe alte servere sau în aplicații terțe."
+  },
+  "account_edit.profile_tab.hint.title": {
+    "source": "Displays still vary",
+    "message": "Afișarea poate varia"
+  },
+  "account_edit.profile_tab.show_featured.description": {
+    "source": "‘Featured’ is an optional tab where you can showcase other accounts.",
+    "message": "„Evidențiate” este o filă opțională unde poți pune în evidență alte conturi."
+  },
+  "account_edit.profile_tab.show_featured.title": {
+    "source": "Show ‘Featured’ tab",
+    "message": "Afișează fila „Evidențiate”"
+  },
+  "account_edit.profile_tab.show_media.description": {
+    "source": "‘Media’ is an optional tab that shows your posts containing images or videos.",
+    "message": "„Media” este o filă opțională care afișează postările tale cu imagini sau videoclipuri."
+  },
+  "account_edit.profile_tab.show_media.title": {
+    "source": "Show ‘Media’ tab",
+    "message": "Afișează fila „Media”"
+  },
+  "account_edit.profile_tab.show_media_replies.description": {
+    "source": "When enabled, Media tab shows both your posts and replies to other people’s posts.",
+    "message": "Când opțiunea este activată, fila Media afișează atât postările tale, cât și răspunsurile tale la postările altora."
+  },
+  "account_edit.profile_tab.show_media_replies.title": {
+    "source": "Include replies on ‘Media’ tab",
+    "message": "Include răspunsurile în fila „Media”"
+  },
+  "account_edit.profile_tab.show_relations.description": {
+    "source": "Shows accounts you follow and followers to other users in your profile. People will still be able to see if you are following them.",
+    "message": "Afișează pe profilul tău urmăritorii și conturile pe care le urmărești. Ceilalți vor putea vedea în continuare dacă îi urmărești."
+  },
+  "account_edit.profile_tab.show_relations.title": {
+    "source": "Show ‘Followers’ and ‘Following’",
+    "message": "Afișează „Urmăritori” și „Urmărești”"
+  },
+  "account_edit.profile_tab.subtitle": {
+    "source": "Customize how your profile is displayed.",
+    "message": "Personalizează modul în care este afișat profilul tău."
+  },
+  "account_edit.profile_tab.title": {
+    "source": "Profile display settings",
+    "message": "Setări de afișare a profilului"
+  },
+  "account_edit.save": {
+    "source": "Save",
+    "message": "Salvează"
+  },
+  "account_edit.upload_modal.back": {
+    "source": "Back",
+    "message": "Înapoi"
+  },
+  "account_edit.upload_modal.done": {
+    "source": "Done",
+    "message": "Gata"
+  },
+  "account_edit.upload_modal.next": {
+    "source": "Next",
+    "message": "Înainte"
+  },
+  "account_edit.upload_modal.step_crop.zoom": {
+    "source": "Zoom",
+    "message": "Mărire"
+  },
+  "account_edit.upload_modal.step_upload.button": {
+    "source": "Browse files",
+    "message": "Răsfoiește fișierele"
+  },
+  "account_edit.upload_modal.step_upload.dragging": {
+    "source": "Drop to upload",
+    "message": "Plasează fișierul pentru a-l încărca"
+  },
+  "account_edit.upload_modal.step_upload.header": {
+    "source": "Choose an image",
+    "message": "Alege o imagine"
+  },
+  "account_edit.upload_modal.step_upload.hint": {
+    "source": "WEBP, PNG, GIF or JPG format, up to {limit}MB.{br}Image will be scaled to {width}x{height}px.",
+    "message": "Format WEBP, PNG, GIF sau JPG, maximum {limit} MB.{br}Imaginea va fi redimensionată la {width}×{height} px."
+  },
+  "account_edit.upload_modal.title_add.avatar": {
+    "source": "Add profile photo",
+    "message": "Adaugă o fotografie de profil"
+  },
+  "account_edit.upload_modal.title_add.header": {
+    "source": "Add cover photo",
+    "message": "Adaugă o fotografie de copertă"
+  },
+  "account_edit.upload_modal.title_replace.avatar": {
+    "source": "Replace profile photo",
+    "message": "Înlocuiește fotografia de profil"
+  },
+  "account_edit.upload_modal.title_replace.header": {
+    "source": "Replace cover photo",
+    "message": "Înlocuiește fotografia de copertă"
+  },
+  "account_edit.verified_modal.details": {
+    "source": "Add credibility to your Mastodon profile by verifying links to personal websites. Here’s how it works:",
+    "message": "Întărește credibilitatea profilului tău Mastodon verificând linkurile către site-urile tale personale. Iată cum:"
+  },
+  "account_edit.verified_modal.invisible_link.details": {
+    "source": "Add the link to your header. The important part is rel=\"me\" which prevents impersonation on websites with user-generated content. You can even use a link tag in the header of the page instead of {tag}, but the HTML must be accessible without executing JavaScript.",
+    "message": "Adaugă linkul în antet. Partea importantă este rel=\"me\", care împiedică uzurparea identității pe site-urile cu conținut generat de utilizatori. Poți chiar să folosești o etichetă link în antetul paginii în loc de {tag}, dar codul HTML trebuie să fie accesibil fără executarea JavaScript."
+  },
+  "account_edit.verified_modal.invisible_link.summary": {
+    "source": "How do I make the link invisible?",
+    "message": "Cum fac linkul invizibil?"
+  },
+  "account_edit.verified_modal.step1.header": {
+    "source": "Copy the HTML code below and paste into the header of your website",
+    "message": "Copiază codul HTML de mai jos și lipește-l în antetul site-ului tău"
+  },
+  "account_edit.verified_modal.step2.details": {
+    "source": "If you’ve already added your website as a custom field, you’ll need to delete and re-add it to trigger verification.",
+    "message": "Dacă ai adăugat deja site-ul ca un câmp personalizat, șterge-l și adaugă-l din nou pentru a declanșa verificarea."
+  },
+  "account_edit.verified_modal.step2.header": {
+    "source": "Add your website as a custom field",
+    "message": "Adaugă site-ul tău ca un câmp personalizat"
+  },
+  "account_edit.verified_modal.title": {
+    "source": "How to add a verified link",
+    "message": "Cum adaugi un link verificat"
+  },
+  "account_edit_tags.add_tag": {
+    "source": "Add #{tagName}",
+    "message": "Adaugă #{tagName}"
+  },
+  "account_edit_tags.column_title": {
+    "source": "Edit Tags",
+    "message": "Editează etichetele"
+  },
+  "account_edit_tags.help_text": {
+    "source": "Featured hashtags help users discover and interact with your profile. They appear as filters on your Profile page’s Activity view.",
+    "message": "Hashtagurile evidențiate îi ajută pe ceilalți să îți descopere profilul și să interacționeze cu el. Apar ca filtre în secțiunea Activitate a profilului."
+  },
+  "account_edit_tags.max_tags_reached": {
+    "source": "You have reached the maximum number of featured hashtags.",
+    "message": "Ai atins numărul maxim de hashtaguri evidențiate."
+  },
+  "account_edit_tags.search_placeholder": {
+    "source": "Enter a hashtag…",
+    "message": "Introdu un hashtag…"
+  },
+  "account_edit_tags.suggestions": {
+    "source": "Suggestions:",
+    "message": "Sugestii:"
+  },
+  "account_edit_tags.tag_status_count": {
+    "source": "{count, plural, one {# post} other {# posts}}",
+    "message": "{count, plural, one {# postare} few {# postări} other {# de postări}}"
+  },
+  "alt_text_modal.add_alt_text": {
+    "source": "Add alt text",
+    "message": "Adaugă text alternativ"
+  },
+  "annual_report.summary.highlighted_post.title": {
+    "source": "Most popular post",
+    "message": "Cea mai populară postare"
+  },
+  "character_counter.required": {
+    "source": "{currentLength}/{maxLength} characters",
+    "message": "{currentLength}/{maxLength} caractere"
+  },
+  "collections.collection_language": {
+    "source": "Language",
+    "message": "Limbă"
+  },
+  "collections.detail.sensitive_content": {
+    "source": "Sensitive content",
+    "message": "Conținut sensibil"
+  },
+  "collections.mark_as_sensitive": {
+    "source": "Mark as sensitive",
+    "message": "Marchează ca sensibil"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "Distribuie"
+  },
+  "column.edit_list": {
+    "source": "Edit list",
+    "message": "Modifică lista"
+  },
+  "confirmations.missing_alt_text.message": {
+    "source": "Your post contains media without alt text. Adding descriptions helps make your content accessible to more people.",
+    "message": "Postarea ta include fișiere media fără text alternativ. Descrierile fac conținutul accesibil mai multor persoane."
+  },
+  "confirmations.missing_alt_text.secondary": {
+    "source": "Post anyway",
+    "message": "Publică oricum"
+  },
+  "confirmations.remove_from_followers.message": {
+    "source": "{name} will stop following you. Are you sure you want to proceed?",
+    "message": "{name} nu te va mai urmări. Sigur vrei să continui?"
+  },
+  "confirmations.revoke_quote.confirm": {
+    "source": "Remove post",
+    "message": "Elimină postarea"
+  },
+  "confirmations.revoke_quote.message": {
+    "source": "This action cannot be undone.",
+    "message": "Această acțiune nu poate fi anulată."
+  },
+  "content_warning.show": {
+    "source": "Show anyway",
+    "message": "Arată oricum"
+  },
+  "content_warning.show_more": {
+    "source": "Show more",
+    "message": "Arată mai mult"
+  },
+  "empty_column.account_featured_unknown.other": {
+    "source": "This account hasn’t featured anything yet.",
+    "message": "Acest cont nu a evidențiat nimic încă."
+  },
+  "empty_column.direct": {
+    "source": "You don't have any private mentions yet. When you send or receive one, it will show up here.",
+    "message": "Nu ai încă mențiuni private. Când trimiți sau primești una, va apărea aici."
+  },
+  "empty_column.favourited_statuses": {
+    "source": "You don't have any favorite posts yet. When you favorite one, it will show up here.",
+    "message": "Nu ai încă postări favorite. Când marchezi o postare ca favorită, va apărea aici."
+  },
+  "empty_column.notification_requests": {
+    "source": "All clear! There is nothing here. When you receive new notifications, they will appear here according to your settings.",
+    "message": "Nu ai nicio notificare filtrată. Când primești notificări noi, vor apărea aici conform setărilor tale."
+  },
+  "explore.title": {
+    "source": "Trending",
+    "message": "În tendințe"
+  },
+  "hashtag.feature": {
+    "source": "Feature on profile",
+    "message": "Evidențiază pe profil"
+  },
+  "hashtag.unfeature": {
+    "source": "Don't feature on profile",
+    "message": "Nu mai evidenția pe profil"
+  },
+  "keyboard_shortcuts.favourites": {
+    "source": "Open favorites list",
+    "message": "Deschide lista de favorite"
+  },
+  "learn_more_link.learn_more": {
+    "source": "Learn more",
+    "message": "Află mai multe"
+  },
+  "lists.no_lists_yet": {
+    "source": "No lists yet.",
+    "message": "Nu există liste încă."
+  },
+  "loading_indicator.label": {
+    "source": "Loading…",
+    "message": "Se încarcă…"
+  },
+  "navigation_bar.favourites": {
+    "source": "Favorites",
+    "message": "Favorite"
+  },
+  "notification.added_to_collection": {
+    "source": "{name} added you to a collection",
+    "message": "{name} te-a adăugat la o colecție"
+  },
+  "notification.annual_report.message": {
+    "source": "Your {year} #Wrapstodon awaits! Unveil your year's highlights and memorable moments on Mastodon!",
+    "message": "Retrospectiva ta #Wrapstodon din {year} te așteaptă! Descoperă momentele importante și amintirile anului tău pe Mastodon!"
+  },
+  "notification.annual_report.view": {
+    "source": "View #Wrapstodon",
+    "message": "Vezi #Wrapstodon"
+  },
+  "notification.collection_update": {
+    "source": "{name} edited a collection you’re in",
+    "message": "{name} a editat o colecție din care faci parte"
+  },
+  "notification.label.private_mention": {
+    "source": "Private mention",
+    "message": "Mențiune privată"
+  },
+  "notification.label.quote": {
+    "source": "{name} quoted your post",
+    "message": "{name} a citat postarea ta"
+  },
+  "notification.mentioned_you": {
+    "source": "{name} mentioned you",
+    "message": "{name} te-a menționat"
+  },
+  "notification.moderation-warning.learn_more": {
+    "source": "Learn more",
+    "message": "Află mai multe"
+  },
+  "notification.moderation_warning": {
+    "source": "You have received a moderation warning",
+    "message": "Ai primit un avertisment de moderare"
+  },
+  "notification.moderation_warning.action_delete_statuses": {
+    "source": "Some of your posts have been removed.",
+    "message": "Unele dintre postările tale au fost eliminate."
+  },
+  "notification.moderation_warning.action_disable": {
+    "source": "Your account has been disabled.",
+    "message": "Contul tău a fost dezactivat."
+  },
+  "notification.moderation_warning.action_mark_statuses_as_sensitive": {
+    "source": "Some of your posts have been marked as sensitive.",
+    "message": "Unele dintre postările tale au fost marcate ca sensibile."
+  },
+  "notification.moderation_warning.action_none": {
+    "source": "Your account has received a moderation warning.",
+    "message": "Contul tău a primit un avertisment de moderare."
+  },
+  "notification.moderation_warning.action_sensitive": {
+    "source": "Your posts will be marked as sensitive from now on.",
+    "message": "De acum înainte, postările tale vor fi marcate ca sensibile."
+  },
+  "notification.moderation_warning.action_silence": {
+    "source": "Your account has been limited.",
+    "message": "Contul tău a fost limitat."
+  },
+  "notification.moderation_warning.action_suspend": {
+    "source": "Your account has been suspended.",
+    "message": "Contul tău a fost suspendat."
+  },
+  "notification.poll": {
+    "source": "A poll you voted in has ended",
+    "message": "Un sondaj la care ai votat s-a încheiat"
+  },
+  "notification.quoted_update": {
+    "source": "{name} edited a post you have quoted",
+    "message": "{name} a editat o postare pe care ai citat-o"
+  },
+  "notification.relationships_severance_event": {
+    "source": "Lost connections with {name}",
+    "message": "Ai pierdut legături cu {name}"
+  },
+  "notification.relationships_severance_event.account_suspension": {
+    "source": "An admin from {from} has suspended {target}, which means you can no longer receive updates from them or interact with them.",
+    "message": "Un administrator de la {from} a suspendat contul {target}. Nu mai poți primi actualizări de la acest cont sau interacționa cu el."
+  },
+  "notification.relationships_severance_event.domain_block": {
+    "source": "An admin from {from} has blocked {target}, including {followersCount} of your followers and {followingCount, plural, one {# account} other {# accounts}} you follow.",
+    "message": "Un administrator de la {from} a blocat domeniul {target}, inclusiv {followersCount} dintre urmăritorii tăi și {followingCount, plural, one {# cont pe care îl urmărești} few {# conturi pe care le urmărești} other {# de conturi pe care le urmărești}}."
+  },
+  "notification.relationships_severance_event.learn_more": {
+    "source": "Learn more",
+    "message": "Află mai multe"
+  },
+  "notification.relationships_severance_event.user_domain_block": {
+    "source": "You have blocked {target}, removing {followersCount} of your followers and {followingCount, plural, one {# account} other {# accounts}} you follow.",
+    "message": "Ai blocat domeniul {target}. Au fost eliminați {followersCount} dintre urmăritorii tăi și {followingCount, plural, one {# cont pe care îl urmăreai} few {# conturi pe care le urmăreai} other {# de conturi pe care le urmăreai}}."
+  },
+  "notification_requests.accept": {
+    "source": "Accept",
+    "message": "Acceptă"
+  },
+  "notification_requests.dismiss": {
+    "source": "Dismiss",
+    "message": "Respinge"
+  },
+  "notification_requests.title": {
+    "source": "Filtered notifications",
+    "message": "Notificări filtrate"
+  },
+  "notifications.column_settings.filter_bar.advanced": {
+    "source": "Display all categories",
+    "message": "Afișează toate categoriile"
+  },
+  "notifications.column_settings.filter_bar.category": {
+    "source": "Quick filter bar",
+    "message": "Bară de filtrare rapidă"
+  },
+  "onboarding.follows.back": {
+    "source": "Back",
+    "message": "Înapoi"
+  },
+  "onboarding.follows.next": {
+    "source": "Next: Setup your profile",
+    "message": "Următorul pas: configurează-ți profilul"
+  },
+  "onboarding.follows.search": {
+    "source": "Search",
+    "message": "Caută"
+  },
+  "onboarding.follows.title": {
+    "source": "Follow people to get started",
+    "message": "Pentru început, urmărește câteva persoane"
+  },
+  "onboarding.profile.discoverable": {
+    "source": "Make my profile discoverable",
+    "message": "Permite descoperirea profilului meu"
+  },
+  "onboarding.profile.discoverable_hint": {
+    "source": "When you opt in to discoverability on Mastodon, your posts may appear in search results and trending, and your profile may be suggested to people with similar interests to you.",
+    "message": "Dacă permiți descoperirea pe Mastodon, postările tale pot apărea în căutări și în tendințe, iar profilul tău poate fi sugerat celor cu interese similare."
+  },
+  "onboarding.profile.display_name": {
+    "source": "Display name",
+    "message": "Nume afișat"
+  },
+  "onboarding.profile.display_name_hint": {
+    "source": "Your full name or your fun name…",
+    "message": "Numele tău complet sau o poreclă…"
+  },
+  "onboarding.profile.finish": {
+    "source": "Finish",
+    "message": "Finalizează"
+  },
+  "onboarding.profile.note": {
+    "source": "Bio",
+    "message": "Biografie"
+  },
+  "onboarding.profile.note_hint": {
+    "source": "You can @mention other people or #hashtags…",
+    "message": "Poți adăuga @mențiuni sau #hashtaguri…"
+  },
+  "onboarding.profile.title": {
+    "source": "Profile setup",
+    "message": "Configurarea profilului"
+  },
+  "onboarding.profile.upload_avatar": {
+    "source": "Upload profile picture",
+    "message": "Încarcă o imagine de profil"
+  },
+  "onboarding.profile.upload_header": {
+    "source": "Upload profile header",
+    "message": "Încarcă o imagine de copertă"
+  },
+  "privacy.direct.short": {
+    "source": "Private mention",
+    "message": "Mențiune privată"
+  },
+  "privacy.private.short": {
+    "source": "Followers",
+    "message": "Urmăritori"
+  },
+  "privacy.unlisted.short": {
+    "source": "Quiet public",
+    "message": "Public discret"
+  },
+  "quote_error.edit": {
+    "source": "Quotes cannot be added when editing a post.",
+    "message": "Nu poți adăuga citate când editezi o postare."
+  },
+  "quote_error.poll": {
+    "source": "Quoting is not allowed with polls.",
+    "message": "Nu poți cita în postările cu sondaje."
+  },
+  "quote_error.private_mentions": {
+    "source": "Quoting is not allowed with direct mentions.",
+    "message": "Nu poți cita când folosești mențiuni directe."
+  },
+  "quote_error.upload": {
+    "source": "Quoting is not allowed with media attachments.",
+    "message": "Nu poți cita în postările cu fișiere media atașate."
+  },
+  "status.context.retry": {
+    "source": "Retry",
+    "message": "Încearcă din nou"
+  },
+  "status.edited": {
+    "source": "Last edited {date}",
+    "message": "Ultima editare: {date}"
+  },
+  "status.quote": {
+    "source": "Quote",
+    "message": "Citează"
+  },
+  "status.quote.cancel": {
+    "source": "Cancel quote",
+    "message": "Anulează citarea"
+  },
+  "status.quote_error.blocked_account_hint.title": {
+    "source": "This post is hidden because you've blocked @{name}.",
+    "message": "Postarea este ascunsă deoarece ai blocat contul @{name}."
+  },
+  "status.quote_error.blocked_domain_hint.title": {
+    "source": "This post is hidden because you've blocked {domain}.",
+    "message": "Postarea este ascunsă deoarece ai blocat domeniul {domain}."
+  },
+  "status.quote_error.filtered": {
+    "source": "Hidden due to one of your filters",
+    "message": "Ascunsă de unul dintre filtrele tale"
+  },
+  "status.quote_error.muted_account_hint.title": {
+    "source": "This post is hidden because you've muted @{name}.",
+    "message": "Postarea este ascunsă deoarece ai trecut contul @{name} pe silențios."
+  },
+  "status.quote_error.not_available": {
+    "source": "Post unavailable",
+    "message": "Postare indisponibilă"
+  },
+  "status.quote_error.pending_approval": {
+    "source": "Post pending",
+    "message": "Postarea așteaptă aprobarea"
+  },
+  "status.quote_error.revoked": {
+    "source": "Post removed by author",
+    "message": "Postare retrasă de autor"
+  },
+  "status.quote_noun": {
+    "source": "Quote",
+    "message": "Citat"
+  },
+  "status.quote_post_author": {
+    "source": "Quoted a post by @{name}",
+    "message": "A citat o postare a utilizatorului @{name}"
+  },
+  "status.request_quote": {
+    "source": "Request to quote",
+    "message": "Cere permisiunea de a cita"
+  },
+  "status.revoke_quote": {
+    "source": "Remove my post from @{name}’s post",
+    "message": "Elimină postarea mea din postarea utilizatorului @{name}"
+  },
+  "tabs_bar.search": {
+    "source": "Search",
+    "message": "Căutare"
+  },
+  "visibility_modal.privacy_label": {
+    "source": "Visibility",
+    "message": "Vizibilitate"
+  },
+  "visibility_modal.quote_followers": {
+    "source": "Followers only",
+    "message": "Doar urmăritorii"
+  },
+  "visibility_modal.quote_label": {
+    "source": "Who can quote",
+    "message": "Cine poate cita"
+  },
+  "visibility_modal.quote_nobody": {
+    "source": "Just me",
+    "message": "Doar eu"
+  },
+  "visibility_modal.quote_public": {
+    "source": "Anyone",
+    "message": "Oricine"
+  },
+  "collection.share_modal.share_link_label": {
+    "source": "Share link",
+    "message": "Distribuie linkul"
+  },
+  "collection.share_modal.share_via_post": {
+    "source": "Post on Mastodon",
+    "message": "Publică pe Mastodon"
+  },
+  "collection.share_modal.share_via_system": {
+    "source": "Share to…",
+    "message": "Distribuie către…"
+  },
+  "collection.share_modal.title": {
+    "source": "Share collection",
+    "message": "Distribuie colecția"
+  },
+  "collection.share_modal.title_new": {
+    "source": "Share your new collection!",
+    "message": "Distribuie noua ta colecție!"
+  },
+  "collection.share_template_other": {
+    "source": "Check out this cool collection:",
+    "message": "Uite o colecție interesantă:"
+  },
+  "collection.share_template_own": {
+    "source": "Check out my new collection:",
+    "message": "Uite noua mea colecție:"
+  },
+  "collections.account_count": {
+    "source": "{count, plural, one {# account} other {# accounts}}",
+    "message": "{count, plural, one {# cont} few {# conturi} other {# de conturi}}"
+  },
+  "collections.accounts.empty_description": {
+    "source": "Add up to {count} accounts",
+    "message": "Adaugă cel mult {count} conturi"
+  },
+  "collections.accounts.empty_editor_title": {
+    "source": "No one is in this collection yet",
+    "message": "Nimeni nu a fost adăugat încă în această colecție"
+  },
+  "collections.accounts.empty_title": {
+    "source": "This collection is empty",
+    "message": "Această colecție este goală"
+  },
+  "collections.add_to_collection": {
+    "source": "Add {name} to collections",
+    "message": "Adaugă contul {name} la colecții"
+  },
+  "collections.block_collection_owner": {
+    "source": "Block account",
+    "message": "Blochează contul"
+  },
+  "collections.by_account": {
+    "source": "by {account_handle}",
+    "message": "de la {account_handle}"
+  },
+  "collections.collection_description": {
+    "source": "Description",
+    "message": "Descriere"
+  },
+  "collections.collection_language_none": {
+    "source": "None",
+    "message": "Nespecificată"
+  },
+  "collections.collection_name": {
+    "source": "Name",
+    "message": "Nume"
+  },
+  "collections.collection_topic": {
+    "source": "Topic",
+    "message": "Subiect"
+  },
+  "collections.confirm_account_removal": {
+    "source": "Are you sure you want to remove this account from this collection?",
+    "message": "Sigur vrei să elimini acest cont din colecție?"
+  },
+  "collections.content_warning": {
+    "source": "Content warning",
+    "message": "Avertisment privind conținutul"
+  },
+  "collections.continue": {
+    "source": "Continue",
+    "message": "Continuă"
+  },
+  "collections.copy_link": {
+    "source": "Copy link",
+    "message": "Copiază linkul"
+  },
+  "collections.copy_link_confirmation": {
+    "source": "Copied collection link to clipboard",
+    "message": "Linkul colecției a fost copiat în clipboard"
+  },
+  "collections.create.accounts_title": {
+    "source": "Who will you feature in this collection?",
+    "message": "Pe cine vrei să incluzi în această colecție?"
+  },
+  "collections.create.basic_details_title": {
+    "source": "Basic details",
+    "message": "Detalii de bază"
+  },
+  "collections.create.steps": {
+    "source": "Step {step}/{total}",
+    "message": "Pasul {step}/{total}"
+  },
+  "collections.create_collection": {
+    "source": "Create collection",
+    "message": "Creează colecția"
+  },
+  "collections.create_new_collection": {
+    "source": "Create new collection",
+    "message": "Creează o colecție nouă"
+  },
+  "collections.delete_collection": {
+    "source": "Delete collection",
+    "message": "Șterge colecția"
+  },
+  "collections.description_length_hint": {
+    "source": "100 characters limit",
+    "message": "Limită de 100 de caractere"
+  },
+  "collections.detail.author_added_you_on_date": {
+    "source": "{author} added you on {date}",
+    "message": "{author} te-a adăugat la {date}"
+  },
+  "collections.detail.loading": {
+    "source": "Loading collection…",
+    "message": "Se încarcă colecția…"
+  },
+  "collections.detail.revoke_inclusion": {
+    "source": "Remove me",
+    "message": "Elimină-mă"
+  },
+  "collections.detail.sensitive_note": {
+    "source": "The description and accounts may not be suitable for all viewers.",
+    "message": "Descrierea și conturile ar putea fi nepotrivite pentru o parte din public."
+  },
+  "collections.detail.share": {
+    "source": "Share this collection",
+    "message": "Distribuie această colecție"
+  },
+  "collections.detail.you_are_in_this_collection": {
+    "source": "You're featured in this collection",
+    "message": "Ai fost inclus în această colecție"
+  },
+  "collections.edit_details": {
+    "source": "Edit details",
+    "message": "Editează detaliile"
+  },
+  "collections.error_loading_collections": {
+    "source": "There was an error when trying to load these collections.",
+    "message": "A apărut o eroare la încărcarea colecțiilor."
+  },
+  "collections.hidden_accounts_description": {
+    "source": "You’ve blocked or muted {count, plural, one {this user} other {these users}}",
+    "message": "{count, plural, one {Ai blocat sau ai trecut pe silențios acest cont} few {Ai blocat sau ai trecut pe silențios aceste conturi} other {Ai blocat sau ai trecut pe silențios aceste conturi}}"
+  },
+  "collections.hidden_accounts_link": {
+    "source": "{count, plural, one {# hidden account} other {# hidden accounts}}",
+    "message": "{count, plural, one {# cont ascuns} few {# conturi ascunse} other {# de conturi ascunse}}"
+  },
+  "collections.hints.accounts_counter": {
+    "source": "{count}/{max} accounts",
+    "message": "{count}/{max} conturi"
+  },
+  "collections.last_updated_at": {
+    "source": "Last updated: {date}",
+    "message": "Ultima actualizare: {date}"
+  },
+  "collections.list.collections_with_count": {
+    "source": "{count, plural, one {# Collection} other {# Collections}}",
+    "message": "{count, plural, one {# colecție} few {# colecții} other {# de colecții}}"
+  },
+  "collections.list.created_by_author": {
+    "source": "Created by {name}",
+    "message": "Creată de {name}"
+  },
+  "collections.list.created_by_you": {
+    "source": "Created by you",
+    "message": "Creată de tine"
+  },
+  "collections.list.featuring_you": {
+    "source": "Featuring you",
+    "message": "Te include"
+  },
+  "collections.manage_accounts": {
+    "source": "Manage accounts",
+    "message": "Gestionează conturile"
+  },
+  "collections.mark_as_sensitive_hint": {
+    "source": "Hides the collection's description and accounts behind a content warning. The collection name will still be visible.",
+    "message": "Ascunde descrierea și conturile din colecție în spatele unui avertisment privind conținutul. Numele colecției rămâne vizibil."
+  },
+  "collections.maximum_collection_count_description": {
+    "source": "Your server allows creation of up to {count} collections.",
+    "message": "Serverul tău permite crearea a cel mult {count} colecții."
+  },
+  "collections.maximum_collection_count_reached": {
+    "source": "You have created the maximum number of collections",
+    "message": "Ai creat numărul maxim de colecții"
+  },
+  "collections.name_length_hint": {
+    "source": "40 characters limit",
+    "message": "Limită de 40 de caractere"
+  },
+  "collections.new_collection": {
+    "source": "New collection",
+    "message": "Colecție nouă"
+  },
+  "collections.pending_accounts.message": {
+    "source": "Accounts may appear as pending when we’re awaiting a response from the user or their server. Only you can see pending accounts.",
+    "message": "Conturile pot apărea în așteptare până ce răspunde titularul contului sau serverul acestuia. Doar tu le poți vedea în această stare."
+  },
+  "collections.pending_accounts.title": {
+    "source": "Why am I seeing pending accounts?",
+    "message": "De ce văd conturi în așteptare?"
+  },
+  "collections.remove_account": {
+    "source": "Remove",
+    "message": "Elimină"
+  },
+  "collections.report_collection": {
+    "source": "Report this collection",
+    "message": "Raportează această colecție"
+  },
+  "collections.revoke_collection_inclusion": {
+    "source": "Remove myself from this collection",
+    "message": "Elimină-mă din această colecție"
+  },
+  "collections.revoke_inclusion.confirmation": {
+    "source": "You've been removed from \"{collection}\"",
+    "message": "Ai fost eliminat din „{collection}”"
+  },
+  "collections.revoke_inclusion.error": {
+    "source": "There was an error, please try again later.",
+    "message": "A apărut o eroare. Încearcă din nou mai târziu."
+  },
+  "collections.search_accounts_label": {
+    "source": "Search for an account to add",
+    "message": "Caută un cont de adăugat"
+  },
+  "collections.search_accounts_max_reached": {
+    "source": "You have added the maximum number of accounts",
+    "message": "Ai adăugat numărul maxim de conturi"
+  },
+  "collections.sensitive": {
+    "source": "Sensitive",
+    "message": "Sensibil"
+  },
+  "collections.sort_alphabetical": {
+    "source": "Alphabetical",
+    "message": "Alfabetic"
+  },
+  "collections.sort_by": {
+    "source": "Sort by:",
+    "message": "Sortează după:"
+  },
+  "collections.sort_date_added": {
+    "source": "Date added",
+    "message": "Data adăugării"
+  },
+  "collections.sort_last_active": {
+    "source": "Last active",
+    "message": "Ultima activitate"
+  },
+  "collections.sort_most_followers": {
+    "source": "Most followers",
+    "message": "Cei mai mulți urmăritori"
+  },
+  "collections.suggestions.can_not_add": {
+    "source": "Can’t be added",
+    "message": "Nu pot fi adăugate"
+  },
+  "collections.suggestions.can_not_add_desc": {
+    "source": "These accounts may have opted out of discovery, or they might be on a server that doesn’t support collections.",
+    "message": "Este posibil ca aceste conturi să fi dezactivat afișarea în recomandări sau să se afle pe un server care nu acceptă colecții."
+  },
+  "collections.suggestions.must_follow": {
+    "source": "Must follow first",
+    "message": "Urmărește-le mai întâi"
+  },
+  "collections.suggestions.must_follow_desc": {
+    "source": "These accounts review all follow requests. Followers can add them to collections.",
+    "message": "Aceste conturi examinează toate cererile de urmărire. Urmăritorii le pot adăuga în colecții."
+  },
+  "collections.topic_hint": {
+    "source": "Add a hashtag that helps others understand the main topic of this collection.",
+    "message": "Adaugă un hashtag care îi ajută pe ceilalți să înțeleagă subiectul principal al colecției."
+  },
+  "collections.topic_special_chars_hint": {
+    "source": "Special characters will be removed when saving",
+    "message": "Caracterele speciale vor fi eliminate la salvare"
+  },
+  "collections.unlisted_collections_description": {
+    "source": "These don’t appear on your profile to others. Anyone with the link can discover them.",
+    "message": "Ceilalți nu văd aceste colecții pe profilul tău. Oricine are linkul le poate găsi."
+  },
+  "collections.unlisted_collections_with_count": {
+    "source": "Unlisted collections ({count})",
+    "message": "Colecții nelistate ({count})"
+  },
+  "collections.view_collection": {
+    "source": "View collection",
+    "message": "Vezi colecția"
+  },
+  "collections.visibility_public": {
+    "source": "Public",
+    "message": "Publică"
+  },
+  "collections.visibility_public_hint": {
+    "source": "Discoverable in search results and other areas where recommendations appear.",
+    "message": "Poate apărea în căutări și în alte locuri cu recomandări."
+  },
+  "collections.visibility_title": {
+    "source": "Visibility",
+    "message": "Vizibilitate"
+  },
+  "collections.visibility_unlisted": {
+    "source": "Unlisted",
+    "message": "Nelistată"
+  },
+  "collections.visibility_unlisted_hint": {
+    "source": "Visible to anyone with a link. Hidden from search results and recommendations.",
+    "message": "Vizibilă oricui are linkul. Nu apare în căutări și recomandări."
+  },
+  "column.create_list": {
+    "source": "Create list",
+    "message": "Creează o listă"
+  },
+  "column.firehose_local": {
+    "source": "Live feed for this server",
+    "message": "Flux în timp real pentru acest server"
+  },
+  "column.firehose_singular": {
+    "source": "Live feed",
+    "message": "Flux în timp real"
+  },
+  "column.list_members": {
+    "source": "Manage list members",
+    "message": "Gestionează membrii listei"
+  },
+  "column.other_collections": {
+    "source": "Collections by {name}",
+    "message": "Colecțiile lui {name}"
+  },
+  "column.your_collections": {
+    "source": "Your Collections",
+    "message": "Colecțiile tale"
+  },
+  "column_search.cancel": {
+    "source": "Cancel",
+    "message": "Anulează"
+  },
+  "compose.error.blank_post": {
+    "source": "Post can't be blank.",
+    "message": "Postarea nu poate fi goală."
+  },
+  "compose_form.poll.single": {
+    "source": "Single choice",
+    "message": "O singură opțiune"
+  },
+  "confirmations.delete.title": {
+    "source": "Delete post?",
+    "message": "Ștergi postarea?"
+  },
+  "confirmations.delete_collection.confirm": {
+    "source": "Delete",
+    "message": "Șterge"
+  },
+  "confirmations.delete_collection.message": {
+    "source": "This action cannot be undone.",
+    "message": "Această acțiune nu poate fi anulată."
+  },
+  "confirmations.delete_collection.title": {
+    "source": "Delete \"{name}\"?",
+    "message": "Ștergi „{name}”?"
+  },
+  "confirmations.delete_list.title": {
+    "source": "Delete list?",
+    "message": "Ștergi lista?"
+  },
+  "confirmations.discard_draft.confirm": {
+    "source": "Discard and continue",
+    "message": "Renunță și continuă"
+  },
+  "confirmations.discard_draft.edit.cancel": {
+    "source": "Resume editing",
+    "message": "Continuă editarea"
+  },
+  "confirmations.discard_draft.edit.message": {
+    "source": "Continuing will discard any changes you have made to the post you are currently editing.",
+    "message": "Dacă vei continua, vei pierde toate modificările făcute la postarea pe care o editezi."
+  },
+  "confirmations.discard_draft.edit.title": {
+    "source": "Discard changes to your post?",
+    "message": "Renunți la modificările postării?"
+  },
+  "confirmations.discard_draft.post.cancel": {
+    "source": "Resume draft",
+    "message": "Continuă să scrii ciorna"
+  },
+  "confirmations.discard_draft.post.message": {
+    "source": "Continuing will discard the post you are currently composing.",
+    "message": "Dacă vei continua, vei pierde postarea pe care o scrii."
+  },
+  "confirmations.discard_draft.post.title": {
+    "source": "Discard your draft post?",
+    "message": "Renunți la ciorna postării?"
+  },
+  "confirmations.follow_to_list.confirm": {
+    "source": "Follow and add to list",
+    "message": "Urmărește și adaugă la listă"
+  },
+  "confirmations.follow_to_list.message": {
+    "source": "You need to be following {name} to add them to a list.",
+    "message": "Trebuie să urmărești contul {name} pentru a-l adăuga la o listă."
+  },
+  "confirmations.follow_to_list.title": {
+    "source": "Follow user?",
+    "message": "Urmărești acest cont?"
+  },
+  "confirmations.hide_featured_tab.confirm": {
+    "source": "Hide tab",
+    "message": "Ascunde fila"
+  },
+  "confirmations.hide_featured_tab.intro": {
+    "source": "You can change this at any time under <i>Edit profile > Profile tab settings</i>.",
+    "message": "Poți schimba asta oricând din <i>Editează profilul > Setările filelor profilului</i>."
+  },
+  "confirmations.hide_featured_tab.message": {
+    "source": "This will hide the tab for users on {serverName} and other servers running the latest version of Mastodon. Other displays may vary.",
+    "message": "Fila va fi ascunsă pentru utilizatorii de pe {serverName} și de pe alte servere cu cea mai recentă versiune Mastodon. În alte interfețe, aspectul poate fi diferit."
+  },
+  "confirmations.hide_featured_tab.title": {
+    "source": "Hide \"Featured\" tab?",
+    "message": "Ascunzi fila „Selecții”?"
+  },
+  "confirmations.logout.title": {
+    "source": "Log out?",
+    "message": "Te deconectezi?"
+  },
+  "confirmations.missing_alt_text.confirm": {
+    "source": "Add alt text",
+    "message": "Adaugă text alternativ"
+  },
+  "confirmations.missing_alt_text.title": {
+    "source": "Add alt text?",
+    "message": "Adaugi text alternativ?"
+  },
+  "confirmations.private_quote_notify.cancel": {
+    "source": "Back to editing",
+    "message": "Înapoi la editare"
+  },
+  "confirmations.private_quote_notify.confirm": {
+    "source": "Publish post",
+    "message": "Publică postarea"
+  },
+  "confirmations.private_quote_notify.do_not_show_again": {
+    "source": "Don't show me this message again",
+    "message": "Nu-mi mai arăta acest mesaj"
+  },
+  "confirmations.private_quote_notify.message": {
+    "source": "The person you are quoting and other mentions will be notified and will be able to view your post, even if they're not following you.",
+    "message": "Persoana pe care o citezi și celelalte persoane menționate vor fi notificate și îți vor putea vedea postarea, chiar dacă nu te urmăresc."
+  },
+  "confirmations.private_quote_notify.title": {
+    "source": "Share with followers and mentioned users?",
+    "message": "Distribui urmăritorilor și persoanelor menționate?"
+  },
+  "confirmations.quiet_post_quote_info.dismiss": {
+    "source": "Don't remind me again",
+    "message": "Nu-mi mai aminti"
+  },
+  "confirmations.quiet_post_quote_info.got_it": {
+    "source": "Got it",
+    "message": "Am înțeles"
+  },
+  "confirmations.quiet_post_quote_info.message": {
+    "source": "When quoting a quiet public post, your post will be hidden from trending timelines.",
+    "message": "Când citezi o postare publică discretă, postarea ta nu va apărea în fluxurile cu tendințe."
+  },
+  "confirmations.quiet_post_quote_info.title": {
+    "source": "Quoting quiet public posts",
+    "message": "Citarea postărilor publice discrete"
+  },
+  "confirmations.redraft.message": {
+    "source": "Are you sure you want to delete this post and re-draft it? Favorites and boosts will be lost, and replies to the original post will be orphaned.",
+    "message": "Sigur vrei să ștergi această postare și s-o transformi în ciornă? Favoritele și redistribuirile se vor pierde, iar răspunsurile nu vor mai fi legate de postarea originală."
+  },
+  "confirmations.redraft.title": {
+    "source": "Delete & redraft post?",
+    "message": "Ștergi postarea și refaci ciorna?"
+  },
+  "confirmations.remove_from_followers.confirm": {
+    "source": "Remove follower",
+    "message": "Elimină urmăritorul"
+  },
+  "confirmations.remove_from_followers.title": {
+    "source": "Remove follower?",
+    "message": "Elimini urmăritorul?"
+  },
+  "confirmations.revoke_collection_inclusion.confirm": {
+    "source": "Remove me",
+    "message": "Elimină-mă"
+  },
+  "confirmations.revoke_collection_inclusion.message": {
+    "source": "The curator won't be able to re-add you to this collection for 24 hours. To prevent them from adding you to collections permanently, you can block them.",
+    "message": "Administratorul colecției nu te va putea adăuga din nou la această colecție timp de 24 de ore. Pentru a-l împiedica să te adauge la colecții pe viitor, îl poți bloca."
+  },
+  "confirmations.revoke_collection_inclusion.title": {
+    "source": "Remove yourself from this collection?",
+    "message": "Te elimini din această colecție?"
+  },
+  "confirmations.revoke_quote.title": {
+    "source": "Remove post?",
+    "message": "Elimini postarea?"
+  },
+  "confirmations.unblock.confirm": {
+    "source": "Unblock",
+    "message": "Deblochează"
+  },
+  "confirmations.unblock.title": {
+    "source": "Unblock {name}?",
+    "message": "Deblochezi contul {name}?"
+  },
+  "confirmations.unfollow.title": {
+    "source": "Unfollow {name}?",
+    "message": "Nu mai urmărești contul {name}?"
+  },
+  "confirmations.withdraw_request.confirm": {
+    "source": "Withdraw request",
+    "message": "Retrage cererea"
+  },
+  "confirmations.withdraw_request.title": {
+    "source": "Withdraw request to follow {name}?",
+    "message": "Retragi cererea de urmărire pentru contul {name}?"
+  },
+  "custom_homepage.about": {
+    "source": "About",
+    "message": "Despre"
+  },
+  "custom_homepage.about_this_server": {
+    "source": "About this server",
+    "message": "Despre acest server"
+  },
+  "custom_homepage.administered_by": {
+    "source": "Administered by",
+    "message": "Administrat de"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "Contact:"
+  },
+  "custom_homepage.latest_activity": {
+    "source": "Latest activity",
+    "message": "Activitate recentă"
+  },
+  "custom_homepage.these_are_the_latest_posts": {
+    "source": "These are the latest 40 posts from accounts on this server.",
+    "message": "Acestea sunt ultimele 40 de postări ale conturilor de pe acest server."
+  },
+  "dismissable_banner.public_timeline": {
+    "source": "These are the most recent public posts from people on the fediverse that people on {domain} follow.",
+    "message": "Acestea sunt cele mai recente postări publice din Fediverse, de la persoane urmărite de utilizatorii de pe {domain}."
+  },
+  "email_subscriptions.email": {
+    "source": "Email",
+    "message": "E-mail"
+  },
+  "email_subscriptions.form.action": {
+    "source": "Subscribe",
+    "message": "Abonează-te"
+  },
+  "email_subscriptions.form.bottom": {
+    "source": "Get posts in your inbox without creating a Mastodon account. Unsubscribe at any time. For more information, refer to the <a>Privacy Policy</a>.",
+    "message": "Primește postările prin e-mail fără să creezi un cont Mastodon. Te poți dezabona oricând. Pentru detalii, consultă <a>Politica de confidențialitate</a>."
+  },
+  "email_subscriptions.form.title": {
+    "source": "Sign up for email updates from {name}",
+    "message": "Abonează-te la noutăți prin e-mail de la {name}"
+  },
+  "email_subscriptions.submitted.lead": {
+    "source": "Check your inbox for an email to finish signing up for email updates.",
+    "message": "Verifică-ți căsuța poștală pentru a găsi mesajul prin care poți confirma abonarea."
+  },
+  "email_subscriptions.submitted.title": {
+    "source": "One more step",
+    "message": "Încă un pas"
+  },
+  "email_subscriptions.validation.email.blocked": {
+    "source": "Blocked email provider",
+    "message": "Furnizor de e-mail blocat"
+  },
+  "email_subscriptions.validation.email.invalid": {
+    "source": "Invalid email address",
+    "message": "Adresă de e-mail nevalidă"
+  },
+  "account_list.hidden_notice": {
+    "source": "This is only visible to you. To show this list to others, go to <link>{page} > {modal} > {field}</link>.",
+    "message": "Doar tu vezi această listă. Pentru a o arăta altora, accesează <link>{page} > {modal} > {field}</link>."
+  },
+  "account_list.total": {
+    "source": "{total, plural, one {# account} other {# accounts}}",
+    "message": "{total, plural, one {# cont} few {# conturi} other {# de conturi}}"
+  },
+  "admin.impact_report.instance_accounts": {
+    "source": "Accounts profiles this would delete",
+    "message": "Profiluri de cont care vor fi șterse"
+  },
+  "alert.need_reload.message": {
+    "source": "Mastodon has been updated. Some things may not work correctly until you reload the page.",
+    "message": "Mastodon a fost actualizat. Unele funcții pot avea probleme până când reîncarci pagina."
+  },
+  "alt_text_modal.add_text_from_image": {
+    "source": "Add text from image",
+    "message": "Adaugă textul din imagine"
+  },
+  "alt_text_modal.cancel": {
+    "source": "Cancel",
+    "message": "Anulează"
+  },
+  "alt_text_modal.change_thumbnail": {
+    "source": "Change thumbnail",
+    "message": "Schimbă miniatura"
+  },
+  "alt_text_modal.describe_for_people_with_hearing_impairments": {
+    "source": "Describe this for people with hearing impairments…",
+    "message": "Descrie conținutul pentru persoanele cu deficiențe de auz…"
+  },
+  "alt_text_modal.describe_for_people_with_visual_impairments": {
+    "source": "Describe this for people with visual impairments…",
+    "message": "Descrie conținutul pentru persoanele cu deficiențe de vedere…"
+  },
+  "alt_text_modal.done": {
+    "source": "Done",
+    "message": "Gata"
+  },
+  "block_modal.no_collections": {
+    "source": "Neither of you can add each other to collections. You'll be automatically removed from each others' existing collections, if applicable.",
+    "message": "Nu vă mai puteți adăuga unul pe celălalt la colecții. Veți fi eliminați automat din colecțiile în care ați fost deja incluși."
+  },
+  "block_modal.remote_users_caveat": {
+    "source": "We will ask the server {domain} to respect your decision. However, compliance is not guaranteed since some servers may handle blocks differently. Public posts may still be visible to non-logged-in users.",
+    "message": "Vom cere serverului {domain} să îți respecte decizia. Unele servere tratează blocările diferit, așa că nu putem garanta că decizia va fi respectată. Postările publice pot rămâne vizibile celor care nu s-au autentificat."
+  },
+  "block_modal.show_less": {
+    "source": "Show less",
+    "message": "Arată mai puțin"
+  },
+  "block_modal.show_more": {
+    "source": "Show more",
+    "message": "Arată mai mult"
+  },
+  "block_modal.they_cant_mention": {
+    "source": "You can't mention, follow, or quote each other.",
+    "message": "Nu vă mai puteți menționa, urmări sau cita reciproc."
+  },
+  "block_modal.they_cant_see_posts": {
+    "source": "They can't see your content and you won't see theirs.",
+    "message": "Niciuna dintre părți nu va mai vedea conținutul celeilalte."
+  },
+  "block_modal.they_will_know": {
+    "source": "They can see that they're blocked.",
+    "message": "Persoana poate vedea că este blocată."
+  },
+  "block_modal.title": {
+    "source": "Block user?",
+    "message": "Blochezi acest cont?"
+  },
+  "block_modal.you_wont_see_mentions": {
+    "source": "You won't see posts from others that mention them.",
+    "message": "Nu vei vedea postările altora care menționează acest cont."
+  },
+  "boost_modal.reblog": {
+    "source": "Boost post?",
+    "message": "Redistribui postarea?"
+  },
+  "boost_modal.undo_reblog": {
+    "source": "Unboost post?",
+    "message": "Anulezi redistribuirea?"
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "bundle_modal_error.message": {
+    "source": "Something went wrong while loading this screen.",
+    "message": "A apărut o eroare la încărcarea acestui ecran."
+  },
+  "callout.dismiss": {
+    "source": "Dismiss",
+    "message": "Închide"
+  },
+  "carousel.current": {
+    "source": "<sr>Slide</sr> {current, number} / {max, number}",
+    "message": "<sr>Diapozitivul</sr> {current, number} / {max, number}"
+  },
+  "carousel.slide": {
+    "source": "Slide {current, number} of {max, number}",
+    "message": "Diapozitivul {current, number} din {max, number}"
+  },
+  "character_counter.recommended": {
+    "source": "{currentLength}/{maxLength} recommended characters",
+    "message": "{currentLength}/{maxLength} caractere recomandate"
+  },
+  "combobox.close_results": {
+    "source": "Close results",
+    "message": "Închide rezultatele"
+  },
+  "combobox.loading": {
+    "source": "Loading",
+    "message": "Se încarcă"
+  },
+  "combobox.no_results_found": {
+    "source": "No results for this search",
+    "message": "Niciun rezultat pentru această căutare"
+  },
+  "combobox.open_results": {
+    "source": "Open results",
+    "message": "Deschide rezultatele"
+  },
+  "combobox.results_available": {
+    "source": "{count, plural, one {# suggestion} other {# suggestions}} available. Use up and down arrow keys to navigate. Press Enter key to select.",
+    "message": "{count, plural, one {# sugestie disponibilă} few {# sugestii disponibile} other {# de sugestii disponibile}}. Folosește săgețile sus și jos pentru a naviga. Apasă Enter pentru a selecta."
+  },
+  "content_warning.hide": {
+    "source": "Hide post",
+    "message": "Ascunde postarea"
+  },
+  "content_warning.show_short": {
+    "source": "Show",
+    "message": "Afișează"
+  },
+  "copy_icon_button.copy_this_text": {
+    "source": "Copy link to clipboard",
+    "message": "Copiază linkul în clipboard"
+  },
+  "domain_block_modal.block": {
+    "source": "Block server",
+    "message": "Blochează serverul"
+  },
+  "domain_block_modal.block_account_instead": {
+    "source": "Block @{name} instead",
+    "message": "Blochează doar contul @{name}"
+  },
+  "domain_block_modal.they_can_interact_with_old_posts": {
+    "source": "People from this server can interact with your old posts.",
+    "message": "Persoanele de pe acest server pot interacționa cu postările tale vechi."
+  },
+  "domain_block_modal.they_cant_follow": {
+    "source": "Nobody from this server can follow you.",
+    "message": "Nimeni de pe acest server nu te poate urmări."
+  },
+  "domain_block_modal.they_wont_know": {
+    "source": "They won't know they've been blocked.",
+    "message": "Persoanele de pe acest server nu vor ști că le-ai blocat."
+  },
+  "domain_block_modal.title": {
+    "source": "Block domain?",
+    "message": "Blochezi domeniul?"
+  },
+  "domain_block_modal.you_will_lose_num_followers": {
+    "source": "You will lose {followersCount, plural, one {{followersCountDisplay} follower} other {{followersCountDisplay} followers}} and {followingCount, plural, one {{followingCountDisplay} person you follow} other {{followingCountDisplay} people you follow}}.",
+    "message": "Vei pierde {followersCount, plural, one {{followersCountDisplay} urmăritor} few {{followersCountDisplay} urmăritori} other {{followersCountDisplay} de urmăritori}} și vei înceta să urmărești {followingCount, plural, one {{followingCountDisplay} persoană} few {{followingCountDisplay} persoane} other {{followingCountDisplay} de persoane}}."
+  },
+  "domain_block_modal.you_will_lose_relationships": {
+    "source": "You will lose all followers and people you follow from this server.",
+    "message": "Vei pierde toți urmăritorii de pe acest server și vei înceta să urmărești toate conturile sale."
+  },
+  "domain_block_modal.you_wont_see_posts": {
+    "source": "You won't see posts or notifications from users on this server.",
+    "message": "Nu vei vedea postări sau notificări de la utilizatorii acestui server."
+  },
+  "dropdown.empty": {
+    "source": "Select an option",
+    "message": "Alege o opțiune"
+  },
+  "empty_column.account_featured.other": {
+    "source": "{acct} has not featured anything yet.",
+    "message": "{acct} încă nu a evidențiat nimic."
+  },
+  "empty_column.account_featured_self.no_collections_button": {
+    "source": "Create a collection",
+    "message": "Creează o colecție"
+  },
+  "empty_column.account_featured_self.no_collections_hide_tab": {
+    "source": "Hide this tab instead",
+    "message": "Ascunde această filă"
+  },
+  "empty_column.account_featured_self.showcase_accounts": {
+    "source": "Showcase your favorite accounts",
+    "message": "Evidențiază conturile preferate"
+  },
+  "empty_column.account_featured_self.showcase_accounts_desc": {
+    "source": "Collections are curated lists of accounts to help others discover more of the Fediverse.",
+    "message": "Colecțiile sunt liste de conturi pe care le alegi pentru a-i ajuta pe ceilalți să descopere mai mult din Fediverse."
+  },
+  "empty_column.account_hides_collections": {
+    "source": "This user has chosen to not make this information available",
+    "message": "Acest cont a ales să ascundă aceste informații"
+  },
+  "empty_column.collections": {
+    "source": "{acct} has not created any collections yet.",
+    "message": "{acct} încă nu a creat nicio colecție."
+  },
+  "empty_column.collections.featured_in": {
+    "source": "You have not been added to any collections yet.",
+    "message": "Încă nu ai fost adăugat în nicio colecție."
+  },
+  "empty_column.collections.featured_in_undiscoverable": {
+    "source": "In order for people to add you to collections, you need to allow featuring in discovery experiences from <link>Preferences > Privacy and reach</link>",
+    "message": "Pentru ca ceilalți să te poată adăuga în colecții, permite afișarea contului în recomandări din <link>Preferințe > Confidențialitate și vizibilitate</link>."
+  },
+  "empty_column.collections_self": {
+    "source": "You have not created any collections yet.",
+    "message": "Încă nu ai creat nicio colecție."
+  },
+  "empty_column.disabled_feed": {
+    "source": "This feed has been disabled by your server administrators.",
+    "message": "Administratorii serverului tău au dezactivat acest flux."
+  },
+  "empty_column.favourites": {
+    "source": "No one has favorited this post yet. When someone does, they will show up here.",
+    "message": "Nimeni nu a adăugat încă această postare la favorite. Cei care o adaugă vor apărea aici."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up.",
+    "message": "Fluxul principal este gol! Urmărește mai multe persoane pentru a-l popula."
+  },
+  "empty_state.no_results": {
+    "source": "No results",
+    "message": "Niciun rezultat"
+  },
+  "error.no_hashtag_feed_access": {
+    "source": "Join or log in to view and follow this hashtag.",
+    "message": "Creează un cont sau autentifică-te pentru a vedea și urmări acest hashtag."
+  },
+  "featured_carousel.header": {
+    "source": "{count, plural, one {Pinned Post} other {Pinned Posts}}",
+    "message": "{count, plural, one {Postare fixată} few {Postări fixate} other {Postări fixate}}"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "+{count}"
+  },
+  "featured_tags.suggestions": {
+    "source": "Lately you’ve posted about {items}. Add these as featured hashtags?",
+    "message": "Ai postat recent despre {items}. Le adaugi la hashtagurile evidențiate?"
+  },
+  "featured_tags.suggestions.add": {
+    "source": "Add",
+    "message": "Adaugă"
+  },
+  "featured_tags.suggestions.added": {
+    "source": "Manage your featured hashtags at any time under <link>Edit Profile > Featured hashtags</link>.",
+    "message": "Poți gestiona oricând hashtagurile evidențiate din <link>Editează profilul > Hashtaguri evidențiate</link>."
+  },
+  "featured_tags.suggestions.dismiss": {
+    "source": "No thanks",
+    "message": "Nu, mulțumesc"
+  },
+  "filter_warning.matches_filter": {
+    "source": "Matches filter “<span>{title}</span>”",
+    "message": "Se potrivește filtrului „<span>{title}</span>”"
+  },
+  "filtered_notifications_banner.pending_requests": {
+    "source": "From {count, plural, =0 {no one} one {one person} other {# people}} you may know",
+    "message": "De la {count, plural, =0 {nicio persoană} one {o persoană} few {# persoane} other {# de persoane}} pe care le-ai putea cunoaște"
+  },
+  "filtered_notifications_banner.title": {
+    "source": "Filtered notifications",
+    "message": "Notificări filtrate"
+  },
+  "follow_suggestions.curated_suggestion": {
+    "source": "Staff pick",
+    "message": "Alegerea echipei"
+  },
+  "follow_suggestions.featured_longer": {
+    "source": "Hand-picked by the {domain} team",
+    "message": "Ales de echipa {domain}"
+  },
+  "follow_suggestions.friends_of_friends_longer": {
+    "source": "Popular among people you follow",
+    "message": "Popular în rândul persoanelor pe care le urmărești"
+  },
+  "follow_suggestions.hints.featured": {
+    "source": "This profile has been hand-picked by the {domain} team.",
+    "message": "Echipa {domain} a ales personal acest profil."
+  },
+  "follow_suggestions.hints.friends_of_friends": {
+    "source": "This profile is popular among the people you follow.",
+    "message": "Acest profil este popular în rândul persoanelor pe care le urmărești."
+  },
+  "follow_suggestions.hints.most_followed": {
+    "source": "This profile is one of the most followed on {domain}.",
+    "message": "Acest profil este printre cele mai urmărite de pe {domain}."
+  },
+  "follow_suggestions.hints.most_interactions": {
+    "source": "This profile has been recently getting a lot of attention on {domain}.",
+    "message": "Acest profil a atras multă atenție recent pe {domain}."
+  },
+  "follow_suggestions.hints.similar_to_recently_followed": {
+    "source": "This profile is similar to the profiles you have most recently followed.",
+    "message": "Acest profil seamănă cu profilurile pe care ai început să le urmărești recent."
+  },
+  "follow_suggestions.popular_suggestion_longer": {
+    "source": "Popular on {domain}",
+    "message": "Popular pe {domain}"
+  },
+  "follow_suggestions.similar_to_recently_followed_longer": {
+    "source": "Similar to profiles you recently followed",
+    "message": "Similar profilurilor urmărite recent"
+  },
+  "followers.hide_other_followers": {
+    "source": "This user has chosen to not make their other followers visible",
+    "message": "Acest cont a ales să nu își afișeze ceilalți urmăritori"
+  },
+  "followers.title": {
+    "source": "Following {name}",
+    "message": "Urmăresc contul {name}"
+  },
+  "following.hide_other_following": {
+    "source": "This user has chosen to not make the rest of who they follow visible",
+    "message": "Acest cont a ales să nu afișeze celelalte conturi pe care le urmărește"
+  },
+  "following.title": {
+    "source": "Followed by {name}",
+    "message": "Urmăriți de {name}"
+  },
+  "footer.about_mastodon": {
+    "source": "About Mastodon",
+    "message": "Despre Mastodon"
+  },
+  "footer.about_server": {
+    "source": "About {domain}",
+    "message": "Despre {domain}"
+  },
+  "footer.about_this_server": {
+    "source": "About",
+    "message": "Despre"
+  },
+  "footer.status": {
+    "source": "Status",
+    "message": "Stare"
+  },
+  "footer.terms_of_service": {
+    "source": "Terms of service",
+    "message": "Condiții de utilizare"
+  },
+  "form_error.blank": {
+    "source": "Field cannot be blank.",
+    "message": "Câmpul nu poate fi gol."
+  },
+  "form_field.optional": {
+    "source": "(optional)",
+    "message": "(opțional)"
+  },
+  "hashtag.admin_moderation": {
+    "source": "Open moderation interface for #{name}",
+    "message": "Deschide interfața de moderare pentru #{name}"
+  },
+  "hashtag.browse": {
+    "source": "Browse posts in #{hashtag}",
+    "message": "Răsfoiește postările cu #{hashtag}"
+  },
+  "hashtag.browse_from_account": {
+    "source": "Browse posts from @{name} in #{hashtag}",
+    "message": "Răsfoiește postările contului @{name} cu #{hashtag}"
+  },
+  "hashtag.counter_by_accounts": {
+    "source": "{count, plural, one {{counter} participant} other {{counter} participants}}",
+    "message": "{count, plural, one {{counter} participant} few {{counter} participanți} other {{counter} de participanți}}"
+  },
+  "hashtag.counter_by_uses": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}}",
+    "message": "{count, plural, one {{counter} postare} few {{counter} postări} other {{counter} de postări}}"
+  },
+  "hashtag.counter_by_uses_today": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}} today",
+    "message": "Astăzi: {count, plural, one {{counter} postare} few {{counter} postări} other {{counter} de postări}}"
+  },
+  "hashtag.mute": {
+    "source": "Mute #{hashtag}",
+    "message": "Treci #{hashtag} pe silențios"
+  },
+  "hashtags.and_other": {
+    "source": "…and {count, plural, other {# more}}",
+    "message": "…și încă {count, plural, one {#} other {#}}"
+  },
+  "hints.profiles.followers_may_be_missing": {
+    "source": "Followers for this profile may be missing.",
+    "message": "Este posibil ca unii urmăritori ai acestui profil să nu apară aici."
+  },
+  "hints.profiles.follows_may_be_missing": {
+    "source": "Follows for this profile may be missing.",
+    "message": "Este posibil ca unele persoane urmărite de acest profil să nu apară aici."
+  },
+  "hints.profiles.posts_may_be_missing": {
+    "source": "Some posts from this profile may be missing.",
+    "message": "Este posibil ca unele postări ale acestui profil să nu apară aici."
+  },
+  "hints.profiles.see_more_followers": {
+    "source": "See more followers on {domain}",
+    "message": "Vezi mai mulți urmăritori pe {domain}"
+  },
+  "hints.profiles.see_more_follows": {
+    "source": "See more follows on {domain}",
+    "message": "Vezi mai multe conturi urmărite pe {domain}"
+  },
+  "hints.profiles.see_more_posts": {
+    "source": "See more posts on {domain}",
+    "message": "Vezi mai multe postări pe {domain}"
+  },
+  "home.column_settings.show_quotes": {
+    "source": "Show quotes",
+    "message": "Afișează citările"
+  },
+  "ignore_notifications_modal.bots_title": {
+    "source": "Ignore notifications from bots?",
+    "message": "Ignori notificările de la boți?"
+  },
+  "ignore_notifications_modal.disclaimer": {
+    "source": "Mastodon cannot inform users that you've ignored their notifications. Ignoring notifications will not stop the messages themselves from being sent.",
+    "message": "Mastodon nu îi poate informa pe utilizatori că le ignori notificările. Ignorarea notificărilor nu împiedică trimiterea mesajelor."
+  },
+  "ignore_notifications_modal.filter_instead": {
+    "source": "Filter instead",
+    "message": "Filtrează în schimb"
+  },
+  "ignore_notifications_modal.filter_to_act_users": {
+    "source": "You'll still be able to accept, reject, or report users",
+    "message": "Vei putea în continuare să accepți, să respingi sau să raportezi utilizatori"
+  },
+  "ignore_notifications_modal.filter_to_avoid_confusion": {
+    "source": "Filtering helps avoid potential confusion",
+    "message": "Filtrarea ajută la evitarea confuziilor"
+  },
+  "ignore_notifications_modal.filter_to_review_separately": {
+    "source": "You can review filtered notifications separately",
+    "message": "Poți verifica separat notificările filtrate"
+  },
+  "ignore_notifications_modal.ignore": {
+    "source": "Ignore notifications",
+    "message": "Ignoră notificările"
+  },
+  "ignore_notifications_modal.limited_accounts_title": {
+    "source": "Ignore notifications from moderated accounts?",
+    "message": "Ignori notificările de la conturile supuse moderării?"
+  },
+  "ignore_notifications_modal.new_accounts_title": {
+    "source": "Ignore notifications from new accounts?",
+    "message": "Ignori notificările de la conturile noi?"
+  },
+  "ignore_notifications_modal.not_followers_title": {
+    "source": "Ignore notifications from people not following you?",
+    "message": "Ignori notificările de la persoanele care nu te urmăresc?"
+  },
+  "ignore_notifications_modal.not_following_title": {
+    "source": "Ignore notifications from people you don't follow?",
+    "message": "Ignori notificările de la persoanele pe care nu le urmărești?"
+  },
+  "ignore_notifications_modal.private_mentions_title": {
+    "source": "Ignore notifications from unsolicited Private Mentions?",
+    "message": "Ignori notificările pentru mențiunile private nesolicitate?"
+  },
+  "info_button.label": {
+    "source": "Help",
+    "message": "Ajutor"
+  },
+  "info_button.what_is_alt_text": {
+    "source": "<h1>What is alt text?</h1> <p>Alt text provides image descriptions for people with vision impairments, low-bandwidth connections, or those seeking extra context.</p> <p>You can improve accessibility and understanding for everyone by writing clear, concise, and objective alt text.</p> <ul> <li>Capture important elements</li> <li>Summarize text in images</li> <li>Use regular sentence structure</li> <li>Avoid redundant information</li> <li>Focus on trends and key findings in complex visuals (like diagrams or maps)</li> </ul>",
+    "message": "<h1>Ce este textul alternativ?</h1> <p>Textul alternativ descrie imaginile pentru persoanele cu deficiențe de vedere, pentru cei cu conexiuni lente și pentru cei care au nevoie de mai mult context.</p> <p>Poți îmbunătăți accesibilitatea și înțelegerea pentru toată lumea dacă scrii un text alternativ clar, concis și obiectiv.</p> <ul> <li>Descrie elementele importante</li> <li>Rezumă textul din imagini</li> <li>Scrie în propoziții obișnuite</li> <li>Evită informațiile redundante</li> <li>Evidențiază tendințele și concluziile principale din imagini complexe, cum ar fi diagramele și hărțile</li> </ul>"
+  },
+  "interaction_modal.action": {
+    "source": "To interact with {name}'s post, you need to sign into your account on whatever Mastodon server you use.",
+    "message": "Pentru a interacționa cu postarea contului {name}, autentifică-te pe serverul Mastodon pe care îl folosești."
+  },
+  "interaction_modal.action_follow": {
+    "source": "To follow {name}, you need to sign into your account on whatever Mastodon server you use.",
+    "message": "Pentru a urmări contul {name}, autentifică-te pe serverul Mastodon pe care îl folosești."
+  },
+  "interaction_modal.go": {
+    "source": "Go",
+    "message": "Continuă"
+  },
+  "interaction_modal.no_account_yet": {
+    "source": "Don't have an account yet?",
+    "message": "Nu ai încă un cont?"
+  },
+  "interaction_modal.title": {
+    "source": "Sign in to continue",
+    "message": "Autentifică-te pentru a continua"
+  },
+  "interaction_modal.username_prompt": {
+    "source": "E.g. {example}",
+    "message": "De exemplu: {example}"
+  },
+  "learn_more_link.got_it": {
+    "source": "Got it",
+    "message": "Am înțeles"
+  },
+  "lightbox.zoom_in": {
+    "source": "Zoom to actual size",
+    "message": "Mărește la dimensiunea reală"
+  },
+  "lightbox.zoom_out": {
+    "source": "Zoom to fit",
+    "message": "Micșorează pentru a încăpea în cadru"
+  },
+  "limited_account_hint.title": {
+    "source": "This profile or server has been hidden by the moderators of {domain}.",
+    "message": "Acest profil sau server a fost ascuns de moderatorii de pe {domain}."
+  },
+  "link_preview.more_from_author": {
+    "source": "More from {name}",
+    "message": "Mai multe de la {name}"
+  },
+  "link_preview.shares": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}}",
+    "message": "{count, plural, one {{counter} postare} few {{counter} postări} other {{counter} de postări}}"
+  },
+  "media_gallery.hide": {
+    "source": "Hide",
+    "message": "Ascunde"
+  },
+  "password_confirmation.exceeds_maxlength": {
+    "source": "Password confirmation exceeds the maximum password length",
+    "message": "Confirmarea parolei depășește lungimea maximă a parolei"
+  },
+  "password_confirmation.mismatching": {
+    "source": "Password confirmation does not match",
+    "message": "Confirmarea nu corespunde parolei"
+  },
+  "quote_error.quote": {
+    "source": "Only one quote at a time is allowed.",
+    "message": "Poți cita o singură postare odată."
+  },
+  "quote_error.unauthorized": {
+    "source": "You are not authorized to quote this post.",
+    "message": "Nu ai permisiunea să citezi această postare."
+  },
+  "recommended": {
+    "source": "Recommended",
+    "message": "Recomandat"
+  },
+  "regeneration_indicator.please_stand_by": {
+    "source": "Please stand by.",
+    "message": "Te rugăm să aștepți."
+  },
+  "regeneration_indicator.preparing_your_home_feed": {
+    "source": "Preparing your home feed…",
+    "message": "Se pregătește fluxul principal…"
+  },
+  "relative_time.minutes": {
+    "source": "{number}m",
+    "message": "{number} min"
+  },
+  "relative_time.seconds": {
+    "source": "{number}s",
+    "message": "{number} s"
+  },
+  "remove_quote_hint.button_label": {
+    "source": "Got it",
+    "message": "Am înțeles"
+  },
+  "remove_quote_hint.message": {
+    "source": "You can do so from the {icon} options menu.",
+    "message": "O poți elimina din meniul de opțiuni {icon}."
+  },
+  "remove_quote_hint.title": {
+    "source": "Want to remove your quoted post?",
+    "message": "Vrei să elimini postarea citată?"
+  },
+  "reply_indicator.attachments": {
+    "source": "{count, plural, one {# attachment} other {# attachments}}",
+    "message": "{count, plural, one {# fișier atașat} few {# fișiere atașate} other {# de fișiere atașate}}"
+  },
+  "reply_indicator.poll": {
+    "source": "Poll",
+    "message": "Sondaj"
+  },
+  "server_banner.is_one_of_many": {
+    "source": "{domain} is one of the many independent Mastodon servers you can use to participate in the fediverse.",
+    "message": "{domain} este unul dintre numeroasele servere Mastodon independente prin care poți participa la Fediverse."
+  },
+  "server_banner.more_about_this_server": {
+    "source": "More about this server",
+    "message": "Mai multe despre acest server"
+  },
+  "sign_in_banner.follow_anyone": {
+    "source": "Follow anyone across the fediverse and see it all in chronological order. No algorithms, ads, or clickbait in sight.",
+    "message": "Urmărește pe oricine din Fediverse și vezi postările în ordine cronologică. Fără algoritmi, reclame sau titluri înșelătoare."
+  },
+  "sign_in_banner.mastodon_is": {
+    "source": "Mastodon is the best way to keep up with what's happening.",
+    "message": "Mastodon este cel mai bun mod de a fi la curent cu ce se întâmplă."
+  },
+  "skip_links.hotkey": {
+    "source": "<span>Hotkey</span> {hotkey}",
+    "message": "<span>Scurtătură</span> {hotkey}"
+  },
+  "skip_links.skip_to_content": {
+    "source": "Skip to main content",
+    "message": "Sari la conținutul principal"
+  },
+  "skip_links.skip_to_navigation": {
+    "source": "Skip to main navigation",
+    "message": "Sari la navigarea principală"
+  },
+  "tabs_bar.menu": {
+    "source": "Menu",
+    "message": "Meniu"
+  },
+  "tabs_bar.publish": {
+    "source": "New Post",
+    "message": "Postare nouă"
+  },
+  "tabs_bar.quick_links": {
+    "source": "Quick links",
+    "message": "Linkuri rapide"
+  },
+  "tag.remove": {
+    "source": "Remove",
+    "message": "Elimină"
+  },
+  "terms_of_service.effective_as_of": {
+    "source": "Effective as of {date}",
+    "message": "În vigoare din {date}"
+  },
+  "terms_of_service.title": {
+    "source": "Terms of Service",
+    "message": "Condiții de utilizare"
+  },
+  "terms_of_service.upcoming_changes_on": {
+    "source": "Upcoming changes on {date}",
+    "message": "Modificări viitoare din {date}"
+  },
+  "units.short.thousand": {
+    "source": "{count}K",
+    "message": "{count} mii"
+  },
+  "keyboard_shortcuts.direct": {
+    "source": "Open private mentions column",
+    "message": "Deschide coloana cu mențiuni private"
+  },
+  "keyboard_shortcuts.explore": {
+    "source": "Open trending timeline",
+    "message": "Deschide fluxul cu tendințe"
+  },
+  "keyboard_shortcuts.favourite": {
+    "source": "Favorite post",
+    "message": "Adaugă postarea la favorite"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.backspace": {
+    "source": "Backspace",
+    "message": "Backspace"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Enter"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "keyboard_shortcuts.keys.page_down": {
+    "source": "Page Down",
+    "message": "Page Down"
+  },
+  "keyboard_shortcuts.keys.page_up": {
+    "source": "Page Up",
+    "message": "Page Up"
+  },
+  "keyboard_shortcuts.load_more": {
+    "source": "Focus \"Load more\" button",
+    "message": "Mută focalizarea pe butonul „Încarcă mai multe”"
+  },
+  "keyboard_shortcuts.quote": {
+    "source": "Quote post",
+    "message": "Citează postarea"
+  },
+  "keyboard_shortcuts.top": {
+    "source": "Move to top of list",
+    "message": "Mergi la începutul listei"
+  },
+  "keyboard_shortcuts.translate": {
+    "source": "Translate a post",
+    "message": "Tradu o postare"
+  },
+  "mute_modal.hide_from_notifications": {
+    "source": "Hide from notifications",
+    "message": "Ascunde din notificări"
+  },
+  "mute_modal.hide_options": {
+    "source": "Hide options",
+    "message": "Ascunde opțiunile"
+  },
+  "mute_modal.indefinite": {
+    "source": "Until I unmute them",
+    "message": "Până anulezi dezactivarea"
+  },
+  "mute_modal.show_options": {
+    "source": "Show options",
+    "message": "Afișează opțiunile"
+  },
+  "mute_modal.they_can_mention_and_follow": {
+    "source": "They can mention and follow you, but you won't see them.",
+    "message": "Te poate menționa și urmări, dar nu vei vedea acest cont."
+  },
+  "mute_modal.they_wont_know": {
+    "source": "They won't know they've been muted.",
+    "message": "Contul nu va afla că l-ai trecut pe silențios."
+  },
+  "mute_modal.title": {
+    "source": "Mute user?",
+    "message": "Treci acest cont pe silențios?"
+  },
+  "mute_modal.you_wont_see_mentions": {
+    "source": "You won't see posts that mention them.",
+    "message": "Nu vei vedea postările care menționează acest cont."
+  },
+  "mute_modal.you_wont_see_posts": {
+    "source": "They can still see your posts, but you won't see theirs.",
+    "message": "Îți poate vedea în continuare postările, dar tu nu le vei vedea pe ale sale."
+  },
+  "navigation_bar.account_settings": {
+    "source": "Password and security",
+    "message": "Parolă și securitate"
+  },
+  "navigation_bar.administration": {
+    "source": "Administration",
+    "message": "Administrare"
+  },
+  "navigation_bar.automated_deletion": {
+    "source": "Automated post deletion",
+    "message": "Ștergerea automată a postărilor"
+  },
+  "navigation_bar.collections": {
+    "source": "Collections",
+    "message": "Colecții"
+  },
+  "navigation_bar.direct": {
+    "source": "Private mentions",
+    "message": "Mențiuni private"
+  },
+  "navigation_bar.import_export": {
+    "source": "Import and export",
+    "message": "Import și export"
+  },
+  "navigation_bar.live_feed_local": {
+    "source": "Live feed (local)",
+    "message": "Flux în timp real (local)"
+  },
+  "navigation_bar.live_feed_public": {
+    "source": "Live feed (public)",
+    "message": "Flux în timp real (public)"
+  },
+  "navigation_bar.main": {
+    "source": "Main",
+    "message": "Principal"
+  },
+  "navigation_bar.moderation": {
+    "source": "Moderation",
+    "message": "Moderare"
+  },
+  "navigation_bar.more": {
+    "source": "More",
+    "message": "Mai multe"
+  },
+  "navigation_bar.privacy_and_reach": {
+    "source": "Privacy and reach",
+    "message": "Confidențialitate și vizibilitate"
+  },
+  "navigation_bar.search_trends": {
+    "source": "Search / Trending",
+    "message": "Căutare și tendințe"
+  },
+  "navigation_panel.collapse_followed_tags": {
+    "source": "Collapse followed hashtags menu",
+    "message": "Restrânge meniul hashtagurilor urmărite"
+  },
+  "navigation_panel.collapse_lists": {
+    "source": "Collapse list menu",
+    "message": "Restrânge meniul listelor"
+  },
+  "navigation_panel.expand_followed_tags": {
+    "source": "Expand followed hashtags menu",
+    "message": "Extinde meniul hashtagurilor urmărite"
+  },
+  "navigation_panel.expand_lists": {
+    "source": "Expand list menu",
+    "message": "Extinde meniul listelor"
+  },
+  "notification.admin.report_account": {
+    "source": "{name} reported {count, plural, one {one post} other {# posts}} from {target} for {category}",
+    "message": "{name} a raportat {count, plural, one {o postare} few {# postări} other {# de postări}} de la {target}. Motivul: {category}"
+  },
+  "notification.admin.report_account_other": {
+    "source": "{name} reported {count, plural, one {one post} other {# posts}} from {target}",
+    "message": "{name} a raportat {count, plural, one {o postare} few {# postări} other {# de postări}} de la {target}"
+  },
+  "notification.admin.report_statuses": {
+    "source": "{name} reported {target} for {category}",
+    "message": "{name} a raportat {target}. Motivul: {category}"
+  },
+  "notification.admin.report_statuses_other": {
+    "source": "{name} reported {target}",
+    "message": "{name} a raportat {target}"
+  },
+  "notification.admin.sign_up.name_and_others": {
+    "source": "{name} and {count, plural, one {# other} other {# others}} signed up",
+    "message": "{name} și {count, plural, one {încă o persoană} few {alte # persoane} other {alte # de persoane}} s-au înscris"
+  },
+  "notification.favourite.name_and_others_with_link": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> favorited your post",
+    "message": "{name} și <a>{count, plural, one {încă o persoană} few {alte # persoane} other {alte # de persoane}}</a> ți-au adăugat postarea la favorite"
+  },
+  "notification.favourite_pm": {
+    "source": "{name} favorited your private mention",
+    "message": "{name} ți-a adăugat mențiunea privată la favorite"
+  },
+  "notification.favourite_pm.name_and_others_with_link": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> favorited your private mention",
+    "message": "{name} și <a>{count, plural, one {încă o persoană} few {alte # persoane} other {alte # de persoane}}</a> ți-au adăugat mențiunea privată la favorite"
+  },
+  "notification.follow.name_and_others": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> followed you",
+    "message": "{name} și <a>{count, plural, one {încă o persoană} few {alte # persoane} other {alte # de persoane}}</a> te urmăresc"
+  },
+  "notification.follow_request.name_and_others": {
+    "source": "{name} and {count, plural, one {# other} other {# others}} has requested to follow you",
+    "message": "{name} și {count, plural, one {încă o persoană} few {alte # persoane} other {alte # de persoane}} au cerut să te urmărească"
+  },
+  "notification.label.mention": {
+    "source": "Mention",
+    "message": "Mențiune"
+  },
+  "notification.label.private_reply": {
+    "source": "Private reply",
+    "message": "Răspuns privat"
+  },
+  "notification.label.reply": {
+    "source": "Reply",
+    "message": "Răspuns"
+  },
+  "notification.mention": {
+    "source": "Mention",
+    "message": "Mențiune"
+  },
+  "notification.reblog.name_and_others_with_link": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> boosted your post",
+    "message": "{name} și <a>{count, plural, one {încă o persoană} few {alte # persoane} other {alte # de persoane}}</a> ți-au redistribuit postarea"
+  },
+  "notification_requests.accept_multiple": {
+    "source": "{count, plural, one {Accept # request…} other {Accept # requests…}}",
+    "message": "{count, plural, one {Acceptă # cerere…} few {Acceptă # cereri…} other {Acceptă # de cereri…}}"
+  },
+  "notification_requests.confirm_accept_multiple.button": {
+    "source": "{count, plural, one {Accept request} other {Accept requests}}",
+    "message": "{count, plural, one {Acceptă cererea} other {Acceptă cererile}}"
+  },
+  "notification_requests.confirm_accept_multiple.message": {
+    "source": "You are about to accept {count, plural, one {one notification request} other {# notification requests}}. Are you sure you want to proceed?",
+    "message": "{count, plural, one {Ești pe cale să accepți o cerere de notificare.} few {Ești pe cale să accepți # cereri de notificare.} other {Ești pe cale să accepți # de cereri de notificare.}} Sigur vrei să continui?"
+  },
+  "notification_requests.confirm_accept_multiple.title": {
+    "source": "Accept notification requests?",
+    "message": "Accepți cererile de notificare?"
+  },
+  "notification_requests.confirm_dismiss_multiple.button": {
+    "source": "{count, plural, one {Dismiss request} other {Dismiss requests}}",
+    "message": "{count, plural, one {Respinge cererea} other {Respinge cererile}}"
+  },
+  "notification_requests.confirm_dismiss_multiple.message": {
+    "source": "You are about to dismiss {count, plural, one {one notification request} other {# notification requests}}. You won't be able to easily access {count, plural, one {it} other {them}} again. Are you sure you want to proceed?",
+    "message": "{count, plural, one {Ești pe cale să respingi o cerere de notificare. Nu o vei mai putea accesa cu ușurință.} few {Ești pe cale să respingi # cereri de notificare. Nu le vei mai putea accesa cu ușurință.} other {Ești pe cale să respingi # de cereri de notificare. Nu le vei mai putea accesa cu ușurință.}} Sigur vrei să continui?"
+  },
+  "notification_requests.confirm_dismiss_multiple.title": {
+    "source": "Dismiss notification requests?",
+    "message": "Respingi cererile de notificare?"
+  },
+  "notification_requests.dismiss_multiple": {
+    "source": "{count, plural, one {Dismiss # request…} other {Dismiss # requests…}}",
+    "message": "{count, plural, one {Respinge # cerere…} few {Respinge # cereri…} other {Respinge # de cereri…}}"
+  },
+  "notification_requests.edit_selection": {
+    "source": "Edit",
+    "message": "Editează"
+  },
+  "notification_requests.exit_selection": {
+    "source": "Done",
+    "message": "Gata"
+  },
+  "notification_requests.explainer_for_limited_account": {
+    "source": "Notifications from this account have been filtered because the account has been limited by a moderator.",
+    "message": "Notificările au fost filtrate deoarece un moderator a limitat acest cont."
+  },
+  "notification_requests.explainer_for_limited_remote_account": {
+    "source": "Notifications from this account have been filtered because the account or its server has been limited by a moderator.",
+    "message": "Notificările au fost filtrate deoarece un moderator a limitat contul sau serverul acestuia."
+  },
+  "notification_requests.maximize": {
+    "source": "Maximize",
+    "message": "Maximizează"
+  },
+  "notification_requests.minimize_banner": {
+    "source": "Minimize filtered notifications banner",
+    "message": "Restrânge bannerul notificărilor filtrate"
+  },
+  "notification_requests.notifications_from": {
+    "source": "Notifications from {name}",
+    "message": "Notificări de la {name}"
+  },
+  "notification_requests.view": {
+    "source": "View notifications",
+    "message": "Vezi notificările"
+  },
+  "notifications.clear_title": {
+    "source": "Clear notifications?",
+    "message": "Ștergi notificările?"
+  },
+  "notifications.column_settings.collections": {
+    "source": "Collections:",
+    "message": "Colecții:"
+  },
+  "notifications.column_settings.favourite": {
+    "source": "Favorites:",
+    "message": "Favorite:"
+  },
+  "notifications.column_settings.group": {
+    "source": "Group",
+    "message": "Grupează"
+  },
+  "notifications.column_settings.quote": {
+    "source": "Quotes:",
+    "message": "Citări:"
+  },
+  "notifications.filter.collections": {
+    "source": "Collections",
+    "message": "Colecții"
+  },
+  "notifications.filter.favourites": {
+    "source": "Favorites",
+    "message": "Favorite"
+  },
+  "notifications.policy.accept": {
+    "source": "Accept",
+    "message": "Acceptă"
+  },
+  "notifications.policy.accept_hint": {
+    "source": "Show in notifications",
+    "message": "Afișează în notificări"
+  },
+  "notifications.policy.drop": {
+    "source": "Ignore",
+    "message": "Ignoră"
+  },
+  "notifications.policy.drop_hint": {
+    "source": "Send to the void, never to be seen again",
+    "message": "Elimină definitiv notificările"
+  },
+  "notifications.policy.filter": {
+    "source": "Filter",
+    "message": "Filtrează"
+  },
+  "notifications.policy.filter_bots_hint": {
+    "source": "Accounts marked as automated",
+    "message": "Conturi marcate ca automatizate"
+  },
+  "notifications.policy.filter_bots_title": {
+    "source": "Bots",
+    "message": "Boți"
+  },
+  "notifications.policy.filter_hint": {
+    "source": "Send to filtered notifications inbox",
+    "message": "Trimite în căsuța cu notificări filtrate"
+  },
+  "notifications.policy.filter_limited_accounts_hint": {
+    "source": "Limited by server moderators",
+    "message": "Limitate de moderatorii serverului"
+  },
+  "notifications.policy.filter_limited_accounts_title": {
+    "source": "Moderated accounts",
+    "message": "Conturi supuse moderării"
+  },
+  "notifications.policy.filter_new_accounts.hint": {
+    "source": "Created within the past {days, plural, one {one day} other {# days}}",
+    "message": "Create în {days, plural, one {ultima zi} few {ultimele # zile} other {ultimele # de zile}}"
+  },
+  "notifications.policy.filter_new_accounts_title": {
+    "source": "New accounts",
+    "message": "Conturi noi"
+  },
+  "notifications.policy.filter_not_followers_hint": {
+    "source": "Including people who have been following you fewer than {days, plural, one {one day} other {# days}}",
+    "message": "Inclusiv persoanele care te urmăresc de mai puțin de {days, plural, one {o zi} few {# zile} other {# de zile}}"
+  },
+  "notifications.policy.filter_not_followers_title": {
+    "source": "People not following you",
+    "message": "Persoane care nu te urmăresc"
+  },
+  "notifications.policy.filter_not_following_hint": {
+    "source": "Until you manually approve them",
+    "message": "Până le aprobi manual"
+  },
+  "notifications.policy.filter_not_following_title": {
+    "source": "People you don't follow",
+    "message": "Persoane pe care nu le urmărești"
+  },
+  "notifications.policy.filter_private_mentions_hint": {
+    "source": "Filtered unless it's in reply to your own mention or if you follow the sender",
+    "message": "Sunt filtrate dacă nu răspund la mențiunea ta și nu urmărești expeditorul"
+  },
+  "notifications.policy.filter_private_mentions_title": {
+    "source": "Unsolicited private mentions",
+    "message": "Mențiuni private nesolicitate"
+  },
+  "notifications.policy.title": {
+    "source": "Manage notifications from…",
+    "message": "Gestionează notificările de la…"
+  },
+  "annual_report.announcement.action_build": {
+    "source": "Build my Wrapstodon",
+    "message": "Generează-mi rezumatul Wrapstodon"
+  },
+  "annual_report.announcement.action_dismiss": {
+    "source": "No thanks",
+    "message": "Nu, mulțumesc"
+  },
+  "annual_report.announcement.action_view": {
+    "source": "View my Wrapstodon",
+    "message": "Vezi rezumatul meu Wrapstodon"
+  },
+  "annual_report.announcement.description": {
+    "source": "Discover more about your engagement on Mastodon over the past year.",
+    "message": "Află mai multe despre activitatea ta pe Mastodon din ultimul an."
+  },
+  "annual_report.announcement.title": {
+    "source": "Wrapstodon {year} has arrived",
+    "message": "A sosit Wrapstodon {year}"
+  },
+  "annual_report.nav_item.badge": {
+    "source": "New",
+    "message": "Nou"
+  },
+  "annual_report.shared_page.donate": {
+    "source": "Donate",
+    "message": "Donează"
+  },
+  "annual_report.shared_page.footer": {
+    "source": "Generated with {heart} by the Mastodon team",
+    "message": "Realizat cu {heart} de echipa Mastodon"
+  },
+  "annual_report.shared_page.footer_server_info": {
+    "source": "{username} uses {domain}, one of many communities powered by Mastodon.",
+    "message": "{username} folosește {domain}, una dintre numeroasele comunități care folosesc Mastodon."
+  },
+  "annual_report.summary.archetype.booster.desc_public": {
+    "source": "{name} stayed on the hunt for posts to boost, amplifying other creators with perfect aim.",
+    "message": "{name} a căutat mereu postări de redistribuit și a dat mai multă vizibilitate altor creatori, fără să rateze ținta."
+  },
+  "annual_report.summary.archetype.booster.desc_self": {
+    "source": "You stayed on the hunt for posts to boost, amplifying other creators with perfect aim.",
+    "message": "Ai căutat mereu postări de redistribuit și ai dat mai multă vizibilitate altor creatori, fără să ratezi ținta."
+  },
+  "annual_report.summary.archetype.booster.name": {
+    "source": "The Archer",
+    "message": "Arcașul"
+  },
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "annual_report.summary.archetype.lurker.desc_public": {
+    "source": "We know {name} was out there, somewhere, enjoying Mastodon in their own quiet way.",
+    "message": "Știm că {name} a fost pe aici și s-a bucurat de Mastodon în felul său discret."
+  },
+  "annual_report.summary.archetype.lurker.desc_self": {
+    "source": "We know you were out there, somewhere, enjoying Mastodon in your own quiet way.",
+    "message": "Știm că ai fost pe aici și te-ai bucurat de Mastodon în felul tău discret."
+  },
+  "annual_report.summary.archetype.lurker.name": {
+    "source": "The Stoic",
+    "message": "Stoicul"
+  },
+  "annual_report.summary.archetype.oracle.desc_public": {
+    "source": "{name} created new posts more than replies, keeping Mastodon fresh and future-facing.",
+    "message": "{name} a publicat mai multe postări noi decât răspunsuri, aducând idei noi și privind spre viitor."
+  },
+  "annual_report.summary.archetype.oracle.desc_self": {
+    "source": "You created new posts more than replies, keeping Mastodon fresh and future-facing.",
+    "message": "Ai publicat mai multe postări noi decât răspunsuri, aducând idei noi și privind spre viitor."
+  },
+  "annual_report.summary.archetype.oracle.name": {
+    "source": "The Oracle",
+    "message": "Oracolul"
+  },
+  "annual_report.summary.archetype.pollster.desc_public": {
+    "source": "{name} created more polls than other post types, cultivating curiosity on Mastodon.",
+    "message": "{name} a creat mai multe sondaje decât alte tipuri de postări și a stârnit curiozitatea pe Mastodon."
+  },
+  "annual_report.summary.archetype.pollster.desc_self": {
+    "source": "You created more polls than other post types, cultivating curiosity on Mastodon.",
+    "message": "Ai creat mai multe sondaje decât alte tipuri de postări și ai stârnit curiozitatea pe Mastodon."
+  },
+  "annual_report.summary.archetype.pollster.name": {
+    "source": "The Wonderer",
+    "message": "Curiosul"
+  },
+  "annual_report.summary.archetype.replier.desc_public": {
+    "source": "{name} frequently replied to other people’s posts, pollinating Mastodon with new discussions.",
+    "message": "{name} a răspuns des la postările altora, făcând să înflorească noi discuții pe Mastodon."
+  },
+  "annual_report.summary.archetype.replier.desc_self": {
+    "source": "You frequently replied to other people’s posts, pollinating Mastodon with new discussions.",
+    "message": "Ai răspuns des la postările altora, făcând să înflorească noi discuții pe Mastodon."
+  },
+  "annual_report.summary.archetype.replier.name": {
+    "source": "The Butterfly",
+    "message": "Fluturele"
+  },
+  "annual_report.summary.archetype.reveal": {
+    "source": "Reveal my archetype",
+    "message": "Arată-mi arhetipul"
+  },
+  "annual_report.summary.archetype.reveal_description": {
+    "source": "Thanks for being part of Mastodon! Time to find out which archetype you embodied in {year}.",
+    "message": "Îți mulțumim că faci parte din Mastodon! E timpul să afli ce arhetip ai întruchipat în {year}."
+  },
+  "annual_report.summary.archetype.title_public": {
+    "source": "{name}'s archetype",
+    "message": "Arhetip pentru {name}"
+  },
+  "annual_report.summary.archetype.title_self": {
+    "source": "Your archetype",
+    "message": "Arhetipul tău"
+  },
+  "annual_report.summary.close": {
+    "source": "Close",
+    "message": "Închide"
+  },
+  "annual_report.summary.copy_link": {
+    "source": "Copy link",
+    "message": "Copiază linkul"
+  },
+  "annual_report.summary.followers.new_followers": {
+    "source": "{count, plural, one {new follower} other {new followers}}",
+    "message": "{count, plural, one {urmăritor nou} other {urmăritori noi}}"
+  },
+  "annual_report.summary.highlighted_post.boost_count": {
+    "source": "This post was boosted {count, plural, one {once} other {# times}}.",
+    "message": "Această postare a fost redistribuită {count, plural, one {o dată} few {de # ori} other {de # ori}}."
+  },
+  "annual_report.summary.highlighted_post.favourite_count": {
+    "source": "This post was favorited {count, plural, one {once} other {# times}}.",
+    "message": "Această postare a fost adăugată la favorite {count, plural, one {o dată} few {de # ori} other {de # ori}}."
+  },
+  "annual_report.summary.highlighted_post.reply_count": {
+    "source": "This post got {count, plural, one {one reply} other {# replies}}.",
+    "message": "Această postare a primit {count, plural, one {un răspuns} few {# răspunsuri} other {# de răspunsuri}}."
+  },
+  "annual_report.summary.most_used_hashtag.used_count": {
+    "source": "You included this hashtag in {count, plural, one {one post} other {# posts}}.",
+    "message": "Ai folosit acest hashtag în {count, plural, one {o postare} few {# postări} other {# de postări}}."
+  },
+  "annual_report.summary.most_used_hashtag.used_count_public": {
+    "source": "{name} included this hashtag in {count, plural, one {one post} other {# posts}}.",
+    "message": "{name} a folosit acest hashtag în {count, plural, one {o postare} few {# postări} other {# de postări}}."
+  },
+  "annual_report.summary.percentile.text": {
+    "source": "<topLabel>That puts you in the top</topLabel><percentage></percentage><bottomLabel>of {domain} users.</bottomLabel>",
+    "message": "<topLabel>Asta te plasează în primii</topLabel><percentage></percentage><bottomLabel>dintre utilizatorii de pe {domain}.</bottomLabel>"
+  },
+  "annual_report.summary.percentile.we_wont_tell_bernie": {
+    "source": "We won't tell Bernie.",
+    "message": "Nu-i spunem lui Bernie."
+  },
+  "annual_report.summary.share_elsewhere": {
+    "source": "Share elsewhere",
+    "message": "Distribuie în altă parte"
+  },
+  "annual_report.summary.share_message": {
+    "source": "I got the {archetype} archetype!",
+    "message": "Arhetipul meu este „{archetype}”!"
+  },
+  "annual_report.summary.share_on_mastodon": {
+    "source": "Share on Mastodon",
+    "message": "Distribuie pe Mastodon"
+  },
+  "lists.add_member": {
+    "source": "Add",
+    "message": "Adaugă"
+  },
+  "lists.add_to_list": {
+    "source": "Add to list",
+    "message": "Adaugă la listă"
+  },
+  "lists.add_to_lists": {
+    "source": "Add {name} to lists",
+    "message": "Adaugă contul {name} la liste"
+  },
+  "lists.create": {
+    "source": "Create",
+    "message": "Creează"
+  },
+  "lists.create_a_list_to_organize": {
+    "source": "Create a new list to organize your Home feed",
+    "message": "Creează o listă nouă ca să-ți organizezi fluxul de pe pagina principală"
+  },
+  "lists.create_list": {
+    "source": "Create list",
+    "message": "Creează o listă"
+  },
+  "lists.done": {
+    "source": "Done",
+    "message": "Gata"
+  },
+  "lists.exclusive": {
+    "source": "Hide members in Home",
+    "message": "Ascunde membrii din fluxul principal"
+  },
+  "lists.exclusive_hint": {
+    "source": "If someone is on this list, hide them in your Home feed to avoid seeing their posts twice.",
+    "message": "Ascunde membrii acestei liste din fluxul principal, ca să nu le vezi postările de două ori."
+  },
+  "lists.find_users_to_add": {
+    "source": "Find users to add",
+    "message": "Caută utilizatori de adăugat"
+  },
+  "lists.list_members_count": {
+    "source": "{count, plural, one {# member} other {# members}}",
+    "message": "{count, plural, one {# membru} few {# membri} other {# de membri}}"
+  },
+  "lists.list_name": {
+    "source": "List name",
+    "message": "Numele listei"
+  },
+  "lists.new_list_name": {
+    "source": "New list name",
+    "message": "Numele listei noi"
+  },
+  "lists.no_members_yet": {
+    "source": "No members yet.",
+    "message": "Lista nu are încă niciun membru."
+  },
+  "lists.no_results_found": {
+    "source": "No results found.",
+    "message": "Nu s-a găsit niciun rezultat."
+  },
+  "lists.remove_member": {
+    "source": "Remove",
+    "message": "Elimină"
+  },
+  "lists.save": {
+    "source": "Save",
+    "message": "Salvează"
+  },
+  "lists.search": {
+    "source": "Search",
+    "message": "Caută"
+  },
+  "lists.show_replies_to": {
+    "source": "Include replies from list members to",
+    "message": "Include răspunsurile membrilor listei către"
+  },
+  "privacy.direct.long": {
+    "source": "Everyone mentioned in the post",
+    "message": "Toate persoanele menționate în postare"
+  },
+  "privacy.private.long": {
+    "source": "Only your followers",
+    "message": "Doar urmăritorii tăi"
+  },
+  "privacy.public.long": {
+    "source": "Anyone on and off Mastodon",
+    "message": "Oricine, pe Mastodon și în afara lui"
+  },
+  "privacy.public.short": {
+    "source": "Public",
+    "message": "Publică"
+  },
+  "privacy.quote.anyone": {
+    "source": "{visibility}, quotes allowed",
+    "message": "{visibility}, citările sunt permise"
+  },
+  "privacy.quote.disabled": {
+    "source": "{visibility}, quotes disabled",
+    "message": "{visibility}, citările sunt dezactivate"
+  },
+  "privacy.quote.limited": {
+    "source": "{visibility}, quotes limited",
+    "message": "{visibility}, citările sunt limitate"
+  },
+  "privacy.unlisted.additional": {
+    "source": "This behaves exactly like public, except the post will not appear in live feeds or hashtags, explore, or Mastodon search, even if you are opted-in account-wide.",
+    "message": "Funcționează ca o postare publică, cu excepția faptului că nu apare în fluxurile în timp real, la hashtaguri, în Explorează sau în căutarea Mastodon, chiar dacă ai activat aceste opțiuni pentru cont."
+  },
+  "privacy.unlisted.long": {
+    "source": "Hidden from Mastodon search results, trending, and public timelines",
+    "message": "Ascunsă din căutarea Mastodon, tendințe și fluxurile publice"
+  },
+  "report.categories.legal": {
+    "source": "Legal",
+    "message": "Aspecte juridice"
+  },
+  "report.category.title_account": {
+    "source": "Tell us what's going on with this profile",
+    "message": "Spune-ne ce nu este în regulă cu acest profil"
+  },
+  "report.category.title_collection": {
+    "source": "Tell us what's going on with this collection",
+    "message": "Spune-ne ce nu este în regulă cu această colecție"
+  },
+  "report.category.title_status": {
+    "source": "Tell us what's going on with this post",
+    "message": "Spune-ne ce nu este în regulă cu această postare"
+  },
+  "report.submission_error": {
+    "source": "Report could not be submitted",
+    "message": "Raportul nu a putut fi trimis"
+  },
+  "report.submission_error_details": {
+    "source": "Please check your network connection and try again later.",
+    "message": "Verifică conexiunea la rețea și încearcă din nou mai târziu."
+  },
+  "report_notification.categories.legal": {
+    "source": "Legal",
+    "message": "Aspecte juridice"
+  },
+  "report_notification.categories.legal_sentence": {
+    "source": "illegal content",
+    "message": "conținut ilegal"
+  },
+  "report_notification.categories.other_sentence": {
+    "source": "other",
+    "message": "alt motiv"
+  },
+  "report_notification.categories.spam_sentence": {
+    "source": "spam",
+    "message": "mesaje nesolicitate"
+  },
+  "report_notification.categories.violation_sentence": {
+    "source": "rule violation",
+    "message": "încălcarea regulilor"
+  },
+  "search.clear": {
+    "source": "Clear search",
+    "message": "Șterge căutarea"
+  },
+  "search.quick_action.go_to_account": {
+    "source": "Go to profile {x}",
+    "message": "Mergi la profilul {x}"
+  },
+  "search.quick_action.go_to_hashtag": {
+    "source": "Go to hashtag {x}",
+    "message": "Mergi la hashtagul {x}"
+  },
+  "search_popout.full_text_search_logged_out_message": {
+    "source": "Only available when logged in.",
+    "message": "Disponibilă doar după autentificare."
+  },
+  "search_results.collections": {
+    "source": "Collections",
+    "message": "Colecții"
+  },
+  "search_results.no_results": {
+    "source": "No results.",
+    "message": "Niciun rezultat."
+  },
+  "search_results.no_search_yet": {
+    "source": "Try searching for posts, profiles or hashtags.",
+    "message": "Încearcă să cauți postări, profiluri sau hashtaguri."
+  },
+  "search_results.title": {
+    "source": "Search for \"{q}\"",
+    "message": "Caută „{q}”"
+  },
+  "status.admin_domain": {
+    "source": "Open moderation interface for {domain}",
+    "message": "Deschide interfața de moderare pentru {domain}"
+  },
+  "status.all_disabled": {
+    "source": "Boosts and quotes are disabled",
+    "message": "Redistribuirile și citările sunt dezactivate"
+  },
+  "status.cannot_edit": {
+    "source": "You are not allowed to edit this post",
+    "message": "Nu ai permisiunea să editezi această postare"
+  },
+  "status.cannot_quote": {
+    "source": "You are not allowed to quote this post",
+    "message": "Nu ai permisiunea să citezi această postare"
+  },
+  "status.contains_quote": {
+    "source": "Contains quote",
+    "message": "Conține o citare"
+  },
+  "status.context.loading": {
+    "source": "Loading more replies",
+    "message": "Se încarcă mai multe răspunsuri"
+  },
+  "status.context.loading_error": {
+    "source": "Couldn't load new replies",
+    "message": "Răspunsurile noi nu au putut fi încărcate"
+  },
+  "status.context.loading_success": {
+    "source": "New replies loaded",
+    "message": "Au fost încărcate răspunsuri noi"
+  },
+  "status.context.more_replies_found": {
+    "source": "More replies found",
+    "message": "Au fost găsite mai multe răspunsuri"
+  },
+  "status.context.show": {
+    "source": "Show",
+    "message": "Afișează"
+  },
+  "status.continued_thread": {
+    "source": "Continued thread",
+    "message": "Continuarea discuției"
+  },
+  "status.delete.success": {
+    "source": "Post deleted",
+    "message": "Postarea a fost ștearsă"
+  },
+  "status.embed": {
+    "source": "Get embed code",
+    "message": "Obține codul de încorporare"
+  },
+  "status.favourite": {
+    "source": "Favorite",
+    "message": "Adaugă la favorite"
+  },
+  "status.favourites_count": {
+    "source": "{count, plural, one {{counter} favorite} other {{counter} favorites}}",
+    "message": "{count, plural, one {{counter} adăugare la favorite} few {{counter} adăugări la favorite} other {{counter} de adăugări la favorite}}"
+  },
+  "status.not_quoted": {
+    "source": "You are not quoted in this post",
+    "message": "Postarea ta nu este citată aici"
+  },
+  "status.public_only": {
+    "source": "This post is private",
+    "message": "Această postare este privată"
+  },
+  "status.quote_error.limited_account_hint.action": {
+    "source": "Show anyway",
+    "message": "Afișează oricum"
+  },
+  "status.quote_error.limited_account_hint.title": {
+    "source": "This account has been hidden by the moderators of {domain}.",
+    "message": "Acest cont a fost ascuns de moderatorii de pe {domain}."
+  },
+  "status.quote_error.pending_approval_popout.body": {
+    "source": "On Mastodon, you can control whether someone can quote you. This post is pending while we're getting the original author's approval.",
+    "message": "Pe Mastodon poți stabili cine te poate cita. Citarea din această postare este în așteptare până când autorul original o aprobă."
+  },
+  "status.quote_followers_only": {
+    "source": "Only followers can quote this post",
+    "message": "Doar urmăritorii pot cita această postare"
+  },
+  "status.quote_manual_review": {
+    "source": "Author will manually review",
+    "message": "Autorul va verifica manual citarea"
+  },
+  "status.quote_policy_change": {
+    "source": "Change who can quote",
+    "message": "Schimbă cine poate cita"
+  },
+  "status.quote_private": {
+    "source": "Private posts cannot be quoted",
+    "message": "Postările private nu pot fi citate"
+  },
+  "status.quotes.empty": {
+    "source": "No one has quoted this post yet. When someone does, it will show up here.",
+    "message": "Nimeni nu a citat încă această postare. Citările vor apărea aici."
+  },
+  "status.quotes.local_other_disclaimer": {
+    "source": "Quotes rejected by the author will not be shown.",
+    "message": "Citările respinse de autor nu vor fi afișate."
+  },
+  "status.quotes.remote_other_disclaimer": {
+    "source": "Only quotes from {domain} are guaranteed to be shown here. Quotes rejected by the author will not be shown.",
+    "message": "Doar citările de pe {domain} vor apărea cu siguranță aici. Citările respinse de autor nu vor fi afișate."
+  },
+  "status.quotes_count": {
+    "source": "{count, plural, one {{counter} quote} other {{counter} quotes}}",
+    "message": "{count, plural, one {{counter} citare} few {{counter} citări} other {{counter} de citări}}"
+  },
+  "status.reblog_or_quote": {
+    "source": "Boost or quote",
+    "message": "Redistribuie sau citează"
+  },
+  "status.reblog_private": {
+    "source": "Share again with your followers",
+    "message": "Redistribuie urmăritorilor tăi"
+  },
+  "status.reblogs_count": {
+    "source": "{count, plural, one {{counter} boost} other {{counter} boosts}}",
+    "message": "{count, plural, one {{counter} redistribuire} few {{counter} redistribuiri} other {{counter} de redistribuiri}}"
+  },
+  "status.remove_favourite": {
+    "source": "Remove from favorites",
+    "message": "Elimină din favorite"
+  },
+  "status.remove_quote": {
+    "source": "Remove",
+    "message": "Elimină"
+  },
+  "status.replied_in_thread": {
+    "source": "Replied in thread",
+    "message": "A răspuns în discuție"
+  },
+  "upload_error.quote": {
+    "source": "File upload not allowed with quotes.",
+    "message": "Nu poți atașa fișiere la o postare cu o citare."
+  },
+  "upload_form.drag_and_drop.instructions": {
+    "source": "To pick up a media attachment, press space or enter. While dragging, use the arrow keys to move the media attachment in any given direction. Press space or enter again to drop the media attachment in its new position, or press escape to cancel.",
+    "message": "Pentru a ridica un fișier atașat, apasă Spațiu sau Enter. În timp ce îl tragi, folosește săgețile pentru a-l muta. Apasă din nou Spațiu sau Enter pentru a-l lăsa în noua poziție, sau Esc pentru a anula."
+  },
+  "upload_form.drag_and_drop.on_drag_cancel": {
+    "source": "Dragging was cancelled. Media attachment {item} was dropped.",
+    "message": "Mutare anulată. Fișierul atașat {item} a fost lăsat."
+  },
+  "upload_form.drag_and_drop.on_drag_end": {
+    "source": "Media attachment {item} was dropped.",
+    "message": "Fișierul atașat {item} a fost lăsat."
+  },
+  "upload_form.drag_and_drop.on_drag_over": {
+    "source": "Media attachment {item} was moved.",
+    "message": "Fișierul atașat {item} a fost mutat."
+  },
+  "upload_form.drag_and_drop.on_drag_start": {
+    "source": "Picked up media attachment {item}.",
+    "message": "Fișierul atașat {item} a fost ridicat."
+  },
+  "video.mute": {
+    "source": "Mute",
+    "message": "Oprește sunetul"
+  },
+  "video.skip_backward": {
+    "source": "Skip backward",
+    "message": "Sari înapoi"
+  },
+  "video.skip_forward": {
+    "source": "Skip forward",
+    "message": "Sari înainte"
+  },
+  "video.unmute": {
+    "source": "Unmute",
+    "message": "Pornește sunetul"
+  },
+  "video.volume_down": {
+    "source": "Volume down",
+    "message": "Micșorează volumul"
+  },
+  "video.volume_up": {
+    "source": "Volume up",
+    "message": "Mărește volumul"
+  },
+  "visibility_modal.button_title": {
+    "source": "Set visibility",
+    "message": "Setează vizibilitatea"
+  },
+  "visibility_modal.direct_quote_warning.text": {
+    "source": "If you save the current settings, the embedded quote will be converted to a link.",
+    "message": "Dacă salvezi setările actuale, citarea încorporată va fi transformată într-un link."
+  },
+  "visibility_modal.direct_quote_warning.title": {
+    "source": "Quotes can't be embedded in private mentions",
+    "message": "Nu poți încorpora citări în mențiunile private"
+  },
+  "visibility_modal.header": {
+    "source": "Visibility and interaction",
+    "message": "Vizibilitate și interacțiuni"
+  },
+  "visibility_modal.helper.direct_quoting": {
+    "source": "Private mentions authored on Mastodon can't be quoted by others.",
+    "message": "Alte persoane nu pot cita mențiunile private scrise pe Mastodon."
+  },
+  "visibility_modal.helper.privacy_editing": {
+    "source": "Visibility can't be changed after a post is published.",
+    "message": "Vizibilitatea nu poate fi schimbată după publicarea postării."
+  },
+  "visibility_modal.helper.privacy_private_self_quote": {
+    "source": "Self-quotes of private posts cannot be made public.",
+    "message": "Citările propriilor postări private nu pot fi făcute publice."
+  },
+  "visibility_modal.helper.private_quoting": {
+    "source": "Follower-only posts authored on Mastodon can't be quoted by others.",
+    "message": "Alte persoane nu pot cita postările Mastodon vizibile doar urmăritorilor."
+  },
+  "visibility_modal.helper.unlisted_quoting": {
+    "source": "When people quote you, their post will also be hidden from trending timelines.",
+    "message": "Când alte persoane te citează, nici postările lor nu vor apărea în fluxurile cu tendințe."
+  },
+  "visibility_modal.instructions": {
+    "source": "Control who can interact with this post. You can also apply settings to all future posts by navigating to <link>Preferences > Posting defaults</link>.",
+    "message": "Alege cine poate interacționa cu această postare. Poți aplica setările și tuturor postărilor viitoare din <link>Preferințe > Setări implicite pentru postări</link>."
+  },
+  "visibility_modal.save": {
+    "source": "Save",
+    "message": "Salvează"
+  }
+}

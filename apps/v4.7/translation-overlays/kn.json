@@ -1,14 +1,5266 @@
 {
+  "about.default_locale": {
+    "source": "Default",
+    "message": "ಪೂರ್ವನಿಯೋಜಿತ"
+  },
+  "about.disclaimer": {
+    "source": "Mastodon is free, open-source software, and a trademark of Mastodon GmbH.",
+    "message": "Mastodon ಮುಕ್ತ ಮೂಲದ ಉಚಿತ ತಂತ್ರಾಂಶ ಮತ್ತು Mastodon GmbH ಸಂಸ್ಥೆಯ ವಾಣಿಜ್ಯ ಗುರುತು."
+  },
+  "about.domain_blocks.silenced.explanation": {
+    "source": "You will generally not see profiles and content from this server, unless you explicitly look it up or opt into it by following.",
+    "message": "ನೀವು ಈ ಸರ್ವರ್ ಅನ್ನು ಹುಡುಕಿದರೆ ಅಥವಾ ಅಲ್ಲಿನ ಖಾತೆಗಳನ್ನು ಹಿಂಬಾಲಿಸಿದರೆ ಮಾತ್ರ ಸಾಮಾನ್ಯವಾಗಿ ಇಲ್ಲಿನ ಪ್ರೊಫೈಲ್‌ಗಳು ಮತ್ತು ವಿಷಯ ನಿಮಗೆ ಕಾಣುತ್ತವೆ."
+  },
+  "about.domain_blocks.silenced.title": {
+    "source": "Limited",
+    "message": "ಮಿತಿಗೊಳಿಸಲಾಗಿದೆ"
+  },
+  "about.domain_blocks.suspended.explanation": {
+    "source": "No data from this server will be processed, stored or exchanged, making any interaction or communication with users from this server impossible.",
+    "message": "ಈ ಸರ್ವರ್‌ನ ಯಾವುದೇ ಡೇಟಾವನ್ನು ಸಂಸ್ಕರಿಸುವುದಿಲ್ಲ, ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ ಅಥವಾ ವಿನಿಮಯ ಮಾಡುವುದಿಲ್ಲ. ಹೀಗಾಗಿ ಈ ಸರ್ವರ್‌ನ ಬಳಕೆದಾರರೊಂದಿಗೆ ಯಾವುದೇ ರೀತಿಯ ಸಂವಹನ ಸಾಧ್ಯವಿಲ್ಲ."
+  },
+  "about.domain_blocks.suspended.title": {
+    "source": "Suspended",
+    "message": "ಅಮಾನತುಗೊಳಿಸಲಾಗಿದೆ"
+  },
+  "about.language_label": {
+    "source": "Language",
+    "message": "ಭಾಷೆ"
+  },
+  "about.not_available": {
+    "source": "This information has not been made available on this server.",
+    "message": "ಈ ಮಾಹಿತಿ ಈ ಸರ್ವರ್‌ನಲ್ಲಿ ಲಭ್ಯವಿಲ್ಲ."
+  },
+  "about.powered_by": {
+    "source": "Decentralized social media powered by {mastodon}",
+    "message": "{mastodon} ಆಧಾರಿತ ವಿಕೇಂದ್ರೀಕೃತ ಸಾಮಾಜಿಕ ಮಾಧ್ಯಮ"
+  },
+  "about.rules": {
+    "source": "Server rules",
+    "message": "ಸರ್ವರ್ ನಿಯಮಗಳು"
+  },
+  "account.account_note_header": {
+    "source": "Personal note",
+    "message": "ವೈಯಕ್ತಿಕ ಟಿಪ್ಪಣಿ"
+  },
+  "account.activity": {
+    "source": "Activity",
+    "message": "ಚಟುವಟಿಕೆ"
+  },
+  "account.add_note": {
+    "source": "Add a personal note",
+    "message": "ವೈಯಕ್ತಿಕ ಟಿಪ್ಪಣಿ ಸೇರಿಸಿ"
+  },
+  "account.badges.admin": {
+    "source": "Admin",
+    "message": "ನಿರ್ವಾಹಕರು"
+  },
+  "account.badges.blocked": {
+    "source": "Blocked",
+    "message": "ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ"
+  },
+  "account.badges.domain_blocked": {
+    "source": "Blocked domain",
+    "message": "ನಿರ್ಬಂಧಿತ ಡೊಮೇನ್"
+  },
+  "account.badges.muted": {
+    "source": "Muted",
+    "message": "ಮೌನಗೊಳಿಸಲಾಗಿದೆ"
+  },
+  "account.badges.muted_until": {
+    "source": "Muted until {until}",
+    "message": "{until} ವರೆಗೆ ಮೌನಗೊಳಿಸಲಾಗಿದೆ"
+  },
+  "account.block": {
+    "source": "Block @{name}",
+    "message": "@{name} ಅವರನ್ನು ನಿರ್ಬಂಧಿಸಿ"
+  },
+  "account.block_short": {
+    "source": "Block",
+    "message": "ನಿರ್ಬಂಧಿಸಿ"
+  },
+  "account.blocked": {
+    "source": "Blocked",
+    "message": "ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ"
+  },
+  "account.copy": {
+    "source": "Copy link to profile",
+    "message": "ಪ್ರೊಫೈಲ್ ಕೊಂಡಿಯನ್ನು ನಕಲಿಸಿ"
+  },
+  "account.direct": {
+    "source": "Privately mention @{name}",
+    "message": "@{name} ಅವರನ್ನು ಖಾಸಗಿಯಾಗಿ ಪ್ರಸ್ತಾಪಿಸಿ"
+  },
+  "account.disable_notifications": {
+    "source": "Stop notifying me when @{name} posts",
+    "message": "@{name} ಪೋಸ್ಟ್ ಮಾಡಿದಾಗ ನನಗೆ ಸೂಚನೆ ನೀಡಬೇಡಿ"
+  },
+  "account.edit_note": {
+    "source": "Edit personal note",
+    "message": "ವೈಯಕ್ತಿಕ ಟಿಪ್ಪಣಿಯನ್ನು ಸಂಪಾದಿಸಿ"
+  },
+  "account.edit_profile": {
+    "source": "Edit profile",
+    "message": "ಪ್ರೊಫೈಲ್ ಸಂಪಾದಿಸಿ"
+  },
+  "account.edit_profile_short": {
+    "source": "Edit",
+    "message": "ಸಂಪಾದಿಸಿ"
+  },
+  "account.enable_notifications": {
+    "source": "Notify me when @{name} posts",
+    "message": "@{name} ಪೋಸ್ಟ್ ಮಾಡಿದಾಗ ನನಗೆ ತಿಳಿಸಿ"
+  },
+  "account.endorse": {
+    "source": "Feature on profile",
+    "message": "ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿ ಎತ್ತಿ ತೋರಿಸಿ"
+  },
+  "account.familiar_followers_many": {
+    "source": "Followed by {name1}, {name2}, and {othersCount, plural, one {one other you know} other {# others you know}}",
+    "message": "{name1}, {name2} ಮತ್ತು {othersCount, plural, one {ನಿಮಗೆ ತಿಳಿದಿರುವ ಇನ್ನೊಬ್ಬರು} other {ನಿಮಗೆ ತಿಳಿದಿರುವ ಇನ್ನೂ # ಜನರು}} ಹಿಂಬಾಲಿಸುತ್ತಿದ್ದಾರೆ"
+  },
+  "account.familiar_followers_one": {
+    "source": "Followed by {name1}",
+    "message": "{name1} ಹಿಂಬಾಲಿಸುತ್ತಿದ್ದಾರೆ"
+  },
+  "account.familiar_followers_two": {
+    "source": "Followed by {name1} and {name2}",
+    "message": "{name1} ಮತ್ತು {name2} ಹಿಂಬಾಲಿಸುತ್ತಿದ್ದಾರೆ"
+  },
+  "account.featured": {
+    "source": "Featured",
+    "message": "ವಿಶೇಷವಾಗಿ ತೋರಿಸಿದವು"
+  },
+  "account.featured.accounts": {
+    "source": "Profiles",
+    "message": "ಪ್ರೊಫೈಲ್‌ಗಳು"
+  },
+  "account.featured.collections": {
+    "source": "Collections",
+    "message": "ಸಂಗ್ರಹಗಳು"
+  },
+  "account.featured.new_collection": {
+    "source": "New collection",
+    "message": "ಹೊಸ ಸಂಗ್ರಹ"
+  },
+  "account.field_overflow": {
+    "source": "Show full content",
+    "message": "ಪೂರ್ಣ ವಿಷಯವನ್ನು ತೋರಿಸಿ"
+  },
+  "account.filters.all": {
+    "source": "All activity",
+    "message": "ಎಲ್ಲ ಚಟುವಟಿಕೆ"
+  },
+  "account.filters.boosts_toggle": {
+    "source": "Show boosts",
+    "message": "ಮರುಹಂಚಿಕೆಗಳನ್ನು ತೋರಿಸಿ"
+  },
+  "account.filters.posts_boosts": {
+    "source": "Posts and boosts",
+    "message": "ಪೋಸ್ಟ್‌ಗಳು ಮತ್ತು ಮರುಹಂಚಿಕೆಗಳು"
+  },
+  "account.filters.posts_only": {
+    "source": "Posts",
+    "message": "ಪೋಸ್ಟ್‌ಗಳು"
+  },
+  "account.filters.posts_replies": {
+    "source": "Posts and replies",
+    "message": "ಪೋಸ್ಟ್‌ಗಳು ಮತ್ತು ಪ್ರತ್ಯುತ್ತರಗಳು"
+  },
+  "account.filters.replies_toggle": {
+    "source": "Show replies",
+    "message": "ಪ್ರತ್ಯುತ್ತರಗಳನ್ನು ತೋರಿಸಿ"
+  },
+  "account.follow_back": {
+    "source": "Follow back",
+    "message": "ಪ್ರತಿಯಾಗಿ ಹಿಂಬಾಲಿಸಿ"
+  },
+  "account.follow_back_short": {
+    "source": "Follow back",
+    "message": "ಪ್ರತಿಯಾಗಿ ಹಿಂಬಾಲಿಸಿ"
+  },
+  "account.follow_request": {
+    "source": "Request to follow",
+    "message": "ಹಿಂಬಾಲಿಸಲು ವಿನಂತಿಸಿ"
+  },
+  "account.follow_request_cancel": {
+    "source": "Cancel request",
+    "message": "ವಿನಂತಿಯನ್ನು ರದ್ದುಮಾಡಿ"
+  },
+  "account.follow_request_cancel_short": {
+    "source": "Cancel",
+    "message": "ರದ್ದುಮಾಡಿ"
+  },
+  "account.follow_request_short": {
+    "source": "Request",
+    "message": "ವಿನಂತಿಸಿ"
+  },
+  "account.followers.empty": {
+    "source": "No one follows this user yet.",
+    "message": "ಈ ಬಳಕೆದಾರರನ್ನು ಇನ್ನೂ ಯಾರೂ ಹಿಂಬಾಲಿಸುತ್ತಿಲ್ಲ."
+  },
+  "account.followers_counter": {
+    "source": "{count, plural, one {{counter} follower} other {{counter} followers}}",
+    "message": "{count, plural, one {{counter} ಹಿಂಬಾಲಕರು} other {{counter} ಹಿಂಬಾಲಕರು}}"
+  },
+  "account.followers_you_know_counter": {
+    "source": "{counter} you know",
+    "message": "ನಿಮಗೆ ತಿಳಿದಿರುವವರು {counter}"
+  },
+  "account.following": {
+    "source": "Following",
+    "message": "ಹಿಂಬಾಲಿಸುತ್ತಿರುವವರು"
+  },
+  "account.following_counter": {
+    "source": "{count, plural, one {{counter} following} other {{counter} following}}",
+    "message": "{count, plural, one {{counter} ಖಾತೆಯನ್ನು ಹಿಂಬಾಲಿಸುತ್ತಿದ್ದಾರೆ} other {{counter} ಖಾತೆಗಳನ್ನು ಹಿಂಬಾಲಿಸುತ್ತಿದ್ದಾರೆ}}"
+  },
+  "account.follows.empty": {
+    "source": "This user doesn't follow anyone yet.",
+    "message": "ಈ ಬಳಕೆದಾರರು ಇನ್ನೂ ಯಾರನ್ನೂ ಹಿಂಬಾಲಿಸುತ್ತಿಲ್ಲ."
+  },
+  "account.follows_you": {
+    "source": "Follows you",
+    "message": "ನಿಮ್ಮನ್ನು ಹಿಂಬಾಲಿಸುತ್ತಿದ್ದಾರೆ"
+  },
+  "account.go_to_profile": {
+    "source": "Go to profile",
+    "message": "ಪ್ರೊಫೈಲ್‌ಗೆ ಹೋಗಿ"
+  },
+  "account.hame.invalid_handle": {
+    "source": "Handle unavailable",
+    "message": "ಖಾತೆ ವಿಳಾಸ ಲಭ್ಯವಿಲ್ಲ"
+  },
+  "account.hide_reblogs": {
+    "source": "Hide boosts from @{name}",
+    "message": "@{name} ಅವರ ಮರುಹಂಚಿಕೆಗಳನ್ನು ಮರೆಮಾಡಿ"
+  },
+  "account.in_memoriam": {
+    "source": "In Memoriam.",
+    "message": "ಸ್ಮರಣಾರ್ಥ."
+  },
+  "account.join_modal.day": {
+    "source": "Day",
+    "message": "ದಿನ"
+  },
+  "account.join_modal.me": {
+    "source": "You joined {server} on",
+    "message": "ನೀವು {server} ಸೇರಿದ್ದು"
+  },
+  "account.join_modal.me_anniversary": {
+    "source": "Happy Fediversary! You joined {server} on",
+    "message": "ಫೆಡಿವರ್ಸ್ ವಾರ್ಷಿಕೋತ್ಸವದ ಶುಭಾಶಯಗಳು! ನೀವು {server} ಸೇರಿದ್ದು"
+  },
+  "account.join_modal.me_today": {
+    "source": "It’s your first day on {server}!",
+    "message": "ಇದು {server} ನಲ್ಲಿ ನಿಮ್ಮ ಮೊದಲ ದಿನ!"
+  },
+  "account.join_modal.other": {
+    "source": "{name} joined {server} on",
+    "message": "{name} ಅವರು {server} ಸೇರಿದ್ದು"
+  },
+  "account.join_modal.other_today": {
+    "source": "It’s {name}’s first day on {server}!",
+    "message": "ಇದು {server} ನಲ್ಲಿ {name} ಅವರ ಮೊದಲ ದಿನ!"
+  },
+  "account.join_modal.share.celebrate": {
+    "source": "Share a celebratory post",
+    "message": "ಸಂಭ್ರಮದ ಪೋಸ್ಟ್ ಹಂಚಿಕೊಳ್ಳಿ"
+  },
+  "account.join_modal.share.intro": {
+    "source": "Share an intro post",
+    "message": "ಪರಿಚಯದ ಪೋಸ್ಟ್ ಹಂಚಿಕೊಳ್ಳಿ"
+  },
+  "account.join_modal.share.welcome": {
+    "source": "Share a welcome post",
+    "message": "ಸ್ವಾಗತದ ಪೋಸ್ಟ್ ಹಂಚಿಕೊಳ್ಳಿ"
+  },
+  "account.join_modal.years": {
+    "source": "{number, plural, one {year} other {years}}",
+    "message": "{number, plural, one {ವರ್ಷ} other {ವರ್ಷಗಳು}}"
+  },
+  "account.joined_short": {
+    "source": "Joined",
+    "message": "ಸೇರಿದ್ದು"
+  },
+  "account.languages": {
+    "source": "Change subscribed languages",
+    "message": "ಚಂದಾದಾರರಾಗಿರುವ ಭಾಷೆಗಳನ್ನು ಬದಲಿಸಿ"
+  },
+  "account.last_active": {
+    "source": "Last active",
+    "message": "ಕೊನೆಯ ಚಟುವಟಿಕೆ"
+  },
+  "account.link_verified_on": {
+    "source": "Ownership of this link was checked on {date}",
+    "message": "ಈ ಕೊಂಡಿಯ ಮಾಲೀಕತ್ವವನ್ನು {date} ರಂದು ಪರಿಶೀಲಿಸಲಾಗಿದೆ"
+  },
+  "account.locked_info": {
+    "source": "This account privacy status is set to locked. The owner manually reviews who can follow them.",
+    "message": "ಈ ಖಾತೆಗೆ ಗೌಪ್ಯತಾ ನಿರ್ಬಂಧವಿದೆ. ಯಾರು ಹಿಂಬಾಲಿಸಬಹುದು ಎಂಬುದನ್ನು ಖಾತೆಯ ಮಾಲೀಕರು ಸ್ವತಃ ಪರಿಶೀಲಿಸುತ್ತಾರೆ."
+  },
+  "account.media": {
+    "source": "Media",
+    "message": "ಮಾಧ್ಯಮ"
+  },
+  "account.mention": {
+    "source": "Mention @{name}",
+    "message": "@{name} ಅವರನ್ನು ಪ್ರಸ್ತಾಪಿಸಿ"
+  },
+  "account.menu.add_to_collection": {
+    "source": "Add to collection…",
+    "message": "ಸಂಗ್ರಹಕ್ಕೆ ಸೇರಿಸಿ…"
+  },
+  "account.menu.add_to_list": {
+    "source": "Add to list…",
+    "message": "ಪಟ್ಟಿಗೆ ಸೇರಿಸಿ…"
+  },
+  "account.menu.block": {
+    "source": "Block account",
+    "message": "ಖಾತೆಯನ್ನು ನಿರ್ಬಂಧಿಸಿ"
+  },
+  "account.menu.block_domain": {
+    "source": "Block {domain}",
+    "message": "{domain} ಅನ್ನು ನಿರ್ಬಂಧಿಸಿ"
+  },
+  "account.menu.copied": {
+    "source": "Copied account link to clipboard",
+    "message": "ಖಾತೆಯ ಕೊಂಡಿಯನ್ನು ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ ನಕಲಿಸಲಾಗಿದೆ"
+  },
+  "account.menu.copy": {
+    "source": "Copy link",
+    "message": "ಕೊಂಡಿಯನ್ನು ನಕಲಿಸಿ"
+  },
+  "account.menu.direct": {
+    "source": "Privately mention",
+    "message": "ಖಾಸಗಿಯಾಗಿ ಪ್ರಸ್ತಾಪಿಸಿ"
+  },
+  "account.menu.hide_reblogs": {
+    "source": "Hide boosts in timeline",
+    "message": "ಕಾಲಕ್ರಮದಲ್ಲಿ ಮರುಹಂಚಿಕೆಗಳನ್ನು ಮರೆಮಾಡಿ"
+  },
+  "account.menu.mention": {
+    "source": "Mention",
+    "message": "ಪ್ರಸ್ತಾಪಿಸಿ"
+  },
+  "account.menu.mute": {
+    "source": "Mute account",
+    "message": "ಖಾತೆಯನ್ನು ಮೌನಗೊಳಿಸಿ"
+  },
+  "account.menu.note.description": {
+    "source": "Visible only to you",
+    "message": "ನಿಮಗೆ ಮಾತ್ರ ಕಾಣುತ್ತದೆ"
+  },
+  "account.menu.open_original_page": {
+    "source": "View on {domain}",
+    "message": "{domain} ನಲ್ಲಿ ವೀಕ್ಷಿಸಿ"
+  },
+  "account.menu.open_original_page_no_domain": {
+    "source": "View on original server",
+    "message": "ಮೂಲ ಸರ್ವರ್‌ನಲ್ಲಿ ವೀಕ್ಷಿಸಿ"
+  },
+  "account.menu.remove_follower": {
+    "source": "Remove follower",
+    "message": "ಹಿಂಬಾಲಕರನ್ನು ತೆಗೆದುಹಾಕಿ"
+  },
+  "account.menu.report": {
+    "source": "Report account",
+    "message": "ಖಾತೆಯ ಬಗ್ಗೆ ವರದಿ ಮಾಡಿ"
+  },
+  "account.menu.share": {
+    "source": "Share…",
+    "message": "ಹಂಚಿಕೊಳ್ಳಿ…"
+  },
+  "account.menu.show_reblogs": {
+    "source": "Show boosts in timeline",
+    "message": "ಕಾಲಕ್ರಮದಲ್ಲಿ ಮರುಹಂಚಿಕೆಗಳನ್ನು ತೋರಿಸಿ"
+  },
+  "account.menu.unblock": {
+    "source": "Unblock account",
+    "message": "ಖಾತೆಯ ನಿರ್ಬಂಧವನ್ನು ತೆರವುಗೊಳಿಸಿ"
+  },
+  "account.menu.unblock_domain": {
+    "source": "Unblock {domain}",
+    "message": "{domain} ಮೇಲಿನ ನಿರ್ಬಂಧವನ್ನು ತೆರವುಗೊಳಿಸಿ"
+  },
+  "account.menu.unmute": {
+    "source": "Unmute account",
+    "message": "ಖಾತೆಯ ಮೌನವನ್ನು ತೆಗೆದುಹಾಕಿ"
+  },
+  "account.moved_to": {
+    "source": "{name} has indicated that their new account is now:",
+    "message": "{name} ಅವರು ತಮ್ಮ ಹೊಸ ಖಾತೆ ಇದಾಗಿದೆ ಎಂದು ಸೂಚಿಸಿದ್ದಾರೆ:"
+  },
+  "account.mute": {
+    "source": "Mute @{name}",
+    "message": "@{name} ಅವರನ್ನು ಮೌನಗೊಳಿಸಿ"
+  },
+  "account.mute_notifications_short": {
+    "source": "Mute notifications",
+    "message": "ಸೂಚನೆಗಳನ್ನು ಮೌನಗೊಳಿಸಿ"
+  },
+  "account.mute_short": {
+    "source": "Mute",
+    "message": "ಮೌನಗೊಳಿಸಿ"
+  },
+  "account.muted": {
+    "source": "Muted",
+    "message": "ಮೌನಗೊಳಿಸಲಾಗಿದೆ"
+  },
+  "account.mutual": {
+    "source": "You follow each other",
+    "message": "ನೀವು ಪರಸ್ಪರ ಹಿಂಬಾಲಿಸುತ್ತಿದ್ದೀರಿ"
+  },
+  "account.name.copy": {
+    "source": "Copy handle",
+    "message": "ಖಾತೆ ವಿಳಾಸವನ್ನು ನಕಲಿಸಿ"
+  },
+  "account.name.help.domain": {
+    "source": "{domain} is the server that hosts the user’s profile and posts.",
+    "message": "{domain} ಬಳಕೆದಾರರ ಪ್ರೊಫೈಲ್ ಮತ್ತು ಪೋಸ್ಟ್‌ಗಳನ್ನು ಹೊಂದಿರುವ ಸರ್ವರ್."
+  },
+  "account.name.help.domain_self": {
+    "source": "{domain} is your server that hosts your profile and posts.",
+    "message": "{domain} ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಮತ್ತು ಪೋಸ್ಟ್‌ಗಳನ್ನು ಹೊಂದಿರುವ ಸರ್ವರ್."
+  },
+  "account.name.help.footer": {
+    "source": "Just like you can send emails to people using different email providers, you can interact with people on other Mastodon servers, and with anyone on other Fediverse apps.",
+    "message": "ಬೇರೆ ಬೇರೆ ಇಮೇಲ್ ಸೇವೆಗಳನ್ನು ಬಳಸುವವರಿಗೆ ನೀವು ಇಮೇಲ್ ಕಳುಹಿಸುವಂತೆಯೇ, ಇತರ Mastodon ಸರ್ವರ್‌ಗಳಲ್ಲಿರುವವರೊಡನೆ ಮತ್ತು ಇತರ ಫೆಡಿವರ್ಸ್ ಆ್ಯಪ್‌ಗಳನ್ನು ಬಳಸುವವರೊಡನೆ ಸಂವಹನ ನಡೆಸಬಹುದು."
+  },
+  "account.name.help.header": {
+    "source": "A handle is like an email address",
+    "message": "ಖಾತೆ ವಿಳಾಸ ಇಮೇಲ್ ವಿಳಾಸದಂತಿದೆ"
+  },
+  "account.name.help.invalid_explanation": {
+    "source": "This can happen when a user changes username, and is generally temporary. If this persists, it may be because of an unavailable server or some misconfiguration on their end.",
+    "message": "ಬಳಕೆದಾರರು ತಮ್ಮ ಬಳಕೆದಾರ ಹೆಸರನ್ನು ಬದಲಿಸಿದಾಗ ಇದು ಸಂಭವಿಸಬಹುದು ಮತ್ತು ಸಾಮಾನ್ಯವಾಗಿ ತಾತ್ಕಾಲಿಕವಾಗಿರುತ್ತದೆ. ಸಮಸ್ಯೆ ಮುಂದುವರಿದರೆ, ಸರ್ವರ್ ಲಭ್ಯವಿಲ್ಲದಿರಬಹುದು ಅಥವಾ ಅದರ ಸಂರಚನೆಯಲ್ಲಿ ದೋಷವಿರಬಹುದು."
+  },
+  "account.name.help.invalid_header": {
+    "source": "This user's handle is being updated",
+    "message": "ಈ ಬಳಕೆದಾರರ ಖಾತೆ ವಿಳಾಸವನ್ನು ನವೀಕರಿಸಲಾಗುತ್ತಿದೆ"
+  },
+  "account.name.help.username": {
+    "source": "{username} is this account’s username on their server. Someone on another server might have the same username.",
+    "message": "{username} ಎನ್ನುವುದು ಈ ಖಾತೆಯ ಸರ್ವರ್‌ನಲ್ಲಿರುವ ಬಳಕೆದಾರ ಹೆಸರು. ಬೇರೆ ಸರ್ವರ್‌ನಲ್ಲಿರುವ ಯಾರಾದರೂ ಇದೇ ಹೆಸರನ್ನು ಬಳಸುತ್ತಿರಬಹುದು."
+  },
+  "account.name.help.username_self": {
+    "source": "{username} is your username on this server. Someone on another server might have the same username.",
+    "message": "{username} ಎನ್ನುವುದು ಈ ಸರ್ವರ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಬಳಕೆದಾರ ಹೆಸರು. ಬೇರೆ ಸರ್ವರ್‌ನಲ್ಲಿರುವ ಯಾರಾದರೂ ಇದೇ ಹೆಸರನ್ನು ಬಳಸುತ್ತಿರಬಹುದು."
+  },
+  "account.name_info": {
+    "source": "What does this mean?",
+    "message": "ಇದರ ಅರ್ಥವೇನು?"
+  },
+  "account.no_bio": {
+    "source": "No description provided.",
+    "message": "ವಿವರಣೆ ನೀಡಿಲ್ಲ."
+  },
+  "account.node_modal.callout": {
+    "source": "Personal notes are visible only to you.",
+    "message": "ವೈಯಕ್ತಿಕ ಟಿಪ್ಪಣಿಗಳು ನಿಮಗೆ ಮಾತ್ರ ಕಾಣುತ್ತವೆ."
+  },
+  "account.node_modal.edit_title": {
+    "source": "Edit personal note",
+    "message": "ವೈಯಕ್ತಿಕ ಟಿಪ್ಪಣಿಯನ್ನು ಸಂಪಾದಿಸಿ"
+  },
+  "account.node_modal.error_unknown": {
+    "source": "Could not save the note",
+    "message": "ಟಿಪ್ಪಣಿಯನ್ನು ಉಳಿಸಲಾಗಲಿಲ್ಲ"
+  },
+  "account.node_modal.field_label": {
+    "source": "Personal Note",
+    "message": "ವೈಯಕ್ತಿಕ ಟಿಪ್ಪಣಿ"
+  },
+  "account.node_modal.save": {
+    "source": "Save",
+    "message": "ಉಳಿಸಿ"
+  },
+  "account.node_modal.title": {
+    "source": "Add a personal note",
+    "message": "ವೈಯಕ್ತಿಕ ಟಿಪ್ಪಣಿ ಸೇರಿಸಿ"
+  },
+  "account.note.edit_button": {
+    "source": "Edit",
+    "message": "ಸಂಪಾದಿಸಿ"
+  },
+  "account.note.title": {
+    "source": "Personal note (visible only to you)",
+    "message": "ವೈಯಕ್ತಿಕ ಟಿಪ್ಪಣಿ (ನಿಮಗೆ ಮಾತ್ರ ಕಾಣುತ್ತದೆ)"
+  },
+  "account.open_original_page": {
+    "source": "Open original page",
+    "message": "ಮೂಲ ಪುಟವನ್ನು ತೆರೆಯಿರಿ"
+  },
+  "account.pending": {
+    "source": "Pending",
+    "message": "ಬಾಕಿ ಇದೆ"
+  },
+  "account.remove_from_followers": {
+    "source": "Remove {name} from followers",
+    "message": "ಹಿಂಬಾಲಕರಿಂದ {name} ಅವರನ್ನು ತೆಗೆದುಹಾಕಿ"
+  },
+  "account.report": {
+    "source": "Report @{name}",
+    "message": "@{name} ಅವರ ಬಗ್ಗೆ ವರದಿ ಮಾಡಿ"
+  },
+  "account.requested_follow": {
+    "source": "{name} has requested to follow you",
+    "message": "{name} ನಿಮ್ಮನ್ನು ಹಿಂಬಾಲಿಸಲು ವಿನಂತಿಸಿದ್ದಾರೆ"
+  },
+  "account.share": {
+    "source": "Share @{name}'s profile",
+    "message": "@{name} ಅವರ ಪ್ರೊಫೈಲ್ ಹಂಚಿಕೊಳ್ಳಿ"
+  },
+  "account.show_reblogs": {
+    "source": "Show boosts from @{name}",
+    "message": "@{name} ಅವರ ಮರುಹಂಚಿಕೆಗಳನ್ನು ತೋರಿಸಿ"
+  },
+  "account.statuses_counter": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}}",
+    "message": "{count, plural, one {{counter} ಪೋಸ್ಟ್} other {{counter} ಪೋಸ್ಟ್‌ಗಳು}}"
+  },
+  "account.timeline.pinned": {
+    "source": "Pinned",
+    "message": "ಪಿನ್ ಮಾಡಿದ ಪೋಸ್ಟ್‌ಗಳು"
+  },
+  "account.timeline.pinned.view_all": {
+    "source": "View all pinned posts",
+    "message": "ಪಿನ್ ಮಾಡಿದ ಎಲ್ಲ ಪೋಸ್ಟ್‌ಗಳನ್ನು ವೀಕ್ಷಿಸಿ"
+  },
+  "account.unblock": {
+    "source": "Unblock @{name}",
+    "message": "@{name} ಅವರ ಮೇಲಿನ ನಿರ್ಬಂಧವನ್ನು ತೆರವುಗೊಳಿಸಿ"
+  },
+  "account.unblock_domain_short": {
+    "source": "Unblock",
+    "message": "ನಿರ್ಬಂಧ ತೆರವುಗೊಳಿಸಿ"
+  },
+  "account.unblock_short": {
+    "source": "Unblock",
+    "message": "ನಿರ್ಬಂಧ ತೆರವುಗೊಳಿಸಿ"
+  },
+  "account.unendorse": {
+    "source": "Don't feature on profile",
+    "message": "ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿ ಎತ್ತಿ ತೋರಿಸುವುದನ್ನು ನಿಲ್ಲಿಸಿ"
+  },
+  "account.unfollow": {
+    "source": "Unfollow",
+    "message": "ಹಿಂಬಾಲಿಸುವುದನ್ನು ನಿಲ್ಲಿಸಿ"
+  },
+  "account.unmute": {
+    "source": "Unmute @{name}",
+    "message": "@{name} ಅವರ ಮೌನವನ್ನು ತೆಗೆದುಹಾಕಿ"
+  },
+  "account.unmute_notifications_short": {
+    "source": "Unmute notifications",
+    "message": "ಸೂಚನೆಗಳ ಮೌನವನ್ನು ತೆಗೆದುಹಾಕಿ"
+  },
+  "account.unmute_short": {
+    "source": "Unmute",
+    "message": "ಮೌನವನ್ನು ತೆಗೆದುಹಾಕಿ"
+  },
+  "account_edit.advanced_settings.bot_hint": {
+    "source": "Signal to others that the account mainly performs automated actions and might not be monitored",
+    "message": "ಈ ಖಾತೆಯಲ್ಲಿ ಬಹುತೇಕ ಕಾರ್ಯಗಳು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ನಡೆಯುತ್ತವೆ ಮತ್ತು ಯಾರೂ ಇದನ್ನು ಗಮನಿಸುತ್ತಿರದೆ ಇರಬಹುದು ಎಂದು ಇತರರಿಗೆ ತಿಳಿಸಿ"
+  },
+  "account_edit.advanced_settings.bot_label": {
+    "source": "Automated account",
+    "message": "ಸ್ವಯಂಚಾಲಿತ ಖಾತೆ"
+  },
+  "account_edit.advanced_settings.title": {
+    "source": "Advanced settings",
+    "message": "ಸುಧಾರಿತ ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+  },
+  "account_edit.bio.add_label": {
+    "source": "Add bio",
+    "message": "ವೈಯಕ್ತಿಕ ಪರಿಚಯ ಸೇರಿಸಿ"
+  },
+  "account_edit.bio.edit_label": {
+    "source": "Edit bio",
+    "message": "ವೈಯಕ್ತಿಕ ಪರಿಚಯ ಸಂಪಾದಿಸಿ"
+  },
+  "account_edit.bio.placeholder": {
+    "source": "Add a short introduction to help others identify you.",
+    "message": "ಇತರರು ನಿಮ್ಮನ್ನು ಗುರುತಿಸಲು ನೆರವಾಗುವ ಕಿರು ಪರಿಚಯ ಸೇರಿಸಿ."
+  },
+  "account_edit.bio.title": {
+    "source": "Bio",
+    "message": "ವೈಯಕ್ತಿಕ ಪರಿಚಯ"
+  },
+  "account_edit.bio_modal.add_title": {
+    "source": "Add bio",
+    "message": "ವೈಯಕ್ತಿಕ ಪರಿಚಯ ಸೇರಿಸಿ"
+  },
+  "account_edit.bio_modal.edit_title": {
+    "source": "Edit bio",
+    "message": "ವೈಯಕ್ತಿಕ ಪರಿಚಯ ಸಂಪಾದಿಸಿ"
+  },
+  "account_edit.column_button": {
+    "source": "Done",
+    "message": "ಮುಗಿದಿದೆ"
+  },
+  "account_edit.column_title": {
+    "source": "Edit Profile",
+    "message": "ಪ್ರೊಫೈಲ್ ಸಂಪಾದಿಸಿ"
+  },
+  "account_edit.custom_fields.add_label": {
+    "source": "Add field",
+    "message": "ಕ್ಷೇತ್ರ ಸೇರಿಸಿ"
+  },
+  "account_edit.custom_fields.edit_label": {
+    "source": "Edit field",
+    "message": "ಕ್ಷೇತ್ರ ಸಂಪಾದಿಸಿ"
+  },
+  "account_edit.custom_fields.placeholder": {
+    "source": "Add your pronouns, external links, or anything else you’d like to share.",
+    "message": "ನಿಮ್ಮನ್ನು ಉಲ್ಲೇಖಿಸಲು ಬಳಸಬೇಕಾದ ಸರ್ವನಾಮಗಳು, ಹೊರಗಿನ ಕೊಂಡಿಗಳು ಅಥವಾ ನೀವು ಹಂಚಿಕೊಳ್ಳಲು ಬಯಸುವ ಬೇರೆ ವಿಷಯವನ್ನು ಸೇರಿಸಿ."
+  },
+  "account_edit.custom_fields.reorder_button": {
+    "source": "Reorder fields",
+    "message": "ಕ್ಷೇತ್ರಗಳ ಕ್ರಮ ಬದಲಿಸಿ"
+  },
+  "account_edit.custom_fields.tip_content": {
+    "source": "You can easily add credibility to your Mastodon account by verifying links to any websites you own.",
+    "message": "ನಿಮ್ಮ ಸ್ವಂತ ವೆಬ್‌ಸೈಟ್‌ಗಳ ಕೊಂಡಿಗಳನ್ನು ಪರಿಶೀಲಿಸುವ ಮೂಲಕ ನಿಮ್ಮ Mastodon ಖಾತೆಯ ವಿಶ್ವಾಸಾರ್ಹತೆಯನ್ನು ಸುಲಭವಾಗಿ ಹೆಚ್ಚಿಸಬಹುದು."
+  },
+  "account_edit.custom_fields.tip_title": {
+    "source": "Tip: Adding verified links",
+    "message": "ಸಲಹೆ: ಪರಿಶೀಲಿಸಿದ ಕೊಂಡಿಗಳನ್ನು ಸೇರಿಸುವುದು"
+  },
+  "account_edit.custom_fields.title": {
+    "source": "Custom fields",
+    "message": "ಕಸ್ಟಮ್ ಕ್ಷೇತ್ರಗಳು"
+  },
+  "account_edit.custom_fields.verified_hint": {
+    "source": "How do I add a verified link?",
+    "message": "ಪರಿಶೀಲಿಸಿದ ಕೊಂಡಿಯನ್ನು ಸೇರಿಸುವುದು ಹೇಗೆ?"
+  },
+  "account_edit.display_name.add_label": {
+    "source": "Add display name",
+    "message": "ಕಾಣಿಸುವ ಹೆಸರು ಸೇರಿಸಿ"
+  },
+  "account_edit.display_name.edit_label": {
+    "source": "Edit display name",
+    "message": "ಕಾಣಿಸುವ ಹೆಸರು ಸಂಪಾದಿಸಿ"
+  },
+  "account_edit.display_name.placeholder": {
+    "source": "Your display name is how your name appears on your profile and in timelines.",
+    "message": "ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಮತ್ತು ಕಾಲಕ್ರಮಗಳಲ್ಲಿ ನಿಮ್ಮ ಹೆಸರು ಈ ರೀತಿ ಕಾಣುತ್ತದೆ."
+  },
+  "account_edit.display_name.title": {
+    "source": "Display name",
+    "message": "ಕಾಣಿಸುವ ಹೆಸರು"
+  },
+  "account_edit.featured_hashtags.edit_label": {
+    "source": "Add hashtags",
+    "message": "ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್‌ಗಳನ್ನು ಸೇರಿಸಿ"
+  },
+  "account_edit.featured_hashtags.placeholder": {
+    "source": "Help others identify, and have quick access to, your favorite topics.",
+    "message": "ಇತರರು ನಿಮ್ಮ ಮೆಚ್ಚಿನ ವಿಷಯಗಳನ್ನು ಗುರುತಿಸಲು ಮತ್ತು ಅವುಗಳನ್ನು ತ್ವರಿತವಾಗಿ ತೆರೆಯಲು ನೆರವಾಗಿ."
+  },
+  "account_edit.featured_hashtags.title": {
+    "source": "Featured hashtags",
+    "message": "ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿ ಎತ್ತಿ ತೋರಿಸಿದ ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್‌ಗಳು"
+  },
+  "account_edit.field_actions.delete": {
+    "source": "Delete field",
+    "message": "ಕ್ಷೇತ್ರ ಅಳಿಸಿ"
+  },
+  "account_edit.field_actions.edit": {
+    "source": "Edit field",
+    "message": "ಕ್ಷೇತ್ರ ಸಂಪಾದಿಸಿ"
+  },
+  "account_edit.field_delete_modal.confirm": {
+    "source": "Are you sure you want to delete this custom field? This action can’t be undone.",
+    "message": "ಈ ಕಸ್ಟಮ್ ಕ್ಷೇತ್ರವನ್ನು ಅಳಿಸಲು ಬಯಸುವಿರಾ? ಈ ಕ್ರಿಯೆಯನ್ನು ಹಿಂದಕ್ಕೆ ಪಡೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ."
+  },
+  "account_edit.field_delete_modal.delete_button": {
+    "source": "Delete",
+    "message": "ಅಳಿಸಿ"
+  },
+  "account_edit.field_delete_modal.title": {
+    "source": "Delete custom field?",
+    "message": "ಕಸ್ಟಮ್ ಕ್ಷೇತ್ರವನ್ನು ಅಳಿಸಬೇಕೇ?"
+  },
+  "account_edit.field_edit_modal.add_title": {
+    "source": "Add custom field",
+    "message": "ಕಸ್ಟಮ್ ಕ್ಷೇತ್ರವನ್ನು ಸೇರಿಸಿ"
+  },
+  "account_edit.field_edit_modal.discard_confirm": {
+    "source": "Discard",
+    "message": "ಬದಲಾವಣೆಗಳನ್ನು ತ್ಯಜಿಸಿ"
+  },
+  "account_edit.field_edit_modal.discard_message": {
+    "source": "You have unsaved changes. Are you sure you want to discard them?",
+    "message": "ನೀವು ಕೆಲವು ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸಿಲ್ಲ. ಅವುಗಳನ್ನು ತ್ಯಜಿಸಲು ಬಯಸುವಿರಾ?"
+  },
+  "account_edit.field_edit_modal.edit_title": {
+    "source": "Edit custom field",
+    "message": "ಕಸ್ಟಮ್ ಕ್ಷೇತ್ರವನ್ನು ಸಂಪಾದಿಸಿ"
+  },
+  "account_edit.field_edit_modal.length_warning": {
+    "source": "Recommended character limit exceeded. Mobile users might not see your field in full.",
+    "message": "ಶಿಫಾರಸು ಮಾಡಿದ ಅಕ್ಷರ ಮಿತಿ ಮೀರಿದೆ. ಮೊಬೈಲ್ ಬಳಕೆದಾರರಿಗೆ ನಿಮ್ಮ ಕ್ಷೇತ್ರ ಪೂರ್ತಿಯಾಗಿ ಕಾಣದೇ ಇರಬಹುದು."
+  },
+  "account_edit.field_edit_modal.link_emoji_warning": {
+    "source": "We recommend against the use of custom emoji in combination with urls. Custom fields containing both will display as text only instead of as a link, in order to prevent user confusion.",
+    "message": "URL ಗಳ ಜೊತೆ ಕಸ್ಟಮ್ ಇಮೋಜಿಗಳನ್ನು ಬಳಸದಂತೆ ಶಿಫಾರಸು ಮಾಡುತ್ತೇವೆ. ಬಳಕೆದಾರರಿಗೆ ಗೊಂದಲವಾಗದಂತೆ ಇವೆರಡನ್ನೂ ಹೊಂದಿರುವ ಕಸ್ಟಮ್ ಕ್ಷೇತ್ರಗಳನ್ನು ಕೊಂಡಿಯ ಬದಲು ಪಠ್ಯವಾಗಿ ಮಾತ್ರ ತೋರಿಸಲಾಗುತ್ತದೆ."
+  },
+  "account_edit.field_edit_modal.name_hint": {
+    "source": "E.g. “Personal website”",
+    "message": "ಉದಾ. “ವೈಯಕ್ತಿಕ ವೆಬ್‌ಸೈಟ್”"
+  },
+  "account_edit.field_edit_modal.name_label": {
+    "source": "Label",
+    "message": "ಲೇಬಲ್"
+  },
+  "account_edit.field_edit_modal.url_warning": {
+    "source": "To add a link, please include {protocol} at the beginning.",
+    "message": "ಕೊಂಡಿ ಸೇರಿಸಲು ಅದರ ಆರಂಭದಲ್ಲಿ {protocol} ಸೇರಿಸಿ."
+  },
+  "account_edit.field_edit_modal.value_hint": {
+    "source": "E.g. “https://example.me”",
+    "message": "ಉದಾ. “https://example.me”"
+  },
+  "account_edit.field_edit_modal.value_label": {
+    "source": "Value",
+    "message": "ಮೌಲ್ಯ"
+  },
+  "account_edit.field_reorder_modal.drag_cancel": {
+    "source": "Dragging was cancelled. Field \"{item}\" was dropped.",
+    "message": "ಎಳೆಯುವಿಕೆಯನ್ನು ರದ್ದುಮಾಡಲಾಗಿದೆ. “{item}” ಕ್ಷೇತ್ರವನ್ನು ಬಿಡಲಾಗಿದೆ."
+  },
+  "account_edit.field_reorder_modal.drag_end": {
+    "source": "Field \"{item}\" was dropped.",
+    "message": "“{item}” ಕ್ಷೇತ್ರವನ್ನು ಬಿಡಲಾಗಿದೆ."
+  },
+  "account_edit.field_reorder_modal.drag_instructions": {
+    "source": "To rearrange custom fields, press space or enter. While dragging, use the arrow keys to move the field up or down. Press space or enter again to drop the field in its new position, or press escape to cancel.",
+    "message": "ಕಸ್ಟಮ್ ಕ್ಷೇತ್ರಗಳ ಕ್ರಮ ಬದಲಿಸಲು ಸ್ಪೇಸ್ ಅಥವಾ ಎಂಟರ್ ಕೀಲಿ ಒತ್ತಿ. ಕ್ಷೇತ್ರವನ್ನು ಎಳೆಯುವಾಗ ಬಾಣದ ಕೀಲಿಗಳನ್ನು ಬಳಸಿ ಅದನ್ನು ಮೇಲೆ ಅಥವಾ ಕೆಳಕ್ಕೆ ಸರಿಸಿ. ಹೊಸ ಸ್ಥಳದಲ್ಲಿ ಕ್ಷೇತ್ರವನ್ನು ಬಿಡಲು ಮತ್ತೆ ಸ್ಪೇಸ್ ಅಥವಾ ಎಂಟರ್ ಒತ್ತಿ. ರದ್ದುಮಾಡಲು ಎಸ್ಕೇಪ್ ಒತ್ತಿ."
+  },
+  "account_edit.field_reorder_modal.drag_move": {
+    "source": "Field \"{item}\" was moved.",
+    "message": "“{item}” ಕ್ಷೇತ್ರವನ್ನು ಸರಿಸಲಾಗಿದೆ."
+  },
+  "account_edit.field_reorder_modal.drag_over": {
+    "source": "Field \"{item}\" was moved over \"{over}\".",
+    "message": "“{item}” ಕ್ಷೇತ್ರವನ್ನು “{over}” ಮೇಲೆ ಸರಿಸಲಾಗಿದೆ."
+  },
+  "account_edit.field_reorder_modal.drag_start": {
+    "source": "Picked up field \"{item}\".",
+    "message": "“{item}” ಕ್ಷೇತ್ರವನ್ನು ಎತ್ತಲಾಗಿದೆ."
+  },
+  "account_edit.field_reorder_modal.handle_label": {
+    "source": "Drag field \"{item}\"",
+    "message": "“{item}” ಕ್ಷೇತ್ರವನ್ನು ಎಳೆಯಿರಿ"
+  },
+  "account_edit.field_reorder_modal.title": {
+    "source": "Rearrange fields",
+    "message": "ಕ್ಷೇತ್ರಗಳ ಕ್ರಮ ಬದಲಿಸಿ"
+  },
+  "account_edit.image_alt_modal.add_title": {
+    "source": "Add alt text",
+    "message": "ಪರ್ಯಾಯ ಪಠ್ಯ ಸೇರಿಸಿ"
+  },
+  "account_edit.image_alt_modal.details_content": {
+    "source": "DO: <ul> <li>Describe yourself as pictured</li> <li>Use third person language (e.g. “Alex” instead of “me”)</li> <li>Be succinct – a few words is often enough</li> </ul> DON’T: <ul> <li>Start with “Photo of” – it’s redundant for screen readers</li> </ul> EXAMPLE: <ul> <li>“Alex wearing a green shirt and glasses”</li> </ul>",
+    "message": "ಮಾಡಬೇಕಾದವು: <ul> <li>ಚಿತ್ರದಲ್ಲಿ ನೀವು ಕಾಣುವ ರೀತಿಯನ್ನು ವಿವರಿಸಿ</li> <li>ತೃತೀಯ ಪುರುಷವನ್ನು ಬಳಸಿ (ಉದಾ. “ನಾನು” ಬದಲು “ಅಲೆಕ್ಸ್”)</li> <li>ಸಂಕ್ಷಿಪ್ತವಾಗಿ ಬರೆಯಿರಿ. ಸಾಮಾನ್ಯವಾಗಿ ಕೆಲವು ಪದಗಳೇ ಸಾಕು</li> </ul> ತಪ್ಪಿಸಬೇಕಾದವು: <ul> <li>“ಚಿತ್ರದಲ್ಲಿ” ಎಂದು ಆರಂಭಿಸಬೇಡಿ. ಪರದೆ ಓದುಗರು ಈಗಾಗಲೇ ಅದು ಚಿತ್ರ ಎಂದು ತಿಳಿಸುತ್ತಾರೆ</li> </ul> ಉದಾಹರಣೆ: <ul> <li>“ಹಸಿರು ಅಂಗಿ ಮತ್ತು ಕನ್ನಡಕ ಧರಿಸಿರುವ ಅಲೆಕ್ಸ್”</li> </ul>"
+  },
+  "account_edit.image_alt_modal.details_title": {
+    "source": "Tips: Alt text for profile photos",
+    "message": "ಸಲಹೆಗಳು: ಪ್ರೊಫೈಲ್ ಚಿತ್ರಗಳಿಗೆ ಪರ್ಯಾಯ ಪಠ್ಯ"
+  },
+  "account_edit.image_alt_modal.edit_title": {
+    "source": "Edit alt text",
+    "message": "ಪರ್ಯಾಯ ಪಠ್ಯವನ್ನು ಸಂಪಾದಿಸಿ"
+  },
+  "account_edit.image_alt_modal.text_hint": {
+    "source": "Alt text helps screen reader users to understand your content.",
+    "message": "ಪರ್ಯಾಯ ಪಠ್ಯವು ಪರದೆ ಓದುಗರನ್ನು ಬಳಸುವವರಿಗೆ ನಿಮ್ಮ ವಿಷಯವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ನೆರವಾಗುತ್ತದೆ."
+  },
+  "account_edit.image_alt_modal.text_label": {
+    "source": "Alt text",
+    "message": "ಪರ್ಯಾಯ ಪಠ್ಯ"
+  },
+  "account_edit.image_delete_modal.confirm": {
+    "source": "Are you sure you want to delete this image? This action can’t be undone.",
+    "message": "ಈ ಚಿತ್ರವನ್ನು ಅಳಿಸಲು ಬಯಸುವಿರಾ? ಈ ಕ್ರಿಯೆಯನ್ನು ಹಿಂದಕ್ಕೆ ಪಡೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ."
+  },
+  "account_edit.image_delete_modal.delete_button": {
+    "source": "Delete",
+    "message": "ಅಳಿಸಿ"
+  },
+  "account_edit.image_delete_modal.title": {
+    "source": "Delete image?",
+    "message": "ಚಿತ್ರವನ್ನು ಅಳಿಸಬೇಕೇ?"
+  },
+  "account_edit.image_edit.add_button": {
+    "source": "Add image",
+    "message": "ಚಿತ್ರ ಸೇರಿಸಿ"
+  },
+  "account_edit.image_edit.alt_add_button": {
+    "source": "Add alt text",
+    "message": "ಪರ್ಯಾಯ ಪಠ್ಯ ಸೇರಿಸಿ"
+  },
+  "account_edit.image_edit.alt_edit_button": {
+    "source": "Edit alt text",
+    "message": "ಪರ್ಯಾಯ ಪಠ್ಯವನ್ನು ಸಂಪಾದಿಸಿ"
+  },
+  "account_edit.image_edit.remove_button": {
+    "source": "Remove image",
+    "message": "ಚಿತ್ರ ತೆಗೆದುಹಾಕಿ"
+  },
+  "account_edit.image_edit.replace_button": {
+    "source": "Replace image",
+    "message": "ಚಿತ್ರವನ್ನು ಬದಲಿಸಿ"
+  },
+  "account_edit.item_list.delete": {
+    "source": "Delete {name}",
+    "message": "{name} ಅಳಿಸಿ"
+  },
+  "account_edit.item_list.edit": {
+    "source": "Edit {name}",
+    "message": "{name} ಸಂಪಾದಿಸಿ"
+  },
+  "account_edit.name_modal.add_title": {
+    "source": "Add display name",
+    "message": "ಕಾಣಿಸುವ ಹೆಸರು ಸೇರಿಸಿ"
+  },
+  "account_edit.name_modal.edit_title": {
+    "source": "Edit display name",
+    "message": "ಕಾಣಿಸುವ ಹೆಸರು ಸಂಪಾದಿಸಿ"
+  },
+  "account_edit.profile_tab.button_label": {
+    "source": "Customize",
+    "message": "ಕಸ್ಟಮೈಸ್ ಮಾಡಿ"
+  },
+  "account_edit.profile_tab.hint.description": {
+    "source": "These settings customize what users see on {server} in the official apps, but they may not apply to users on other servers and 3rd party apps.",
+    "message": "ಅಧಿಕೃತ ಆ್ಯಪ್‌ಗಳಲ್ಲಿ {server} ನ ಬಳಕೆದಾರರಿಗೆ ಏನು ಕಾಣುತ್ತದೆ ಎಂಬುದನ್ನು ಈ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಬದಲಿಸುತ್ತವೆ. ಆದರೆ ಅವು ಬೇರೆ ಸರ್ವರ್‌ಗಳು ಮತ್ತು ಮೂರನೇ ವ್ಯಕ್ತಿಯ ಆ್ಯಪ್‌ಗಳ ಬಳಕೆದಾರರಿಗೆ ಅನ್ವಯಿಸದಿರಬಹುದು."
+  },
+  "account_edit.profile_tab.hint.title": {
+    "source": "Displays still vary",
+    "message": "ಕಾಣುವ ರೀತಿ ಬದಲಾಗಬಹುದು"
+  },
+  "account_edit.profile_tab.show_featured.description": {
+    "source": "‘Featured’ is an optional tab where you can showcase other accounts.",
+    "message": "“ವಿಶೇಷವಾಗಿ ತೋರಿಸಿದವು” ಎಂಬ ಐಚ್ಛಿಕ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ಇತರ ಖಾತೆಗಳನ್ನು ನೀವು ಎತ್ತಿ ತೋರಿಸಬಹುದು."
+  },
+  "account_edit.profile_tab.show_featured.title": {
+    "source": "Show ‘Featured’ tab",
+    "message": "“ವಿಶೇಷವಾಗಿ ತೋರಿಸಿದವು” ಟ್ಯಾಬ್ ತೋರಿಸಿ"
+  },
+  "account_edit.profile_tab.show_media.description": {
+    "source": "‘Media’ is an optional tab that shows your posts containing images or videos.",
+    "message": "“ಮಾಧ್ಯಮ” ಎಂಬ ಐಚ್ಛಿಕ ಟ್ಯಾಬ್ ಚಿತ್ರ ಅಥವಾ ವೀಡಿಯೊ ಹೊಂದಿರುವ ನಿಮ್ಮ ಪೋಸ್ಟ್‌ಗಳನ್ನು ತೋರಿಸುತ್ತದೆ."
+  },
+  "account_edit.profile_tab.show_media.title": {
+    "source": "Show ‘Media’ tab",
+    "message": "“ಮಾಧ್ಯಮ” ಟ್ಯಾಬ್ ತೋರಿಸಿ"
+  },
+  "account_edit.profile_tab.show_media_replies.description": {
+    "source": "When enabled, Media tab shows both your posts and replies to other people’s posts.",
+    "message": "ಈ ಆಯ್ಕೆಯನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿದಾಗ, “ಮಾಧ್ಯಮ” ಟ್ಯಾಬ್ ನಿಮ್ಮ ಪೋಸ್ಟ್‌ಗಳ ಜೊತೆಗೆ ಇತರರ ಪೋಸ್ಟ್‌ಗಳಿಗೆ ನೀವು ನೀಡಿದ ಪ್ರತ್ಯುತ್ತರಗಳನ್ನೂ ತೋರಿಸುತ್ತದೆ."
+  },
+  "account_edit.profile_tab.show_media_replies.title": {
+    "source": "Include replies on ‘Media’ tab",
+    "message": "“ಮಾಧ್ಯಮ” ಟ್ಯಾಬ್‌ನಲ್ಲಿ ಪ್ರತ್ಯುತ್ತರಗಳನ್ನು ಸೇರಿಸಿ"
+  },
+  "account_edit.profile_tab.show_relations.description": {
+    "source": "Shows accounts you follow and followers to other users in your profile. People will still be able to see if you are following them.",
+    "message": "ನೀವು ಹಿಂಬಾಲಿಸುವ ಖಾತೆಗಳು ಮತ್ತು ನಿಮ್ಮ ಹಿಂಬಾಲಕರು ಇತರರಿಗೆ ನಿಮ್ಮ ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿ ಕಾಣುತ್ತಾರೆ. ನೀವು ಅವರನ್ನು ಹಿಂಬಾಲಿಸುತ್ತಿದ್ದೀರೇ ಎಂಬುದನ್ನು ಅವರು ಹೇಗಿದ್ದರೂ ನೋಡಬಹುದು."
+  },
+  "account_edit.profile_tab.show_relations.title": {
+    "source": "Show ‘Followers’ and ‘Following’",
+    "message": "“ಹಿಂಬಾಲಕರು” ಮತ್ತು “ಹಿಂಬಾಲಿಸುತ್ತಿರುವವರು” ತೋರಿಸಿ"
+  },
+  "account_edit.profile_tab.subtitle": {
+    "source": "Customize how your profile is displayed.",
+    "message": "ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಹೇಗೆ ಕಾಣಬೇಕು ಎಂಬುದನ್ನು ಆಯ್ಕೆ ಮಾಡಿ."
+  },
+  "account_edit.profile_tab.title": {
+    "source": "Profile display settings",
+    "message": "ಪ್ರೊಫೈಲ್ ಪ್ರದರ್ಶನ ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+  },
+  "account_edit.save": {
+    "source": "Save",
+    "message": "ಉಳಿಸಿ"
+  },
+  "account_edit.upload_modal.back": {
+    "source": "Back",
+    "message": "ಹಿಂದೆ"
+  },
+  "account_edit.upload_modal.done": {
+    "source": "Done",
+    "message": "ಮುಗಿದಿದೆ"
+  },
+  "account_edit.upload_modal.next": {
+    "source": "Next",
+    "message": "ಮುಂದೆ"
+  },
+  "account_edit.upload_modal.step_crop.zoom": {
+    "source": "Zoom",
+    "message": "ಝೂಮ್"
+  },
+  "account_edit.upload_modal.step_upload.button": {
+    "source": "Browse files",
+    "message": "ಕಡತಗಳನ್ನು ಹುಡುಕಿ"
+  },
+  "account_edit.upload_modal.step_upload.dragging": {
+    "source": "Drop to upload",
+    "message": "ಅಪ್‌ಲೋಡ್ ಮಾಡಲು ಇಲ್ಲಿ ಬಿಡಿ"
+  },
+  "account_edit.upload_modal.step_upload.header": {
+    "source": "Choose an image",
+    "message": "ಚಿತ್ರವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ"
+  },
+  "account_edit.upload_modal.step_upload.hint": {
+    "source": "WEBP, PNG, GIF or JPG format, up to {limit}MB.{br}Image will be scaled to {width}x{height}px.",
+    "message": "WEBP, PNG, GIF ಅಥವಾ JPG ಸ್ವರೂಪದಲ್ಲಿ, {limit} MB ವರೆಗೆ.{br}ಚಿತ್ರವನ್ನು {width}×{height} px ಗಾತ್ರಕ್ಕೆ ಬದಲಿಸಲಾಗುತ್ತದೆ."
+  },
+  "account_edit.upload_modal.title_add.avatar": {
+    "source": "Add profile photo",
+    "message": "ಪ್ರೊಫೈಲ್ ಚಿತ್ರ ಸೇರಿಸಿ"
+  },
+  "account_edit.upload_modal.title_add.header": {
+    "source": "Add cover photo",
+    "message": "ಮುಖಪುಟ ಚಿತ್ರ ಸೇರಿಸಿ"
+  },
+  "account_edit.upload_modal.title_replace.avatar": {
+    "source": "Replace profile photo",
+    "message": "ಪ್ರೊಫೈಲ್ ಚಿತ್ರ ಬದಲಿಸಿ"
+  },
+  "account_edit.upload_modal.title_replace.header": {
+    "source": "Replace cover photo",
+    "message": "ಮುಖಪುಟ ಚಿತ್ರ ಬದಲಿಸಿ"
+  },
+  "account_edit.verified_modal.details": {
+    "source": "Add credibility to your Mastodon profile by verifying links to personal websites. Here’s how it works:",
+    "message": "ವೈಯಕ್ತಿಕ ವೆಬ್‌ಸೈಟ್‌ಗಳ ಕೊಂಡಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ ನಿಮ್ಮ Mastodon ಪ್ರೊಫೈಲ್‌ನ ವಿಶ್ವಾಸಾರ್ಹತೆಯನ್ನು ಹೆಚ್ಚಿಸಿ. ಅದನ್ನು ಹೀಗೆ ಮಾಡಬಹುದು:"
+  },
+  "account_edit.verified_modal.invisible_link.details": {
+    "source": "Add the link to your header. The important part is rel=\"me\" which prevents impersonation on websites with user-generated content. You can even use a link tag in the header of the page instead of {tag}, but the HTML must be accessible without executing JavaScript.",
+    "message": "ನಿಮ್ಮ ಪುಟದ ಹೆಡರ್‌ಗೆ ಕೊಂಡಿಯನ್ನು ಸೇರಿಸಿ. ಮುಖ್ಯ ಭಾಗವಾದ rel=\"me\" ಬಳಕೆದಾರರು ವಿಷಯ ಸೇರಿಸಬಹುದಾದ ವೆಬ್‌ಸೈಟ್‌ಗಳಲ್ಲಿ ಮತ್ತೊಬ್ಬರಂತೆ ನಟಿಸುವುದನ್ನು ತಡೆಯುತ್ತದೆ. {tag} ಬದಲು ಪುಟದ ಹೆಡರ್‌ನಲ್ಲಿ link ಟ್ಯಾಗ್ ಕೂಡ ಬಳಸಬಹುದು. ಆದರೆ JavaScript ಚಲಾಯಿಸದೆಯೇ HTML ಲಭ್ಯವಿರಬೇಕು."
+  },
+  "account_edit.verified_modal.invisible_link.summary": {
+    "source": "How do I make the link invisible?",
+    "message": "ಕೊಂಡಿಯನ್ನು ಕಾಣದಂತೆ ಮಾಡುವುದು ಹೇಗೆ?"
+  },
+  "account_edit.verified_modal.step1.header": {
+    "source": "Copy the HTML code below and paste into the header of your website",
+    "message": "ಕೆಳಗಿನ HTML ಕೋಡ್ ನಕಲಿಸಿ ನಿಮ್ಮ ವೆಬ್‌ಸೈಟ್‌ನ ಹೆಡರ್‌ಗೆ ಅಂಟಿಸಿ"
+  },
+  "account_edit.verified_modal.step2.details": {
+    "source": "If you’ve already added your website as a custom field, you’ll need to delete and re-add it to trigger verification.",
+    "message": "ನಿಮ್ಮ ವೆಬ್‌ಸೈಟ್ ಅನ್ನು ಈಗಾಗಲೇ ಕಸ್ಟಮ್ ಕ್ಷೇತ್ರವಾಗಿ ಸೇರಿಸಿದ್ದರೆ, ಪರಿಶೀಲನೆ ಪ್ರಾರಂಭಿಸಲು ಅದನ್ನು ಅಳಿಸಿ ಮತ್ತೆ ಸೇರಿಸಬೇಕು."
+  },
+  "account_edit.verified_modal.step2.header": {
+    "source": "Add your website as a custom field",
+    "message": "ನಿಮ್ಮ ವೆಬ್‌ಸೈಟ್ ಅನ್ನು ಕಸ್ಟಮ್ ಕ್ಷೇತ್ರವಾಗಿ ಸೇರಿಸಿ"
+  },
+  "account_edit.verified_modal.title": {
+    "source": "How to add a verified link",
+    "message": "ಪರಿಶೀಲಿಸಿದ ಕೊಂಡಿಯನ್ನು ಸೇರಿಸುವುದು ಹೇಗೆ"
+  },
+  "account_edit_tags.add_tag": {
+    "source": "Add #{tagName}",
+    "message": "#{tagName} ಸೇರಿಸಿ"
+  },
+  "account_edit_tags.column_title": {
+    "source": "Edit Tags",
+    "message": "ಟ್ಯಾಗ್‌ಗಳನ್ನು ಸಂಪಾದಿಸಿ"
+  },
+  "account_edit_tags.help_text": {
+    "source": "Featured hashtags help users discover and interact with your profile. They appear as filters on your Profile page’s Activity view.",
+    "message": "ಎತ್ತಿ ತೋರಿಸಿದ ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್‌ಗಳು ಬಳಕೆದಾರರಿಗೆ ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಪತ್ತೆಹಚ್ಚಲು ಮತ್ತು ಅದರೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸಲು ನೆರವಾಗುತ್ತವೆ. ಅವು ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಪುಟದ ಚಟುವಟಿಕೆ ನೋಟದಲ್ಲಿ ಫಿಲ್ಟರ್‌ಗಳಾಗಿ ಕಾಣುತ್ತವೆ."
+  },
+  "account_edit_tags.max_tags_reached": {
+    "source": "You have reached the maximum number of featured hashtags.",
+    "message": "ಎತ್ತಿ ತೋರಿಸಬಹುದಾದ ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್‌ಗಳ ಗರಿಷ್ಠ ಸಂಖ್ಯೆಯನ್ನು ತಲುಪಿದ್ದೀರಿ."
+  },
+  "account_edit_tags.search_placeholder": {
+    "source": "Enter a hashtag…",
+    "message": "ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್ ನಮೂದಿಸಿ…"
+  },
+  "account_edit_tags.suggestions": {
+    "source": "Suggestions:",
+    "message": "ಸಲಹೆಗಳು:"
+  },
+  "account_edit_tags.tag_status_count": {
+    "source": "{count, plural, one {# post} other {# posts}}",
+    "message": "{count, plural, one {# ಪೋಸ್ಟ್} other {# ಪೋಸ್ಟ್‌ಗಳು}}"
+  },
+  "account_list.hidden_notice": {
+    "source": "This is only visible to you. To show this list to others, go to <link>{page} > {modal} > {field}</link>.",
+    "message": "ಇದು ನಿಮಗೆ ಮಾತ್ರ ಕಾಣುತ್ತದೆ. ಈ ಪಟ್ಟಿಯನ್ನು ಇತರರಿಗೆ ತೋರಿಸಲು <link>{page} > {modal} > {field}</link> ಗೆ ಹೋಗಿ."
+  },
+  "account_list.total": {
+    "source": "{total, plural, one {# account} other {# accounts}}",
+    "message": "{total, plural, one {# ಖಾತೆ} other {# ಖಾತೆಗಳು}}"
+  },
+  "admin.dashboard.daily_retention": {
+    "source": "User retention rate by day after sign-up",
+    "message": "ನೋಂದಣಿಯ ನಂತರ ದಿನವಾರು ಬಳಕೆದಾರರ ಉಳಿಕೆ ದರ"
+  },
+  "admin.dashboard.monthly_retention": {
+    "source": "User retention rate by month after sign-up",
+    "message": "ನೋಂದಣಿಯ ನಂತರ ತಿಂಗಳುವಾರು ಬಳಕೆದಾರರ ಉಳಿಕೆ ದರ"
+  },
+  "admin.dashboard.retention.average": {
+    "source": "Average",
+    "message": "ಸರಾಸರಿ"
+  },
+  "admin.dashboard.retention.cohort": {
+    "source": "Sign-up month",
+    "message": "ನೋಂದಣಿಯ ತಿಂಗಳು"
+  },
+  "admin.dashboard.retention.cohort_size": {
+    "source": "New users",
+    "message": "ಹೊಸ ಬಳಕೆದಾರರು"
+  },
+  "admin.impact_report.instance_accounts": {
+    "source": "Accounts profiles this would delete",
+    "message": "ಇದರಿಂದ ಅಳಿಸಲಾಗುವ ಖಾತೆ ಪ್ರೊಫೈಲ್‌ಗಳು"
+  },
+  "admin.impact_report.instance_followers": {
+    "source": "Followers our users would lose",
+    "message": "ನಮ್ಮ ಬಳಕೆದಾರರು ಕಳೆದುಕೊಳ್ಳುವ ಹಿಂಬಾಲಕರು"
+  },
+  "admin.impact_report.instance_follows": {
+    "source": "Followers their users would lose",
+    "message": "ಅವರ ಬಳಕೆದಾರರು ಕಳೆದುಕೊಳ್ಳುವ ಹಿಂಬಾಲಕರು"
+  },
+  "admin.impact_report.title": {
+    "source": "Impact summary",
+    "message": "ಪರಿಣಾಮದ ಸಾರಾಂಶ"
+  },
+  "alert.need_reload.message": {
+    "source": "Mastodon has been updated. Some things may not work correctly until you reload the page.",
+    "message": "Mastodon ಅನ್ನು ನವೀಕರಿಸಲಾಗಿದೆ. ಪುಟವನ್ನು ಮರುಲೋಡ್ ಮಾಡುವವರೆಗೆ ಕೆಲವು ವೈಶಿಷ್ಟ್ಯಗಳು ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡದೇ ಇರಬಹುದು."
+  },
+  "alert.rate_limited.message": {
+    "source": "Please retry after {retry_time, time, medium}.",
+    "message": "ದಯವಿಟ್ಟು {retry_time, time, medium} ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+  },
+  "alert.rate_limited.title": {
+    "source": "Rate limited",
+    "message": "ವಿನಂತಿಗಳ ಮಿತಿ ತಲುಪಿದೆ"
+  },
+  "alert.unexpected.message": {
+    "source": "An unexpected error occurred.",
+    "message": "ಅನಿರೀಕ್ಷಿತ ದೋಷ ಸಂಭವಿಸಿದೆ."
+  },
+  "alt_text_badge.title": {
+    "source": "Alt text",
+    "message": "ಪರ್ಯಾಯ ಪಠ್ಯ"
+  },
+  "alt_text_modal.add_alt_text": {
+    "source": "Add alt text",
+    "message": "ಪರ್ಯಾಯ ಪಠ್ಯ ಸೇರಿಸಿ"
+  },
+  "alt_text_modal.add_text_from_image": {
+    "source": "Add text from image",
+    "message": "ಚಿತ್ರದಿಂದ ಪಠ್ಯ ಸೇರಿಸಿ"
+  },
+  "alt_text_modal.cancel": {
+    "source": "Cancel",
+    "message": "ರದ್ದುಮಾಡಿ"
+  },
+  "alt_text_modal.change_thumbnail": {
+    "source": "Change thumbnail",
+    "message": "ಥಂಬ್‌ನೇಲ್ ಬದಲಿಸಿ"
+  },
+  "alt_text_modal.describe_for_people_with_hearing_impairments": {
+    "source": "Describe this for people with hearing impairments…",
+    "message": "ಶ್ರವಣದೋಷ ಇರುವವರಿಗೆ ಇದನ್ನು ವಿವರಿಸಿ…"
+  },
+  "alt_text_modal.describe_for_people_with_visual_impairments": {
+    "source": "Describe this for people with visual impairments…",
+    "message": "ದೃಷ್ಟಿದೋಷ ಇರುವವರಿಗೆ ಇದನ್ನು ವಿವರಿಸಿ…"
+  },
+  "alt_text_modal.done": {
+    "source": "Done",
+    "message": "ಮುಗಿದಿದೆ"
+  },
+  "announcement.announcement": {
+    "source": "Announcement",
+    "message": "ಪ್ರಕಟಣೆ"
+  },
+  "annual_report.announcement.action_build": {
+    "source": "Build my Wrapstodon",
+    "message": "ನನ್ನ Wrapstodon ರಚಿಸಿ"
+  },
+  "annual_report.announcement.action_dismiss": {
+    "source": "No thanks",
+    "message": "ಬೇಡ, ಧನ್ಯವಾದಗಳು"
+  },
+  "annual_report.announcement.action_view": {
+    "source": "View my Wrapstodon",
+    "message": "ನನ್ನ Wrapstodon ನೋಡಿ"
+  },
+  "annual_report.announcement.description": {
+    "source": "Discover more about your engagement on Mastodon over the past year.",
+    "message": "ಕಳೆದ ವರ್ಷ Mastodon ನಲ್ಲಿ ನಿಮ್ಮ ಚಟುವಟಿಕೆಗಳ ಬಗ್ಗೆ ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ."
+  },
+  "annual_report.announcement.title": {
+    "source": "Wrapstodon {year} has arrived",
+    "message": "Wrapstodon {year} ಬಂದಿದೆ"
+  },
+  "annual_report.nav_item.badge": {
+    "source": "New",
+    "message": "ಹೊಸದು"
+  },
+  "annual_report.shared_page.donate": {
+    "source": "Donate",
+    "message": "ದೇಣಿಗೆ ನೀಡಿ"
+  },
+  "annual_report.shared_page.footer": {
+    "source": "Generated with {heart} by the Mastodon team",
+    "message": "Mastodon ತಂಡ {heart} ನಿಂದ ರಚಿಸಿದೆ"
+  },
+  "annual_report.shared_page.footer_server_info": {
+    "source": "{username} uses {domain}, one of many communities powered by Mastodon.",
+    "message": "{username} ಅವರು Mastodon ಆಧಾರಿತ ಅನೇಕ ಸಮುದಾಯಗಳಲ್ಲಿ ಒಂದಾದ {domain} ಅನ್ನು ಬಳಸುತ್ತಾರೆ."
+  },
+  "annual_report.summary.archetype.booster.desc_public": {
+    "source": "{name} stayed on the hunt for posts to boost, amplifying other creators with perfect aim.",
+    "message": "{name} ಮರುಹಂಚಿಕೊಳ್ಳಲು ಪೋಸ್ಟ್‌ಗಳನ್ನು ಹುಡುಕುತ್ತಾ, ಇತರ ಸೃಷ್ಟಿಕರ್ತರ ವಿಷಯವನ್ನು ನಿಖರವಾಗಿ ಆಯ್ದು ಹೆಚ್ಚು ಜನರಿಗೆ ತಲುಪಿಸಿದರು."
+  },
+  "annual_report.summary.archetype.booster.desc_self": {
+    "source": "You stayed on the hunt for posts to boost, amplifying other creators with perfect aim.",
+    "message": "ನೀವು ಮರುಹಂಚಿಕೊಳ್ಳಲು ಪೋಸ್ಟ್‌ಗಳನ್ನು ಹುಡುಕುತ್ತಾ, ಇತರ ಸೃಷ್ಟಿಕರ್ತರ ವಿಷಯವನ್ನು ನಿಖರವಾಗಿ ಆಯ್ದು ಹೆಚ್ಚು ಜನರಿಗೆ ತಲುಪಿಸಿದಿರಿ."
+  },
+  "annual_report.summary.archetype.booster.name": {
+    "source": "The Archer",
+    "message": "ಬಿಲ್ಲುಗಾರ"
+  },
   "annual_report.summary.archetype.die_drei_fragezeichen": {
     "source": "???",
     "message": "???"
+  },
+  "annual_report.summary.archetype.lurker.desc_public": {
+    "source": "We know {name} was out there, somewhere, enjoying Mastodon in their own quiet way.",
+    "message": "{name} ಎಲ್ಲೋ ಇದ್ದು, ತಮ್ಮದೇ ಶಾಂತ ರೀತಿಯಲ್ಲಿ Mastodon ಅನ್ನು ಆನಂದಿಸುತ್ತಿದ್ದರು ಎಂಬುದು ನಮಗೆ ಗೊತ್ತು."
+  },
+  "annual_report.summary.archetype.lurker.desc_self": {
+    "source": "We know you were out there, somewhere, enjoying Mastodon in your own quiet way.",
+    "message": "ನೀವು ಎಲ್ಲೋ ಇದ್ದು, ನಿಮ್ಮದೇ ಶಾಂತ ರೀತಿಯಲ್ಲಿ Mastodon ಅನ್ನು ಆನಂದಿಸುತ್ತಿದ್ದಿರಿ ಎಂಬುದು ನಮಗೆ ಗೊತ್ತು."
+  },
+  "annual_report.summary.archetype.lurker.name": {
+    "source": "The Stoic",
+    "message": "ಮೌನ ವೀಕ್ಷಕ"
+  },
+  "annual_report.summary.archetype.oracle.desc_public": {
+    "source": "{name} created new posts more than replies, keeping Mastodon fresh and future-facing.",
+    "message": "{name} ಪ್ರತ್ಯುತ್ತರಗಳಿಗಿಂತ ಹೆಚ್ಚು ಹೊಸ ಪೋಸ್ಟ್‌ಗಳನ್ನು ರಚಿಸಿ, Mastodon ಗೆ ಹೊಸತನ ಮತ್ತು ಮುಂದಿನ ದಿನಗಳ ನೋಟವನ್ನು ತಂದರು."
+  },
+  "annual_report.summary.archetype.oracle.desc_self": {
+    "source": "You created new posts more than replies, keeping Mastodon fresh and future-facing.",
+    "message": "ನೀವು ಪ್ರತ್ಯುತ್ತರಗಳಿಗಿಂತ ಹೆಚ್ಚು ಹೊಸ ಪೋಸ್ಟ್‌ಗಳನ್ನು ರಚಿಸಿ, Mastodon ಗೆ ಹೊಸತನ ಮತ್ತು ಮುಂದಿನ ದಿನಗಳ ನೋಟವನ್ನು ತಂದಿರಿ."
+  },
+  "annual_report.summary.archetype.oracle.name": {
+    "source": "The Oracle",
+    "message": "ದಾರ್ಶನಿಕ"
+  },
+  "annual_report.summary.archetype.pollster.desc_public": {
+    "source": "{name} created more polls than other post types, cultivating curiosity on Mastodon.",
+    "message": "{name} ಇತರ ಬಗೆಯ ಪೋಸ್ಟ್‌ಗಳಿಗಿಂತ ಹೆಚ್ಚು ಸಮೀಕ್ಷೆಗಳನ್ನು ರಚಿಸಿ, Mastodon ನಲ್ಲಿ ಕುತೂಹಲ ಬೆಳೆಸಿದರು."
+  },
+  "annual_report.summary.archetype.pollster.desc_self": {
+    "source": "You created more polls than other post types, cultivating curiosity on Mastodon.",
+    "message": "ನೀವು ಇತರ ಬಗೆಯ ಪೋಸ್ಟ್‌ಗಳಿಗಿಂತ ಹೆಚ್ಚು ಸಮೀಕ್ಷೆಗಳನ್ನು ರಚಿಸಿ, Mastodon ನಲ್ಲಿ ಕುತೂಹಲ ಬೆಳೆಸಿದಿರಿ."
+  },
+  "annual_report.summary.archetype.pollster.name": {
+    "source": "The Wonderer",
+    "message": "ಕುತೂಹಲಿ"
+  },
+  "annual_report.summary.archetype.replier.desc_public": {
+    "source": "{name} frequently replied to other people’s posts, pollinating Mastodon with new discussions.",
+    "message": "{name} ಆಗಾಗ ಇತರರ ಪೋಸ್ಟ್‌ಗಳಿಗೆ ಪ್ರತ್ಯುತ್ತರ ನೀಡಿ, Mastodon ನಲ್ಲಿ ಹೊಸ ಚರ್ಚೆಗಳನ್ನು ಬೆಳೆಸಿದರು."
+  },
+  "annual_report.summary.archetype.replier.desc_self": {
+    "source": "You frequently replied to other people’s posts, pollinating Mastodon with new discussions.",
+    "message": "ನೀವು ಆಗಾಗ ಇತರರ ಪೋಸ್ಟ್‌ಗಳಿಗೆ ಪ್ರತ್ಯುತ್ತರ ನೀಡಿ, Mastodon ನಲ್ಲಿ ಹೊಸ ಚರ್ಚೆಗಳನ್ನು ಬೆಳೆಸಿದಿರಿ."
+  },
+  "annual_report.summary.archetype.replier.name": {
+    "source": "The Butterfly",
+    "message": "ಚಿಟ್ಟೆ"
+  },
+  "annual_report.summary.archetype.reveal": {
+    "source": "Reveal my archetype",
+    "message": "ನನ್ನ ವ್ಯಕ್ತಿತ್ವದ ಬಗೆಯನ್ನು ತೋರಿಸಿ"
+  },
+  "annual_report.summary.archetype.reveal_description": {
+    "source": "Thanks for being part of Mastodon! Time to find out which archetype you embodied in {year}.",
+    "message": "Mastodon‌ನ ಭಾಗವಾಗಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು! {year} ರಲ್ಲಿ ನೀವು ಯಾವ ವ್ಯಕ್ತಿತ್ವದ ಬಗೆಯನ್ನು ಪ್ರತಿನಿಧಿಸಿದಿರಿ ಎಂದು ಈಗ ತಿಳಿಯಿರಿ."
+  },
+  "annual_report.summary.archetype.title_public": {
+    "source": "{name}'s archetype",
+    "message": "{name} ಅವರ ವ್ಯಕ್ತಿತ್ವದ ಬಗೆ"
+  },
+  "annual_report.summary.archetype.title_self": {
+    "source": "Your archetype",
+    "message": "ನಿಮ್ಮ ವ್ಯಕ್ತಿತ್ವದ ಬಗೆ"
+  },
+  "annual_report.summary.close": {
+    "source": "Close",
+    "message": "ಮುಚ್ಚಿ"
+  },
+  "annual_report.summary.copy_link": {
+    "source": "Copy link",
+    "message": "ಕೊಂಡಿಯನ್ನು ನಕಲಿಸಿ"
+  },
+  "annual_report.summary.followers.new_followers": {
+    "source": "{count, plural, one {new follower} other {new followers}}",
+    "message": "{count, plural, one {ಹೊಸ ಹಿಂಬಾಲಕರು} other {ಹೊಸ ಹಿಂಬಾಲಕರು}}"
+  },
+  "annual_report.summary.highlighted_post.boost_count": {
+    "source": "This post was boosted {count, plural, one {once} other {# times}}.",
+    "message": "ಈ ಪೋಸ್ಟ್ ಅನ್ನು {count, plural, one {ಒಮ್ಮೆ} other {# ಬಾರಿ}} ಮರುಹಂಚಿಕೊಳ್ಳಲಾಗಿದೆ."
+  },
+  "annual_report.summary.highlighted_post.favourite_count": {
+    "source": "This post was favorited {count, plural, one {once} other {# times}}.",
+    "message": "ಈ ಪೋಸ್ಟ್‌ಗೆ {count, plural, one {ಒಮ್ಮೆ} other {# ಬಾರಿ}} ಮೆಚ್ಚುಗೆ ವ್ಯಕ್ತವಾಗಿದೆ."
+  },
+  "annual_report.summary.highlighted_post.reply_count": {
+    "source": "This post got {count, plural, one {one reply} other {# replies}}.",
+    "message": "ಈ ಪೋಸ್ಟ್‌ಗೆ {count, plural, one {ಒಂದು ಪ್ರತ್ಯುತ್ತರ} other {# ಪ್ರತ್ಯುತ್ತರಗಳು}} ಬಂದಿವೆ."
+  },
+  "annual_report.summary.highlighted_post.title": {
+    "source": "Most popular post",
+    "message": "ಅತ್ಯಂತ ಜನಪ್ರಿಯ ಪೋಸ್ಟ್"
+  },
+  "annual_report.summary.most_used_app.most_used_app": {
+    "source": "most used app",
+    "message": "ಹೆಚ್ಚು ಬಳಸಿದ ಆ್ಯಪ್"
+  },
+  "annual_report.summary.most_used_hashtag.most_used_hashtag": {
+    "source": "most used hashtag",
+    "message": "ಹೆಚ್ಚು ಬಳಸಿದ ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್"
+  },
+  "annual_report.summary.most_used_hashtag.used_count": {
+    "source": "You included this hashtag in {count, plural, one {one post} other {# posts}}.",
+    "message": "ನೀವು ಈ ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್ ಅನ್ನು {count, plural, one {ಒಂದು ಪೋಸ್ಟ್‌ನಲ್ಲಿ} other {# ಪೋಸ್ಟ್‌ಗಳಲ್ಲಿ}} ಬಳಸಿದ್ದೀರಿ."
+  },
+  "annual_report.summary.most_used_hashtag.used_count_public": {
+    "source": "{name} included this hashtag in {count, plural, one {one post} other {# posts}}.",
+    "message": "{name} ಈ ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್ ಅನ್ನು {count, plural, one {ಒಂದು ಪೋಸ್ಟ್‌ನಲ್ಲಿ} other {# ಪೋಸ್ಟ್‌ಗಳಲ್ಲಿ}} ಬಳಸಿದ್ದಾರೆ."
+  },
+  "annual_report.summary.new_posts.new_posts": {
+    "source": "new posts",
+    "message": "ಹೊಸ ಪೋಸ್ಟ್‌ಗಳು"
+  },
+  "annual_report.summary.percentile.text": {
+    "source": "<topLabel>That puts you in the top</topLabel><percentage></percentage><bottomLabel>of {domain} users.</bottomLabel>",
+    "message": "<topLabel>ಹೀಗಾಗಿ ನೀವು ಅಗ್ರ</topLabel><percentage></percentage><bottomLabel>ದಲ್ಲಿರುವ {domain} ಬಳಕೆದಾರರ ಪೈಕಿ ಒಬ್ಬರಾಗಿದ್ದೀರಿ.</bottomLabel>"
+  },
+  "annual_report.summary.percentile.we_wont_tell_bernie": {
+    "source": "We won't tell Bernie.",
+    "message": "ನಾವು ಬರ್ನಿಗೆ ಹೇಳುವುದಿಲ್ಲ."
+  },
+  "annual_report.summary.share_elsewhere": {
+    "source": "Share elsewhere",
+    "message": "ಬೇರೆಡೆ ಹಂಚಿಕೊಳ್ಳಿ"
+  },
+  "annual_report.summary.share_message": {
+    "source": "I got the {archetype} archetype!",
+    "message": "ನನಗೆ {archetype} ವ್ಯಕ್ತಿತ್ವದ ಬಗೆ ಸಿಕ್ಕಿದೆ!"
+  },
+  "annual_report.summary.share_on_mastodon": {
+    "source": "Share on Mastodon",
+    "message": "Mastodon ನಲ್ಲಿ ಹಂಚಿಕೊಳ್ಳಿ"
+  },
+  "attachments_list.unprocessed": {
+    "source": "(unprocessed)",
+    "message": "(ಸಂಸ್ಕರಿಸಿಲ್ಲ)"
+  },
+  "audio.hide": {
+    "source": "Hide audio",
+    "message": "ಆಡಿಯೊ ಮರೆಮಾಡಿ"
+  },
+  "block_modal.no_collections": {
+    "source": "Neither of you can add each other to collections. You'll be automatically removed from each others' existing collections, if applicable.",
+    "message": "ನೀವಿಬ್ಬರೂ ಒಬ್ಬರನ್ನೊಬ್ಬರು ಸಂಗ್ರಹಗಳಿಗೆ ಸೇರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ನೀವು ಈಗಾಗಲೇ ಪರಸ್ಪರರ ಸಂಗ್ರಹಗಳಲ್ಲಿ ಇದ್ದರೆ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ತೆಗೆದುಹಾಕಲಾಗುತ್ತದೆ."
+  },
+  "block_modal.remote_users_caveat": {
+    "source": "We will ask the server {domain} to respect your decision. However, compliance is not guaranteed since some servers may handle blocks differently. Public posts may still be visible to non-logged-in users.",
+    "message": "ನಿಮ್ಮ ನಿರ್ಧಾರವನ್ನು ಗೌರವಿಸುವಂತೆ ನಾವು {domain} ಸರ್ವರ್‌ಗೆ ಕೇಳುತ್ತೇವೆ. ಕೆಲವು ಸರ್ವರ್‌ಗಳು ನಿರ್ಬಂಧಗಳನ್ನು ಬೇರೆ ರೀತಿಯಲ್ಲಿ ನಿಭಾಯಿಸುವುದರಿಂದ ಅದು ಪಾಲನೆಯಾಗುತ್ತದೆ ಎಂಬ ಖಾತರಿಯಿಲ್ಲ. ಸೈನ್ ಇನ್ ಮಾಡದ ಬಳಕೆದಾರರಿಗೆ ಸಾರ್ವಜನಿಕ ಪೋಸ್ಟ್‌ಗಳು ಇನ್ನೂ ಕಾಣಬಹುದು."
+  },
+  "block_modal.show_less": {
+    "source": "Show less",
+    "message": "ಕಡಿಮೆ ತೋರಿಸಿ"
+  },
+  "block_modal.show_more": {
+    "source": "Show more",
+    "message": "ಇನ್ನಷ್ಟು ತೋರಿಸಿ"
+  },
+  "block_modal.they_cant_mention": {
+    "source": "You can't mention, follow, or quote each other.",
+    "message": "ನೀವಿಬ್ಬರೂ ಪರಸ್ಪರ ಪ್ರಸ್ತಾಪಿಸಲು, ಹಿಂಬಾಲಿಸಲು ಅಥವಾ ಉಲ್ಲೇಖಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ."
+  },
+  "block_modal.they_cant_see_posts": {
+    "source": "They can't see your content and you won't see theirs.",
+    "message": "ಅವರಿಗೆ ನಿಮ್ಮ ವಿಷಯ ಕಾಣುವುದಿಲ್ಲ ಮತ್ತು ನಿಮಗೆ ಅವರ ವಿಷಯ ಕಾಣುವುದಿಲ್ಲ."
+  },
+  "block_modal.they_will_know": {
+    "source": "They can see that they're blocked.",
+    "message": "ತಮ್ಮನ್ನು ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ ಎಂದು ಅವರು ನೋಡಬಹುದು."
+  },
+  "block_modal.title": {
+    "source": "Block user?",
+    "message": "ಬಳಕೆದಾರರನ್ನು ನಿರ್ಬಂಧಿಸಬೇಕೇ?"
+  },
+  "block_modal.you_wont_see_mentions": {
+    "source": "You won't see posts from others that mention them.",
+    "message": "ಅವರನ್ನು ಪ್ರಸ್ತಾಪಿಸುವ ಇತರರ ಪೋಸ್ಟ್‌ಗಳು ನಿಮಗೆ ಕಾಣುವುದಿಲ್ಲ."
+  },
+  "boost_modal.combo": {
+    "source": "You can press {combo} to skip this next time",
+    "message": "ಮುಂದಿನ ಬಾರಿ ಇದನ್ನು ಬಿಟ್ಟುಬಿಡಲು {combo} ಒತ್ತಬಹುದು"
+  },
+  "boost_modal.reblog": {
+    "source": "Boost post?",
+    "message": "ಪೋಸ್ಟ್ ಮರುಹಂಚಿಕೊಳ್ಳಬೇಕೇ?"
+  },
+  "boost_modal.undo_reblog": {
+    "source": "Unboost post?",
+    "message": "ಮರುಹಂಚಿಕೆಯನ್ನು ಹಿಂದಕ್ಕೆ ಪಡೆಯಬೇಕೇ?"
+  },
+  "bundle_column_error.copy_stacktrace": {
+    "source": "Copy error report",
+    "message": "ದೋಷದ ವರದಿ ನಕಲಿಸಿ"
+  },
+  "bundle_column_error.error.body": {
+    "source": "The requested page could not be rendered. It could be due to a bug in our code, or a browser compatibility issue.",
+    "message": "ಕೋರಿದ ಪುಟವನ್ನು ತೋರಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ನಮ್ಮ ಕೋಡ್‌ನ ದೋಷ ಅಥವಾ ಬ್ರೌಸರ್ ಹೊಂದಾಣಿಕೆಯ ಸಮಸ್ಯೆ ಇದಕ್ಕೆ ಕಾರಣವಾಗಿರಬಹುದು."
+  },
+  "bundle_column_error.error.title": {
+    "source": "Oh, no!",
+    "message": "ಅಯ್ಯೋ!"
+  },
+  "bundle_column_error.network.body": {
+    "source": "There was an error when trying to load this page. This could be due to a temporary problem with your internet connection or this server.",
+    "message": "ಈ ಪುಟವನ್ನು ಲೋಡ್ ಮಾಡುವಾಗ ದೋಷ ಸಂಭವಿಸಿದೆ. ನಿಮ್ಮ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕದಲ್ಲಿ ಅಥವಾ ಈ ಸರ್ವರ್‌ನಲ್ಲಿ ತಾತ್ಕಾಲಿಕ ಸಮಸ್ಯೆ ಇರಬಹುದು."
+  },
+  "bundle_column_error.network.title": {
+    "source": "Network error",
+    "message": "ನೆಟ್‌ವರ್ಕ್ ದೋಷ"
+  },
+  "bundle_column_error.return": {
+    "source": "Go back home",
+    "message": "ಮುಖಪುಟಕ್ಕೆ ಹಿಂತಿರುಗಿ"
+  },
+  "bundle_column_error.routing.body": {
+    "source": "The requested page could not be found. Are you sure the URL in the address bar is correct?",
+    "message": "ಕೋರಿದ ಪುಟ ಸಿಗಲಿಲ್ಲ. ವಿಳಾಸ ಪಟ್ಟಿಯಲ್ಲಿರುವ URL ಸರಿಯಾಗಿದೆಯೇ?"
   },
   "bundle_column_error.routing.title": {
     "source": "404",
     "message": "404"
   },
+  "bundle_modal_error.close": {
+    "source": "Close",
+    "message": "ಮುಚ್ಚಿ"
+  },
+  "bundle_modal_error.message": {
+    "source": "Something went wrong while loading this screen.",
+    "message": "ಈ ಪರದೆಯನ್ನು ಲೋಡ್ ಮಾಡುವಾಗ ದೋಷ ಸಂಭವಿಸಿದೆ."
+  },
+  "bundle_modal_error.retry": {
+    "source": "Try again",
+    "message": "ಮರಳಿ ಪ್ರಯತ್ನಿಸಿ"
+  },
+  "callout.dismiss": {
+    "source": "Dismiss",
+    "message": "ಮುಚ್ಚಿ"
+  },
+  "carousel.current": {
+    "source": "<sr>Slide</sr> {current, number} / {max, number}",
+    "message": "<sr>ಸ್ಲೈಡ್</sr> {current, number} / {max, number}"
+  },
+  "carousel.slide": {
+    "source": "Slide {current, number} of {max, number}",
+    "message": "ಒಟ್ಟು {max, number} ಸ್ಲೈಡ್‌ಗಳಲ್ಲಿ {current, number} ನೇ ಸ್ಲೈಡ್"
+  },
+  "character_counter.recommended": {
+    "source": "{currentLength}/{maxLength} recommended characters",
+    "message": "ಶಿಫಾರಸು ಮಿತಿಯೊಳಗಿನ ಅಕ್ಷರಗಳು: {currentLength}/{maxLength}"
+  },
+  "character_counter.required": {
+    "source": "{currentLength}/{maxLength} characters",
+    "message": "{currentLength}/{maxLength} ಅಕ್ಷರಗಳು"
+  },
+  "closed_registrations.other_server_instructions": {
+    "source": "Since Mastodon is decentralized, you can create an account on another server and still interact with this one.",
+    "message": "Mastodon ವಿಕೇಂದ್ರೀಕೃತವಾಗಿರುವುದರಿಂದ, ಬೇರೆ ಸರ್ವರ್‌ನಲ್ಲಿ ಖಾತೆ ತೆರೆದು ಈ ಸರ್ವರ್‌ನಲ್ಲಿರುವವರೊಂದಿಗೂ ಸಂವಹನ ನಡೆಸಬಹುದು."
+  },
+  "closed_registrations_modal.description": {
+    "source": "Creating an account on {domain} is currently not possible, but please keep in mind that you do not need an account specifically on {domain} to use Mastodon.",
+    "message": "ಸದ್ಯಕ್ಕೆ {domain} ನಲ್ಲಿ ಖಾತೆ ತೆರೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ. Mastodon ಬಳಸಲು ನೀವು {domain} ನಲ್ಲೇ ಖಾತೆ ಹೊಂದಿರಬೇಕಾಗಿಲ್ಲ."
+  },
+  "closed_registrations_modal.find_another_server": {
+    "source": "Find another server",
+    "message": "ಬೇರೆ ಸರ್ವರ್ ಹುಡುಕಿ"
+  },
+  "closed_registrations_modal.preamble": {
+    "source": "Mastodon is decentralized, so no matter where you create your account, you will be able to follow and interact with anyone on this server. You can even self-host it!",
+    "message": "Mastodon ವಿಕೇಂದ್ರೀಕೃತವಾಗಿದೆ. ನೀವು ಎಲ್ಲಿ ಖಾತೆ ತೆರೆದರೂ ಈ ಸರ್ವರ್‌ನಲ್ಲಿರುವ ಯಾರನ್ನಾದರೂ ಹಿಂಬಾಲಿಸಬಹುದು ಮತ್ತು ಅವರೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸಬಹುದು. ನಿಮ್ಮದೇ ಸರ್ವರ್ ಕೂಡ ನಡೆಸಬಹುದು!"
+  },
+  "closed_registrations_modal.title": {
+    "source": "Signing up on Mastodon",
+    "message": "Mastodon ನಲ್ಲಿ ನೋಂದಾಯಿಸುವುದು"
+  },
+  "collection.share_modal.share_link_label": {
+    "source": "Share link",
+    "message": "ಕೊಂಡಿ ಹಂಚಿಕೊಳ್ಳಿ"
+  },
+  "collection.share_modal.share_via_post": {
+    "source": "Post on Mastodon",
+    "message": "Mastodon ನಲ್ಲಿ ಪೋಸ್ಟ್ ಮಾಡಿ"
+  },
+  "collection.share_modal.share_via_system": {
+    "source": "Share to…",
+    "message": "ಇಲ್ಲಿಗೆ ಹಂಚಿಕೊಳ್ಳಿ…"
+  },
+  "collection.share_modal.title": {
+    "source": "Share collection",
+    "message": "ಸಂಗ್ರಹವನ್ನು ಹಂಚಿಕೊಳ್ಳಿ"
+  },
+  "collection.share_modal.title_new": {
+    "source": "Share your new collection!",
+    "message": "ನಿಮ್ಮ ಹೊಸ ಸಂಗ್ರಹವನ್ನು ಹಂಚಿಕೊಳ್ಳಿ!"
+  },
+  "collection.share_template_other": {
+    "source": "Check out this cool collection:",
+    "message": "ಈ ಚೆನ್ನಾದ ಸಂಗ್ರಹವನ್ನು ನೋಡಿ:"
+  },
+  "collection.share_template_own": {
+    "source": "Check out my new collection:",
+    "message": "ನನ್ನ ಹೊಸ ಸಂಗ್ರಹವನ್ನು ನೋಡಿ:"
+  },
+  "collections.account_count": {
+    "source": "{count, plural, one {# account} other {# accounts}}",
+    "message": "{count, plural, one {# ಖಾತೆ} other {# ಖಾತೆಗಳು}}"
+  },
+  "collections.accounts.empty_description": {
+    "source": "Add up to {count} accounts",
+    "message": "{count} ಖಾತೆಗಳವರೆಗೆ ಸೇರಿಸಿ"
+  },
+  "collections.accounts.empty_editor_title": {
+    "source": "No one is in this collection yet",
+    "message": "ಈ ಸಂಗ್ರಹದಲ್ಲಿ ಇನ್ನೂ ಯಾರೂ ಇಲ್ಲ"
+  },
+  "collections.accounts.empty_title": {
+    "source": "This collection is empty",
+    "message": "ಈ ಸಂಗ್ರಹ ಖಾಲಿಯಾಗಿದೆ"
+  },
+  "collections.add_to_collection": {
+    "source": "Add {name} to collections",
+    "message": "{name} ಅವರನ್ನು ಸಂಗ್ರಹಗಳಿಗೆ ಸೇರಿಸಿ"
+  },
+  "collections.block_collection_owner": {
+    "source": "Block account",
+    "message": "ಖಾತೆಯನ್ನು ನಿರ್ಬಂಧಿಸಿ"
+  },
+  "collections.by_account": {
+    "source": "by {account_handle}",
+    "message": "{account_handle} ಅವರಿಂದ"
+  },
+  "collections.collection_description": {
+    "source": "Description",
+    "message": "ವಿವರಣೆ"
+  },
+  "collections.collection_language": {
+    "source": "Language",
+    "message": "ಭಾಷೆ"
+  },
+  "collections.collection_language_none": {
+    "source": "None",
+    "message": "ಯಾವುದೂ ಇಲ್ಲ"
+  },
+  "collections.collection_name": {
+    "source": "Name",
+    "message": "ಹೆಸರು"
+  },
+  "collections.collection_topic": {
+    "source": "Topic",
+    "message": "ವಿಷಯ"
+  },
+  "collections.confirm_account_removal": {
+    "source": "Are you sure you want to remove this account from this collection?",
+    "message": "ಈ ಖಾತೆಯನ್ನು ಈ ಸಂಗ್ರಹದಿಂದ ತೆಗೆದುಹಾಕಲು ಬಯಸುವಿರಾ?"
+  },
+  "collections.content_warning": {
+    "source": "Content warning",
+    "message": "ವಿಷಯದ ಎಚ್ಚರಿಕೆ"
+  },
+  "collections.continue": {
+    "source": "Continue",
+    "message": "ಮುಂದುವರಿಸಿ"
+  },
+  "collections.copy_link": {
+    "source": "Copy link",
+    "message": "ಕೊಂಡಿಯನ್ನು ನಕಲಿಸಿ"
+  },
+  "collections.copy_link_confirmation": {
+    "source": "Copied collection link to clipboard",
+    "message": "ಸಂಗ್ರಹದ ಕೊಂಡಿಯನ್ನು ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ ನಕಲಿಸಲಾಗಿದೆ"
+  },
+  "collections.create.accounts_title": {
+    "source": "Who will you feature in this collection?",
+    "message": "ಈ ಸಂಗ್ರಹದಲ್ಲಿ ಯಾರನ್ನು ಎತ್ತಿ ತೋರಿಸುತ್ತೀರಿ?"
+  },
+  "collections.create.basic_details_title": {
+    "source": "Basic details",
+    "message": "ಮೂಲ ವಿವರಗಳು"
+  },
+  "collections.create.steps": {
+    "source": "Step {step}/{total}",
+    "message": "ಹಂತ {step}/{total}"
+  },
+  "collections.create_collection": {
+    "source": "Create collection",
+    "message": "ಸಂಗ್ರಹ ರಚಿಸಿ"
+  },
+  "collections.create_new_collection": {
+    "source": "Create new collection",
+    "message": "ಹೊಸ ಸಂಗ್ರಹ ರಚಿಸಿ"
+  },
+  "collections.delete_collection": {
+    "source": "Delete collection",
+    "message": "ಸಂಗ್ರಹ ಅಳಿಸಿ"
+  },
+  "collections.description_length_hint": {
+    "source": "100 characters limit",
+    "message": "100 ಅಕ್ಷರಗಳ ಮಿತಿ"
+  },
+  "collections.detail.author_added_you_on_date": {
+    "source": "{author} added you on {date}",
+    "message": "{author} ನಿಮ್ಮನ್ನು {date} ರಂದು ಸೇರಿಸಿದ್ದಾರೆ"
+  },
+  "collections.detail.loading": {
+    "source": "Loading collection…",
+    "message": "ಸಂಗ್ರಹವನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ…"
+  },
+  "collections.detail.revoke_inclusion": {
+    "source": "Remove me",
+    "message": "ನನ್ನನ್ನು ತೆಗೆದುಹಾಕಿ"
+  },
+  "collections.detail.sensitive_content": {
+    "source": "Sensitive content",
+    "message": "ಸೂಕ್ಷ್ಮ ವಿಷಯ"
+  },
+  "collections.detail.sensitive_note": {
+    "source": "The description and accounts may not be suitable for all viewers.",
+    "message": "ವಿವರಣೆ ಮತ್ತು ಖಾತೆಗಳು ಎಲ್ಲ ವೀಕ್ಷಕರಿಗೂ ಸೂಕ್ತವಾಗಿಲ್ಲದಿರಬಹುದು."
+  },
+  "collections.detail.share": {
+    "source": "Share this collection",
+    "message": "ಈ ಸಂಗ್ರಹವನ್ನು ಹಂಚಿಕೊಳ್ಳಿ"
+  },
+  "collections.detail.you_are_in_this_collection": {
+    "source": "You're featured in this collection",
+    "message": "ಈ ಸಂಗ್ರಹದಲ್ಲಿ ನಿಮ್ಮನ್ನು ಎತ್ತಿ ತೋರಿಸಲಾಗಿದೆ"
+  },
+  "collections.edit_details": {
+    "source": "Edit details",
+    "message": "ವಿವರಗಳನ್ನು ಸಂಪಾದಿಸಿ"
+  },
+  "collections.error_loading_collections": {
+    "source": "There was an error when trying to load these collections.",
+    "message": "ಈ ಸಂಗ್ರಹಗಳನ್ನು ಲೋಡ್ ಮಾಡುವಾಗ ದೋಷ ಸಂಭವಿಸಿದೆ."
+  },
+  "collections.hidden_accounts_description": {
+    "source": "You’ve blocked or muted {count, plural, one {this user} other {these users}}",
+    "message": "ನೀವು {count, plural, one {ಈ ಬಳಕೆದಾರರನ್ನು} other {ಈ ಬಳಕೆದಾರರನ್ನು}} ನಿರ್ಬಂಧಿಸಿದ್ದೀರಿ ಅಥವಾ ಮೌನಗೊಳಿಸಿದ್ದೀರಿ"
+  },
+  "collections.hidden_accounts_link": {
+    "source": "{count, plural, one {# hidden account} other {# hidden accounts}}",
+    "message": "{count, plural, one {ಮರೆಮಾಡಿದ # ಖಾತೆ} other {ಮರೆಮಾಡಿದ # ಖಾತೆಗಳು}}"
+  },
+  "collections.hints.accounts_counter": {
+    "source": "{count}/{max} accounts",
+    "message": "{count}/{max} ಖಾತೆಗಳು"
+  },
+  "collections.last_updated_at": {
+    "source": "Last updated: {date}",
+    "message": "ಕೊನೆಯ ನವೀಕರಣ: {date}"
+  },
+  "collections.list.collections_with_count": {
+    "source": "{count, plural, one {# Collection} other {# Collections}}",
+    "message": "{count, plural, one {# ಸಂಗ್ರಹ} other {# ಸಂಗ್ರಹಗಳು}}"
+  },
+  "collections.list.created_by_author": {
+    "source": "Created by {name}",
+    "message": "{name} ರಚಿಸಿದ್ದಾರೆ"
+  },
+  "collections.list.created_by_you": {
+    "source": "Created by you",
+    "message": "ನೀವು ರಚಿಸಿದವು"
+  },
+  "collections.list.featuring_you": {
+    "source": "Featuring you",
+    "message": "ನಿಮ್ಮನ್ನು ಎತ್ತಿ ತೋರಿಸುವವು"
+  },
+  "collections.manage_accounts": {
+    "source": "Manage accounts",
+    "message": "ಖಾತೆಗಳನ್ನು ನಿರ್ವಹಿಸಿ"
+  },
+  "collections.mark_as_sensitive": {
+    "source": "Mark as sensitive",
+    "message": "ಸೂಕ್ಷ್ಮವೆಂದು ಗುರುತಿಸಿ"
+  },
+  "collections.mark_as_sensitive_hint": {
+    "source": "Hides the collection's description and accounts behind a content warning. The collection name will still be visible.",
+    "message": "ಸಂಗ್ರಹದ ವಿವರಣೆ ಮತ್ತು ಖಾತೆಗಳನ್ನು ವಿಷಯದ ಎಚ್ಚರಿಕೆಯ ಹಿಂದೆ ಮರೆಮಾಡುತ್ತದೆ. ಸಂಗ್ರಹದ ಹೆಸರು ಇನ್ನೂ ಕಾಣುತ್ತದೆ."
+  },
+  "collections.maximum_collection_count_description": {
+    "source": "Your server allows creation of up to {count} collections.",
+    "message": "ನಿಮ್ಮ ಸರ್ವರ್‌ನಲ್ಲಿ {count} ಸಂಗ್ರಹಗಳವರೆಗೆ ರಚಿಸಬಹುದು."
+  },
+  "collections.maximum_collection_count_reached": {
+    "source": "You have created the maximum number of collections",
+    "message": "ನೀವು ಗರಿಷ್ಠ ಸಂಖ್ಯೆಯ ಸಂಗ್ರಹಗಳನ್ನು ರಚಿಸಿದ್ದೀರಿ"
+  },
+  "collections.name_length_hint": {
+    "source": "40 characters limit",
+    "message": "40 ಅಕ್ಷರಗಳ ಮಿತಿ"
+  },
+  "collections.new_collection": {
+    "source": "New collection",
+    "message": "ಹೊಸ ಸಂಗ್ರಹ"
+  },
+  "collections.pending_accounts.message": {
+    "source": "Accounts may appear as pending when we’re awaiting a response from the user or their server. Only you can see pending accounts.",
+    "message": "ಬಳಕೆದಾರರಿಂದ ಅಥವಾ ಅವರ ಸರ್ವರ್‌ನಿಂದ ಪ್ರತಿಕ್ರಿಯೆಗಾಗಿ ಕಾಯುತ್ತಿರುವಾಗ ಖಾತೆಗಳು ಬಾಕಿಯಿರುವಂತೆ ಕಾಣಬಹುದು. ಬಾಕಿಯಿರುವ ಖಾತೆಗಳು ನಿಮಗೆ ಮಾತ್ರ ಕಾಣುತ್ತವೆ."
+  },
+  "collections.pending_accounts.title": {
+    "source": "Why am I seeing pending accounts?",
+    "message": "ನನಗೆ ಬಾಕಿಯಿರುವ ಖಾತೆಗಳು ಏಕೆ ಕಾಣುತ್ತಿವೆ?"
+  },
+  "collections.remove_account": {
+    "source": "Remove",
+    "message": "ತೆಗೆದುಹಾಕಿ"
+  },
+  "collections.report_collection": {
+    "source": "Report this collection",
+    "message": "ಈ ಸಂಗ್ರಹದ ಬಗ್ಗೆ ವರದಿ ಮಾಡಿ"
+  },
+  "collections.revoke_collection_inclusion": {
+    "source": "Remove myself from this collection",
+    "message": "ಈ ಸಂಗ್ರಹದಿಂದ ನನ್ನನ್ನು ತೆಗೆದುಹಾಕಿ"
+  },
+  "collections.revoke_inclusion.confirmation": {
+    "source": "You've been removed from \"{collection}\"",
+    "message": "“{collection}” ಸಂಗ್ರಹದಿಂದ ನಿಮ್ಮನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ"
+  },
+  "collections.revoke_inclusion.error": {
+    "source": "There was an error, please try again later.",
+    "message": "ದೋಷ ಸಂಭವಿಸಿದೆ. ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+  },
+  "collections.search_accounts_label": {
+    "source": "Search for an account to add",
+    "message": "ಸೇರಿಸಲು ಖಾತೆಯನ್ನು ಹುಡುಕಿ"
+  },
+  "collections.search_accounts_max_reached": {
+    "source": "You have added the maximum number of accounts",
+    "message": "ನೀವು ಗರಿಷ್ಠ ಸಂಖ್ಯೆಯ ಖಾತೆಗಳನ್ನು ಸೇರಿಸಿದ್ದೀರಿ"
+  },
+  "collections.sensitive": {
+    "source": "Sensitive",
+    "message": "ಸೂಕ್ಷ್ಮ"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "ಹಂಚಿಕೊಳ್ಳಿ"
+  },
+  "collections.sort_alphabetical": {
+    "source": "Alphabetical",
+    "message": "ಅಕ್ಷರಕ್ರಮ"
+  },
+  "collections.sort_by": {
+    "source": "Sort by:",
+    "message": "ವಿಂಗಡಿಸಿ:"
+  },
+  "collections.sort_date_added": {
+    "source": "Date added",
+    "message": "ಸೇರಿಸಿದ ದಿನಾಂಕ"
+  },
+  "collections.sort_last_active": {
+    "source": "Last active",
+    "message": "ಕೊನೆಯ ಚಟುವಟಿಕೆ"
+  },
+  "collections.sort_most_followers": {
+    "source": "Most followers",
+    "message": "ಹೆಚ್ಚು ಹಿಂಬಾಲಕರು"
+  },
+  "collections.suggestions.can_not_add": {
+    "source": "Can’t be added",
+    "message": "ಸೇರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ"
+  },
+  "collections.suggestions.can_not_add_desc": {
+    "source": "These accounts may have opted out of discovery, or they might be on a server that doesn’t support collections.",
+    "message": "ಈ ಖಾತೆಗಳು ಅನ್ವೇಷಣೆಯಲ್ಲಿ ಕಾಣಿಸದಂತೆ ಆಯ್ಕೆ ಮಾಡಿಕೊಂಡಿರಬಹುದು, ಅಥವಾ ಅವುಗಳ ಸರ್ವರ್ ಸಂಗ್ರಹಗಳನ್ನು ಬೆಂಬಲಿಸದೇ ಇರಬಹುದು."
+  },
+  "collections.suggestions.must_follow": {
+    "source": "Must follow first",
+    "message": "ಮೊದಲು ಹಿಂಬಾಲಿಸಬೇಕು"
+  },
+  "collections.suggestions.must_follow_desc": {
+    "source": "These accounts review all follow requests. Followers can add them to collections.",
+    "message": "ಈ ಖಾತೆಗಳು ಎಲ್ಲ ಹಿಂಬಾಲಿಸುವ ವಿನಂತಿಗಳನ್ನು ಪರಿಶೀಲಿಸುತ್ತವೆ. ಅವುಗಳ ಹಿಂಬಾಲಕರು ಅವನ್ನು ಸಂಗ್ರಹಗಳಿಗೆ ಸೇರಿಸಬಹುದು."
+  },
+  "collections.topic_hint": {
+    "source": "Add a hashtag that helps others understand the main topic of this collection.",
+    "message": "ಈ ಸಂಗ್ರಹದ ಮುಖ್ಯ ವಿಷಯವನ್ನು ಇತರರಿಗೆ ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ನೆರವಾಗುವ ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್ ಸೇರಿಸಿ."
+  },
+  "collections.topic_special_chars_hint": {
+    "source": "Special characters will be removed when saving",
+    "message": "ಉಳಿಸುವಾಗ ವಿಶೇಷ ಅಕ್ಷರಗಳನ್ನು ತೆಗೆದುಹಾಕಲಾಗುತ್ತದೆ"
+  },
+  "collections.unlisted_collections_description": {
+    "source": "These don’t appear on your profile to others. Anyone with the link can discover them.",
+    "message": "ಇವು ನಿಮ್ಮ ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿ ಇತರರಿಗೆ ಕಾಣುವುದಿಲ್ಲ. ಕೊಂಡಿ ಹೊಂದಿರುವ ಯಾರಿಗೂ ಇವು ಕಾಣುತ್ತವೆ."
+  },
+  "collections.unlisted_collections_with_count": {
+    "source": "Unlisted collections ({count})",
+    "message": "ಪಟ್ಟಿಯಲ್ಲಿ ಕಾಣದ ಸಂಗ್ರಹಗಳು ({count})"
+  },
+  "collections.view_collection": {
+    "source": "View collection",
+    "message": "ಸಂಗ್ರಹವನ್ನು ವೀಕ್ಷಿಸಿ"
+  },
+  "collections.visibility_public": {
+    "source": "Public",
+    "message": "ಸಾರ್ವಜನಿಕ"
+  },
+  "collections.visibility_public_hint": {
+    "source": "Discoverable in search results and other areas where recommendations appear.",
+    "message": "ಹುಡುಕಾಟದ ಫಲಿತಾಂಶಗಳು ಮತ್ತು ಶಿಫಾರಸುಗಳು ಕಾಣುವ ಇತರ ಸ್ಥಳಗಳಲ್ಲಿ ಇದು ಕಾಣುತ್ತದೆ."
+  },
+  "collections.visibility_title": {
+    "source": "Visibility",
+    "message": "ಗೋಚರತೆ"
+  },
+  "collections.visibility_unlisted": {
+    "source": "Unlisted",
+    "message": "ಪಟ್ಟಿಯಲ್ಲಿ ಕಾಣುವುದಿಲ್ಲ"
+  },
+  "collections.visibility_unlisted_hint": {
+    "source": "Visible to anyone with a link. Hidden from search results and recommendations.",
+    "message": "ಕೊಂಡಿ ಹೊಂದಿರುವ ಯಾರಿಗೂ ಕಾಣುತ್ತದೆ. ಹುಡುಕಾಟದ ಫಲಿತಾಂಶಗಳು ಮತ್ತು ಶಿಫಾರಸುಗಳಲ್ಲಿ ಮರೆಮಾಡಲಾಗಿದೆ."
+  },
+  "column.about": {
+    "source": "About",
+    "message": "ಕುರಿತು"
+  },
+  "column.blocks": {
+    "source": "Blocked users",
+    "message": "ನಿರ್ಬಂಧಿತ ಬಳಕೆದಾರರು"
+  },
+  "column.bookmarks": {
+    "source": "Bookmarks",
+    "message": "ಬುಕ್‌ಮಾರ್ಕ್‌ಗಳು"
+  },
+  "column.community": {
+    "source": "Local timeline",
+    "message": "ಸ್ಥಳೀಯ ಕಾಲಕ್ರಮ"
+  },
+  "column.create_list": {
+    "source": "Create list",
+    "message": "ಪಟ್ಟಿ ರಚಿಸಿ"
+  },
+  "column.direct": {
+    "source": "Private mentions",
+    "message": "ಖಾಸಗಿ ಪ್ರಸ್ತಾಪಗಳು"
+  },
+  "column.directory": {
+    "source": "Browse profiles",
+    "message": "ಪ್ರೊಫೈಲ್‌ಗಳನ್ನು ಹುಡುಕಿ"
+  },
+  "column.edit_list": {
+    "source": "Edit list",
+    "message": "ಪಟ್ಟಿ ಸಂಪಾದಿಸಿ"
+  },
+  "column.favourites": {
+    "source": "Favorites",
+    "message": "ಮೆಚ್ಚಿನ ಪೋಸ್ಟ್‌ಗಳು"
+  },
+  "column.firehose": {
+    "source": "Live feeds",
+    "message": "ನೇರ ಫೀಡ್‌ಗಳು"
+  },
+  "column.firehose_local": {
+    "source": "Live feed for this server",
+    "message": "ಈ ಸರ್ವರ್‌ನ ನೇರ ಫೀಡ್"
+  },
+  "column.firehose_singular": {
+    "source": "Live feed",
+    "message": "ನೇರ ಫೀಡ್"
+  },
+  "column.follow_requests": {
+    "source": "Follow requests",
+    "message": "ಹಿಂಬಾಲಿಸುವ ವಿನಂತಿಗಳು"
+  },
+  "column.home": {
+    "source": "Home",
+    "message": "ಮುಖಪುಟ"
+  },
+  "column.list_members": {
+    "source": "Manage list members",
+    "message": "ಪಟ್ಟಿಯ ಸದಸ್ಯರನ್ನು ನಿರ್ವಹಿಸಿ"
+  },
+  "column.lists": {
+    "source": "Lists",
+    "message": "ಪಟ್ಟಿಗಳು"
+  },
+  "column.mutes": {
+    "source": "Muted users",
+    "message": "ಮೌನಗೊಳಿಸಿದ ಬಳಕೆದಾರರು"
+  },
+  "column.notifications": {
+    "source": "Notifications",
+    "message": "ಸೂಚನೆಗಳು"
+  },
+  "column.other_collections": {
+    "source": "Collections by {name}",
+    "message": "{name} ಅವರ ಸಂಗ್ರಹಗಳು"
+  },
+  "column.public": {
+    "source": "Federated timeline",
+    "message": "ಫೆಡರೇಟೆಡ್ ಕಾಲಕ್ರಮ"
+  },
+  "column.your_collections": {
+    "source": "Your Collections",
+    "message": "ನಿಮ್ಮ ಸಂಗ್ರಹಗಳು"
+  },
+  "column_back_button.label": {
+    "source": "Back",
+    "message": "ಹಿಂದೆ"
+  },
+  "column_header.hide_settings": {
+    "source": "Hide settings",
+    "message": "ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಮರೆಮಾಡಿ"
+  },
+  "column_header.moveLeft_settings": {
+    "source": "Move column to the left",
+    "message": "ಕಾಲಮ್ ಅನ್ನು ಎಡಕ್ಕೆ ಸರಿಸಿ"
+  },
+  "column_header.moveRight_settings": {
+    "source": "Move column to the right",
+    "message": "ಕಾಲಮ್ ಅನ್ನು ಬಲಕ್ಕೆ ಸರಿಸಿ"
+  },
+  "column_header.pin": {
+    "source": "Pin",
+    "message": "ಪಿನ್ ಮಾಡಿ"
+  },
+  "column_header.show_settings": {
+    "source": "Show settings",
+    "message": "ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೋರಿಸಿ"
+  },
+  "column_header.unpin": {
+    "source": "Unpin",
+    "message": "ಪಿನ್ ತೆಗೆದುಹಾಕಿ"
+  },
+  "column_search.cancel": {
+    "source": "Cancel",
+    "message": "ರದ್ದುಮಾಡಿ"
+  },
+  "combobox.close_results": {
+    "source": "Close results",
+    "message": "ಫಲಿತಾಂಶಗಳನ್ನು ಮುಚ್ಚಿ"
+  },
+  "combobox.loading": {
+    "source": "Loading",
+    "message": "ಲೋಡ್ ಆಗುತ್ತಿದೆ"
+  },
+  "combobox.no_results_found": {
+    "source": "No results for this search",
+    "message": "ಈ ಹುಡುಕಾಟಕ್ಕೆ ಫಲಿತಾಂಶಗಳಿಲ್ಲ"
+  },
+  "combobox.open_results": {
+    "source": "Open results",
+    "message": "ಫಲಿತಾಂಶಗಳನ್ನು ತೆರೆಯಿರಿ"
+  },
+  "combobox.results_available": {
+    "source": "{count, plural, one {# suggestion} other {# suggestions}} available. Use up and down arrow keys to navigate. Press Enter key to select.",
+    "message": "{count, plural, one {# ಸಲಹೆ ಲಭ್ಯವಿದೆ} other {# ಸಲಹೆಗಳು ಲಭ್ಯವಿವೆ}}. ಆಯ್ಕೆಗಳ ನಡುವೆ ಸರಿಯಲು ಮೇಲಿನ ಮತ್ತು ಕೆಳಗಿನ ಬಾಣದ ಕೀಲಿಗಳನ್ನು ಬಳಸಿ. ಆಯ್ಕೆ ಮಾಡಲು Enter ಒತ್ತಿ."
+  },
+  "community.column_settings.local_only": {
+    "source": "Local only",
+    "message": "ಸ್ಥಳೀಯ ಮಾತ್ರ"
+  },
+  "community.column_settings.remote_only": {
+    "source": "Remote only",
+    "message": "ಇತರ ಸರ್ವರ್‌ಗಳವು ಮಾತ್ರ"
+  },
+  "compose.error.blank_post": {
+    "source": "Post can't be blank.",
+    "message": "ಪೋಸ್ಟ್ ಖಾಲಿಯಾಗಿರಬಾರದು."
+  },
+  "compose.language.change": {
+    "source": "Change language",
+    "message": "ಭಾಷೆ ಬದಲಿಸಿ"
+  },
+  "compose.language.search": {
+    "source": "Search languages...",
+    "message": "ಭಾಷೆಗಳನ್ನು ಹುಡುಕಿ…"
+  },
+  "compose.published.body": {
+    "source": "Post published.",
+    "message": "ಪೋಸ್ಟ್ ಪ್ರಕಟಿಸಲಾಗಿದೆ."
+  },
+  "compose.published.open": {
+    "source": "Open",
+    "message": "ತೆರೆಯಿರಿ"
+  },
+  "compose.saved.body": {
+    "source": "Post saved.",
+    "message": "ಪೋಸ್ಟ್ ಉಳಿಸಲಾಗಿದೆ."
+  },
+  "compose_form.direct_message_warning_learn_more": {
+    "source": "Learn more",
+    "message": "ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ"
+  },
+  "compose_form.lock_disclaimer": {
+    "source": "Your account is not {locked}. Anyone can follow you to view your follower-only posts.",
+    "message": "ನಿಮ್ಮ ಖಾತೆಗೆ {locked} ಮಾಡಿಲ್ಲ. ಹಿಂಬಾಲಕರಿಗೆ ಮಾತ್ರ ಮೀಸಲಾದ ನಿಮ್ಮ ಪೋಸ್ಟ್‌ಗಳನ್ನು ವೀಕ್ಷಿಸಲು ಯಾರಾದರೂ ನಿಮ್ಮನ್ನು ಹಿಂಬಾಲಿಸಬಹುದು."
+  },
+  "compose_form.lock_disclaimer.lock": {
+    "source": "locked",
+    "message": "ಗೌಪ್ಯತಾ ನಿರ್ಬಂಧ"
+  },
+  "compose_form.poll.duration": {
+    "source": "Poll duration",
+    "message": "ಸಮೀಕ್ಷೆಯ ಅವಧಿ"
+  },
+  "compose_form.poll.multiple": {
+    "source": "Multiple choice",
+    "message": "ಹಲವು ಆಯ್ಕೆಗಳನ್ನು ಆರಿಸಬಹುದು"
+  },
+  "compose_form.poll.option_placeholder": {
+    "source": "Option {number}",
+    "message": "ಆಯ್ಕೆ {number}"
+  },
+  "compose_form.poll.single": {
+    "source": "Single choice",
+    "message": "ಒಂದೇ ಆಯ್ಕೆ"
+  },
+  "compose_form.poll.switch_to_multiple": {
+    "source": "Change poll to allow multiple choices",
+    "message": "ಸಮೀಕ್ಷೆಯಲ್ಲಿ ಹಲವು ಆಯ್ಕೆಗಳನ್ನು ಆರಿಸಲು ಅನುಮತಿಸಿ"
+  },
+  "compose_form.poll.switch_to_single": {
+    "source": "Change poll to allow for a single choice",
+    "message": "ಸಮೀಕ್ಷೆಯಲ್ಲಿ ಒಂದೇ ಆಯ್ಕೆಯನ್ನು ಆರಿಸಲು ಅನುಮತಿಸಿ"
+  },
+  "compose_form.poll.type": {
+    "source": "Style",
+    "message": "ಶೈಲಿ"
+  },
+  "compose_form.publish": {
+    "source": "Post",
+    "message": "ಪೋಸ್ಟ್ ಮಾಡಿ"
+  },
+  "compose_form.reply": {
+    "source": "Reply",
+    "message": "ಪ್ರತ್ಯುತ್ತರಿಸಿ"
+  },
+  "compose_form.save_changes": {
+    "source": "Update",
+    "message": "ನವೀಕರಿಸಿ"
+  },
+  "compose_form.spoiler_placeholder": {
+    "source": "Content warning (optional)",
+    "message": "ವಿಷಯದ ಎಚ್ಚರಿಕೆ (ಐಚ್ಛಿಕ)"
+  },
+  "confirmation_modal.cancel": {
+    "source": "Cancel",
+    "message": "ರದ್ದುಮಾಡಿ"
+  },
+  "confirmations.block.confirm": {
+    "source": "Block",
+    "message": "ನಿರ್ಬಂಧಿಸಿ"
+  },
+  "confirmations.delete.confirm": {
+    "source": "Delete",
+    "message": "ಅಳಿಸಿ"
+  },
+  "confirmations.delete.title": {
+    "source": "Delete post?",
+    "message": "ಪೋಸ್ಟ್ ಅಳಿಸಬೇಕೇ?"
+  },
+  "confirmations.delete_collection.confirm": {
+    "source": "Delete",
+    "message": "ಅಳಿಸಿ"
+  },
+  "confirmations.delete_collection.message": {
+    "source": "This action cannot be undone.",
+    "message": "ಈ ಕ್ರಿಯೆಯನ್ನು ಹಿಂದಕ್ಕೆ ಪಡೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ."
+  },
+  "confirmations.delete_collection.title": {
+    "source": "Delete \"{name}\"?",
+    "message": "“{name}” ಅಳಿಸಬೇಕೇ?"
+  },
+  "confirmations.delete_list.confirm": {
+    "source": "Delete",
+    "message": "ಅಳಿಸಿ"
+  },
+  "confirmations.delete_list.message": {
+    "source": "Are you sure you want to permanently delete this list?",
+    "message": "ಈ ಪಟ್ಟಿಯನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲು ಬಯಸುವಿರಾ?"
+  },
+  "confirmations.delete_list.title": {
+    "source": "Delete list?",
+    "message": "ಪಟ್ಟಿ ಅಳಿಸಬೇಕೇ?"
+  },
+  "confirmations.discard_draft.confirm": {
+    "source": "Discard and continue",
+    "message": "ತ್ಯಜಿಸಿ ಮುಂದುವರಿಸಿ"
+  },
+  "confirmations.discard_draft.edit.cancel": {
+    "source": "Resume editing",
+    "message": "ಸಂಪಾದನೆ ಮುಂದುವರಿಸಿ"
+  },
+  "confirmations.discard_draft.edit.message": {
+    "source": "Continuing will discard any changes you have made to the post you are currently editing.",
+    "message": "ಮುಂದುವರಿದರೆ ನೀವು ಈಗ ಸಂಪಾದಿಸುತ್ತಿರುವ ಪೋಸ್ಟ್‌ಗೆ ಮಾಡಿದ ಎಲ್ಲ ಬದಲಾವಣೆಗಳು ಕಳೆದುಹೋಗುತ್ತವೆ."
+  },
+  "confirmations.discard_draft.edit.title": {
+    "source": "Discard changes to your post?",
+    "message": "ಪೋಸ್ಟ್‌ಗೆ ಮಾಡಿದ ಬದಲಾವಣೆಗಳನ್ನು ತ್ಯಜಿಸಬೇಕೇ?"
+  },
+  "confirmations.discard_draft.post.cancel": {
+    "source": "Resume draft",
+    "message": "ಕರಡನ್ನು ಬರೆಯುವುದನ್ನು ಮುಂದುವರಿಸಿ"
+  },
+  "confirmations.discard_draft.post.message": {
+    "source": "Continuing will discard the post you are currently composing.",
+    "message": "ಮುಂದುವರಿದರೆ ನೀವು ಈಗ ಬರೆಯುತ್ತಿರುವ ಪೋಸ್ಟ್ ಕಳೆದುಹೋಗುತ್ತದೆ."
+  },
+  "confirmations.discard_draft.post.title": {
+    "source": "Discard your draft post?",
+    "message": "ನಿಮ್ಮ ಕರಡು ಪೋಸ್ಟ್ ಅನ್ನು ತ್ಯಜಿಸಬೇಕೇ?"
+  },
+  "confirmations.discard_edit_media.confirm": {
+    "source": "Discard",
+    "message": "ಬದಲಾವಣೆಗಳನ್ನು ತ್ಯಜಿಸಿ"
+  },
+  "confirmations.discard_edit_media.message": {
+    "source": "You have unsaved changes to the media description or preview, discard them anyway?",
+    "message": "ಮಾಧ್ಯಮದ ವಿವರಣೆ ಅಥವಾ ಪೂರ್ವವೀಕ್ಷಣೆಯಲ್ಲಿ ಉಳಿಸದ ಬದಲಾವಣೆಗಳಿವೆ. ಅವುಗಳನ್ನು ತ್ಯಜಿಸಲು ಬಯಸುವಿರಾ?"
+  },
+  "confirmations.follow_to_list.confirm": {
+    "source": "Follow and add to list",
+    "message": "ಹಿಂಬಾಲಿಸಿ ಪಟ್ಟಿಗೆ ಸೇರಿಸಿ"
+  },
+  "confirmations.follow_to_list.message": {
+    "source": "You need to be following {name} to add them to a list.",
+    "message": "{name} ಅವರನ್ನು ಪಟ್ಟಿಗೆ ಸೇರಿಸಲು ನೀವು ಅವರನ್ನು ಹಿಂಬಾಲಿಸುತ್ತಿರಬೇಕು."
+  },
+  "confirmations.follow_to_list.title": {
+    "source": "Follow user?",
+    "message": "ಬಳಕೆದಾರರನ್ನು ಹಿಂಬಾಲಿಸಬೇಕೇ?"
+  },
+  "confirmations.hide_featured_tab.confirm": {
+    "source": "Hide tab",
+    "message": "ಟ್ಯಾಬ್ ಮರೆಮಾಡಿ"
+  },
+  "confirmations.hide_featured_tab.intro": {
+    "source": "You can change this at any time under <i>Edit profile > Profile tab settings</i>.",
+    "message": "ನೀವು ಯಾವಾಗ ಬೇಕಾದರೂ <i>ಪ್ರೊಫೈಲ್ ಸಂಪಾದಿಸಿ > ಪ್ರೊಫೈಲ್ ಟ್ಯಾಬ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</i> ಅಡಿಯಲ್ಲಿ ಇದನ್ನು ಬದಲಿಸಬಹುದು."
+  },
+  "confirmations.hide_featured_tab.message": {
+    "source": "This will hide the tab for users on {serverName} and other servers running the latest version of Mastodon. Other displays may vary.",
+    "message": "ಇದರಿಂದ {serverName} ಮತ್ತು Mastodon‌ನ ಇತ್ತೀಚಿನ ಆವೃತ್ತಿ ಬಳಸುತ್ತಿರುವ ಇತರ ಸರ್ವರ್‌ಗಳ ಬಳಕೆದಾರರಿಗೆ ಟ್ಯಾಬ್ ಕಾಣುವುದಿಲ್ಲ. ಬೇರೆಡೆ ಕಾಣುವ ರೀತಿ ಬದಲಾಗಬಹುದು."
+  },
+  "confirmations.hide_featured_tab.title": {
+    "source": "Hide \"Featured\" tab?",
+    "message": "“ವಿಶೇಷವಾಗಿ ತೋರಿಸಿದವು” ಟ್ಯಾಬ್ ಮರೆಮಾಡಬೇಕೇ?"
+  },
+  "confirmations.logout.confirm": {
+    "source": "Log out",
+    "message": "ಸೈನ್ ಔಟ್ ಮಾಡಿ"
+  },
+  "confirmations.logout.message": {
+    "source": "Are you sure you want to log out?",
+    "message": "ಸೈನ್ ಔಟ್ ಮಾಡಲು ಬಯಸುವಿರಾ?"
+  },
+  "confirmations.logout.title": {
+    "source": "Log out?",
+    "message": "ಸೈನ್ ಔಟ್ ಮಾಡಬೇಕೇ?"
+  },
+  "confirmations.missing_alt_text.confirm": {
+    "source": "Add alt text",
+    "message": "ಪರ್ಯಾಯ ಪಠ್ಯ ಸೇರಿಸಿ"
+  },
+  "confirmations.missing_alt_text.message": {
+    "source": "Your post contains media without alt text. Adding descriptions helps make your content accessible to more people.",
+    "message": "ನಿಮ್ಮ ಪೋಸ್ಟ್‌ನಲ್ಲಿ ಪರ್ಯಾಯ ಪಠ್ಯವಿಲ್ಲದ ಮಾಧ್ಯಮವಿದೆ. ವಿವರಣೆ ಸೇರಿಸಿದರೆ ನಿಮ್ಮ ವಿಷಯವನ್ನು ಇನ್ನಷ್ಟು ಜನರು ಬಳಸಬಹುದು."
+  },
+  "confirmations.missing_alt_text.secondary": {
+    "source": "Post anyway",
+    "message": "ಹೇಗಾದರೂ ಪೋಸ್ಟ್ ಮಾಡಿ"
+  },
+  "confirmations.missing_alt_text.title": {
+    "source": "Add alt text?",
+    "message": "ಪರ್ಯಾಯ ಪಠ್ಯ ಸೇರಿಸಬೇಕೇ?"
+  },
+  "confirmations.mute.confirm": {
+    "source": "Mute",
+    "message": "ಮೌನಗೊಳಿಸಿ"
+  },
+  "confirmations.private_quote_notify.cancel": {
+    "source": "Back to editing",
+    "message": "ಸಂಪಾದನೆಗೆ ಹಿಂತಿರುಗಿ"
+  },
+  "confirmations.private_quote_notify.confirm": {
+    "source": "Publish post",
+    "message": "ಪೋಸ್ಟ್ ಪ್ರಕಟಿಸಿ"
+  },
+  "confirmations.private_quote_notify.do_not_show_again": {
+    "source": "Don't show me this message again",
+    "message": "ಈ ಸಂದೇಶವನ್ನು ಮತ್ತೆ ತೋರಿಸಬೇಡಿ"
+  },
+  "confirmations.private_quote_notify.message": {
+    "source": "The person you are quoting and other mentions will be notified and will be able to view your post, even if they're not following you.",
+    "message": "ನೀವು ಉಲ್ಲೇಖಿಸುತ್ತಿರುವ ವ್ಯಕ್ತಿಗೆ ಮತ್ತು ನೀವು ಪ್ರಸ್ತಾಪಿಸಿದ ಇತರರಿಗೆ ಸೂಚನೆ ಕಳುಹಿಸಲಾಗುತ್ತದೆ. ಅವರು ನಿಮ್ಮನ್ನು ಹಿಂಬಾಲಿಸದಿದ್ದರೂ ನಿಮ್ಮ ಪೋಸ್ಟ್ ನೋಡಬಹುದು."
+  },
+  "confirmations.private_quote_notify.title": {
+    "source": "Share with followers and mentioned users?",
+    "message": "ಹಿಂಬಾಲಕರು ಮತ್ತು ಪ್ರಸ್ತಾಪಿಸಿದ ಬಳಕೆದಾರರೊಂದಿಗೆ ಹಂಚಿಕೊಳ್ಳಬೇಕೇ?"
+  },
+  "confirmations.quiet_post_quote_info.dismiss": {
+    "source": "Don't remind me again",
+    "message": "ಮತ್ತೆ ನೆನಪಿಸಬೇಡಿ"
+  },
+  "confirmations.quiet_post_quote_info.got_it": {
+    "source": "Got it",
+    "message": "ಅರ್ಥವಾಯಿತು"
+  },
+  "confirmations.quiet_post_quote_info.message": {
+    "source": "When quoting a quiet public post, your post will be hidden from trending timelines.",
+    "message": "ನೀವು ಸೀಮಿತ ಪ್ರಸಾರದ ಸಾರ್ವಜನಿಕ ಪೋಸ್ಟ್ ಅನ್ನು ಉಲ್ಲೇಖಿಸಿದಾಗ, ನಿಮ್ಮ ಪೋಸ್ಟ್ ಪ್ರವೃತ್ತಿಗಳ ಕಾಲಕ್ರಮಗಳಲ್ಲಿ ಕಾಣುವುದಿಲ್ಲ."
+  },
+  "confirmations.quiet_post_quote_info.title": {
+    "source": "Quoting quiet public posts",
+    "message": "ಸೀಮಿತ ಪ್ರಸಾರದ ಸಾರ್ವಜನಿಕ ಪೋಸ್ಟ್‌ಗಳನ್ನು ಉಲ್ಲೇಖಿಸುವುದು"
+  },
+  "confirmations.redraft.confirm": {
+    "source": "Delete & redraft",
+    "message": "ಅಳಿಸಿ ಮತ್ತು ಮತ್ತೆ ಕರಡು ಮಾಡಿ"
+  },
+  "confirmations.redraft.message": {
+    "source": "Are you sure you want to delete this post and re-draft it? Favorites and boosts will be lost, and replies to the original post will be orphaned.",
+    "message": "ಈ ಪೋಸ್ಟ್ ಅನ್ನು ಅಳಿಸಿ ಮತ್ತೆ ಕರಡು ಮಾಡಲು ಬಯಸುವಿರಾ? ಮೆಚ್ಚುಗೆಗಳು ಮತ್ತು ಮರುಹಂಚಿಕೆಗಳು ಕಳೆದುಹೋಗುತ್ತವೆ. ಮೂಲ ಪೋಸ್ಟ್‌ನ ಪ್ರತ್ಯುತ್ತರಗಳು ಅದರೊಂದಿಗಿನ ಸಂಪರ್ಕ ಕಳೆದುಕೊಳ್ಳುತ್ತವೆ."
+  },
+  "confirmations.redraft.title": {
+    "source": "Delete & redraft post?",
+    "message": "ಪೋಸ್ಟ್ ಅಳಿಸಿ ಮತ್ತೆ ಕರಡು ಮಾಡಬೇಕೇ?"
+  },
+  "confirmations.remove_from_followers.confirm": {
+    "source": "Remove follower",
+    "message": "ಹಿಂಬಾಲಕರನ್ನು ತೆಗೆದುಹಾಕಿ"
+  },
+  "confirmations.remove_from_followers.message": {
+    "source": "{name} will stop following you. Are you sure you want to proceed?",
+    "message": "{name} ನಿಮ್ಮನ್ನು ಹಿಂಬಾಲಿಸುವುದನ್ನು ನಿಲ್ಲಿಸುತ್ತಾರೆ. ಮುಂದುವರಿಯಲು ಬಯಸುವಿರಾ?"
+  },
+  "confirmations.remove_from_followers.title": {
+    "source": "Remove follower?",
+    "message": "ಹಿಂಬಾಲಕರನ್ನು ತೆಗೆದುಹಾಕಬೇಕೇ?"
+  },
+  "confirmations.revoke_collection_inclusion.confirm": {
+    "source": "Remove me",
+    "message": "ನನ್ನನ್ನು ತೆಗೆದುಹಾಕಿ"
+  },
+  "confirmations.revoke_collection_inclusion.message": {
+    "source": "The curator won't be able to re-add you to this collection for 24 hours. To prevent them from adding you to collections permanently, you can block them.",
+    "message": "ಸಂಗ್ರಹದ ನಿರ್ವಾಹಕರು 24 ಗಂಟೆಗಳವರೆಗೆ ನಿಮ್ಮನ್ನು ಈ ಸಂಗ್ರಹಕ್ಕೆ ಮರಳಿ ಸೇರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ಅವರು ನಿಮ್ಮನ್ನು ಯಾವುದೇ ಸಂಗ್ರಹಕ್ಕೆ ಸೇರಿಸುವುದನ್ನು ಶಾಶ್ವತವಾಗಿ ತಡೆಯಲು ಅವರನ್ನು ನಿರ್ಬಂಧಿಸಬಹುದು."
+  },
+  "confirmations.revoke_collection_inclusion.title": {
+    "source": "Remove yourself from this collection?",
+    "message": "ಈ ಸಂಗ್ರಹದಿಂದ ನಿಮ್ಮನ್ನು ತೆಗೆದುಹಾಕಬೇಕೇ?"
+  },
+  "confirmations.revoke_quote.confirm": {
+    "source": "Remove post",
+    "message": "ಪೋಸ್ಟ್ ತೆಗೆದುಹಾಕಿ"
+  },
+  "confirmations.revoke_quote.message": {
+    "source": "This action cannot be undone.",
+    "message": "ಈ ಕ್ರಿಯೆಯನ್ನು ಹಿಂದಕ್ಕೆ ಪಡೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ."
+  },
+  "confirmations.revoke_quote.title": {
+    "source": "Remove post?",
+    "message": "ಪೋಸ್ಟ್ ತೆಗೆದುಹಾಕಬೇಕೇ?"
+  },
+  "confirmations.unblock.confirm": {
+    "source": "Unblock",
+    "message": "ನಿರ್ಬಂಧ ತೆರವುಗೊಳಿಸಿ"
+  },
+  "confirmations.unblock.title": {
+    "source": "Unblock {name}?",
+    "message": "{name} ಅವರ ಮೇಲಿನ ನಿರ್ಬಂಧವನ್ನು ತೆರವುಗೊಳಿಸಬೇಕೇ?"
+  },
+  "confirmations.unfollow.confirm": {
+    "source": "Unfollow",
+    "message": "ಹಿಂಬಾಲಿಸುವುದನ್ನು ನಿಲ್ಲಿಸಿ"
+  },
+  "confirmations.unfollow.title": {
+    "source": "Unfollow {name}?",
+    "message": "{name} ಅವರನ್ನು ಹಿಂಬಾಲಿಸುವುದನ್ನು ನಿಲ್ಲಿಸಬೇಕೇ?"
+  },
+  "confirmations.withdraw_request.confirm": {
+    "source": "Withdraw request",
+    "message": "ವಿನಂತಿಯನ್ನು ಹಿಂದಕ್ಕೆ ಪಡೆಯಿರಿ"
+  },
+  "confirmations.withdraw_request.title": {
+    "source": "Withdraw request to follow {name}?",
+    "message": "{name} ಅವರನ್ನು ಹಿಂಬಾಲಿಸುವ ವಿನಂತಿಯನ್ನು ಹಿಂದಕ್ಕೆ ಪಡೆಯಬೇಕೇ?"
+  },
+  "content_warning.hide": {
+    "source": "Hide post",
+    "message": "ಪೋಸ್ಟ್ ಮರೆಮಾಡಿ"
+  },
+  "content_warning.show": {
+    "source": "Show anyway",
+    "message": "ಹೇಗಾದರೂ ತೋರಿಸಿ"
+  },
+  "content_warning.show_more": {
+    "source": "Show more",
+    "message": "ಇನ್ನಷ್ಟು ತೋರಿಸಿ"
+  },
+  "content_warning.show_short": {
+    "source": "Show",
+    "message": "ತೋರಿಸಿ"
+  },
+  "conversation.delete": {
+    "source": "Delete conversation",
+    "message": "ಸಂಭಾಷಣೆ ಅಳಿಸಿ"
+  },
+  "conversation.mark_as_read": {
+    "source": "Mark as read",
+    "message": "ಓದಲಾಗಿದೆ ಎಂದು ಗುರುತಿಸಿ"
+  },
+  "conversation.open": {
+    "source": "View conversation",
+    "message": "ಸಂಭಾಷಣೆ ವೀಕ್ಷಿಸಿ"
+  },
+  "conversation.with": {
+    "source": "With {names}",
+    "message": "{names} ಜೊತೆ"
+  },
+  "copy_icon_button.copied": {
+    "source": "Copied to clipboard",
+    "message": "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ ನಕಲಿಸಲಾಗಿದೆ"
+  },
+  "copy_icon_button.copy_this_text": {
+    "source": "Copy link to clipboard",
+    "message": "ಕೊಂಡಿಯನ್ನು ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ ನಕಲಿಸಿ"
+  },
+  "copypaste.copied": {
+    "source": "Copied",
+    "message": "ನಕಲಿಸಲಾಗಿದೆ"
+  },
+  "copypaste.copy_to_clipboard": {
+    "source": "Copy to clipboard",
+    "message": "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ ನಕಲಿಸಿ"
+  },
+  "custom_homepage.about": {
+    "source": "About",
+    "message": "ಕುರಿತು"
+  },
+  "custom_homepage.about_this_server": {
+    "source": "About this server",
+    "message": "ಈ ಸರ್ವರ್ ಕುರಿತು"
+  },
+  "custom_homepage.administered_by": {
+    "source": "Administered by",
+    "message": "ನಿರ್ವಹಿಸುವವರು"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "ಸಂಪರ್ಕ:"
+  },
+  "custom_homepage.latest_activity": {
+    "source": "Latest activity",
+    "message": "ಇತ್ತೀಚಿನ ಚಟುವಟಿಕೆ"
+  },
+  "custom_homepage.these_are_the_latest_posts": {
+    "source": "These are the latest 40 posts from accounts on this server.",
+    "message": "ಇವು ಈ ಸರ್ವರ್‌ನ ಖಾತೆಗಳ ಇತ್ತೀಚಿನ 40 ಪೋಸ್ಟ್‌ಗಳು."
+  },
+  "directory.federated": {
+    "source": "From known fediverse",
+    "message": "ತಿಳಿದಿರುವ ಫೆಡಿವರ್ಸ್‌ನಿಂದ"
+  },
+  "directory.local": {
+    "source": "From {domain} only",
+    "message": "{domain} ನಿಂದ ಮಾತ್ರ"
+  },
+  "directory.new_arrivals": {
+    "source": "New arrivals",
+    "message": "ಹೊಸದಾಗಿ ಸೇರಿದವರು"
+  },
+  "directory.recently_active": {
+    "source": "Recently active",
+    "message": "ಇತ್ತೀಚೆಗೆ ಸಕ್ರಿಯರಾಗಿದ್ದವರು"
+  },
+  "disabled_account_banner.account_settings": {
+    "source": "Account settings",
+    "message": "ಖಾತೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+  },
+  "disabled_account_banner.text": {
+    "source": "Your account {disabledAccount} is currently disabled.",
+    "message": "ನಿಮ್ಮ {disabledAccount} ಖಾತೆ ಸದ್ಯಕ್ಕೆ ನಿಷ್ಕ್ರಿಯಗೊಂಡಿದೆ."
+  },
+  "dismissable_banner.community_timeline": {
+    "source": "These are the most recent public posts from people whose accounts are hosted by {domain}.",
+    "message": "ಇವು {domain} ನಲ್ಲಿ ಖಾತೆ ಹೊಂದಿರುವವರು ಪ್ರಕಟಿಸಿದ ಇತ್ತೀಚಿನ ಸಾರ್ವಜನಿಕ ಪೋಸ್ಟ್‌ಗಳು."
+  },
+  "dismissable_banner.dismiss": {
+    "source": "Dismiss",
+    "message": "ಮುಚ್ಚಿ"
+  },
+  "dismissable_banner.public_timeline": {
+    "source": "These are the most recent public posts from people on the fediverse that people on {domain} follow.",
+    "message": "ಇವು {domain} ನ ಬಳಕೆದಾರರು ಹಿಂಬಾಲಿಸುವ ಫೆಡಿವರ್ಸ್ ಖಾತೆಗಳ ಇತ್ತೀಚಿನ ಸಾರ್ವಜನಿಕ ಪೋಸ್ಟ್‌ಗಳು."
+  },
+  "domain_block_modal.block": {
+    "source": "Block server",
+    "message": "ಸರ್ವರ್ ಅನ್ನು ನಿರ್ಬಂಧಿಸಿ"
+  },
+  "domain_block_modal.block_account_instead": {
+    "source": "Block @{name} instead",
+    "message": "ಬದಲಿಗೆ @{name} ಅವರನ್ನು ನಿರ್ಬಂಧಿಸಿ"
+  },
+  "domain_block_modal.they_can_interact_with_old_posts": {
+    "source": "People from this server can interact with your old posts.",
+    "message": "ಈ ಸರ್ವರ್‌ನ ಜನರು ನಿಮ್ಮ ಹಳೆಯ ಪೋಸ್ಟ್‌ಗಳೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸಬಹುದು."
+  },
+  "domain_block_modal.they_cant_follow": {
+    "source": "Nobody from this server can follow you.",
+    "message": "ಈ ಸರ್ವರ್‌ನ ಯಾರೂ ನಿಮ್ಮನ್ನು ಹಿಂಬಾಲಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ."
+  },
+  "domain_block_modal.they_wont_know": {
+    "source": "They won't know they've been blocked.",
+    "message": "ತಮ್ಮನ್ನು ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ ಎಂದು ಅವರಿಗೆ ತಿಳಿಯುವುದಿಲ್ಲ."
+  },
+  "domain_block_modal.title": {
+    "source": "Block domain?",
+    "message": "ಡೊಮೇನ್ ಅನ್ನು ನಿರ್ಬಂಧಿಸಬೇಕೇ?"
+  },
+  "domain_block_modal.you_will_lose_num_followers": {
+    "source": "You will lose {followersCount, plural, one {{followersCountDisplay} follower} other {{followersCountDisplay} followers}} and {followingCount, plural, one {{followingCountDisplay} person you follow} other {{followingCountDisplay} people you follow}}.",
+    "message": "ನೀವು {followersCount, plural, one {{followersCountDisplay} ಹಿಂಬಾಲಕರನ್ನು} other {{followersCountDisplay} ಹಿಂಬಾಲಕರನ್ನು}} ಮತ್ತು ನೀವು ಹಿಂಬಾಲಿಸುವ {followingCount, plural, one {{followingCountDisplay} ವ್ಯಕ್ತಿಯನ್ನು} other {{followingCountDisplay} ವ್ಯಕ್ತಿಗಳನ್ನು}} ಕಳೆದುಕೊಳ್ಳುತ್ತೀರಿ."
+  },
+  "domain_block_modal.you_will_lose_relationships": {
+    "source": "You will lose all followers and people you follow from this server.",
+    "message": "ಈ ಸರ್ವರ್‌ನ ನಿಮ್ಮ ಎಲ್ಲ ಹಿಂಬಾಲಕರನ್ನು ಮತ್ತು ನೀವು ಹಿಂಬಾಲಿಸುವ ಎಲ್ಲರನ್ನೂ ಕಳೆದುಕೊಳ್ಳುತ್ತೀರಿ."
+  },
+  "domain_block_modal.you_wont_see_posts": {
+    "source": "You won't see posts or notifications from users on this server.",
+    "message": "ಈ ಸರ್ವರ್‌ನ ಬಳಕೆದಾರರ ಪೋಸ್ಟ್‌ಗಳು ಮತ್ತು ಸೂಚನೆಗಳು ನಿಮಗೆ ಕಾಣುವುದಿಲ್ಲ."
+  },
+  "dropdown.empty": {
+    "source": "Select an option",
+    "message": "ಒಂದು ಆಯ್ಕೆಯನ್ನು ಆರಿಸಿ"
+  },
+  "email_subscriptions.email": {
+    "source": "Email",
+    "message": "ಇಮೇಲ್"
+  },
+  "email_subscriptions.form.action": {
+    "source": "Subscribe",
+    "message": "ಚಂದಾದಾರರಾಗಿ"
+  },
+  "email_subscriptions.form.bottom": {
+    "source": "Get posts in your inbox without creating a Mastodon account. Unsubscribe at any time. For more information, refer to the <a>Privacy Policy</a>.",
+    "message": "Mastodon ಖಾತೆ ತೆರೆಯದೆಯೇ ನಿಮ್ಮ ಇನ್‌ಬಾಕ್ಸ್‌ನಲ್ಲಿ ಪೋಸ್ಟ್‌ಗಳನ್ನು ಪಡೆಯಿರಿ. ಯಾವಾಗ ಬೇಕಾದರೂ ಚಂದಾವನ್ನು ರದ್ದುಮಾಡಬಹುದು. ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗೆ <a>ಗೌಪ್ಯತಾ ನೀತಿ</a> ನೋಡಿ."
+  },
+  "email_subscriptions.form.title": {
+    "source": "Sign up for email updates from {name}",
+    "message": "{name} ಅವರ ಇಮೇಲ್ ನವೀಕರಣಗಳಿಗೆ ನೋಂದಾಯಿಸಿ"
+  },
+  "email_subscriptions.submitted.lead": {
+    "source": "Check your inbox for an email to finish signing up for email updates.",
+    "message": "ಇಮೇಲ್ ನವೀಕರಣಗಳ ನೋಂದಣಿ ಪೂರ್ಣಗೊಳಿಸಲು ನಿಮ್ಮ ಇನ್‌ಬಾಕ್ಸ್‌ನಲ್ಲಿರುವ ಇಮೇಲ್ ನೋಡಿ."
+  },
+  "email_subscriptions.submitted.title": {
+    "source": "One more step",
+    "message": "ಇನ್ನೊಂದು ಹಂತ ಬಾಕಿಯಿದೆ"
+  },
+  "email_subscriptions.validation.email.blocked": {
+    "source": "Blocked email provider",
+    "message": "ನಿರ್ಬಂಧಿತ ಇಮೇಲ್ ಸೇವೆ"
+  },
+  "email_subscriptions.validation.email.invalid": {
+    "source": "Invalid email address",
+    "message": "ಅಮಾನ್ಯ ಇಮೇಲ್ ವಿಳಾಸ"
+  },
+  "embed.preview": {
+    "source": "Here is what it will look like:",
+    "message": "ಇದು ಹೀಗೆ ಕಾಣುತ್ತದೆ:"
+  },
+  "emoji_button.activity": {
+    "source": "Activity",
+    "message": "ಚಟುವಟಿಕೆ"
+  },
+  "emoji_button.clear": {
+    "source": "Clear",
+    "message": "ತೆರವುಗೊಳಿಸಿ"
+  },
+  "emoji_button.custom": {
+    "source": "Custom",
+    "message": "ಕಸ್ಟಮ್"
+  },
+  "emoji_button.flags": {
+    "source": "Flags",
+    "message": "ಧ್ವಜಗಳು"
+  },
+  "emoji_button.food": {
+    "source": "Food & Drink",
+    "message": "ಆಹಾರ ಮತ್ತು ಪಾನೀಯ"
+  },
+  "emoji_button.label": {
+    "source": "Insert emoji",
+    "message": "ಇಮೋಜಿ ಸೇರಿಸಿ"
+  },
+  "emoji_button.nature": {
+    "source": "Nature",
+    "message": "ಪ್ರಕೃತಿ"
+  },
+  "emoji_button.not_found": {
+    "source": "No matching emojis found",
+    "message": "ಹೊಂದುವ ಇಮೋಜಿಗಳು ಕಂಡುಬಂದಿಲ್ಲ"
+  },
+  "emoji_button.objects": {
+    "source": "Objects",
+    "message": "ವಸ್ತುಗಳು"
+  },
+  "emoji_button.people": {
+    "source": "People",
+    "message": "ಜನರು"
+  },
+  "emoji_button.recent": {
+    "source": "Frequently used",
+    "message": "ಪದೇಪದೇ ಬಳಸಿದವು"
+  },
+  "emoji_button.search": {
+    "source": "Search...",
+    "message": "ಹುಡುಕಿ…"
+  },
+  "emoji_button.search_results": {
+    "source": "Search results",
+    "message": "ಹುಡುಕಾಟದ ಫಲಿತಾಂಶಗಳು"
+  },
+  "emoji_button.symbols": {
+    "source": "Symbols",
+    "message": "ಚಿಹ್ನೆಗಳು"
+  },
+  "emoji_button.travel": {
+    "source": "Travel & Places",
+    "message": "ಪ್ರಯಾಣ ಮತ್ತು ಸ್ಥಳಗಳು"
+  },
+  "empty_column.account_featured.other": {
+    "source": "{acct} has not featured anything yet.",
+    "message": "{acct} ಇನ್ನೂ ಯಾವುದನ್ನೂ ಎತ್ತಿ ತೋರಿಸಿಲ್ಲ."
+  },
+  "empty_column.account_featured_self.no_collections_button": {
+    "source": "Create a collection",
+    "message": "ಸಂಗ್ರಹ ರಚಿಸಿ"
+  },
+  "empty_column.account_featured_self.no_collections_hide_tab": {
+    "source": "Hide this tab instead",
+    "message": "ಬದಲಿಗೆ ಈ ಟ್ಯಾಬ್ ಮರೆಮಾಡಿ"
+  },
+  "empty_column.account_featured_self.showcase_accounts": {
+    "source": "Showcase your favorite accounts",
+    "message": "ನಿಮ್ಮ ಮೆಚ್ಚಿನ ಖಾತೆಗಳನ್ನು ಎತ್ತಿ ತೋರಿಸಿ"
+  },
+  "empty_column.account_featured_self.showcase_accounts_desc": {
+    "source": "Collections are curated lists of accounts to help others discover more of the Fediverse.",
+    "message": "ಸಂಗ್ರಹಗಳು ನೀವು ಆಯ್ದ ಖಾತೆಗಳ ಪಟ್ಟಿಗಳು. ಅವು ಫೆಡಿವರ್ಸ್‌ನ ಹೊಸ ಭಾಗಗಳನ್ನು ಅನ್ವೇಷಿಸಲು ಇತರರಿಗೆ ನೆರವಾಗುತ್ತವೆ."
+  },
+  "empty_column.account_featured_unknown.other": {
+    "source": "This account hasn’t featured anything yet.",
+    "message": "ಈ ಖಾತೆ ಇನ್ನೂ ಯಾವುದನ್ನೂ ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿ ಎತ್ತಿ ತೋರಿಸಿಲ್ಲ."
+  },
+  "empty_column.account_hides_collections": {
+    "source": "This user has chosen to not make this information available",
+    "message": "ಈ ಬಳಕೆದಾರರು ಈ ಮಾಹಿತಿಯನ್ನು ಲಭ್ಯವಾಗದಂತೆ ಆಯ್ಕೆ ಮಾಡಿದ್ದಾರೆ"
+  },
+  "empty_column.account_suspended": {
+    "source": "Account suspended",
+    "message": "ಖಾತೆಯನ್ನು ಅಮಾನತುಗೊಳಿಸಲಾಗಿದೆ"
+  },
+  "empty_column.account_unavailable": {
+    "source": "Profile unavailable",
+    "message": "ಪ್ರೊಫೈಲ್ ಲಭ್ಯವಿಲ್ಲ"
+  },
+  "empty_column.blocks": {
+    "source": "You haven't blocked any users yet.",
+    "message": "ನೀವು ಇನ್ನೂ ಯಾವುದೇ ಬಳಕೆದಾರರನ್ನು ನಿರ್ಬಂಧಿಸಿಲ್ಲ."
+  },
+  "empty_column.collections": {
+    "source": "{acct} has not created any collections yet.",
+    "message": "{acct} ಇನ್ನೂ ಯಾವುದೇ ಸಂಗ್ರಹವನ್ನು ರಚಿಸಿಲ್ಲ."
+  },
+  "empty_column.collections.featured_in": {
+    "source": "You have not been added to any collections yet.",
+    "message": "ನಿಮ್ಮನ್ನು ಇನ್ನೂ ಯಾವುದೇ ಸಂಗ್ರಹಕ್ಕೆ ಸೇರಿಸಿಲ್ಲ."
+  },
+  "empty_column.collections.featured_in_undiscoverable": {
+    "source": "In order for people to add you to collections, you need to allow featuring in discovery experiences from <link>Preferences > Privacy and reach</link>",
+    "message": "ಇತರರು ನಿಮ್ಮನ್ನು ಸಂಗ್ರಹಗಳಿಗೆ ಸೇರಿಸಲು, <link>ಆದ್ಯತೆಗಳು > ಗೌಪ್ಯತೆ ಮತ್ತು ತಲುಪುವಿಕೆ</link> ಅಡಿಯಲ್ಲಿ ಅನ್ವೇಷಣೆಯ ಆಯ್ಕೆಗಳಲ್ಲಿ ನಿಮ್ಮನ್ನು ಎತ್ತಿ ತೋರಿಸಲು ಅನುಮತಿ ನೀಡಿ"
+  },
+  "empty_column.collections_self": {
+    "source": "You have not created any collections yet.",
+    "message": "ನೀವು ಇನ್ನೂ ಯಾವುದೇ ಸಂಗ್ರಹವನ್ನು ರಚಿಸಿಲ್ಲ."
+  },
+  "empty_column.community": {
+    "source": "The local timeline is empty. Write something publicly to get the ball rolling!",
+    "message": "ಸ್ಥಳೀಯ ಕಾಲಕ್ರಮ ಖಾಲಿಯಾಗಿದೆ. ಯಾವುದಾದರೂ ಸಾರ್ವಜನಿಕ ಪೋಸ್ಟ್ ಮಾಡಿ ಆರಂಭಿಸಿ!"
+  },
+  "empty_column.direct": {
+    "source": "You don't have any private mentions yet. When you send or receive one, it will show up here.",
+    "message": "ನಿಮಗೆ ಇನ್ನೂ ಯಾವುದೇ ಖಾಸಗಿ ಪ್ರಸ್ತಾಪಗಳಿಲ್ಲ. ನೀವು ಕಳುಹಿಸುವ ಅಥವಾ ಸ್ವೀಕರಿಸುವ ಖಾಸಗಿ ಪ್ರಸ್ತಾಪಗಳು ಇಲ್ಲಿ ಕಾಣುತ್ತವೆ."
+  },
+  "empty_column.disabled_feed": {
+    "source": "This feed has been disabled by your server administrators.",
+    "message": "ನಿಮ್ಮ ಸರ್ವರ್‌ನ ನಿರ್ವಾಹಕರು ಈ ಫೀಡ್ ಅನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿದ್ದಾರೆ."
+  },
+  "empty_column.explore_statuses": {
+    "source": "Nothing is trending right now. Check back later!",
+    "message": "ಸದ್ಯಕ್ಕೆ ಯಾವುದೂ ಪ್ರವೃತ್ತಿಯಲ್ಲಿಲ್ಲ. ನಂತರ ಮತ್ತೆ ನೋಡಿ!"
+  },
+  "empty_column.favourited_statuses": {
+    "source": "You don't have any favorite posts yet. When you favorite one, it will show up here.",
+    "message": "ನೀವು ಇನ್ನೂ ಯಾವುದೇ ಪೋಸ್ಟ್ ಅನ್ನು ಮೆಚ್ಚಿಲ್ಲ. ನೀವು ಮೆಚ್ಚಿದ ಪೋಸ್ಟ್ ಇಲ್ಲಿ ಕಾಣುತ್ತದೆ."
+  },
+  "empty_column.favourites": {
+    "source": "No one has favorited this post yet. When someone does, they will show up here.",
+    "message": "ಈ ಪೋಸ್ಟ್‌ಗೆ ಇನ್ನೂ ಯಾರೂ ಮೆಚ್ಚುಗೆ ನೀಡಿಲ್ಲ. ಯಾರಾದರೂ ಮೆಚ್ಚುಗೆ ನೀಡಿದಾಗ ಅವರು ಇಲ್ಲಿ ಕಾಣುತ್ತಾರೆ."
+  },
+  "empty_column.follow_requests": {
+    "source": "You don't have any follow requests yet. When you receive one, it will show up here.",
+    "message": "ನಿಮಗೆ ಇನ್ನೂ ಯಾವುದೇ ಹಿಂಬಾಲಿಸುವ ವಿನಂತಿಗಳು ಬಂದಿಲ್ಲ. ವಿನಂತಿ ಬಂದಾಗ ಅದು ಇಲ್ಲಿ ಕಾಣುತ್ತದೆ."
+  },
+  "empty_column.followed_tags": {
+    "source": "You have not followed any hashtags yet. When you do, they will show up here.",
+    "message": "ನೀವು ಇನ್ನೂ ಯಾವುದೇ ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್ ಹಿಂಬಾಲಿಸಿಲ್ಲ. ನೀವು ಹಿಂಬಾಲಿಸುವ ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್‌ಗಳು ಇಲ್ಲಿ ಕಾಣುತ್ತವೆ."
+  },
+  "empty_column.hashtag": {
+    "source": "There is nothing in this hashtag yet.",
+    "message": "ಈ ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್‌ನಲ್ಲಿ ಇನ್ನೂ ಏನೂ ಇಲ್ಲ."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up.",
+    "message": "ನಿಮ್ಮ ಮುಖಪುಟದ ಕಾಲಕ್ರಮ ಖಾಲಿಯಾಗಿದೆ! ಇನ್ನಷ್ಟು ಜನರನ್ನು ಹಿಂಬಾಲಿಸಿ."
+  },
+  "empty_column.mutes": {
+    "source": "You haven't muted any users yet.",
+    "message": "ನೀವು ಇನ್ನೂ ಯಾವುದೇ ಬಳಕೆದಾರರನ್ನು ಮೌನಗೊಳಿಸಿಲ್ಲ."
+  },
+  "empty_column.notification_requests": {
+    "source": "All clear! There is nothing here. When you receive new notifications, they will appear here according to your settings.",
+    "message": "ಇಲ್ಲಿ ಸದ್ಯಕ್ಕೆ ಏನೂ ಇಲ್ಲ. ಹೊಸ ಸೂಚನೆಗಳು ಬಂದಾಗ, ನಿಮ್ಮ ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಪ್ರಕಾರ ಅವು ಇಲ್ಲಿ ಕಾಣುತ್ತವೆ."
+  },
+  "empty_column.notifications": {
+    "source": "You don't have any notifications yet. When other people interact with you, you will see it here.",
+    "message": "ನಿಮಗೆ ಇನ್ನೂ ಯಾವುದೇ ಸೂಚನೆಗಳಿಲ್ಲ. ಇತರರು ನಿಮ್ಮೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸಿದಾಗ ಅದರ ಸೂಚನೆಗಳು ಇಲ್ಲಿ ಕಾಣುತ್ತವೆ."
+  },
+  "empty_column.public": {
+    "source": "There is nothing here! Write something publicly, or manually follow users from other servers to fill it up",
+    "message": "ಇಲ್ಲಿ ಏನೂ ಇಲ್ಲ! ಸಾರ್ವಜನಿಕ ಪೋಸ್ಟ್ ಮಾಡಿ ಅಥವಾ ಬೇರೆ ಸರ್ವರ್‌ಗಳ ಬಳಕೆದಾರರನ್ನು ಹಿಂಬಾಲಿಸಿ."
+  },
+  "empty_state.no_results": {
+    "source": "No results",
+    "message": "ಫಲಿತಾಂಶಗಳಿಲ್ಲ"
+  },
+  "error.no_hashtag_feed_access": {
+    "source": "Join or log in to view and follow this hashtag.",
+    "message": "ಈ ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್ ವೀಕ್ಷಿಸಲು ಮತ್ತು ಹಿಂಬಾಲಿಸಲು ನೋಂದಾಯಿಸಿ ಅಥವಾ ಸೈನ್ ಇನ್ ಮಾಡಿ."
+  },
+  "error.unexpected_crash.explanation": {
+    "source": "Due to a bug in our code or a browser compatibility issue, this page could not be displayed correctly.",
+    "message": "ನಮ್ಮ ಕೋಡ್‌ನ ದೋಷ ಅಥವಾ ಬ್ರೌಸರ್ ಹೊಂದಾಣಿಕೆ ಸಮಸ್ಯೆಯಿಂದಾಗಿ ಈ ಪುಟವನ್ನು ಸರಿಯಾಗಿ ತೋರಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
+  },
+  "error.unexpected_crash.explanation_addons": {
+    "source": "This page could not be displayed correctly. This error is likely caused by a browser add-on or automatic translation tools.",
+    "message": "ಈ ಪುಟವನ್ನು ಸರಿಯಾಗಿ ತೋರಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಬ್ರೌಸರ್ ಆ್ಯಡ್-ಆನ್ ಅಥವಾ ಸ್ವಯಂಚಾಲಿತ ಅನುವಾದದ ಸಾಧನಗಳು ಇದಕ್ಕೆ ಕಾರಣವಾಗಿರಬಹುದು."
+  },
+  "error.unexpected_crash.next_steps": {
+    "source": "Try refreshing the page. If that does not help, you may still be able to use Mastodon through a different browser or native app.",
+    "message": "ಪುಟವನ್ನು ಮರುಲೋಡ್ ಮಾಡಿ ನೋಡಿ. ಆಗಲೂ ಸಮಸ್ಯೆ ಬಗೆಹರಿಯದಿದ್ದರೆ, ಬೇರೆ ಬ್ರೌಸರ್ ಅಥವಾ ಸಾಧನದ ಆ್ಯಪ್ ಮೂಲಕ Mastodon ಬಳಸಬಹುದು."
+  },
+  "error.unexpected_crash.next_steps_addons": {
+    "source": "Try disabling them and refreshing the page. If that does not help, you may still be able to use Mastodon through a different browser or native app.",
+    "message": "ಅವುಗಳನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ ಪುಟವನ್ನು ಮರುಲೋಡ್ ಮಾಡಿ ನೋಡಿ. ಆಗಲೂ ಸಮಸ್ಯೆ ಬಗೆಹರಿಯದಿದ್ದರೆ, ಬೇರೆ ಬ್ರೌಸರ್ ಅಥವಾ ಸಾಧನದ ಆ್ಯಪ್ ಮೂಲಕ Mastodon ಬಳಸಬಹುದು."
+  },
+  "errors.unexpected_crash.copy_stacktrace": {
+    "source": "Copy stacktrace to clipboard",
+    "message": "ಸ್ಟ್ಯಾಕ್ ಟ್ರೇಸ್ ಅನ್ನು ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ ನಕಲಿಸಿ"
+  },
+  "errors.unexpected_crash.report_issue": {
+    "source": "Report issue",
+    "message": "ಸಮಸ್ಯೆಯ ಬಗ್ಗೆ ವರದಿ ಮಾಡಿ"
+  },
+  "explore.suggested_follows": {
+    "source": "People",
+    "message": "ಜನರು"
+  },
+  "explore.title": {
+    "source": "Trending",
+    "message": "ಪ್ರವೃತ್ತಿಗಳು"
+  },
+  "explore.trending_links": {
+    "source": "News",
+    "message": "ಸುದ್ದಿ"
+  },
+  "explore.trending_statuses": {
+    "source": "Posts",
+    "message": "ಪೋಸ್ಟ್‌ಗಳು"
+  },
+  "explore.trending_tags": {
+    "source": "Hashtags",
+    "message": "ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್‌ಗಳು"
+  },
+  "featured_carousel.current": {
+    "source": "<sr>Post</sr> {current, number} / {max, number}",
+    "message": "<sr>ಪೋಸ್ಟ್</sr> {current, number} / {max, number}"
+  },
+  "featured_carousel.header": {
+    "source": "{count, plural, one {Pinned Post} other {Pinned Posts}}",
+    "message": "{count, plural, one {ಪಿನ್ ಮಾಡಿದ ಪೋಸ್ಟ್} other {ಪಿನ್ ಮಾಡಿದ ಪೋಸ್ಟ್‌ಗಳು}}"
+  },
+  "featured_carousel.slide": {
+    "source": "Post {current, number} of {max, number}",
+    "message": "ಒಟ್ಟು {max, number} ಪೋಸ್ಟ್‌ಗಳಲ್ಲಿ {current, number} ನೇ ಪೋಸ್ಟ್"
+  },
   "featured_tags.more_items": {
     "source": "+{count}",
     "message": "+{count}"
+  },
+  "featured_tags.suggestions": {
+    "source": "Lately you’ve posted about {items}. Add these as featured hashtags?",
+    "message": "ಇತ್ತೀಚೆಗೆ ನೀವು {items} ಕುರಿತು ಪೋಸ್ಟ್ ಮಾಡಿದ್ದೀರಿ. ಇವನ್ನು ಎತ್ತಿ ತೋರಿಸುವ ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್‌ಗಳಾಗಿ ಸೇರಿಸಬೇಕೇ?"
+  },
+  "featured_tags.suggestions.add": {
+    "source": "Add",
+    "message": "ಸೇರಿಸಿ"
+  },
+  "featured_tags.suggestions.added": {
+    "source": "Manage your featured hashtags at any time under <link>Edit Profile > Featured hashtags</link>.",
+    "message": "ನೀವು ಯಾವಾಗ ಬೇಕಾದರೂ <link>ಪ್ರೊಫೈಲ್ ಸಂಪಾದಿಸಿ > ಎತ್ತಿ ತೋರಿಸಿದ ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್‌ಗಳು</link> ಅಡಿಯಲ್ಲಿ ಇವನ್ನು ನಿರ್ವಹಿಸಬಹುದು."
+  },
+  "featured_tags.suggestions.dismiss": {
+    "source": "No thanks",
+    "message": "ಬೇಡ, ಧನ್ಯವಾದಗಳು"
+  },
+  "filter_modal.added.context_mismatch_explanation": {
+    "source": "This filter category does not apply to the context in which you have accessed this post. If you want the post to be filtered in this context too, you will have to edit the filter.",
+    "message": "ಈ ಫಿಲ್ಟರ್ ವರ್ಗವು ನೀವು ಪೋಸ್ಟ್ ಅನ್ನು ತೆರೆದಿರುವ ಸ್ಥಳಕ್ಕೆ ಅನ್ವಯಿಸುವುದಿಲ್ಲ. ಇಲ್ಲಿಯೂ ಈ ಪೋಸ್ಟ್ ಅನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಲು ಫಿಲ್ಟರ್ ಅನ್ನು ಸಂಪಾದಿಸಬೇಕು."
+  },
+  "filter_modal.added.context_mismatch_title": {
+    "source": "Context mismatch!",
+    "message": "ಫಿಲ್ಟರ್ ಈ ಸ್ಥಳಕ್ಕೆ ಅನ್ವಯಿಸುವುದಿಲ್ಲ!"
+  },
+  "filter_modal.added.expired_explanation": {
+    "source": "This filter category has expired, you will need to change the expiration date for it to apply.",
+    "message": "ಈ ಫಿಲ್ಟರ್ ವರ್ಗದ ಅವಧಿ ಮುಗಿದಿದೆ. ಅದನ್ನು ಅನ್ವಯಿಸಲು ಮುಕ್ತಾಯ ದಿನಾಂಕವನ್ನು ಬದಲಿಸಬೇಕು."
+  },
+  "filter_modal.added.expired_title": {
+    "source": "Expired filter!",
+    "message": "ಫಿಲ್ಟರ್‌ನ ಅವಧಿ ಮುಗಿದಿದೆ!"
+  },
+  "filter_modal.added.review_and_configure": {
+    "source": "To review and further configure this filter category, go to the {settings_link}.",
+    "message": "ಈ ಫಿಲ್ಟರ್ ವರ್ಗವನ್ನು ಪರಿಶೀಲಿಸಲು ಮತ್ತು ಇನ್ನಷ್ಟು ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಬದಲಿಸಲು {settings_link} ತೆರೆಯಿರಿ."
+  },
+  "filter_modal.added.review_and_configure_title": {
+    "source": "Filter settings",
+    "message": "ಫಿಲ್ಟರ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+  },
+  "filter_modal.added.settings_link": {
+    "source": "settings page",
+    "message": "ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಪುಟ"
+  },
+  "filter_modal.added.short_explanation": {
+    "source": "This post has been added to the following filter category: {title}.",
+    "message": "ಈ ಪೋಸ್ಟ್ ಅನ್ನು {title} ಫಿಲ್ಟರ್ ವರ್ಗಕ್ಕೆ ಸೇರಿಸಲಾಗಿದೆ."
+  },
+  "filter_modal.added.title": {
+    "source": "Filter added!",
+    "message": "ಫಿಲ್ಟರ್ ಸೇರಿಸಲಾಗಿದೆ!"
+  },
+  "filter_modal.select_filter.context_mismatch": {
+    "source": "does not apply to this context",
+    "message": "ಈ ಸ್ಥಳಕ್ಕೆ ಅನ್ವಯಿಸುವುದಿಲ್ಲ"
+  },
+  "filter_modal.select_filter.expired": {
+    "source": "expired",
+    "message": "ಅವಧಿ ಮುಗಿದಿದೆ"
+  },
+  "filter_modal.select_filter.prompt_new": {
+    "source": "New category: {name}",
+    "message": "ಹೊಸ ವರ್ಗ: {name}"
+  },
+  "filter_modal.select_filter.search": {
+    "source": "Search or create",
+    "message": "ಹುಡುಕಿ ಅಥವಾ ರಚಿಸಿ"
+  },
+  "filter_modal.select_filter.subtitle": {
+    "source": "Use an existing category or create a new one",
+    "message": "ಈಗಿರುವ ವರ್ಗವನ್ನು ಬಳಸಿ ಅಥವಾ ಹೊಸದನ್ನು ರಚಿಸಿ"
+  },
+  "filter_modal.select_filter.title": {
+    "source": "Filter this post",
+    "message": "ಈ ಪೋಸ್ಟ್ ಅನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಿ"
+  },
+  "filter_modal.title.status": {
+    "source": "Filter a post",
+    "message": "ಪೋಸ್ಟ್ ಅನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಿ"
+  },
+  "filter_warning.matches_filter": {
+    "source": "Matches filter “<span>{title}</span>”",
+    "message": "“<span>{title}</span>” ಫಿಲ್ಟರ್‌ಗೆ ಹೊಂದುತ್ತದೆ"
+  },
+  "filtered_notifications_banner.pending_requests": {
+    "source": "From {count, plural, =0 {no one} one {one person} other {# people}} you may know",
+    "message": "{count, plural, =0 {ನಿಮಗೆ ತಿಳಿದಿರಬಹುದಾದ ಯಾರಿಂದಲೂ ಇಲ್ಲ} one {ನಿಮಗೆ ತಿಳಿದಿರಬಹುದಾದ ಒಬ್ಬರಿಂದ} other {ನಿಮಗೆ ತಿಳಿದಿರಬಹುದಾದ # ಜನರಿಂದ}}"
+  },
+  "filtered_notifications_banner.title": {
+    "source": "Filtered notifications",
+    "message": "ಫಿಲ್ಟರ್ ಮಾಡಿದ ಸೂಚನೆಗಳು"
+  },
+  "firehose.all": {
+    "source": "All",
+    "message": "ಎಲ್ಲವೂ"
+  },
+  "firehose.local": {
+    "source": "This server",
+    "message": "ಈ ಸರ್ವರ್"
+  },
+  "firehose.remote": {
+    "source": "Other servers",
+    "message": "ಇತರ ಸರ್ವರ್‌ಗಳು"
+  },
+  "follow_request.authorize": {
+    "source": "Authorize",
+    "message": "ಅನುಮೋದಿಸಿ"
+  },
+  "follow_request.reject": {
+    "source": "Reject",
+    "message": "ತಿರಸ್ಕರಿಸಿ"
+  },
+  "follow_requests.unlocked_explanation": {
+    "source": "Even though your account is not locked, the {domain} staff thought you might want to review follow requests from these accounts manually.",
+    "message": "ನಿಮ್ಮ ಖಾತೆಗೆ ಗೌಪ್ಯತಾ ನಿರ್ಬಂಧ ಇಲ್ಲದಿದ್ದರೂ, ಈ ಖಾತೆಗಳಿಂದ ಬಂದ ಹಿಂಬಾಲಿಸುವ ವಿನಂತಿಗಳನ್ನು ನೀವು ಸ್ವತಃ ಪರಿಶೀಲಿಸಲು ಬಯಸಬಹುದು ಎಂದು {domain} ಸಿಬ್ಬಂದಿ ಭಾವಿಸಿದ್ದಾರೆ."
+  },
+  "follow_suggestions.curated_suggestion": {
+    "source": "Staff pick",
+    "message": "ಸಿಬ್ಬಂದಿ ಆಯ್ಕೆ"
+  },
+  "follow_suggestions.dismiss": {
+    "source": "Don't show again",
+    "message": "ಮತ್ತೆ ತೋರಿಸಬೇಡಿ"
+  },
+  "follow_suggestions.featured_longer": {
+    "source": "Hand-picked by the {domain} team",
+    "message": "{domain} ತಂಡ ಆಯ್ದದ್ದು"
+  },
+  "follow_suggestions.friends_of_friends_longer": {
+    "source": "Popular among people you follow",
+    "message": "ನೀವು ಹಿಂಬಾಲಿಸುವವರಲ್ಲಿ ಜನಪ್ರಿಯ"
+  },
+  "follow_suggestions.hints.featured": {
+    "source": "This profile has been hand-picked by the {domain} team.",
+    "message": "ಈ ಪ್ರೊಫೈಲ್ ಅನ್ನು {domain} ತಂಡ ಆಯ್ಕೆ ಮಾಡಿದೆ."
+  },
+  "follow_suggestions.hints.friends_of_friends": {
+    "source": "This profile is popular among the people you follow.",
+    "message": "ನೀವು ಹಿಂಬಾಲಿಸುವವರಲ್ಲಿ ಈ ಪ್ರೊಫೈಲ್ ಜನಪ್ರಿಯವಾಗಿದೆ."
+  },
+  "follow_suggestions.hints.most_followed": {
+    "source": "This profile is one of the most followed on {domain}.",
+    "message": "{domain} ನಲ್ಲಿ ಅತಿ ಹೆಚ್ಚು ಜನರು ಹಿಂಬಾಲಿಸುವ ಪ್ರೊಫೈಲ್‌ಗಳಲ್ಲಿ ಇದು ಒಂದು."
+  },
+  "follow_suggestions.hints.most_interactions": {
+    "source": "This profile has been recently getting a lot of attention on {domain}.",
+    "message": "{domain} ನಲ್ಲಿ ಈ ಪ್ರೊಫೈಲ್ ಇತ್ತೀಚೆಗೆ ಬಹಳ ಗಮನ ಸೆಳೆಯುತ್ತಿದೆ."
+  },
+  "follow_suggestions.hints.similar_to_recently_followed": {
+    "source": "This profile is similar to the profiles you have most recently followed.",
+    "message": "ಈ ಪ್ರೊಫೈಲ್ ನೀವು ಇತ್ತೀಚೆಗೆ ಹಿಂಬಾಲಿಸಿದ ಪ್ರೊಫೈಲ್‌ಗಳನ್ನು ಹೋಲುತ್ತದೆ."
+  },
+  "follow_suggestions.personalized_suggestion": {
+    "source": "Personalized suggestion",
+    "message": "ನಿಮಗಾಗಿ ಸಲಹೆ"
+  },
+  "follow_suggestions.popular_suggestion": {
+    "source": "Popular suggestion",
+    "message": "ಜನಪ್ರಿಯ ಸಲಹೆ"
+  },
+  "follow_suggestions.popular_suggestion_longer": {
+    "source": "Popular on {domain}",
+    "message": "{domain} ನಲ್ಲಿ ಜನಪ್ರಿಯ"
+  },
+  "follow_suggestions.similar_to_recently_followed_longer": {
+    "source": "Similar to profiles you recently followed",
+    "message": "ನೀವು ಇತ್ತೀಚೆಗೆ ಹಿಂಬಾಲಿಸಿದ ಪ್ರೊಫೈಲ್‌ಗಳನ್ನು ಹೋಲುತ್ತದೆ"
+  },
+  "follow_suggestions.view_all": {
+    "source": "View all",
+    "message": "ಎಲ್ಲವನ್ನೂ ವೀಕ್ಷಿಸಿ"
+  },
+  "follow_suggestions.who_to_follow": {
+    "source": "Who to follow",
+    "message": "ಯಾರನ್ನು ಹಿಂಬಾಲಿಸಬಹುದು"
+  },
+  "followed_tags": {
+    "source": "Followed hashtags",
+    "message": "ಹಿಂಬಾಲಿಸುತ್ತಿರುವ ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್‌ಗಳು"
+  },
+  "followers.hide_other_followers": {
+    "source": "This user has chosen to not make their other followers visible",
+    "message": "ಈ ಬಳಕೆದಾರರು ತಮ್ಮ ಇತರ ಹಿಂಬಾಲಕರನ್ನು ಮರೆಮಾಡಲು ಆಯ್ಕೆ ಮಾಡಿದ್ದಾರೆ"
+  },
+  "followers.title": {
+    "source": "Following {name}",
+    "message": "{name} ಅವರನ್ನು ಹಿಂಬಾಲಿಸುತ್ತಿರುವವರು"
+  },
+  "following.hide_other_following": {
+    "source": "This user has chosen to not make the rest of who they follow visible",
+    "message": "ಈ ಬಳಕೆದಾರರು ತಾವು ಹಿಂಬಾಲಿಸುತ್ತಿರುವ ಇತರರನ್ನು ಮರೆಮಾಡಲು ಆಯ್ಕೆ ಮಾಡಿದ್ದಾರೆ"
+  },
+  "following.title": {
+    "source": "Followed by {name}",
+    "message": "{name} ಅವರು ಹಿಂಬಾಲಿಸುತ್ತಿರುವವರು"
+  },
+  "footer.about": {
+    "source": "About",
+    "message": "ಕುರಿತು"
+  },
+  "footer.about_mastodon": {
+    "source": "About Mastodon",
+    "message": "Mastodon ಕುರಿತು"
+  },
+  "footer.about_server": {
+    "source": "About {domain}",
+    "message": "{domain} ಕುರಿತು"
+  },
+  "footer.about_this_server": {
+    "source": "About",
+    "message": "ಕುರಿತು"
+  },
+  "footer.directory": {
+    "source": "Profiles directory",
+    "message": "ಪ್ರೊಫೈಲ್‌ಗಳ ಸೂಚಿ"
+  },
+  "footer.get_app": {
+    "source": "Get the app",
+    "message": "ಆ್ಯಪ್ ಪಡೆಯಿರಿ"
+  },
+  "footer.keyboard_shortcuts": {
+    "source": "Keyboard shortcuts",
+    "message": "ಕೀಬೋರ್ಡ್ ಶಾರ್ಟ್‌ಕಟ್‌ಗಳು"
+  },
+  "footer.privacy_policy": {
+    "source": "Privacy policy",
+    "message": "ಗೌಪ್ಯತಾ ನೀತಿ"
+  },
+  "footer.source_code": {
+    "source": "View source code",
+    "message": "ಮೂಲ ಕೋಡ್ ವೀಕ್ಷಿಸಿ"
+  },
+  "footer.status": {
+    "source": "Status",
+    "message": "ಸ್ಥಿತಿ"
+  },
+  "footer.terms_of_service": {
+    "source": "Terms of service",
+    "message": "ಸೇವೆಯ ನಿಯಮಗಳು"
+  },
+  "form_error.blank": {
+    "source": "Field cannot be blank.",
+    "message": "ಕ್ಷೇತ್ರ ಖಾಲಿಯಾಗಿರಬಾರದು."
+  },
+  "form_field.optional": {
+    "source": "(optional)",
+    "message": "(ಐಚ್ಛಿಕ)"
+  },
+  "getting_started.heading": {
+    "source": "Getting started",
+    "message": "ಪ್ರಾರಂಭಿಸಿ"
+  },
+  "hashtag.admin_moderation": {
+    "source": "Open moderation interface for #{name}",
+    "message": "#{name} ಗಾಗಿ ಮಾಡರೇಶನ್ ಇಂಟರ್‌ಫೇಸ್ ತೆರೆಯಿರಿ"
+  },
+  "hashtag.browse": {
+    "source": "Browse posts in #{hashtag}",
+    "message": "#{hashtag} ನಲ್ಲಿರುವ ಪೋಸ್ಟ್‌ಗಳನ್ನು ನೋಡಿ"
+  },
+  "hashtag.browse_from_account": {
+    "source": "Browse posts from @{name} in #{hashtag}",
+    "message": "#{hashtag} ನಲ್ಲಿರುವ @{name} ಅವರ ಪೋಸ್ಟ್‌ಗಳನ್ನು ನೋಡಿ"
+  },
+  "hashtag.column_header.tag_mode.all": {
+    "source": "and {additional}",
+    "message": "ಮತ್ತು {additional}"
+  },
+  "hashtag.column_header.tag_mode.any": {
+    "source": "or {additional}",
+    "message": "ಅಥವಾ {additional}"
+  },
+  "hashtag.column_header.tag_mode.none": {
+    "source": "without {additional}",
+    "message": "{additional} ಹೊರತುಪಡಿಸಿ"
+  },
+  "hashtag.column_settings.select.no_options_message": {
+    "source": "No suggestions found",
+    "message": "ಯಾವುದೇ ಸಲಹೆಗಳು ಸಿಗಲಿಲ್ಲ"
+  },
+  "hashtag.column_settings.select.placeholder": {
+    "source": "Enter hashtags…",
+    "message": "ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್‌ಗಳನ್ನು ನಮೂದಿಸಿ…"
+  },
+  "hashtag.column_settings.tag_mode.all": {
+    "source": "All of these",
+    "message": "ಇವೆಲ್ಲವೂ"
+  },
+  "hashtag.column_settings.tag_mode.any": {
+    "source": "Any of these",
+    "message": "ಇವುಗಳಲ್ಲಿ ಯಾವುದಾದರೂ"
+  },
+  "hashtag.column_settings.tag_mode.none": {
+    "source": "None of these",
+    "message": "ಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಇಲ್ಲ"
+  },
+  "hashtag.counter_by_accounts": {
+    "source": "{count, plural, one {{counter} participant} other {{counter} participants}}",
+    "message": "{count, plural, one {{counter} ಭಾಗವಹಿಸುವವರು} other {{counter} ಭಾಗವಹಿಸುವವರು}}"
+  },
+  "hashtag.counter_by_uses": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}}",
+    "message": "{count, plural, one {{counter} ಪೋಸ್ಟ್} other {{counter} ಪೋಸ್ಟ್‌ಗಳು}}"
+  },
+  "hashtag.counter_by_uses_today": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}} today",
+    "message": "ಇಂದು {count, plural, one {{counter} ಪೋಸ್ಟ್} other {{counter} ಪೋಸ್ಟ್‌ಗಳು}}"
+  },
+  "hashtag.feature": {
+    "source": "Feature on profile",
+    "message": "ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿ ಎತ್ತಿ ತೋರಿಸಿ"
+  },
+  "hashtag.follow": {
+    "source": "Follow hashtag",
+    "message": "ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್ ಹಿಂಬಾಲಿಸಿ"
+  },
+  "hashtag.mute": {
+    "source": "Mute #{hashtag}",
+    "message": "#{hashtag} ಅನ್ನು ಮೌನಗೊಳಿಸಿ"
+  },
+  "hashtag.unfeature": {
+    "source": "Don't feature on profile",
+    "message": "ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿ ಎತ್ತಿ ತೋರಿಸುವುದನ್ನು ನಿಲ್ಲಿಸಿ"
+  },
+  "hashtag.unfollow": {
+    "source": "Unfollow hashtag",
+    "message": "ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್ ಹಿಂಬಾಲಿಸುವುದನ್ನು ನಿಲ್ಲಿಸಿ"
+  },
+  "hashtags.and_other": {
+    "source": "…and {count, plural, other {# more}}",
+    "message": "…ಮತ್ತು {count, plural, other {ಇನ್ನೂ #}}"
+  },
+  "hints.profiles.followers_may_be_missing": {
+    "source": "Followers for this profile may be missing.",
+    "message": "ಈ ಪ್ರೊಫೈಲ್‌ನ ಕೆಲವು ಹಿಂಬಾಲಕರು ಕಾಣದೇ ಇರಬಹುದು."
+  },
+  "hints.profiles.follows_may_be_missing": {
+    "source": "Follows for this profile may be missing.",
+    "message": "ಈ ಪ್ರೊಫೈಲ್ ಹಿಂಬಾಲಿಸುವ ಕೆಲವು ಖಾತೆಗಳು ಕಾಣದೇ ಇರಬಹುದು."
+  },
+  "hints.profiles.posts_may_be_missing": {
+    "source": "Some posts from this profile may be missing.",
+    "message": "ಈ ಪ್ರೊಫೈಲ್‌ನ ಕೆಲವು ಪೋಸ್ಟ್‌ಗಳು ಕಾಣದೇ ಇರಬಹುದು."
+  },
+  "hints.profiles.see_more_followers": {
+    "source": "See more followers on {domain}",
+    "message": "ಇನ್ನಷ್ಟು ಹಿಂಬಾಲಕರನ್ನು {domain} ನಲ್ಲಿ ನೋಡಿ"
+  },
+  "hints.profiles.see_more_follows": {
+    "source": "See more follows on {domain}",
+    "message": "ಹಿಂಬಾಲಿಸುತ್ತಿರುವ ಇನ್ನಷ್ಟು ಖಾತೆಗಳನ್ನು {domain} ನಲ್ಲಿ ನೋಡಿ"
+  },
+  "hints.profiles.see_more_posts": {
+    "source": "See more posts on {domain}",
+    "message": "ಇನ್ನಷ್ಟು ಪೋಸ್ಟ್‌ಗಳನ್ನು {domain} ನಲ್ಲಿ ನೋಡಿ"
+  },
+  "home.column_settings.show_quotes": {
+    "source": "Show quotes",
+    "message": "ಉಲ್ಲೇಖಗಳನ್ನು ತೋರಿಸಿ"
+  },
+  "home.column_settings.show_reblogs": {
+    "source": "Show boosts",
+    "message": "ಮರುಹಂಚಿಕೆಗಳನ್ನು ತೋರಿಸಿ"
+  },
+  "home.column_settings.show_replies": {
+    "source": "Show replies",
+    "message": "ಪ್ರತ್ಯುತ್ತರಗಳನ್ನು ತೋರಿಸಿ"
+  },
+  "home.hide_announcements": {
+    "source": "Hide announcements",
+    "message": "ಪ್ರಕಟಣೆಗಳನ್ನು ಮರೆಮಾಡಿ"
+  },
+  "home.pending_critical_update.body": {
+    "source": "Please update your Mastodon server as soon as possible!",
+    "message": "ದಯವಿಟ್ಟು ನಿಮ್ಮ Mastodon ಸರ್ವರ್ ಅನ್ನು ಸಾಧ್ಯವಾದಷ್ಟು ಬೇಗ ನವೀಕರಿಸಿ!"
+  },
+  "home.pending_critical_update.link": {
+    "source": "See updates",
+    "message": "ನವೀಕರಣಗಳನ್ನು ನೋಡಿ"
+  },
+  "home.pending_critical_update.title": {
+    "source": "Critical security update available!",
+    "message": "ನಿರ್ಣಾಯಕ ಭದ್ರತಾ ನವೀಕರಣ ಲಭ್ಯವಿದೆ!"
+  },
+  "home.show_announcements": {
+    "source": "Show announcements",
+    "message": "ಪ್ರಕಟಣೆಗಳನ್ನು ತೋರಿಸಿ"
+  },
+  "ignore_notifications_modal.bots_title": {
+    "source": "Ignore notifications from bots?",
+    "message": "ಬಾಟ್‌ಗಳಿಂದ ಬರುವ ಸೂಚನೆಗಳನ್ನು ಕಡೆಗಣಿಸಬೇಕೇ?"
+  },
+  "ignore_notifications_modal.disclaimer": {
+    "source": "Mastodon cannot inform users that you've ignored their notifications. Ignoring notifications will not stop the messages themselves from being sent.",
+    "message": "ನೀವು ಅವರ ಸೂಚನೆಗಳನ್ನು ಕಡೆಗಣಿಸಿದ್ದೀರಿ ಎಂದು Mastodon ಬಳಕೆದಾರರಿಗೆ ತಿಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ಸೂಚನೆಗಳನ್ನು ಕಡೆಗಣಿಸುವುದರಿಂದ ಸಂದೇಶಗಳನ್ನು ಕಳುಹಿಸುವುದು ನಿಲ್ಲುವುದಿಲ್ಲ."
+  },
+  "ignore_notifications_modal.filter_instead": {
+    "source": "Filter instead",
+    "message": "ಬದಲಿಗೆ ಫಿಲ್ಟರ್ ಮಾಡಿ"
+  },
+  "ignore_notifications_modal.filter_to_act_users": {
+    "source": "You'll still be able to accept, reject, or report users",
+    "message": "ನೀವು ಬಳಕೆದಾರರನ್ನು ಒಪ್ಪಿಕೊಳ್ಳಲು, ತಿರಸ್ಕರಿಸಲು ಅಥವಾ ಅವರ ಬಗ್ಗೆ ವರದಿ ಮಾಡಲು ಇನ್ನೂ ಸಾಧ್ಯವಾಗುತ್ತದೆ"
+  },
+  "ignore_notifications_modal.filter_to_avoid_confusion": {
+    "source": "Filtering helps avoid potential confusion",
+    "message": "ಫಿಲ್ಟರ್ ಮಾಡುವುದರಿಂದ ಸಂಭವನೀಯ ಗೊಂದಲವನ್ನು ತಪ್ಪಿಸಬಹುದು"
+  },
+  "ignore_notifications_modal.filter_to_review_separately": {
+    "source": "You can review filtered notifications separately",
+    "message": "ಫಿಲ್ಟರ್ ಮಾಡಿದ ಸೂಚನೆಗಳನ್ನು ನೀವು ಪ್ರತ್ಯೇಕವಾಗಿ ಪರಿಶೀಲಿಸಬಹುದು"
+  },
+  "ignore_notifications_modal.ignore": {
+    "source": "Ignore notifications",
+    "message": "ಸೂಚನೆಗಳನ್ನು ಕಡೆಗಣಿಸಿ"
+  },
+  "ignore_notifications_modal.limited_accounts_title": {
+    "source": "Ignore notifications from moderated accounts?",
+    "message": "ಮಾಡರೇಶನ್ ಕ್ರಮಕ್ಕೊಳಪಟ್ಟ ಖಾತೆಗಳ ಸೂಚನೆಗಳನ್ನು ಕಡೆಗಣಿಸಬೇಕೇ?"
+  },
+  "ignore_notifications_modal.new_accounts_title": {
+    "source": "Ignore notifications from new accounts?",
+    "message": "ಹೊಸ ಖಾತೆಗಳಿಂದ ಬರುವ ಸೂಚನೆಗಳನ್ನು ಕಡೆಗಣಿಸಬೇಕೇ?"
+  },
+  "ignore_notifications_modal.not_followers_title": {
+    "source": "Ignore notifications from people not following you?",
+    "message": "ನಿಮ್ಮನ್ನು ಹಿಂಬಾಲಿಸದವರ ಸೂಚನೆಗಳನ್ನು ಕಡೆಗಣಿಸಬೇಕೇ?"
+  },
+  "ignore_notifications_modal.not_following_title": {
+    "source": "Ignore notifications from people you don't follow?",
+    "message": "ನೀವು ಹಿಂಬಾಲಿಸದವರ ಸೂಚನೆಗಳನ್ನು ಕಡೆಗಣಿಸಬೇಕೇ?"
+  },
+  "ignore_notifications_modal.private_mentions_title": {
+    "source": "Ignore notifications from unsolicited Private Mentions?",
+    "message": "ಕೇಳದೆಯೇ ಬಂದ ಖಾಸಗಿ ಪ್ರಸ್ತಾಪಗಳ ಸೂಚನೆಗಳನ್ನು ಕಡೆಗಣಿಸಬೇಕೇ?"
+  },
+  "info_button.label": {
+    "source": "Help",
+    "message": "ಸಹಾಯ"
+  },
+  "info_button.what_is_alt_text": {
+    "source": "<h1>What is alt text?</h1> <p>Alt text provides image descriptions for people with vision impairments, low-bandwidth connections, or those seeking extra context.</p> <p>You can improve accessibility and understanding for everyone by writing clear, concise, and objective alt text.</p> <ul> <li>Capture important elements</li> <li>Summarize text in images</li> <li>Use regular sentence structure</li> <li>Avoid redundant information</li> <li>Focus on trends and key findings in complex visuals (like diagrams or maps)</li> </ul>",
+    "message": "<h1>ಪರ್ಯಾಯ ಪಠ್ಯ ಎಂದರೇನು?</h1> <p>ಪರ್ಯಾಯ ಪಠ್ಯವು ದೃಷ್ಟಿದೋಷವಿರುವವರಿಗೆ, ನಿಧಾನ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕ ಬಳಸುವವರಿಗೆ ಹಾಗೂ ಹೆಚ್ಚುವರಿ ಸಂದರ್ಭ ಬೇಕಿರುವವರಿಗೆ ಚಿತ್ರದ ವಿವರಣೆ ನೀಡುತ್ತದೆ.</p> <p>ಸ್ಪಷ್ಟ, ಸಂಕ್ಷಿಪ್ತ ಮತ್ತು ವಸ್ತುನಿಷ್ಠ ಪರ್ಯಾಯ ಪಠ್ಯ ಬರೆದರೆ ಎಲ್ಲರಿಗೂ ವಿಷಯವನ್ನು ಬಳಸಲು ಮತ್ತು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಸುಲಭವಾಗುತ್ತದೆ.</p> <ul> <li>ಮುಖ್ಯ ಅಂಶಗಳನ್ನು ವಿವರಿಸಿ</li> <li>ಚಿತ್ರದಲ್ಲಿರುವ ಪಠ್ಯವನ್ನು ಸಂಕ್ಷಿಪ್ತವಾಗಿ ತಿಳಿಸಿ</li> <li>ಸಾಮಾನ್ಯ ವಾಕ್ಯರಚನೆಯನ್ನು ಬಳಸಿ</li> <li>ಅನಗತ್ಯ ಮಾಹಿತಿಯನ್ನು ತಪ್ಪಿಸಿ</li> <li>ರೇಖಾಚಿತ್ರ ಅಥವಾ ನಕ್ಷೆಯಂತಹ ಸಂಕೀರ್ಣ ಚಿತ್ರಗಳಲ್ಲಿ ಪ್ರವೃತ್ತಿಗಳು ಮತ್ತು ಮುಖ್ಯ ಫಲಿತಾಂಶಗಳಿಗೆ ಗಮನ ಕೊಡಿ</li> </ul>"
+  },
+  "interaction_modal.action": {
+    "source": "To interact with {name}'s post, you need to sign into your account on whatever Mastodon server you use.",
+    "message": "{name} ಅವರ ಪೋಸ್ಟ್‌ನೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸಲು ನೀವು ಬಳಸುವ Mastodon ಸರ್ವರ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಖಾತೆಗೆ ಸೈನ್ ಇನ್ ಮಾಡಬೇಕು."
+  },
+  "interaction_modal.action_follow": {
+    "source": "To follow {name}, you need to sign into your account on whatever Mastodon server you use.",
+    "message": "{name} ಅವರನ್ನು ಹಿಂಬಾಲಿಸಲು ನೀವು ಬಳಸುವ Mastodon ಸರ್ವರ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಖಾತೆಗೆ ಸೈನ್ ಇನ್ ಮಾಡಬೇಕು."
+  },
+  "interaction_modal.go": {
+    "source": "Go",
+    "message": "ಮುಂದುವರಿಸಿ"
+  },
+  "interaction_modal.no_account_yet": {
+    "source": "Don't have an account yet?",
+    "message": "ಇನ್ನೂ ಖಾತೆ ಇಲ್ಲವೇ?"
+  },
+  "interaction_modal.on_another_server": {
+    "source": "On a different server",
+    "message": "ಬೇರೆ ಸರ್ವರ್‌ನಲ್ಲಿ"
+  },
+  "interaction_modal.on_this_server": {
+    "source": "On this server",
+    "message": "ಈ ಸರ್ವರ್‌ನಲ್ಲಿ"
+  },
+  "interaction_modal.title": {
+    "source": "Sign in to continue",
+    "message": "ಮುಂದುವರಿಯಲು ಸೈನ್ ಇನ್ ಮಾಡಿ"
+  },
+  "interaction_modal.username_prompt": {
+    "source": "E.g. {example}",
+    "message": "ಉದಾ. {example}"
+  },
+  "intervals.full.days": {
+    "source": "{number, plural, one {# day} other {# days}}",
+    "message": "{number, plural, one {# ದಿನ} other {# ದಿನಗಳು}}"
+  },
+  "intervals.full.hours": {
+    "source": "{number, plural, one {# hour} other {# hours}}",
+    "message": "{number, plural, one {# ಗಂಟೆ} other {# ಗಂಟೆಗಳು}}"
+  },
+  "intervals.full.minutes": {
+    "source": "{number, plural, one {# minute} other {# minutes}}",
+    "message": "{number, plural, one {# ನಿಮಿಷ} other {# ನಿಮಿಷಗಳು}}"
+  },
+  "keyboard_shortcuts.description": {
+    "source": "Description",
+    "message": "ವಿವರಣೆ"
+  },
+  "keyboard_shortcuts.direct": {
+    "source": "Open private mentions column",
+    "message": "ಖಾಸಗಿ ಪ್ರಸ್ತಾಪಗಳ ಕಾಲಮ್ ತೆರೆಯಿರಿ"
+  },
+  "keyboard_shortcuts.explore": {
+    "source": "Open trending timeline",
+    "message": "ಪ್ರವೃತ್ತಿಗಳ ಕಾಲಕ್ರಮ ತೆರೆಯಿರಿ"
+  },
+  "keyboard_shortcuts.favourite": {
+    "source": "Favorite post",
+    "message": "ಪೋಸ್ಟ್‌ಗೆ ಮೆಚ್ಚುಗೆ ನೀಡಿ"
+  },
+  "keyboard_shortcuts.favourites": {
+    "source": "Open favorites list",
+    "message": "ಮೆಚ್ಚಿನ ಪೋಸ್ಟ್‌ಗಳ ಪಟ್ಟಿ ತೆರೆಯಿರಿ"
+  },
+  "keyboard_shortcuts.hotkey": {
+    "source": "Hotkey",
+    "message": "ಶಾರ್ಟ್‌ಕಟ್ ಕೀಲಿ"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.backspace": {
+    "source": "Backspace",
+    "message": "Backspace"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Enter"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "keyboard_shortcuts.keys.page_down": {
+    "source": "Page Down",
+    "message": "Page Down"
+  },
+  "keyboard_shortcuts.keys.page_up": {
+    "source": "Page Up",
+    "message": "Page Up"
+  },
+  "keyboard_shortcuts.load_more": {
+    "source": "Focus \"Load more\" button",
+    "message": "“ಇನ್ನಷ್ಟು ಲೋಡ್ ಮಾಡಿ” ಗುಂಡಿಗೆ ಗಮನವನ್ನು ಸರಿಸಿ"
+  },
+  "keyboard_shortcuts.quote": {
+    "source": "Quote post",
+    "message": "ಪೋಸ್ಟ್ ಉಲ್ಲೇಖಿಸಿ"
+  },
+  "keyboard_shortcuts.top": {
+    "source": "Move to top of list",
+    "message": "ಪಟ್ಟಿಯ ಮೇಲ್ಭಾಗಕ್ಕೆ ಹೋಗಿ"
+  },
+  "keyboard_shortcuts.translate": {
+    "source": "Translate a post",
+    "message": "ಪೋಸ್ಟ್ ಅನುವಾದಿಸಿ"
+  },
+  "learn_more_link.got_it": {
+    "source": "Got it",
+    "message": "ಅರ್ಥವಾಯಿತು"
+  },
+  "learn_more_link.learn_more": {
+    "source": "Learn more",
+    "message": "ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ"
+  },
+  "lightbox.close": {
+    "source": "Close",
+    "message": "ಮುಚ್ಚಿ"
+  },
+  "lightbox.next": {
+    "source": "Next",
+    "message": "ಮುಂದೆ"
+  },
+  "lightbox.previous": {
+    "source": "Previous",
+    "message": "ಹಿಂದೆ"
+  },
+  "lightbox.zoom_in": {
+    "source": "Zoom to actual size",
+    "message": "ನಿಜವಾದ ಗಾತ್ರಕ್ಕೆ ಝೂಮ್ ಮಾಡಿ"
+  },
+  "lightbox.zoom_out": {
+    "source": "Zoom to fit",
+    "message": "ಪರದೆಯಲ್ಲಿ ಹೊಂದುವ ಗಾತ್ರಕ್ಕೆ ಝೂಮ್ ಮಾಡಿ"
+  },
+  "limited_account_hint.action": {
+    "source": "Show profile anyway",
+    "message": "ಹೇಗಾದರೂ ಪ್ರೊಫೈಲ್ ತೋರಿಸಿ"
+  },
+  "limited_account_hint.title": {
+    "source": "This profile or server has been hidden by the moderators of {domain}.",
+    "message": "ಈ ಪ್ರೊಫೈಲ್ ಅಥವಾ ಸರ್ವರ್ ಅನ್ನು {domain} ನ ಮಾಡರೇಟರ್‌ಗಳು ಮರೆಮಾಡಿದ್ದಾರೆ."
+  },
+  "link_preview.author": {
+    "source": "By {name}",
+    "message": "{name} ಅವರಿಂದ"
+  },
+  "link_preview.more_from_author": {
+    "source": "More from {name}",
+    "message": "{name} ಅವರಿಂದ ಇನ್ನಷ್ಟು"
+  },
+  "link_preview.shares": {
+    "source": "{count, plural, one {{counter} post} other {{counter} posts}}",
+    "message": "{count, plural, one {{counter} ಪೋಸ್ಟ್} other {{counter} ಪೋಸ್ಟ್‌ಗಳು}}"
+  },
+  "lists.add_member": {
+    "source": "Add",
+    "message": "ಸೇರಿಸಿ"
+  },
+  "lists.add_to_list": {
+    "source": "Add to list",
+    "message": "ಪಟ್ಟಿಗೆ ಸೇರಿಸಿ"
+  },
+  "lists.add_to_lists": {
+    "source": "Add {name} to lists",
+    "message": "{name} ಅವರನ್ನು ಪಟ್ಟಿಗಳಿಗೆ ಸೇರಿಸಿ"
+  },
+  "lists.create": {
+    "source": "Create",
+    "message": "ರಚಿಸಿ"
+  },
+  "lists.create_a_list_to_organize": {
+    "source": "Create a new list to organize your Home feed",
+    "message": "ಮುಖಪುಟದ ಫೀಡ್ ಅನ್ನು ವ್ಯವಸ್ಥೆಗೊಳಿಸಲು ಹೊಸ ಪಟ್ಟಿಯನ್ನು ರಚಿಸಿ"
+  },
+  "lists.create_list": {
+    "source": "Create list",
+    "message": "ಪಟ್ಟಿ ರಚಿಸಿ"
+  },
+  "lists.delete": {
+    "source": "Delete list",
+    "message": "ಪಟ್ಟಿ ಅಳಿಸಿ"
+  },
+  "lists.done": {
+    "source": "Done",
+    "message": "ಮುಗಿದಿದೆ"
+  },
+  "lists.edit": {
+    "source": "Edit list",
+    "message": "ಪಟ್ಟಿ ಸಂಪಾದಿಸಿ"
+  },
+  "lists.exclusive": {
+    "source": "Hide members in Home",
+    "message": "ಮುಖಪುಟದಲ್ಲಿ ಸದಸ್ಯರನ್ನು ಮರೆಮಾಡಿ"
+  },
+  "lists.exclusive_hint": {
+    "source": "If someone is on this list, hide them in your Home feed to avoid seeing their posts twice.",
+    "message": "ಈ ಪಟ್ಟಿಯಲ್ಲಿರುವವರ ಪೋಸ್ಟ್‌ಗಳು ಎರಡು ಬಾರಿ ಕಾಣದಂತೆ ಮುಖಪುಟದ ಫೀಡ್‌ನಲ್ಲಿ ಅವರನ್ನು ಮರೆಮಾಡಿ."
+  },
+  "lists.find_users_to_add": {
+    "source": "Find users to add",
+    "message": "ಸೇರಿಸಲು ಬಳಕೆದಾರರನ್ನು ಹುಡುಕಿ"
+  },
+  "lists.list_members_count": {
+    "source": "{count, plural, one {# member} other {# members}}",
+    "message": "{count, plural, one {# ಸದಸ್ಯರು} other {# ಸದಸ್ಯರು}}"
+  },
+  "lists.list_name": {
+    "source": "List name",
+    "message": "ಪಟ್ಟಿಯ ಹೆಸರು"
+  },
+  "lists.new_list_name": {
+    "source": "New list name",
+    "message": "ಹೊಸ ಪಟ್ಟಿಯ ಹೆಸರು"
+  },
+  "lists.no_lists_yet": {
+    "source": "No lists yet.",
+    "message": "ಇನ್ನೂ ಯಾವುದೇ ಪಟ್ಟಿಗಳಿಲ್ಲ."
+  },
+  "lists.no_members_yet": {
+    "source": "No members yet.",
+    "message": "ಇನ್ನೂ ಸದಸ್ಯರಿಲ್ಲ."
+  },
+  "lists.no_results_found": {
+    "source": "No results found.",
+    "message": "ಯಾವುದೇ ಫಲಿತಾಂಶಗಳು ಕಂಡುಬಂದಿಲ್ಲ."
+  },
+  "lists.remove_member": {
+    "source": "Remove",
+    "message": "ತೆಗೆದುಹಾಕಿ"
+  },
+  "lists.replies_policy.followed": {
+    "source": "Any followed user",
+    "message": "ಹಿಂಬಾಲಿಸುವ ಯಾವುದೇ ಬಳಕೆದಾರರಿಗೆ"
+  },
+  "lists.replies_policy.list": {
+    "source": "Members of the list",
+    "message": "ಪಟ್ಟಿಯ ಸದಸ್ಯರಿಗೆ"
+  },
+  "lists.replies_policy.none": {
+    "source": "No one",
+    "message": "ಯಾರಿಗೂ ಇಲ್ಲ"
+  },
+  "lists.save": {
+    "source": "Save",
+    "message": "ಉಳಿಸಿ"
+  },
+  "lists.search": {
+    "source": "Search",
+    "message": "ಹುಡುಕಿ"
+  },
+  "lists.show_replies_to": {
+    "source": "Include replies from list members to",
+    "message": "ಪಟ್ಟಿಯ ಸದಸ್ಯರು ಯಾರಿಗೆ ನೀಡಿದ ಪ್ರತ್ಯುತ್ತರಗಳನ್ನು ಸೇರಿಸಬೇಕು?"
+  },
+  "load_pending": {
+    "source": "{count, plural, one {# new item} other {# new items}}",
+    "message": "{count, plural, one {# ಹೊಸ ಐಟಂ} other {# ಹೊಸ ಐಟಂಗಳು}}"
+  },
+  "loading_indicator.label": {
+    "source": "Loading…",
+    "message": "ಲೋಡ್ ಆಗುತ್ತಿದೆ…"
+  },
+  "media_gallery.hide": {
+    "source": "Hide",
+    "message": "ಮರೆಮಾಡಿ"
+  },
+  "moved_to_account_banner.text": {
+    "source": "Your account {disabledAccount} is currently disabled because you moved to {movedToAccount}.",
+    "message": "ನೀವು {movedToAccount} ಗೆ ಸ್ಥಳಾಂತರಗೊಂಡಿರುವುದರಿಂದ ನಿಮ್ಮ {disabledAccount} ಖಾತೆ ಸದ್ಯಕ್ಕೆ ನಿಷ್ಕ್ರಿಯಗೊಂಡಿದೆ."
+  },
+  "mute_modal.hide_from_notifications": {
+    "source": "Hide from notifications",
+    "message": "ಸೂಚನೆಗಳಿಂದ ಮರೆಮಾಡಿ"
+  },
+  "mute_modal.hide_options": {
+    "source": "Hide options",
+    "message": "ಆಯ್ಕೆಗಳನ್ನು ಮರೆಮಾಡಿ"
+  },
+  "mute_modal.indefinite": {
+    "source": "Until I unmute them",
+    "message": "ನಾನು ಮೌನವನ್ನು ತೆಗೆದುಹಾಕುವವರೆಗೆ"
+  },
+  "mute_modal.show_options": {
+    "source": "Show options",
+    "message": "ಆಯ್ಕೆಗಳನ್ನು ತೋರಿಸಿ"
+  },
+  "mute_modal.they_can_mention_and_follow": {
+    "source": "They can mention and follow you, but you won't see them.",
+    "message": "ಅವರು ನಿಮ್ಮನ್ನು ಪ್ರಸ್ತಾಪಿಸಬಹುದು ಮತ್ತು ಹಿಂಬಾಲಿಸಬಹುದು. ಆದರೆ ಅದು ನಿಮಗೆ ಕಾಣುವುದಿಲ್ಲ."
+  },
+  "mute_modal.they_wont_know": {
+    "source": "They won't know they've been muted.",
+    "message": "ತಮ್ಮನ್ನು ಮೌನಗೊಳಿಸಲಾಗಿದೆ ಎಂದು ಅವರಿಗೆ ತಿಳಿಯುವುದಿಲ್ಲ."
+  },
+  "mute_modal.title": {
+    "source": "Mute user?",
+    "message": "ಬಳಕೆದಾರರನ್ನು ಮೌನಗೊಳಿಸಬೇಕೇ?"
+  },
+  "mute_modal.you_wont_see_mentions": {
+    "source": "You won't see posts that mention them.",
+    "message": "ಅವರನ್ನು ಪ್ರಸ್ತಾಪಿಸುವ ಪೋಸ್ಟ್‌ಗಳು ನಿಮಗೆ ಕಾಣುವುದಿಲ್ಲ."
+  },
+  "mute_modal.you_wont_see_posts": {
+    "source": "They can still see your posts, but you won't see theirs.",
+    "message": "ಅವರಿಗೆ ನಿಮ್ಮ ಪೋಸ್ಟ್‌ಗಳು ಇನ್ನೂ ಕಾಣುತ್ತವೆ. ಅವರ ಪೋಸ್ಟ್‌ಗಳು ನಿಮಗೆ ಕಾಣುವುದಿಲ್ಲ."
+  },
+  "navigation_bar.about": {
+    "source": "About",
+    "message": "ಕುರಿತು"
+  },
+  "navigation_bar.account_settings": {
+    "source": "Password and security",
+    "message": "ಪಾಸ್‌ವರ್ಡ್ ಮತ್ತು ಭದ್ರತೆ"
+  },
+  "navigation_bar.administration": {
+    "source": "Administration",
+    "message": "ಆಡಳಿತ"
+  },
+  "navigation_bar.advanced_interface": {
+    "source": "Open in advanced web interface",
+    "message": "ಸುಧಾರಿತ ವೆಬ್ ಇಂಟರ್‌ಫೇಸ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ"
+  },
+  "navigation_bar.automated_deletion": {
+    "source": "Automated post deletion",
+    "message": "ಸ್ವಯಂಚಾಲಿತ ಪೋಸ್ಟ್ ಅಳಿಸುವಿಕೆ"
+  },
+  "navigation_bar.blocks": {
+    "source": "Blocked users",
+    "message": "ನಿರ್ಬಂಧಿತ ಬಳಕೆದಾರರು"
+  },
+  "navigation_bar.bookmarks": {
+    "source": "Bookmarks",
+    "message": "ಬುಕ್‌ಮಾರ್ಕ್‌ಗಳು"
+  },
+  "navigation_bar.collections": {
+    "source": "Collections",
+    "message": "ಸಂಗ್ರಹಗಳು"
+  },
+  "navigation_bar.direct": {
+    "source": "Private mentions",
+    "message": "ಖಾಸಗಿ ಪ್ರಸ್ತಾಪಗಳು"
+  },
+  "navigation_bar.favourites": {
+    "source": "Favorites",
+    "message": "ಮೆಚ್ಚಿನ ಪೋಸ್ಟ್‌ಗಳು"
+  },
+  "navigation_bar.filters": {
+    "source": "Muted words",
+    "message": "ಮೌನಗೊಳಿಸಿದ ಪದಗಳು"
+  },
+  "navigation_bar.follow_requests": {
+    "source": "Follow requests",
+    "message": "ಹಿಂಬಾಲಿಸುವ ವಿನಂತಿಗಳು"
+  },
+  "navigation_bar.followed_tags": {
+    "source": "Followed hashtags",
+    "message": "ಹಿಂಬಾಲಿಸುತ್ತಿರುವ ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್‌ಗಳು"
+  },
+  "navigation_bar.follows_and_followers": {
+    "source": "Follows and followers",
+    "message": "ಹಿಂಬಾಲಿಸುತ್ತಿರುವವರು ಮತ್ತು ಹಿಂಬಾಲಕರು"
+  },
+  "navigation_bar.import_export": {
+    "source": "Import and export",
+    "message": "ಆಮದು ಮತ್ತು ರಫ್ತು"
+  },
+  "navigation_bar.lists": {
+    "source": "Lists",
+    "message": "ಪಟ್ಟಿಗಳು"
+  },
+  "navigation_bar.live_feed_local": {
+    "source": "Live feed (local)",
+    "message": "ಸ್ಥಳೀಯ ನೇರ ಫೀಡ್"
+  },
+  "navigation_bar.live_feed_public": {
+    "source": "Live feed (public)",
+    "message": "ಸಾರ್ವಜನಿಕ ನೇರ ಫೀಡ್"
+  },
+  "navigation_bar.logout": {
+    "source": "Logout",
+    "message": "ಸೈನ್ ಔಟ್ ಮಾಡಿ"
+  },
+  "navigation_bar.main": {
+    "source": "Main",
+    "message": "ಮುಖ್ಯ"
+  },
+  "navigation_bar.moderation": {
+    "source": "Moderation",
+    "message": "ಮಾಡರೇಶನ್"
+  },
+  "navigation_bar.more": {
+    "source": "More",
+    "message": "ಇನ್ನಷ್ಟು"
+  },
+  "navigation_bar.mutes": {
+    "source": "Muted users",
+    "message": "ಮೌನಗೊಳಿಸಿದ ಬಳಕೆದಾರರು"
+  },
+  "navigation_bar.opened_in_classic_interface": {
+    "source": "Posts, accounts, and other specific pages are opened by default in the classic web interface.",
+    "message": "ಪೋಸ್ಟ್‌ಗಳು, ಖಾತೆಗಳು ಮತ್ತು ಇತರ ನಿರ್ದಿಷ್ಟ ಪುಟಗಳು ಪೂರ್ವನಿಯೋಜಿತವಾಗಿ ಮೂಲ ವೆಬ್ ಇಂಟರ್‌ಫೇಸ್‌ನಲ್ಲಿ ತೆರೆಯುತ್ತವೆ."
+  },
+  "navigation_bar.preferences": {
+    "source": "Preferences",
+    "message": "ಆದ್ಯತೆಗಳು"
+  },
+  "navigation_bar.privacy_and_reach": {
+    "source": "Privacy and reach",
+    "message": "ಗೌಪ್ಯತೆ ಮತ್ತು ತಲುಪುವಿಕೆ"
+  },
+  "navigation_bar.search": {
+    "source": "Search",
+    "message": "ಹುಡುಕಿ"
+  },
+  "navigation_bar.search_trends": {
+    "source": "Search / Trending",
+    "message": "ಹುಡುಕಾಟ / ಪ್ರವೃತ್ತಿಗಳು"
+  },
+  "navigation_panel.collapse_followed_tags": {
+    "source": "Collapse followed hashtags menu",
+    "message": "ಹಿಂಬಾಲಿಸುತ್ತಿರುವ ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್‌ಗಳ ಮೆನುವನ್ನು ಕುಗ್ಗಿಸಿ"
+  },
+  "navigation_panel.collapse_lists": {
+    "source": "Collapse list menu",
+    "message": "ಪಟ್ಟಿಗಳ ಮೆನುವನ್ನು ಕುಗ್ಗಿಸಿ"
+  },
+  "navigation_panel.expand_followed_tags": {
+    "source": "Expand followed hashtags menu",
+    "message": "ಹಿಂಬಾಲಿಸುತ್ತಿರುವ ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್‌ಗಳ ಮೆನುವನ್ನು ವಿಸ್ತರಿಸಿ"
+  },
+  "navigation_panel.expand_lists": {
+    "source": "Expand list menu",
+    "message": "ಪಟ್ಟಿಗಳ ಮೆನುವನ್ನು ವಿಸ್ತರಿಸಿ"
+  },
+  "notification.added_to_collection": {
+    "source": "{name} added you to a collection",
+    "message": "{name} ನಿಮ್ಮನ್ನು ಒಂದು ಸಂಗ್ರಹಕ್ಕೆ ಸೇರಿಸಿದ್ದಾರೆ"
+  },
+  "notification.admin.report": {
+    "source": "{name} reported {target}",
+    "message": "{name} ಅವರು {target} ಕುರಿತು ವರದಿ ಮಾಡಿದ್ದಾರೆ"
+  },
+  "notification.admin.report_account": {
+    "source": "{name} reported {count, plural, one {one post} other {# posts}} from {target} for {category}",
+    "message": "{name} ಅವರು {target} ಅವರ {count, plural, one {ಒಂದು ಪೋಸ್ಟ್‌ ಬಗ್ಗೆ} other {# ಪೋಸ್ಟ್‌ಗಳ ಬಗ್ಗೆ}} {category} ಕಾರಣಕ್ಕಾಗಿ ವರದಿ ಮಾಡಿದ್ದಾರೆ"
+  },
+  "notification.admin.report_account_other": {
+    "source": "{name} reported {count, plural, one {one post} other {# posts}} from {target}",
+    "message": "{name} ಅವರು {target} ಅವರ {count, plural, one {ಒಂದು ಪೋಸ್ಟ್‌ ಬಗ್ಗೆ} other {# ಪೋಸ್ಟ್‌ಗಳ ಬಗ್ಗೆ}} ವರದಿ ಮಾಡಿದ್ದಾರೆ"
+  },
+  "notification.admin.report_statuses": {
+    "source": "{name} reported {target} for {category}",
+    "message": "{name} ಅವರು {target} ಬಗ್ಗೆ {category} ಕಾರಣಕ್ಕಾಗಿ ವರದಿ ಮಾಡಿದ್ದಾರೆ"
+  },
+  "notification.admin.report_statuses_other": {
+    "source": "{name} reported {target}",
+    "message": "{name} ಅವರು {target} ಕುರಿತು ವರದಿ ಮಾಡಿದ್ದಾರೆ"
+  },
+  "notification.admin.sign_up": {
+    "source": "{name} signed up",
+    "message": "{name} ನೋಂದಾಯಿಸಿಕೊಂಡಿದ್ದಾರೆ"
+  },
+  "notification.admin.sign_up.name_and_others": {
+    "source": "{name} and {count, plural, one {# other} other {# others}} signed up",
+    "message": "{name} ಮತ್ತು {count, plural, one {ಇನ್ನೊಬ್ಬರು} other {ಇನ್ನೂ # ಜನರು}} ನೋಂದಾಯಿಸಿಕೊಂಡಿದ್ದಾರೆ"
+  },
+  "notification.annual_report.message": {
+    "source": "Your {year} #Wrapstodon awaits! Unveil your year's highlights and memorable moments on Mastodon!",
+    "message": "ನಿಮ್ಮ {year} ರ #Wrapstodon ಸಿದ್ಧವಾಗಿದೆ! ಈ ವರ್ಷ Mastodon ನಲ್ಲಿ ನೀವು ಕಂಡ ಮುಖ್ಯಾಂಶಗಳು ಮತ್ತು ನೆನಪಿನ ಕ್ಷಣಗಳನ್ನು ನೋಡಿ."
+  },
+  "notification.annual_report.view": {
+    "source": "View #Wrapstodon",
+    "message": "#Wrapstodon ವೀಕ್ಷಿಸಿ"
+  },
+  "notification.collection_update": {
+    "source": "{name} edited a collection you’re in",
+    "message": "ನೀವಿರುವ ಸಂಗ್ರಹವೊಂದನ್ನು {name} ಸಂಪಾದಿಸಿದ್ದಾರೆ"
+  },
+  "notification.favourite": {
+    "source": "{name} favorited your post",
+    "message": "{name} ನಿಮ್ಮ ಪೋಸ್ಟ್ ಅನ್ನು ಮೆಚ್ಚಿದ್ದಾರೆ"
+  },
+  "notification.favourite.name_and_others_with_link": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> favorited your post",
+    "message": "{name} ಮತ್ತು <a>{count, plural, one {ಇನ್ನೊಬ್ಬರು} other {ಇನ್ನೂ # ಜನರು}}</a> ನಿಮ್ಮ ಪೋಸ್ಟ್‌ಗೆ ಮೆಚ್ಚುಗೆ ನೀಡಿದ್ದಾರೆ"
+  },
+  "notification.favourite_pm": {
+    "source": "{name} favorited your private mention",
+    "message": "{name} ನಿಮ್ಮ ಖಾಸಗಿ ಪ್ರಸ್ತಾಪಕ್ಕೆ ಮೆಚ್ಚುಗೆ ನೀಡಿದ್ದಾರೆ"
+  },
+  "notification.favourite_pm.name_and_others_with_link": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> favorited your private mention",
+    "message": "{name} ಮತ್ತು <a>{count, plural, one {ಇನ್ನೊಬ್ಬರು} other {ಇನ್ನೂ # ಜನರು}}</a> ನಿಮ್ಮ ಖಾಸಗಿ ಪ್ರಸ್ತಾಪಕ್ಕೆ ಮೆಚ್ಚುಗೆ ನೀಡಿದ್ದಾರೆ"
+  },
+  "notification.follow": {
+    "source": "{name} followed you",
+    "message": "{name} ನಿಮ್ಮನ್ನು ಹಿಂಬಾಲಿಸಲು ಆರಂಭಿಸಿದ್ದಾರೆ"
+  },
+  "notification.follow.name_and_others": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> followed you",
+    "message": "{name} ಮತ್ತು <a>{count, plural, one {ಇನ್ನೊಬ್ಬರು} other {ಇನ್ನೂ # ಜನರು}}</a> ನಿಮ್ಮನ್ನು ಹಿಂಬಾಲಿಸಲು ಆರಂಭಿಸಿದ್ದಾರೆ"
+  },
+  "notification.follow_request": {
+    "source": "{name} has requested to follow you",
+    "message": "{name} ನಿಮ್ಮನ್ನು ಹಿಂಬಾಲಿಸಲು ವಿನಂತಿಸಿದ್ದಾರೆ"
+  },
+  "notification.follow_request.name_and_others": {
+    "source": "{name} and {count, plural, one {# other} other {# others}} has requested to follow you",
+    "message": "{name} ಮತ್ತು {count, plural, one {ಇನ್ನೊಬ್ಬರು} other {ಇನ್ನೂ # ಜನರು}} ನಿಮ್ಮನ್ನು ಹಿಂಬಾಲಿಸಲು ವಿನಂತಿಸಿದ್ದಾರೆ"
+  },
+  "notification.label.mention": {
+    "source": "Mention",
+    "message": "ಪ್ರಸ್ತಾಪಿಸಿ"
+  },
+  "notification.label.private_mention": {
+    "source": "Private mention",
+    "message": "ಖಾಸಗಿ ಪ್ರಸ್ತಾಪ"
+  },
+  "notification.label.private_reply": {
+    "source": "Private reply",
+    "message": "ಖಾಸಗಿ ಪ್ರತ್ಯುತ್ತರ"
+  },
+  "notification.label.quote": {
+    "source": "{name} quoted your post",
+    "message": "{name} ನಿಮ್ಮ ಪೋಸ್ಟ್ ಅನ್ನು ಉಲ್ಲೇಖಿಸಿದ್ದಾರೆ"
+  },
+  "notification.label.reply": {
+    "source": "Reply",
+    "message": "ಪ್ರತ್ಯುತ್ತರಿಸಿ"
+  },
+  "notification.mention": {
+    "source": "Mention",
+    "message": "ಪ್ರಸ್ತಾಪಿಸಿ"
+  },
+  "notification.mentioned_you": {
+    "source": "{name} mentioned you",
+    "message": "{name} ನಿಮ್ಮನ್ನು ಪ್ರಸ್ತಾಪಿಸಿದ್ದಾರೆ"
+  },
+  "notification.moderation-warning.learn_more": {
+    "source": "Learn more",
+    "message": "ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ"
+  },
+  "notification.moderation_warning": {
+    "source": "You have received a moderation warning",
+    "message": "ನಿಮಗೆ ಮಾಡರೇಶನ್ ಎಚ್ಚರಿಕೆ ಬಂದಿದೆ"
+  },
+  "notification.moderation_warning.action_delete_statuses": {
+    "source": "Some of your posts have been removed.",
+    "message": "ನಿಮ್ಮ ಕೆಲವು ಪೋಸ್ಟ್‌ಗಳನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ."
+  },
+  "notification.moderation_warning.action_disable": {
+    "source": "Your account has been disabled.",
+    "message": "ನಿಮ್ಮ ಖಾತೆಯನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ."
+  },
+  "notification.moderation_warning.action_mark_statuses_as_sensitive": {
+    "source": "Some of your posts have been marked as sensitive.",
+    "message": "ನಿಮ್ಮ ಕೆಲವು ಪೋಸ್ಟ್‌ಗಳನ್ನು ಸೂಕ್ಷ್ಮವೆಂದು ಗುರುತಿಸಲಾಗಿದೆ."
+  },
+  "notification.moderation_warning.action_none": {
+    "source": "Your account has received a moderation warning.",
+    "message": "ನಿಮ್ಮ ಖಾತೆಗೆ ಮಾಡರೇಶನ್ ಎಚ್ಚರಿಕೆ ಬಂದಿದೆ."
+  },
+  "notification.moderation_warning.action_sensitive": {
+    "source": "Your posts will be marked as sensitive from now on.",
+    "message": "ಇನ್ನು ಮುಂದೆ ನಿಮ್ಮ ಪೋಸ್ಟ್‌ಗಳನ್ನು ಸೂಕ್ಷ್ಮವೆಂದು ಗುರುತಿಸಲಾಗುತ್ತದೆ."
+  },
+  "notification.moderation_warning.action_silence": {
+    "source": "Your account has been limited.",
+    "message": "ನಿಮ್ಮ ಖಾತೆಯನ್ನು ಮಿತಿಗೊಳಿಸಲಾಗಿದೆ."
+  },
+  "notification.moderation_warning.action_suspend": {
+    "source": "Your account has been suspended.",
+    "message": "ನಿಮ್ಮ ಖಾತೆಯನ್ನು ಅಮಾನತುಗೊಳಿಸಲಾಗಿದೆ."
+  },
+  "notification.own_poll": {
+    "source": "Your poll has ended",
+    "message": "ನಿಮ್ಮ ಸಮೀಕ್ಷೆ ಮುಕ್ತಾಯಗೊಂಡಿದೆ"
+  },
+  "notification.poll": {
+    "source": "A poll you voted in has ended",
+    "message": "ನೀವು ಮತ ನೀಡಿದ ಸಮೀಕ್ಷೆ ಮುಕ್ತಾಯಗೊಂಡಿದೆ"
+  },
+  "notification.quoted_update": {
+    "source": "{name} edited a post you have quoted",
+    "message": "ನೀವು ಉಲ್ಲೇಖಿಸಿದ ಪೋಸ್ಟ್ ಒಂದನ್ನು {name} ಸಂಪಾದಿಸಿದ್ದಾರೆ"
+  },
+  "notification.reblog.name_and_others_with_link": {
+    "source": "{name} and <a>{count, plural, one {# other} other {# others}}</a> boosted your post",
+    "message": "{name} ಮತ್ತು <a>{count, plural, one {ಇನ್ನೊಬ್ಬರು} other {ಇನ್ನೂ # ಜನರು}}</a> ನಿಮ್ಮ ಪೋಸ್ಟ್ ಅನ್ನು ಮರುಹಂಚಿಕೊಂಡಿದ್ದಾರೆ"
+  },
+  "notification.relationships_severance_event": {
+    "source": "Lost connections with {name}",
+    "message": "{name} ಅವರೊಂದಿಗಿನ ಸಂಪರ್ಕ ಕಡಿತಗೊಂಡಿದೆ"
+  },
+  "notification.relationships_severance_event.account_suspension": {
+    "source": "An admin from {from} has suspended {target}, which means you can no longer receive updates from them or interact with them.",
+    "message": "{from} ಕಡೆಯ ನಿರ್ವಾಹಕರು {target} ಅನ್ನು ಅಮಾನತುಗೊಳಿಸಿದ್ದಾರೆ. ಇನ್ನು ಮುಂದೆ ಅಲ್ಲಿಂದ ನವೀಕರಣಗಳನ್ನು ಪಡೆಯಲು ಅಥವಾ ಸಂವಹನ ನಡೆಸಲು ನಿಮಗೆ ಸಾಧ್ಯವಿಲ್ಲ."
+  },
+  "notification.relationships_severance_event.domain_block": {
+    "source": "An admin from {from} has blocked {target}, including {followersCount} of your followers and {followingCount, plural, one {# account} other {# accounts}} you follow.",
+    "message": "{from} ಕಡೆಯ ನಿರ್ವಾಹಕರು {target} ಅನ್ನು ನಿರ್ಬಂಧಿಸಿದ್ದಾರೆ. ಇದರಿಂದ ನಿಮ್ಮ {followersCount} ಹಿಂಬಾಲಕರು ಮತ್ತು ನೀವು ಹಿಂಬಾಲಿಸುವ {followingCount, plural, one {# ಖಾತೆ} other {# ಖಾತೆಗಳು}} ನಿರ್ಬಂಧಕ್ಕೊಳಪಟ್ಟಿವೆ."
+  },
+  "notification.relationships_severance_event.learn_more": {
+    "source": "Learn more",
+    "message": "ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ"
+  },
+  "notification.relationships_severance_event.user_domain_block": {
+    "source": "You have blocked {target}, removing {followersCount} of your followers and {followingCount, plural, one {# account} other {# accounts}} you follow.",
+    "message": "ನೀವು {target} ಅನ್ನು ನಿರ್ಬಂಧಿಸಿದ್ದೀರಿ. ಇದರಿಂದ ನಿಮ್ಮ {followersCount} ಹಿಂಬಾಲಕರು ಮತ್ತು ನೀವು ಹಿಂಬಾಲಿಸುವ {followingCount, plural, one {# ಖಾತೆ} other {# ಖಾತೆಗಳು}} ನಿಮ್ಮ ಸಂಪರ್ಕಗಳಿಂದ ತೆಗೆದುಹಾಕಲ್ಪಟ್ಟಿವೆ."
+  },
+  "notification.status": {
+    "source": "{name} just posted",
+    "message": "{name} ಈಗಷ್ಟೇ ಪೋಸ್ಟ್ ಮಾಡಿದ್ದಾರೆ"
+  },
+  "notification.update": {
+    "source": "{name} edited a post",
+    "message": "{name} ಒಂದು ಪೋಸ್ಟ್ ಅನ್ನು ಸಂಪಾದಿಸಿದ್ದಾರೆ"
+  },
+  "notification_requests.accept": {
+    "source": "Accept",
+    "message": "ಒಪ್ಪಿಕೊಳ್ಳಿ"
+  },
+  "notification_requests.accept_multiple": {
+    "source": "{count, plural, one {Accept # request…} other {Accept # requests…}}",
+    "message": "{count, plural, one {# ವಿನಂತಿಯನ್ನು ಒಪ್ಪಿಕೊಳ್ಳಿ…} other {# ವಿನಂತಿಗಳನ್ನು ಒಪ್ಪಿಕೊಳ್ಳಿ…}}"
+  },
+  "notification_requests.confirm_accept_multiple.button": {
+    "source": "{count, plural, one {Accept request} other {Accept requests}}",
+    "message": "{count, plural, one {ವಿನಂತಿಯನ್ನು ಒಪ್ಪಿಕೊಳ್ಳಿ} other {ವಿನಂತಿಗಳನ್ನು ಒಪ್ಪಿಕೊಳ್ಳಿ}}"
+  },
+  "notification_requests.confirm_accept_multiple.message": {
+    "source": "You are about to accept {count, plural, one {one notification request} other {# notification requests}}. Are you sure you want to proceed?",
+    "message": "ನೀವು {count, plural, one {ಒಂದು ಸೂಚನೆ ವಿನಂತಿಯನ್ನು} other {# ಸೂಚನೆ ವಿನಂತಿಗಳನ್ನು}} ಒಪ್ಪಿಕೊಳ್ಳಲಿದ್ದೀರಿ. ಮುಂದುವರಿಯಲು ಬಯಸುವಿರಾ?"
+  },
+  "notification_requests.confirm_accept_multiple.title": {
+    "source": "Accept notification requests?",
+    "message": "ಸೂಚನೆ ವಿನಂತಿಗಳನ್ನು ಒಪ್ಪಿಕೊಳ್ಳಬೇಕೇ?"
+  },
+  "notification_requests.confirm_dismiss_multiple.button": {
+    "source": "{count, plural, one {Dismiss request} other {Dismiss requests}}",
+    "message": "{count, plural, one {ವಿನಂತಿಯನ್ನು ವಜಾಗೊಳಿಸಿ} other {ವಿನಂತಿಗಳನ್ನು ವಜಾಗೊಳಿಸಿ}}"
+  },
+  "notification_requests.confirm_dismiss_multiple.message": {
+    "source": "You are about to dismiss {count, plural, one {one notification request} other {# notification requests}}. You won't be able to easily access {count, plural, one {it} other {them}} again. Are you sure you want to proceed?",
+    "message": "ನೀವು {count, plural, one {ಒಂದು ಸೂಚನೆ ವಿನಂತಿಯನ್ನು} other {# ಸೂಚನೆ ವಿನಂತಿಗಳನ್ನು}} ವಜಾಗೊಳಿಸಲಿದ್ದೀರಿ. {count, plural, one {ಅದನ್ನು} other {ಅವುಗಳನ್ನು}} ಮತ್ತೊಮ್ಮೆ ಸುಲಭವಾಗಿ ತೆರೆಯಲು ಸಾಧ್ಯವಾಗುವುದಿಲ್ಲ. ಮುಂದುವರಿಯಲು ಬಯಸುವಿರಾ?"
+  },
+  "notification_requests.confirm_dismiss_multiple.title": {
+    "source": "Dismiss notification requests?",
+    "message": "ಸೂಚನೆ ವಿನಂತಿಗಳನ್ನು ವಜಾಗೊಳಿಸಬೇಕೇ?"
+  },
+  "notification_requests.dismiss": {
+    "source": "Dismiss",
+    "message": "ಮುಚ್ಚಿ"
+  },
+  "notification_requests.dismiss_multiple": {
+    "source": "{count, plural, one {Dismiss # request…} other {Dismiss # requests…}}",
+    "message": "{count, plural, one {# ವಿನಂತಿಯನ್ನು ವಜಾಗೊಳಿಸಿ…} other {# ವಿನಂತಿಗಳನ್ನು ವಜಾಗೊಳಿಸಿ…}}"
+  },
+  "notification_requests.edit_selection": {
+    "source": "Edit",
+    "message": "ಸಂಪಾದಿಸಿ"
+  },
+  "notification_requests.exit_selection": {
+    "source": "Done",
+    "message": "ಮುಗಿದಿದೆ"
+  },
+  "notification_requests.explainer_for_limited_account": {
+    "source": "Notifications from this account have been filtered because the account has been limited by a moderator.",
+    "message": "ಮಾಡರೇಟರ್ ಈ ಖಾತೆಯನ್ನು ಮಿತಿಗೊಳಿಸಿರುವುದರಿಂದ ಅದರ ಸೂಚನೆಗಳನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಲಾಗಿದೆ."
+  },
+  "notification_requests.explainer_for_limited_remote_account": {
+    "source": "Notifications from this account have been filtered because the account or its server has been limited by a moderator.",
+    "message": "ಮಾಡರೇಟರ್ ಈ ಖಾತೆ ಅಥವಾ ಅದರ ಸರ್ವರ್ ಅನ್ನು ಮಿತಿಗೊಳಿಸಿರುವುದರಿಂದ ಅದರ ಸೂಚನೆಗಳನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಲಾಗಿದೆ."
+  },
+  "notification_requests.maximize": {
+    "source": "Maximize",
+    "message": "ಹಿಗ್ಗಿಸಿ"
+  },
+  "notification_requests.minimize_banner": {
+    "source": "Minimize filtered notifications banner",
+    "message": "ಫಿಲ್ಟರ್ ಮಾಡಿದ ಸೂಚನೆಗಳ ಬ್ಯಾನರ್ ಅನ್ನು ಕುಗ್ಗಿಸಿ"
+  },
+  "notification_requests.notifications_from": {
+    "source": "Notifications from {name}",
+    "message": "{name} ಅವರಿಂದ ಬಂದ ಸೂಚನೆಗಳು"
+  },
+  "notification_requests.title": {
+    "source": "Filtered notifications",
+    "message": "ಫಿಲ್ಟರ್ ಮಾಡಿದ ಸೂಚನೆಗಳು"
+  },
+  "notification_requests.view": {
+    "source": "View notifications",
+    "message": "ಸೂಚನೆಗಳನ್ನು ವೀಕ್ಷಿಸಿ"
+  },
+  "notifications.clear": {
+    "source": "Clear notifications",
+    "message": "ಸೂಚನೆಗಳನ್ನು ತೆರವುಗೊಳಿಸಿ"
+  },
+  "notifications.clear_confirmation": {
+    "source": "Are you sure you want to permanently clear all your notifications?",
+    "message": "ನಿಮ್ಮ ಎಲ್ಲ ಸೂಚನೆಗಳನ್ನು ಶಾಶ್ವತವಾಗಿ ತೆರವುಗೊಳಿಸಲು ಬಯಸುವಿರಾ?"
+  },
+  "notifications.clear_title": {
+    "source": "Clear notifications?",
+    "message": "ಸೂಚನೆಗಳನ್ನು ತೆರವುಗೊಳಿಸಬೇಕೇ?"
+  },
+  "notifications.column_settings.admin.report": {
+    "source": "New reports:",
+    "message": "ಹೊಸ ವರದಿಗಳು:"
+  },
+  "notifications.column_settings.admin.sign_up": {
+    "source": "New sign-ups:",
+    "message": "ಹೊಸ ನೋಂದಣಿಗಳು:"
+  },
+  "notifications.column_settings.alert": {
+    "source": "Desktop notifications",
+    "message": "ಡೆಸ್ಕ್‌ಟಾಪ್ ಸೂಚನೆಗಳು"
+  },
+  "notifications.column_settings.collections": {
+    "source": "Collections:",
+    "message": "ಸಂಗ್ರಹಗಳು:"
+  },
+  "notifications.column_settings.favourite": {
+    "source": "Favorites:",
+    "message": "ಮೆಚ್ಚುಗೆಗಳು:"
+  },
+  "notifications.column_settings.filter_bar.advanced": {
+    "source": "Display all categories",
+    "message": "ಎಲ್ಲ ವರ್ಗಗಳನ್ನು ತೋರಿಸಿ"
+  },
+  "notifications.column_settings.filter_bar.category": {
+    "source": "Quick filter bar",
+    "message": "ತ್ವರಿತ ಫಿಲ್ಟರ್ ಪಟ್ಟಿ"
+  },
+  "notifications.column_settings.follow": {
+    "source": "New followers:",
+    "message": "ಹೊಸ ಹಿಂಬಾಲಕರು:"
+  },
+  "notifications.column_settings.follow_request": {
+    "source": "New follow requests:",
+    "message": "ಹೊಸ ಹಿಂಬಾಲಿಸುವ ವಿನಂತಿಗಳು:"
+  },
+  "notifications.column_settings.group": {
+    "source": "Group",
+    "message": "ಗುಂಪು"
+  },
+  "notifications.column_settings.mention": {
+    "source": "Mentions:",
+    "message": "ಪ್ರಸ್ತಾಪಗಳು:"
+  },
+  "notifications.column_settings.poll": {
+    "source": "Poll results:",
+    "message": "ಸಮೀಕ್ಷೆಯ ಫಲಿತಾಂಶಗಳು:"
+  },
+  "notifications.column_settings.push": {
+    "source": "Push notifications",
+    "message": "ಪುಶ್ ಸೂಚನೆಗಳು"
+  },
+  "notifications.column_settings.quote": {
+    "source": "Quotes:",
+    "message": "ಉಲ್ಲೇಖಗಳು:"
+  },
+  "notifications.column_settings.reblog": {
+    "source": "Boosts:",
+    "message": "ಮರುಹಂಚಿಕೆಗಳು:"
+  },
+  "notifications.column_settings.show": {
+    "source": "Show in column",
+    "message": "ಕಾಲಮ್‌ನಲ್ಲಿ ತೋರಿಸಿ"
+  },
+  "notifications.column_settings.sound": {
+    "source": "Play sound",
+    "message": "ಧ್ವನಿ ಪ್ಲೇ ಮಾಡಿ"
+  },
+  "notifications.column_settings.unread_notifications.category": {
+    "source": "Unread notifications",
+    "message": "ಓದದ ಸೂಚನೆಗಳು"
+  },
+  "notifications.column_settings.unread_notifications.highlight": {
+    "source": "Highlight unread notifications",
+    "message": "ಓದದ ಸೂಚನೆಗಳನ್ನು ಎತ್ತಿ ತೋರಿಸಿ"
+  },
+  "notifications.column_settings.update": {
+    "source": "Edits:",
+    "message": "ಸಂಪಾದನೆಗಳು:"
+  },
+  "notifications.filter.all": {
+    "source": "All",
+    "message": "ಎಲ್ಲವೂ"
+  },
+  "notifications.filter.boosts": {
+    "source": "Boosts",
+    "message": "ಮರುಹಂಚಿಕೆಗಳು"
+  },
+  "notifications.filter.collections": {
+    "source": "Collections",
+    "message": "ಸಂಗ್ರಹಗಳು"
+  },
+  "notifications.filter.favourites": {
+    "source": "Favorites",
+    "message": "ಮೆಚ್ಚಿನ ಪೋಸ್ಟ್‌ಗಳು"
+  },
+  "notifications.filter.follows": {
+    "source": "Follows",
+    "message": "ಹಿಂಬಾಲಿಸುವಿಕೆ"
+  },
+  "notifications.filter.mentions": {
+    "source": "Mentions",
+    "message": "ಪ್ರಸ್ತಾಪಗಳು"
+  },
+  "notifications.filter.polls": {
+    "source": "Poll results",
+    "message": "ಸಮೀಕ್ಷೆಯ ಫಲಿತಾಂಶಗಳು"
+  },
+  "notifications.filter.statuses": {
+    "source": "Updates from people you follow",
+    "message": "ನೀವು ಹಿಂಬಾಲಿಸುವವರ ನವೀಕರಣಗಳು"
+  },
+  "notifications.grant_permission": {
+    "source": "Grant permission.",
+    "message": "ಅನುಮತಿ ನೀಡಿ."
+  },
+  "notifications.group": {
+    "source": "{count} notifications",
+    "message": "{count} ಸೂಚನೆಗಳು"
+  },
+  "notifications.mark_as_read": {
+    "source": "Mark every notification as read",
+    "message": "ಎಲ್ಲ ಸೂಚನೆಗಳನ್ನು ಓದಲಾಗಿದೆ ಎಂದು ಗುರುತಿಸಿ"
+  },
+  "notifications.permission_denied": {
+    "source": "Desktop notifications are unavailable due to previously denied browser permissions request",
+    "message": "ಬ್ರೌಸರ್‌ನ ಅನುಮತಿ ವಿನಂತಿಯನ್ನು ಈ ಹಿಂದೆ ನಿರಾಕರಿಸಿದ್ದರಿಂದ ಡೆಸ್ಕ್‌ಟಾಪ್ ಸೂಚನೆಗಳು ಲಭ್ಯವಿಲ್ಲ"
+  },
+  "notifications.permission_denied_alert": {
+    "source": "Desktop notifications can't be enabled, as browser permission has been denied before",
+    "message": "ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಅನುಮತಿಯನ್ನು ಈ ಹಿಂದೆ ನಿರಾಕರಿಸಿದ್ದರಿಂದ ಡೆಸ್ಕ್‌ಟಾಪ್ ಸೂಚನೆಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ"
+  },
+  "notifications.permission_required": {
+    "source": "Desktop notifications are unavailable because the required permission has not been granted.",
+    "message": "ಅಗತ್ಯ ಅನುಮತಿ ನೀಡಿಲ್ಲದ ಕಾರಣ ಡೆಸ್ಕ್‌ಟಾಪ್ ಸೂಚನೆಗಳು ಲಭ್ಯವಿಲ್ಲ."
+  },
+  "notifications.policy.accept": {
+    "source": "Accept",
+    "message": "ಒಪ್ಪಿಕೊಳ್ಳಿ"
+  },
+  "notifications.policy.accept_hint": {
+    "source": "Show in notifications",
+    "message": "ಸೂಚನೆಗಳಲ್ಲಿ ತೋರಿಸಿ"
+  },
+  "notifications.policy.drop": {
+    "source": "Ignore",
+    "message": "ಕಡೆಗಣಿಸಿ"
+  },
+  "notifications.policy.drop_hint": {
+    "source": "Send to the void, never to be seen again",
+    "message": "ಮತ್ತೆ ಕಾಣದಂತೆ ತೆಗೆದುಹಾಕಿ"
+  },
+  "notifications.policy.filter": {
+    "source": "Filter",
+    "message": "ಫಿಲ್ಟರ್ ಮಾಡಿ"
+  },
+  "notifications.policy.filter_bots_hint": {
+    "source": "Accounts marked as automated",
+    "message": "ಸ್ವಯಂಚಾಲಿತವೆಂದು ಗುರುತಿಸಿದ ಖಾತೆಗಳು"
+  },
+  "notifications.policy.filter_bots_title": {
+    "source": "Bots",
+    "message": "ಬಾಟ್‌ಗಳು"
+  },
+  "notifications.policy.filter_hint": {
+    "source": "Send to filtered notifications inbox",
+    "message": "ಫಿಲ್ಟರ್ ಮಾಡಿದ ಸೂಚನೆಗಳ ಇನ್‌ಬಾಕ್ಸ್‌ಗೆ ಕಳುಹಿಸಿ"
+  },
+  "notifications.policy.filter_limited_accounts_hint": {
+    "source": "Limited by server moderators",
+    "message": "ಸರ್ವರ್ ಮಾಡರೇಟರ್‌ಗಳು ಮಿತಿಗೊಳಿಸಿದ ಖಾತೆಗಳು"
+  },
+  "notifications.policy.filter_limited_accounts_title": {
+    "source": "Moderated accounts",
+    "message": "ಮಾಡರೇಶನ್ ಕ್ರಮಕ್ಕೊಳಪಟ್ಟ ಖಾತೆಗಳು"
+  },
+  "notifications.policy.filter_new_accounts.hint": {
+    "source": "Created within the past {days, plural, one {one day} other {# days}}",
+    "message": "ಕಳೆದ {days, plural, one {ಒಂದು ದಿನದಲ್ಲಿ} other {# ದಿನಗಳಲ್ಲಿ}} ರಚಿಸಿದ ಖಾತೆಗಳು"
+  },
+  "notifications.policy.filter_new_accounts_title": {
+    "source": "New accounts",
+    "message": "ಹೊಸ ಖಾತೆಗಳು"
+  },
+  "notifications.policy.filter_not_followers_hint": {
+    "source": "Including people who have been following you fewer than {days, plural, one {one day} other {# days}}",
+    "message": "ನಿಮ್ಮನ್ನು {days, plural, one {ಒಂದು ದಿನಕ್ಕಿಂತ} other {# ದಿನಗಳಿಗಿಂತ}} ಕಡಿಮೆ ಅವಧಿಯಿಂದ ಹಿಂಬಾಲಿಸುತ್ತಿರುವವರೂ ಸೇರಿದ್ದಾರೆ"
+  },
+  "notifications.policy.filter_not_followers_title": {
+    "source": "People not following you",
+    "message": "ನಿಮ್ಮನ್ನು ಹಿಂಬಾಲಿಸದವರು"
+  },
+  "notifications.policy.filter_not_following_hint": {
+    "source": "Until you manually approve them",
+    "message": "ನೀವು ಸ್ವತಃ ಅನುಮೋದಿಸುವವರೆಗೆ"
+  },
+  "notifications.policy.filter_not_following_title": {
+    "source": "People you don't follow",
+    "message": "ನೀವು ಹಿಂಬಾಲಿಸದವರು"
+  },
+  "notifications.policy.filter_private_mentions_hint": {
+    "source": "Filtered unless it's in reply to your own mention or if you follow the sender",
+    "message": "ನಿಮ್ಮ ಪ್ರಸ್ತಾಪಕ್ಕೆ ನೀಡಿದ ಪ್ರತ್ಯುತ್ತರ ಮತ್ತು ನೀವು ಹಿಂಬಾಲಿಸುವವರು ಕಳುಹಿಸಿದ ಪ್ರಸ್ತಾಪ ಹೊರತುಪಡಿಸಿ ಉಳಿದವುಗಳನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಲಾಗುತ್ತದೆ"
+  },
+  "notifications.policy.filter_private_mentions_title": {
+    "source": "Unsolicited private mentions",
+    "message": "ಕೇಳದೆಯೇ ಬಂದ ಖಾಸಗಿ ಪ್ರಸ್ತಾಪಗಳು"
+  },
+  "notifications.policy.title": {
+    "source": "Manage notifications from…",
+    "message": "ಇವರಿಂದ ಬರುವ ಸೂಚನೆಗಳನ್ನು ನಿರ್ವಹಿಸಿ…"
+  },
+  "notifications_permission_banner.enable": {
+    "source": "Enable desktop notifications",
+    "message": "ಡೆಸ್ಕ್‌ಟಾಪ್ ಸೂಚನೆಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ"
+  },
+  "notifications_permission_banner.how_to_control": {
+    "source": "To receive notifications when Mastodon isn't open, enable desktop notifications. You can control precisely which types of interactions generate desktop notifications through the {icon} button above once they're enabled.",
+    "message": "Mastodon ತೆರೆದಿಲ್ಲದಾಗ ಸೂಚನೆಗಳನ್ನು ಪಡೆಯಲು ಡೆಸ್ಕ್‌ಟಾಪ್ ಸೂಚನೆಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ. ಸಕ್ರಿಯಗೊಳಿಸಿದ ನಂತರ ಮೇಲಿನ {icon} ಗುಂಡಿ ಬಳಸಿ ಯಾವ ಬಗೆಯ ಸಂವಹನಗಳಿಗೆ ಡೆಸ್ಕ್‌ಟಾಪ್ ಸೂಚನೆಗಳು ಬರಬೇಕು ಎಂದು ನಿರ್ಧರಿಸಬಹುದು."
+  },
+  "notifications_permission_banner.title": {
+    "source": "Never miss a thing",
+    "message": "ಯಾವುದೇ ಸೂಚನೆ ತಪ್ಪಿಸಿಕೊಳ್ಳಬೇಡಿ"
+  },
+  "onboarding.follows.back": {
+    "source": "Back",
+    "message": "ಹಿಂದೆ"
+  },
+  "onboarding.follows.empty": {
+    "source": "Unfortunately, no results can be shown right now. You can try using search or browsing the explore page to find people to follow, or try again later.",
+    "message": "ಸದ್ಯಕ್ಕೆ ಫಲಿತಾಂಶಗಳನ್ನು ತೋರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ಹಿಂಬಾಲಿಸಲು ಜನರನ್ನು ಹುಡುಕಲು ಹುಡುಕಾಟ ಅಥವಾ ಅನ್ವೇಷಣೆ ಪುಟವನ್ನು ಬಳಸಿ, ಇಲ್ಲವೇ ನಂತರ ಪ್ರಯತ್ನಿಸಿ."
+  },
+  "onboarding.follows.next": {
+    "source": "Next: Setup your profile",
+    "message": "ಮುಂದೆ: ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಸಿದ್ಧಪಡಿಸಿ"
+  },
+  "onboarding.follows.search": {
+    "source": "Search",
+    "message": "ಹುಡುಕಿ"
+  },
+  "onboarding.follows.title": {
+    "source": "Follow people to get started",
+    "message": "ಪ್ರಾರಂಭಿಸಲು ಜನರನ್ನು ಹಿಂಬಾಲಿಸಿ"
+  },
+  "onboarding.profile.discoverable": {
+    "source": "Make my profile discoverable",
+    "message": "ಇತರರಿಗೆ ನನ್ನ ಪ್ರೊಫೈಲ್ ಹುಡುಕಲು ಅವಕಾಶ ನೀಡಿ"
+  },
+  "onboarding.profile.discoverable_hint": {
+    "source": "When you opt in to discoverability on Mastodon, your posts may appear in search results and trending, and your profile may be suggested to people with similar interests to you.",
+    "message": "Mastodon ನಲ್ಲಿ ನಿಮ್ಮನ್ನು ಅನ್ವೇಷಿಸಲು ಅನುಮತಿ ನೀಡಿದರೆ, ನಿಮ್ಮ ಪೋಸ್ಟ್‌ಗಳು ಹುಡುಕಾಟದ ಫಲಿತಾಂಶಗಳು ಮತ್ತು ಪ್ರವೃತ್ತಿಗಳಲ್ಲಿ ಕಾಣಬಹುದು. ನಿಮ್ಮಂತೆಯೇ ಆಸಕ್ತಿ ಇರುವವರಿಗೆ ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಅನ್ನು ಶಿಫಾರಸು ಮಾಡಬಹುದು."
+  },
+  "onboarding.profile.display_name": {
+    "source": "Display name",
+    "message": "ಕಾಣಿಸುವ ಹೆಸರು"
+  },
+  "onboarding.profile.display_name_hint": {
+    "source": "Your full name or your fun name…",
+    "message": "ನಿಮ್ಮ ಪೂರ್ಣ ಹೆಸರು ಅಥವಾ ನಿಮ್ಮ ಅಡ್ಡಹೆಸರು…"
+  },
+  "onboarding.profile.finish": {
+    "source": "Finish",
+    "message": "ಮುಗಿಸಿ"
+  },
+  "onboarding.profile.note": {
+    "source": "Bio",
+    "message": "ವೈಯಕ್ತಿಕ ಪರಿಚಯ"
+  },
+  "onboarding.profile.note_hint": {
+    "source": "You can @mention other people or #hashtags…",
+    "message": "ಇತರರನ್ನು @ ಚಿಹ್ನೆಯಿಂದ ಪ್ರಸ್ತಾಪಿಸಬಹುದು ಅಥವಾ #ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್‌ಗಳನ್ನು ಬಳಸಬಹುದು…"
+  },
+  "onboarding.profile.title": {
+    "source": "Profile setup",
+    "message": "ಪ್ರೊಫೈಲ್ ಸಿದ್ಧಪಡಿಸಿ"
+  },
+  "onboarding.profile.upload_avatar": {
+    "source": "Upload profile picture",
+    "message": "ಪ್ರೊಫೈಲ್ ಚಿತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ"
+  },
+  "onboarding.profile.upload_header": {
+    "source": "Upload profile header",
+    "message": "ಪ್ರೊಫೈಲ್ ಮುಖಪುಟ ಚಿತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ"
+  },
+  "password_confirmation.exceeds_maxlength": {
+    "source": "Password confirmation exceeds the maximum password length",
+    "message": "ದೃಢೀಕರಣದ ಪಾಸ್‌ವರ್ಡ್ ಗರಿಷ್ಠ ಉದ್ದವನ್ನು ಮೀರಿದೆ"
+  },
+  "password_confirmation.mismatching": {
+    "source": "Password confirmation does not match",
+    "message": "ದೃಢೀಕರಣದ ಪಾಸ್‌ವರ್ಡ್ ಹೊಂದುವುದಿಲ್ಲ"
+  },
+  "picture_in_picture.restore": {
+    "source": "Put it back",
+    "message": "ಹಿಂದಿನ ಸ್ಥಳಕ್ಕೆ ಮರಳಿಸಿ"
+  },
+  "poll.closed": {
+    "source": "Closed",
+    "message": "ಮುಕ್ತಾಯಗೊಂಡಿದೆ"
+  },
+  "poll.refresh": {
+    "source": "Refresh",
+    "message": "ರಿಫ್ರೆಶ್ ಮಾಡಿ"
+  },
+  "poll.reveal": {
+    "source": "See results",
+    "message": "ಫಲಿತಾಂಶಗಳನ್ನು ನೋಡಿ"
+  },
+  "poll.total_people": {
+    "source": "{count, plural, one {# person} other {# people}}",
+    "message": "{count, plural, one {# ವ್ಯಕ್ತಿ} other {# ಜನರು}}"
+  },
+  "poll.total_votes": {
+    "source": "{count, plural, one {# vote} other {# votes}}",
+    "message": "{count, plural, one {# ಮತ} other {# ಮತಗಳು}}"
+  },
+  "poll.vote": {
+    "source": "Vote",
+    "message": "ಮತ ನೀಡಿ"
+  },
+  "poll.voted": {
+    "source": "You voted for this answer",
+    "message": "ನೀವು ಈ ಉತ್ತರಕ್ಕೆ ಮತ ನೀಡಿದ್ದೀರಿ"
+  },
+  "poll.votes": {
+    "source": "{votes, plural, one {# vote} other {# votes}}",
+    "message": "{votes, plural, one {# ಮತ} other {# ಮತಗಳು}}"
+  },
+  "poll_button.add_poll": {
+    "source": "Add a poll",
+    "message": "ಸಮೀಕ್ಷೆ ಸೇರಿಸಿ"
+  },
+  "poll_button.remove_poll": {
+    "source": "Remove poll",
+    "message": "ಸಮೀಕ್ಷೆ ತೆಗೆದುಹಾಕಿ"
+  },
+  "privacy.direct.long": {
+    "source": "Everyone mentioned in the post",
+    "message": "ಪೋಸ್ಟ್‌ನಲ್ಲಿ ಪ್ರಸ್ತಾಪಿಸಿದ ಎಲ್ಲರೂ"
+  },
+  "privacy.direct.short": {
+    "source": "Private mention",
+    "message": "ಖಾಸಗಿ ಪ್ರಸ್ತಾಪ"
+  },
+  "privacy.private.long": {
+    "source": "Only your followers",
+    "message": "ನಿಮ್ಮ ಹಿಂಬಾಲಕರು ಮಾತ್ರ"
+  },
+  "privacy.private.short": {
+    "source": "Followers",
+    "message": "ಹಿಂಬಾಲಕರು"
+  },
+  "privacy.public.long": {
+    "source": "Anyone on and off Mastodon",
+    "message": "Mastodon ಒಳಗೆ ಮತ್ತು ಹೊರಗೆ ಯಾರಾದರೂ"
+  },
+  "privacy.public.short": {
+    "source": "Public",
+    "message": "ಸಾರ್ವಜನಿಕ"
+  },
+  "privacy.quote.anyone": {
+    "source": "{visibility}, quotes allowed",
+    "message": "{visibility}, ಉಲ್ಲೇಖಿಸಲು ಅವಕಾಶವಿದೆ"
+  },
+  "privacy.quote.disabled": {
+    "source": "{visibility}, quotes disabled",
+    "message": "{visibility}, ಉಲ್ಲೇಖಿಸಲು ಅವಕಾಶವಿಲ್ಲ"
+  },
+  "privacy.quote.limited": {
+    "source": "{visibility}, quotes limited",
+    "message": "{visibility}, ಸೀಮಿತ ಉಲ್ಲೇಖಗಳು"
+  },
+  "privacy.unlisted.additional": {
+    "source": "This behaves exactly like public, except the post will not appear in live feeds or hashtags, explore, or Mastodon search, even if you are opted-in account-wide.",
+    "message": "ಇದು ಸಾರ್ವಜನಿಕ ಪೋಸ್ಟ್‌ನಂತೆಯೇ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ. ಆದರೆ ಖಾತೆಯ ಮಟ್ಟದಲ್ಲಿ ನೀವು ಸಮ್ಮತಿಸಿದ್ದರೂ ಈ ಪೋಸ್ಟ್ ನೇರ ಫೀಡ್‌ಗಳು, ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್‌ಗಳು, ಅನ್ವೇಷಣೆ ಅಥವಾ Mastodon ಹುಡುಕಾಟದಲ್ಲಿ ಕಾಣುವುದಿಲ್ಲ."
+  },
+  "privacy.unlisted.long": {
+    "source": "Hidden from Mastodon search results, trending, and public timelines",
+    "message": "Mastodon ಹುಡುಕಾಟದ ಫಲಿತಾಂಶಗಳು, ಪ್ರವೃತ್ತಿಗಳು ಮತ್ತು ಸಾರ್ವಜನಿಕ ಕಾಲಕ್ರಮಗಳಲ್ಲಿ ಮರೆಮಾಡಲಾಗುತ್ತದೆ"
+  },
+  "privacy.unlisted.short": {
+    "source": "Quiet public",
+    "message": "ಸೀಮಿತ ಪ್ರಸಾರದ ಸಾರ್ವಜನಿಕ ಪೋಸ್ಟ್"
+  },
+  "privacy_policy.last_updated": {
+    "source": "Last updated {date}",
+    "message": "ಕೊನೆಯದಾಗಿ {date} ರಂದು ನವೀಕರಿಸಲಾಗಿದೆ"
+  },
+  "privacy_policy.title": {
+    "source": "Privacy Policy",
+    "message": "ಗೌಪ್ಯತಾ ನೀತಿ"
+  },
+  "quote_error.edit": {
+    "source": "Quotes cannot be added when editing a post.",
+    "message": "ಪೋಸ್ಟ್ ಸಂಪಾದಿಸುವಾಗ ಉಲ್ಲೇಖಗಳನ್ನು ಸೇರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ."
+  },
+  "quote_error.poll": {
+    "source": "Quoting is not allowed with polls.",
+    "message": "ಸಮೀಕ್ಷೆಯಿರುವ ಪೋಸ್ಟ್‌ನಲ್ಲಿ ಉಲ್ಲೇಖಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ."
+  },
+  "quote_error.private_mentions": {
+    "source": "Quoting is not allowed with direct mentions.",
+    "message": "ಖಾಸಗಿ ಪ್ರಸ್ತಾಪಗಳಿರುವ ಪೋಸ್ಟ್‌ನಲ್ಲಿ ಉಲ್ಲೇಖಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ."
+  },
+  "quote_error.quote": {
+    "source": "Only one quote at a time is allowed.",
+    "message": "ಒಂದು ಬಾರಿಗೆ ಒಂದೇ ಉಲ್ಲೇಖಕ್ಕೆ ಅನುಮತಿಯಿದೆ."
+  },
+  "quote_error.unauthorized": {
+    "source": "You are not authorized to quote this post.",
+    "message": "ಈ ಪೋಸ್ಟ್ ಅನ್ನು ಉಲ್ಲೇಖಿಸಲು ನಿಮಗೆ ಅನುಮತಿ ಇಲ್ಲ."
+  },
+  "quote_error.upload": {
+    "source": "Quoting is not allowed with media attachments.",
+    "message": "ಮಾಧ್ಯಮ ಲಗತ್ತುಗಳಿರುವ ಪೋಸ್ಟ್‌ನಲ್ಲಿ ಉಲ್ಲೇಖಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ."
+  },
+  "recommended": {
+    "source": "Recommended",
+    "message": "ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ"
+  },
+  "refresh": {
+    "source": "Refresh",
+    "message": "ರಿಫ್ರೆಶ್ ಮಾಡಿ"
+  },
+  "regeneration_indicator.please_stand_by": {
+    "source": "Please stand by.",
+    "message": "ದಯವಿಟ್ಟು ಕಾಯಿರಿ."
+  },
+  "regeneration_indicator.preparing_your_home_feed": {
+    "source": "Preparing your home feed…",
+    "message": "ನಿಮ್ಮ ಮುಖಪುಟದ ಫೀಡ್ ಅನ್ನು ಸಿದ್ಧಪಡಿಸಲಾಗುತ್ತಿದೆ…"
+  },
+  "relative_time.days": {
+    "source": "{number}d",
+    "message": "{number} ದಿನ"
+  },
+  "relative_time.full.days": {
+    "source": "{number, plural, one {# day} other {# days}} ago",
+    "message": "{number, plural, one {# ದಿನದ} other {# ದಿನಗಳ}} ಹಿಂದೆ"
+  },
+  "relative_time.full.hours": {
+    "source": "{number, plural, one {# hour} other {# hours}} ago",
+    "message": "{number, plural, one {# ಗಂಟೆಯ} other {# ಗಂಟೆಗಳ}} ಹಿಂದೆ"
+  },
+  "relative_time.full.just_now": {
+    "source": "just now",
+    "message": "ಈಗಷ್ಟೇ"
+  },
+  "relative_time.full.minutes": {
+    "source": "{number, plural, one {# minute} other {# minutes}} ago",
+    "message": "{number, plural, one {# ನಿಮಿಷದ} other {# ನಿಮಿಷಗಳ}} ಹಿಂದೆ"
+  },
+  "relative_time.full.seconds": {
+    "source": "{number, plural, one {# second} other {# seconds}} ago",
+    "message": "{number, plural, one {# ಸೆಕೆಂಡಿನ} other {# ಸೆಕೆಂಡುಗಳ}} ಹಿಂದೆ"
+  },
+  "relative_time.hours": {
+    "source": "{number}h",
+    "message": "{number} ಗಂ."
+  },
+  "relative_time.just_now": {
+    "source": "now",
+    "message": "ಈಗ"
+  },
+  "relative_time.minutes": {
+    "source": "{number}m",
+    "message": "{number} ನಿ."
+  },
+  "relative_time.seconds": {
+    "source": "{number}s",
+    "message": "{number} ಸೆ."
+  },
+  "relative_time.today": {
+    "source": "today",
+    "message": "ಇಂದು"
+  },
+  "remove_quote_hint.button_label": {
+    "source": "Got it",
+    "message": "ಅರ್ಥವಾಯಿತು"
+  },
+  "remove_quote_hint.message": {
+    "source": "You can do so from the {icon} options menu.",
+    "message": "{icon} ಆಯ್ಕೆಗಳ ಮೆನುವಿನಿಂದ ಹಾಗೆ ಮಾಡಬಹುದು."
+  },
+  "remove_quote_hint.title": {
+    "source": "Want to remove your quoted post?",
+    "message": "ಉಲ್ಲೇಖಿಸಲಾದ ನಿಮ್ಮ ಪೋಸ್ಟ್ ಅನ್ನು ತೆಗೆದುಹಾಕಲು ಬಯಸುವಿರಾ?"
+  },
+  "reply_indicator.attachments": {
+    "source": "{count, plural, one {# attachment} other {# attachments}}",
+    "message": "{count, plural, one {# ಲಗತ್ತು} other {# ಲಗತ್ತುಗಳು}}"
+  },
+  "reply_indicator.cancel": {
+    "source": "Cancel",
+    "message": "ರದ್ದುಮಾಡಿ"
+  },
+  "reply_indicator.poll": {
+    "source": "Poll",
+    "message": "ಸಮೀಕ್ಷೆ"
+  },
+  "report.block": {
+    "source": "Block",
+    "message": "ನಿರ್ಬಂಧಿಸಿ"
+  },
+  "report.block_explanation": {
+    "source": "You will not see their posts. They will not be able to see your posts or follow you. They will be able to tell that they are blocked.",
+    "message": "ಅವರ ಪೋಸ್ಟ್‌ಗಳು ನಿಮಗೆ ಕಾಣುವುದಿಲ್ಲ. ಅವರಿಗೆ ನಿಮ್ಮ ಪೋಸ್ಟ್‌ಗಳು ಕಾಣುವುದಿಲ್ಲ ಮತ್ತು ನಿಮ್ಮನ್ನು ಹಿಂಬಾಲಿಸಲೂ ಸಾಧ್ಯವಿಲ್ಲ. ತಮ್ಮನ್ನು ನಿರ್ಬಂಧಿಸಿರುವುದು ಅವರಿಗೆ ಗೊತ್ತಾಗುತ್ತದೆ."
+  },
+  "report.categories.legal": {
+    "source": "Legal",
+    "message": "ಕಾನೂನು"
+  },
+  "report.categories.other": {
+    "source": "Other",
+    "message": "ಇತರೆ"
+  },
+  "report.categories.spam": {
+    "source": "Spam",
+    "message": "ಸ್ಪ್ಯಾಮ್"
+  },
+  "report.categories.violation": {
+    "source": "Content violates one or more server rules",
+    "message": "ವಿಷಯವು ಸರ್ವರ್‌ನ ಒಂದು ಅಥವಾ ಹೆಚ್ಚು ನಿಯಮಗಳನ್ನು ಉಲ್ಲಂಘಿಸುತ್ತದೆ"
+  },
+  "report.category.subtitle": {
+    "source": "Choose the best match",
+    "message": "ಅತ್ಯಂತ ಸೂಕ್ತವಾದ ಆಯ್ಕೆಯನ್ನು ಆರಿಸಿ"
+  },
+  "report.category.title_account": {
+    "source": "Tell us what's going on with this profile",
+    "message": "ಈ ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿ ಏನಾಗುತ್ತಿದೆ ಎಂದು ನಮಗೆ ತಿಳಿಸಿ"
+  },
+  "report.category.title_collection": {
+    "source": "Tell us what's going on with this collection",
+    "message": "ಈ ಸಂಗ್ರಹದಲ್ಲಿ ಏನಾಗುತ್ತಿದೆ ಎಂದು ನಮಗೆ ತಿಳಿಸಿ"
+  },
+  "report.category.title_status": {
+    "source": "Tell us what's going on with this post",
+    "message": "ಈ ಪೋಸ್ಟ್‌ನಲ್ಲಿ ಏನಾಗುತ್ತಿದೆ ಎಂದು ನಮಗೆ ತಿಳಿಸಿ"
+  },
+  "report.close": {
+    "source": "Done",
+    "message": "ಮುಗಿದಿದೆ"
+  },
+  "report.comment.title": {
+    "source": "Is there anything else you think we should know?",
+    "message": "ನಾವು ತಿಳಿದುಕೊಳ್ಳಬೇಕೆಂದು ನೀವು ಭಾವಿಸುವ ಬೇರೇನಾದರೂ ಇದೆಯೇ?"
+  },
+  "report.forward": {
+    "source": "Forward to {target}",
+    "message": "{target} ಗೆ ರವಾನಿಸಿ"
+  },
+  "report.forward_hint": {
+    "source": "The account is from another server. Send an anonymized copy of the report there as well?",
+    "message": "ಈ ಖಾತೆ ಬೇರೆ ಸರ್ವರ್‌ನಲ್ಲಿದೆ. ನಿಮ್ಮ ಗುರುತನ್ನು ಬಹಿರಂಗಪಡಿಸದ ವರದಿಯ ಪ್ರತಿಯನ್ನು ಅಲ್ಲಿಗೂ ಕಳುಹಿಸಬೇಕೇ?"
+  },
+  "report.mute": {
+    "source": "Mute",
+    "message": "ಮೌನಗೊಳಿಸಿ"
+  },
+  "report.mute_explanation": {
+    "source": "You will not see their posts. They can still follow you and see your posts and will not know that they are muted.",
+    "message": "ಅವರ ಪೋಸ್ಟ್‌ಗಳು ನಿಮಗೆ ಕಾಣುವುದಿಲ್ಲ. ಅವರು ನಿಮ್ಮನ್ನು ಇನ್ನೂ ಹಿಂಬಾಲಿಸಬಹುದು ಮತ್ತು ನಿಮ್ಮ ಪೋಸ್ಟ್‌ಗಳನ್ನು ನೋಡಬಹುದು. ತಮ್ಮನ್ನು ಮೌನಗೊಳಿಸಲಾಗಿದೆ ಎಂದು ಅವರಿಗೆ ತಿಳಿಯುವುದಿಲ್ಲ."
+  },
+  "report.next": {
+    "source": "Next",
+    "message": "ಮುಂದೆ"
+  },
+  "report.reasons.dislike": {
+    "source": "I don't like it",
+    "message": "ಇದು ನನಗೆ ಇಷ್ಟವಿಲ್ಲ"
+  },
+  "report.reasons.dislike_description": {
+    "source": "It is not something you want to see",
+    "message": "ಇದು ನೀವು ನೋಡಲು ಬಯಸುವ ವಿಷಯವಲ್ಲ"
+  },
+  "report.reasons.legal": {
+    "source": "It's illegal",
+    "message": "ಇದು ಕಾನೂನುಬಾಹಿರ"
+  },
+  "report.reasons.legal_description": {
+    "source": "You believe it violates the law of your or the server's country",
+    "message": "ಇದು ನಿಮ್ಮ ದೇಶದ ಅಥವಾ ಸರ್ವರ್ ಇರುವ ದೇಶದ ಕಾನೂನನ್ನು ಉಲ್ಲಂಘಿಸುತ್ತದೆ ಎಂದು ನೀವು ಭಾವಿಸುತ್ತೀರಿ"
+  },
+  "report.reasons.other": {
+    "source": "It's something else",
+    "message": "ಬೇರೆ ಕಾರಣವಿದೆ"
+  },
+  "report.reasons.other_description": {
+    "source": "The issue does not fit into other categories",
+    "message": "ಸಮಸ್ಯೆ ಇತರ ಯಾವುದೇ ವರ್ಗಕ್ಕೆ ಹೊಂದುವುದಿಲ್ಲ"
+  },
+  "report.reasons.spam": {
+    "source": "It's spam",
+    "message": "ಇದು ಸ್ಪ್ಯಾಮ್"
+  },
+  "report.reasons.spam_description": {
+    "source": "Malicious links, fake engagement, or repetitive replies",
+    "message": "ಹಾನಿಕಾರಕ ಕೊಂಡಿಗಳು, ನಕಲಿ ಸಂವಹನ ಅಥವಾ ಪದೇಪದೇ ಹಾಕುವ ಪ್ರತ್ಯುತ್ತರಗಳು"
+  },
+  "report.reasons.violation": {
+    "source": "It violates server rules",
+    "message": "ಇದು ಸರ್ವರ್‌ನ ನಿಯಮಗಳನ್ನು ಉಲ್ಲಂಘಿಸುತ್ತದೆ"
+  },
+  "report.reasons.violation_description": {
+    "source": "You are aware that it breaks specific rules",
+    "message": "ಇದು ನಿರ್ದಿಷ್ಟ ನಿಯಮಗಳನ್ನು ಉಲ್ಲಂಘಿಸುತ್ತದೆ ಎಂದು ನಿಮಗೆ ತಿಳಿದಿದೆ"
+  },
+  "report.rules.subtitle": {
+    "source": "Select all that apply",
+    "message": "ಅನ್ವಯಿಸುವ ಎಲ್ಲವನ್ನೂ ಆಯ್ಕೆ ಮಾಡಿ"
+  },
+  "report.rules.title": {
+    "source": "Which rules are being violated?",
+    "message": "ಯಾವ ನಿಯಮಗಳನ್ನು ಉಲ್ಲಂಘಿಸಲಾಗುತ್ತಿದೆ?"
+  },
+  "report.statuses.subtitle": {
+    "source": "Select all that apply",
+    "message": "ಅನ್ವಯಿಸುವ ಎಲ್ಲವನ್ನೂ ಆಯ್ಕೆ ಮಾಡಿ"
+  },
+  "report.statuses.title": {
+    "source": "Are there any posts that back up this report?",
+    "message": "ಈ ವರದಿಯನ್ನು ಸಮರ್ಥಿಸುವ ಯಾವುದೇ ಪೋಸ್ಟ್‌ಗಳಿವೆಯೇ?"
+  },
+  "report.submission_error": {
+    "source": "Report could not be submitted",
+    "message": "ವರದಿಯನ್ನು ಸಲ್ಲಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ"
+  },
+  "report.submission_error_details": {
+    "source": "Please check your network connection and try again later.",
+    "message": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ನೆಟ್‌ವರ್ಕ್ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+  },
+  "report.thanks.take_action": {
+    "source": "Here are your options for controlling what you see on Mastodon:",
+    "message": "Mastodon ನಲ್ಲಿ ನಿಮಗೆ ಏನು ಕಾಣಬೇಕು ಎಂಬುದನ್ನು ನಿಯಂತ್ರಿಸಲು ಇರುವ ಆಯ್ಕೆಗಳು:"
+  },
+  "report.thanks.take_action_actionable": {
+    "source": "While we review this, you can take action against @{name}:",
+    "message": "ನಾವು ಇದನ್ನು ಪರಿಶೀಲಿಸುವಾಗ ನೀವು @{name} ಅವರ ಬಗ್ಗೆ ಈ ಕ್ರಮಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಬಹುದು:"
+  },
+  "report.thanks.title": {
+    "source": "Don't want to see this?",
+    "message": "ನೀವು ಇದನ್ನು ನೋಡಲು ಬಯಸುವುದಿಲ್ಲವೇ?"
+  },
+  "report.thanks.title_actionable": {
+    "source": "Thanks for reporting, we'll look into this.",
+    "message": "ವರದಿ ಮಾಡಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು. ನಾವು ಇದನ್ನು ಪರಿಶೀಲಿಸುತ್ತೇವೆ."
+  },
+  "report.unfollow": {
+    "source": "Unfollow @{name}",
+    "message": "@{name} ಅವರನ್ನು ಹಿಂಬಾಲಿಸುವುದನ್ನು ನಿಲ್ಲಿಸಿ"
+  },
+  "report.unfollow_explanation": {
+    "source": "You are following this account. To not see their posts in your home feed anymore, unfollow them.",
+    "message": "ನೀವು ಈ ಖಾತೆಯನ್ನು ಹಿಂಬಾಲಿಸುತ್ತಿದ್ದೀರಿ. ನಿಮ್ಮ ಮುಖಪುಟದ ಫೀಡ್‌ನಲ್ಲಿ ಅವರ ಪೋಸ್ಟ್‌ಗಳು ಇನ್ನು ಕಾಣದಿರಲು ಅವರನ್ನು ಹಿಂಬಾಲಿಸುವುದನ್ನು ನಿಲ್ಲಿಸಿ."
+  },
+  "report_notification.categories.legal": {
+    "source": "Legal",
+    "message": "ಕಾನೂನು"
+  },
+  "report_notification.categories.legal_sentence": {
+    "source": "illegal content",
+    "message": "ಕಾನೂನುಬಾಹಿರ ವಿಷಯ"
+  },
+  "report_notification.categories.other": {
+    "source": "Other",
+    "message": "ಇತರೆ"
+  },
+  "report_notification.categories.other_sentence": {
+    "source": "other",
+    "message": "ಇತರೆ"
+  },
+  "report_notification.categories.spam": {
+    "source": "Spam",
+    "message": "ಸ್ಪ್ಯಾಮ್"
+  },
+  "report_notification.categories.spam_sentence": {
+    "source": "spam",
+    "message": "ಸ್ಪ್ಯಾಮ್"
+  },
+  "report_notification.categories.violation": {
+    "source": "Rule violation",
+    "message": "ನಿಯಮ ಉಲ್ಲಂಘನೆ"
+  },
+  "report_notification.categories.violation_sentence": {
+    "source": "rule violation",
+    "message": "ನಿಯಮ ಉಲ್ಲಂಘನೆ"
+  },
+  "report_notification.open": {
+    "source": "Open report",
+    "message": "ವರದಿಯನ್ನು ತೆರೆಯಿರಿ"
+  },
+  "search.clear": {
+    "source": "Clear search",
+    "message": "ಹುಡುಕಾಟವನ್ನು ತೆರವುಗೊಳಿಸಿ"
+  },
+  "search.no_recent_searches": {
+    "source": "No recent searches",
+    "message": "ಇತ್ತೀಚಿನ ಹುಡುಕಾಟಗಳಿಲ್ಲ"
+  },
+  "search.placeholder": {
+    "source": "Search",
+    "message": "ಹುಡುಕಿ"
+  },
+  "search.quick_action.account_search": {
+    "source": "Profiles matching {x}",
+    "message": "{x} ಗೆ ಹೊಂದುವ ಪ್ರೊಫೈಲ್‌ಗಳು"
+  },
+  "search.quick_action.go_to_account": {
+    "source": "Go to profile {x}",
+    "message": "{x} ಪ್ರೊಫೈಲ್‌ಗೆ ಹೋಗಿ"
+  },
+  "search.quick_action.go_to_hashtag": {
+    "source": "Go to hashtag {x}",
+    "message": "{x} ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್‌ಗೆ ಹೋಗಿ"
+  },
+  "search.quick_action.open_url": {
+    "source": "Open URL in Mastodon",
+    "message": "URL ಅನ್ನು Mastodon ನಲ್ಲಿ ತೆರೆಯಿರಿ"
+  },
+  "search.quick_action.status_search": {
+    "source": "Posts matching {x}",
+    "message": "{x} ಗೆ ಹೊಂದುವ ಪೋಸ್ಟ್‌ಗಳು"
+  },
+  "search.search_or_paste": {
+    "source": "Search or paste URL",
+    "message": "ಹುಡುಕಿ ಅಥವಾ URL ಅಂಟಿಸಿ"
+  },
+  "search_popout.full_text_search_disabled_message": {
+    "source": "Not available on {domain}.",
+    "message": "{domain} ನಲ್ಲಿ ಲಭ್ಯವಿಲ್ಲ."
+  },
+  "search_popout.full_text_search_logged_out_message": {
+    "source": "Only available when logged in.",
+    "message": "ಸೈನ್ ಇನ್ ಮಾಡಿದಾಗ ಮಾತ್ರ ಲಭ್ಯ."
+  },
+  "search_popout.language_code": {
+    "source": "ISO language code",
+    "message": "ISO ಭಾಷಾ ಸಂಕೇತ"
+  },
+  "search_popout.options": {
+    "source": "Search options",
+    "message": "ಹುಡುಕಾಟದ ಆಯ್ಕೆಗಳು"
+  },
+  "search_popout.quick_actions": {
+    "source": "Quick actions",
+    "message": "ತ್ವರಿತ ಕ್ರಮಗಳು"
+  },
+  "search_popout.recent": {
+    "source": "Recent searches",
+    "message": "ಇತ್ತೀಚಿನ ಹುಡುಕಾಟಗಳು"
+  },
+  "search_popout.specific_date": {
+    "source": "specific date",
+    "message": "ನಿರ್ದಿಷ್ಟ ದಿನಾಂಕ"
+  },
+  "search_popout.user": {
+    "source": "user",
+    "message": "ಬಳಕೆದಾರರು"
+  },
+  "search_results.accounts": {
+    "source": "Profiles",
+    "message": "ಪ್ರೊಫೈಲ್‌ಗಳು"
+  },
+  "search_results.all": {
+    "source": "All",
+    "message": "ಎಲ್ಲವೂ"
+  },
+  "search_results.collections": {
+    "source": "Collections",
+    "message": "ಸಂಗ್ರಹಗಳು"
+  },
+  "search_results.hashtags": {
+    "source": "Hashtags",
+    "message": "ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್‌ಗಳು"
+  },
+  "search_results.no_results": {
+    "source": "No results.",
+    "message": "ಫಲಿತಾಂಶಗಳಿಲ್ಲ."
+  },
+  "search_results.no_search_yet": {
+    "source": "Try searching for posts, profiles or hashtags.",
+    "message": "ಪೋಸ್ಟ್‌ಗಳು, ಪ್ರೊಫೈಲ್‌ಗಳು ಅಥವಾ ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್‌ಗಳನ್ನು ಹುಡುಕಿ ನೋಡಿ."
+  },
+  "search_results.see_all": {
+    "source": "See all",
+    "message": "ಎಲ್ಲವನ್ನೂ ನೋಡಿ"
+  },
+  "search_results.title": {
+    "source": "Search for \"{q}\"",
+    "message": "“{q}” ಗಾಗಿ ಹುಡುಕಿ"
+  },
+  "server_banner.about_active_users": {
+    "source": "People using this server during the last 30 days (Monthly Active Users)",
+    "message": "ಕಳೆದ 30 ದಿನಗಳಲ್ಲಿ ಈ ಸರ್ವರ್ ಬಳಸಿದವರು (ಮಾಸಿಕ ಸಕ್ರಿಯ ಬಳಕೆದಾರರು)"
+  },
+  "server_banner.active_users": {
+    "source": "active users",
+    "message": "ಸಕ್ರಿಯ ಬಳಕೆದಾರರು"
+  },
+  "server_banner.administered_by": {
+    "source": "Administered by:",
+    "message": "ನಿರ್ವಹಿಸುವವರು:"
+  },
+  "server_banner.is_one_of_many": {
+    "source": "{domain} is one of the many independent Mastodon servers you can use to participate in the fediverse.",
+    "message": "ಫೆಡಿವರ್ಸ್‌ನಲ್ಲಿ ಪಾಲ್ಗೊಳ್ಳಲು ನೀವು ಬಳಸಬಹುದಾದ ಅನೇಕ ಸ್ವತಂತ್ರ Mastodon ಸರ್ವರ್‌ಗಳಲ್ಲಿ {domain} ಒಂದು."
+  },
+  "server_banner.more_about_this_server": {
+    "source": "More about this server",
+    "message": "ಈ ಸರ್ವರ್ ಕುರಿತು ಇನ್ನಷ್ಟು"
+  },
+  "server_banner.server_stats": {
+    "source": "Server stats:",
+    "message": "ಸರ್ವರ್‌ನ ಅಂಕಿಅಂಶಗಳು:"
+  },
+  "sign_in_banner.create_account": {
+    "source": "Create account",
+    "message": "ಖಾತೆ ತೆರೆಯಿರಿ"
+  },
+  "sign_in_banner.follow_anyone": {
+    "source": "Follow anyone across the fediverse and see it all in chronological order. No algorithms, ads, or clickbait in sight.",
+    "message": "ಫೆಡಿವರ್ಸ್‌ನ ಯಾರನ್ನಾದರೂ ಹಿಂಬಾಲಿಸಿ ಮತ್ತು ಎಲ್ಲವನ್ನೂ ಕಾಲಕ್ರಮದಲ್ಲಿ ವೀಕ್ಷಿಸಿ. ಅಲ್ಗಾರಿದಮ್‌ಗಳು, ಜಾಹೀರಾತುಗಳು ಅಥವಾ ದಾರಿತಪ್ಪಿಸುವ ಶೀರ್ಷಿಕೆಗಳು ಇಲ್ಲ."
+  },
+  "sign_in_banner.mastodon_is": {
+    "source": "Mastodon is the best way to keep up with what's happening.",
+    "message": "ಏನು ನಡೆಯುತ್ತಿದೆ ಎಂದು ತಿಳಿದುಕೊಳ್ಳಲು Mastodon ಅತ್ಯುತ್ತಮ ಮಾರ್ಗ."
+  },
+  "sign_in_banner.sso_redirect": {
+    "source": "Login or Register",
+    "message": "ಸೈನ್ ಇನ್ ಮಾಡಿ ಅಥವಾ ನೋಂದಾಯಿಸಿ"
+  },
+  "skip_links.hotkey": {
+    "source": "<span>Hotkey</span> {hotkey}",
+    "message": "<span>ಶಾರ್ಟ್‌ಕಟ್ ಕೀಲಿ</span> {hotkey}"
+  },
+  "skip_links.skip_to_content": {
+    "source": "Skip to main content",
+    "message": "ಮುಖ್ಯ ವಿಷಯಕ್ಕೆ ಹೋಗಿ"
+  },
+  "skip_links.skip_to_navigation": {
+    "source": "Skip to main navigation",
+    "message": "ಮುಖ್ಯ ನ್ಯಾವಿಗೇಷನ್‌ಗೆ ಹೋಗಿ"
+  },
+  "status.admin_account": {
+    "source": "Open moderation interface for @{name}",
+    "message": "@{name} ಅವರ ಮಾಡರೇಶನ್ ಇಂಟರ್‌ಫೇಸ್ ತೆರೆಯಿರಿ"
+  },
+  "status.admin_domain": {
+    "source": "Open moderation interface for {domain}",
+    "message": "{domain} ನ ಮಾಡರೇಶನ್ ಇಂಟರ್‌ಫೇಸ್ ತೆರೆಯಿರಿ"
+  },
+  "status.all_disabled": {
+    "source": "Boosts and quotes are disabled",
+    "message": "ಮರುಹಂಚಿಕೆ ಮತ್ತು ಉಲ್ಲೇಖಗಳನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ"
+  },
+  "status.block": {
+    "source": "Block @{name}",
+    "message": "@{name} ಅವರನ್ನು ನಿರ್ಬಂಧಿಸಿ"
+  },
+  "status.bookmark": {
+    "source": "Bookmark",
+    "message": "ಬುಕ್‌ಮಾರ್ಕ್ ಮಾಡಿ"
+  },
+  "status.cancel_reblog_private": {
+    "source": "Unboost",
+    "message": "ಮರುಹಂಚಿಕೆಯನ್ನು ಹಿಂದಕ್ಕೆ ಪಡೆಯಿರಿ"
+  },
+  "status.cannot_edit": {
+    "source": "You are not allowed to edit this post",
+    "message": "ಈ ಪೋಸ್ಟ್ ಅನ್ನು ಸಂಪಾದಿಸಲು ನಿಮಗೆ ಅನುಮತಿ ಇಲ್ಲ"
+  },
+  "status.cannot_quote": {
+    "source": "You are not allowed to quote this post",
+    "message": "ಈ ಪೋಸ್ಟ್ ಅನ್ನು ಉಲ್ಲೇಖಿಸಲು ನಿಮಗೆ ಅನುಮತಿ ಇಲ್ಲ"
+  },
+  "status.cannot_reblog": {
+    "source": "This post cannot be boosted",
+    "message": "ಈ ಪೋಸ್ಟ್ ಅನ್ನು ಮರುಹಂಚಿಕೊಳ್ಳಲು ಸಾಧ್ಯವಿಲ್ಲ"
+  },
+  "status.contains_quote": {
+    "source": "Contains quote",
+    "message": "ಉಲ್ಲೇಖವಿದೆ"
+  },
+  "status.context.loading": {
+    "source": "Loading more replies",
+    "message": "ಇನ್ನಷ್ಟು ಪ್ರತ್ಯುತ್ತರಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ"
+  },
+  "status.context.loading_error": {
+    "source": "Couldn't load new replies",
+    "message": "ಹೊಸ ಪ್ರತ್ಯುತ್ತರಗಳನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ"
+  },
+  "status.context.loading_success": {
+    "source": "New replies loaded",
+    "message": "ಹೊಸ ಪ್ರತ್ಯುತ್ತರಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗಿದೆ"
+  },
+  "status.context.more_replies_found": {
+    "source": "More replies found",
+    "message": "ಇನ್ನಷ್ಟು ಪ್ರತ್ಯುತ್ತರಗಳು ಕಂಡುಬಂದಿವೆ"
+  },
+  "status.context.retry": {
+    "source": "Retry",
+    "message": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ"
+  },
+  "status.context.show": {
+    "source": "Show",
+    "message": "ತೋರಿಸಿ"
+  },
+  "status.continued_thread": {
+    "source": "Continued thread",
+    "message": "ಮುಂದುವರಿದ ಚರ್ಚೆ"
+  },
+  "status.delete": {
+    "source": "Delete",
+    "message": "ಅಳಿಸಿ"
+  },
+  "status.delete.success": {
+    "source": "Post deleted",
+    "message": "ಪೋಸ್ಟ್ ಅಳಿಸಲಾಗಿದೆ"
+  },
+  "status.detailed_status": {
+    "source": "Detailed conversation view",
+    "message": "ಸಂಭಾಷಣೆಯನ್ನು ವಿವರವಾಗಿ ನೋಡಿ"
+  },
+  "status.direct": {
+    "source": "Privately mention @{name}",
+    "message": "@{name} ಅವರನ್ನು ಖಾಸಗಿಯಾಗಿ ಪ್ರಸ್ತಾಪಿಸಿ"
+  },
+  "status.direct_indicator": {
+    "source": "Private mention",
+    "message": "ಖಾಸಗಿ ಪ್ರಸ್ತಾಪ"
+  },
+  "status.edit": {
+    "source": "Edit",
+    "message": "ಸಂಪಾದಿಸಿ"
+  },
+  "status.edited": {
+    "source": "Last edited {date}",
+    "message": "ಕೊನೆಯದಾಗಿ {date} ರಂದು ಸಂಪಾದಿಸಲಾಗಿದೆ"
+  },
+  "status.embed": {
+    "source": "Get embed code",
+    "message": "ಅಳವಡಿಕೆಯ ಕೋಡ್ ಪಡೆಯಿರಿ"
+  },
+  "status.favourite": {
+    "source": "Favorite",
+    "message": "ಮೆಚ್ಚುಗೆ ನೀಡಿ"
+  },
+  "status.favourites_count": {
+    "source": "{count, plural, one {{counter} favorite} other {{counter} favorites}}",
+    "message": "{count, plural, one {{counter} ಮೆಚ್ಚುಗೆ} other {{counter} ಮೆಚ್ಚುಗೆಗಳು}}"
+  },
+  "status.filter": {
+    "source": "Filter this post",
+    "message": "ಈ ಪೋಸ್ಟ್ ಅನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಿ"
+  },
+  "status.history.created": {
+    "source": "{name} created {date}",
+    "message": "{name} ಅವರು {date} ರಂದು ರಚಿಸಿದ್ದಾರೆ"
+  },
+  "status.history.edited": {
+    "source": "{name} edited {date}",
+    "message": "{name} ಅವರು {date} ರಂದು ಸಂಪಾದಿಸಿದ್ದಾರೆ"
+  },
+  "status.load_more": {
+    "source": "Load more",
+    "message": "ಇನ್ನಷ್ಟು ಲೋಡ್ ಮಾಡಿ"
+  },
+  "status.media.open": {
+    "source": "Click to open",
+    "message": "ತೆರೆಯಲು ಕ್ಲಿಕ್ ಮಾಡಿ"
+  },
+  "status.media.show": {
+    "source": "Click to show",
+    "message": "ತೋರಿಸಲು ಕ್ಲಿಕ್ ಮಾಡಿ"
+  },
+  "status.media_hidden": {
+    "source": "Media hidden",
+    "message": "ಮಾಧ್ಯಮವನ್ನು ಮರೆಮಾಡಲಾಗಿದೆ"
+  },
+  "status.mention": {
+    "source": "Mention @{name}",
+    "message": "@{name} ಅವರನ್ನು ಪ್ರಸ್ತಾಪಿಸಿ"
+  },
+  "status.more": {
+    "source": "More",
+    "message": "ಇನ್ನಷ್ಟು"
+  },
+  "status.mute": {
+    "source": "Mute @{name}",
+    "message": "@{name} ಅವರನ್ನು ಮೌನಗೊಳಿಸಿ"
+  },
+  "status.mute_conversation": {
+    "source": "Mute conversation",
+    "message": "ಸಂಭಾಷಣೆಯನ್ನು ಮೌನಗೊಳಿಸಿ"
+  },
+  "status.not_quoted": {
+    "source": "You are not quoted in this post",
+    "message": "ಈ ಪೋಸ್ಟ್‌ನಲ್ಲಿ ನಿಮ್ಮನ್ನು ಉಲ್ಲೇಖಿಸಿಲ್ಲ"
+  },
+  "status.pin": {
+    "source": "Pin on profile",
+    "message": "ಪ್ರೊಫೈಲ್‌ಗೆ ಪಿನ್ ಮಾಡಿ"
+  },
+  "status.public_only": {
+    "source": "This post is private",
+    "message": "ಇದು ಖಾಸಗಿ ಪೋಸ್ಟ್"
+  },
+  "status.quote": {
+    "source": "Quote",
+    "message": "ಉಲ್ಲೇಖಿಸಿ"
+  },
+  "status.quote.cancel": {
+    "source": "Cancel quote",
+    "message": "ಉಲ್ಲೇಖವನ್ನು ರದ್ದುಮಾಡಿ"
+  },
+  "status.quote_error.blocked_account_hint.title": {
+    "source": "This post is hidden because you've blocked @{name}.",
+    "message": "ನೀವು @{name} ಅವರನ್ನು ನಿರ್ಬಂಧಿಸಿರುವುದರಿಂದ ಈ ಪೋಸ್ಟ್ ಅನ್ನು ಮರೆಮಾಡಲಾಗಿದೆ."
+  },
+  "status.quote_error.blocked_domain_hint.title": {
+    "source": "This post is hidden because you've blocked {domain}.",
+    "message": "ನೀವು {domain} ಅನ್ನು ನಿರ್ಬಂಧಿಸಿರುವುದರಿಂದ ಈ ಪೋಸ್ಟ್ ಅನ್ನು ಮರೆಮಾಡಲಾಗಿದೆ."
+  },
+  "status.quote_error.filtered": {
+    "source": "Hidden due to one of your filters",
+    "message": "ನಿಮ್ಮ ಫಿಲ್ಟರ್ ಒಂದರಿಂದಾಗಿ ಮರೆಮಾಡಲಾಗಿದೆ"
+  },
+  "status.quote_error.limited_account_hint.action": {
+    "source": "Show anyway",
+    "message": "ಹೇಗಾದರೂ ತೋರಿಸಿ"
+  },
+  "status.quote_error.limited_account_hint.title": {
+    "source": "This account has been hidden by the moderators of {domain}.",
+    "message": "{domain} ನ ಮಾಡರೇಟರ್‌ಗಳು ಈ ಖಾತೆಯನ್ನು ಮರೆಮಾಡಿದ್ದಾರೆ."
+  },
+  "status.quote_error.muted_account_hint.title": {
+    "source": "This post is hidden because you've muted @{name}.",
+    "message": "ನೀವು @{name} ಅವರನ್ನು ಮೌನಗೊಳಿಸಿರುವುದರಿಂದ ಈ ಪೋಸ್ಟ್ ಅನ್ನು ಮರೆಮಾಡಲಾಗಿದೆ."
+  },
+  "status.quote_error.not_available": {
+    "source": "Post unavailable",
+    "message": "ಪೋಸ್ಟ್ ಲಭ್ಯವಿಲ್ಲ"
+  },
+  "status.quote_error.pending_approval": {
+    "source": "Post pending",
+    "message": "ಪೋಸ್ಟ್ ಅನುಮೋದನೆಗೆ ಕಾಯುತ್ತಿದೆ"
+  },
+  "status.quote_error.pending_approval_popout.body": {
+    "source": "On Mastodon, you can control whether someone can quote you. This post is pending while we're getting the original author's approval.",
+    "message": "Mastodon ನಲ್ಲಿ ಯಾರು ನಿಮ್ಮ ಪೋಸ್ಟ್ ಅನ್ನು ಉಲ್ಲೇಖಿಸಬಹುದು ಎಂದು ನೀವು ನಿಯಂತ್ರಿಸಬಹುದು. ಮೂಲ ಲೇಖಕರ ಅನುಮೋದನೆ ಸಿಗುವವರೆಗೆ ಈ ಪೋಸ್ಟ್ ಬಾಕಿಯಲ್ಲಿರುತ್ತದೆ."
+  },
+  "status.quote_error.revoked": {
+    "source": "Post removed by author",
+    "message": "ಲೇಖಕರು ಪೋಸ್ಟ್ ಅನ್ನು ತೆಗೆದುಹಾಕಿದ್ದಾರೆ"
+  },
+  "status.quote_followers_only": {
+    "source": "Only followers can quote this post",
+    "message": "ಹಿಂಬಾಲಕರು ಮಾತ್ರ ಈ ಪೋಸ್ಟ್ ಅನ್ನು ಉಲ್ಲೇಖಿಸಬಹುದು"
+  },
+  "status.quote_manual_review": {
+    "source": "Author will manually review",
+    "message": "ಲೇಖಕರು ಸ್ವತಃ ಪರಿಶೀಲಿಸುತ್ತಾರೆ"
+  },
+  "status.quote_noun": {
+    "source": "Quote",
+    "message": "ಉಲ್ಲೇಖ"
+  },
+  "status.quote_policy_change": {
+    "source": "Change who can quote",
+    "message": "ಯಾರು ಉಲ್ಲೇಖಿಸಬಹುದು ಎಂಬುದನ್ನು ಬದಲಿಸಿ"
+  },
+  "status.quote_post_author": {
+    "source": "Quoted a post by @{name}",
+    "message": "@{name} ಅವರ ಪೋಸ್ಟ್ ಅನ್ನು ಉಲ್ಲೇಖಿಸಿದ್ದಾರೆ"
+  },
+  "status.quote_private": {
+    "source": "Private posts cannot be quoted",
+    "message": "ಖಾಸಗಿ ಪೋಸ್ಟ್‌ಗಳನ್ನು ಉಲ್ಲೇಖಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ"
+  },
+  "status.quotes.empty": {
+    "source": "No one has quoted this post yet. When someone does, it will show up here.",
+    "message": "ಈ ಪೋಸ್ಟ್ ಅನ್ನು ಇನ್ನೂ ಯಾರೂ ಉಲ್ಲೇಖಿಸಿಲ್ಲ. ಯಾರಾದರೂ ಉಲ್ಲೇಖಿಸಿದರೆ ಅದು ಇಲ್ಲಿ ಕಾಣುತ್ತದೆ."
+  },
+  "status.quotes.local_other_disclaimer": {
+    "source": "Quotes rejected by the author will not be shown.",
+    "message": "ಲೇಖಕರು ತಿರಸ್ಕರಿಸಿದ ಉಲ್ಲೇಖಗಳು ಕಾಣುವುದಿಲ್ಲ."
+  },
+  "status.quotes.remote_other_disclaimer": {
+    "source": "Only quotes from {domain} are guaranteed to be shown here. Quotes rejected by the author will not be shown.",
+    "message": "{domain} ನಿಂದ ಬರುವ ಉಲ್ಲೇಖಗಳು ಮಾತ್ರ ಇಲ್ಲಿ ಖಚಿತವಾಗಿ ಕಾಣುತ್ತವೆ. ಲೇಖಕರು ತಿರಸ್ಕರಿಸಿದ ಉಲ್ಲೇಖಗಳು ಕಾಣುವುದಿಲ್ಲ."
+  },
+  "status.quotes_count": {
+    "source": "{count, plural, one {{counter} quote} other {{counter} quotes}}",
+    "message": "{count, plural, one {{counter} ಉಲ್ಲೇಖ} other {{counter} ಉಲ್ಲೇಖಗಳು}}"
+  },
+  "status.read_more": {
+    "source": "Read more",
+    "message": "ಇನ್ನಷ್ಟು ಓದಿ"
+  },
+  "status.reblog": {
+    "source": "Boost",
+    "message": "ಮರುಹಂಚಿಕೊಳ್ಳಿ"
+  },
+  "status.reblog_or_quote": {
+    "source": "Boost or quote",
+    "message": "ಮರುಹಂಚಿಕೊಳ್ಳಿ ಅಥವಾ ಉಲ್ಲೇಖಿಸಿ"
+  },
+  "status.reblog_private": {
+    "source": "Share again with your followers",
+    "message": "ನಿಮ್ಮ ಹಿಂಬಾಲಕರೊಂದಿಗೆ ಮತ್ತೊಮ್ಮೆ ಹಂಚಿಕೊಳ್ಳಿ"
+  },
+  "status.reblogged_by": {
+    "source": "{name} boosted",
+    "message": "{name} ಮರುಹಂಚಿಕೊಂಡಿದ್ದಾರೆ"
+  },
+  "status.reblogs_count": {
+    "source": "{count, plural, one {{counter} boost} other {{counter} boosts}}",
+    "message": "{count, plural, one {{counter} ಮರುಹಂಚಿಕೆ} other {{counter} ಮರುಹಂಚಿಕೆಗಳು}}"
+  },
+  "status.redraft": {
+    "source": "Delete & re-draft",
+    "message": "ಅಳಿಸಿ ಮತ್ತು ಮತ್ತೆ ಕರಡು ಮಾಡಿ"
+  },
+  "status.remove_bookmark": {
+    "source": "Remove bookmark",
+    "message": "ಬುಕ್‌ಮಾರ್ಕ್ ತೆಗೆದುಹಾಕಿ"
+  },
+  "status.remove_favourite": {
+    "source": "Remove from favorites",
+    "message": "ಮೆಚ್ಚುಗೆಯನ್ನು ತೆಗೆದುಹಾಕಿ"
+  },
+  "status.remove_quote": {
+    "source": "Remove",
+    "message": "ತೆಗೆದುಹಾಕಿ"
+  },
+  "status.replied_in_thread": {
+    "source": "Replied in thread",
+    "message": "ಚರ್ಚೆಯಲ್ಲಿ ಪ್ರತ್ಯುತ್ತರಿಸಿದ್ದಾರೆ"
+  },
+  "status.replied_to": {
+    "source": "Replied to {name}",
+    "message": "{name} ಅವರಿಗೆ ಪ್ರತ್ಯುತ್ತರಿಸಿದ್ದಾರೆ"
+  },
+  "status.reply": {
+    "source": "Reply",
+    "message": "ಪ್ರತ್ಯುತ್ತರಿಸಿ"
+  },
+  "status.replyAll": {
+    "source": "Reply to thread",
+    "message": "ಚರ್ಚೆಗೆ ಪ್ರತ್ಯುತ್ತರಿಸಿ"
+  },
+  "status.report": {
+    "source": "Report @{name}",
+    "message": "@{name} ಅವರ ಬಗ್ಗೆ ವರದಿ ಮಾಡಿ"
+  },
+  "status.request_quote": {
+    "source": "Request to quote",
+    "message": "ಉಲ್ಲೇಖಿಸಲು ಅನುಮತಿ ಕೇಳಿ"
+  },
+  "status.revoke_quote": {
+    "source": "Remove my post from @{name}’s post",
+    "message": "@{name} ಅವರ ಪೋಸ್ಟ್‌ನಿಂದ ನನ್ನ ಪೋಸ್ಟ್ ತೆಗೆದುಹಾಕಿ"
+  },
+  "status.sensitive_warning": {
+    "source": "Sensitive content",
+    "message": "ಸೂಕ್ಷ್ಮ ವಿಷಯ"
+  },
+  "status.share": {
+    "source": "Share",
+    "message": "ಹಂಚಿಕೊಳ್ಳಿ"
+  },
+  "status.show_less_all": {
+    "source": "Show less for all",
+    "message": "ಎಲ್ಲದರಲ್ಲೂ ಕಡಿಮೆ ತೋರಿಸಿ"
+  },
+  "status.show_more_all": {
+    "source": "Show more for all",
+    "message": "ಎಲ್ಲದರಲ್ಲೂ ಇನ್ನಷ್ಟು ತೋರಿಸಿ"
+  },
+  "status.show_original": {
+    "source": "Show original",
+    "message": "ಮೂಲವನ್ನು ತೋರಿಸಿ"
+  },
+  "status.translate": {
+    "source": "Translate",
+    "message": "ಅನುವಾದಿಸಿ"
+  },
+  "status.translated_from_with": {
+    "source": "Translated from {lang} using {provider}",
+    "message": "{provider} ಬಳಸಿ {lang} ಭಾಷೆಯಿಂದ ಅನುವಾದಿಸಲಾಗಿದೆ"
+  },
+  "status.uncached_media_warning": {
+    "source": "Preview not available",
+    "message": "ಪೂರ್ವವೀಕ್ಷಣೆ ಲಭ್ಯವಿಲ್ಲ"
+  },
+  "status.unmute_conversation": {
+    "source": "Unmute conversation",
+    "message": "ಸಂಭಾಷಣೆಯ ಮೌನವನ್ನು ತೆಗೆದುಹಾಕಿ"
+  },
+  "status.unpin": {
+    "source": "Unpin from profile",
+    "message": "ಪ್ರೊಫೈಲ್‌ನಿಂದ ಪಿನ್ ತೆಗೆದುಹಾಕಿ"
+  },
+  "subscribed_languages.lead": {
+    "source": "Only posts in selected languages will appear on your home and list timelines after the change. Select none to receive posts in all languages.",
+    "message": "ಬದಲಾವಣೆಯ ನಂತರ ಆಯ್ಕೆ ಮಾಡಿದ ಭಾಷೆಗಳ ಪೋಸ್ಟ್‌ಗಳು ಮಾತ್ರ ನಿಮ್ಮ ಮುಖಪುಟ ಮತ್ತು ಪಟ್ಟಿಗಳ ಕಾಲಕ್ರಮದಲ್ಲಿ ಕಾಣುತ್ತವೆ. ಎಲ್ಲ ಭಾಷೆಗಳ ಪೋಸ್ಟ್‌ಗಳನ್ನು ಪಡೆಯಲು ಯಾವುದನ್ನೂ ಆಯ್ಕೆ ಮಾಡಬೇಡಿ."
+  },
+  "subscribed_languages.save": {
+    "source": "Save changes",
+    "message": "ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸಿ"
+  },
+  "subscribed_languages.target": {
+    "source": "Change subscribed languages for {target}",
+    "message": "{target} ಗಾಗಿ ಚಂದಾದಾರರಾಗಿರುವ ಭಾಷೆಗಳನ್ನು ಬದಲಿಸಿ"
+  },
+  "tabs_bar.home": {
+    "source": "Home",
+    "message": "ಮುಖಪುಟ"
+  },
+  "tabs_bar.menu": {
+    "source": "Menu",
+    "message": "ಮೆನು"
+  },
+  "tabs_bar.notifications": {
+    "source": "Notifications",
+    "message": "ಸೂಚನೆಗಳು"
+  },
+  "tabs_bar.publish": {
+    "source": "New Post",
+    "message": "ಹೊಸ ಪೋಸ್ಟ್"
+  },
+  "tabs_bar.quick_links": {
+    "source": "Quick links",
+    "message": "ತ್ವರಿತ ಕೊಂಡಿಗಳು"
+  },
+  "tabs_bar.search": {
+    "source": "Search",
+    "message": "ಹುಡುಕಿ"
+  },
+  "tag.remove": {
+    "source": "Remove",
+    "message": "ತೆಗೆದುಹಾಕಿ"
+  },
+  "terms_of_service.effective_as_of": {
+    "source": "Effective as of {date}",
+    "message": "{date} ರಿಂದ ಜಾರಿಯಲ್ಲಿದೆ"
+  },
+  "terms_of_service.title": {
+    "source": "Terms of Service",
+    "message": "ಸೇವೆಯ ನಿಯಮಗಳು"
+  },
+  "terms_of_service.upcoming_changes_on": {
+    "source": "Upcoming changes on {date}",
+    "message": "ಮುಂದಿನ ಬದಲಾವಣೆಗಳು {date} ರಂದು"
+  },
+  "time_remaining.days": {
+    "source": "{number, plural, one {# day} other {# days}} left",
+    "message": "{number, plural, one {# ದಿನ ಉಳಿದಿದೆ} other {# ದಿನಗಳು ಉಳಿದಿವೆ}}"
+  },
+  "time_remaining.hours": {
+    "source": "{number, plural, one {# hour} other {# hours}} left",
+    "message": "{number, plural, one {# ಗಂಟೆ ಉಳಿದಿದೆ} other {# ಗಂಟೆಗಳು ಉಳಿದಿವೆ}}"
+  },
+  "time_remaining.minutes": {
+    "source": "{number, plural, one {# minute} other {# minutes}} left",
+    "message": "{number, plural, one {# ನಿಮಿಷ ಉಳಿದಿದೆ} other {# ನಿಮಿಷಗಳು ಉಳಿದಿವೆ}}"
+  },
+  "time_remaining.moments": {
+    "source": "Moments remaining",
+    "message": "ಕೆಲವೇ ಕ್ಷಣಗಳು ಉಳಿದಿವೆ"
+  },
+  "time_remaining.seconds": {
+    "source": "{number, plural, one {# second} other {# seconds}} left",
+    "message": "{number, plural, one {# ಸೆಕೆಂಡ್ ಉಳಿದಿದೆ} other {# ಸೆಕೆಂಡುಗಳು ಉಳಿದಿವೆ}}"
+  },
+  "trends.trending_now": {
+    "source": "Trending now",
+    "message": "ಈಗ ಜನಪ್ರಿಯವಾಗಿರುವವು"
+  },
+  "ui.beforeunload": {
+    "source": "Your draft will be lost if you leave Mastodon.",
+    "message": "ನೀವು Mastodon ನಿಂದ ಹೊರಬಂದರೆ ನಿಮ್ಮ ಕರಡು ಕಳೆದುಹೋಗುತ್ತದೆ."
+  },
+  "units.short.billion": {
+    "source": "{count}B",
+    "message": "{count} ಶತಕೋಟಿ"
+  },
+  "units.short.million": {
+    "source": "{count}M",
+    "message": "{count} ದಶಲಕ್ಷ"
+  },
+  "units.short.thousand": {
+    "source": "{count}K",
+    "message": "{count} ಸಾವಿರ"
+  },
+  "upload_area.title": {
+    "source": "Drag & drop to upload",
+    "message": "ಅಪ್‌ಲೋಡ್ ಮಾಡಲು ಎಳೆದು ಬಿಡಿ"
+  },
+  "upload_button.label": {
+    "source": "Add images, a video or an audio file",
+    "message": "ಚಿತ್ರಗಳನ್ನು, ವೀಡಿಯೊ ಅಥವಾ ಆಡಿಯೊ ಕಡತವನ್ನು ಸೇರಿಸಿ"
+  },
+  "upload_error.limit": {
+    "source": "File upload limit exceeded.",
+    "message": "ಕಡತ ಅಪ್‌ಲೋಡ್ ಮಿತಿ ಮೀರಿದೆ."
+  },
+  "upload_error.poll": {
+    "source": "File upload not allowed with polls.",
+    "message": "ಸಮೀಕ್ಷೆಯಿರುವ ಪೋಸ್ಟ್‌ಗೆ ಕಡತ ಅಪ್‌ಲೋಡ್ ಮಾಡಲು ಅನುಮತಿಯಿಲ್ಲ."
+  },
+  "upload_error.quote": {
+    "source": "File upload not allowed with quotes.",
+    "message": "ಉಲ್ಲೇಖವಿರುವ ಪೋಸ್ಟ್‌ಗೆ ಕಡತ ಅಪ್‌ಲೋಡ್ ಮಾಡಲು ಅನುಮತಿಯಿಲ್ಲ."
+  },
+  "upload_form.drag_and_drop.instructions": {
+    "source": "To pick up a media attachment, press space or enter. While dragging, use the arrow keys to move the media attachment in any given direction. Press space or enter again to drop the media attachment in its new position, or press escape to cancel.",
+    "message": "ಮಾಧ್ಯಮ ಲಗತ್ತನ್ನು ಎತ್ತಲು ಸ್ಪೇಸ್ ಅಥವಾ ಎಂಟರ್ ಒತ್ತಿ. ಅದನ್ನು ಎಳೆಯುವಾಗ ಬಾಣದ ಕೀಲಿಗಳನ್ನು ಬಳಸಿ ಬೇಕಾದ ದಿಕ್ಕಿಗೆ ಸರಿಸಿ. ಹೊಸ ಸ್ಥಳದಲ್ಲಿ ಲಗತ್ತನ್ನು ಬಿಡಲು ಮತ್ತೆ ಸ್ಪೇಸ್ ಅಥವಾ ಎಂಟರ್ ಒತ್ತಿ. ರದ್ದುಮಾಡಲು ಎಸ್ಕೇಪ್ ಒತ್ತಿ."
+  },
+  "upload_form.drag_and_drop.on_drag_cancel": {
+    "source": "Dragging was cancelled. Media attachment {item} was dropped.",
+    "message": "ಎಳೆಯುವಿಕೆಯನ್ನು ರದ್ದುಮಾಡಲಾಗಿದೆ. {item} ಮಾಧ್ಯಮ ಲಗತ್ತನ್ನು ಬಿಡಲಾಗಿದೆ."
+  },
+  "upload_form.drag_and_drop.on_drag_end": {
+    "source": "Media attachment {item} was dropped.",
+    "message": "{item} ಮಾಧ್ಯಮ ಲಗತ್ತನ್ನು ಬಿಡಲಾಗಿದೆ."
+  },
+  "upload_form.drag_and_drop.on_drag_over": {
+    "source": "Media attachment {item} was moved.",
+    "message": "{item} ಮಾಧ್ಯಮ ಲಗತ್ತನ್ನು ಸರಿಸಲಾಗಿದೆ."
+  },
+  "upload_form.drag_and_drop.on_drag_start": {
+    "source": "Picked up media attachment {item}.",
+    "message": "{item} ಮಾಧ್ಯಮ ಲಗತ್ತನ್ನು ಎತ್ತಲಾಗಿದೆ."
+  },
+  "upload_form.edit": {
+    "source": "Edit",
+    "message": "ಸಂಪಾದಿಸಿ"
+  },
+  "upload_progress.processing": {
+    "source": "Processing…",
+    "message": "ಸಂಸ್ಕರಿಸಲಾಗುತ್ತಿದೆ…"
+  },
+  "username.taken": {
+    "source": "That username is taken. Try another",
+    "message": "ಆ ಬಳಕೆದಾರ ಹೆಸರನ್ನು ಈಗಾಗಲೇ ಬಳಸಲಾಗುತ್ತಿದೆ. ಬೇರೊಂದನ್ನು ಪ್ರಯತ್ನಿಸಿ"
+  },
+  "video.close": {
+    "source": "Close video",
+    "message": "ವೀಡಿಯೊ ಮುಚ್ಚಿ"
+  },
+  "video.download": {
+    "source": "Download file",
+    "message": "ಕಡತವನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ"
+  },
+  "video.exit_fullscreen": {
+    "source": "Exit full screen",
+    "message": "ಪೂರ್ಣ ಪರದೆಯಿಂದ ಹೊರಬನ್ನಿ"
+  },
+  "video.expand": {
+    "source": "Expand video",
+    "message": "ವೀಡಿಯೊ ವಿಸ್ತರಿಸಿ"
+  },
+  "video.fullscreen": {
+    "source": "Full screen",
+    "message": "ಪೂರ್ಣ ಪರದೆ"
+  },
+  "video.hide": {
+    "source": "Hide video",
+    "message": "ವೀಡಿಯೊ ಮರೆಮಾಡಿ"
+  },
+  "video.mute": {
+    "source": "Mute",
+    "message": "ಮೌನಗೊಳಿಸಿ"
+  },
+  "video.pause": {
+    "source": "Pause",
+    "message": "ತಾತ್ಕಾಲಿಕವಾಗಿ ನಿಲ್ಲಿಸಿ"
+  },
+  "video.play": {
+    "source": "Play",
+    "message": "ಪ್ಲೇ ಮಾಡಿ"
+  },
+  "video.skip_backward": {
+    "source": "Skip backward",
+    "message": "ಹಿಂದಕ್ಕೆ ಜಿಗಿಯಿರಿ"
+  },
+  "video.skip_forward": {
+    "source": "Skip forward",
+    "message": "ಮುಂದಕ್ಕೆ ಜಿಗಿಯಿರಿ"
+  },
+  "video.unmute": {
+    "source": "Unmute",
+    "message": "ಧ್ವನಿ ಆನ್ ಮಾಡಿ"
+  },
+  "video.volume_down": {
+    "source": "Volume down",
+    "message": "ಧ್ವನಿ ಕಡಿಮೆ ಮಾಡಿ"
+  },
+  "video.volume_up": {
+    "source": "Volume up",
+    "message": "ಧ್ವನಿ ಹೆಚ್ಚಿಸಿ"
+  },
+  "visibility_modal.button_title": {
+    "source": "Set visibility",
+    "message": "ಗೋಚರತೆಯನ್ನು ಹೊಂದಿಸಿ"
+  },
+  "visibility_modal.direct_quote_warning.text": {
+    "source": "If you save the current settings, the embedded quote will be converted to a link.",
+    "message": "ಈಗಿನ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಉಳಿಸಿದರೆ ಪೋಸ್ಟ್‌ನಲ್ಲಿ ಅಳವಡಿಸಿದ ಉಲ್ಲೇಖವು ಕೊಂಡಿಯಾಗಿ ಬದಲಾಗುತ್ತದೆ."
+  },
+  "visibility_modal.direct_quote_warning.title": {
+    "source": "Quotes can't be embedded in private mentions",
+    "message": "ಖಾಸಗಿ ಪ್ರಸ್ತಾಪಗಳಲ್ಲಿ ಉಲ್ಲೇಖವನ್ನು ಅಳವಡಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ"
+  },
+  "visibility_modal.header": {
+    "source": "Visibility and interaction",
+    "message": "ಗೋಚರತೆ ಮತ್ತು ಸಂವಹನ"
+  },
+  "visibility_modal.helper.direct_quoting": {
+    "source": "Private mentions authored on Mastodon can't be quoted by others.",
+    "message": "Mastodon ನಲ್ಲಿ ಬರೆಯಲಾದ ಖಾಸಗಿ ಪ್ರಸ್ತಾಪಗಳನ್ನು ಇತರರು ಉಲ್ಲೇಖಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ."
+  },
+  "visibility_modal.helper.privacy_editing": {
+    "source": "Visibility can't be changed after a post is published.",
+    "message": "ಪೋಸ್ಟ್ ಪ್ರಕಟವಾದ ನಂತರ ಅದರ ಗೋಚರತೆಯನ್ನು ಬದಲಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ."
+  },
+  "visibility_modal.helper.privacy_private_self_quote": {
+    "source": "Self-quotes of private posts cannot be made public.",
+    "message": "ನಿಮ್ಮದೇ ಖಾಸಗಿ ಪೋಸ್ಟ್‌ಗಳಿಗೆ ನೀವು ನೀಡುವ ಉಲ್ಲೇಖಗಳನ್ನು ಸಾರ್ವಜನಿಕಗೊಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ."
+  },
+  "visibility_modal.helper.private_quoting": {
+    "source": "Follower-only posts authored on Mastodon can't be quoted by others.",
+    "message": "Mastodon ನಲ್ಲಿ ಬರೆಯಲಾದ, ಹಿಂಬಾಲಕರಿಗೆ ಮಾತ್ರ ಮೀಸಲಾದ ಪೋಸ್ಟ್‌ಗಳನ್ನು ಇತರರು ಉಲ್ಲೇಖಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ."
+  },
+  "visibility_modal.helper.unlisted_quoting": {
+    "source": "When people quote you, their post will also be hidden from trending timelines.",
+    "message": "ಇತರರು ನಿಮ್ಮ ಪೋಸ್ಟ್ ಅನ್ನು ಉಲ್ಲೇಖಿಸಿದಾಗ, ಅವರ ಪೋಸ್ಟ್ ಕೂಡ ಪ್ರವೃತ್ತಿಗಳ ಕಾಲಕ್ರಮದಲ್ಲಿ ಕಾಣುವುದಿಲ್ಲ."
+  },
+  "visibility_modal.instructions": {
+    "source": "Control who can interact with this post. You can also apply settings to all future posts by navigating to <link>Preferences > Posting defaults</link>.",
+    "message": "ಈ ಪೋಸ್ಟ್‌ನೊಂದಿಗೆ ಯಾರು ಸಂವಹನ ನಡೆಸಬಹುದು ಎಂಬುದನ್ನು ನಿಯಂತ್ರಿಸಿ. <link>ಆದ್ಯತೆಗಳು > ಪೋಸ್ಟ್ ಪ್ರಕಟಣೆಯ ಪೂರ್ವನಿಯೋಜಿತಗಳು</link> ಗೆ ಹೋಗಿ ಈ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಮುಂದಿನ ಎಲ್ಲ ಪೋಸ್ಟ್‌ಗಳಿಗೂ ಅನ್ವಯಿಸಬಹುದು."
+  },
+  "visibility_modal.privacy_label": {
+    "source": "Visibility",
+    "message": "ಗೋಚರತೆ"
+  },
+  "visibility_modal.quote_followers": {
+    "source": "Followers only",
+    "message": "ಹಿಂಬಾಲಕರು ಮಾತ್ರ"
+  },
+  "visibility_modal.quote_label": {
+    "source": "Who can quote",
+    "message": "ಯಾರು ಉಲ್ಲೇಖಿಸಬಹುದು"
+  },
+  "visibility_modal.quote_nobody": {
+    "source": "Just me",
+    "message": "ನಾನು ಮಾತ್ರ"
+  },
+  "visibility_modal.quote_public": {
+    "source": "Anyone",
+    "message": "ಯಾರಾದರೂ"
+  },
+  "visibility_modal.save": {
+    "source": "Save",
+    "message": "ಉಳಿಸಿ"
   }
 }

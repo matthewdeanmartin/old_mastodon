@@ -1,0 +1,197 @@
+{
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Translate the historical wording."
+  },
+  "empty_column.direct": {
+    "source": "You don't have any direct messages yet. When you send or receive one, it will show up here.",
+    "message": "Nu ai încă mesaje directe. Mesajele apar aici după ce le trimiți sau le primești.",
+    "reason": "Translate the historical wording."
+  },
+  "explore.search_results": {
+    "source": "Search results",
+    "message": "Rezultatele căutării",
+    "reason": "Translate the historical wording."
+  },
+  "explore.suggested_follows": {
+    "source": "For you",
+    "message": "Pentru tine",
+    "reason": "Translate the historical wording."
+  },
+  "explore.title": {
+    "source": "Explore",
+    "message": "Explorează",
+    "reason": "Translate the historical wording."
+  },
+  "footer.invite": {
+    "source": "Invite people",
+    "message": "Invită persoane",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.description.favourite": {
+    "source": "With an account on Mastodon, you can favourite this post to let the author know you appreciate it and save it for later.",
+    "message": "Cu un cont Mastodon poți adăuga această postare la favorite, ca să-i arăți autorului că o apreciezi și s-o găsești mai târziu.",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.description.follow": {
+    "source": "With an account on Mastodon, you can follow {name} to receive their posts in your home feed.",
+    "message": "Cu un cont Mastodon poți urmări contul {name} pentru a-i vedea postările în fluxul principal.",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.description.reblog": {
+    "source": "With an account on Mastodon, you can boost this post to share it with your own followers.",
+    "message": "Cu un cont Mastodon poți redistribui această postare urmăritorilor tăi.",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.description.reply": {
+    "source": "With an account on Mastodon, you can respond to this post.",
+    "message": "Cu un cont Mastodon poți răspunde la această postare.",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.other_server_instructions": {
+    "source": "Copy and paste this URL into the search field of your favourite Mastodon app or the web interface of your Mastodon server.",
+    "message": "Copiază acest URL și lipește-l în câmpul de căutare al aplicației tale Mastodon preferate sau al interfeței web a serverului tău Mastodon.",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.preamble": {
+    "source": "Since Mastodon is decentralized, you can use your existing account hosted by another Mastodon server or compatible platform if you don't have an account on this one.",
+    "message": "Mastodon este descentralizat. Dacă nu ai cont pe acest server, poți folosi contul pe care îl ai pe alt server Mastodon sau pe o platformă compatibilă.",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.title.favourite": {
+    "source": "Favourite {name}'s post",
+    "message": "Adaugă la favorite postarea contului {name}",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.title.follow": {
+    "source": "Follow {name}",
+    "message": "Urmărește contul {name}",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.title.reblog": {
+    "source": "Boost {name}'s post",
+    "message": "Redistribuie postarea contului {name}",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.title.reply": {
+    "source": "Reply to {name}'s post",
+    "message": "Răspunde la postarea contului {name}",
+    "reason": "Translate the historical wording."
+  },
+  "keyboard_shortcuts.direct": {
+    "source": "to open direct messages column",
+    "message": "Deschide coloana cu mesaje directe",
+    "reason": "Translate the historical wording."
+  },
+  "limited_account_hint.title": {
+    "source": "This profile has been hidden by the moderators of {domain}.",
+    "message": "Acest profil a fost ascuns de moderatorii serverului {domain}.",
+    "reason": "Translate the historical wording."
+  },
+  "navigation_bar.direct": {
+    "source": "Direct messages",
+    "message": "Mesaje directe",
+    "reason": "Translate the historical wording."
+  },
+  "navigation_bar.explore": {
+    "source": "Explore",
+    "message": "Explorează",
+    "reason": "Translate the historical wording."
+  },
+  "navigation_bar.personal": {
+    "source": "Personal",
+    "message": "Personal",
+    "reason": "Translate the historical wording."
+  },
+  "not_signed_in_indicator.not_signed_in": {
+    "source": "You need to sign in to access this resource.",
+    "message": "Trebuie să te autentifici pentru a accesa această resursă.",
+    "reason": "Translate the historical wording."
+  },
+  "privacy.public.long": {
+    "source": "Visible for all",
+    "message": "Vizibil pentru toată lumea",
+    "reason": "Translate the historical wording."
+  },
+  "privacy.unlisted.long": {
+    "source": "Visible for all, but opted-out of discovery features",
+    "message": "Vizibil pentru toată lumea, dar exclus din funcțiile de descoperire a conținutului",
+    "reason": "Translate the historical wording."
+  },
+  "report.category.title": {
+    "source": "Tell us what's going on with this {type}",
+    "message": "Descrie problema legată de: {type}",
+    "reason": "Translate the historical wording."
+  },
+  "report.category.title_account": {
+    "source": "profile",
+    "message": "profil",
+    "reason": "Translate the historical wording."
+  },
+  "report.category.title_status": {
+    "source": "post",
+    "message": "postare",
+    "reason": "Translate the historical wording."
+  },
+  "search_popout.tips.hashtag": {
+    "source": "hashtag",
+    "message": "hashtag",
+    "reason": "Translate the historical wording."
+  },
+  "search_results.nothing_found": {
+    "source": "Could not find anything for these search terms",
+    "message": "Nu s-au găsit rezultate pentru acești termeni de căutare",
+    "reason": "Translate the historical wording."
+  },
+  "search_results.title": {
+    "source": "Search for {q}",
+    "message": "Caută {q}",
+    "reason": "Translate the historical wording."
+  },
+  "server_banner.introduction": {
+    "source": "{domain} is part of the decentralized social network powered by {mastodon}.",
+    "message": "{domain} face parte din rețeaua socială descentralizată bazată pe {mastodon}.",
+    "reason": "Translate the historical wording."
+  },
+  "server_banner.learn_more": {
+    "source": "Learn more",
+    "message": "Află mai multe",
+    "reason": "Translate the historical wording."
+  },
+  "sign_in_banner.sign_in": {
+    "source": "Sign in",
+    "message": "Autentifică-te",
+    "reason": "Translate the historical wording."
+  },
+  "sign_in_banner.text": {
+    "source": "Sign in to follow profiles or hashtags, favourite, share and reply to posts, or interact from your account on a different server.",
+    "message": "Autentifică-te pentru a urmări profiluri sau hashtaguri, a adăuga postări la favorite, a le redistribui sau a răspunde. Poți interacționa și cu contul tău de pe alt server.",
+    "reason": "Translate the historical wording."
+  },
+  "status.edited": {
+    "source": "Edited {date}",
+    "message": "Editată la {date}",
+    "reason": "Translate the historical wording."
+  },
+  "status.hide": {
+    "source": "Hide toot",
+    "message": "Ascunde postarea",
+    "reason": "Translate the historical wording."
+  },
+  "status.show_filter_reason": {
+    "source": "Show anyway",
+    "message": "Afișează oricum",
+    "reason": "Translate the historical wording."
+  },
+  "tabs_bar.local_timeline": {
+    "source": "Local",
+    "message": "Local",
+    "reason": "Translate the historical wording."
+  },
+  "upload_form.description_missing": {
+    "source": "No description added",
+    "message": "Nicio descriere adăugată",
+    "reason": "Translate the historical wording."
+  }
+}

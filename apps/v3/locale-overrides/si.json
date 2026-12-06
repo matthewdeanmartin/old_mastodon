@@ -1,0 +1,447 @@
+{
+  "account.cancel_follow_request": {
+    "source": "Cancel follow request",
+    "message": "අනුගමනය කිරීමේ ඉල්ලීම අවලංගු කරන්න",
+    "reason": "Translate the historical wording."
+  },
+  "account.followers_counter": {
+    "source": "{count, plural, one {{counter} Follower} other {{counter} Followers}}",
+    "message": "{count, plural, other {අනුගාමිකයන් {counter}}}",
+    "reason": "Translate the historical wording."
+  },
+  "account.following_counter": {
+    "source": "{count, plural, one {{counter} Following} other {{counter} Following}}",
+    "message": "{count, plural, other {අනුගමනය කරන ගිණුම් {counter}}}",
+    "reason": "Translate the historical wording."
+  },
+  "account.moved_to": {
+    "source": "{name} has moved to:",
+    "message": "{name} මෙතැනට මාරු වී ඇත:",
+    "reason": "Translate the historical wording."
+  },
+  "account.mute_notifications": {
+    "source": "Mute notifications from @{name}",
+    "message": "@{name} වෙතින් එන දැනුම්දීම් නිහඬ කරන්න",
+    "reason": "Translate the historical wording."
+  },
+  "account.unmute_notifications": {
+    "source": "Unmute notifications from @{name}",
+    "message": "@{name} වෙතින් එන දැනුම්දීම් යළි සක්‍රීය කරන්න",
+    "reason": "Translate the historical wording."
+  },
+  "autosuggest_hashtag.per_week": {
+    "source": "{count} per week",
+    "message": "සතියකට {count}",
+    "reason": "Translate the historical wording."
+  },
+  "bundle_column_error.body": {
+    "source": "Something went wrong while loading this component.",
+    "message": "මෙම කොටස පූරණය කිරීමේදී දෝෂයක් ඇති විය.",
+    "reason": "Translate the historical wording."
+  },
+  "bundle_modal_error.message": {
+    "source": "Something went wrong while loading this component.",
+    "message": "මෙම කොටස පූරණය කිරීමේදී දෝෂයක් ඇති විය.",
+    "reason": "Translate the historical wording."
+  },
+  "column.direct": {
+    "source": "Direct messages",
+    "message": "සෘජු පණිවිඩ",
+    "reason": "Translate the historical wording."
+  },
+  "compose_form.poll.option_placeholder": {
+    "source": "Choice {number}",
+    "message": "විකල්පය {number}",
+    "reason": "Translate the historical wording."
+  },
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Translate the historical wording."
+  },
+  "compose_form.save_changes": {
+    "source": "Save changes",
+    "message": "වෙනස්කම් සුරකින්න",
+    "reason": "Translate the historical wording."
+  },
+  "confirmations.domain_block.message": {
+    "source": "Are you really, really sure you want to block the entire {domain}? In most cases a few targeted blocks or mutes are sufficient and preferable. You will not see content from that domain in any public timelines or your notifications. Your followers from that domain will be removed.",
+    "message": "{domain} වසම සම්පූර්ණයෙන් අවහිර කිරීමට ඔබට විශ්වාසද? බොහෝ විට තෝරාගත් ගිණුම් කිහිපයක් අවහිර කිරීම හෝ නිහඬ කිරීම ප්‍රමාණවත් වන අතර වඩා සුදුසුය. එම වසමේ අන්තර්ගතය පොදු කාලරේඛාවල හෝ දැනුම්දීම්වල නොපෙනේ. එම වසමේ ඔබගේ අනුගාමිකයන් ඉවත් කෙරේ.",
+    "reason": "Translate the historical wording."
+  },
+  "confirmations.mute.explanation": {
+    "source": "This will hide posts from them and posts mentioning them, but it will still allow them to see your posts and follow you.",
+    "message": "ඔවුන්ගේ පළ කිරීම් සහ ඔවුන් සඳහන් කරන පළ කිරීම් සැඟවේ. ඔවුන්ට තවමත් ඔබගේ පළ කිරීම් බැලීමට සහ ඔබ අනුගමනය කිරීමට හැකිය.",
+    "reason": "Translate the historical wording."
+  },
+  "confirmations.reply.message": {
+    "source": "Replying now will overwrite the message you are currently composing. Are you sure you want to proceed?",
+    "message": "දැන් පිළිතුරු දීමෙන් ඔබ ලියමින් සිටින පණිවිඩය ප්‍රතිස්ථාපනය වේ. දිගටම කරගෙන යාමට ඔබට විශ්වාසද?",
+    "reason": "Translate the historical wording."
+  },
+  "confirmations.unfollow.message": {
+    "source": "Are you sure you want to unfollow {name}?",
+    "message": "{name} අනුගමනය කිරීම නැවැත්වීමට ඔබට විශ්වාසද?",
+    "reason": "Translate the historical wording."
+  },
+  "empty_column.direct": {
+    "source": "You don't have any direct messages yet. When you send or receive one, it will show up here.",
+    "message": "ඔබට තවම සෘජු පණිවිඩ නැත. ඔබ යවන හෝ ලබන පණිවිඩ මෙහි පෙන්වනු ඇත.",
+    "reason": "Translate the historical wording."
+  },
+  "empty_column.follow_recommendations": {
+    "source": "Looks like no suggestions could be generated for you. You can try using search to look for people you might know or explore trending hashtags.",
+    "message": "ඔබට යෝජනා කිරීමට ගිණුම් සොයාගත නොහැකි විය. ඔබ හඳුනන අය සෙවීමට හෝ ජනප්‍රිය හැෂ්ටැග් බැලීමට උත්සාහ කරන්න.",
+    "reason": "Translate the historical wording."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up. {suggestions}",
+    "message": "ඔබගේ මුල් පිටුවේ කාලරේඛාව හිස්ය! තවත් අය අනුගමනය කර එයට පළ කිරීම් එක් කරගන්න. {suggestions}",
+    "reason": "Translate the historical wording."
+  },
+  "empty_column.home.suggestions": {
+    "source": "See some suggestions",
+    "message": "යෝජනා කිහිපයක් බලන්න",
+    "reason": "Translate the historical wording."
+  },
+  "empty_column.lists": {
+    "source": "You don't have any lists yet. When you create one, it will show up here.",
+    "message": "ඔබට තවම ලැයිස්තු නැත. ඔබ සාදන ලැයිස්තු මෙහි පෙන්වනු ඇත.",
+    "reason": "Translate the historical wording."
+  },
+  "explore.search_results": {
+    "source": "Search results",
+    "message": "සෙවුම් ප්‍රතිඵල",
+    "reason": "Translate the historical wording."
+  },
+  "explore.suggested_follows": {
+    "source": "For you",
+    "message": "ඔබ සඳහා",
+    "reason": "Translate the historical wording."
+  },
+  "explore.title": {
+    "source": "Explore",
+    "message": "ගවේෂණය",
+    "reason": "Translate the historical wording."
+  },
+  "follow_recommendations.done": {
+    "source": "Done",
+    "message": "අවසන්",
+    "reason": "Translate the historical wording."
+  },
+  "follow_recommendations.heading": {
+    "source": "Follow people you'd like to see posts from! Here are some suggestions.",
+    "message": "පළ කිරීම් දැකීමට කැමති අය අනුගමනය කරන්න! මෙන්න යෝජනා කිහිපයක්.",
+    "reason": "Translate the historical wording."
+  },
+  "follow_recommendations.lead": {
+    "source": "Posts from people you follow will show up in chronological order on your home feed. Don't be afraid to make mistakes, you can unfollow people just as easily any time!",
+    "message": "ඔබ අනුගමනය කරන අයගේ පළ කිරීම් කාලානුක්‍රමිකව මුල් පිටුවේ පෙන්වනු ඇත. තේරීම ගැන කරදර වීමට අවශ්‍ය නැත. ඕනෑම වේලාවක අනුගමනය නතර කළ හැකිය.",
+    "reason": "Translate the historical wording."
+  },
+  "getting_started.open_source_notice": {
+    "source": "Mastodon is open source software. You can contribute or report issues on GitHub at {github}.",
+    "message": "Mastodon යනු විවෘත මූලාශ්‍ර මෘදුකාංගයකි. GitHub හි {github} වෙතින් දායක වීමට හෝ ගැටලු වාර්තා කිරීමට හැකිය.",
+    "reason": "Translate the historical wording."
+  },
+  "keyboard_shortcuts.direct": {
+    "source": "to open direct messages column",
+    "message": "සෘජු පණිවිඩ තීරුව විවෘත කරන්න",
+    "reason": "Translate the historical wording."
+  },
+  "lightbox.compress": {
+    "source": "Compress image view box",
+    "message": "රූප දසුන හකුළන්න",
+    "reason": "Translate the historical wording."
+  },
+  "lightbox.expand": {
+    "source": "Expand image view box",
+    "message": "රූප දසුන විහිදන්න",
+    "reason": "Translate the historical wording."
+  },
+  "limited_account_hint.title": {
+    "source": "This profile has been hidden by the moderators of your server.",
+    "message": "මේ පැතිකඩ ඔබගේ සේවාදායකයේ පරිපාලකයන් විසින් සඟවා ඇත.",
+    "reason": "Translate the historical wording."
+  },
+  "lists.account.remove": {
+    "source": "Remove from list",
+    "message": "ලැයිස්තුවෙන් ඉවත් කරන්න",
+    "reason": "Translate the historical wording."
+  },
+  "lists.edit.submit": {
+    "source": "Change title",
+    "message": "මාතෘකාව වෙනස් කරන්න",
+    "reason": "Translate the historical wording."
+  },
+  "lists.new.title_placeholder": {
+    "source": "New list title",
+    "message": "නව ලැයිස්තුවේ මාතෘකාව",
+    "reason": "Translate the historical wording."
+  },
+  "lists.replies_policy.title": {
+    "source": "Show replies to:",
+    "message": "මෙම අයට දුන් පිළිතුරු පෙන්වන්න:",
+    "reason": "Translate the historical wording."
+  },
+  "lists.search": {
+    "source": "Search among people you follow",
+    "message": "ඔබ අනුගමනය කරන අය අතර සොයන්න",
+    "reason": "Translate the historical wording."
+  },
+  "lists.subheading": {
+    "source": "Your lists",
+    "message": "ඔබගේ ලැයිස්තු",
+    "reason": "Translate the historical wording."
+  },
+  "media_gallery.toggle_visible": {
+    "source": "{number, plural, one {Hide image} other {Hide images}}",
+    "message": "{number, plural, one {රූපය සඟවන්න} other {රූප සඟවන්න}}",
+    "reason": "Translate the historical wording."
+  },
+  "missing_indicator.label": {
+    "source": "Not found",
+    "message": "හමු නොවීය",
+    "reason": "Translate the historical wording."
+  },
+  "missing_indicator.sublabel": {
+    "source": "This resource could not be found",
+    "message": "මේ සම්පත සොයාගත නොහැකි විය",
+    "reason": "Translate the historical wording."
+  },
+  "mute_modal.duration": {
+    "source": "Duration",
+    "message": "කාලසීමාව",
+    "reason": "Translate the historical wording."
+  },
+  "mute_modal.hide_notifications": {
+    "source": "Hide notifications from this user?",
+    "message": "මේ පරිශීලකයාගේ දැනුම්දීම් සඟවන්නද?",
+    "reason": "Translate the historical wording."
+  },
+  "mute_modal.indefinite": {
+    "source": "Indefinite",
+    "message": "කාලසීමාවක් නැත",
+    "reason": "Translate the historical wording."
+  },
+  "navigation_bar.community_timeline": {
+    "source": "Local timeline",
+    "message": "ස්ථානීය කාලරේඛාව",
+    "reason": "Translate the historical wording."
+  },
+  "navigation_bar.direct": {
+    "source": "Direct messages",
+    "message": "සෘජු පණිවිඩ",
+    "reason": "Translate the historical wording."
+  },
+  "navigation_bar.discover": {
+    "source": "Discover",
+    "message": "සොයා ගන්න",
+    "reason": "Translate the historical wording."
+  },
+  "navigation_bar.explore": {
+    "source": "Explore",
+    "message": "ගවේෂණය",
+    "reason": "Translate the historical wording."
+  },
+  "navigation_bar.public_timeline": {
+    "source": "Federated timeline",
+    "message": "ෆෙඩිවර්ස් කාලරේඛාව",
+    "reason": "Translate the historical wording."
+  },
+  "notification.mention": {
+    "source": "{name} mentioned you",
+    "message": "{name} ඔබව සඳහන් කළේය",
+    "reason": "Translate the historical wording."
+  },
+  "notification.poll": {
+    "source": "A poll you have voted in has ended",
+    "message": "ඔබ ඡන්දය දුන් මත විමසුමක් අවසන් වී ඇත",
+    "reason": "Translate the historical wording."
+  },
+  "notifications.column_settings.filter_bar.show_bar": {
+    "source": "Show filter bar",
+    "message": "පෙරහන් තීරුව පෙන්වන්න",
+    "reason": "Translate the historical wording."
+  },
+  "privacy.direct.long": {
+    "source": "Visible for mentioned users only",
+    "message": "සඳහන් කළ අයට පමණක් පෙනේ",
+    "reason": "Translate the historical wording."
+  },
+  "privacy.private.long": {
+    "source": "Visible for followers only",
+    "message": "අනුගාමිකයන්ට පමණක් පෙනේ",
+    "reason": "Translate the historical wording."
+  },
+  "privacy.public.long": {
+    "source": "Visible for all",
+    "message": "සියල්ලන්ටම පෙනේ",
+    "reason": "Translate the historical wording."
+  },
+  "privacy.unlisted.long": {
+    "source": "Visible for all, but opted-out of discovery features",
+    "message": "සියල්ලන්ටම පෙනේ. නව අන්තර්ගත සොයාගැනීමේ දසුන්වල පෙන්වන්නේ නැත",
+    "reason": "Translate the historical wording."
+  },
+  "privacy.unlisted.short": {
+    "source": "Unlisted",
+    "message": "ලැයිස්තුගත කර නැත",
+    "reason": "Translate the historical wording."
+  },
+  "regeneration_indicator.sublabel": {
+    "source": "Your home feed is being prepared!",
+    "message": "ඔබගේ මුල් පිටුවේ කාලරේඛාව සකසමින් පවතී!",
+    "reason": "Translate the historical wording."
+  },
+  "report.category.title": {
+    "source": "Tell us what's going on with this {type}",
+    "message": "මේ ගැන ඇති ගැටලුව විස්තර කරන්න: {type}",
+    "reason": "Translate the historical wording."
+  },
+  "report.category.title_account": {
+    "source": "profile",
+    "message": "පැතිකඩ",
+    "reason": "Translate the historical wording."
+  },
+  "report.category.title_status": {
+    "source": "post",
+    "message": "පළ කිරීම",
+    "reason": "Translate the historical wording."
+  },
+  "search_popout.search_format": {
+    "source": "Advanced search format",
+    "message": "උසස් සෙවුම් ආකෘතිය",
+    "reason": "Translate the historical wording."
+  },
+  "search_popout.tips.hashtag": {
+    "source": "hashtag",
+    "message": "හැෂ්ටැගය",
+    "reason": "Translate the historical wording."
+  },
+  "search_popout.tips.text": {
+    "source": "Simple text returns matching display names, usernames and hashtags",
+    "message": "සරල පාඨ සෙවුමෙන් ගැළපෙන දර්ශන නම්, පරිශීලක නම් සහ හැෂ්ටැග් ලැබේ",
+    "reason": "Translate the historical wording."
+  },
+  "search_results.nothing_found": {
+    "source": "Could not find anything for these search terms",
+    "message": "මේ සෙවුම් පද සඳහා කිසිවක් සොයාගත නොහැකි විය",
+    "reason": "Translate the historical wording."
+  },
+  "search_results.total": {
+    "source": "{count, number} {count, plural, one {result} other {results}}",
+    "message": "{count, number} {count, plural, one {ප්‍රතිඵලයක්} other {ප්‍රතිඵල}}",
+    "reason": "Translate the historical wording."
+  },
+  "status.edited": {
+    "source": "Edited {date}",
+    "message": "සංස්කරණය කළේ {date}",
+    "reason": "Translate the historical wording."
+  },
+  "status.reblog_private": {
+    "source": "Boost with original visibility",
+    "message": "මුල් දෘශ්‍යතාව සමඟ නැවත බෙදාගන්න",
+    "reason": "Translate the historical wording."
+  },
+  "status.show_thread": {
+    "source": "Show thread",
+    "message": "සාකච්ඡා පෙළ පෙන්වන්න",
+    "reason": "Translate the historical wording."
+  },
+  "status.uncached_media_warning": {
+    "source": "Not available",
+    "message": "ලබාගත නොහැක",
+    "reason": "Translate the historical wording."
+  },
+  "suggestions.dismiss": {
+    "source": "Dismiss suggestion",
+    "message": "යෝජනාව ඉවත දමන්න",
+    "reason": "Translate the historical wording."
+  },
+  "suggestions.header": {
+    "source": "You might be interested in…",
+    "message": "ඔබ මේවා ගැන උනන්දු විය හැකිය…",
+    "reason": "Translate the historical wording."
+  },
+  "tabs_bar.federated_timeline": {
+    "source": "Federated",
+    "message": "ෆෙඩිවර්ස්",
+    "reason": "Translate the historical wording."
+  },
+  "timeline_hint.remote_resource_not_displayed": {
+    "source": "{resource} from other servers are not displayed.",
+    "message": "වෙනත් සේවාදායකවල {resource} පෙන්වන්නේ නැත.",
+    "reason": "Translate the historical wording."
+  },
+  "timeline_hint.resources.followers": {
+    "source": "Followers",
+    "message": "අනුගාමිකයන්",
+    "reason": "Translate the historical wording."
+  },
+  "timeline_hint.resources.follows": {
+    "source": "Follows",
+    "message": "අනුගමනය කරන ගිණුම්",
+    "reason": "Translate the historical wording."
+  },
+  "trends.counter_by_accounts": {
+    "source": "{count, plural, one {{counter} person} other {{counter} people}} talking",
+    "message": "{count, plural, other {පුද්ගලයන් {counter} දෙනෙක් කතා කරති}}",
+    "reason": "Translate the historical wording."
+  },
+  "upload_form.audio_description": {
+    "source": "Describe for people with hearing loss",
+    "message": "ශ්‍රවණ අපහසුතා ඇති අය සඳහා විස්තර කරන්න",
+    "reason": "Translate the historical wording."
+  },
+  "upload_form.description": {
+    "source": "Describe for the visually impaired",
+    "message": "දෘශ්‍යාබාධිත අය සඳහා විස්තර කරන්න",
+    "reason": "Translate the historical wording."
+  },
+  "upload_form.description_missing": {
+    "source": "No description added",
+    "message": "විස්තරයක් එක් කර නැත",
+    "reason": "Translate the historical wording."
+  },
+  "upload_form.thumbnail": {
+    "source": "Change thumbnail",
+    "message": "සිඟිති රුව වෙනස් කරන්න",
+    "reason": "Translate the historical wording."
+  },
+  "upload_form.undo": {
+    "source": "Delete",
+    "message": "මකන්න",
+    "reason": "Translate the historical wording."
+  },
+  "upload_form.video_description": {
+    "source": "Describe for people with hearing loss or visual impairment",
+    "message": "ශ්‍රවණ හෝ දෘශ්‍ය අපහසුතා ඇති අය සඳහා විස්තර කරන්න",
+    "reason": "Translate the historical wording."
+  },
+  "upload_modal.applying": {
+    "source": "Applying…",
+    "message": "යොදමින් පවතී…",
+    "reason": "Translate the historical wording."
+  },
+  "upload_modal.hint": {
+    "source": "Click or drag the circle on the preview to choose the focal point which will always be in view on all thumbnails.",
+    "message": "සියලු සිඟිති රූවල පෙනිය යුතු නාභි ලක්ෂ්‍යය තේරීමට පෙරදසුනේ රවුම ඔබන්න හෝ ඇදගෙන යන්න.",
+    "reason": "Translate the historical wording."
+  },
+  "upload_modal.preparing_ocr": {
+    "source": "Preparing OCR…",
+    "message": "අකුරු හඳුනාගැනීම සූදානම් කරමින්…",
+    "reason": "Translate the historical wording."
+  },
+  "video.mute": {
+    "source": "Mute sound",
+    "message": "ශබ්දය නිහඬ කරන්න",
+    "reason": "Translate the historical wording."
+  },
+  "video.unmute": {
+    "source": "Unmute sound",
+    "message": "ශබ්දය යළි සක්‍රීය කරන්න",
+    "reason": "Translate the historical wording."
+  }
+}

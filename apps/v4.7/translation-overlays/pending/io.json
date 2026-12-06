@@ -1,0 +1,74 @@
+{
+  "account.follow_back_short": {
+    "source": "Follow back",
+    "message": "Anke sequez"
+  },
+  "account.node_modal.edit_title": {
+    "source": "Edit personal note",
+    "message": "Redaktez personala noto"
+  },
+  "account.node_modal.title": {
+    "source": "Add a personal note",
+    "message": "Adjuntez personala noto"
+  },
+  "account_edit.bio.title": {
+    "source": "Bio",
+    "message": "Biografio"
+  },
+  "account_edit.image_alt_modal.add_title": {
+    "source": "Add alt text",
+    "message": "Adjuntar alternativa texto"
+  },
+  "account_edit.image_alt_modal.text_label": {
+    "source": "Alt text",
+    "message": "Alternativa texto"
+  },
+  "account_edit.image_edit.alt_add_button": {
+    "source": "Add alt text",
+    "message": "Adjuntar alternativa texto"
+  },
+  "collections.block_collection_owner": {
+    "source": "Block account",
+    "message": "Blokusez konto"
+  },
+  "collections.collection_language": {
+    "source": "Language",
+    "message": "Linguo"
+  },
+  "collections.detail.sensitive_content": {
+    "source": "Sensitive content",
+    "message": "Trubliva kontenajo"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "Partigez"
+  },
+  "collections.visibility_title": {
+    "source": "Visibility",
+    "message": "Videbleso"
+  },
+  "confirmations.remove_from_followers.confirm": {
+    "source": "Remove follower",
+    "message": "Efacez sequanto"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "Kontaktajo:"
+  },
+  "learn_more_link.learn_more": {
+    "source": "Learn more",
+    "message": "Lernez plu"
+  },
+  "navigation_bar.collections": {
+    "source": "Collections",
+    "message": "Kolektaji"
+  },
+  "notifications.filter.collections": {
+    "source": "Collections",
+    "message": "Kolektaji"
+  },
+  "search_results.collections": {
+    "source": "Collections",
+    "message": "Kolektaji"
+  }
+}

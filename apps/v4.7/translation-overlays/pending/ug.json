@@ -1,0 +1,30 @@
+{
+  "account.badges.blocked": {
+    "source": "Blocked",
+    "message": "توسۇلدى"
+  },
+  "collections.collection_language": {
+    "source": "Language",
+    "message": "تىل"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "ئالاقە:"
+  },
+  "status.block": {
+    "source": "Block @{name}",
+    "message": "@{name} نى توس"
+  },
+  "status.direct": {
+    "source": "Privately mention @{name}",
+    "message": "@{name} نى يوشۇرۇن ئاتا"
+  },
+  "status.reply": {
+    "source": "Reply",
+    "message": "جاۋاب"
+  },
+  "status.report": {
+    "source": "Report @{name}",
+    "message": "@{name} نى پاش قىل"
+  }
+}

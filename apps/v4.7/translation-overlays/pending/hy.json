@@ -1,0 +1,74 @@
+{
+  "account.badges.blocked": {
+    "source": "Blocked",
+    "message": "Արգելափակուած է"
+  },
+  "account.badges.muted": {
+    "source": "Muted",
+    "message": "Լռեցուած"
+  },
+  "account.featured.accounts": {
+    "source": "Profiles",
+    "message": "Հաշիւներ"
+  },
+  "account.filters.boosts_toggle": {
+    "source": "Show boosts",
+    "message": "Ցուցադրել տարածածները"
+  },
+  "account.filters.replies_toggle": {
+    "source": "Show replies",
+    "message": "Ցուցադրել պատասխանները"
+  },
+  "account.follows_you": {
+    "source": "Follows you",
+    "message": "Հետեւում է քեզ"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "Կիսուել"
+  },
+  "column.edit_list": {
+    "source": "Edit list",
+    "message": "Փոփոխել ցանկը"
+  },
+  "compose_form.reply": {
+    "source": "Reply",
+    "message": "Պատասխանել"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "Կապ՝"
+  },
+  "learn_more_link.learn_more": {
+    "source": "Learn more",
+    "message": "Իմանալ աւելին"
+  },
+  "notification.label.private_mention": {
+    "source": "Private mention",
+    "message": "Մասնաւոր յիշատակում"
+  },
+  "notification.moderation-warning.learn_more": {
+    "source": "Learn more",
+    "message": "Իմանալ աւելին"
+  },
+  "notification.relationships_severance_event.learn_more": {
+    "source": "Learn more",
+    "message": "Իմանալ աւելին"
+  },
+  "notifications.column_settings.filter_bar.advanced": {
+    "source": "Display all categories",
+    "message": "Ցուցադրել բոլոր կատեգորիաները"
+  },
+  "notifications.column_settings.filter_bar.category": {
+    "source": "Quick filter bar",
+    "message": "Արագ զտման վահանակ"
+  },
+  "privacy.direct.short": {
+    "source": "Private mention",
+    "message": "Մասնաւոր յիշատակում"
+  },
+  "tabs_bar.search": {
+    "source": "Search",
+    "message": "Փնտրել"
+  }
+}

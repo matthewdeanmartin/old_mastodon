@@ -1,0 +1,118 @@
+{
+  "account.featured.accounts": {
+    "source": "Profiles",
+    "message": "Perfiles"
+  },
+  "account.filters.boosts_toggle": {
+    "source": "Show boosts",
+    "message": "Amosar los artículos compartíos"
+  },
+  "account.filters.replies_toggle": {
+    "source": "Show replies",
+    "message": "Amosar les rempuestes"
+  },
+  "account.follow_back_short": {
+    "source": "Follow back",
+    "message": "Siguir tamién"
+  },
+  "account.follows_you": {
+    "source": "Follows you",
+    "message": "Síguete"
+  },
+  "account_edit.bio.title": {
+    "source": "Bio",
+    "message": "Biografía"
+  },
+  "account_edit.image_alt_modal.add_title": {
+    "source": "Add alt text",
+    "message": "Amestar testu alternativu"
+  },
+  "account_edit.image_alt_modal.text_label": {
+    "source": "Alt text",
+    "message": "Testu alternativu"
+  },
+  "account_edit.image_edit.alt_add_button": {
+    "source": "Add alt text",
+    "message": "Amestar testu alternativu"
+  },
+  "boost_modal.combo": {
+    "source": "You can press {combo} to skip this next time",
+    "message": "Pues primir {combo} pa saltar esto la próxima vegada"
+  },
+  "collections.detail.sensitive_content": {
+    "source": "Sensitive content",
+    "message": "Conteníu sensible"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "Compartir"
+  },
+  "confirmations.mute.confirm": {
+    "source": "Mute",
+    "message": "Silenciar"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "Contautu:"
+  },
+  "emoji_button.label": {
+    "source": "Insert emoji",
+    "message": "Inxertar un fustaxe"
+  },
+  "hashtag.column_settings.tag_toggle": {
+    "source": "Include additional tags for this column",
+    "message": "Incluyir les etiquetes adicionales d'esta columna"
+  },
+  "navigation_bar.search": {
+    "source": "Search",
+    "message": "Buscar"
+  },
+  "notifications.clear_confirmation": {
+    "source": "Are you sure you want to permanently clear all your notifications?",
+    "message": "¿De xuru que quies llimpiar dafechu tolos avisos?"
+  },
+  "notifications.column_settings.alert": {
+    "source": "Desktop notifications",
+    "message": "Avisos d'escritoriu"
+  },
+  "notifications.column_settings.filter_bar.category": {
+    "source": "Quick filter bar",
+    "message": "Barra de peñera rápida"
+  },
+  "notifications_permission_banner.enable": {
+    "source": "Enable desktop notifications",
+    "message": "Activar los avisos d'escritoriu"
+  },
+  "notifications_permission_banner.how_to_control": {
+    "source": "To receive notifications when Mastodon isn't open, enable desktop notifications. You can control precisely which types of interactions generate desktop notifications through the {icon} button above once they're enabled.",
+    "message": "Pa recibir avisos cuando Mastodon nun tea abiertu, activa los avisos del escritoriu. Pues controlar al milímetru qué tipu d'interaiciones xeneren avisos namás que s'activen, pente'l botón {icon} d'arriba."
+  },
+  "onboarding.follows.search": {
+    "source": "Search",
+    "message": "Buscar"
+  },
+  "onboarding.profile.display_name": {
+    "source": "Display name",
+    "message": "Nome a mostrar"
+  },
+  "status.cancel_reblog_private": {
+    "source": "Unboost",
+    "message": "Dexar de compartir"
+  },
+  "status.quote_error.limited_account_hint.action": {
+    "source": "Show anyway",
+    "message": "Amosar de toes toes"
+  },
+  "status.show_less_all": {
+    "source": "Show less for all",
+    "message": "Amosar menos en too"
+  },
+  "status.show_more_all": {
+    "source": "Show more for all",
+    "message": "Amosar más en too"
+  },
+  "tabs_bar.search": {
+    "source": "Search",
+    "message": "Buscar"
+  }
+}

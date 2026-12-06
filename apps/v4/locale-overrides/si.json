@@ -1,0 +1,157 @@
+{
+  "about.disclaimer": {
+    "source": "Mastodon is free, open-source software, and a trademark of Mastodon gGmbH.",
+    "message": "Mastodon යනු නොමිලේ ලබා ගත හැකි විවෘත මූලාශ්‍ර මෘදුකාංගයක් වන අතර Mastodon gGmbH හි වෙළෙඳ ලකුණකි.",
+    "reason": "Translate the historical wording."
+  },
+  "account.cancel_follow_request": {
+    "source": "Withdraw follow request",
+    "message": "අනුගමනය කිරීමේ ඉල්ලීම අවලංගු කරන්න",
+    "reason": "Translate the historical wording."
+  },
+  "account.featured_tags.last_status_at": {
+    "source": "Last post on {date}",
+    "message": "අවසන් පළ කිරීම {date} දින",
+    "reason": "Translate the historical wording."
+  },
+  "account.featured_tags.last_status_never": {
+    "source": "No posts",
+    "message": "පළ කිරීම් නැත",
+    "reason": "Translate the historical wording."
+  },
+  "account.featured_tags.title": {
+    "source": "{name}'s featured hashtags",
+    "message": "{name} ඉස්මතු කළ හැෂ්ටැග්",
+    "reason": "Translate the historical wording."
+  },
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Translate the historical wording."
+  },
+  "confirmations.cancel_follow_request.confirm": {
+    "source": "Withdraw request",
+    "message": "ඉල්ලීම ඉවත් කරන්න",
+    "reason": "Translate the historical wording."
+  },
+  "confirmations.cancel_follow_request.message": {
+    "source": "Are you sure you want to withdraw your request to follow {name}?",
+    "message": "{name} අනුගමනය කිරීමට කළ ඉල්ලීම ඉවත් කිරීමට ඔබට විශ්වාසද?",
+    "reason": "Translate the historical wording."
+  },
+  "dismissable_banner.explore_links": {
+    "source": "These news stories are being talked about by people on this and other servers of the decentralized network right now.",
+    "message": "මෙම විමධ්‍යගත ජාලයේ මේ සේවාදායකයේ සහ වෙනත් සේවාදායකවල අය දැන් මේ පුවත් ගැන කතා කරති.",
+    "reason": "Translate the historical wording."
+  },
+  "dismissable_banner.explore_statuses": {
+    "source": "These posts from this and other servers in the decentralized network are gaining traction on this server right now.",
+    "message": "විමධ්‍යගත ජාලයේ මේ සේවාදායකයෙන් සහ වෙනත් සේවාදායකවලින් පැමිණි මේ පළ කිරීම් මෙහි ජනප්‍රිය වෙමින් පවතී.",
+    "reason": "Translate the historical wording."
+  },
+  "dismissable_banner.explore_tags": {
+    "source": "These hashtags are gaining traction among people on this and other servers of the decentralized network right now.",
+    "message": "විමධ්‍යගත ජාලයේ මේ සේවාදායකයේ සහ වෙනත් සේවාදායකවල මෙම හැෂ්ටැග් ජනප්‍රිය වෙමින් පවතී.",
+    "reason": "Translate the historical wording."
+  },
+  "dismissable_banner.public_timeline": {
+    "source": "These are the most recent public posts from people on this and other servers of the decentralized network that this server knows about.",
+    "message": "මේ සේවාදායකය දන්නා, විමධ්‍යගත ජාලයේ මේ සහ වෙනත් සේවාදායකවල අයගේ අලුත්ම පොදු පළ කිරීම් මෙහි දැක්වේ.",
+    "reason": "Translate the historical wording."
+  },
+  "footer.invite": {
+    "source": "Invite people",
+    "message": "අයට ආරාධනා කරන්න",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.description.favourite": {
+    "source": "With an account on Mastodon, you can favourite this post to let the author know you appreciate it and save it for later.",
+    "message": "Mastodon ගිණුමක් තිබේ නම් මේ පළ කිරීම ප්‍රියතමවලට එක් කළ හැකිය. එවිට කතුවරයාට ඔබ එය අගය කරන බව දැනගත හැකි අතර ඔබට පසුව එය සොයාගත හැකිය.",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.description.follow": {
+    "source": "With an account on Mastodon, you can follow {name} to receive their posts in your home feed.",
+    "message": "Mastodon ගිණුමක් තිබේ නම් {name} අනුගමනය කර ඔවුන්ගේ පළ කිරීම් මුල් පිටුවේ දැකිය හැකිය.",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.description.reblog": {
+    "source": "With an account on Mastodon, you can boost this post to share it with your own followers.",
+    "message": "Mastodon ගිණුමක් තිබේ නම් මේ පළ කිරීම ඔබගේ අනුගාමිකයන් සමඟ නැවත බෙදාගත හැකිය.",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.description.reply": {
+    "source": "With an account on Mastodon, you can respond to this post.",
+    "message": "Mastodon ගිණුමක් තිබේ නම් මේ පළ කිරීමට පිළිතුරු දිය හැකිය.",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.other_server_instructions": {
+    "source": "Copy and paste this URL into the search field of your favourite Mastodon app or the web interface of your Mastodon server.",
+    "message": "මේ URL එක පිටපත් කර ඔබ කැමති Mastodon යෙදුමේ හෝ ඔබගේ Mastodon සේවාදායකයේ වෙබ් අතුරුමුහුණතේ සෙවුම් කොටුවට අලවන්න.",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.preamble": {
+    "source": "Since Mastodon is decentralized, you can use your existing account hosted by another Mastodon server or compatible platform if you don't have an account on this one.",
+    "message": "Mastodon විමධ්‍යගතය. මේ සේවාදායකයේ ගිණුමක් නැති වුවද වෙනත් Mastodon සේවාදායකයක හෝ අනුකූල වේදිකාවක ඔබේ ගිණුම භාවිත කළ හැකිය.",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.title.favourite": {
+    "source": "Favourite {name}'s post",
+    "message": "{name}ගේ පළ කිරීම ප්‍රියතමවලට එක් කරන්න",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.title.follow": {
+    "source": "Follow {name}",
+    "message": "{name} අනුගමනය කරන්න",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.title.reblog": {
+    "source": "Boost {name}'s post",
+    "message": "{name}ගේ පළ කිරීම නැවත බෙදාගන්න",
+    "reason": "Translate the historical wording."
+  },
+  "interaction_modal.title.reply": {
+    "source": "Reply to {name}'s post",
+    "message": "{name}ගේ පළ කිරීමට පිළිතුරු දෙන්න",
+    "reason": "Translate the historical wording."
+  },
+  "limited_account_hint.title": {
+    "source": "This profile has been hidden by the moderators of {domain}.",
+    "message": "මේ පැතිකඩ {domain} සේවාදායකයේ පරිපාලකයන් විසින් සඟවා ඇත.",
+    "reason": "Translate the historical wording."
+  },
+  "not_signed_in_indicator.not_signed_in": {
+    "source": "You need to sign in to access this resource.",
+    "message": "මේ සම්පතට පිවිසීමට ඔබ ගිණුමට පිවිසිය යුතුය.",
+    "reason": "Translate the historical wording."
+  },
+  "search_results.title": {
+    "source": "Search for {q}",
+    "message": "{q} සොයන්න",
+    "reason": "Translate the historical wording."
+  },
+  "server_banner.introduction": {
+    "source": "{domain} is part of the decentralized social network powered by {mastodon}.",
+    "message": "{domain} යනු {mastodon} මගින් ක්‍රියාත්මක විමධ්‍යගත සමාජ ජාලයේ කොටසකි.",
+    "reason": "Translate the historical wording."
+  },
+  "server_banner.learn_more": {
+    "source": "Learn more",
+    "message": "තව දැනගන්න",
+    "reason": "Translate the historical wording."
+  },
+  "sign_in_banner.sign_in": {
+    "source": "Sign in",
+    "message": "පිවිසෙන්න",
+    "reason": "Translate the historical wording."
+  },
+  "sign_in_banner.text": {
+    "source": "Sign in to follow profiles or hashtags, favourite, share and reply to posts, or interact from your account on a different server.",
+    "message": "පැතිකඩ හෝ හැෂ්ටැග් අනුගමනය කිරීමට, පළ කිරීම් ප්‍රියතමවලට එක් කිරීමට, බෙදාගැනීමට හෝ පිළිතුරු දීමට පිවිසෙන්න. වෙනත් සේවාදායකයක ගිණුමකින්ද අන්තර්ක්‍රියා කළ හැකිය.",
+    "reason": "Translate the historical wording."
+  },
+  "status.hide": {
+    "source": "Hide toot",
+    "message": "පළ කිරීම සඟවන්න",
+    "reason": "Translate the historical wording."
+  }
+}

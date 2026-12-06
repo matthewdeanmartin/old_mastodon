@@ -1,0 +1,2218 @@
+{
+  "about.default_locale": {
+    "source": "Default",
+    "message": "පෙරනිමි"
+  },
+  "about.disclaimer": {
+    "source": "Mastodon is free, open-source software, and a trademark of Mastodon GmbH.",
+    "message": "Mastodon යනු නිදහස් හා විවෘත මූලාශ්‍ර මෘදුකාංගයක් වන අතර එය Mastodon GmbH හි වෙළඳ ලකුණකි."
+  },
+  "about.language_label": {
+    "source": "Language",
+    "message": "භාෂාව"
+  },
+  "account.activity": {
+    "source": "Activity",
+    "message": "ක්‍රියාකාරකම්"
+  },
+  "account.add_note": {
+    "source": "Add a personal note",
+    "message": "පෞද්ගලික සටහනක් එක් කරන්න"
+  },
+  "account.badges.admin": {
+    "source": "Admin",
+    "message": "පරිපාලක"
+  },
+  "account.badges.blocked": {
+    "source": "Blocked",
+    "message": "අවහිර කර ඇත"
+  },
+  "account.badges.domain_blocked": {
+    "source": "Blocked domain",
+    "message": "අවහිර කළ වසම"
+  },
+  "account.badges.muted": {
+    "source": "Muted",
+    "message": "නිහඬ කළා"
+  },
+  "account.badges.muted_until": {
+    "source": "Muted until {until}",
+    "message": "{until} දක්වා නිහඬ කර ඇත"
+  },
+  "account.edit_note": {
+    "source": "Edit personal note",
+    "message": "පෞද්ගලික සටහන සංස්කරණය කරන්න"
+  },
+  "account.edit_profile_short": {
+    "source": "Edit",
+    "message": "සංස්කරණය"
+  },
+  "account.featured.collections": {
+    "source": "Collections",
+    "message": "එකතු"
+  },
+  "account.featured.new_collection": {
+    "source": "New collection",
+    "message": "නව එකතුව"
+  },
+  "account.field_overflow": {
+    "source": "Show full content",
+    "message": "සම්පූර්ණ අන්තර්ගතය පෙන්වන්න"
+  },
+  "account.filters.all": {
+    "source": "All activity",
+    "message": "සියලු ක්‍රියාකාරකම්"
+  },
+  "account.filters.boosts_toggle": {
+    "source": "Show boosts",
+    "message": "බූස්ට් පෙන්වන්න"
+  },
+  "account.filters.posts_boosts": {
+    "source": "Posts and boosts",
+    "message": "පළකිරීම් සහ නැවත බෙදාගැනීම්"
+  },
+  "account.filters.posts_only": {
+    "source": "Posts",
+    "message": "පළකිරීම්"
+  },
+  "account.filters.posts_replies": {
+    "source": "Posts and replies",
+    "message": "පළකිරීම් සහ පිළිතුරු"
+  },
+  "account.filters.replies_toggle": {
+    "source": "Show replies",
+    "message": "පිළිතුරු පෙන්වන්න"
+  },
+  "account.follow_back_short": {
+    "source": "Follow back",
+    "message": "ආපසු අනුගමනය කරන්න"
+  },
+  "account.follow_request": {
+    "source": "Request to follow",
+    "message": "අනුගමනය කිරීමට ඉල්ලන්න"
+  },
+  "account.follow_request_cancel": {
+    "source": "Cancel request",
+    "message": "ඉල්ලීම අවලංගු කරන්න"
+  },
+  "account.follow_request_cancel_short": {
+    "source": "Cancel",
+    "message": "අවලංගු කරන්න"
+  },
+  "account.follow_request_short": {
+    "source": "Request",
+    "message": "ඉල්ලන්න"
+  },
+  "account.followers_you_know_counter": {
+    "source": "{counter} you know",
+    "message": "ඔබ දන්නා {counter} දෙනෙක්"
+  },
+  "account.hame.invalid_handle": {
+    "source": "Handle unavailable",
+    "message": "ගිණුම් හඳුන්වනය ලබා ගත නොහැක"
+  },
+  "account.join_modal.day": {
+    "source": "Day",
+    "message": "දිනය"
+  },
+  "account.join_modal.me": {
+    "source": "You joined {server} on",
+    "message": "ඔබ {server} වෙත එක් වූ දිනය"
+  },
+  "account.join_modal.me_anniversary": {
+    "source": "Happy Fediversary! You joined {server} on",
+    "message": "සුබ ෆෙඩිවර්ස් සංවත්සරයක්! ඔබ {server} වෙත එක් වූ දිනය"
+  },
+  "account.join_modal.me_today": {
+    "source": "It’s your first day on {server}!",
+    "message": "අද {server} හි ඔබේ පළමු දිනයයි!"
+  },
+  "account.join_modal.other": {
+    "source": "{name} joined {server} on",
+    "message": "{name} {server} වෙත එක් වූ දිනය"
+  },
+  "account.join_modal.other_today": {
+    "source": "It’s {name}’s first day on {server}!",
+    "message": "අද {server} හි {name}ගේ පළමු දිනයයි!"
+  },
+  "account.join_modal.share.celebrate": {
+    "source": "Share a celebratory post",
+    "message": "සැමරුම් පළකිරීමක් බෙදා ගන්න"
+  },
+  "account.join_modal.share.intro": {
+    "source": "Share an intro post",
+    "message": "හඳුන්වාදීමේ පළකිරීමක් බෙදා ගන්න"
+  },
+  "account.join_modal.share.welcome": {
+    "source": "Share a welcome post",
+    "message": "පිළිගැනීමේ පළකිරීමක් බෙදා ගන්න"
+  },
+  "account.join_modal.years": {
+    "source": "{number, plural, one {year} other {years}}",
+    "message": "{number, plural, one {වසර} other {වසර}}"
+  },
+  "account.last_active": {
+    "source": "Last active",
+    "message": "අවසන් ක්‍රියාකාරී වේලාව"
+  },
+  "account.menu.add_to_collection": {
+    "source": "Add to collection…",
+    "message": "එකතුවකට එක් කරන්න…"
+  },
+  "account.menu.add_to_list": {
+    "source": "Add to list…",
+    "message": "ලැයිස්තුවකට එක් කරන්න…"
+  },
+  "account.menu.block": {
+    "source": "Block account",
+    "message": "ගිණුම අවහිර කරන්න"
+  },
+  "account.menu.block_domain": {
+    "source": "Block {domain}",
+    "message": "{domain} අවහිර කරන්න"
+  },
+  "account.menu.copied": {
+    "source": "Copied account link to clipboard",
+    "message": "ගිණුමේ සබැඳිය පසුරු පුවරුවට පිටපත් කෙරිණි"
+  },
+  "account.menu.copy": {
+    "source": "Copy link",
+    "message": "සබැඳිය පිටපත් කරන්න"
+  },
+  "account.menu.direct": {
+    "source": "Privately mention",
+    "message": "පෞද්ගලිකව සඳහන් කරන්න"
+  },
+  "account.menu.hide_reblogs": {
+    "source": "Hide boosts in timeline",
+    "message": "කාලරේඛාවේ නැවත බෙදා ගැනීම් සඟවන්න"
+  },
+  "account.menu.mention": {
+    "source": "Mention",
+    "message": "සඳහන් කරන්න"
+  },
+  "account.menu.mute": {
+    "source": "Mute account",
+    "message": "ගිණුම නිහඬ කරන්න"
+  },
+  "account.menu.note.description": {
+    "source": "Visible only to you",
+    "message": "ඔබට පමණක් පෙනේ"
+  },
+  "account.menu.open_original_page": {
+    "source": "View on {domain}",
+    "message": "{domain} හි බලන්න"
+  },
+  "account.menu.open_original_page_no_domain": {
+    "source": "View on original server",
+    "message": "මුල් සේවාදායකයේ බලන්න"
+  },
+  "account.menu.remove_follower": {
+    "source": "Remove follower",
+    "message": "අනුගාමිකයා ඉවත් කරන්න"
+  },
+  "account.menu.report": {
+    "source": "Report account",
+    "message": "ගිණුම වාර්තා කරන්න"
+  },
+  "account.menu.share": {
+    "source": "Share…",
+    "message": "බෙදා ගන්න…"
+  },
+  "account.menu.show_reblogs": {
+    "source": "Show boosts in timeline",
+    "message": "කාලරේඛාවේ නැවත බෙදා ගැනීම් පෙන්වන්න"
+  },
+  "account.menu.unblock": {
+    "source": "Unblock account",
+    "message": "ගිණුමේ අවහිරය ඉවත් කරන්න"
+  },
+  "account.menu.unblock_domain": {
+    "source": "Unblock {domain}",
+    "message": "{domain} හි අවහිරය ඉවත් කරන්න"
+  },
+  "account.menu.unmute": {
+    "source": "Unmute account",
+    "message": "ගිණුම නිහඬ කිරීම ඉවත් කරන්න"
+  },
+  "account.name.copy": {
+    "source": "Copy handle",
+    "message": "ගිණුම් හඳුන්වනය පිටපත් කරන්න"
+  },
+  "account.name.help.domain": {
+    "source": "{domain} is the server that hosts the user’s profile and posts.",
+    "message": "{domain} යනු පරිශීලකයාගේ පැතිකඩ සහ පළකිරීම් සත්කාරකත්වය දරන සේවාදායකයයි."
+  },
+  "account.name.help.domain_self": {
+    "source": "{domain} is your server that hosts your profile and posts.",
+    "message": "{domain} යනු ඔබේ පැතිකඩ සහ පළකිරීම් සත්කාරකත්වය දරන ඔබේ සේවාදායකයයි."
+  },
+  "account.name.help.footer": {
+    "source": "Just like you can send emails to people using different email providers, you can interact with people on other Mastodon servers, and with anyone on other Fediverse apps.",
+    "message": "විවිධ විද්‍යුත් තැපැල් සේවා භාවිත කරන අයට ලිපි යැවිය හැකි සේම, වෙනත් Mastodon සේවාදායකවල සහ ෆෙඩිවර්ස් යෙදුම්වල සිටින අය සමඟ ද අන්තර්ක්‍රියා කළ හැක."
+  },
+  "account.name.help.header": {
+    "source": "A handle is like an email address",
+    "message": "ගිණුම් හඳුන්වනය විද්‍යුත් තැපැල් ලිපිනයක් වැනිය"
+  },
+  "account.name.help.invalid_explanation": {
+    "source": "This can happen when a user changes username, and is generally temporary. If this persists, it may be because of an unavailable server or some misconfiguration on their end.",
+    "message": "පරිශීලක නාමය වෙනස් කරන විට මෙය සිදු විය හැකි අතර සාමාන්‍යයෙන් එය තාවකාලිකයි. ගැටලුව පවතී නම් එම සේවාදායකය ලබා ගත නොහැකි හෝ එහි සැකසුම වැරදි විය හැක."
+  },
+  "account.name.help.invalid_header": {
+    "source": "This user's handle is being updated",
+    "message": "මෙම පරිශීලකයාගේ ගිණුම් හඳුන්වනය යාවත්කාලීන වෙමින් පවතී"
+  },
+  "account.name.help.username": {
+    "source": "{username} is this account’s username on their server. Someone on another server might have the same username.",
+    "message": "{username} යනු එම සේවාදායකයේ මෙම ගිණුමේ පරිශීලක නාමයයි. වෙනත් සේවාදායකයක අයෙකුට එම නාමයම තිබිය හැක."
+  },
+  "account.name.help.username_self": {
+    "source": "{username} is your username on this server. Someone on another server might have the same username.",
+    "message": "{username} යනු මෙම සේවාදායකයේ ඔබේ පරිශීලක නාමයයි. වෙනත් සේවාදායකයක අයෙකුට එම නාමයම තිබිය හැක."
+  },
+  "account.name_info": {
+    "source": "What does this mean?",
+    "message": "මෙයින් අදහස් කරන්නේ කුමක්ද?"
+  },
+  "account.node_modal.callout": {
+    "source": "Personal notes are visible only to you.",
+    "message": "පෞද්ගලික සටහන් ඔබට පමණක් පෙනේ."
+  },
+  "account.node_modal.edit_title": {
+    "source": "Edit personal note",
+    "message": "පෞද්ගලික සටහන සංස්කරණය කරන්න"
+  },
+  "account.node_modal.error_unknown": {
+    "source": "Could not save the note",
+    "message": "සටහන සුරැකිය නොහැකි විය"
+  },
+  "account.node_modal.field_label": {
+    "source": "Personal Note",
+    "message": "පෞද්ගලික සටහන"
+  },
+  "account.node_modal.save": {
+    "source": "Save",
+    "message": "සුරකින්න"
+  },
+  "account.node_modal.title": {
+    "source": "Add a personal note",
+    "message": "පෞද්ගලික සටහනක් එක් කරන්න"
+  },
+  "account.note.edit_button": {
+    "source": "Edit",
+    "message": "සංස්කරණය"
+  },
+  "account.note.title": {
+    "source": "Personal note (visible only to you)",
+    "message": "පෞද්ගලික සටහන (ඔබට පමණක් පෙනේ)"
+  },
+  "account.pending": {
+    "source": "Pending",
+    "message": "පොරොත්තුවෙන්"
+  },
+  "account.timeline.pinned": {
+    "source": "Pinned",
+    "message": "ඇමිණූ"
+  },
+  "account.timeline.pinned.view_all": {
+    "source": "View all pinned posts",
+    "message": "ඇමිණූ සියලු පළකිරීම් බලන්න"
+  },
+  "account_edit.advanced_settings.bot_hint": {
+    "source": "Signal to others that the account mainly performs automated actions and might not be monitored",
+    "message": "මෙම ගිණුම බොහෝ දුරට ස්වයංක්‍රීය ක්‍රියා සිදු කරන බවත් එය නිරීක්ෂණය නොකෙරෙනු ඇති බවත් අන් අයට දන්වන්න."
+  },
+  "account_edit.advanced_settings.bot_label": {
+    "source": "Automated account",
+    "message": "ස්වයංක්‍රීය ගිණුම"
+  },
+  "account_edit.advanced_settings.title": {
+    "source": "Advanced settings",
+    "message": "උසස් සැකසුම්"
+  },
+  "account_edit.bio.add_label": {
+    "source": "Add bio",
+    "message": "කෙටි හැඳින්වීමක් එක් කරන්න"
+  },
+  "account_edit.bio.edit_label": {
+    "source": "Edit bio",
+    "message": "හැඳින්වීම සංස්කරණය කරන්න"
+  },
+  "account_edit.bio.placeholder": {
+    "source": "Add a short introduction to help others identify you.",
+    "message": "අන් අයට ඔබ හඳුනා ගැනීමට කෙටි හැඳින්වීමක් එක් කරන්න."
+  },
+  "account_edit.bio.title": {
+    "source": "Bio",
+    "message": "හැඳින්වීම"
+  },
+  "account_edit.bio_modal.add_title": {
+    "source": "Add bio",
+    "message": "කෙටි හැඳින්වීමක් එක් කරන්න"
+  },
+  "account_edit.bio_modal.edit_title": {
+    "source": "Edit bio",
+    "message": "හැඳින්වීම සංස්කරණය කරන්න"
+  },
+  "account_edit.column_button": {
+    "source": "Done",
+    "message": "අවසන්"
+  },
+  "account_edit.column_title": {
+    "source": "Edit Profile",
+    "message": "පැතිකඩ සංස්කරණය"
+  },
+  "account_edit.custom_fields.add_label": {
+    "source": "Add field",
+    "message": "ක්ෂේත්‍රයක් එක් කරන්න"
+  },
+  "account_edit.custom_fields.edit_label": {
+    "source": "Edit field",
+    "message": "ක්ෂේත්‍රය සංස්කරණය කරන්න"
+  },
+  "account_edit.custom_fields.placeholder": {
+    "source": "Add your pronouns, external links, or anything else you’d like to share.",
+    "message": "ඔබ භාවිත කරන සර්වනාම, බාහිර සබැඳි හෝ බෙදා ගැනීමට කැමති වෙනත් තොරතුරු එක් කරන්න."
+  },
+  "account_edit.custom_fields.reorder_button": {
+    "source": "Reorder fields",
+    "message": "ක්ෂේත්‍ර යළි සකසන්න"
+  },
+  "account_edit.custom_fields.tip_content": {
+    "source": "You can easily add credibility to your Mastodon account by verifying links to any websites you own.",
+    "message": "ඔබට අයත් වෙබ් අඩවිවලට යන සබැඳි තහවුරු කිරීමෙන් Mastodon ගිණුමේ විශ්වාසනීයත්වය වැඩි කරගත හැක."
+  },
+  "account_edit.custom_fields.tip_title": {
+    "source": "Tip: Adding verified links",
+    "message": "ඉඟිය: තහවුරු කළ සබැඳි එක් කිරීම"
+  },
+  "account_edit.custom_fields.title": {
+    "source": "Custom fields",
+    "message": "අභිරුචි ක්ෂේත්‍ර"
+  },
+  "account_edit.custom_fields.verified_hint": {
+    "source": "How do I add a verified link?",
+    "message": "තහවුරු කළ සබැඳියක් එක් කරන්නේ කෙසේද?"
+  },
+  "account_edit.display_name.add_label": {
+    "source": "Add display name",
+    "message": "පෙන්වන නම එක් කරන්න"
+  },
+  "account_edit.display_name.edit_label": {
+    "source": "Edit display name",
+    "message": "පෙන්වන නම සංස්කරණය කරන්න"
+  },
+  "account_edit.display_name.placeholder": {
+    "source": "Your display name is how your name appears on your profile and in timelines.",
+    "message": "මෙය ඔබේ පැතිකඩේ සහ කාලරේඛාවල දිස්වන නමයි."
+  },
+  "account_edit.display_name.title": {
+    "source": "Display name",
+    "message": "පෙන්වන නම"
+  },
+  "account_edit.featured_hashtags.edit_label": {
+    "source": "Add hashtags",
+    "message": "හැෂ්ටැග එක් කරන්න"
+  },
+  "account_edit.featured_hashtags.placeholder": {
+    "source": "Help others identify, and have quick access to, your favorite topics.",
+    "message": "ඔබේ ප්‍රියතම මාතෘකා හඳුනාගෙන ඉක්මනින් විවෘත කිරීමට අන් අයට උදවු කරන්න."
+  },
+  "account_edit.featured_hashtags.title": {
+    "source": "Featured hashtags",
+    "message": "විශේෂාංගගත හැෂ්ටැග"
+  },
+  "account_edit.field_actions.delete": {
+    "source": "Delete field",
+    "message": "ක්ෂේත්‍රය මකන්න"
+  },
+  "account_edit.field_actions.edit": {
+    "source": "Edit field",
+    "message": "ක්ෂේත්‍රය සංස්කරණය කරන්න"
+  },
+  "account_edit.field_delete_modal.confirm": {
+    "source": "Are you sure you want to delete this custom field? This action can’t be undone.",
+    "message": "මෙම අභිරුචි ක්ෂේත්‍රය මකා දැමීමට ඔබට විශ්වාසද? මෙම ක්‍රියාව ආපසු හැරවිය නොහැක."
+  },
+  "account_edit.field_delete_modal.delete_button": {
+    "source": "Delete",
+    "message": "මකන්න"
+  },
+  "account_edit.field_delete_modal.title": {
+    "source": "Delete custom field?",
+    "message": "අභිරුචි ක්ෂේත්‍රය මකන්නද?"
+  },
+  "account_edit.field_edit_modal.add_title": {
+    "source": "Add custom field",
+    "message": "අභිරුචි ක්ෂේත්‍රයක් එක් කරන්න"
+  },
+  "account_edit.field_edit_modal.discard_confirm": {
+    "source": "Discard",
+    "message": "ඉවතලන්න"
+  },
+  "account_edit.field_edit_modal.discard_message": {
+    "source": "You have unsaved changes. Are you sure you want to discard them?",
+    "message": "ඔබේ වෙනස්කම් සුරැකී නැත. ඒවා ඉවත දැමීමට ඔබට විශ්වාසද?"
+  },
+  "account_edit.field_edit_modal.edit_title": {
+    "source": "Edit custom field",
+    "message": "අභිරුචි ක්ෂේත්‍රය සංස්කරණය කරන්න"
+  },
+  "account_edit.field_edit_modal.length_warning": {
+    "source": "Recommended character limit exceeded. Mobile users might not see your field in full.",
+    "message": "නිර්දේශිත අක්ෂර සීමාව ඉක්මවා ඇත. ජංගම උපාංග භාවිත කරන්නන්ට සම්පූර්ණ ක්ෂේත්‍රය නොපෙනිය හැක."
+  },
+  "account_edit.field_edit_modal.link_emoji_warning": {
+    "source": "We recommend against the use of custom emoji in combination with urls. Custom fields containing both will display as text only instead of as a link, in order to prevent user confusion.",
+    "message": "URL ලිපින සමඟ අභිරුචි ඉමොජි භාවිත නොකරන ලෙස නිර්දේශ කරමු. ව්‍යාකූලත්වය වැළැක්වීමට ඒ දෙකම අඩංගු ක්ෂේත්‍ර සබැඳි වෙනුවට පෙළ ලෙස පමණක් පෙන්වයි."
+  },
+  "account_edit.field_edit_modal.name_hint": {
+    "source": "E.g. “Personal website”",
+    "message": "උදාහරණයක්: “පෞද්ගලික වෙබ් අඩවිය”"
+  },
+  "account_edit.field_edit_modal.name_label": {
+    "source": "Label",
+    "message": "ලේබලය"
+  },
+  "account_edit.field_edit_modal.url_warning": {
+    "source": "To add a link, please include {protocol} at the beginning.",
+    "message": "සබැඳියක් එක් කිරීමට {protocol} මුලට එක් කරන්න."
+  },
+  "account_edit.field_edit_modal.value_hint": {
+    "source": "E.g. “https://example.me”",
+    "message": "උදාහරණයක්: “https://example.me”"
+  },
+  "account_edit.field_edit_modal.value_label": {
+    "source": "Value",
+    "message": "අගය"
+  },
+  "account_edit.field_reorder_modal.drag_cancel": {
+    "source": "Dragging was cancelled. Field \"{item}\" was dropped.",
+    "message": "ඇදීම අවලංගු කෙරිණි. “{item}” ක්ෂේත්‍රය අතහැරිණි."
+  },
+  "account_edit.field_reorder_modal.drag_end": {
+    "source": "Field \"{item}\" was dropped.",
+    "message": "“{item}” ක්ෂේත්‍රය තැබිණි."
+  },
+  "account_edit.field_reorder_modal.drag_instructions": {
+    "source": "To rearrange custom fields, press space or enter. While dragging, use the arrow keys to move the field up or down. Press space or enter again to drop the field in its new position, or press escape to cancel.",
+    "message": "අභිරුචි ක්ෂේත්‍ර නැවත පෙළගැස්වීමට Space හෝ Enter ඔබන්න. ඇදගෙන යන අතර ඊතල යතුරුවලින් ක්ෂේත්‍රය ඉහළට හෝ පහළට ගෙන යන්න. නව තැනට තැබීමට නැවත Space හෝ Enter ඔබන්න. අවලංගු කිරීමට Escape ඔබන්න."
+  },
+  "account_edit.field_reorder_modal.drag_move": {
+    "source": "Field \"{item}\" was moved.",
+    "message": "“{item}” ක්ෂේත්‍රය ගෙන යන ලදී."
+  },
+  "account_edit.field_reorder_modal.drag_over": {
+    "source": "Field \"{item}\" was moved over \"{over}\".",
+    "message": "“{item}” ක්ෂේත්‍රය “{over}” ක්ෂේත්‍රයට ඉහළින් තැබිණි."
+  },
+  "account_edit.field_reorder_modal.drag_start": {
+    "source": "Picked up field \"{item}\".",
+    "message": "“{item}” ක්ෂේත්‍රය අල්ලාගෙන ඇත."
+  },
+  "account_edit.field_reorder_modal.handle_label": {
+    "source": "Drag field \"{item}\"",
+    "message": "“{item}” ක්ෂේත්‍රය අදින්න"
+  },
+  "account_edit.field_reorder_modal.title": {
+    "source": "Rearrange fields",
+    "message": "ක්ෂේත්‍ර නැවත පෙළගස්වන්න"
+  },
+  "account_edit.image_alt_modal.add_title": {
+    "source": "Add alt text",
+    "message": "විකල්ප පෙළ එක් කරන්න"
+  },
+  "account_edit.image_alt_modal.details_content": {
+    "source": "DO: <ul> <li>Describe yourself as pictured</li> <li>Use third person language (e.g. “Alex” instead of “me”)</li> <li>Be succinct – a few words is often enough</li> </ul> DON’T: <ul> <li>Start with “Photo of” – it’s redundant for screen readers</li> </ul> EXAMPLE: <ul> <li>“Alex wearing a green shirt and glasses”</li> </ul>",
+    "message": "කළ යුතු දේ: <ul> <li>රූපයේ ඔබ දිස්වන ආකාරය විස්තර කරන්න</li> <li>තුන්වන පුරුෂයෙන් ලියන්න (උදාහරණයක් ලෙස “මම” වෙනුවට “ඇලෙක්ස්”)</li> <li>කෙටියෙන් ලියන්න. වචන කිහිපයක් බොහෝ විට ප්‍රමාණවත්ය</li> </ul> නොකළ යුතු දේ: <ul> <li>“ඡායාරූපයක්” ලෙස ආරම්භ නොකරන්න. තිර කියවනය දැනටමත් එය රූපයක් ලෙස හඳුන්වයි</li> </ul> උදාහරණය: <ul> <li>“ඇලෙක්ස් කොළ පැහැති කමිසයක් සහ කණ්ණාඩි පැළඳ සිටී”</li> </ul>"
+  },
+  "account_edit.image_alt_modal.details_title": {
+    "source": "Tips: Alt text for profile photos",
+    "message": "ඉඟි: පැතිකඩ ඡායාරූප සඳහා විකල්ප පෙළ"
+  },
+  "account_edit.image_alt_modal.edit_title": {
+    "source": "Edit alt text",
+    "message": "විකල්ප පෙළ සංස්කරණය කරන්න"
+  },
+  "account_edit.image_alt_modal.text_hint": {
+    "source": "Alt text helps screen reader users to understand your content.",
+    "message": "විකල්ප පෙළ තිර කියවන භාවිත කරන්නන්ට ඔබේ අන්තර්ගතය තේරුම් ගැනීමට උපකාර කරයි."
+  },
+  "account_edit.image_alt_modal.text_label": {
+    "source": "Alt text",
+    "message": "විකල්ප පෙළ"
+  },
+  "account_edit.image_delete_modal.confirm": {
+    "source": "Are you sure you want to delete this image? This action can’t be undone.",
+    "message": "මෙම රූපය මකා දැමීමට ඔබට විශ්වාසද? මෙම ක්‍රියාව ආපසු හැරවිය නොහැක."
+  },
+  "account_edit.image_delete_modal.delete_button": {
+    "source": "Delete",
+    "message": "මකන්න"
+  },
+  "account_edit.image_delete_modal.title": {
+    "source": "Delete image?",
+    "message": "රූපය මකන්නද?"
+  },
+  "account_edit.image_edit.add_button": {
+    "source": "Add image",
+    "message": "රූපයක් එක් කරන්න"
+  },
+  "account_edit.image_edit.alt_add_button": {
+    "source": "Add alt text",
+    "message": "විකල්ප පෙළ එක් කරන්න"
+  },
+  "account_edit.image_edit.alt_edit_button": {
+    "source": "Edit alt text",
+    "message": "විකල්ප පෙළ සංස්කරණය කරන්න"
+  },
+  "account_edit.image_edit.remove_button": {
+    "source": "Remove image",
+    "message": "රූපය ඉවත් කරන්න"
+  },
+  "account_edit.image_edit.replace_button": {
+    "source": "Replace image",
+    "message": "රූපය ප්‍රතිස්ථාපනය කරන්න"
+  },
+  "account_edit.item_list.delete": {
+    "source": "Delete {name}",
+    "message": "{name} මකන්න"
+  },
+  "account_edit.item_list.edit": {
+    "source": "Edit {name}",
+    "message": "{name} සංස්කරණය කරන්න"
+  },
+  "account_edit.name_modal.add_title": {
+    "source": "Add display name",
+    "message": "පෙන්වන නම එක් කරන්න"
+  },
+  "account_edit.name_modal.edit_title": {
+    "source": "Edit display name",
+    "message": "පෙන්වන නම සංස්කරණය කරන්න"
+  },
+  "account_edit.profile_tab.button_label": {
+    "source": "Customize",
+    "message": "අභිරුචිකරණය"
+  },
+  "account_edit.profile_tab.hint.description": {
+    "source": "These settings customize what users see on {server} in the official apps, but they may not apply to users on other servers and 3rd party apps.",
+    "message": "නිල යෙදුම් තුළ {server} භාවිත කරන්නන්ට පෙනෙන දේ මෙම සැකසුම් මඟින් වෙනස් කරයි. ඒවා වෙනත් සේවාදායකවලට හෝ තෙවන පාර්ශ්ව යෙදුම්වලට අදාළ නොවිය හැක."
+  },
+  "account_edit.profile_tab.hint.title": {
+    "source": "Displays still vary",
+    "message": "පෙන්වන ආකාරය වෙනස් විය හැක"
+  },
+  "account_edit.profile_tab.show_featured.description": {
+    "source": "‘Featured’ is an optional tab where you can showcase other accounts.",
+    "message": "“විශේෂාංගගත” යනු වෙනත් ගිණුම් ඉස්මතු කළ හැකි විකල්ප ටැබයකි."
+  },
+  "account_edit.profile_tab.show_featured.title": {
+    "source": "Show ‘Featured’ tab",
+    "message": "“විශේෂාංගගත” ටැබය පෙන්වන්න"
+  },
+  "account_edit.profile_tab.show_media.description": {
+    "source": "‘Media’ is an optional tab that shows your posts containing images or videos.",
+    "message": "“මාධ්‍ය” යනු රූප හෝ වීඩියෝ සහිත ඔබේ පළකිරීම් පෙන්වන විකල්ප ටැබයකි."
+  },
+  "account_edit.profile_tab.show_media.title": {
+    "source": "Show ‘Media’ tab",
+    "message": "“මාධ්‍ය” ටැබය පෙන්වන්න"
+  },
+  "account_edit.profile_tab.show_media_replies.description": {
+    "source": "When enabled, Media tab shows both your posts and replies to other people’s posts.",
+    "message": "මෙය සක්‍රිය කළ විට මාධ්‍ය ටැබය ඔබේ පළකිරීම් සහ අන් අයගේ පළකිරීම් සඳහා ඔබ දුන් පිළිතුරු පෙන්වයි."
+  },
+  "account_edit.profile_tab.show_media_replies.title": {
+    "source": "Include replies on ‘Media’ tab",
+    "message": "“මාධ්‍ය” ටැබයට පිළිතුරු එක් කරන්න"
+  },
+  "account_edit.profile_tab.show_relations.description": {
+    "source": "Shows accounts you follow and followers to other users in your profile. People will still be able to see if you are following them.",
+    "message": "ඔබේ අනුගාමිකයන් සහ ඔබ අනුගමනය කරන ගිණුම් පැතිකඩේ අන් අයට පෙන්වයි. ඔබ ඔවුන් අනුගමනය කරන්නේදැයි ඔවුන්ට තවමත් දැකිය හැක."
+  },
+  "account_edit.profile_tab.show_relations.title": {
+    "source": "Show ‘Followers’ and ‘Following’",
+    "message": "“අනුගාමිකයින්” සහ “අනුගමනය කරන ගිණුම්” පෙන්වන්න"
+  },
+  "account_edit.profile_tab.subtitle": {
+    "source": "Customize how your profile is displayed.",
+    "message": "ඔබේ පැතිකඩ පෙන්වන ආකාරය අභිරුචිකරණය කරන්න."
+  },
+  "account_edit.profile_tab.title": {
+    "source": "Profile display settings",
+    "message": "පැතිකඩ දර්ශන සැකසුම්"
+  },
+  "account_edit.save": {
+    "source": "Save",
+    "message": "සුරකින්න"
+  },
+  "account_edit.upload_modal.back": {
+    "source": "Back",
+    "message": "ආපසු"
+  },
+  "account_edit.upload_modal.done": {
+    "source": "Done",
+    "message": "අවසන්"
+  },
+  "account_edit.upload_modal.next": {
+    "source": "Next",
+    "message": "ඊළඟ"
+  },
+  "account_edit.upload_modal.step_crop.zoom": {
+    "source": "Zoom",
+    "message": "විශාලනය"
+  },
+  "account_edit.upload_modal.step_upload.button": {
+    "source": "Browse files",
+    "message": "ගොනු පිරික්සන්න"
+  },
+  "account_edit.upload_modal.step_upload.dragging": {
+    "source": "Drop to upload",
+    "message": "උඩුගත කිරීමට මෙතැන දමන්න"
+  },
+  "account_edit.upload_modal.step_upload.header": {
+    "source": "Choose an image",
+    "message": "රූපයක් තෝරන්න"
+  },
+  "account_edit.upload_modal.step_upload.hint": {
+    "source": "WEBP, PNG, GIF or JPG format, up to {limit}MB.{br}Image will be scaled to {width}x{height}px.",
+    "message": "WEBP, PNG, GIF හෝ JPG ආකෘතියෙන්, උපරිම {limit} MB.{br}රූපය පික්සල {width}×{height} ප්‍රමාණයට සකසනු ලැබේ."
+  },
+  "account_edit.upload_modal.title_add.avatar": {
+    "source": "Add profile photo",
+    "message": "පැතිකඩ ඡායාරූපයක් එක් කරන්න"
+  },
+  "account_edit.upload_modal.title_add.header": {
+    "source": "Add cover photo",
+    "message": "ආවරණ ඡායාරූපයක් එක් කරන්න"
+  },
+  "account_edit.upload_modal.title_replace.avatar": {
+    "source": "Replace profile photo",
+    "message": "පැතිකඩ ඡායාරූපය ප්‍රතිස්ථාපනය කරන්න"
+  },
+  "account_edit.upload_modal.title_replace.header": {
+    "source": "Replace cover photo",
+    "message": "ආවරණ ඡායාරූපය ප්‍රතිස්ථාපනය කරන්න"
+  },
+  "account_edit.verified_modal.details": {
+    "source": "Add credibility to your Mastodon profile by verifying links to personal websites. Here’s how it works:",
+    "message": "පෞද්ගලික වෙබ් අඩවිවලට යන සබැඳි තහවුරු කිරීමෙන් ඔබේ Mastodon පැතිකඩේ විශ්වාසනීයත්වය වැඩි කරන්න. ඒ සඳහා:"
+  },
+  "account_edit.verified_modal.invisible_link.details": {
+    "source": "Add the link to your header. The important part is rel=\"me\" which prevents impersonation on websites with user-generated content. You can even use a link tag in the header of the page instead of {tag}, but the HTML must be accessible without executing JavaScript.",
+    "message": "සබැඳිය ශීර්ෂකයට එක් කරන්න. වැදගත් කොටස rel=\"me\" වේ. එය පරිශීලකයන් අන්තර්ගතය සාදන වෙබ් අඩවිවල වෙනත් අයෙකු ලෙස පෙනී සිටීම වළක්වයි. ඔබට {tag} වෙනුවට පිටුවේ ශීර්ෂකයට link ටැගයක් ද යෙදිය හැක. එහෙත් JavaScript ධාවනය නොකර HTML වෙත ප්‍රවේශ විය හැකි විය යුතුය."
+  },
+  "account_edit.verified_modal.invisible_link.summary": {
+    "source": "How do I make the link invisible?",
+    "message": "සබැඳිය නොපෙනෙන ලෙස සකසන්නේ කෙසේද?"
+  },
+  "account_edit.verified_modal.step1.header": {
+    "source": "Copy the HTML code below and paste into the header of your website",
+    "message": "පහත HTML කේතය පිටපත් කර ඔබේ වෙබ් අඩවියේ ශීර්ෂකයට අලවන්න"
+  },
+  "account_edit.verified_modal.step2.details": {
+    "source": "If you’ve already added your website as a custom field, you’ll need to delete and re-add it to trigger verification.",
+    "message": "ඔබ දැනටමත් අඩවිය අභිරුචි ක්ෂේත්‍රයක් ලෙස එක් කර ඇත්නම්, තහවුරු කිරීම ආරම්භ කිරීමට එය මකා නැවත එක් කරන්න."
+  },
+  "account_edit.verified_modal.step2.header": {
+    "source": "Add your website as a custom field",
+    "message": "ඔබේ වෙබ් අඩවිය අභිරුචි ක්ෂේත්‍රයක් ලෙස එක් කරන්න"
+  },
+  "account_edit.verified_modal.title": {
+    "source": "How to add a verified link",
+    "message": "තහවුරු කළ සබැඳියක් එක් කරන ආකාරය"
+  },
+  "account_edit_tags.add_tag": {
+    "source": "Add #{tagName}",
+    "message": "#{tagName} එක් කරන්න"
+  },
+  "account_edit_tags.column_title": {
+    "source": "Edit Tags",
+    "message": "ටැග සංස්කරණය"
+  },
+  "account_edit_tags.help_text": {
+    "source": "Featured hashtags help users discover and interact with your profile. They appear as filters on your Profile page’s Activity view.",
+    "message": "විශේෂාංගගත හැෂ්ටැග අන් අයට ඔබේ පැතිකඩ සොයාගෙන එය සමඟ අන්තර්ක්‍රියා කිරීමට උපකාරී වේ. ඒවා පැතිකඩේ ක්‍රියාකාරකම් දසුනේ පෙරහන් ලෙස දිස් වේ."
+  },
+  "account_edit_tags.max_tags_reached": {
+    "source": "You have reached the maximum number of featured hashtags.",
+    "message": "විශේෂාංගගත හැෂ්ටැග ගණනේ උපරිමයට ළඟා වී ඇත."
+  },
+  "account_edit_tags.search_placeholder": {
+    "source": "Enter a hashtag…",
+    "message": "හැෂ්ටැගයක් ඇතුළත් කරන්න…"
+  },
+  "account_edit_tags.suggestions": {
+    "source": "Suggestions:",
+    "message": "යෝජනා:"
+  },
+  "account_edit_tags.tag_status_count": {
+    "source": "{count, plural, one {# post} other {# posts}}",
+    "message": "{count, plural, one {පළකිරීමක්} other {පළකිරීම් #ක්}}"
+  },
+  "account_list.hidden_notice": {
+    "source": "This is only visible to you. To show this list to others, go to <link>{page} > {modal} > {field}</link>.",
+    "message": "මෙය ඔබට පමණක් පෙනේ. මෙම ලැයිස්තුව අන් අයට පෙන්වීමට <link>{page} > {modal} > {field}</link> වෙත යන්න."
+  },
+  "account_list.total": {
+    "source": "{total, plural, one {# account} other {# accounts}}",
+    "message": "{total, plural, one {ගිණුමක්} other {ගිණුම් #ක්}}"
+  },
+  "alert.need_reload.message": {
+    "source": "Mastodon has been updated. Some things may not work correctly until you reload the page.",
+    "message": "Mastodon යාවත්කාලීන කර ඇත. පිටුව නැවත පූරණය කරන තෙක් සමහර දේ නිසි ලෙස ක්‍රියා නොකරනු ඇත."
+  },
+  "annual_report.announcement.action_build": {
+    "source": "Build my Wrapstodon",
+    "message": "මගේ Wrapstodon සාදන්න"
+  },
+  "annual_report.announcement.action_dismiss": {
+    "source": "No thanks",
+    "message": "එපා, ස්තුතියි"
+  },
+  "annual_report.announcement.action_view": {
+    "source": "View my Wrapstodon",
+    "message": "මගේ Wrapstodon බලන්න"
+  },
+  "annual_report.announcement.description": {
+    "source": "Discover more about your engagement on Mastodon over the past year.",
+    "message": "පසුගිය වසර පුරා Mastodon හි ඔබේ සහභාගිත්වය ගැන තව දැනගන්න."
+  },
+  "annual_report.announcement.title": {
+    "source": "Wrapstodon {year} has arrived",
+    "message": "{year} Wrapstodon පැමිණ ඇත"
+  },
+  "annual_report.nav_item.badge": {
+    "source": "New",
+    "message": "නව"
+  },
+  "annual_report.shared_page.donate": {
+    "source": "Donate",
+    "message": "පරිත්‍යාග කරන්න"
+  },
+  "annual_report.shared_page.footer": {
+    "source": "Generated with {heart} by the Mastodon team",
+    "message": "Mastodon කණ්ඩායම {heart} සමඟ සැකසීය"
+  },
+  "annual_report.shared_page.footer_server_info": {
+    "source": "{username} uses {domain}, one of many communities powered by Mastodon.",
+    "message": "{username} භාවිත කරන්නේ Mastodon මත ක්‍රියාත්මක වන ප්‍රජා රැසකින් එකක් වන {domain} ය."
+  },
+  "annual_report.summary.archetype.booster.desc_public": {
+    "source": "{name} stayed on the hunt for posts to boost, amplifying other creators with perfect aim.",
+    "message": "{name} නැවත බෙදා ගැනීමට හොඳ පළකිරීම් නිරතුරුව සොයා බැලූ අතර අනෙකුත් නිර්මාණකරුවන්ගේ හඬ නිවැරදි ඉලක්කයට ගෙන ගියේය."
+  },
+  "annual_report.summary.archetype.booster.desc_self": {
+    "source": "You stayed on the hunt for posts to boost, amplifying other creators with perfect aim.",
+    "message": "ඔබ නැවත බෙදා ගැනීමට හොඳ පළකිරීම් නිරතුරුව සොයා බැලූ අතර අනෙකුත් නිර්මාණකරුවන්ගේ හඬ නිවැරදි ඉලක්කයට ගෙන ගියේය."
+  },
+  "annual_report.summary.archetype.booster.name": {
+    "source": "The Archer",
+    "message": "දුනුවායා"
+  },
+  "annual_report.summary.archetype.die_drei_fragezeichen": {
+    "source": "???",
+    "message": "???"
+  },
+  "annual_report.summary.archetype.lurker.desc_public": {
+    "source": "We know {name} was out there, somewhere, enjoying Mastodon in their own quiet way.",
+    "message": "{name} කොතැනක හෝ නිහඬව තමන්ගේම ආකාරයට Mastodon රස වින්ද බව අපි දනිමු."
+  },
+  "annual_report.summary.archetype.lurker.desc_self": {
+    "source": "We know you were out there, somewhere, enjoying Mastodon in your own quiet way.",
+    "message": "ඔබ කොතැනක හෝ නිහඬව ඔබේම ආකාරයට Mastodon රස වින්ද බව අපි දනිමු."
+  },
+  "annual_report.summary.archetype.lurker.name": {
+    "source": "The Stoic",
+    "message": "නිහඬ නිරීක්ෂකයා"
+  },
+  "annual_report.summary.archetype.oracle.desc_public": {
+    "source": "{name} created new posts more than replies, keeping Mastodon fresh and future-facing.",
+    "message": "{name} පිළිතුරුවලට වඩා අලුත් පළකිරීම් කරමින් Mastodon නැවුම් සහ අනාගතයට නැඹුරු තැනක් කළේය."
+  },
+  "annual_report.summary.archetype.oracle.desc_self": {
+    "source": "You created new posts more than replies, keeping Mastodon fresh and future-facing.",
+    "message": "ඔබ පිළිතුරුවලට වඩා අලුත් පළකිරීම් කරමින් Mastodon නැවුම් සහ අනාගතයට නැඹුරු තැනක් කළේය."
+  },
+  "annual_report.summary.archetype.oracle.name": {
+    "source": "The Oracle",
+    "message": "අනාවැකිකරු"
+  },
+  "annual_report.summary.archetype.pollster.desc_public": {
+    "source": "{name} created more polls than other post types, cultivating curiosity on Mastodon.",
+    "message": "{name} අනෙක් වර්ගවල පළකිරීම්වලට වඩා ඡන්ද විමසුම් සාදා Mastodon හි කුතුහලය දිරිමත් කළේය."
+  },
+  "annual_report.summary.archetype.pollster.desc_self": {
+    "source": "You created more polls than other post types, cultivating curiosity on Mastodon.",
+    "message": "ඔබ අනෙක් වර්ගවල පළකිරීම්වලට වඩා ඡන්ද විමසුම් සාදා Mastodon හි කුතුහලය දිරිමත් කළේය."
+  },
+  "annual_report.summary.archetype.pollster.name": {
+    "source": "The Wonderer",
+    "message": "කුතුහලයෙන් විමසන්නා"
+  },
+  "annual_report.summary.archetype.replier.desc_public": {
+    "source": "{name} frequently replied to other people’s posts, pollinating Mastodon with new discussions.",
+    "message": "{name} අන් අයගේ පළකිරීම්වලට නිතර පිළිතුරු දුන් නිසා Mastodon හි අලුත් සාකච්ඡා පැතිර ගියේය."
+  },
+  "annual_report.summary.archetype.replier.desc_self": {
+    "source": "You frequently replied to other people’s posts, pollinating Mastodon with new discussions.",
+    "message": "ඔබ අන් අයගේ පළකිරීම්වලට නිතර පිළිතුරු දුන් නිසා Mastodon හි අලුත් සාකච්ඡා පැතිර ගියේය."
+  },
+  "annual_report.summary.archetype.replier.name": {
+    "source": "The Butterfly",
+    "message": "සමනලයා"
+  },
+  "annual_report.summary.archetype.reveal": {
+    "source": "Reveal my archetype",
+    "message": "මගේ චරිත වර්ගය හෙළි කරන්න"
+  },
+  "annual_report.summary.archetype.reveal_description": {
+    "source": "Thanks for being part of Mastodon! Time to find out which archetype you embodied in {year}.",
+    "message": "Mastodon හි කොටසක් වූවාට ස්තුතියි! {year} වසරේ ඔබ නියෝජනය කළ චරිත වර්ගය සොයා බලමු."
+  },
+  "annual_report.summary.archetype.title_public": {
+    "source": "{name}'s archetype",
+    "message": "{name}ගේ චරිත වර්ගය"
+  },
+  "annual_report.summary.archetype.title_self": {
+    "source": "Your archetype",
+    "message": "ඔබේ චරිත වර්ගය"
+  },
+  "annual_report.summary.close": {
+    "source": "Close",
+    "message": "වසන්න"
+  },
+  "annual_report.summary.copy_link": {
+    "source": "Copy link",
+    "message": "සබැඳිය පිටපත් කරන්න"
+  },
+  "annual_report.summary.followers.new_followers": {
+    "source": "{count, plural, one {new follower} other {new followers}}",
+    "message": "{count, plural, one {නව අනුගාමිකයෙක්} other {නව අනුගාමිකයින්}}"
+  },
+  "annual_report.summary.highlighted_post.boost_count": {
+    "source": "This post was boosted {count, plural, one {once} other {# times}}.",
+    "message": "මෙම පළකිරීම {count, plural, one {එක් වරක්} other {# වරක්}} නැවත බෙදා ගැනිණි."
+  },
+  "annual_report.summary.highlighted_post.favourite_count": {
+    "source": "This post was favorited {count, plural, one {once} other {# times}}.",
+    "message": "මෙම පළකිරීම {count, plural, one {එක් වරක්} other {# වරක්}} ප්‍රියතමයක් ලෙස සලකුණු කෙරිණි."
+  },
+  "annual_report.summary.highlighted_post.reply_count": {
+    "source": "This post got {count, plural, one {one reply} other {# replies}}.",
+    "message": "මෙම පළකිරීමට {count, plural, one {එක් පිළිතුරක්} other {පිළිතුරු #ක්}} ලැබිණි."
+  },
+  "annual_report.summary.highlighted_post.title": {
+    "source": "Most popular post",
+    "message": "ජනප්‍රියම පළකිරීම"
+  },
+  "annual_report.summary.most_used_hashtag.used_count": {
+    "source": "You included this hashtag in {count, plural, one {one post} other {# posts}}.",
+    "message": "ඔබ මෙම හැෂ්ටැගය {count, plural, one {එක් පළකිරීමකට} other {පළකිරීම් #කට}} එක් කළේය."
+  },
+  "annual_report.summary.most_used_hashtag.used_count_public": {
+    "source": "{name} included this hashtag in {count, plural, one {one post} other {# posts}}.",
+    "message": "{name} මෙම හැෂ්ටැගය {count, plural, one {එක් පළකිරීමකට} other {පළකිරීම් #කට}} එක් කළේය."
+  },
+  "annual_report.summary.share_elsewhere": {
+    "source": "Share elsewhere",
+    "message": "වෙනත් තැනක බෙදා ගන්න"
+  },
+  "annual_report.summary.share_message": {
+    "source": "I got the {archetype} archetype!",
+    "message": "මට {archetype} චරිත වර්ගය ලැබුණා!"
+  },
+  "annual_report.summary.share_on_mastodon": {
+    "source": "Share on Mastodon",
+    "message": "Mastodon හි බෙදා ගන්න"
+  },
+  "block_modal.no_collections": {
+    "source": "Neither of you can add each other to collections. You'll be automatically removed from each others' existing collections, if applicable.",
+    "message": "ඔබ දෙදෙනාට එකිනෙකාගේ එකතුවලට එක් විය නොහැක. දැනටමත් එකතුවල සිටී නම්, ඒවායින් ස්වයංක්‍රීයව ඉවත් කෙරේ."
+  },
+  "block_modal.they_cant_mention": {
+    "source": "You can't mention, follow, or quote each other.",
+    "message": "ඔබ දෙදෙනාට එකිනෙකා සඳහන් කිරීමට, අනුගමනය කිරීමට හෝ උපුටා දැක්වීමට නොහැක."
+  },
+  "block_modal.they_cant_see_posts": {
+    "source": "They can't see your content and you won't see theirs.",
+    "message": "ඔවුන්ට ඔබේ අන්තර්ගතය නොපෙනෙන අතර ඔබට ඔවුන්ගේ අන්තර්ගතය නොපෙනේ."
+  },
+  "block_modal.you_wont_see_mentions": {
+    "source": "You won't see posts from others that mention them.",
+    "message": "ඔවුන් සඳහන් කරන අන් අයගේ පළකිරීම් ඔබට නොපෙනේ."
+  },
+  "bundle_column_error.routing.title": {
+    "source": "404",
+    "message": "404"
+  },
+  "callout.dismiss": {
+    "source": "Dismiss",
+    "message": "ඉවතලන්න"
+  },
+  "carousel.current": {
+    "source": "<sr>Slide</sr> {current, number} / {max, number}",
+    "message": "<sr>ස්ලයිඩය</sr> {current, number} / {max, number}"
+  },
+  "carousel.slide": {
+    "source": "Slide {current, number} of {max, number}",
+    "message": "ස්ලයිඩ {max, number}කින් {current, number} වැනි ස්ලයිඩය"
+  },
+  "character_counter.recommended": {
+    "source": "{currentLength}/{maxLength} recommended characters",
+    "message": "නිර්දේශිත අක්ෂර {currentLength}/{maxLength}"
+  },
+  "character_counter.required": {
+    "source": "{currentLength}/{maxLength} characters",
+    "message": "අක්ෂර {currentLength}/{maxLength}"
+  },
+  "collection.share_modal.share_link_label": {
+    "source": "Share link",
+    "message": "සබැඳිය බෙදා ගන්න"
+  },
+  "collection.share_modal.share_via_post": {
+    "source": "Post on Mastodon",
+    "message": "Mastodon හි පළ කරන්න"
+  },
+  "collection.share_modal.share_via_system": {
+    "source": "Share to…",
+    "message": "වෙත බෙදා ගන්න…"
+  },
+  "collection.share_modal.title": {
+    "source": "Share collection",
+    "message": "එකතුව බෙදා ගන්න"
+  },
+  "collection.share_modal.title_new": {
+    "source": "Share your new collection!",
+    "message": "ඔබේ නව එකතුව බෙදා ගන්න!"
+  },
+  "collection.share_template_other": {
+    "source": "Check out this cool collection:",
+    "message": "මේ අපූරු එකතුව බලන්න:"
+  },
+  "collection.share_template_own": {
+    "source": "Check out my new collection:",
+    "message": "මගේ අලුත් එකතුව බලන්න:"
+  },
+  "collections.account_count": {
+    "source": "{count, plural, one {# account} other {# accounts}}",
+    "message": "{count, plural, one {ගිණුමක්} other {ගිණුම් #ක්}}"
+  },
+  "collections.accounts.empty_description": {
+    "source": "Add up to {count} accounts",
+    "message": "ගිණුම් {count}ක් දක්වා එක් කරන්න"
+  },
+  "collections.accounts.empty_editor_title": {
+    "source": "No one is in this collection yet",
+    "message": "තවම මෙම එකතුවේ කිසිවෙක් නැත"
+  },
+  "collections.accounts.empty_title": {
+    "source": "This collection is empty",
+    "message": "මෙම එකතුව හිස්ය"
+  },
+  "collections.add_to_collection": {
+    "source": "Add {name} to collections",
+    "message": "{name} එකතුවලට එක් කරන්න"
+  },
+  "collections.block_collection_owner": {
+    "source": "Block account",
+    "message": "ගිණුම අවහිර කරන්න"
+  },
+  "collections.by_account": {
+    "source": "by {account_handle}",
+    "message": "{account_handle} විසින්"
+  },
+  "collections.collection_description": {
+    "source": "Description",
+    "message": "විස්තරය"
+  },
+  "collections.collection_language": {
+    "source": "Language",
+    "message": "භාෂාව"
+  },
+  "collections.collection_language_none": {
+    "source": "None",
+    "message": "කිසිවක් නැත"
+  },
+  "collections.collection_name": {
+    "source": "Name",
+    "message": "නම"
+  },
+  "collections.collection_topic": {
+    "source": "Topic",
+    "message": "මාතෘකාව"
+  },
+  "collections.confirm_account_removal": {
+    "source": "Are you sure you want to remove this account from this collection?",
+    "message": "මෙම ගිණුම එකතුවෙන් ඉවත් කිරීමට ඔබට විශ්වාසද?"
+  },
+  "collections.content_warning": {
+    "source": "Content warning",
+    "message": "අන්තර්ගත අනතුරු ඇඟවීම"
+  },
+  "collections.continue": {
+    "source": "Continue",
+    "message": "ඉදිරියට යන්න"
+  },
+  "collections.copy_link": {
+    "source": "Copy link",
+    "message": "සබැඳිය පිටපත් කරන්න"
+  },
+  "collections.copy_link_confirmation": {
+    "source": "Copied collection link to clipboard",
+    "message": "එකතුවේ සබැඳිය පසුරු පුවරුවට පිටපත් කෙරිණි"
+  },
+  "collections.create.accounts_title": {
+    "source": "Who will you feature in this collection?",
+    "message": "මෙම එකතුවේ විශේෂාංගගත කරන්නේ කවුරුන්ද?"
+  },
+  "collections.create.basic_details_title": {
+    "source": "Basic details",
+    "message": "මූලික විස්තර"
+  },
+  "collections.create.steps": {
+    "source": "Step {step}/{total}",
+    "message": "පියවර {step}/{total}"
+  },
+  "collections.create_collection": {
+    "source": "Create collection",
+    "message": "එකතුවක් සාදන්න"
+  },
+  "collections.create_new_collection": {
+    "source": "Create new collection",
+    "message": "නව එකතුවක් සාදන්න"
+  },
+  "collections.delete_collection": {
+    "source": "Delete collection",
+    "message": "එකතුව මකන්න"
+  },
+  "collections.description_length_hint": {
+    "source": "100 characters limit",
+    "message": "අක්ෂර 100ක සීමාවක්"
+  },
+  "collections.detail.author_added_you_on_date": {
+    "source": "{author} added you on {date}",
+    "message": "{author} ඔබව {date} දින එක් කළේය"
+  },
+  "collections.detail.loading": {
+    "source": "Loading collection…",
+    "message": "එකතුව පූරණය වෙමින්…"
+  },
+  "collections.detail.revoke_inclusion": {
+    "source": "Remove me",
+    "message": "මාව ඉවත් කරන්න"
+  },
+  "collections.detail.sensitive_content": {
+    "source": "Sensitive content",
+    "message": "සංවේදී අන්තර්ගතයකි"
+  },
+  "collections.detail.sensitive_note": {
+    "source": "The description and accounts may not be suitable for all viewers.",
+    "message": "විස්තරය සහ ගිණුම් සියලු නරඹන්නන්ට සුදුසු නොවිය හැක."
+  },
+  "collections.detail.share": {
+    "source": "Share this collection",
+    "message": "මෙම එකතුව බෙදා ගන්න"
+  },
+  "collections.detail.you_are_in_this_collection": {
+    "source": "You're featured in this collection",
+    "message": "ඔබ මෙම එකතුවේ විශේෂාංගගත කර ඇත"
+  },
+  "collections.edit_details": {
+    "source": "Edit details",
+    "message": "විස්තර සංස්කරණය කරන්න"
+  },
+  "collections.error_loading_collections": {
+    "source": "There was an error when trying to load these collections.",
+    "message": "මෙම එකතු පූරණය කිරීමේදී දෝෂයක් ඇති විය."
+  },
+  "collections.hidden_accounts_description": {
+    "source": "You’ve blocked or muted {count, plural, one {this user} other {these users}}",
+    "message": "ඔබ {count, plural, one {මෙම පරිශීලකයා} other {මෙම පරිශීලකයන්}} අවහිර හෝ නිහඬ කර ඇත"
+  },
+  "collections.hidden_accounts_link": {
+    "source": "{count, plural, one {# hidden account} other {# hidden accounts}}",
+    "message": "{count, plural, one {සැඟවුණු ගිණුමක්} other {සැඟවුණු ගිණුම් #ක්}}"
+  },
+  "collections.hints.accounts_counter": {
+    "source": "{count}/{max} accounts",
+    "message": "ගිණුම් {count}/{max}"
+  },
+  "collections.last_updated_at": {
+    "source": "Last updated: {date}",
+    "message": "අවසන් යාවත්කාලීනය: {date}"
+  },
+  "collections.list.collections_with_count": {
+    "source": "{count, plural, one {# Collection} other {# Collections}}",
+    "message": "{count, plural, one {එකතුවක්} other {එකතු #ක්}}"
+  },
+  "collections.list.created_by_author": {
+    "source": "Created by {name}",
+    "message": "{name} විසින් සාදන ලදී"
+  },
+  "collections.list.created_by_you": {
+    "source": "Created by you",
+    "message": "ඔබ විසින් සාදන ලදී"
+  },
+  "collections.list.featuring_you": {
+    "source": "Featuring you",
+    "message": "ඔබ ඇතුළත්"
+  },
+  "collections.manage_accounts": {
+    "source": "Manage accounts",
+    "message": "ගිණුම් කළමනාකරණය කරන්න"
+  },
+  "collections.mark_as_sensitive": {
+    "source": "Mark as sensitive",
+    "message": "සංවේදී ලෙස සලකුණු කරන්න"
+  },
+  "collections.mark_as_sensitive_hint": {
+    "source": "Hides the collection's description and accounts behind a content warning. The collection name will still be visible.",
+    "message": "එකතුවේ විස්තරය සහ ගිණුම් අන්තර්ගත අනතුරු ඇඟවීමක් පිටුපස සඟවයි. එකතුවේ නම දිගටම පෙනේ."
+  },
+  "collections.maximum_collection_count_description": {
+    "source": "Your server allows creation of up to {count} collections.",
+    "message": "ඔබේ සේවාදායකය එකතු {count}ක් දක්වා සෑදීමට ඉඩ දෙයි."
+  },
+  "collections.maximum_collection_count_reached": {
+    "source": "You have created the maximum number of collections",
+    "message": "ඔබ උපරිම එකතු ගණන සාදා ඇත"
+  },
+  "collections.name_length_hint": {
+    "source": "40 characters limit",
+    "message": "අක්ෂර 40ක සීමාවක්"
+  },
+  "collections.new_collection": {
+    "source": "New collection",
+    "message": "නව එකතුව"
+  },
+  "collections.pending_accounts.message": {
+    "source": "Accounts may appear as pending when we’re awaiting a response from the user or their server. Only you can see pending accounts.",
+    "message": "පරිශීලකයාගෙන් හෝ ඔවුන්ගේ සේවාදායකයෙන් ප්‍රතිචාරයක් බලා සිටින අතරතුර ගිණුම් පොරොත්තුවෙන් ලෙස පෙන්විය හැක. පොරොත්තු ගිණුම් පෙනෙන්නේ ඔබට පමණි."
+  },
+  "collections.pending_accounts.title": {
+    "source": "Why am I seeing pending accounts?",
+    "message": "පොරොත්තුවෙන් පවතින ගිණුම් මට පෙනෙන්නේ ඇයි?"
+  },
+  "collections.remove_account": {
+    "source": "Remove",
+    "message": "ඉවත් කරන්න"
+  },
+  "collections.report_collection": {
+    "source": "Report this collection",
+    "message": "මෙම එකතුව වාර්තා කරන්න"
+  },
+  "collections.revoke_collection_inclusion": {
+    "source": "Remove myself from this collection",
+    "message": "මෙම එකතුවෙන් මාව ඉවත් කරන්න"
+  },
+  "collections.revoke_inclusion.confirmation": {
+    "source": "You've been removed from \"{collection}\"",
+    "message": "“{collection}” එකතුවෙන් ඔබව ඉවත් කෙරිණි"
+  },
+  "collections.revoke_inclusion.error": {
+    "source": "There was an error, please try again later.",
+    "message": "දෝෂයක් ඇති විය. පසුව නැවත උත්සාහ කරන්න."
+  },
+  "collections.search_accounts_label": {
+    "source": "Search for an account to add",
+    "message": "එක් කිරීමට ගිණුමක් සොයන්න"
+  },
+  "collections.search_accounts_max_reached": {
+    "source": "You have added the maximum number of accounts",
+    "message": "ඔබ උපරිම ගිණුම් ගණන එක් කර ඇත"
+  },
+  "collections.sensitive": {
+    "source": "Sensitive",
+    "message": "සංවේදී"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "බෙදාගන්න"
+  },
+  "collections.sort_alphabetical": {
+    "source": "Alphabetical",
+    "message": "අකාරාදී පිළිවෙළ"
+  },
+  "collections.sort_by": {
+    "source": "Sort by:",
+    "message": "අනුපිළිවෙළ:"
+  },
+  "collections.sort_date_added": {
+    "source": "Date added",
+    "message": "එක් කළ දිනය"
+  },
+  "collections.sort_last_active": {
+    "source": "Last active",
+    "message": "අවසන් ක්‍රියාකාරී වේලාව"
+  },
+  "collections.sort_most_followers": {
+    "source": "Most followers",
+    "message": "වැඩිම අනුගාමිකයින්"
+  },
+  "collections.suggestions.can_not_add": {
+    "source": "Can’t be added",
+    "message": "එක් කළ නොහැක"
+  },
+  "collections.suggestions.can_not_add_desc": {
+    "source": "These accounts may have opted out of discovery, or they might be on a server that doesn’t support collections.",
+    "message": "මෙම ගිණුම් සොයාගැනීමට ඉඩ නොදී තිබිය හැක. නැතහොත් ඒවා එකතු සඳහා සහාය නොදක්වන සේවාදායකයක තිබිය හැක."
+  },
+  "collections.suggestions.must_follow": {
+    "source": "Must follow first",
+    "message": "පළමුව අනුගමනය කළ යුතුය"
+  },
+  "collections.suggestions.must_follow_desc": {
+    "source": "These accounts review all follow requests. Followers can add them to collections.",
+    "message": "මෙම ගිණුම් සියලු අනුගමනය කිරීමේ ඉල්ලීම් සමාලෝචනය කරයි. ඒවා එකතුවලට එක් කළ හැක්කේ අනුගාමිකයින්ටය."
+  },
+  "collections.topic_hint": {
+    "source": "Add a hashtag that helps others understand the main topic of this collection.",
+    "message": "මෙම එකතුවේ ප්‍රධාන මාතෘකාව අන් අයට තේරුම් ගැනීමට හැෂ්ටැගයක් එක් කරන්න."
+  },
+  "collections.topic_special_chars_hint": {
+    "source": "Special characters will be removed when saving",
+    "message": "සුරැකීමේදී විශේෂ අක්ෂර ඉවත් කෙරේ"
+  },
+  "collections.unlisted_collections_description": {
+    "source": "These don’t appear on your profile to others. Anyone with the link can discover them.",
+    "message": "මේවා ඔබේ පැතිකඩේ අන් අයට නොපෙනේ. සබැඳිය ඇති ඕනෑම අයෙකුට ඒවා සොයාගත හැක."
+  },
+  "collections.unlisted_collections_with_count": {
+    "source": "Unlisted collections ({count})",
+    "message": "ලැයිස්තුගත නොකළ එකතු ({count})"
+  },
+  "collections.view_collection": {
+    "source": "View collection",
+    "message": "එකතුව බලන්න"
+  },
+  "collections.visibility_public": {
+    "source": "Public",
+    "message": "පොදු"
+  },
+  "collections.visibility_public_hint": {
+    "source": "Discoverable in search results and other areas where recommendations appear.",
+    "message": "සෙවුම් ප්‍රතිඵලවල සහ නිර්දේශ පෙන්වන අනෙකුත් තැන්වල සොයාගත හැක."
+  },
+  "collections.visibility_title": {
+    "source": "Visibility",
+    "message": "දෘශ්‍යතාව"
+  },
+  "collections.visibility_unlisted": {
+    "source": "Unlisted",
+    "message": "ලැයිස්තුගත නොකළ"
+  },
+  "collections.visibility_unlisted_hint": {
+    "source": "Visible to anyone with a link. Hidden from search results and recommendations.",
+    "message": "සබැඳිය ඇති ඕනෑම අයෙකුට පෙනේ. සෙවුම් ප්‍රතිඵල සහ නිර්දේශවල නොපෙන්වයි."
+  },
+  "column.firehose_local": {
+    "source": "Live feed for this server",
+    "message": "මෙම සේවාදායකයේ සජීවී සංග්‍රහය"
+  },
+  "column.firehose_singular": {
+    "source": "Live feed",
+    "message": "සජීවී සංග්‍රහය"
+  },
+  "column.other_collections": {
+    "source": "Collections by {name}",
+    "message": "{name}ගේ එකතු"
+  },
+  "column.your_collections": {
+    "source": "Your Collections",
+    "message": "ඔබේ එකතු"
+  },
+  "combobox.close_results": {
+    "source": "Close results",
+    "message": "ප්‍රතිඵල වසන්න"
+  },
+  "combobox.loading": {
+    "source": "Loading",
+    "message": "පූරණය වෙමින්"
+  },
+  "combobox.no_results_found": {
+    "source": "No results for this search",
+    "message": "මෙම සෙවුමට ප්‍රතිඵල නැත"
+  },
+  "combobox.open_results": {
+    "source": "Open results",
+    "message": "ප්‍රතිඵල විවෘත කරන්න"
+  },
+  "combobox.results_available": {
+    "source": "{count, plural, one {# suggestion} other {# suggestions}} available. Use up and down arrow keys to navigate. Press Enter key to select.",
+    "message": "{count, plural, one {යෝජනාවක්} other {යෝජනා #ක්}} ඇත. එහා මෙහා යාමට ඉහළ සහ පහළ ඊතල යතුරු භාවිත කරන්න. තේරීමට Enter ඔබන්න."
+  },
+  "compose.error.blank_post": {
+    "source": "Post can't be blank.",
+    "message": "පළකිරීම හිස් විය නොහැක."
+  },
+  "confirmations.delete_collection.confirm": {
+    "source": "Delete",
+    "message": "මකන්න"
+  },
+  "confirmations.delete_collection.message": {
+    "source": "This action cannot be undone.",
+    "message": "මෙම ක්‍රියාව ආපසු හැරවිය නොහැක."
+  },
+  "confirmations.delete_collection.title": {
+    "source": "Delete \"{name}\"?",
+    "message": "“{name}” මකන්නද?"
+  },
+  "confirmations.discard_draft.confirm": {
+    "source": "Discard and continue",
+    "message": "ඉවත දමා ඉදිරියට යන්න"
+  },
+  "confirmations.discard_draft.edit.cancel": {
+    "source": "Resume editing",
+    "message": "සංස්කරණය කරගෙන යන්න"
+  },
+  "confirmations.discard_draft.edit.message": {
+    "source": "Continuing will discard any changes you have made to the post you are currently editing.",
+    "message": "ඉදිරියට ගියහොත් ඔබ දැනට සංස්කරණය කරන පළකිරීමේ වෙනස්කම් ඉවත දමනු ලැබේ."
+  },
+  "confirmations.discard_draft.edit.title": {
+    "source": "Discard changes to your post?",
+    "message": "පළකිරීමේ වෙනස්කම් ඉවත දමන්නද?"
+  },
+  "confirmations.discard_draft.post.cancel": {
+    "source": "Resume draft",
+    "message": "කෙටුම්පත ලිවීම කරගෙන යන්න"
+  },
+  "confirmations.discard_draft.post.message": {
+    "source": "Continuing will discard the post you are currently composing.",
+    "message": "ඉදිරියට ගියහොත් ඔබ දැනට ලියන පළකිරීම ඉවත දමනු ලැබේ."
+  },
+  "confirmations.discard_draft.post.title": {
+    "source": "Discard your draft post?",
+    "message": "කෙටුම්පත් පළකිරීම ඉවත දමන්නද?"
+  },
+  "confirmations.hide_featured_tab.confirm": {
+    "source": "Hide tab",
+    "message": "ටැබය සඟවන්න"
+  },
+  "confirmations.hide_featured_tab.intro": {
+    "source": "You can change this at any time under <i>Edit profile > Profile tab settings</i>.",
+    "message": "ඔබට ඕනෑම වේලාවක <i>පැතිකඩ සංස්කරණය > පැතිකඩ ටැබ් සැකසුම්</i> යටතේ මෙය වෙනස් කළ හැක."
+  },
+  "confirmations.hide_featured_tab.message": {
+    "source": "This will hide the tab for users on {serverName} and other servers running the latest version of Mastodon. Other displays may vary.",
+    "message": "මෙය {serverName} සහ Mastodon හි නවතම අනුවාදය ධාවනය කරන අනෙක් සේවාදායකවල පරිශීලකයන්ට ටැබය සඟවයි. වෙනත් තැන්වල පෙන්වන ආකාරය වෙනස් විය හැක."
+  },
+  "confirmations.hide_featured_tab.title": {
+    "source": "Hide \"Featured\" tab?",
+    "message": "“විශේෂාංගගත” ටැබය සඟවන්නද?"
+  },
+  "confirmations.private_quote_notify.cancel": {
+    "source": "Back to editing",
+    "message": "නැවත සංස්කරණයට"
+  },
+  "confirmations.private_quote_notify.confirm": {
+    "source": "Publish post",
+    "message": "පළකිරීම පළ කරන්න"
+  },
+  "confirmations.private_quote_notify.do_not_show_again": {
+    "source": "Don't show me this message again",
+    "message": "මෙම පණිවිඩය නැවත පෙන්වන්න එපා"
+  },
+  "confirmations.private_quote_notify.message": {
+    "source": "The person you are quoting and other mentions will be notified and will be able to view your post, even if they're not following you.",
+    "message": "ඔබ උපුටා දක්වන පුද්ගලයාට සහ ඔබ සඳහන් කරන අන් අයට දැනුම්දීමක් ලැබෙනු ඇත. ඔවුන් ඔබ අනුගමනය නොකළත් ඔබේ පළකිරීම දැකිය හැක."
+  },
+  "confirmations.private_quote_notify.title": {
+    "source": "Share with followers and mentioned users?",
+    "message": "අනුගාමිකයින් සහ සඳහන් කළ පරිශීලකයින් සමඟ බෙදා ගන්නද?"
+  },
+  "confirmations.quiet_post_quote_info.dismiss": {
+    "source": "Don't remind me again",
+    "message": "නැවත මතක් කරන්න එපා"
+  },
+  "confirmations.quiet_post_quote_info.got_it": {
+    "source": "Got it",
+    "message": "වැටහුණි"
+  },
+  "confirmations.quiet_post_quote_info.message": {
+    "source": "When quoting a quiet public post, your post will be hidden from trending timelines.",
+    "message": "නිහඬ පොදු පළකිරීමක් උපුටා දක්වන විට ඔබේ පළකිරීම ප්‍රවණතා කාලරේඛාවල නොපෙන්වයි."
+  },
+  "confirmations.quiet_post_quote_info.title": {
+    "source": "Quoting quiet public posts",
+    "message": "නිහඬ පොදු පළකිරීම් උපුටා දැක්වීම"
+  },
+  "confirmations.revoke_collection_inclusion.confirm": {
+    "source": "Remove me",
+    "message": "මාව ඉවත් කරන්න"
+  },
+  "confirmations.revoke_collection_inclusion.message": {
+    "source": "The curator won't be able to re-add you to this collection for 24 hours. To prevent them from adding you to collections permanently, you can block them.",
+    "message": "එකතුවේ කළමනාකරුට පැය 24ක් යන තෙක් ඔබව මෙම එකතුවට නැවත එක් කළ නොහැක. ඔවුන් ඔබව කිසිම එකතුවකට එක් කිරීම ස්ථිරව වැළැක්වීමට ඔවුන් අවහිර කරන්න."
+  },
+  "confirmations.revoke_collection_inclusion.title": {
+    "source": "Remove yourself from this collection?",
+    "message": "මෙම එකතුවෙන් ඔබව ඉවත් කරන්නද?"
+  },
+  "confirmations.revoke_quote.confirm": {
+    "source": "Remove post",
+    "message": "පළකිරීම ඉවත් කරන්න"
+  },
+  "confirmations.revoke_quote.message": {
+    "source": "This action cannot be undone.",
+    "message": "මෙම ක්‍රියාව ආපසු හැරවිය නොහැක."
+  },
+  "confirmations.revoke_quote.title": {
+    "source": "Remove post?",
+    "message": "පළකිරීම ඉවත් කරන්නද?"
+  },
+  "confirmations.unblock.confirm": {
+    "source": "Unblock",
+    "message": "අවහිරය ඉවත් කරන්න"
+  },
+  "confirmations.unblock.title": {
+    "source": "Unblock {name}?",
+    "message": "{name}ගේ අවහිරය ඉවත් කරන්නද?"
+  },
+  "confirmations.unfollow.title": {
+    "source": "Unfollow {name}?",
+    "message": "{name} අනුගමනය කිරීම නවත්වන්නද?"
+  },
+  "confirmations.withdraw_request.confirm": {
+    "source": "Withdraw request",
+    "message": "ඉල්ලීම ඉල්ලා අස්කර ගන්න"
+  },
+  "confirmations.withdraw_request.title": {
+    "source": "Withdraw request to follow {name}?",
+    "message": "{name} අනුගමනය කිරීමේ ඉල්ලීම ඉල්ලා අස්කර ගන්නද?"
+  },
+  "content_warning.show_short": {
+    "source": "Show",
+    "message": "පෙන්වන්න"
+  },
+  "copy_icon_button.copy_this_text": {
+    "source": "Copy link to clipboard",
+    "message": "සබැඳිය පසුරු පුවරුවට පිටපත් කරන්න"
+  },
+  "custom_homepage.about": {
+    "source": "About",
+    "message": "පිළිබඳව"
+  },
+  "custom_homepage.about_this_server": {
+    "source": "About this server",
+    "message": "මෙම සේවාදායකය පිළිබඳව"
+  },
+  "custom_homepage.administered_by": {
+    "source": "Administered by",
+    "message": "පරිපාලනය කරන්නේ"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "සබඳතාව:"
+  },
+  "custom_homepage.latest_activity": {
+    "source": "Latest activity",
+    "message": "නවතම ක්‍රියාකාරකම්"
+  },
+  "custom_homepage.these_are_the_latest_posts": {
+    "source": "These are the latest 40 posts from accounts on this server.",
+    "message": "මෙම සේවාදායකයේ ගිණුම්වල නවතම පළකිරීම් 40 මෙන්න."
+  },
+  "dropdown.empty": {
+    "source": "Select an option",
+    "message": "විකල්පයක් තෝරන්න"
+  },
+  "email_subscriptions.email": {
+    "source": "Email",
+    "message": "විද්‍යුත් තැපෑල"
+  },
+  "email_subscriptions.form.action": {
+    "source": "Subscribe",
+    "message": "දායක වන්න"
+  },
+  "email_subscriptions.form.bottom": {
+    "source": "Get posts in your inbox without creating a Mastodon account. Unsubscribe at any time. For more information, refer to the <a>Privacy Policy</a>.",
+    "message": "Mastodon ගිණුමක් නොසාදා ඔබේ විද්‍යුත් තැපැල් එන පෙට්ටියට පළකිරීම් ලබා ගන්න. ඕනෑම විටෙක දායකත්වය අවලංගු කළ හැක. වැඩි විස්තර සඳහා <a>පෞද්ගලිකත්ව ප්‍රතිපත්තිය</a> බලන්න."
+  },
+  "email_subscriptions.form.title": {
+    "source": "Sign up for email updates from {name}",
+    "message": "{name} වෙතින් විද්‍යුත් තැපැල් යාවත්කාලීන ලබා ගැනීමට ලියාපදිංචි වන්න"
+  },
+  "email_subscriptions.submitted.lead": {
+    "source": "Check your inbox for an email to finish signing up for email updates.",
+    "message": "ලියාපදිංචිය අවසන් කිරීමට ඔබේ විද්‍යුත් තැපැල් එන පෙට්ටිය පරීක්ෂා කරන්න."
+  },
+  "email_subscriptions.submitted.title": {
+    "source": "One more step",
+    "message": "තවත් එක් පියවරක්"
+  },
+  "email_subscriptions.validation.email.blocked": {
+    "source": "Blocked email provider",
+    "message": "අවහිර කළ විද්‍යුත් තැපැල් සේවා සපයන්නෙකි"
+  },
+  "email_subscriptions.validation.email.invalid": {
+    "source": "Invalid email address",
+    "message": "වලංගු නොවන විද්‍යුත් තැපැල් ලිපිනයකි"
+  },
+  "empty_column.account_featured.other": {
+    "source": "{acct} has not featured anything yet.",
+    "message": "{acct} තවම කිසිවක් විශේෂාංගගත කර නැත."
+  },
+  "empty_column.account_featured_self.no_collections_button": {
+    "source": "Create a collection",
+    "message": "එකතුවක් සාදන්න"
+  },
+  "empty_column.account_featured_self.no_collections_hide_tab": {
+    "source": "Hide this tab instead",
+    "message": "ඒ වෙනුවට මෙම ටැබය සඟවන්න"
+  },
+  "empty_column.account_featured_self.showcase_accounts": {
+    "source": "Showcase your favorite accounts",
+    "message": "ඔබේ ප්‍රියතම ගිණුම් ඉස්මතු කරන්න"
+  },
+  "empty_column.account_featured_self.showcase_accounts_desc": {
+    "source": "Collections are curated lists of accounts to help others discover more of the Fediverse.",
+    "message": "එකතු යනු ෆෙඩිවර්ස් හි තවත් ගිණුම් සොයාගැනීමට අන් අයට උපකාර වන තෝරා සකස් කළ ගිණුම් ලැයිස්තු වේ."
+  },
+  "empty_column.account_featured_unknown.other": {
+    "source": "This account hasn’t featured anything yet.",
+    "message": "මෙම ගිණුම තවම කිසිවක් විශේෂාංගගත කර නැත."
+  },
+  "empty_column.collections": {
+    "source": "{acct} has not created any collections yet.",
+    "message": "{acct} තවම එකතු සාදා නැත."
+  },
+  "empty_column.collections.featured_in": {
+    "source": "You have not been added to any collections yet.",
+    "message": "ඔබව තවම කිසිදු එකතුවකට එක් කර නැත."
+  },
+  "empty_column.collections.featured_in_undiscoverable": {
+    "source": "In order for people to add you to collections, you need to allow featuring in discovery experiences from <link>Preferences > Privacy and reach</link>",
+    "message": "අන් අයට ඔබව එකතුවලට එක් කළ හැකි වීම සඳහා <link>අභිරුචි > පෞද්ගලිකත්වය සහ ප්‍රවේශය</link> යටතේ සොයාගැනීමේ දසුන්වල ඔබව පෙන්වීමට ඉඩ දෙන්න"
+  },
+  "empty_column.collections_self": {
+    "source": "You have not created any collections yet.",
+    "message": "ඔබ තවම කිසිදු එකතුවක් සාදා නැත."
+  },
+  "empty_column.disabled_feed": {
+    "source": "This feed has been disabled by your server administrators.",
+    "message": "ඔබේ සේවාදායකයේ පරිපාලකයින් මෙම සංග්‍රහය අක්‍රිය කර ඇත."
+  },
+  "empty_state.no_results": {
+    "source": "No results",
+    "message": "ප්‍රතිඵල නැත"
+  },
+  "error.no_hashtag_feed_access": {
+    "source": "Join or log in to view and follow this hashtag.",
+    "message": "මෙම හැෂ්ටැගය බැලීමට සහ අනුගමනය කිරීමට ගිණුමක් සාදන්න හෝ පිවිසෙන්න."
+  },
+  "explore.title": {
+    "source": "Trending",
+    "message": "ප්‍රවණතා"
+  },
+  "featured_carousel.current": {
+    "source": "<sr>Post</sr> {current, number} / {max, number}",
+    "message": "<sr>පළකිරීම</sr> {current, number} / {max, number}"
+  },
+  "featured_carousel.header": {
+    "source": "{count, plural, one {Pinned Post} other {Pinned Posts}}",
+    "message": "{count, plural, one {ඇමිණූ පළකිරීම} other {ඇමිණූ පළකිරීම්}}"
+  },
+  "featured_carousel.slide": {
+    "source": "Post {current, number} of {max, number}",
+    "message": "පළකිරීම් {max, number}කින් {current, number} වැනි පළකිරීම"
+  },
+  "featured_tags.more_items": {
+    "source": "+{count}",
+    "message": "තවත් {count}ක්"
+  },
+  "featured_tags.suggestions": {
+    "source": "Lately you’ve posted about {items}. Add these as featured hashtags?",
+    "message": "ඔබ මෑතකදී {items} ගැන පළ කර ඇත. ඒවා විශේෂාංගගත හැෂ්ටැග ලෙස එක් කරන්නද?"
+  },
+  "featured_tags.suggestions.add": {
+    "source": "Add",
+    "message": "එක් කරන්න"
+  },
+  "featured_tags.suggestions.added": {
+    "source": "Manage your featured hashtags at any time under <link>Edit Profile > Featured hashtags</link>.",
+    "message": "<link>පැතිකඩ සංස්කරණය > විශේෂාංගගත හැෂ්ටැග</link> යටතේ ඕනෑම වේලාවක ඒවා කළමනාකරණය කරන්න."
+  },
+  "featured_tags.suggestions.dismiss": {
+    "source": "No thanks",
+    "message": "එපා, ස්තුතියි"
+  },
+  "followers.hide_other_followers": {
+    "source": "This user has chosen to not make their other followers visible",
+    "message": "මෙම පරිශීලකයා අනෙකුත් අනුගාමිකයන් පෙන්වීමට තෝරාගෙන නැත"
+  },
+  "followers.title": {
+    "source": "Following {name}",
+    "message": "{name} අනුගමනය කරන අය"
+  },
+  "following.hide_other_following": {
+    "source": "This user has chosen to not make the rest of who they follow visible",
+    "message": "මෙම පරිශීලකයා අනුගමනය කරන අනෙක් ගිණුම් පෙන්වීමට තෝරාගෙන නැත"
+  },
+  "following.title": {
+    "source": "Followed by {name}",
+    "message": "{name} විසින් අනුගමනය කරන අය"
+  },
+  "footer.about_mastodon": {
+    "source": "About Mastodon",
+    "message": "Mastodon පිළිබඳව"
+  },
+  "footer.about_server": {
+    "source": "About {domain}",
+    "message": "{domain} පිළිබඳව"
+  },
+  "footer.about_this_server": {
+    "source": "About",
+    "message": "පිළිබඳව"
+  },
+  "form_error.blank": {
+    "source": "Field cannot be blank.",
+    "message": "ක්ෂේත්‍රය හිස් විය නොහැක."
+  },
+  "form_field.optional": {
+    "source": "(optional)",
+    "message": "(විකල්ප)"
+  },
+  "home.column_settings.show_quotes": {
+    "source": "Show quotes",
+    "message": "උපුටා දැක්වීම් පෙන්වන්න"
+  },
+  "ignore_notifications_modal.bots_title": {
+    "source": "Ignore notifications from bots?",
+    "message": "ස්වයංක්‍රීය ගිණුම්වල දැනුම්දීම් නොසලකා හරින්නද?"
+  },
+  "interaction_modal.action": {
+    "source": "To interact with {name}'s post, you need to sign into your account on whatever Mastodon server you use.",
+    "message": "{name}ගේ පළකිරීම සමඟ අන්තර්ක්‍රියා කිරීමට ඔබ භාවිත කරන Mastodon සේවාදායකයේ ඔබේ ගිණුමට පිවිසිය යුතුය."
+  },
+  "interaction_modal.action_follow": {
+    "source": "To follow {name}, you need to sign into your account on whatever Mastodon server you use.",
+    "message": "{name} අනුගමනය කිරීමට ඔබ භාවිත කරන Mastodon සේවාදායකයේ ඔබේ ගිණුමට පිවිසිය යුතුය."
+  },
+  "interaction_modal.title": {
+    "source": "Sign in to continue",
+    "message": "ඉදිරියට යාමට පිවිසෙන්න"
+  },
+  "keyboard_shortcuts.direct": {
+    "source": "Open private mentions column",
+    "message": "පෞද්ගලික සඳහන් තීරුව විවෘත කරන්න"
+  },
+  "keyboard_shortcuts.explore": {
+    "source": "Open trending timeline",
+    "message": "ප්‍රවණතා කාලරේඛාව විවෘත කරන්න"
+  },
+  "keyboard_shortcuts.keys.alt": {
+    "source": "Alt",
+    "message": "Alt"
+  },
+  "keyboard_shortcuts.keys.backspace": {
+    "source": "Backspace",
+    "message": "Backspace"
+  },
+  "keyboard_shortcuts.keys.enter": {
+    "source": "Enter",
+    "message": "Enter"
+  },
+  "keyboard_shortcuts.keys.esc": {
+    "source": "Esc",
+    "message": "Esc"
+  },
+  "keyboard_shortcuts.keys.page_down": {
+    "source": "Page Down",
+    "message": "Page Down"
+  },
+  "keyboard_shortcuts.keys.page_up": {
+    "source": "Page Up",
+    "message": "Page Up"
+  },
+  "keyboard_shortcuts.load_more": {
+    "source": "Focus \"Load more\" button",
+    "message": "“තවත් පූරණය කරන්න” බොත්තම වෙත නාභිගත කරන්න"
+  },
+  "keyboard_shortcuts.quote": {
+    "source": "Quote post",
+    "message": "පළකිරීම උපුටා දක්වන්න"
+  },
+  "keyboard_shortcuts.top": {
+    "source": "Move to top of list",
+    "message": "ලැයිස්තුවේ මුලට යන්න"
+  },
+  "keyboard_shortcuts.translate": {
+    "source": "Translate a post",
+    "message": "පළකිරීමක් පරිවර්තනය කරන්න"
+  },
+  "learn_more_link.got_it": {
+    "source": "Got it",
+    "message": "වැටහුණි"
+  },
+  "learn_more_link.learn_more": {
+    "source": "Learn more",
+    "message": "තව දැනගන්න"
+  },
+  "limited_account_hint.title": {
+    "source": "This profile or server has been hidden by the moderators of {domain}.",
+    "message": "{domain} හි නියාමකයින් මෙම පැතිකඩ හෝ සේවාදායකය සඟවා ඇත."
+  },
+  "navigation_bar.account_settings": {
+    "source": "Password and security",
+    "message": "මුරපදය සහ ආරක්ෂාව"
+  },
+  "navigation_bar.automated_deletion": {
+    "source": "Automated post deletion",
+    "message": "පළකිරීම් ස්වයංක්‍රීයව මැකීම"
+  },
+  "navigation_bar.collections": {
+    "source": "Collections",
+    "message": "එකතු"
+  },
+  "navigation_bar.import_export": {
+    "source": "Import and export",
+    "message": "ආයාත හා නිර්යාත කරන්න"
+  },
+  "navigation_bar.live_feed_local": {
+    "source": "Live feed (local)",
+    "message": "සජීවී සංග්‍රහය (දේශීය)"
+  },
+  "navigation_bar.live_feed_public": {
+    "source": "Live feed (public)",
+    "message": "සජීවී සංග්‍රහය (පොදු)"
+  },
+  "navigation_bar.main": {
+    "source": "Main",
+    "message": "ප්‍රධාන"
+  },
+  "navigation_bar.more": {
+    "source": "More",
+    "message": "තවත්"
+  },
+  "navigation_bar.privacy_and_reach": {
+    "source": "Privacy and reach",
+    "message": "පෞද්ගලිකත්වය සහ ප්‍රවේශය"
+  },
+  "navigation_bar.search_trends": {
+    "source": "Search / Trending",
+    "message": "සෙවුම / ප්‍රවණතා"
+  },
+  "navigation_panel.collapse_followed_tags": {
+    "source": "Collapse followed hashtags menu",
+    "message": "අනුගමනය කරන හැෂ්ටැග මෙනුව හකුළන්න"
+  },
+  "navigation_panel.collapse_lists": {
+    "source": "Collapse list menu",
+    "message": "ලැයිස්තු මෙනුව හකුළන්න"
+  },
+  "navigation_panel.expand_followed_tags": {
+    "source": "Expand followed hashtags menu",
+    "message": "අනුගමනය කරන හැෂ්ටැග මෙනුව විහිදුවන්න"
+  },
+  "navigation_panel.expand_lists": {
+    "source": "Expand list menu",
+    "message": "ලැයිස්තු මෙනුව විහිදුවන්න"
+  },
+  "notification.added_to_collection": {
+    "source": "{name} added you to a collection",
+    "message": "{name} ඔබව එකතුවකට එක් කළේය"
+  },
+  "notification.admin.report_account": {
+    "source": "{name} reported {count, plural, one {one post} other {# posts}} from {target} for {category}",
+    "message": "{name} විසින් {target}ගේ {count, plural, one {පළකිරීමක්} other {පළකිරීම් #ක්}} {category} යටතේ වාර්තා කර ඇත"
+  },
+  "notification.admin.report_account_other": {
+    "source": "{name} reported {count, plural, one {one post} other {# posts}} from {target}",
+    "message": "{name} විසින් {target}ගේ {count, plural, one {පළකිරීමක්} other {පළකිරීම් #ක්}} වාර්තා කර ඇත"
+  },
+  "notification.collection_update": {
+    "source": "{name} edited a collection you’re in",
+    "message": "{name} ඔබ සිටින එකතුවක් සංස්කරණය කළේය"
+  },
+  "notification.label.quote": {
+    "source": "{name} quoted your post",
+    "message": "{name} ඔබේ පළකිරීම උපුටා දැක්වීය"
+  },
+  "notification.quoted_update": {
+    "source": "{name} edited a post you have quoted",
+    "message": "{name} ඔබ උපුටා දැක්වූ පළකිරීමක් සංස්කරණය කළේය"
+  },
+  "notifications.column_settings.collections": {
+    "source": "Collections:",
+    "message": "එකතු:"
+  },
+  "notifications.column_settings.quote": {
+    "source": "Quotes:",
+    "message": "උපුටා දැක්වීම්:"
+  },
+  "notifications.filter.collections": {
+    "source": "Collections",
+    "message": "එකතු"
+  },
+  "notifications.policy.filter_bots_hint": {
+    "source": "Accounts marked as automated",
+    "message": "ස්වයංක්‍රීය ලෙස සලකුණු කළ ගිණුම්"
+  },
+  "notifications.policy.filter_bots_title": {
+    "source": "Bots",
+    "message": "ස්වයංක්‍රීය ගිණුම්"
+  },
+  "onboarding.follows.next": {
+    "source": "Next: Setup your profile",
+    "message": "ඊළඟට: ඔබේ පැතිකඩ සකසන්න"
+  },
+  "onboarding.profile.finish": {
+    "source": "Finish",
+    "message": "අවසන් කරන්න"
+  },
+  "privacy.quote.anyone": {
+    "source": "{visibility}, quotes allowed",
+    "message": "{visibility}, උපුටා දැක්වීමට අවසර ඇත"
+  },
+  "privacy.quote.disabled": {
+    "source": "{visibility}, quotes disabled",
+    "message": "{visibility}, උපුටා දැක්වීමට අවසර නැත"
+  },
+  "privacy.quote.limited": {
+    "source": "{visibility}, quotes limited",
+    "message": "{visibility}, උපුටා දැක්වීමට සීමා ඇත"
+  },
+  "privacy.unlisted.long": {
+    "source": "Hidden from Mastodon search results, trending, and public timelines",
+    "message": "Mastodon සෙවුම් ප්‍රතිඵල, ප්‍රවණතා සහ පොදු කාලරේඛාවලින් සඟවා ඇත"
+  },
+  "quote_error.edit": {
+    "source": "Quotes cannot be added when editing a post.",
+    "message": "පළකිරීමක් සංස්කරණය කරන විට උපුටා දැක්වීම් එක් කළ නොහැක."
+  },
+  "quote_error.poll": {
+    "source": "Quoting is not allowed with polls.",
+    "message": "ඡන්ද විමසුම් සහිත පළකිරීම්වල උපුටා දැක්විය නොහැක."
+  },
+  "quote_error.private_mentions": {
+    "source": "Quoting is not allowed with direct mentions.",
+    "message": "සෘජු සඳහනක් ඇති විට උපුටා දැක්විය නොහැක."
+  },
+  "quote_error.quote": {
+    "source": "Only one quote at a time is allowed.",
+    "message": "වරකට අවසර ඇත්තේ එක් උපුටා දැක්වීමකට පමණි."
+  },
+  "quote_error.unauthorized": {
+    "source": "You are not authorized to quote this post.",
+    "message": "මෙම පළකිරීම උපුටා දැක්වීමට ඔබට අවසර නැත."
+  },
+  "quote_error.upload": {
+    "source": "Quoting is not allowed with media attachments.",
+    "message": "මාධ්‍ය ඇමුණුම් සහිත පළකිරීම්වල උපුටා දැක්විය නොහැක."
+  },
+  "remove_quote_hint.button_label": {
+    "source": "Got it",
+    "message": "වැටහුණි"
+  },
+  "remove_quote_hint.message": {
+    "source": "You can do so from the {icon} options menu.",
+    "message": "ඔබට එය {icon} විකල්ප මෙනුවෙන් කළ හැක."
+  },
+  "remove_quote_hint.title": {
+    "source": "Want to remove your quoted post?",
+    "message": "උපුටා දැක්වූ ඔබේ පළකිරීම ඉවත් කිරීමට අවශ්‍යද?"
+  },
+  "report.category.title_account": {
+    "source": "Tell us what's going on with this profile",
+    "message": "මෙම පැතිකඩේ ඇති ගැටලුව අපට කියන්න"
+  },
+  "report.category.title_collection": {
+    "source": "Tell us what's going on with this collection",
+    "message": "මෙම එකතුවේ ඇති ගැටලුව අපට කියන්න"
+  },
+  "report.category.title_status": {
+    "source": "Tell us what's going on with this post",
+    "message": "මෙම පළකිරීමේ ඇති ගැටලුව අපට කියන්න"
+  },
+  "report.submission_error": {
+    "source": "Report could not be submitted",
+    "message": "වාර්තාව යැවිය නොහැකි විය"
+  },
+  "report.submission_error_details": {
+    "source": "Please check your network connection and try again later.",
+    "message": "ඔබේ ජාල සම්බන්ධතාව පරීක්ෂා කර පසුව නැවත උත්සාහ කරන්න."
+  },
+  "search.clear": {
+    "source": "Clear search",
+    "message": "සෙවුම හිස් කරන්න"
+  },
+  "search_results.collections": {
+    "source": "Collections",
+    "message": "එකතු"
+  },
+  "server_banner.more_about_this_server": {
+    "source": "More about this server",
+    "message": "මෙම සේවාදායකය ගැන වැඩි විස්තර"
+  },
+  "skip_links.hotkey": {
+    "source": "<span>Hotkey</span> {hotkey}",
+    "message": "<span>කෙටිමං යතුර</span> {hotkey}"
+  },
+  "skip_links.skip_to_content": {
+    "source": "Skip to main content",
+    "message": "ප්‍රධාන අන්තර්ගතයට යන්න"
+  },
+  "skip_links.skip_to_navigation": {
+    "source": "Skip to main navigation",
+    "message": "ප්‍රධාන සංචාලනයට යන්න"
+  },
+  "status.all_disabled": {
+    "source": "Boosts and quotes are disabled",
+    "message": "නැවත බෙදා ගැනීම සහ උපුටා දැක්වීම අක්‍රියයි"
+  },
+  "status.cannot_edit": {
+    "source": "You are not allowed to edit this post",
+    "message": "මෙම පළකිරීම සංස්කරණය කිරීමට ඔබට අවසර නැත"
+  },
+  "status.cannot_quote": {
+    "source": "You are not allowed to quote this post",
+    "message": "මෙම පළකිරීම උපුටා දැක්වීමට ඔබට අවසර නැත"
+  },
+  "status.contains_quote": {
+    "source": "Contains quote",
+    "message": "උපුටා දැක්වීමක් අඩංගුය"
+  },
+  "status.context.loading": {
+    "source": "Loading more replies",
+    "message": "තවත් පිළිතුරු පූරණය වෙමින්"
+  },
+  "status.context.loading_error": {
+    "source": "Couldn't load new replies",
+    "message": "අලුත් පිළිතුරු පූරණය කළ නොහැකි විය"
+  },
+  "status.context.loading_success": {
+    "source": "New replies loaded",
+    "message": "අලුත් පිළිතුරු පූරණය කෙරිණි"
+  },
+  "status.context.more_replies_found": {
+    "source": "More replies found",
+    "message": "තවත් පිළිතුරු හමු විය"
+  },
+  "status.context.retry": {
+    "source": "Retry",
+    "message": "නැවත උත්සාහ කරන්න"
+  },
+  "status.context.show": {
+    "source": "Show",
+    "message": "පෙන්වන්න"
+  },
+  "status.delete.success": {
+    "source": "Post deleted",
+    "message": "පළකිරීම මැකුණි"
+  },
+  "status.favourites_count": {
+    "source": "{count, plural, one {{counter} favorite} other {{counter} favorites}}",
+    "message": "{count, plural, one {ප්‍රියතමයක් ලෙස සලකුණු කිරීම් {counter}} other {ප්‍රියතම ලෙස සලකුණු කිරීම් {counter}}}"
+  },
+  "status.not_quoted": {
+    "source": "You are not quoted in this post",
+    "message": "මෙම පළකිරීම ඔබව උපුටා දක්වා නැත"
+  },
+  "status.public_only": {
+    "source": "This post is private",
+    "message": "මෙම පළකිරීම පෞද්ගලිකයි"
+  },
+  "status.quote": {
+    "source": "Quote",
+    "message": "උපුටා දක්වන්න"
+  },
+  "status.quote.cancel": {
+    "source": "Cancel quote",
+    "message": "උපුටා දැක්වීම අවලංගු කරන්න"
+  },
+  "status.quote_error.blocked_account_hint.title": {
+    "source": "This post is hidden because you've blocked @{name}.",
+    "message": "ඔබ @{name} අවහිර කළ නිසා මෙම පළකිරීම සඟවා ඇත."
+  },
+  "status.quote_error.blocked_domain_hint.title": {
+    "source": "This post is hidden because you've blocked {domain}.",
+    "message": "ඔබ {domain} වසම අවහිර කළ නිසා මෙම පළකිරීම සඟවා ඇත."
+  },
+  "status.quote_error.filtered": {
+    "source": "Hidden due to one of your filters",
+    "message": "ඔබේ පෙරහනකින් සඟවා ඇත"
+  },
+  "status.quote_error.limited_account_hint.action": {
+    "source": "Show anyway",
+    "message": "කෙසේ වෙතත් පෙන්වන්න"
+  },
+  "status.quote_error.limited_account_hint.title": {
+    "source": "This account has been hidden by the moderators of {domain}.",
+    "message": "{domain} හි නියාමකයින් මෙම ගිණුම සඟවා ඇත."
+  },
+  "status.quote_error.muted_account_hint.title": {
+    "source": "This post is hidden because you've muted @{name}.",
+    "message": "ඔබ @{name} නිහඬ කළ නිසා මෙම පළකිරීම සඟවා ඇත."
+  },
+  "status.quote_error.not_available": {
+    "source": "Post unavailable",
+    "message": "පළකිරීම ලබා ගත නොහැක"
+  },
+  "status.quote_error.pending_approval": {
+    "source": "Post pending",
+    "message": "පළකිරීම අනුමැතිය බලාපොරොත්තුවෙන්"
+  },
+  "status.quote_error.pending_approval_popout.body": {
+    "source": "On Mastodon, you can control whether someone can quote you. This post is pending while we're getting the original author's approval.",
+    "message": "Mastodon හි ඔබේ පළකිරීම් අන් අයට උපුටා දැක්විය හැකිදැයි පාලනය කළ හැක. මුල් කර්තෘගේ අනුමැතිය ලැබෙන තෙක් මෙම පළකිරීම පොරොත්තුවෙන් පවතී."
+  },
+  "status.quote_error.revoked": {
+    "source": "Post removed by author",
+    "message": "කර්තෘ ඉවත් කළ පළකිරීමකි"
+  },
+  "status.quote_followers_only": {
+    "source": "Only followers can quote this post",
+    "message": "මෙම පළකිරීම උපුටා දැක්විය හැක්කේ අනුගාමිකයින්ට පමණි"
+  },
+  "status.quote_manual_review": {
+    "source": "Author will manually review",
+    "message": "කර්තෘ විසින් සමාලෝචනය කරනු ඇත"
+  },
+  "status.quote_noun": {
+    "source": "Quote",
+    "message": "උපුටා දැක්වීම"
+  },
+  "status.quote_policy_change": {
+    "source": "Change who can quote",
+    "message": "උපුටා දැක්විය හැක්කේ කාටදැයි වෙනස් කරන්න"
+  },
+  "status.quote_post_author": {
+    "source": "Quoted a post by @{name}",
+    "message": "@{name}ගේ පළකිරීමක් උපුටා දක්වා ඇත"
+  },
+  "status.quote_private": {
+    "source": "Private posts cannot be quoted",
+    "message": "පෞද්ගලික පළකිරීම් උපුටා දැක්විය නොහැක"
+  },
+  "status.quotes.empty": {
+    "source": "No one has quoted this post yet. When someone does, it will show up here.",
+    "message": "මෙම පළකිරීම තවම කිසිවෙකු උපුටා දක්වා නැත. යමෙකු එය කළ විට මෙහි පෙනෙනු ඇත."
+  },
+  "status.quotes.local_other_disclaimer": {
+    "source": "Quotes rejected by the author will not be shown.",
+    "message": "කර්තෘ ප්‍රතික්ෂේප කළ උපුටා දැක්වීම් පෙන්වන්නේ නැත."
+  },
+  "status.quotes.remote_other_disclaimer": {
+    "source": "Only quotes from {domain} are guaranteed to be shown here. Quotes rejected by the author will not be shown.",
+    "message": "මෙහි අනිවාර්යයෙන් පෙන්වන්නේ {domain} වෙතින් ලැබෙන උපුටා දැක්වීම් පමණි. කර්තෘ ප්‍රතික්ෂේප කළ උපුටා දැක්වීම් පෙන්වන්නේ නැත."
+  },
+  "status.quotes_count": {
+    "source": "{count, plural, one {{counter} quote} other {{counter} quotes}}",
+    "message": "{count, plural, one {උපුටා දැක්වීම {counter}} other {උපුටා දැක්වීම් {counter}}}"
+  },
+  "status.reblog_or_quote": {
+    "source": "Boost or quote",
+    "message": "නැවත බෙදා ගන්න හෝ උපුටා දක්වන්න"
+  },
+  "status.reblog_private": {
+    "source": "Share again with your followers",
+    "message": "ඔබේ අනුගාමිකයින් සමඟ නැවත බෙදා ගන්න"
+  },
+  "status.reblogs_count": {
+    "source": "{count, plural, one {{counter} boost} other {{counter} boosts}}",
+    "message": "{count, plural, one {නැවත බෙදා ගැනීම {counter}} other {නැවත බෙදා ගැනීම් {counter}}}"
+  },
+  "status.remove_quote": {
+    "source": "Remove",
+    "message": "ඉවත් කරන්න"
+  },
+  "status.request_quote": {
+    "source": "Request to quote",
+    "message": "උපුටා දැක්වීමට අවසර ඉල්ලන්න"
+  },
+  "status.revoke_quote": {
+    "source": "Remove my post from @{name}’s post",
+    "message": "@{name}ගේ පළකිරීමෙන් මගේ පළකිරීම ඉවත් කරන්න"
+  },
+  "tabs_bar.menu": {
+    "source": "Menu",
+    "message": "මෙනුව"
+  },
+  "tabs_bar.publish": {
+    "source": "New Post",
+    "message": "නව පළකිරීම"
+  },
+  "tabs_bar.quick_links": {
+    "source": "Quick links",
+    "message": "ඉක්මන් සබැඳි"
+  },
+  "tabs_bar.search": {
+    "source": "Search",
+    "message": "සොයන්න"
+  },
+  "tag.remove": {
+    "source": "Remove",
+    "message": "ඉවත් කරන්න"
+  },
+  "upload_error.quote": {
+    "source": "File upload not allowed with quotes.",
+    "message": "උපුටා දැක්වීම් සහිත පළකිරීම්වලට ගොනු උඩුගත කළ නොහැක."
+  },
+  "visibility_modal.button_title": {
+    "source": "Set visibility",
+    "message": "දෘශ්‍යතාව සකසන්න"
+  },
+  "visibility_modal.direct_quote_warning.text": {
+    "source": "If you save the current settings, the embedded quote will be converted to a link.",
+    "message": "දැනට ඇති සැකසුම් සුරැකුවහොත්, කාවැද්දූ උපුටා දැක්වීම සබැඳියක් බවට පරිවර්තනය වේ."
+  },
+  "visibility_modal.direct_quote_warning.title": {
+    "source": "Quotes can't be embedded in private mentions",
+    "message": "පෞද්ගලික සඳහන් තුළ උපුටා දැක්වීම් කාවැද්දිය නොහැක"
+  },
+  "visibility_modal.header": {
+    "source": "Visibility and interaction",
+    "message": "දෘශ්‍යතාව සහ අන්තර්ක්‍රියා"
+  },
+  "visibility_modal.helper.direct_quoting": {
+    "source": "Private mentions authored on Mastodon can't be quoted by others.",
+    "message": "Mastodon හි පළ කළ පෞද්ගලික සඳහන් අන් අයට උපුටා දැක්විය නොහැක."
+  },
+  "visibility_modal.helper.privacy_editing": {
+    "source": "Visibility can't be changed after a post is published.",
+    "message": "පළකිරීමක් පළ කළ පසු එහි දෘශ්‍යතාව වෙනස් කළ නොහැක."
+  },
+  "visibility_modal.helper.privacy_private_self_quote": {
+    "source": "Self-quotes of private posts cannot be made public.",
+    "message": "තමන්ගේම පෞද්ගලික පළකිරීමක් උපුටා දක්වන පළකිරීම් පොදු කළ නොහැක."
+  },
+  "visibility_modal.helper.private_quoting": {
+    "source": "Follower-only posts authored on Mastodon can't be quoted by others.",
+    "message": "Mastodon හි අනුගාමිකයින්ට පමණක් පළ කළ පළකිරීම් අන් අයට උපුටා දැක්විය නොහැක."
+  },
+  "visibility_modal.helper.unlisted_quoting": {
+    "source": "When people quote you, their post will also be hidden from trending timelines.",
+    "message": "අන් අය ඔබව උපුටා දක්වන විට ඔවුන්ගේ පළකිරීම ද ප්‍රවණතා කාලරේඛාවල නොපෙන්වයි."
+  },
+  "visibility_modal.instructions": {
+    "source": "Control who can interact with this post. You can also apply settings to all future posts by navigating to <link>Preferences > Posting defaults</link>.",
+    "message": "මෙම පළකිරීම සමඟ අන්තර්ක්‍රියා කළ හැක්කේ කාටදැයි පාලනය කරන්න. ඉදිරියේදී කරන සියලු පළකිරීම් සඳහා එම සැකසුම් යෙදීමට <link>අභිරුචි > පළකිරීමේ පෙරනිමි</link> වෙත යන්න."
+  },
+  "visibility_modal.privacy_label": {
+    "source": "Visibility",
+    "message": "දෘශ්‍යතාව"
+  },
+  "visibility_modal.quote_followers": {
+    "source": "Followers only",
+    "message": "අනුගාමිකයින්ට පමණි"
+  },
+  "visibility_modal.quote_label": {
+    "source": "Who can quote",
+    "message": "උපුටා දැක්විය හැක්කේ කාටද"
+  },
+  "visibility_modal.quote_nobody": {
+    "source": "Just me",
+    "message": "මට පමණි"
+  },
+  "visibility_modal.quote_public": {
+    "source": "Anyone",
+    "message": "ඕනෑම අයෙකුට"
+  },
+  "visibility_modal.save": {
+    "source": "Save",
+    "message": "සුරකින්න"
+  }
+}

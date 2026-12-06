@@ -1,0 +1,66 @@
+{
+  "account.featured.new_collection": {
+    "source": "New collection",
+    "message": "Nýtt savn"
+  },
+  "account_edit.bio.add_label": {
+    "source": "Add bio",
+    "message": "Legg ævilýsing afturat"
+  },
+  "account_edit.bio.edit_label": {
+    "source": "Edit bio",
+    "message": "Rætta ævilýsing"
+  },
+  "account_edit.display_name.add_label": {
+    "source": "Add display name",
+    "message": "Legg víst navn afturat"
+  },
+  "account_edit.display_name.edit_label": {
+    "source": "Edit display name",
+    "message": "Rætta víst navn"
+  },
+  "account_edit.image_alt_modal.add_title": {
+    "source": "Add alt text",
+    "message": "Legg alternativan tekst afturat"
+  },
+  "account_edit.image_edit.alt_add_button": {
+    "source": "Add alt text",
+    "message": "Legg alternativan tekst afturat"
+  },
+  "collections.block_collection_owner": {
+    "source": "Block account",
+    "message": "Blokera kontu"
+  },
+  "collections.collection_language": {
+    "source": "Language",
+    "message": "Mál"
+  },
+  "collections.copy_link": {
+    "source": "Copy link",
+    "message": "Avrita leinki"
+  },
+  "collections.detail.sensitive_content": {
+    "source": "Sensitive content",
+    "message": "Viðkvæmt tilfar"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "Deil"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "Samband:"
+  },
+  "navigation_bar.collections": {
+    "source": "Collections",
+    "message": "Søvn"
+  },
+  "notifications.filter.collections": {
+    "source": "Collections",
+    "message": "Søvn"
+  },
+  "search_results.collections": {
+    "source": "Collections",
+    "message": "Søvn"
+  }
+}

@@ -1,0 +1,732 @@
+{
+  "account.account_note_header": {
+    "source": "Note",
+    "message": "Ndetu",
+    "reason": "Translate the historical wording."
+  },
+  "account.badges.bot": {
+    "source": "Bot",
+    "message": "Akaụntụ akpaaka",
+    "reason": "Translate the historical wording."
+  },
+  "account.browse_more_on_origin_server": {
+    "source": "Browse more on the original profile",
+    "message": "Chọgharịa ihe ndị ọzọ na profaịlụ mbụ",
+    "reason": "Translate the historical wording."
+  },
+  "account.cancel_follow_request": {
+    "source": "Cancel follow request",
+    "message": "Kagbuo arịrịọ iso",
+    "reason": "Translate the historical wording."
+  },
+  "account.direct": {
+    "source": "Direct message @{name}",
+    "message": "Zigara @{name} ozi ozugbo",
+    "reason": "Translate the historical wording."
+  },
+  "account.domain_blocked": {
+    "source": "Domain blocked",
+    "message": "E gbochiri ngalaba",
+    "reason": "Translate the historical wording."
+  },
+  "account.followers_counter": {
+    "source": "{count, plural, one {{counter} Follower} other {{counter} Followers}}",
+    "message": "{count, plural, one {Onye na-eso {counter}} other {Ndị na-eso {counter}}}",
+    "reason": "Translate the historical wording."
+  },
+  "account.following_counter": {
+    "source": "{count, plural, one {{counter} Following} other {{counter} Following}}",
+    "message": "{count, plural, one {Onye ọ na-eso {counter}} other {Ndị ọ na-eso {counter}}}",
+    "reason": "Translate the historical wording."
+  },
+  "account.joined": {
+    "source": "Joined {date}",
+    "message": "Sonyere na {date}",
+    "reason": "Translate the historical wording."
+  },
+  "account.moved_to": {
+    "source": "{name} has moved to:",
+    "message": "{name} kwagara na:",
+    "reason": "Translate the historical wording."
+  },
+  "account.mute_notifications": {
+    "source": "Mute notifications from @{name}",
+    "message": "Mechie olu ọkwa sitere n'aka @{name}",
+    "reason": "Translate the historical wording."
+  },
+  "account.requested": {
+    "source": "Awaiting approval. Click to cancel follow request",
+    "message": "A ka na-eche nkwado. Pịa ka ị kagbuo arịrịọ iso",
+    "reason": "Translate the historical wording."
+  },
+  "account.statuses_counter": {
+    "source": "{count, plural, one {{counter} Post} other {{counter} Posts}}",
+    "message": "{count, plural, one {Ozi {counter}} other {Ozi {counter}}}",
+    "reason": "Translate the historical wording."
+  },
+  "account.unmute_notifications": {
+    "source": "Unmute notifications from @{name}",
+    "message": "Meghee olu ọkwa sitere n'aka @{name}",
+    "reason": "Translate the historical wording."
+  },
+  "autosuggest_hashtag.per_week": {
+    "source": "{count} per week",
+    "message": "{count} kwa izu",
+    "reason": "Translate the historical wording."
+  },
+  "bundle_column_error.body": {
+    "source": "Something went wrong while loading this component.",
+    "message": "Nsogbu mere mgbe a na-ebunye akụkụ a.",
+    "reason": "Translate the historical wording."
+  },
+  "bundle_column_error.title": {
+    "source": "Network error",
+    "message": "Njehie njikọ",
+    "reason": "Reuse an Igbo translation with the same English source."
+  },
+  "bundle_modal_error.message": {
+    "source": "Something went wrong while loading this component.",
+    "message": "Nsogbu mere mgbe a na-ebunye akụkụ a.",
+    "reason": "Translate the historical wording."
+  },
+  "column.direct": {
+    "source": "Direct messages",
+    "message": "Ozi ozugbo",
+    "reason": "Translate the historical wording."
+  },
+  "column.favourites": {
+    "source": "Favourites",
+    "message": "Mmasị",
+    "reason": "Translate the historical wording."
+  },
+  "compose_form.hashtag_warning": {
+    "source": "This post won't be listed under any hashtag as it is unlisted. Only public posts can be searched by hashtag.",
+    "message": "Ozi a agaghị apụta n'okpuru hashtag ọ bụla n'ihi na e zoro ya na ndepụta. Ọ bụ naanị ozi ọha ka a na-achọta site n'iji hashtag.",
+    "reason": "Translate the historical wording."
+  },
+  "compose_form.poll.add_option": {
+    "source": "Add a choice",
+    "message": "Tinye nhọrọ",
+    "reason": "Translate the historical wording."
+  },
+  "compose_form.poll.option_placeholder": {
+    "source": "Choice {number}",
+    "message": "Nhọrọ {number}",
+    "reason": "Translate the historical wording."
+  },
+  "compose_form.poll.remove_option": {
+    "source": "Remove this choice",
+    "message": "Wepụ nhọrọ a",
+    "reason": "Translate the historical wording."
+  },
+  "compose_form.publish": {
+    "source": "Toot",
+    "message": "Bipụta",
+    "reason": "Translate the historical wording."
+  },
+  "compose_form.publish_loud": {
+    "source": "{publish}!",
+    "message": "{publish}!",
+    "reason": "Translate the historical wording."
+  },
+  "compose_form.save_changes": {
+    "source": "Save changes",
+    "message": "Chekwaa mgbanwe",
+    "reason": "Reuse an Igbo translation with the same English source."
+  },
+  "compose_form.sensitive.hide": {
+    "source": "{count, plural, one {Mark media as sensitive} other {Mark media as sensitive}}",
+    "message": "{count, plural, one {Kaa ihe mgbasa ozi dịka ihe chọrọ ịkpachara anya} other {Kaa ihe mgbasa ozi dịka ihe chọrọ ịkpachara anya}}",
+    "reason": "Translate the historical wording."
+  },
+  "compose_form.sensitive.marked": {
+    "source": "{count, plural, one {Media is marked as sensitive} other {Media is marked as sensitive}}",
+    "message": "{count, plural, one {E kara ihe mgbasa ozi dịka ihe chọrọ ịkpachara anya} other {E kara ihe mgbasa ozi dịka ihe chọrọ ịkpachara anya}}",
+    "reason": "Translate the historical wording."
+  },
+  "compose_form.sensitive.unmarked": {
+    "source": "{count, plural, one {Media is not marked as sensitive} other {Media is not marked as sensitive}}",
+    "message": "{count, plural, one {Akabeghị ihe mgbasa ozi dịka ihe chọrọ ịkpachara anya} other {Akabeghị ihe mgbasa ozi dịka ihe chọrọ ịkpachara anya}}",
+    "reason": "Translate the historical wording."
+  },
+  "compose_form.spoiler_placeholder": {
+    "source": "Write your warning here",
+    "message": "Dee ịdọ aka ná ntị gị ebe a",
+    "reason": "Translate the historical wording."
+  },
+  "confirmations.block.block_and_report": {
+    "source": "Block & Report",
+    "message": "Gbochie ma kọọrọ ndị nlekọta",
+    "reason": "Translate the historical wording."
+  },
+  "confirmations.block.message": {
+    "source": "Are you sure you want to block {name}?",
+    "message": "Ị chọrọ n'ezie igbochi {name}?",
+    "reason": "Translate the historical wording."
+  },
+  "confirmations.domain_block.message": {
+    "source": "Are you really, really sure you want to block the entire {domain}? In most cases a few targeted blocks or mutes are sufficient and preferable. You will not see content from that domain in any public timelines or your notifications. Your followers from that domain will be removed.",
+    "message": "Ị ji n'aka n'ezie na ị chọrọ igbochi {domain} dum? Ọtụtụ mgbe, igbochi mmadụ ole na ole ma ọ bụ imechi olu ha zuru ezu ma ka mma. Ị gaghị ahụ ọdịnaya sitere na ngalaba ahụ na usoro ozi ọha ọ bụla ma ọ bụ na ọkwa gị. A ga-ewepụ ndị na-eso gị sitere na ngalaba ahụ.",
+    "reason": "Translate the historical wording."
+  },
+  "confirmations.mute.explanation": {
+    "source": "This will hide posts from them and posts mentioning them, but it will still allow them to see your posts and follow you.",
+    "message": "Nke a ga-ezo ozi sitere n'aka ha na ozi kpọrọ ha aha. Ha ka ga-enwe ike ịhụ ozi gị ma soro gị.",
+    "reason": "Translate the historical wording."
+  },
+  "confirmations.mute.message": {
+    "source": "Are you sure you want to mute {name}?",
+    "message": "Ị chọrọ n'ezie imechi olu {name}?",
+    "reason": "Translate the historical wording."
+  },
+  "confirmations.reply.message": {
+    "source": "Replying now will overwrite the message you are currently composing. Are you sure you want to proceed?",
+    "message": "Ọ bụrụ na ị zaa ugbu a, azịza ahụ ga-edochi ozi ị na-ede. Ị chọrọ n'ezie ịga n'ihu?",
+    "reason": "Translate the historical wording."
+  },
+  "confirmations.unfollow.message": {
+    "source": "Are you sure you want to unfollow {name}?",
+    "message": "Ị chọrọ n'ezie ịkwụsị iso {name}?",
+    "reason": "Translate the historical wording."
+  },
+  "empty_column.direct": {
+    "source": "You don't have any direct messages yet. When you send or receive one, it will show up here.",
+    "message": "Ị natabeghị ozi ozugbo ọ bụla. Mgbe ị zigara ma ọ bụ nata otu, ọ ga-apụta ebe a.",
+    "reason": "Translate the historical wording."
+  },
+  "empty_column.favourited_statuses": {
+    "source": "You don't have any favourite posts yet. When you favourite one, it will show up here.",
+    "message": "Ị kabeghị egosi mmasị n'ozi ọ bụla. Mgbe i gosiri mmasị n'otu, ọ ga-apụta ebe a.",
+    "reason": "Translate the historical wording."
+  },
+  "empty_column.favourites": {
+    "source": "No one has favourited this post yet. When someone does, they will show up here.",
+    "message": "Ọ dịghị onye gosiri mmasị n'ozi a ugbu a. Mgbe mmadụ gosiri mmasị, ọ ga-apụta ebe a.",
+    "reason": "Translate the historical wording."
+  },
+  "empty_column.follow_recommendations": {
+    "source": "Looks like no suggestions could be generated for you. You can try using search to look for people you might know or explore trending hashtags.",
+    "message": "Enweghị aro a ga-enye gị ugbu a. I nwere ike ịchọ ndị ị maara ma ọ bụ chọgharịa hashtag ndị a na-ekwukarị.",
+    "reason": "Translate the historical wording."
+  },
+  "empty_column.home": {
+    "source": "Your home timeline is empty! Follow more people to fill it up. {suggestions}",
+    "message": "Usoro ozi nke Ụlọ gị tọgbọ chakoo! Soro ndị ọzọ ka ozi ha wee pụta ebe a. {suggestions}",
+    "reason": "Translate the historical wording."
+  },
+  "empty_column.home.suggestions": {
+    "source": "See some suggestions",
+    "message": "Lee aro ụfọdụ",
+    "reason": "Translate the historical wording."
+  },
+  "empty_column.lists": {
+    "source": "You don't have any lists yet. When you create one, it will show up here.",
+    "message": "I mepụtabeghị ndepụta ọ bụla. Mgbe i mepụtara otu, ọ ga-apụta ebe a.",
+    "reason": "Translate the historical wording."
+  },
+  "explore.search_results": {
+    "source": "Search results",
+    "message": "Nsonaazụ ọchụchọ",
+    "reason": "Reuse an Igbo translation with the same English source."
+  },
+  "explore.suggested_follows": {
+    "source": "For you",
+    "message": "Maka gị",
+    "reason": "Translate the historical wording."
+  },
+  "explore.title": {
+    "source": "Explore",
+    "message": "Chọgharịa",
+    "reason": "Translate the historical wording."
+  },
+  "follow_recommendations.done": {
+    "source": "Done",
+    "message": "Emechaala",
+    "reason": "Reuse an Igbo translation with the same English source."
+  },
+  "follow_recommendations.heading": {
+    "source": "Follow people you'd like to see posts from! Here are some suggestions.",
+    "message": "Soro ndị ị ga-achọ ịhụ ozi ha! Lee aro ụfọdụ.",
+    "reason": "Translate the historical wording."
+  },
+  "follow_recommendations.lead": {
+    "source": "Posts from people you follow will show up in chronological order on your home feed. Don't be afraid to make mistakes, you can unfollow people just as easily any time!",
+    "message": "Ozi ndị ị na-eso ga-apụta n'usoro oge e bipụtara ha na usoro ozi nke Ụlọ. I nwere ike ịgbanwe obi gị ma kwụsị iso onye ọ bụla oge ọ bụla!",
+    "reason": "Translate the historical wording."
+  },
+  "generic.saved": {
+    "source": "Saved",
+    "message": "Echekwala",
+    "reason": "Translate the historical wording."
+  },
+  "getting_started.developers": {
+    "source": "Developers",
+    "message": "Ndị na-emepụta sọftụwia",
+    "reason": "Translate the historical wording."
+  },
+  "getting_started.directory": {
+    "source": "Profile directory",
+    "message": "Ndepụta profaịlụ",
+    "reason": "Translate the historical wording."
+  },
+  "getting_started.documentation": {
+    "source": "Documentation",
+    "message": "Akwụkwọ ntuziaka",
+    "reason": "Translate the historical wording."
+  },
+  "getting_started.invite": {
+    "source": "Invite people",
+    "message": "Kpọọ ndị mmadụ",
+    "reason": "Translate the historical wording."
+  },
+  "getting_started.open_source_notice": {
+    "source": "Mastodon is open source software. You can contribute or report issues on GitHub at {github}.",
+    "message": "Mastodon bụ sọftụwia nke koodu ya mepere emepe. I nwere ike inye aka ma ọ bụ kọọ nsogbu na GitHub na {github}.",
+    "reason": "Translate the historical wording."
+  },
+  "getting_started.security": {
+    "source": "Account settings",
+    "message": "Mwube akaụntụ",
+    "reason": "Reuse an Igbo translation with the same English source."
+  },
+  "getting_started.terms": {
+    "source": "Terms of service",
+    "message": "Usoro ojiji",
+    "reason": "Reuse an Igbo translation with the same English source."
+  },
+  "home.column_settings.basic": {
+    "source": "Basic",
+    "message": "Ntọala bụ isi",
+    "reason": "Translate the historical wording."
+  },
+  "keyboard_shortcuts.direct": {
+    "source": "to open direct messages column",
+    "message": "iji mepee kọlụm ozi ozugbo",
+    "reason": "Translate the historical wording."
+  },
+  "lightbox.compress": {
+    "source": "Compress image view box",
+    "message": "Belata igbe nlele foto",
+    "reason": "Translate the historical wording."
+  },
+  "lightbox.expand": {
+    "source": "Expand image view box",
+    "message": "Gbasaa igbe nlele foto",
+    "reason": "Translate the historical wording."
+  },
+  "limited_account_hint.title": {
+    "source": "This profile has been hidden by the moderators of your server.",
+    "message": "Ndị na-elekọta sava gị zoro profaịlụ a.",
+    "reason": "Translate the historical wording."
+  },
+  "lists.account.add": {
+    "source": "Add to list",
+    "message": "Tinye na ndepụta",
+    "reason": "Reuse an Igbo translation with the same English source."
+  },
+  "lists.account.remove": {
+    "source": "Remove from list",
+    "message": "Wepụ na ndepụta",
+    "reason": "Translate the historical wording."
+  },
+  "lists.edit.submit": {
+    "source": "Change title",
+    "message": "Gbanwee aha",
+    "reason": "Translate the historical wording."
+  },
+  "lists.new.create": {
+    "source": "Add list",
+    "message": "Tinye ndepụta",
+    "reason": "Translate the historical wording."
+  },
+  "lists.new.title_placeholder": {
+    "source": "New list title",
+    "message": "Aha ndepụta ọhụrụ",
+    "reason": "Translate the historical wording."
+  },
+  "lists.replies_policy.title": {
+    "source": "Show replies to:",
+    "message": "Gosi azịza e nyere:",
+    "reason": "Translate the historical wording."
+  },
+  "lists.search": {
+    "source": "Search among people you follow",
+    "message": "Chọọ n'etiti ndị i na-eso",
+    "reason": "Translate the historical wording."
+  },
+  "media_gallery.toggle_visible": {
+    "source": "{number, plural, one {Hide image} other {Hide images}}",
+    "message": "{number, plural, one {Zoo foto} other {Zoo foto ndị a}}",
+    "reason": "Translate the historical wording."
+  },
+  "missing_indicator.label": {
+    "source": "Not found",
+    "message": "Achọtaghị ya",
+    "reason": "Translate the historical wording."
+  },
+  "missing_indicator.sublabel": {
+    "source": "This resource could not be found",
+    "message": "Achọtaghị ihe a",
+    "reason": "Translate the historical wording."
+  },
+  "mute_modal.duration": {
+    "source": "Duration",
+    "message": "Ogologo oge",
+    "reason": "Translate the historical wording."
+  },
+  "mute_modal.hide_notifications": {
+    "source": "Hide notifications from this user?",
+    "message": "Zoo ọkwa sitere n'aka onye ọrụ a?",
+    "reason": "Translate the historical wording."
+  },
+  "mute_modal.indefinite": {
+    "source": "Indefinite",
+    "message": "Ruo mgbe ebighị ebi",
+    "reason": "Translate the historical wording."
+  },
+  "navigation_bar.apps": {
+    "source": "Mobile apps",
+    "message": "Ngwa ekwentị",
+    "reason": "Translate the historical wording."
+  },
+  "navigation_bar.community_timeline": {
+    "source": "Local timeline",
+    "message": "Usoro ozi nke sava a",
+    "reason": "Reuse an Igbo translation with the same English source."
+  },
+  "navigation_bar.compose": {
+    "source": "Compose new post",
+    "message": "Dee ozi ọhụrụ",
+    "reason": "Translate the historical wording."
+  },
+  "navigation_bar.direct": {
+    "source": "Direct messages",
+    "message": "Ozi ozugbo",
+    "reason": "Translate the historical wording."
+  },
+  "navigation_bar.edit_profile": {
+    "source": "Edit profile",
+    "message": "Dezie profaịlụ",
+    "reason": "Reuse an Igbo translation with the same English source."
+  },
+  "navigation_bar.explore": {
+    "source": "Explore",
+    "message": "Chọgharịa",
+    "reason": "Translate the historical wording."
+  },
+  "navigation_bar.favourites": {
+    "source": "Favourites",
+    "message": "Mmasị",
+    "reason": "Translate the historical wording."
+  },
+  "navigation_bar.info": {
+    "source": "About this server",
+    "message": "Banyere sava a",
+    "reason": "Reuse an Igbo translation with the same English source."
+  },
+  "navigation_bar.keyboard_shortcuts": {
+    "source": "Hotkeys",
+    "message": "Igodo mkpirisi",
+    "reason": "Translate the historical wording."
+  },
+  "navigation_bar.personal": {
+    "source": "Personal",
+    "message": "Nkeonwe",
+    "reason": "Translate the historical wording."
+  },
+  "navigation_bar.pins": {
+    "source": "Pinned posts",
+    "message": "Pinned post",
+    "reason": "Reuse an Igbo translation with the same English source."
+  },
+  "navigation_bar.public_timeline": {
+    "source": "Federated timeline",
+    "message": "Usoro ozi nke sava jikọrọ ọnụ",
+    "reason": "Reuse an Igbo translation with the same English source."
+  },
+  "navigation_bar.security": {
+    "source": "Security",
+    "message": "Nchekwa",
+    "reason": "Translate the historical wording."
+  },
+  "notification.mention": {
+    "source": "{name} mentioned you",
+    "message": "{name} kpọrọ aha gị",
+    "reason": "Reuse an Igbo translation with the same English source."
+  },
+  "notification.poll": {
+    "source": "A poll you have voted in has ended",
+    "message": "Ntuli aka ị tụrụ vootu na ya agwụla",
+    "reason": "Translate the historical wording."
+  },
+  "notifications.column_settings.favourite": {
+    "source": "Favourites:",
+    "message": "Mmasị:",
+    "reason": "Translate the historical wording."
+  },
+  "notifications.column_settings.filter_bar.show_bar": {
+    "source": "Show filter bar",
+    "message": "Gosi ogwe nzacha",
+    "reason": "Translate the historical wording."
+  },
+  "notifications.filter.favourites": {
+    "source": "Favourites",
+    "message": "Mmasị",
+    "reason": "Translate the historical wording."
+  },
+  "privacy.direct.long": {
+    "source": "Visible for mentioned users only",
+    "message": "Naanị ndị a kpọrọ aha nwere ike ịhụ ya",
+    "reason": "Translate the historical wording."
+  },
+  "privacy.private.long": {
+    "source": "Visible for followers only",
+    "message": "Naanị ndị na-eso gị nwere ike ịhụ ya",
+    "reason": "Translate the historical wording."
+  },
+  "privacy.public.long": {
+    "source": "Visible for all",
+    "message": "Onye ọ bụla nwere ike ịhụ ya",
+    "reason": "Translate the historical wording."
+  },
+  "privacy.unlisted.long": {
+    "source": "Visible for all, but opted-out of discovery features",
+    "message": "Onye ọ bụla nwere ike ịhụ ya, ma a gaghị egosi ya n'ebe ndị mmadụ na-achọ ihe ọhụrụ",
+    "reason": "Translate the historical wording."
+  },
+  "privacy.unlisted.short": {
+    "source": "Unlisted",
+    "message": "E zoro na ndepụta",
+    "reason": "Reuse an Igbo translation with the same English source."
+  },
+  "regeneration_indicator.label": {
+    "source": "Loading…",
+    "message": "Na-ebunye…",
+    "reason": "Reuse an Igbo translation with the same English source."
+  },
+  "regeneration_indicator.sublabel": {
+    "source": "Your home feed is being prepared!",
+    "message": "A na-akwado usoro ozi nke Ụlọ gị!",
+    "reason": "Translate the historical wording."
+  },
+  "report.category.title": {
+    "source": "Tell us what's going on with this {type}",
+    "message": "Gwa anyị ihe na-eme na {type} a",
+    "reason": "Translate the historical wording."
+  },
+  "report.category.title_status": {
+    "source": "post",
+    "message": "ozi",
+    "reason": "Translate the historical wording."
+  },
+  "search_popout.search_format": {
+    "source": "Advanced search format",
+    "message": "Usoro ọchụchọ sara mbara",
+    "reason": "Translate the historical wording."
+  },
+  "search_popout.tips.hashtag": {
+    "source": "hashtag",
+    "message": "hashtag",
+    "reason": "Translate the historical wording."
+  },
+  "search_popout.tips.text": {
+    "source": "Simple text returns matching display names, usernames and hashtags",
+    "message": "Ịchọ site n'iji ederede nkịtị ga-egosi aha ngosi, aha njirimara na hashtag ndị dabara",
+    "reason": "Translate the historical wording."
+  },
+  "search_results.accounts": {
+    "source": "People",
+    "message": "Ndị mmadụ",
+    "reason": "Reuse an Igbo translation with the same English source."
+  },
+  "search_results.nothing_found": {
+    "source": "Could not find anything for these search terms",
+    "message": "Achọtaghị ihe ọ bụla dabara na ọchụchọ a",
+    "reason": "Translate the historical wording."
+  },
+  "search_results.statuses_fts_disabled": {
+    "source": "Searching posts by their content is not enabled on this Mastodon server.",
+    "message": "Agbanyebeghị ọchụchọ site n'ihe e dere n'ozi na sava Mastodon a.",
+    "reason": "Translate the historical wording."
+  },
+  "search_results.total": {
+    "source": "{count, number} {count, plural, one {result} other {results}}",
+    "message": "{count, plural, one {Nsonaazụ {count, number}} other {Nsonaazụ {count, number}}}",
+    "reason": "Translate the historical wording."
+  },
+  "status.direct": {
+    "source": "Direct message @{name}",
+    "message": "Zigara @{name} ozi ozugbo",
+    "reason": "Translate the historical wording."
+  },
+  "status.edited": {
+    "source": "Edited {date}",
+    "message": "E deziri ya na {date}",
+    "reason": "Translate the historical wording."
+  },
+  "status.embed": {
+    "source": "Embed",
+    "message": "Tinye na weebụsaịtị",
+    "reason": "Translate the historical wording."
+  },
+  "status.favourite": {
+    "source": "Favourite",
+    "message": "Gosi mmasị",
+    "reason": "Translate the historical wording."
+  },
+  "status.filtered": {
+    "source": "Filtered",
+    "message": "E nyochara",
+    "reason": "Translate the historical wording."
+  },
+  "status.pinned": {
+    "source": "Pinned post",
+    "message": "Ozi a madọrọ n'elu",
+    "reason": "Translate the historical wording."
+  },
+  "status.reblog_private": {
+    "source": "Boost with original visibility",
+    "message": "Kesaa ọzọ ka naanị ndị nwere ike ịhụ ozi mbụ hụ ya",
+    "reason": "Translate the historical wording."
+  },
+  "status.show_less": {
+    "source": "Show less",
+    "message": "Gosi nke nta",
+    "reason": "Reuse an Igbo translation with the same English source."
+  },
+  "status.show_more": {
+    "source": "Show more",
+    "message": "Gosikwuo",
+    "reason": "Reuse an Igbo translation with the same English source."
+  },
+  "status.show_thread": {
+    "source": "Show thread",
+    "message": "Gosi mkparịta ụka",
+    "reason": "Translate the historical wording."
+  },
+  "status.uncached_media_warning": {
+    "source": "Not available",
+    "message": "Ọ dịghị",
+    "reason": "Translate the historical wording."
+  },
+  "suggestions.dismiss": {
+    "source": "Dismiss suggestion",
+    "message": "Wepụ aro a",
+    "reason": "Translate the historical wording."
+  },
+  "suggestions.header": {
+    "source": "You might be interested in…",
+    "message": "Ihe ndị a nwere ike ịmasị gị…",
+    "reason": "Translate the historical wording."
+  },
+  "tabs_bar.federated_timeline": {
+    "source": "Federated",
+    "message": "Sava jikọrọ ọnụ",
+    "reason": "Translate the historical wording."
+  },
+  "tabs_bar.local_timeline": {
+    "source": "Local",
+    "message": "Sava a",
+    "reason": "Translate the historical wording."
+  },
+  "timeline_hint.remote_resource_not_displayed": {
+    "source": "{resource} from other servers are not displayed.",
+    "message": "A naghị egosi {resource} sitere na sava ndị ọzọ.",
+    "reason": "Translate the historical wording."
+  },
+  "timeline_hint.resources.follows": {
+    "source": "Follows",
+    "message": "Iso mmadụ",
+    "reason": "Reuse an Igbo translation with the same English source."
+  },
+  "timeline_hint.resources.statuses": {
+    "source": "Older posts",
+    "message": "Ozi ochie",
+    "reason": "Translate the historical wording."
+  },
+  "trends.counter_by_accounts": {
+    "source": "{count, plural, one {{counter} person} other {{counter} people}} talking",
+    "message": "{count, plural, one {Onye {counter} na-ekwu maka ya} other {Mmadụ {counter} na-ekwu maka ya}}",
+    "reason": "Translate the historical wording."
+  },
+  "upload_form.audio_description": {
+    "source": "Describe for people with hearing loss",
+    "message": "Kọwaa maka ndị ọ na-esiri ike ịnụ ihe",
+    "reason": "Translate the historical wording."
+  },
+  "upload_form.description": {
+    "source": "Describe for the visually impaired",
+    "message": "Kọwaa maka ndị ọ na-esiri ike ịhụ ụzọ",
+    "reason": "Translate the historical wording."
+  },
+  "upload_form.description_missing": {
+    "source": "No description added",
+    "message": "Etinyebeghị nkọwa",
+    "reason": "Translate the historical wording."
+  },
+  "upload_form.thumbnail": {
+    "source": "Change thumbnail",
+    "message": "Gbanwee obere foto nlele",
+    "reason": "Reuse an Igbo translation with the same English source."
+  },
+  "upload_form.video_description": {
+    "source": "Describe for people with hearing loss or visual impairment",
+    "message": "Kọwaa maka ndị ọ na-esiri ike ịnụ ihe ma ọ bụ ịhụ ụzọ",
+    "reason": "Translate the historical wording."
+  },
+  "upload_modal.analyzing_picture": {
+    "source": "Analyzing picture…",
+    "message": "Na-enyocha foto…",
+    "reason": "Translate the historical wording."
+  },
+  "upload_modal.apply": {
+    "source": "Apply",
+    "message": "Tinye mgbanwe",
+    "reason": "Translate the historical wording."
+  },
+  "upload_modal.applying": {
+    "source": "Applying…",
+    "message": "Na-etinye mgbanwe…",
+    "reason": "Translate the historical wording."
+  },
+  "upload_modal.description_placeholder": {
+    "source": "A quick brown fox jumps over the lazy dog",
+    "message": "Nkịta ukwu ahụ na-awụli elu",
+    "reason": "Translate the historical wording."
+  },
+  "upload_modal.detect_text": {
+    "source": "Detect text from picture",
+    "message": "Chọpụta ederede dị na foto",
+    "reason": "Translate the historical wording."
+  },
+  "upload_modal.edit_media": {
+    "source": "Edit media",
+    "message": "Dezie foto, vidio ma ọ bụ ọdịyo",
+    "reason": "Translate the historical wording."
+  },
+  "upload_modal.hint": {
+    "source": "Click or drag the circle on the preview to choose the focal point which will always be in view on all thumbnails.",
+    "message": "Pịa ma ọ bụ dọrọ okirikiri dị na nlele iji họrọ etiti foto nke ga-apụta na obere foto nlele niile.",
+    "reason": "Translate the historical wording."
+  },
+  "upload_modal.preparing_ocr": {
+    "source": "Preparing OCR…",
+    "message": "Na-akwado ịchọpụta ederede…",
+    "reason": "Translate the historical wording."
+  },
+  "upload_modal.preview_label": {
+    "source": "Preview ({ratio})",
+    "message": "Nlele ({ratio})",
+    "reason": "Translate the historical wording."
+  },
+  "video.mute": {
+    "source": "Mute sound",
+    "message": "Gbanyụọ ụda",
+    "reason": "Translate the historical wording."
+  },
+  "video.unmute": {
+    "source": "Unmute sound",
+    "message": "Gbanye ụda",
+    "reason": "Translate the historical wording."
+  }
+}

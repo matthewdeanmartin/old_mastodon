@@ -1,0 +1,66 @@
+{
+  "account.badges.blocked": {
+    "source": "Blocked",
+    "message": "ⵉⵜⵜⵓⴳⴷⵍ"
+  },
+  "account.badges.muted": {
+    "source": "Muted",
+    "message": "ⵉⵜⵜⵓⵥⵉⵥⵏ"
+  },
+  "account.follows_you": {
+    "source": "Follows you",
+    "message": "ⴹⴼⵕⵏ ⴽⵯⵏ"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "ⴱⴹⵓ"
+  },
+  "column.edit_list": {
+    "source": "Edit list",
+    "message": "ⵙⵏⴼⵍ ⵜⴰⵍⴳⴰⵎⵜ"
+  },
+  "column.follow_requests": {
+    "source": "Follow requests",
+    "message": "ⵜⵓⵜⵔⴰⵡⵉⵏ ⵏ ⵓⴹⴼⴰⵕ"
+  },
+  "compose_form.reply": {
+    "source": "Reply",
+    "message": "ⵔⴰⵔ"
+  },
+  "explore.trending_tags": {
+    "source": "Hashtags",
+    "message": "ⵀⴰⵛⵟⴰⴳ"
+  },
+  "learn_more_link.learn_more": {
+    "source": "Learn more",
+    "message": "ⵙⵙⵏ ⵓⴳⴳⴰⵔ"
+  },
+  "lists.search": {
+    "source": "Search",
+    "message": "ⵔⵣⵓ"
+  },
+  "navigation_bar.blocks": {
+    "source": "Blocked users",
+    "message": "ⵉⵏⵙⵙⵎⵔⵙⵏ ⵜⵜⵓⴳⴷⵍⵏⵉⵏ"
+  },
+  "navigation_bar.search": {
+    "source": "Search",
+    "message": "ⵔⵣⵓ"
+  },
+  "notification.moderation-warning.learn_more": {
+    "source": "Learn more",
+    "message": "ⵙⵙⵏ ⵓⴳⴳⴰⵔ"
+  },
+  "notification.relationships_severance_event.learn_more": {
+    "source": "Learn more",
+    "message": "ⵙⵙⵏ ⵓⴳⴳⴰⵔ"
+  },
+  "onboarding.follows.search": {
+    "source": "Search",
+    "message": "ⵔⵣⵓ"
+  },
+  "tabs_bar.search": {
+    "source": "Search",
+    "message": "ⵔⵣⵓ"
+  }
+}

@@ -11,7 +11,8 @@ export const targetLocales = [
 export const backportVersions = ['v3', 'v4'];
 export const landingFollowupLocales = [
   'be', 'cs', 'cy', 'da', 'el', 'es-AR', 'es-MX', 'et', 'eu', 'fi',
-  'fr-CA', 'ga', 'gd', 'gl', 'hu', 'is', 'mr', 'nn', 'pt-PT', 'sq',
+  'fr-CA', 'ga', 'gd', 'gl', 'hu', 'ig', 'is', 'mr', 'nan-TW', 'nn',
+  'pt-PT', 'ro', 'si', 'sq',
   'sv', 'ur', 'zh-HK', 'zh-TW',
 ];
 const campaignLocales = new Set([...targetLocales, ...landingFollowupLocales]);

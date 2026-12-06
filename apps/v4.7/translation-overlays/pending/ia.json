@@ -1,0 +1,66 @@
+{
+  "account.node_modal.title": {
+    "source": "Add a personal note",
+    "message": "Adder un nota personal"
+  },
+  "account_edit.display_name.title": {
+    "source": "Display name",
+    "message": "Nomine a monstrar"
+  },
+  "account_edit.image_alt_modal.add_title": {
+    "source": "Add alt text",
+    "message": "Adder texto alternative"
+  },
+  "account_edit.image_alt_modal.text_label": {
+    "source": "Alt text",
+    "message": "Texto alternative"
+  },
+  "account_edit.image_edit.alt_add_button": {
+    "source": "Add alt text",
+    "message": "Adder texto alternative"
+  },
+  "annual_report.summary.copy_link": {
+    "source": "Copy link",
+    "message": "Copiar ligamine"
+  },
+  "collections.block_collection_owner": {
+    "source": "Block account",
+    "message": "Blocar conto"
+  },
+  "collections.collection_language": {
+    "source": "Language",
+    "message": "Lingua"
+  },
+  "collections.copy_link": {
+    "source": "Copy link",
+    "message": "Copiar ligamine"
+  },
+  "collections.detail.sensitive_content": {
+    "source": "Sensitive content",
+    "message": "Contento sensibile"
+  },
+  "collections.new_collection": {
+    "source": "New collection",
+    "message": "Nove collection"
+  },
+  "collections.visibility_title": {
+    "source": "Visibility",
+    "message": "Visibilitate"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "Contacto:"
+  },
+  "navigation_bar.collections": {
+    "source": "Collections",
+    "message": "Collectiones"
+  },
+  "notifications.filter.collections": {
+    "source": "Collections",
+    "message": "Collectiones"
+  },
+  "search_results.collections": {
+    "source": "Collections",
+    "message": "Collectiones"
+  }
+}

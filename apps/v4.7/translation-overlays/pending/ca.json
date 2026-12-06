@@ -1,0 +1,66 @@
+{
+  "account_edit.image_alt_modal.text_label": {
+    "source": "Alt text",
+    "message": "Text alternatiu"
+  },
+  "account_edit.name_modal.add_title": {
+    "source": "Add display name",
+    "message": "Afegeix un nom a mostrar"
+  },
+  "account_edit.name_modal.edit_title": {
+    "source": "Edit display name",
+    "message": "Edita el nom a mostrar"
+  },
+  "collections.block_collection_owner": {
+    "source": "Block account",
+    "message": "Blocar el compte"
+  },
+  "collections.collection_language": {
+    "source": "Language",
+    "message": "Idioma"
+  },
+  "collections.detail.sensitive_content": {
+    "source": "Sensitive content",
+    "message": "Contingut sensible"
+  },
+  "collections.new_collection": {
+    "source": "New collection",
+    "message": "Nova col·lecció"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "Comparteix"
+  },
+  "collections.visibility_title": {
+    "source": "Visibility",
+    "message": "Visibilitat"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "Contacte:"
+  },
+  "navigation_bar.collections": {
+    "source": "Collections",
+    "message": "Col·leccions"
+  },
+  "notifications.filter.collections": {
+    "source": "Collections",
+    "message": "Col·leccions"
+  },
+  "relative_time.days": {
+    "source": "{number}d",
+    "message": "fa {number} dies"
+  },
+  "relative_time.hours": {
+    "source": "{number}h",
+    "message": "fa {number} hores"
+  },
+  "relative_time.seconds": {
+    "source": "{number}s",
+    "message": "fa {number} segons"
+  },
+  "search_results.collections": {
+    "source": "Collections",
+    "message": "Col·leccions"
+  }
+}

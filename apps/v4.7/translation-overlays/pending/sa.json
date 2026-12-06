@@ -1,0 +1,62 @@
+{
+  "account.badges.blocked": {
+    "source": "Blocked",
+    "message": "अवरुद्धम्"
+  },
+  "account.badges.muted": {
+    "source": "Muted",
+    "message": "निःशब्दम्"
+  },
+  "account.filters.boosts_toggle": {
+    "source": "Show boosts",
+    "message": "बुस्त् दर्शय"
+  },
+  "account.filters.replies_toggle": {
+    "source": "Show replies",
+    "message": "उत्तराणि दर्शय"
+  },
+  "account.follows_you": {
+    "source": "Follows you",
+    "message": "त्वामनुसरति"
+  },
+  "column.edit_list": {
+    "source": "Edit list",
+    "message": "सूचिं सम्पादय"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "सम्पर्कः:"
+  },
+  "learn_more_link.learn_more": {
+    "source": "Learn more",
+    "message": "अधिकं ज्ञायताम्"
+  },
+  "lists.search": {
+    "source": "Search",
+    "message": "अन्विच्छ"
+  },
+  "notification.moderation-warning.learn_more": {
+    "source": "Learn more",
+    "message": "अधिकं ज्ञायताम्"
+  },
+  "notification.relationships_severance_event.learn_more": {
+    "source": "Learn more",
+    "message": "अधिकं ज्ञायताम्"
+  },
+  "onboarding.follows.search": {
+    "source": "Search",
+    "message": "अन्विच्छ"
+  },
+  "status.direct": {
+    "source": "Privately mention @{name}",
+    "message": "गोपनीयरूपेण उल्लेखित-@{name}"
+  },
+  "status.report": {
+    "source": "Report @{name}",
+    "message": "आविद्यताम् @{name}"
+  },
+  "tabs_bar.search": {
+    "source": "Search",
+    "message": "अन्विच्छ"
+  }
+}

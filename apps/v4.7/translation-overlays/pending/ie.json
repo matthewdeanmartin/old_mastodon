@@ -1,0 +1,54 @@
+{
+  "account.badges.blocked": {
+    "source": "Blocked",
+    "message": "Bloccat"
+  },
+  "account.badges.muted": {
+    "source": "Muted",
+    "message": "Silentiat"
+  },
+  "account.filters.boosts_toggle": {
+    "source": "Show boosts",
+    "message": "Monstrar boosts"
+  },
+  "account.filters.replies_toggle": {
+    "source": "Show replies",
+    "message": "Monstrar responses"
+  },
+  "account.follow_back_short": {
+    "source": "Follow back",
+    "message": "Sequer reciprocmen"
+  },
+  "account_edit.bio.title": {
+    "source": "Bio",
+    "message": "Biografie"
+  },
+  "account_edit.display_name.title": {
+    "source": "Display name",
+    "message": "Nómine a monstrar"
+  },
+  "collections.share_short": {
+    "source": "Share",
+    "message": "Partir"
+  },
+  "column.edit_list": {
+    "source": "Edit list",
+    "message": "Redacter liste"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "Contacter:"
+  },
+  "learn_more_link.learn_more": {
+    "source": "Learn more",
+    "message": "Aprender plu"
+  },
+  "notification.label.private_mention": {
+    "source": "Private mention",
+    "message": "Privat mention"
+  },
+  "privacy.direct.short": {
+    "source": "Private mention",
+    "message": "Privat mention"
+  }
+}

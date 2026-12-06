@@ -1,0 +1,78 @@
+{
+  "account.badges.blocked": {
+    "source": "Blocked",
+    "message": "Заблоковано"
+  },
+  "account.badges.muted": {
+    "source": "Muted",
+    "message": "Стишено"
+  },
+  "account.follow_back_short": {
+    "source": "Follow back",
+    "message": "Пудписати ся тоже"
+  },
+  "confirmations.unfollow.confirm": {
+    "source": "Unfollow",
+    "message": "Удписати ся"
+  },
+  "custom_homepage.contact": {
+    "source": "Contact:",
+    "message": "Контакт:"
+  },
+  "learn_more_link.learn_more": {
+    "source": "Learn more",
+    "message": "Читайте бульше"
+  },
+  "navigation_bar.blocks": {
+    "source": "Blocked users",
+    "message": "Заблоковані хосновачі"
+  },
+  "navigation_bar.bookmarks": {
+    "source": "Bookmarks",
+    "message": "Усокоченоє"
+  },
+  "navigation_bar.domain_blocks": {
+    "source": "Blocked domains",
+    "message": "Заблоковані домены"
+  },
+  "navigation_bar.favourites": {
+    "source": "Favorites",
+    "message": "Убраноє"
+  },
+  "navigation_bar.follow_requests": {
+    "source": "Follow requests",
+    "message": "Запросы на пудписку"
+  },
+  "navigation_bar.mutes": {
+    "source": "Muted users",
+    "message": "Стишені хосновачі"
+  },
+  "notification.follow_request": {
+    "source": "{name} has requested to follow you",
+    "message": "Хосновач {name} просит ся пудписати ся на вас"
+  },
+  "notification.moderation-warning.learn_more": {
+    "source": "Learn more",
+    "message": "Читайте бульше"
+  },
+  "notification.relationships_severance_event.learn_more": {
+    "source": "Learn more",
+    "message": "Читайте бульше"
+  },
+  "status.block": {
+    "source": "Block @{name}",
+    "message": "Заблоковати @{name}"
+  },
+  "status.direct": {
+    "source": "Privately mention @{name}",
+    "message": "Пошептати @{name}"
+  },
+  "status.mention": {
+    "source": "Mention @{name}",
+    "message": "Спомянути @{name}"
+  },
+  "status.reply": {
+    "source": "Reply",
+    "message": "Удповідь"
+  }
+}

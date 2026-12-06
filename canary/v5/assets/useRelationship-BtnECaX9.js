@@ -1,0 +1,1 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{t}from"./react-BWPDF9mI.js";import{Z as n}from"./notifications-CLYf9a8E.js";import{o as r,s as i}from"./typed_functions-DsfuukaI.js";import"./store-6qSSv8zV.js";var a=e(t());function o(e){let t=i(t=>e?t.relationships.get(e):null),o=r();return(0,a.useEffect)(()=>{e&&!t&&o(n([e]))},[e,o,t]),t}export{o as t};

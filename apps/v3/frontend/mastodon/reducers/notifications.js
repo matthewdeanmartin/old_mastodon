@@ -28,7 +28,7 @@ import {
 } from '../actions/app';
 import { DOMAIN_BLOCK_SUCCESS } from 'mastodon/actions/domain_blocks';
 import { TIMELINE_DELETE, TIMELINE_DISCONNECT } from '../actions/timelines';
-import { Map as ImmutableMap, List as ImmutableList } from 'immutable';
+import { fromJS, Map as ImmutableMap, List as ImmutableList } from 'immutable';
 import compareId from '../compare_id';
 
 const initialState = ImmutableMap({
@@ -51,6 +51,9 @@ const notificationToMap = notification => ImmutableMap({
   type: notification.type,
   account: notification.account.id,
   created_at: notification.created_at,
+  event: fromJS(notification.event),
+  annual_report: fromJS(notification.annual_report),
+  moderation_warning: fromJS(notification.moderation_warning),
   status: notification.status ? notification.status.id : null,
 });
 

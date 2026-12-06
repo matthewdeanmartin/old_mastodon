@@ -75,7 +75,7 @@ initializeLocale().then(() => {
   const assetBase = new URL('./',location.href.split('#')[0]).pathname.replace(/\/$/,'');
   const initial = {
     meta:{domain:new URL(session.origin).host,...(account ? {me:account.id,access_token:session.token} : {}),locale,streaming_api_base_url:session.origin,
-      advanced_layout:advanced,reduce_motion:matchMedia('(prefers-reduced-motion: reduce)').matches,auto_play_gif:pref('reading:autoplay:gifs',false),display_media:displayMedia,expand_spoilers:pref('reading:expand:spoilers',false),
+      translation_enabled:instance?.configuration?.translation?.enabled === true,advanced_layout:advanced,reduce_motion:matchMedia('(prefers-reduced-motion: reduce)').matches,auto_play_gif:pref('reading:autoplay:gifs',false),display_media:displayMedia,expand_spoilers:pref('reading:expand:spoilers',false),
       unfollow_modal:false,boost_modal:false,delete_modal:true,search_enabled:true,invites_enabled:false,
       repository:'matthewdeanmartin/old_mastodon',source_url:'https://github.com/matthewdeanmartin/old_mastodon',version:'4.0.15',
       mascot:assetBase+'/images/elephant_ui_plane.svg',profile_directory:false,is_staff:false,use_blurhash:false,use_pending_items:false,trends:!account,timeline_preview:!!account || publicFeeds,crop_images:true,disable_swiping:false,title:'Old Mastodon v4',

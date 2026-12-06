@@ -23,7 +23,7 @@ for(const version of ['v3','v4']) {
     try {
       await login(page,version);
       const row=page.locator('.status').filter({hasText:'Future content'});
-      await expect(row).toContainText('This post quotes another post.');
+      await expect(row).toContainText("This post is hidden because you've blocked @testuser.");
       await expect(row).toContainText("media this version can't show");
       await expect(row.getByRole('link',{name:'View it on your server',exact:true})).toHaveAttribute('href',origin+'/@testuser/'+post.id);
       await expect(page.locator('.notification--server-only')).toContainText("notification this version can't show");

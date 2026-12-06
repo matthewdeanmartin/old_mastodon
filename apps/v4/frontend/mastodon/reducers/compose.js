@@ -1,3 +1,4 @@
+import { CHANGE_QUOTE, CHANGE_QUOTE_POLICY } from '../../../../adapter-backfill/compose-quote.mjs';
 import { serverFeatures } from '../../../../adapter-backfill/server-features.mjs';
 import {
   COMPOSE_MOUNT,
@@ -113,6 +114,8 @@ function statusToTextMentions(state, status) {
 function clearAll(state) {
   return state.withMutations(map => {
     map.set('id', null);
+    map.delete('quote_target');
+    map.delete('quote_policy');
     map.set('text', '');
     map.set('spoiler', false);
     map.set('spoiler_text', '');
@@ -322,8 +325,13 @@ export default function compose(state = initialState, action) {
       .set('idempotencyKey', uuid());
   case COMPOSE_COMPOSING_CHANGE:
     return state.set('is_composing', action.value);
+  case CHANGE_QUOTE:
+    return state.set('quote_target', action.target && ImmutableMap({ id: action.target.get('id'), acct: action.target.getIn(['account', 'acct']) })).set('in_reply_to', null).set('focusDate', new Date()).set('idempotencyKey', uuid());
+  case CHANGE_QUOTE_POLICY:
+    return state.set('quote_policy', action.policy).set('idempotencyKey', uuid());
   case COMPOSE_REPLY:
     return state.withMutations(map => {
+      map.delete('quote_target');
       map.set('id', null);
       map.set('in_reply_to', action.status.get('id'));
       map.set('text', statusToTextMentions(state, action.status));
@@ -346,13 +354,14 @@ export default function compose(state = initialState, action) {
       }
     });
   case COMPOSE_SUBMIT_REQUEST:
-    return state.set('is_submitting', true);
+    return state.delete('announcement').set('is_submitting', true);
   case COMPOSE_UPLOAD_CHANGE_REQUEST:
     return state.set('is_changing_upload', true);
   case COMPOSE_REPLY_CANCEL:
   case COMPOSE_RESET:
+    return clearAll(state).delete('announcement');
   case COMPOSE_SUBMIT_SUCCESS:
-    return clearAll(state);
+    return clearAll(state).set('announcement', state.get('id') ? 'old_mastodon.compose.saved' : 'old_mastodon.compose.published');
   case COMPOSE_SUBMIT_FAIL:
     return state.set('is_submitting', false);
   case COMPOSE_UPLOAD_CHANGE_FAIL:
@@ -407,6 +416,7 @@ export default function compose(state = initialState, action) {
     });
   case COMPOSE_DIRECT:
     return state.withMutations(map => {
+      map.delete('quote_target');
       map.update('text', text => [text.trim(), `@${action.account.get('acct')} `].filter((str) => str.length !== 0).join(' '));
       map.set('privacy', 'direct');
       map.set('focusDate', new Date());
@@ -446,6 +456,7 @@ export default function compose(state = initialState, action) {
       }));
   case REDRAFT:
     return state.withMutations(map => {
+      map.delete('quote_target');
       map.set('text', action.raw_text || unescapeHTML(expandMentions(action.status)));
       map.set('in_reply_to', action.status.get('in_reply_to_id'));
       map.set('privacy', action.status.get('visibility'));
@@ -475,6 +486,7 @@ export default function compose(state = initialState, action) {
     });
   case COMPOSE_SET_STATUS:
     return state.withMutations(map => {
+      map.delete('quote_target');
       map.set('id', action.status.get('id'));
       map.set('text', action.text);
       map.set('in_reply_to', action.status.get('in_reply_to_id'));

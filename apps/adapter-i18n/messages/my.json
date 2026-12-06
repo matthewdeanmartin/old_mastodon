@@ -83,5 +83,14 @@
   "old_mastodon.web.unfollow_modal": "အကောင့်တစ်ခုကို လိုက်ကြည့်တာ မရပ်မီ အတည်ပြုခိုင်းရန်",
   "old_mastodon.web.use_blurhash": "ဝှက်ထားသော မီဒီယာအစား အရောင်စပ်များ ပြရန်",
   "old_mastodon.web.use_pending_items": "နှေးမုဒ်: နှိပ်ပြီးမှ ပို့စ်စီးကြောင်းမှ အသစ်များ ပြရန်",
-  "old_mastodon.web.used_by": "{versions} တွင် သုံးသည်"
+  "old_mastodon.web.used_by": "{versions} တွင် သုံးသည်",
+  "old_mastodon.quote.open": "ပို့စ်ကိုချဲ့ထွင်မည်",
+  "old_mastodon.tag.follow": "Hashtag ကို စောင့်ကြည့်မယ်",
+  "old_mastodon.tag.unfollow": "Hashtag ကို မစောင့်ကြည့်ပါ",
+  "old_mastodon.status.translate": "ဘာသာပြန်ပါ",
+  "old_mastodon.status.original": "မူရင်းပြပါ",
+  "old_mastodon.status.translated": "{provider} ကို အသုံးပြု၍ {lang} မှ ဘာသာပြန်ထားသည်",
+  "old_mastodon.requests.more": "ပို၍ဆောင်ရွက်ပါ",
+  "old_mastodon.compose.published": "ပို့စ်တင်ပြီးပါပြီ။",
+  "old_mastodon.compose.saved": "ပို့စ် သိမ်းဆည်းပြီးပါပြီ။"
 }

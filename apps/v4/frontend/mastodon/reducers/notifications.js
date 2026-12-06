@@ -51,6 +51,9 @@ const notificationToMap = notification => ImmutableMap({
   type: notification.type,
   account: notification.account.id,
   created_at: notification.created_at,
+  event: fromJS(notification.event),
+  annual_report: fromJS(notification.annual_report),
+  moderation_warning: fromJS(notification.moderation_warning),
   status: notification.status ? notification.status.id : null,
   report: notification.report ? fromJS(notification.report) : null,
 });

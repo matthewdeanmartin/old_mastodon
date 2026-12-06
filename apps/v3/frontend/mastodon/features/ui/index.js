@@ -1,3 +1,6 @@
+import { serverFeatures } from '../../../../../adapter-backfill/server-features.mjs';
+import { t } from '../../../../../adapter-i18n/intl.mjs';
+const loadNotificationRequests = () => import('../../../../../adapter-backfill/notification-requests.jsx');
 import classNames from 'classnames';
 import React from 'react';
 import { HotKeys } from 'react-hotkeys';
@@ -66,11 +69,12 @@ const messages = defineMessages({
 });
 
 const mapStateToProps = state => ({
+  announcement: state.getIn(['compose', 'announcement']),
   layout: state.getIn(['meta', 'layout']),
   isComposing: state.getIn(['compose', 'is_composing']),
   hasComposingText: state.getIn(['compose', 'text']).trim().length !== 0,
   hasMediaAttachments: state.getIn(['compose', 'media_attachments']).size > 0,
-  canUploadMore: !state.getIn(['compose', 'media_attachments']).some(x => ['audio', 'video'].includes(x.get('type'))) && state.getIn(['compose', 'media_attachments']).size < 4,
+  canUploadMore: !state.getIn(['compose', 'media_attachments']).some(x => ['audio', 'video'].includes(x.get('type'))) && state.getIn(['compose', 'media_attachments']).size < serverFeatures().maxAttachments,
   dropdownMenuIsOpen: state.getIn(['dropdown_menu', 'openId']) !== null,
   firstLaunch: state.getIn(['settings', 'introductionVersion'], 0) < INTRODUCTION_VERSION,
   username: state.getIn(['accounts', me, 'username']),
@@ -161,6 +165,7 @@ class SwitchingColumnsArea extends React.PureComponent {
           <WrappedRoute path={['/conversations', '/timelines/direct']} component={DirectTimeline} content={children} />
           <WrappedRoute path='/tags/:id' component={HashtagTimeline} content={children} />
           <WrappedRoute path='/lists/:id' component={ListTimeline} content={children} />
+          <WrappedRoute path='/notifications/requests' exact component={loadNotificationRequests} content={children} />
           <WrappedRoute path='/notifications' component={Notifications} content={children} />
           <WrappedRoute path='/favourites' component={FavouritedStatuses} content={children} />
 
@@ -173,6 +178,8 @@ class SwitchingColumnsArea extends React.PureComponent {
           <WrappedRoute path={['/publish', '/statuses/new']} component={Compose} content={children} />
 
           <WrappedRoute path={['/@:acct', '/accounts/:id']} exact component={AccountTimeline} content={children} />
+          <WrappedRoute path='/@:acct/tagged/:tagged' exact component={AccountTimeline} content={children} />
+          <WrappedRoute path={['/@:acct/featured', '/accounts/:id/featured']} exact component={AccountTimeline} content={children} componentParams={{ featured: true }} />
           <WrappedRoute path={['/@:acct/with_replies', '/accounts/:id/with_replies']} component={AccountTimeline} content={children} componentParams={{ withReplies: true }} />
           <WrappedRoute path={['/@:acct/followers', '/accounts/:id/followers']} component={Followers} content={children} />
           <WrappedRoute path={['/@:acct/following', '/accounts/:id/following']} component={Following} content={children} />
@@ -221,6 +228,7 @@ class UI extends React.PureComponent {
     location: PropTypes.object,
     intl: PropTypes.object.isRequired,
     dropdownMenuIsOpen: PropTypes.bool,
+    announcement: PropTypes.string,
     layout: PropTypes.string.isRequired,
     firstLaunch: PropTypes.bool,
     username: PropTypes.string,
@@ -543,7 +551,8 @@ class UI extends React.PureComponent {
           </SwitchingColumnsArea>
 
           {layout !== 'mobile' && <PictureInPicture />}
-          <NotificationsContainer />
+          <div className='sr-only' role='status'>{this.props.announcement && t(this.props.announcement)}</div>
+          <div aria-live='assertive'><NotificationsContainer /></div>
           <LoadingBarContainer className='loading-bar' />
           <ModalContainer />
           <UploadArea active={draggingOver} onClose={this.closeUploadModal} />

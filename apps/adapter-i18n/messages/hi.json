@@ -83,5 +83,15 @@
   "old_mastodon.web.unfollow_modal": "किसी को अनफ़ॉलो करने से पहले पुष्टि दिखाएँ",
   "old_mastodon.web.use_blurhash": "छिपे मीडिया के लिए रंगीन ग्रेडिएंट दिखाएँ",
   "old_mastodon.web.use_pending_items": "धीमा मोड: टाइमलाइन के अपडेट एक क्लिक के पीछे छिपाएँ",
-  "old_mastodon.web.used_by": "{versions} में इस्तेमाल"
+  "old_mastodon.web.used_by": "{versions} में इस्तेमाल",
+  "old_mastodon.quote.open": "Expand this status",
+  "old_mastodon.tag.follow": "हैशटैग को फॉलो करें",
+  "old_mastodon.tag.unfollow": "हैशटैग को उनफ़ोल्लोव करें",
+  "old_mastodon.status.translated": "{provider} का उपयोग करते हुये {lang} से अनुवादित किया गया",
+  "old_mastodon.compose.published": "पोस्ट प्रकाशित हुआ।",
+  "old_mastodon.compose.saved": "पोस्ट सुरक्षित किया गया।",
+  "old_mastodon.profile.featured": "प्रचलित",
+  "old_mastodon.profile.familiar_one": "{name1} ने अनुसरण किया है",
+  "old_mastodon.profile.familiar_two": "{name1} और {name2} ने अनुसरण किया है",
+  "old_mastodon.profile.familiar_many": "{name1}{name2} और {othersCount, plural, one {एक और जिन्हे आप जानते है} other {# और जिन्हे आप जानते है}}"
 }

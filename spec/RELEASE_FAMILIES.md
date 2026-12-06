@@ -20,7 +20,7 @@ picker screenshots in `site/previews/`.
 
 | Family | Releases | Look | Latest release | Offered as |
 | --- | --- | --- | --- | --- |
-| Server pages | 0.x | Server-rendered dashboard, profile and post pages. No React app. | 0.1 | v0 (reconstructed) |
+| Left Shark | 0.x | Server-rendered dashboard, profile and post pages. No React app. | 0.1 | v0 (reconstructed) |
 | Blue Classic | 1.0–3.5 | Dark multi-column deck, compose panel with the mascot, slate column headers, blue buttons. 2.9 adds single column. | 3.5.19 | v3 |
 | Purple Classic | 4.0–4.2 | The same deck with the purple brand color, new logo, stacked names and a navigation panel in single column. | 4.2.29 | v4 (4.0.15) |
 | Redesign | 4.3–4.7 | 2024 redesign: new icons, sidebar navigation, compose pills, hashtag chips. 4.4 reorders navigation and restyles content warnings; 4.6 redesigns profiles. | 4.7.7 | v4.7 |
@@ -32,7 +32,7 @@ first, and 4.0's switch from blue to purple is the change they notice. Both
 names appear on the version picker and the comparison page.
 
 Purple Classic is offered as 4.0.15 rather than the family's latest, 4.2.29.
-4.0 to 4.2 is a small visual step, and moving v4 to 4.2 would be a new port.
+Moving v4 to 4.2 would be a new port. The [4.0 and 4.2 decision brief](4_0vs4_2_confusion.md) compares the competing family boundaries and baseline choices.
 
 ## Stylesheet churn by release
 
@@ -94,7 +94,7 @@ Changed 2026-12-06, from eight versions to five:
 
 | Version | Release | Family | Status |
 | --- | --- | --- | --- |
-| v0 | 0.1 | Server pages | Kept. |
+| v0 | 0.1 | Left Shark | Kept. |
 | v1 | 1.6.1 | Blue Classic | Retired. `/v1/` forwards to v3. |
 | v2 | 2.9.4 | Blue Classic | Retired. `/v2/` forwards to v3. |
 | v3 | 3.5.19 | Blue Classic | Kept (family latest). |

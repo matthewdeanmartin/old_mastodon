@@ -83,5 +83,14 @@
   "old_mastodon.web.unfollow_modal": "কাউকে আনফলো করার আগে নিশ্চিতকরণ দেখান",
   "old_mastodon.web.use_blurhash": "লুকানো মিডিয়ার জন্য রঙিন গ্রেডিয়েন্ট দেখান",
   "old_mastodon.web.use_pending_items": "ধীর মোড: টাইমলাইনের হালনাগাদ একটি ক্লিকের পেছনে লুকান",
-  "old_mastodon.web.used_by": "{versions} ব্যবহার করে"
+  "old_mastodon.web.used_by": "{versions} ব্যবহার করে",
+  "old_mastodon.quote.open": "এটার সম্পূর্ণটা দেখতে",
+  "old_mastodon.status.translate": "অনুবাদ",
+  "old_mastodon.requests.more": "আরো দেখুন",
+  "old_mastodon.compose.published": "পোষ্ট publish করা হয়েছে.",
+  "old_mastodon.compose.saved": "পোস্ট সংরক্ষণ করা হয়েছে.",
+  "old_mastodon.profile.featured": "ফিচারড/ বৈশিষ্ট্য যুক্ত",
+  "old_mastodon.profile.familiar_one": "{name1} আপনাকে অনুসরণ করছেন",
+  "old_mastodon.profile.familiar_two": "{name1} এবং {name2} আপনাকে অনুসরণ করছেন",
+  "old_mastodon.profile.familiar_many": "আপনাকে {name1},{name2}, এবং {othersCount, plural, one {one other you know} other {# others you know}}অনুসরণ করছেন"
 }

@@ -83,5 +83,7 @@
   "old_mastodon.web.unfollow_modal": "ఎవరినైనా అన్‌ఫాలో చేసే ముందు నిర్ధారణ చూపించు",
   "old_mastodon.web.use_blurhash": "దాచిన మీడియాకు రంగుల గ్రేడియంట్‌లు చూపించు",
   "old_mastodon.web.use_pending_items": "నెమ్మది మోడ్: టైమ్‌లైన్ అప్‌డేట్‌లను ఒక క్లిక్ వెనుక దాచు",
-  "old_mastodon.web.used_by": "{versions} ఉపయోగిస్తాయి"
+  "old_mastodon.web.used_by": "{versions} ఉపయోగిస్తాయి",
+  "old_mastodon.quote.open": "ఈ స్టేటస్ ను విస్తరించు",
+  "old_mastodon.requests.more": "మరిన్ని లోడ్ చేయి"
 }

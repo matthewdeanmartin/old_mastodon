@@ -1,3 +1,4 @@
+import { prepareQuote } from '../../../../../adapter-backfill/quote-import.mjs';
 import { normalizeAccount, normalizeStatus, normalizePoll } from './normalizer';
 
 export const ACCOUNT_IMPORT  = 'ACCOUNT_IMPORT';
@@ -62,7 +63,13 @@ export function importFetchedStatuses(statuses) {
     const normalStatuses = [];
     const polls = [];
 
-    function processStatus(status) {
+    const explicitIds = new Set(statuses.flatMap(status => [status.id, status.reblog?.id]));
+    function processStatus(status, depth = 0) {
+      if (depth) {
+        const edited = getState().getIn(['statuses', status.id, 'edited_at']);
+        if (explicitIds.has(status.id) || (edited && (!status.edited_at || Date.parse(edited) > Date.parse(status.edited_at)))) return;
+      }
+      status = prepareQuote(status, depth, processStatus);
       pushUnique(normalStatuses, normalizeStatus(status, getState().getIn(['statuses', status.id])));
       pushUnique(accounts, status.account);
 
@@ -75,7 +82,7 @@ export function importFetchedStatuses(statuses) {
       }
     }
 
-    statuses.forEach(processStatus);
+    statuses.forEach(status => processStatus(status));
 
     dispatch(importPolls(polls));
     dispatch(importFetchedAccounts(accounts));

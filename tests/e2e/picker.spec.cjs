@@ -90,7 +90,7 @@ test.describe('static public pages', () => {
     await page.locator('footer a[href="./versions/"]').click();
     await expect(page.locator('html')).toHaveAttribute('lang', 'ar');
     await expect(page.locator('.comparison figure')).toHaveCount(5);
-    await expect(page.locator('.comparison .family')).toHaveText(['الكلاسيكي الأزرق', 'الكلاسيكي البنفسجي']);
+    await expect(page.locator('.comparison .family')).toHaveText(['Left Shark', 'الكلاسيكي الأزرق', 'الكلاسيكي البنفسجي']);
     await page.locator('summary').click();
     await page.locator('a[hreflang="ja"]').click();
     await expect(page.locator('html')).toHaveAttribute('lang', 'ja');
@@ -101,11 +101,12 @@ test.describe('static public pages', () => {
   });
 });
 
-test('the two classic decks carry their release family names', async ({ page }) => {
+test('the picker shows the Left Shark, Blue Classic and Purple Classic badges', async ({ page }) => {
   await page.goto('./');
   await expect(page.locator('#version-v3 .family')).toHaveText('Blue Classic');
   await expect(page.locator('#version-v4 .family')).toHaveText('Purple Classic');
-  await expect(page.locator('.card .family')).toHaveCount(2);
+  await expect(page.locator('#version-v0 .family')).toHaveText('Left Shark');
+  await expect(page.locator('.card .family')).toHaveCount(3);
 });
 
 // Retired versions forward to the version kept from their release family

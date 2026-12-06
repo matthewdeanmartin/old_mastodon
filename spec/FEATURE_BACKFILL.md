@@ -1,6 +1,6 @@
 # Feature backfill roadmap
 
-Status: planned, 2026-12-06; revised the same day for the five-version lineup.
+Roadmap opened 2026-12-06; revised the same day for the five-version lineup.
 Owner decisions are recorded below. This supersedes the "no newer features in
 old versions" rule in [SPRINT_14.md](SPRINT_14.md) and
 [HARDENING.md](HARDENING.md). The governing principles are in
@@ -21,7 +21,7 @@ design system.
 
 | Question | Decision |
 | --- | --- |
-| Lineup | One version per release family: v0 (Server pages), v3 (Blue Classic), v4 (Purple Classic), v4.7 (Redesign), v5 (Sidebar). v1, v2 and v4.3 are retired and forward to v3 and v4.7. |
+| Lineup | One version per release family: v0 (Left Shark), v3 (Blue Classic), v4 (Purple Classic), v4.7 (Redesign), v5 (Sidebar). v1, v2 and v4.3 are retired and forward to v3 and v4.7. |
 | Priority | Finish the non-v0 server-feature backfills and test them on canary before starting v0. Client-only redesigns stay with the version that shipped them. |
 | Visual rule | **Native idiom.** Build each backport from the target version's own components, class names, icons, colors and spacing. It should look like that release could have shipped it. |
 | Opt-out | **None.** Backports are always on. There is no "classic only" switch. |
@@ -71,20 +71,23 @@ need confirmation.
 | Content warning hides the post body and media | B | ✓ | ✓ | BF-1 |
 | Server character and attachment counts, URL reservation, poll options and duration | B | ✓ | ✓ | BF-1 |
 | "Edited" marker on posts | B | ✓ | ✓ | BF-1 |
-| Quote posts: display, all approval states | B | B | B | BF-2 |
+| Quote posts: display, all approval states | B | ✓ | ✓ | BF-2 |
 | Quote and quoted-update notifications | — | ✓ | ✓ | BF-2 |
-| Quote posts: write, approval policy, revoke | B | B | B | BF-3 |
+| Quote posts: write, approval policy, revoke | B | ✓ | ✓ | BF-3 |
 | Polls: display, vote and create | B | ✓ | ✓ | BF-4 |
 | Image descriptions (alt text): write | B | ✓ | ✓ | BF-4 |
 | Image descriptions (alt text): read | ? | ✓ | ✓ | BF-4 |
-| Edit own posts | B | B | ✓ | BF-5 |
-| Follow and unfollow hashtags | B | B | ✓ | BF-6 |
-| Remove a follower | — | B | B | BF-6 |
-| Filtered notifications (requests from people you don't follow) | — | B | B | BF-7 |
-| Newer notification types drawn natively (severed relationships, moderation warnings, annual report) | — | B | B | BF-7 |
-| Translate a post | — | B | ✓ | BF-8 |
-| Current emoji data in picker | — | ? | ? | BF-8 |
+| Edit own posts | B | ✓ | ✓ | BF-5 |
+| Follow and unfollow hashtags | B | ✓ | ✓ | BF-6 |
+| Remove a follower | — | ✓ | ✓ | BF-6 |
+| Filtered notifications (requests from people you don't follow) | — | ✓ | ✓ | BF-7 |
+| Newer notification types drawn natively (severed relationships, moderation warnings, annual report) | — | ✓ | ✓ | BF-7 |
+| Translate a post | — | ✓ | ✓ | BF-8 |
+| Featured profiles, featured hashtags and familiar followers | — | ✓ | ✓ | Classic profile backfills |
+| Historical emoji data in picker | — | ✓ | ✓ | Preserve each release’s artwork and data |
 | Accessibility fixes that don't change the look | B | B | B | BF-9 |
+
+Classic implementation and verification are recorded in [reading quotes](CLASSIC_SPRINT_1.md), [posting and account actions](CLASSIC_SPRINT_2.md) and [notifications](CLASSIC_SPRINT_3.md). BF-9 still needs manual screen-reader and visual review.
 
 Retiring v1 and v2 removed most of the matrix. Bookmarks, lists, private notes,
 timed mutes, audio, edit history, post language and announcements all ship in
@@ -94,9 +97,7 @@ timed mutes, audio, edit history, post language and announcements all ship in
 
 | Feature | Versions | Question |
 | --- | --- | --- |
-| Featured tab, featured hashtags, endorsed accounts | v3, v4 | Could be drawn as a native profile tab. Worth it? |
-| "Followers you know" | v3, v4 | Small line on profiles. Low value, low cost. |
-| Purple Classic on 4.2.29 | v4 | The rule picks the family's latest (4.2.29); v4 is 4.0.15. A new port, for a small visual step. |
+| Purple Classic on 4.2.29 | v4 | The rule picks the family's latest (4.2.29); v4 is 4.0.15. See [the comparison and port options](4_0vs4_2_confusion.md). |
 
 ### Out of scope
 
@@ -225,9 +226,7 @@ routine; the judgement is how a 2016 page would have shown a poll.
 ### BF-8: Translate and emoji (Mixed)
 
 - *Grunt:* translate button in v3, ported from v4.0.
-- *Brain surgery:* refresh the emoji data in the v3 and v4 pickers. The data is
-  compressed at build time by a pinned emoji-mart, and the picker, search and
-  rendering must keep their appearance.
+- Keep each classic emoji picker and its historical data.
 
 ### BF-9: Accessibility fixes in the clients (Grunt)
 

@@ -83,5 +83,16 @@
   "old_mastodon.web.unfollow_modal": "Humingi ng kumpirmasyon bago mag-unfollow ng account",
   "old_mastodon.web.use_blurhash": "Ipakita ang mga gradiente ng kulay sa nakatagong media",
   "old_mastodon.web.use_pending_items": "Mabagal na mode: ipakita lang ang mga update sa timeline kapag na-click",
-  "old_mastodon.web.used_by": "Ginagamit ng {versions}"
+  "old_mastodon.web.used_by": "Ginagamit ng {versions}",
+  "old_mastodon.status.translate": "Isalin",
+  "old_mastodon.status.translated": "Isalin mula sa {lang} gamit ang {provider}",
+  "old_mastodon.requests.accept": "Tanggapin",
+  "old_mastodon.requests.empty": "Malinis na lahat! Walang anuman dito. Kapag nakatanggap ka ng mga bagong abiso, makikita sila dito na batay sa iyong mga setting.",
+  "old_mastodon.event.moderation": "Mayroong kang natanggap na babala sa pagtitimpi",
+  "old_mastodon.compose.published": "Nailathala ang post.",
+  "old_mastodon.compose.saved": "Nai-save ang post.",
+  "old_mastodon.profile.featured": "Itinatampok",
+  "old_mastodon.profile.familiar_one": "Sinusindan ni/ng {name1}",
+  "old_mastodon.profile.familiar_two": "Sinusindan nina {name1} at {name2}",
+  "old_mastodon.profile.familiar_many": "Sinusundan nina {name1}, {name2}, at {othersCount, plural, one {# iba pa na kilala mo} other {# na iba pa na kilala mo}}"
 }

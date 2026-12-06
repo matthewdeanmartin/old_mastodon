@@ -1,3 +1,5 @@
+import EventNotification from '../../../../../../adapter-backfill/event-notification.jsx';
+import { instanceUrl } from '../../../../../navigation.js';
 import ServerNotification from '../../../../../server-notification';
 import React from 'react';
 import ImmutablePropTypes from 'react-immutable-proptypes';
@@ -385,6 +387,10 @@ class Notification extends ImmutablePureComponent {
     const link             = <bdi><Permalink className='notification__display-name' href={account.get('url')} title={account.get('acct')} to={`/@${account.get('acct')}`} dangerouslySetInnerHTML={displayNameHtml} /></bdi>;
 
     switch(notification.get('type')) {
+    case 'annual_report':
+    case 'severed_relationships':
+    case 'moderation_warning':
+      return <EventNotification notification={notification} instanceUrl={instanceUrl} unread={this.props.unread} />;
     case 'follow':
       return this.renderFollow(notification, account, link);
     case 'follow_request':

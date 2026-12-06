@@ -1,3 +1,4 @@
+import { t } from '../../../../../../adapter-i18n/intl.mjs';
 import ServerLink from '../../../../../server-link';
 import { instanceUrl, serverHint } from '../../../../../navigation';
 import React from 'react';
@@ -236,6 +237,10 @@ class Header extends ImmutablePureComponent {
       menu.push({ text: intl.formatMessage(messages.blocks), to: '/blocks' });
       menu.push({ text: intl.formatMessage(messages.domain_blocks), to: '/domain_blocks' });
     } else if (signedIn) {
+      if (account.getIn(['relationship', 'followed_by'])) {
+        menu.push({ text: t('old_mastodon.account.remove_follower'), action: this.props.onRemoveFollower });
+      }
+
       if (account.getIn(['relationship', 'following'])) {
         if (!account.getIn(['relationship', 'muting'])) {
           if (account.getIn(['relationship', 'showing_reblogs'])) {

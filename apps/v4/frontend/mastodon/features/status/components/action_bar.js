@@ -1,3 +1,4 @@
+import { quoteMenu } from '../../../../../../adapter-backfill/quote-actions.js';
 import { instanceUrl, serverHint } from '../../../../../navigation';
 import React from 'react';
 import PropTypes from 'prop-types';
@@ -191,7 +192,7 @@ class ActionBar extends React.PureComponent {
     const writtenByMe        = status.getIn(['account', 'id']) === me;
     const isRemote           = status.getIn(['account', 'username']) !== status.getIn(['account', 'acct']);
 
-    let menu = [];
+    let menu = quoteMenu(status, me, this.props.dispatch, this.context.router.history);
 
     if (publicStatus) {
       if (isRemote) {

@@ -42,16 +42,17 @@ export function applyServerFeatures({ instance, preferences, account } = {}) {
   if (instance?.configuration?.translation?.enabled === true) features.translation = true;
   const policy = preferences?.['posting:default:quote_policy'] ?? account?.source?.quote_policy;
   if (QUOTE_POLICIES.includes(policy)) { features.quotes = true; features.defaultQuotePolicy = policy; }
-  // Mastodon 4.5 (API version 7) added quote posts.
-  if (Number(instance?.api_versions?.mastodon) >= 7) features.quotes = true;
+  // Publishing quotes shipped in Mastodon 4.5. Reading a quote alone is
+  // insufficient evidence that the server accepts quote submissions.
+  const release = /^(\d+)\.(\d+)/.exec(instance?.version || '');
+  if ((release && (+release[1] > 4 || (+release[1] === 4 && +release[2] >= 5))) || Number(instance?.api_versions?.mastodon) >= 7) features.quotes = true;
   emit();
   return features;
 }
 
-// Called for every object in an API or streaming response. Servers that support
-// quote posts include a `quote` field (often null) on every post.
+// A server may also advertise the viewer’s submission permission on a status.
 export function noteServerData(value) {
-  if (features.quotes || !value || typeof value !== 'object' || !('quote' in value) || !value.account || typeof value.content !== 'string') return;
+  if (features.quotes || !value || typeof value !== 'object' || !value.quote_approval?.current_user || !value.account || typeof value.content !== 'string') return;
   features.quotes = true;
   emit();
 }

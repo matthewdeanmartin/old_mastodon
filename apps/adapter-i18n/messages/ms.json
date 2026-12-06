@@ -83,5 +83,22 @@
   "old_mastodon.web.unfollow_modal": "Minta pengesahan sebelum berhenti mengikuti akaun",
   "old_mastodon.web.use_blurhash": "Paparkan gradien warna bagi media yang disembunyikan",
   "old_mastodon.web.use_pending_items": "Mod perlahan: paparkan kemas kini garis masa selepas diklik",
-  "old_mastodon.web.used_by": "Digunakan oleh {versions}"
+  "old_mastodon.web.used_by": "Digunakan oleh {versions}",
+  "old_mastodon.quote.open": "Kembangkan hantaran ini",
+  "old_mastodon.media.missing_alt": "Hantaran anda mempunyai media tanpa teks alternatif. Kandungan anda akan lebih mudah tercapai jika anda menambah keterangan.",
+  "old_mastodon.media.post_anyway": "Hantar saja",
+  "old_mastodon.tag.follow": "Ikuti hashtag",
+  "old_mastodon.tag.unfollow": "Nyahikut tanda pagar",
+  "old_mastodon.status.translate": "Menterjemah",
+  "old_mastodon.status.original": "Paparkan yang asal",
+  "old_mastodon.status.translated": "Diterjemah daripada {lang} dengan {provider}",
+  "old_mastodon.requests.more": "Muatkan lagi",
+  "old_mastodon.event.posts": "hantaran baharu",
+  "old_mastodon.event.hashtag": "tanda pagar paling banyak digunakan",
+  "old_mastodon.event.domain_block": "Pentadbir dari {from} telah menyekat {target} termasuk {followersCount} pengikut anda dan {followingCount, plural, other {# akaun}} ikutan anda.",
+  "old_mastodon.event.user_domain_block": "Anda telah menyekat {target} termasuk {followersCount} pengikut anda dan {followingCount, plural, other {# akaun}} ikutan anda.",
+  "old_mastodon.media.add_alt": "Tambah teks alternatif",
+  "old_mastodon.compose.published": "Pos telah diterbitkan.",
+  "old_mastodon.compose.saved": "Kiriman disimpan.",
+  "old_mastodon.profile.familiar_one": "melayuikutikut{name1}"
 }

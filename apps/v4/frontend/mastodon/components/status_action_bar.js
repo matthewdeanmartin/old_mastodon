@@ -1,3 +1,4 @@
+import { quoteMenu } from '../../../../adapter-backfill/quote-actions.js';
 import { instanceUrl, serverHint } from '../../../navigation';
 import React from 'react';
 import ImmutablePropTypes from 'react-immutable-proptypes';
@@ -243,7 +244,7 @@ class StatusActionBar extends ImmutablePureComponent {
     const writtenByMe        = status.getIn(['account', 'id']) === me;
     const isRemote           = status.getIn(['account', 'username']) !== status.getIn(['account', 'acct']);
 
-    let menu = [];
+    let menu = quoteMenu(status, me, this.props.dispatch, this.context.router.history);
 
     menu.push({ text: intl.formatMessage(messages.open), action: this.handleOpen });
 

@@ -1,3 +1,4 @@
+import { noteServerData } from '../adapter-backfill/server-features.mjs';
 import { instanceUrl } from './navigation';
 import { t, escapeHtml } from '../adapter-i18n/intl.mjs';
 import DOMPurify from 'dompurify';
@@ -5,7 +6,7 @@ import DOMPurify from 'dompurify';
 // Notification types this version's original notification component renders.
 // Sent as supported_types[] so newer servers (5.0+) add a localized fallback
 // title/summary for rarer types this version cannot display.
-export const SUPPORTED_NOTIFICATION_TYPES = ['mention','reblog','favourite','follow','poll','follow_request','status','update','quote','quoted_update','admin.sign_up','admin.report'];
+export const SUPPORTED_NOTIFICATION_TYPES = ['mention','reblog','favourite','follow','poll','follow_request','status','update','quote','quoted_update','severed_relationships','moderation_warning','annual_report','admin.sign_up','admin.report'];
 
 // The original reducers keep only the fields they know, so fallbacks are kept
 // here by notification ID for the server-notification placeholder to read.
@@ -28,7 +29,7 @@ export function withCompatibilityNotice(status) {
   rememberNotificationFallback(status);
   if (!status.account || typeof status.content!=='string' || !status.id || status.pages_compatibility_notice) return status;
   const notices=[];
-  if (status.quote) notices.push(t('old_mastodon.notice.quote'));
+  noteServerData(status);
   const supported=['image','gifv','video','audio'];
   if (status.media_attachments?.some(media=>!supported.includes(media.type))) notices.push(t('old_mastodon.notice.unsupported_media'));
   if (!notices.length) return status;

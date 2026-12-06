@@ -1,3 +1,4 @@
+import QuoteControls from '../../../../../../adapter-backfill/quote-controls.jsx';
 import { serverFeatures } from '../../../../../../adapter-backfill/server-features.mjs';
 import React from 'react';
 import CharacterCounter from './character_counter';
@@ -221,6 +222,7 @@ class ComposeForm extends ImmutablePureComponent {
         <WarningContainer />
 
         <ReplyIndicatorContainer />
+        <QuoteControls />
 
         <div className={`spoiler-input ${this.props.spoiler ? 'spoiler-input--visible' : ''}`} ref={this.setRef}>
           <AutosuggestInput

@@ -1,3 +1,5 @@
+import { t } from '../../../../adapter-i18n/intl.mjs';
+import { quoteParams } from '../../../../adapter-backfill/compose-quote.mjs';
 import { serverFeatures } from '../../../../adapter-backfill/server-features.mjs';
 import axios from 'axios';
 import { throttle } from 'lodash';
@@ -149,22 +151,39 @@ export function directCompose(account, routerHistory) {
   };
 };
 
-export function submitCompose(routerHistory) {
+export function submitCompose(routerHistory, confirmedMedia = null) {
   return function (dispatch, getState) {
     const status   = getState().getIn(['compose', 'text'], '');
     const media    = getState().getIn(['compose', 'media_attachments']);
     const statusId = getState().getIn(['compose', 'id'], null);
 
-    if ((!status || !status.length) && media.size === 0) {
+    const compose = getState().get('compose');
+    const quote = quoteParams(compose);
+    if (quote.quoted_status_id && (media.size || compose.get('poll') || compose.get('privacy') === 'direct')) {
+      const reason = media.size ? 'upload' : compose.get('poll') ? 'poll' : 'direct';
+      return dispatch(showAlert(undefined, t('old_mastodon.quote.conflict_' + reason)));
+    }
+    if ((!status || !status.length) && media.size === 0 && !quote.quoted_status_id) {
       return;
     }
 
+    const missingDescription = media.find(item => !item.get('description')?.trim());
+    if (media !== confirmedMedia && missingDescription) {
+      return dispatch(openModal('CONFIRM', {
+        message: t('old_mastodon.media.missing_alt'),
+        confirm: t('old_mastodon.media.add_alt'),
+        onConfirm: () => dispatch(initMediaEditModal(missingDescription.get('id'))),
+        secondary: t('old_mastodon.media.post_anyway'),
+        onSecondary: () => dispatch(submitCompose(routerHistory, media)),
+      }));
+    }
     dispatch(submitComposeRequest());
 
     api(getState).request({
       url: statusId === null ? '/api/v1/statuses' : `/api/v1/statuses/${statusId}`,
       method: statusId === null ? 'post' : 'put',
       data: {
+        ...quote,
         status,
         in_reply_to_id: getState().getIn(['compose', 'in_reply_to'], null),
         media_ids: media.map(item => item.get('id')),
@@ -236,6 +255,9 @@ export function submitComposeFail(error) {
 
 export function uploadCompose(files) {
   return function (dispatch, getState) {
+    if (getState().getIn(['compose', 'quote_target'])) {
+      return dispatch(showAlert(undefined, t('old_mastodon.quote.conflict_upload')));
+    }
     const uploadLimit = serverFeatures().maxAttachments;
     const media  = getState().getIn(['compose', 'media_attachments']);
     const pending  = getState().getIn(['compose', 'pending_media_attachments']);

@@ -142,6 +142,9 @@ const excludeTypesFromFilter = filter => {
     'update',
     'quote',
     'quoted_update',
+    'severed_relationships',
+    'moderation_warning',
+    'annual_report',
     'admin.sign_up',
   ]);
 

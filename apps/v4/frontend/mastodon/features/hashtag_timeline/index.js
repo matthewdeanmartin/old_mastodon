@@ -1,3 +1,6 @@
+import FeatureTagButton from '../../../../../adapter-backfill/feature-tag-button';
+import { me } from 'mastodon/initial_state';
+import { fetchFeaturedTags } from '../../actions/featured_tags';
 import React from 'react';
 import { connect } from 'react-redux';
 import PropTypes from 'prop-types';
@@ -11,7 +14,7 @@ import { addColumn, removeColumn, moveColumn } from 'mastodon/actions/columns';
 import { injectIntl, FormattedMessage, defineMessages } from 'react-intl';
 import { connectHashtagStream } from 'mastodon/actions/streaming';
 import { isEqual } from 'lodash';
-import { fetchHashtag, followHashtag, unfollowHashtag } from 'mastodon/actions/tags';
+import { fetchHashtag, fetchHashtagSuccess, followHashtag, unfollowHashtag } from 'mastodon/actions/tags';
 import Icon from 'mastodon/components/icon';
 import classNames from 'classnames';
 import { Helmet } from 'react-helmet';
@@ -211,7 +214,10 @@ class HashtagTimeline extends React.PureComponent {
           onClick={this.handleHeaderClick}
           pinned={pinned}
           multiColumn={multiColumn}
-          extraButton={followButton}
+          extraButton={<>{followButton}{signedIn && tag && <FeatureTagButton key={id} name={id} featuring={tag.get('featuring')} onChange={data => {
+              this.props.dispatch(fetchHashtagSuccess(id, data));
+              this.props.dispatch(fetchFeaturedTags(me, true));
+            }} />}</>}
           showBackButton
         >
           {columnId && <ColumnSettingsContainer columnId={columnId} />}

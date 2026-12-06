@@ -1,9 +1,9 @@
 const {test,expect}=require('@playwright/test');
-test('v4 original edit flow saves changes to an existing post',async({page,request})=>{
+for (const version of ['v3', 'v4']) test(version + ' original edit flow saves changes to an existing post',async({page,request})=>{
   const origin='http://127.0.0.1:3199',headers={Authorization:'Bearer mock_token'};
-  const text='V4 editable post '+Date.now();
+  const text=version + ' editable post '+Date.now();
   const item=await(await request.post(origin+'/api/v1/statuses',{headers,form:{status:text}})).json();
-  await page.goto('v4/');
+  await page.goto(version + '/');
   await page.getByLabel('Your Mastodon server').fill(origin);
   await page.getByRole('button',{name:'Sign in',exact:true}).click();
   await page.getByRole('button',{name:/testuser/i}).click();
@@ -16,6 +16,7 @@ test('v4 original edit flow saves changes to an existing post',async({page,reque
   const saved=page.waitForResponse(r=>r.url()===origin+'/api/v1/statuses/'+item.id&&r.request().method()==='PUT');
   await composer.press('Control+Enter');
   expect((await(await saved).json()).content).toContain(text+' revised');
+  await expect(page.getByRole('status').filter({ hasText: 'Post saved.' })).toBeVisible();
   await expect(row).toContainText('revised');
   await page.reload();
   await expect(row).toContainText('revised');

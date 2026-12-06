@@ -39,3 +39,24 @@ html, body, #app { height:100%; }
 .old-mastodon-experimental { margin: 8px 0 16px; padding: 12px 14px; border: 3px solid #e8a33d; border-radius: 6px; background: rgba(232, 163, 61, 0.15); font-weight: 700; line-height: 1.4; }
 
 @import '../../site/sign-in-controls';
+
+.compose-form .classic-quote-policy {
+  display: block;
+  padding: 4px 0;
+  font-size: 13px;
+
+  select {
+    font: inherit;
+    color: $primary-text-color;
+    background: $ui-base-color;
+    border: 1px solid $ui-primary-color;
+    border-radius: 4px;
+    padding: 2px 4px;
+  }
+}
+
+.account-timeline__header .classic-profile-context {
+  margin: 0;
+  padding: 4px 15px;
+  overflow-wrap: anywhere;
+}

@@ -80,7 +80,7 @@ look and feel the same, and offers the last release of each family:
 
 | Family | Releases | Version offered |
 | --- | --- | --- |
-| Server pages | 0.x | v0 |
+| Left Shark (server pages) | 0.x | v0 |
 | Blue Classic | 1.0–3.5 | v3 |
 | Purple Classic | 4.0–4.2 | v4 |
 | Redesign | 4.3–4.7 | v4.7 |

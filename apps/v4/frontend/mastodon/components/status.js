@@ -1,3 +1,4 @@
+import QuoteCard from '../../../../adapter-backfill/quote-card.jsx';
 import { instanceUrl } from '../../../navigation';
 import React from 'react';
 import ImmutablePropTypes from 'react-immutable-proptypes';
@@ -536,6 +537,7 @@ class Status extends ImmutablePureComponent {
               onCollapsedToggle={this.handleCollapsedToggle}
             />
 
+            {status.get('quote') && !(status.get('spoiler_text') && status.get('hidden')) && <QuoteCard quote={status.get('quote')} contextType={this.props.contextType || 'public'} nested={this.props.insideQuote} />}
             {media}
 
             <StatusActionBar scrollKey={scrollKey} status={status} account={account} onFilter={matchedFilters ? this.handleFilterClick : null} {...other} />

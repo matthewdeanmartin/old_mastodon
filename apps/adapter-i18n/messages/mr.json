@@ -83,5 +83,8 @@
   "old_mastodon.web.unfollow_modal": "एखाद्याला अनफॉलो करण्यापूर्वी पुष्टी दाखवा",
   "old_mastodon.web.use_blurhash": "लपवलेल्या मीडियासाठी रंगीत ग्रेडियंट दाखवा",
   "old_mastodon.web.use_pending_items": "संथ मोड: टाइमलाइनचे अपडेट एका क्लिकमागे लपवा",
-  "old_mastodon.web.used_by": "{versions} मध्ये वापर"
+  "old_mastodon.web.used_by": "{versions} मध्ये वापर",
+  "old_mastodon.quote.open": "Expand this status",
+  "old_mastodon.tag.follow": "हॅशटॅग फॉलो करा",
+  "old_mastodon.tag.unfollow": "हॅशटॅग अनफॉलो करा"
 }

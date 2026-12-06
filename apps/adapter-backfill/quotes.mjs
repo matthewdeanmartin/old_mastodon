@@ -59,11 +59,8 @@ export function quotePermission(status, me, supported) {
   if (current === 'automatic') return 'quote';
   if (current === 'manual') return 'request';
   if (current === 'denied') return 'denied';
-  if (getIn(status, ['account', 'id']) === me) return 'quote';
-  // Without quote_approval, the post's own policy is the best guide; the server
-  // has the final say when the post is published.
-  return get(status, 'quote_approval_policy') === 'nobody' ? 'denied' : 'quote';
+  if (current) return 'denied';
+  // Some compatible servers expose only the post's policy.
+  if (me && getIn(status, ['account', 'id']) === me) return 'quote';
+  return get(status, 'quote_approval_policy') === 'public' ? 'quote' : 'denied';
 }
-
-// Whether `status` quotes a post written by `me`, so its author may remove it.
-export const quotesMine = (status, me) => get(get(status, 'quote'), 'state') === 'accepted' && getIn(status, ['quote', 'quoted_status', 'account', 'id']) === me;

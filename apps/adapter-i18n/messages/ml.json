@@ -83,5 +83,11 @@
   "old_mastodon.web.unfollow_modal": "പിന്തുടരുന്നത് നിർത്തുന്നതിനു മുമ്പ് സ്ഥിരീകരണം ചോദിക്കുക",
   "old_mastodon.web.use_blurhash": "മറച്ച മീഡിയയ്ക്കു പകരം നിറച്ചായങ്ങൾ കാണിക്കുക",
   "old_mastodon.web.use_pending_items": "വേഗം കുറഞ്ഞ മോഡ്: ക്ലിക്ക് ചെയ്താൽ മാത്രം ടൈംലൈൻ പുതുക്കലുകൾ കാണിക്കുക",
-  "old_mastodon.web.used_by": "{versions}-ൽ ബാധകം"
+  "old_mastodon.web.used_by": "{versions}-ൽ ബാധകം",
+  "old_mastodon.quote.open": "Expand this status",
+  "old_mastodon.tag.follow": "ചർച്ചാവിഷയം പിന്തുടരുക",
+  "old_mastodon.tag.unfollow": "ചർച്ചാവിഷയം പിന്തുടരരുതു്",
+  "old_mastodon.requests.accept": "സ്വീകരിക്കുക",
+  "old_mastodon.requests.more": "കൂടുതൽ ലോഡു ചെയ്യുക",
+  "old_mastodon.event.warning_silence": "താങ്ങളുടെ ഇടപാടു് പരിധിപെട്ടിരിക്കുന്നു."
 }

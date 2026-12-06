@@ -1,3 +1,4 @@
+import { quoteMenu } from '../../../../../../adapter-backfill/quote-actions.js';
 import { instanceUrl, serverHint } from '../../../../../navigation';
 import React from 'react';
 import PropTypes from 'prop-types';
@@ -200,7 +201,7 @@ class ActionBar extends React.PureComponent {
     const account            = status.get('account');
     const writtenByMe        = status.getIn(['account', 'id']) === me;
 
-    let menu = [];
+    let menu = quoteMenu(status, me, this.props.dispatch, this.context.router.history);
 
     if (publicStatus) {
       menu.push({ text: intl.formatMessage(messages.copy), action: this.handleCopy });
@@ -216,7 +217,7 @@ class ActionBar extends React.PureComponent {
 
       menu.push({ text: intl.formatMessage(mutingConversation ? messages.unmuteConversation : messages.muteConversation), action: this.handleConversationMuteClick });
       menu.push(null);
-      // menu.push({ text: intl.formatMessage(messages.edit), action: this.handleEditClick });
+      menu.push({ text: intl.formatMessage(messages.edit), action: this.handleEditClick });
       menu.push({ text: intl.formatMessage(messages.delete), action: this.handleDeleteClick });
       menu.push({ text: intl.formatMessage(messages.redraft), action: this.handleRedraftClick });
     } else {

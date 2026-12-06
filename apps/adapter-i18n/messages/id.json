@@ -83,5 +83,17 @@
   "old_mastodon.web.unfollow_modal": "Tampilkan dialog konfirmasi sebelum berhenti mengikuti seseorang",
   "old_mastodon.web.use_blurhash": "Tampilkan gradasi warna untuk media tersembunyi",
   "old_mastodon.web.use_pending_items": "Mode lambat: sembunyikan pembaruan linimasa di balik satu klik",
-  "old_mastodon.web.used_by": "Dipakai oleh {versions}"
+  "old_mastodon.web.used_by": "Dipakai oleh {versions}",
+  "old_mastodon.quote.open": "Tampilkan kiriman ini",
+  "old_mastodon.tag.follow": "Ikuti tagar",
+  "old_mastodon.tag.unfollow": "Batalkan pengikutan tagar",
+  "old_mastodon.status.translate": "Terjemahkan",
+  "old_mastodon.status.original": "Tampilkan yang asli",
+  "old_mastodon.status.translated": "Diterjemahkan dari {lang} menggunakan {provider}",
+  "old_mastodon.requests.more": "Tampilkan semua",
+  "old_mastodon.compose.published": "Postingan diterbitkan.",
+  "old_mastodon.compose.saved": "Postingan tersimpan.",
+  "old_mastodon.profile.featured": "Unggulan",
+  "old_mastodon.profile.familiar_one": "Diikuti oleh {name1}",
+  "old_mastodon.profile.familiar_two": "Diikuti oleh {name1} dan {name2}"
 }

@@ -1,3 +1,4 @@
+import TranslateButton from '../../../translate-button.jsx';
 import React from 'react';
 import ImmutablePropTypes from 'react-immutable-proptypes';
 import PropTypes from 'prop-types';
@@ -181,7 +182,7 @@ export default class StatusContent extends React.PureComponent {
     const renderReadMore = this.props.onClick && status.get('collapsed');
     const renderViewThread = this.props.showThread && status.get('in_reply_to_id') && status.get('in_reply_to_account_id') === status.getIn(['account', 'id']);
 
-    const content = { __html: status.get('contentHtml') };
+    const content = { __html: status.getIn(['translation', 'content']) || status.get('contentHtml') };
     const spoilerContent = { __html: status.get('spoilerHtml') };
     const classNames = classnames('status__content', {
       'status__content--with-action': this.props.onClick && this.context.router,
@@ -230,6 +231,7 @@ export default class StatusContent extends React.PureComponent {
 
           {!hidden && !!status.get('poll') && <PollContainer pollId={status.get('poll')} />}
 
+          {(!status.get('spoiler_text') || !hidden) && <TranslateButton status={status} />}
           {renderViewThread && showThreadButton}
         </div>
       );
@@ -240,6 +242,7 @@ export default class StatusContent extends React.PureComponent {
 
           {!!status.get('poll') && <PollContainer pollId={status.get('poll')} />}
 
+          {(!status.get('spoiler_text') || !hidden) && <TranslateButton status={status} />}
           {renderViewThread && showThreadButton}
         </div>,
       ];
@@ -256,6 +259,7 @@ export default class StatusContent extends React.PureComponent {
 
           {!!status.get('poll') && <PollContainer pollId={status.get('poll')} />}
 
+          {(!status.get('spoiler_text') || !hidden) && <TranslateButton status={status} />}
           {renderViewThread && showThreadButton}
         </div>
       );

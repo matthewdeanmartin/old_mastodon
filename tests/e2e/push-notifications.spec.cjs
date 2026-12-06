@@ -97,15 +97,15 @@ test('browsers without push support are not offered the checkbox', async ({ cont
   await expect(page.getByLabel('Send notifications to this browser')).toHaveCount(0);
 });
 
-// v3 and v4 can't show Mastodon 4.3+'s filtered notifications, so they link to the server.
+// v3 and v4 open the native request column when the server reports pending requests.
 for (const version of ['v3', 'v4']) {
-  test(`${version} links to the server's filtered notifications when some are waiting`, async ({ context, page }) => {
+  test(`${version} links to the filtered notifications column when some are waiting`, async ({ context, page }) => {
     await context.route(`${origin}/api/v2/notifications/policy`, route => route.fulfill({ json: { summary: { pending_requests_count: 2, pending_notifications_count: 3 } } }));
     await signIn(page, version, { notifications: false });
     await page.goto(page.url().split('#')[0] + '#/notifications');
     const link = page.locator('.old-mastodon-filtered-notifications a').first();
     await expect(link).toContainText('3 filtered notifications');
-    await expect(link).toHaveAttribute('href', `${origin}/notifications/requests`);
+    await expect(link).toHaveAttribute('href', '#/notifications/requests');
   });
 }
 

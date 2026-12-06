@@ -83,5 +83,9 @@
   "old_mastodon.web.unfollow_modal": "ஒருவரைப் பின்தொடர்வதை நிறுத்தும் முன் உறுதிப்படுத்தலைக் காட்டு",
   "old_mastodon.web.use_blurhash": "மறைக்கப்பட்ட ஊடகத்துக்கு வண்ணச் சாய்வுகளைக் காட்டு",
   "old_mastodon.web.use_pending_items": "மெதுவான பயன்முறை: காலவரிசை புதுப்பிப்புகளை ஒரு சொடுக்கின் பின் மறை",
-  "old_mastodon.web.used_by": "{versions} பயன்படுத்துகிறது"
+  "old_mastodon.web.used_by": "{versions} பயன்படுத்துகிறது",
+  "old_mastodon.quote.open": "இந்த நிலையை விரிவாக்கு",
+  "old_mastodon.requests.more": "அதிகமாய் ஏற்று",
+  "old_mastodon.compose.published": "பதிவிடப்பட்டது.",
+  "old_mastodon.compose.saved": "பதிவு சேமிக்கப்பட்டது."
 }

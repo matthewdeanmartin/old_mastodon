@@ -1,3 +1,4 @@
+import QuoteCard from '../../../../../../adapter-backfill/quote-card.jsx';
 import { instanceUrl } from '../../../../../navigation';
 import React from 'react';
 import PropTypes from 'prop-types';
@@ -259,6 +260,7 @@ class DetailedStatus extends ImmutablePureComponent {
 
           <StatusContent status={status} expanded={!status.get('hidden')} onExpandedToggle={this.handleExpandedToggle} />
 
+          {status.get('quote') && !(status.get('spoiler_text') && status.get('hidden')) && <QuoteCard quote={status.get('quote')} contextType={'thread'} nested={this.props.insideQuote} />}
           {media}
 
           <div className='detailed-status__meta'>

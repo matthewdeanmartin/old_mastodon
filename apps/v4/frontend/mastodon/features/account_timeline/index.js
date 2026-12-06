@@ -18,7 +18,6 @@ import { me } from 'mastodon/initial_state';
 import { connectTimeline, disconnectTimeline } from 'mastodon/actions/timelines';
 import LimitedAccountHint from './components/limited_account_hint';
 import { getAccountHidden } from 'mastodon/selectors';
-import { fetchFeaturedTags } from '../../actions/featured_tags';
 import { normalizeForLookup } from 'mastodon/reducers/accounts_map';
 
 const emptyList = ImmutableList();
@@ -74,6 +73,7 @@ class AccountTimeline extends ImmutablePureComponent {
     isLoading: PropTypes.bool,
     hasMore: PropTypes.bool,
     withReplies: PropTypes.bool,
+    featured: PropTypes.bool,
     blockedBy: PropTypes.bool,
     isAccount: PropTypes.bool,
     suspended: PropTypes.bool,
@@ -87,12 +87,12 @@ class AccountTimeline extends ImmutablePureComponent {
     const { accountId, withReplies, params: { tagged }, dispatch } = this.props;
 
     dispatch(fetchAccount(accountId));
+    if (this.props.featured) return;
 
     if (!withReplies) {
       dispatch(expandAccountFeaturedTimeline(accountId, { tagged }));
     }
 
-    dispatch(fetchFeaturedTags(accountId));
     dispatch(expandAccountTimeline(accountId, { withReplies, tagged }));
 
     if (accountId === me) {
@@ -113,7 +113,7 @@ class AccountTimeline extends ImmutablePureComponent {
   componentDidUpdate (prevProps) {
     const { params: { acct, tagged }, accountId, withReplies, dispatch } = this.props;
 
-    if (prevProps.accountId !== accountId && accountId) {
+    if (accountId && (prevProps.accountId !== accountId || prevProps.featured !== this.props.featured)) {
       this._load();
     } else if (prevProps.params.acct !== acct) {
       dispatch(lookupAccount(acct));
@@ -173,6 +173,15 @@ class AccountTimeline extends ImmutablePureComponent {
       emptyMessage = <RemoteHint url={remoteUrl} />;
     } else {
       emptyMessage = <FormattedMessage id='empty_column.account_timeline' defaultMessage='No posts found' />;
+    }
+
+    if (this.props.featured && !forceEmptyState) {
+      return (
+        <Column>
+          <ColumnBackButton multiColumn={multiColumn} />
+          <div className='scrollable'><HeaderContainer accountId={accountId} featured /></div>
+        </Column>
+      );
     }
 
     const remoteMessage = remote ? <RemoteHint url={remoteUrl} /> : null;

@@ -124,7 +124,7 @@ export function buildPublicPages(versions, adapterCatalogs, output = 'dist') {
       const when = m[key + '_when'];
       const label = version === 'v0' ? '0.1.2+49' : release.tag;
       const family = FAMILIES[version];
-      const badge = family ? `<span class="family family-${family}">${escape(m['family_' + family])}</span>
+      const badge = version === 'v0' ? '<span class="family" lang="en">Left Shark</span>' : family ? `<span class="family family-${family}">${escape(m['family_' + family])}</span>
 ` : '';
       return `<section><h2><a href="../#version-${version}">${escape(when)}</a></h2>
 ${badge}<figure><img src="${compareRoot}previews/${version}.jpg" alt="${escape(m.preview_caption.replace('{version}', 'Old Mastodon ' + version))}" width="1280" height="800" loading="lazy">

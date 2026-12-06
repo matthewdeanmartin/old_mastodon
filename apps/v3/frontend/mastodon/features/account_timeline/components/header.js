@@ -1,3 +1,4 @@
+import { FamiliarFollowers, ProfileTabs, ProfileTags } from '../../../../../../adapter-backfill/profile-sections';
 import React from 'react';
 import ImmutablePropTypes from 'react-immutable-proptypes';
 import PropTypes from 'prop-types';
@@ -22,6 +23,7 @@ export default class Header extends ImmutablePureComponent {
     onUnblockDomain: PropTypes.func.isRequired,
     onEndorseToggle: PropTypes.func.isRequired,
     onAddToList: PropTypes.func.isRequired,
+    featured: PropTypes.bool,
     hideTabs: PropTypes.bool,
     domain: PropTypes.string.isRequired,
     hidden: PropTypes.bool,
@@ -98,6 +100,8 @@ export default class Header extends ImmutablePureComponent {
       return null;
     }
 
+    const restricted = account.get('suspended') || account.getIn(['relationship', 'blocked_by']) || account.getIn(['relationship', 'blocking']);
+
     return (
       <div className='account-timeline__header'>
         {(!hidden && account.get('moved')) && <MovedNote from={account} to={account.get('moved')} />}
@@ -114,6 +118,7 @@ export default class Header extends ImmutablePureComponent {
           onMute={this.handleMute}
           onBlockDomain={this.handleBlockDomain}
           onUnblockDomain={this.handleUnblockDomain}
+          onRemoveFollower={() => this.props.onRemoveFollower(account)}
           onEndorseToggle={this.handleEndorseToggle}
           onAddToList={this.handleAddToList}
           onEditAccountNote={this.handleEditAccountNote}
@@ -121,12 +126,16 @@ export default class Header extends ImmutablePureComponent {
           hidden={hidden}
         />
 
-        {!(hideTabs || hidden) && (
-          <div className='account__section-headline'>
-            <NavLink exact to={`/@${account.get('acct')}`}><FormattedMessage id='account.posts' defaultMessage='Posts' /></NavLink>
-            <NavLink exact to={`/@${account.get('acct')}/with_replies`}><FormattedMessage id='account.posts_with_replies' defaultMessage='Posts and replies' /></NavLink>
-            <NavLink exact to={`/@${account.get('acct')}/media`}><FormattedMessage id='account.media' defaultMessage='Media' /></NavLink>
-          </div>
+        {!(hideTabs || hidden || restricted) && (
+          <React.Fragment>
+            <FamiliarFollowers key={account.get('id')} id={account.get('id')} />
+            <ProfileTags account={account} />
+            <ProfileTabs key={account.get('id')} account={account} featured={this.props.featured}>
+              <NavLink exact to={`/@${account.get('acct')}`}><FormattedMessage id='account.posts' defaultMessage='Posts' /></NavLink>
+              <NavLink exact to={`/@${account.get('acct')}/with_replies`}><FormattedMessage id='account.posts_with_replies' defaultMessage='Posts and replies' /></NavLink>
+              <NavLink exact to={`/@${account.get('acct')}/media`}><FormattedMessage id='account.media' defaultMessage='Media' /></NavLink>
+            </ProfileTabs>
+          </React.Fragment>
         )}
       </div>
     );

@@ -4,8 +4,8 @@ export const FEATURED_TAGS_FETCH_REQUEST = 'FEATURED_TAGS_FETCH_REQUEST';
 export const FEATURED_TAGS_FETCH_SUCCESS = 'FEATURED_TAGS_FETCH_SUCCESS';
 export const FEATURED_TAGS_FETCH_FAIL    = 'FEATURED_TAGS_FETCH_FAIL';
 
-export const fetchFeaturedTags = (id) => (dispatch, getState) => {
-  if (getState().getIn(['user_lists', 'featured_tags', id, 'items'])) {
+export const fetchFeaturedTags = (id, refresh = false) => (dispatch, getState) => {
+  if (!refresh && getState().getIn(['user_lists', 'featured_tags', id, 'items'])) {
     return;
   }
 
@@ -29,6 +29,7 @@ export const fetchFeaturedTagsSuccess = (id, tags) => ({
 
 export const fetchFeaturedTagsFail = (id, error) => ({
   type: FEATURED_TAGS_FETCH_FAIL,
+  skipNotFound: true,
   id,
   error,
 });

@@ -36,8 +36,10 @@ for(const version of ['v3','v4']) {
     await page.locator('input[type=file]').setInputFiles({name:'pixel.png',mimeType:'image/png',buffer:Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jhWQAAAAASUVORK5CYII=','base64')});
     const upload=page.locator('.compose-form__upload');
     await expect(upload).toBeVisible();
-    await upload.hover();
-    await upload.getByRole('button',{name:/Edit$/}).click();
+    await page.getByPlaceholder("What's on your mind?").press('Control+Enter');
+    const addAlt = page.getByRole('dialog').getByRole('button',{name:'Add alt text'});
+    await expect(addAlt).toBeFocused();
+    await addAlt.press('Enter');
     await page.getByRole('dialog').locator('textarea').fill('A tiny white square');
     const saved=page.waitForResponse(r=>r.url().includes('/api/v1/media/')&&r.request().method()==='PUT');
     await page.getByRole('dialog').getByRole('button',{name:'Apply',exact:true}).click();

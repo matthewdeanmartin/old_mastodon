@@ -1,3 +1,7 @@
+import { t } from '../../../../../../adapter-i18n/intl.mjs';
+import api from 'mastodon/api';
+import { fetchRelationshipsSuccess } from 'mastodon/actions/accounts';
+import { showAlertForError } from 'mastodon/actions/alerts';
 import React from 'react';
 import { connect } from 'react-redux';
 import { makeGetAccount, getAccountHidden } from '../../../selectors';
@@ -98,6 +102,15 @@ const mapDispatchToProps = (dispatch, { intl }) => ({
     } else {
       dispatch(followAccount(account.get('id'), { reblogs: true }));
     }
+  },
+
+  onRemoveFollower (account) {
+    dispatch(openModal('CONFIRM', {
+      message: t('old_mastodon.account.confirm_remove', { name: '@' + account.get('acct') }),
+      confirm: t('old_mastodon.account.remove_follower'),
+      onConfirm: () => dispatch((dispatch, getState) => api(getState).post('/api/v1/accounts/' + account.get('id') + '/remove_from_followers')
+        .then(({ data }) => dispatch(fetchRelationshipsSuccess([data]))).catch(error => dispatch(showAlertForError(error)))),
+    }));
   },
 
   onEndorseToggle (account) {

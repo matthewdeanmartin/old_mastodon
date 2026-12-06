@@ -1,3 +1,4 @@
+import TagFollow from '../../../../tag-follow.jsx';
 import React from 'react';
 import { connect } from 'react-redux';
 import PropTypes from 'prop-types';
@@ -144,6 +145,7 @@ class HashtagTimeline extends React.PureComponent {
           onClick={this.handleHeaderClick}
           pinned={pinned}
           multiColumn={multiColumn}
+          extraButton={<TagFollow key={id} tag={id} />}
           showBackButton
         >
           {columnId && <ColumnSettingsContainer columnId={columnId} />}

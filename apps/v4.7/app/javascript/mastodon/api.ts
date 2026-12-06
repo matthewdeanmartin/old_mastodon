@@ -7,6 +7,7 @@ import type {
 import axios from 'axios';
 import LinkHeader from 'http-link-header';
 
+import { installCompatibleGets } from '../../../../adapter-backfill/compatible-gets.mjs';
 import { withServerDefaults } from '../../../server-defaults';
 
 import { getAccessToken } from './initial_state';
@@ -112,6 +113,7 @@ export default function api(withAuthorization = true) {
     ],
   });
 
+  installCompatibleGets(instance, axios.getAdapter);
   instance.interceptors.response.use(
     (response: AxiosResponse) => {
       if (response.headers.deprecation) {

@@ -63,12 +63,15 @@ type Transaction<Mode extends IDBTransactionMode = 'versionchange'> =
 
 export type Database = IDBPDatabase<EmojiDB>;
 
-const DATABASE_NAME = 'mastodon-emoji';
+function databaseName() {
+  const session = JSON.parse(globalThis.sessionStorage?.getItem('old-mastodon:v5:session') || 'null');
+  return session?.origin ? 'mastodon-emoji:' + session.origin : 'mastodon-emoji';
+}
 const SCHEMA_VERSION = 5;
 
 export async function openEmojiDB() {
   try {
-    const db = await openDB<EmojiDB>(DATABASE_NAME, SCHEMA_VERSION, {
+    const db = await openDB<EmojiDB>(databaseName(), SCHEMA_VERSION, {
       upgrade(database, oldVersion, newVersion, trx) {
         if (!database.objectStoreNames.contains('custom')) {
           database.createObjectStore('custom', {
@@ -147,7 +150,7 @@ export async function openEmojiDB() {
       log(
         'Emoji database version is newer than expected, deleting and recreating',
       );
-      await deleteDB(DATABASE_NAME);
+      await deleteDB(databaseName());
       return openEmojiDB();
     }
     throw error;

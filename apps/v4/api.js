@@ -1,4 +1,5 @@
 import { withCompatibilityNotice, respectRateLimit, rememberRateLimit, SUPPORTED_NOTIFICATION_TYPES } from './compatibility';
+import { installCompatibleGets } from '../adapter-backfill/compatible-gets.mjs';
 import axios from 'axios';
 import { t } from '../adapter-i18n/intl.mjs';
 import { isBlurhashValid } from 'blurhash';
@@ -36,6 +37,7 @@ export default function api(getState) {
   const token = getState ? getState().getIn(['meta','access_token'], session.token) : session.token;
   // Guests (signed out) send no Authorization header.
   const client = axios.create({baseURL:session.origin, timeout:20000, headers:token ? {Authorization:`Bearer ${token}`} : {}});
+  installCompatibleGets(client, axios.getAdapter);
   client.interceptors.request.use(config => {
     respectRateLimit(config);
     const url = new URL(config.url, session.origin);

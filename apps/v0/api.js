@@ -1,5 +1,6 @@
 // Mastodon v0 (2016) rendered its pages on the server. This reconstruction reads
 // the same information from today's REST API instead.
+import { compatibleGet } from '../adapter-backfill/compatible-gets.mjs';
 import DOMPurify from 'dompurify';
 import { sanitizeServerData } from '../adapter-safety/server-data.mjs';
 import { t } from '../adapter-i18n/intl.mjs';
@@ -24,9 +25,13 @@ export async function api(path, { method = 'GET', body, idempotencyKey } = {}) {
   // FormData (file uploads) sets its own content type; other bodies are JSON.
   const form = typeof FormData !== 'undefined' && body instanceof FormData;
   if (body && !form) headers['Content-Type'] = 'application/json';
-  const response = await fetch(url, { method, headers, body: body && (form ? body : JSON.stringify(body)), signal: AbortSignal.timeout(60000) });
-  if (!response.ok) throw new Error(t('old_mastodon.session.request_failed', { status: response.status }));
-  return { data: sanitizeServerData(await response.json()), next: nextMaxId(response.headers.get('link')) };
+  const read = async target => {
+    const response = await fetch(target, { method, headers, body: body && (form ? body : JSON.stringify(body)), signal: AbortSignal.timeout(60000) });
+    if (!response.ok) throw Object.assign(new Error(t('old_mastodon.session.request_failed', { status: response.status })), { status: response.status });
+    return { data: await response.json(), next: nextMaxId(response.headers.get('link')) };
+  };
+  const response = method === 'GET' ? await compatibleGet(url, read) : await read(url);
+  return { data: sanitizeServerData(response.data), next: response.next ?? null };
 }
 
 // Server HTML (posts, bios) is sanitized before display.

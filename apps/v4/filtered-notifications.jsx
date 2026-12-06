@@ -2,6 +2,8 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { t } from '../adapter-i18n/intl.mjs';
 
+const missingPolicies = new Set();
+
 export default class FilteredNotificationsLink extends React.PureComponent {
   state = {count:0};
   componentDidMount() {
@@ -13,9 +15,12 @@ export default class FilteredNotificationsLink extends React.PureComponent {
   refresh = () => {
     const revision = this.revision = (this.revision || 0) + 1;
     const session = JSON.parse(sessionStorage.getItem('old-mastodon:v4:session') || 'null');
-    if (!session?.token) return;
+    if (!session?.token || missingPolicies.has(session.origin)) return;
     fetch(`${session.origin}/api/v2/notifications/policy`, {headers:{Authorization:`Bearer ${session.token}`}, signal:AbortSignal.timeout(20000)})
-      .then(response => (response.ok ? response.json() : null))
+      .then(response => {
+        if (response.status === 404) missingPolicies.add(session.origin);
+        return response.ok ? response.json() : null;
+      })
       .then(policy => {
         const summary = policy?.summary || {};
         const count = Number(summary.pending_notifications_count ?? summary.pending_requests_count);

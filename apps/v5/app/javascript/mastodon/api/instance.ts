@@ -1,3 +1,5 @@
+import { isAxiosError } from 'axios';
+
 import { apiRequestGet } from 'mastodon/api';
 import type {
   ApiTermsOfServiceJSON,
@@ -24,10 +26,16 @@ export const apiGetInstance = () =>
 export const apiGetExtendedDescription = () =>
   apiRequestGet<ApiExtendedDescriptionJSON>('v1/instance/extended_description');
 
-export const apiGetTranslationLanguages = () =>
-  apiRequestGet<ApiTranslationLanguagesJSON>(
-    'v1/instance/translation_languages',
-  );
+export const apiGetTranslationLanguages = async () => {
+  try {
+    return await apiRequestGet<ApiTranslationLanguagesJSON>(
+      'v1/instance/translation_languages',
+    );
+  } catch (error) {
+    if (isAxiosError(error) && error.response?.status === 404) return {};
+    throw error;
+  }
+};
 
 export const apiGetDomainBlocks = () =>
   apiRequestGet<ApiDomainBlockJSON[]>('v1/instance/domain_blocks');

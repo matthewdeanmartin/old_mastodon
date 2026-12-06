@@ -59,7 +59,10 @@ async function importEmojiDataImpl(locale: Locale, shortcodes: boolean) {
   return emojis;
 }
 
+let customEndpointMissing = false;
+
 export async function importCustomEmojiData() {
+  if (customEndpointMissing) return;
   const response = await fetchAndCheckEtag({
     oldEtag: await loadCacheValue('custom'),
     path: '/api/v1/custom_emojis',
@@ -69,6 +72,9 @@ export async function importCustomEmojiData() {
     return;
   }
 
+  const emojis = (await response.json()) as CustomEmojiData[];
+  await putCustomEmojiData({ emojis, clear: true });
+
   const etag = response.headers.get('ETag');
   if (etag) {
     log('Custom emoji data fetched successfully, storing etag %s', etag);
@@ -76,9 +82,6 @@ export async function importCustomEmojiData() {
   } else {
     log('No etag found in response for custom emoji data');
   }
-
-  const emojis = (await response.json()) as CustomEmojiData[];
-  await putCustomEmojiData({ emojis, clear: true });
   return emojis;
 }
 
@@ -183,7 +186,16 @@ async function fetchAndCheckEtag({
   const url = path.startsWith('/api/')
     ? new URL(instanceUrl(path))
     : new URL(path, location.origin);
+  if (path === '/api/v1/custom_emojis') {
+    const session = JSON.parse(sessionStorage.getItem('old-mastodon:v4.7:session') || 'null');
+    if (session?.token && url.origin === session.origin) headers.set('Authorization', 'Bearer ' + session.token);
+  }
   const response = await fetch(url, { headers });
+
+  if (path === '/api/v1/custom_emojis' && response.status === 404) {
+    customEndpointMissing = true;
+    return null;
+  }
 
   // If not modified, return null
   if (response.status === 304) {

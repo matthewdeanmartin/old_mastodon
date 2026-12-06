@@ -207,7 +207,7 @@ function processNewNotification(
   notification: ApiNotificationJSON,
   groupedTypes: NotificationType[],
 ) {
-  if (!groupedTypes.includes(notification.type)) {
+  if (!notification.group_key || !groupedTypes.includes(notification.type)) {
     notification = {
       ...notification,
       group_key: `ungrouped-${notification.id}`,

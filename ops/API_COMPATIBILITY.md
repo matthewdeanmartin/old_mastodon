@@ -20,3 +20,22 @@ automated checks, see [compatibility reports](MAINTENANCE_AUTOMATION.md).
 
 Do not change historical source baselines as an incidental API repair. Baseline
 changes require provenance, license review and visual comparison.
+
+## GoToSocial browser check, 2026-12-06
+
+Tested the local static build under `/old_mastodon/` in Chromium against a separate loopback origin running GoToSocial 0.22.3+git-5a6c8e2 in Docker with SQLite. Two local accounts completed the application's OAuth flow. The checkout was at `02871e56`.
+
+| Check | Observed result |
+| --- | --- |
+| Mention from a second account | The 4.0 notifications page displayed the mention. The 4.7.7 page displayed an empty list and 404 alerts. Authenticated GET requests returned 200 for `/api/v1/notifications` and 404 for `/api/v2/notifications`. The current site redirects 4.3 to 4.7. |
+| Custom emoji list | The 4.7 loader called `/api/v1/custom_emojis` without a bearer token and raised an uncaught 401 error. Requesting the same list with the session token returned 200. GTS allows anonymous access when the administrator enables `instance-expose-custom-emojis`. |
+| Other missing routes | Browser requests to `/api/v2/notifications/policy`, `/api/v1/instance/languages` and `/api/v1/instance/translation_languages` returned 404. The 4.7 streaming fallback polls grouped notifications at intervals of 20–40 seconds after its initial poll. The frequency on the reporter's server remains unknown. |
+| Timeline, media and favourite | The authenticated home timeline, status creation, PNG upload and favourite requests returned 200. Chromium decoded the uploaded image preview. These checks covered local content. The intermittent failures on the reporter's instance remain unexplained. |
+
+### Results after the client fixes
+
+Chromium displayed the same GTS mention in v0, v3, v4, v4.7 and v5. Both modern clients received 200 for their authenticated custom emoji requests. In v4.7, with an empty emoji database and a simulated 404 for custom emojis, the picker still inserted 👍 into the composer.
+
+With the streaming fallback active, advancing the browser clock through four 41-second intervals produced four successful v1 notification polls and zero further requests to the missing v2 list or policy. Reloading the client probes server capabilities again.
+
+The two initial 404 popups came from the notification policy and translation language GET requests. The modern clients now treat a 404 on either request as an unavailable feature. Other HTTP errors still follow the existing alert handling.

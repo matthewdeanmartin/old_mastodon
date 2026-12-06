@@ -1,4 +1,5 @@
 import { withCompatibilityNotice, respectRateLimit, rememberRateLimit, SUPPORTED_NOTIFICATION_TYPES } from './compatibility';
+import { installCompatibleGets } from '../adapter-backfill/compatible-gets.mjs';
 import axios from 'axios';
 import { t } from '../adapter-i18n/intl.mjs';
 import { isBlurhashValid } from 'blurhash';
@@ -34,6 +35,7 @@ export const normalizeResponse = value => normalize(sanitizeServerData(value));
 export default function api(getState) {
   const session = JSON.parse(sessionStorage.getItem('old-mastodon:v3:session'));
   const client = axios.create({baseURL:session.origin, timeout:20000, headers:{Authorization:`Bearer ${getState ? getState().getIn(['meta','access_token'], session.token) : session.token}`}});
+  installCompatibleGets(client, axios.getAdapter);
   client.interceptors.request.use(config => {
     respectRateLimit(config);
     const url = new URL(config.url, session.origin);

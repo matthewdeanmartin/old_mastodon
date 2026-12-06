@@ -88,7 +88,9 @@ async function fallbackLoad() {
   const { importCustomEmojiData, importLegacyShortcodes, importEmojiData } =
     await import('./loader');
 
-  const customEmojis = await importCustomEmojiData();
+  const customEmojis = await importCustomEmojiData().catch(error => {
+    log('Custom emoji unavailable: %s', error);
+  });
   if (customEmojis && customEmojis.length > 0) {
     log('loaded %d custom emojis', customEmojis.length);
   }
@@ -110,7 +112,9 @@ export async function loadCustomEmoji() {
     messageWorker('custom');
   } else {
     const { importCustomEmojiData } = await import('./loader');
-    const emojis = await importCustomEmojiData();
+    const emojis = await importCustomEmojiData().catch(error => {
+      log('Custom emoji unavailable: %s', error);
+    });
     if (emojis && emojis.length > 0) {
       log('loaded %d custom emojis', emojis.length);
     }

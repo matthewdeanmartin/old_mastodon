@@ -6,8 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-06
 ### Added
-
 - Left Shark (v0.1) now opens notifications, favourites, bookmarks and private conversations from the left menu. You can mark conversations as read.
 - The same menu opens the local and federated timelines and trending posts. Expand Lists or Followed hashtags to open a feed. The menu shows up to 20 followed hashtags.
 - In Left Shark you can reply to posts, edit your own posts, upload media with descriptions, create and vote in polls, and follow hashtags. The composer uses your server’s limits for posts, attachments and polls.
@@ -19,12 +19,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - You can try upcoming releases in the [canary preview](https://matthewdeanmartin.github.io/old_mastodon/canary/).
 
 ### Changed
-
 - The version picker and comparison page now group the interfaces by appearance and name the three oldest designs Left Shark, Blue Classic and Purple Classic. [Release families](spec/RELEASE_FAMILIES.md)
 - Left Shark’s light theme uses a pale Glacier version of the original marble background.
 
 ### Fixed
-
 - Blue Classic and Purple Classic announce posting and editing results to screen readers and respect reduced-motion preferences when playing animated GIFs.
 - Left Shark respects your server’s content filters and keeps post text and media behind content warnings until you open them.
 - Quoted posts in Blue Classic and Purple Classic are easier to read in dark mode, including author names, links and timestamps.
@@ -32,7 +30,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Signing out signs that account out of other Old Mastodon tabs on the same site. Tabs using another account stay signed in.
 
 ### Removed
-
 - The standalone v1 (Mastodon 1.6), v2 (2.9) and v4.3 clients have been retired. Existing links, bookmarks and installed apps for v1 and v2 open v3. Those for v4.3 open v4.7. Your layout choice and links to individual posts carry over.
 
 ## [0.4.0] - 2026-12-05

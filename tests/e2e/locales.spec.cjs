@@ -65,7 +65,7 @@ for(const version of Object.keys(counts)) {
     await login(page,version);await home(page,version,'ru');
     await page.route('**/locales/ru.js',route=>route.abort());
     await page.reload();await home(page,version,'en');
-    await expect(page.getByRole('status')).toContainText("That language couldn't be loaded");
+    await expect(page.getByRole('status').filter({hasText:"That language couldn't be loaded"})).toBeVisible();
     await page.unroute('**/locales/ru.js');
     await page.getByRole('button',{name:'Try again',exact:true}).first().click();await home(page,version,'ru');
   });

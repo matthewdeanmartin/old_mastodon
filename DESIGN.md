@@ -34,8 +34,8 @@ arrived in 2025, but v3 is from 2022. We add a feature like that to an older
 version only if we can build it from that version's own parts.
 
 A quote post in v3 is drawn with v3's own post card, v3's icons and v3's
-colors. A setting for who can quote you appears in v3's composer, in the same
-kind of dropdown v3 already uses for post privacy. Someone who used v3 in 2022
+colors. A quotation-mark button beside post privacy opens v3's own dialog
+for choosing who can quote a post. Someone who used v3 in 2022
 should feel that the feature had always been there.
 
 We don't paste a newer design into an older version, and we don't add an

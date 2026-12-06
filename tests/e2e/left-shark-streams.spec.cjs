@@ -35,8 +35,9 @@ test('notifications show individual events, link the actor and respect notificat
   await page.locator('.dashboard__sidebar').getByRole('link', { name: 'Notifications' }).click();
   await expect(page.getByRole('heading', { name: 'Notifications' })).toBeFocused();
   const stream = page.getByRole('region', { name: 'Notifications' });
-  await expect(stream).toContainText(/Bob Example favou?rited your post/);
-  await expect(stream.getByRole('link', { name: 'Bob Example', exact: true })).toHaveAttribute('href', '#/@bob');
+  const event = stream.locator('.entry').filter({ hasText: 'Harbour log' });
+  await expect(event).toContainText(/Bob Example favou?rited your post/);
+  await expect(event.getByRole('link', { name: 'Bob Example', exact: true })).toHaveAttribute('href', '#/@bob');
   await expect(stream).toContainText('Harbour log');
   const calls = [];
   await page.route(origin + '/api/v1/notifications?*', async route => {

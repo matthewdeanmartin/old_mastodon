@@ -23,12 +23,13 @@ async function status(request, id) {
 }
 
 test('original reply, CW, privacy and keyboard submission reach the server', async ({page,request}) => {
-  const parent = await post(request,'Reply parent '+Date.now());
+  const parentText = 'Reply parent '+Date.now();
+  const parent = await post(request,parentText);
   expect(BigInt(parent.id)).toBeGreaterThan(BigInt(Number.MAX_SAFE_INTEGER));
   await login(page);
-  const row = page.locator('.status').filter({hasText:'Reply parent'}).first();
+  const row = page.locator('.status').filter({hasText:parentText}).first();
   await row.getByRole('button',{name:'Reply',exact:true}).click();
-  await expect(page.locator('.reply-indicator')).toBeVisible();
+  await expect(page.locator('.reply-indicator').filter({hasText:parentText})).toBeVisible();
   await page.getByRole('button',{name:'Add content warning'}).click();
   await page.getByPlaceholder('Write your warning here').fill('Plot details');
   await page.getByRole('button',{name:'Change post privacy'}).click();
@@ -46,7 +47,7 @@ test('original reply, CW, privacy and keyboard submission reach the server', asy
   await expect(page.locator('.detailed-status')).toContainText('Plot details');
   await page.locator('.detailed-status').getByRole('button',{name:/show more/i}).click();
   await expect(page.locator('.detailed-status')).toContainText(text);
-  await expect(page.locator('.column').filter({has:page.locator('.detailed-status')}).locator('.status').filter({hasText:'Reply parent'})).toBeVisible();
+  await expect(page.locator('.column').filter({has:page.locator('.detailed-status')}).locator('.status').filter({hasText:parentText})).toBeVisible();
 });
 
 test('original timeline pagination loads older statuses with exact string IDs', async ({page,request}) => {
@@ -88,7 +89,7 @@ test('search opens original profile and follow, mute and block controls work', a
   const results = await (await searchResponse).json();
   const alice = results.accounts.find(a=>a.username==='alice');
   expect(alice).toBeTruthy();
-  await page.locator('.search-results').getByRole('link').filter({hasText:'Alice Example'}).click();
+  await page.locator('.search-results a.account__display-name').filter({hasText:'Alice Example'}).click();
   await expect(page.locator('.account__header')).toContainText('@alice');
   const relationship = async () => (await (await request.get(`${origin}/api/v1/accounts/relationships?id[]=${alice.id}`,{headers})).json())[0];
   await page.locator('.account__header').getByRole('button',{name:'Follow',exact:true}).click();
@@ -122,6 +123,7 @@ test('current media upload and removal do not corrupt original composer text', a
   await expect(page.locator('.compose-form__upload-thumbnail')).toBeVisible();
   const submitted = page.waitForResponse(r=>r.url()===`${origin}/api/v1/statuses` && r.request().method()==='POST');
   await page.getByPlaceholder("What's on your mind?").press('Control+Enter');
+  await page.getByRole('dialog').getByRole('button',{name:'Post anyway'}).click();
   const item = await (await submitted).json();
   expect(item.media_attachments).toHaveLength(1);
   expect((await status(request,item.id)).content).toContain(text);

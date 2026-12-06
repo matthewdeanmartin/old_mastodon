@@ -167,7 +167,7 @@ test('@smoke v0 edits the profile from its 2016 settings page', async ({ page, r
   await page.getByLabel('Display name').fill(name);
   await page.getByLabel('Note').fill('Edited from the 2016 settings page.');
   await page.getByRole('button', { name: 'Save changes' }).click();
-  await expect(page.getByRole('status')).toHaveText('Changes saved.');
+  await expect(page.locator('form.edit_account').getByRole('status')).toHaveText('Changes saved.');
   await expect(page.locator('.dashboard__current-user__display-name')).toHaveText(name);
   const me = await (await request.get(`${origin}/api/v1/accounts/verify_credentials`, { headers: { Authorization: 'Bearer mock_token' } })).json();
   expect(me.display_name).toBe(name);

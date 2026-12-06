@@ -40,19 +40,30 @@ html, body, #app { height:100%; }
 
 @import '../../site/sign-in-controls';
 
-.compose-form .classic-quote-policy {
-  display: block;
-  padding: 4px 0;
-  font-size: 13px;
+.classic-quote-card,
+.compose-form .classic-quote-preview {
+  background: $ui-base-color;
+  color: $primary-text-color;
+  border: 1px solid $dark-text-color;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
 
-  select {
-    font: inherit;
-    color: $primary-text-color;
-    background: $ui-base-color;
-    border: 1px solid $ui-primary-color;
-    border-radius: 4px;
-    padding: 2px 4px;
-  }
+.classic-quote-card {
+  .status__relative-time, .status__display-name, .status-card__host { color: $secondary-text-color; }
+  .status__content a.unhandled-link { color: $secondary-text-color; text-decoration: underline; }
+}
+
+.compose-form .classic-quote-preview {
+  .reply-indicator__content { color: inherit; }
+  .reply-indicator__content a, .text-icon-button { color: $secondary-text-color; }
+}
+
+.classic-quote-policy {
+  text-align: start;
+
+  legend { font-weight: 500; margin-bottom: 12px; }
+  label { display: block; padding: 4px 0; cursor: pointer; }
 }
 
 .account-timeline__header .classic-profile-context {

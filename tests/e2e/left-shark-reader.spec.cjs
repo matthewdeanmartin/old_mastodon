@@ -15,7 +15,7 @@ test('Left Shark reads an accepted quote behind its warning and withholds revoke
     { ...parent, id: '43', quote: { state: 'revoked', quoted_status: { ...target, content: '<p>Revoked body</p>' } } },
   ] }));
   await page.goto('v0/');
-  await expect(page.getByText('Ending')).toBeVisible();
+  await expect(page.getByText('Ending', { exact: true })).toBeVisible();
   await expect(page.getByText('Quoted text')).toHaveCount(0);
   await page.getByRole('button', { name: 'Show more' }).click();
   await expect(page.locator('blockquote')).toContainText('Quoted text');

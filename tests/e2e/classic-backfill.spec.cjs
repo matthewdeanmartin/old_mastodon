@@ -1,4 +1,5 @@
 const { test, expect } = require('@playwright/test');
+const axe = require('axe-core');
 const origin = 'http://127.0.0.1:3199';
 const headers = { Authorization: 'Bearer mock_token' };
 
@@ -12,7 +13,7 @@ async function signIn(page, version) {
 
 for (const version of ['v3', 'v4']) {
   test(version + ' publishes a quote, opens its original card and revokes it', async ({ page, request }) => {
-    const original = await (await request.post(origin + '/api/v1/statuses', { headers, form: { status: 'Quoted original ' + version } })).json();
+    const original = await (await request.post(origin + '/api/v1/statuses', { headers, form: { status: 'Quoted original ' + version + ' https://example.org/post' } })).json();
     await signIn(page, version);
     await page.goto(version + '/#/@testuser/' + original.id);
     await expect(page.locator('.detailed-status')).toContainText('Quoted original');
@@ -20,7 +21,16 @@ for (const version of ['v3', 'v4']) {
     await page.getByRole('button', { name: 'Quote', exact: true }).click();
     const composer = page.getByPlaceholder("What's on your mind?");
     await composer.fill('Quote comment ' + version);
-    await page.getByLabel('Who can quote').selectOption('followers');
+    const policy = page.locator('.compose-form__buttons').getByRole('button', { name: /Who can quote/ });
+    await policy.click();
+    const dialog = page.getByRole('dialog');
+    await dialog.getByRole('radio', { name: 'Followers only' }).check();
+    await dialog.getByRole('button', { name: 'Cancel' }).click();
+    await policy.click();
+    await expect(dialog.getByRole('radio', { name: 'Followers only' })).not.toBeChecked();
+    await dialog.getByRole('radio', { name: 'Followers only' }).check();
+    await dialog.getByRole('button', { name: 'Save', exact: true }).click();
+    await expect(policy).toHaveAccessibleName(/Followers only/);
     const response = page.waitForResponse(r => r.url() === origin + '/api/v1/statuses' && r.request().method() === 'POST');
     await composer.press('Control+Enter');
     const sent = await response;
@@ -29,6 +39,17 @@ for (const version of ['v3', 'v4']) {
     await page.goto(version + '/#/@testuser/' + comment.id);
     const card = page.locator('.detailed-status blockquote');
     await expect(card).toContainText('Quoted original');
+    for (const theme of ['dark', 'light']) {
+      await page.evaluate(theme => window.oldMastodonAppearance.set(theme), theme);
+      await page.reload();
+      await expect(card).toContainText('Quoted original');
+      await page.evaluate(axe.source);
+      const contrast = await card.evaluate(async node => {
+        const result = await window.axe.run(node, { runOnly: ['color-contrast'] });
+        return result.violations.flatMap(issue => issue.nodes.map(node => [node.target, node.failureSummary]));
+      });
+      expect(contrast, theme + ' quoted post').toEqual([]);
+    }
     await page.locator('.detailed-status__wrapper > .detailed-status__action-bar').getByRole('button', { name: 'More', exact: true }).click();
     await page.getByRole('button', { name: /Remove my post from/ }).click();
     await page.getByRole('dialog').getByRole('button', { name: 'Remove post', exact: true }).click();

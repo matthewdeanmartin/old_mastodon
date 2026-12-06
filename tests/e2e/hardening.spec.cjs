@@ -46,7 +46,7 @@ for(const version of ['v3','v4']) {
       await draft.press('Control+Enter');
       await failed;
       await expect(draft).toHaveValue(text);
-      await expect(page.locator('.notification-bar')).toContainText('asked us to slow down');
+      await expect(page.locator('.notification-bar')).toContainText(['asked us to slow down']);
       await page.clock.fastForward(59000);
       await draft.press('Control+Enter');
       await expect(draft).toHaveValue(text);

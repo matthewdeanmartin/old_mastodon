@@ -23,7 +23,7 @@ function QuoteCard({ id, available, quote, nested, contextType }) {
   }
   if (nested && id) return <Link className='status__relative-time' to={'/statuses/' + id}>{t('old_mastodon.quote.open')}</Link>;
   if (!available) return <p className='status__content__text'>{t('old_mastodon.quote.unavailable')}</p>;
-  return <blockquote className='reply-indicator' aria-label={t('old_mastodon.quote.label')}>
+  return <blockquote className='classic-quote-card' aria-label={t('old_mastodon.quote.label')}>
     <Bundle fetchComponent={loadStatus}>{Status => <Status id={id} contextType={contextType} insideQuote muted />}</Bundle>
   </blockquote>;
 }

@@ -1,1 +1,0 @@
-import{b as n}from"./chunk-AHUDOQ75.js";import{a as o}from"./chunk-AIBCADE4.js";function r(e){let s=JSON.parse(sessionStorage.getItem("old-mastodon:v4.3:session"));return new URL(e==="/about/more"?"/about":e,s.origin).href}o(r,"instanceUrl");var i=o(()=>n("old_mastodon.server_link.hint"),"serverHint");export{r as a,i as b};

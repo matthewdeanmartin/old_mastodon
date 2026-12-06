@@ -1,1 +1,0 @@
-import{a as n}from"./chunk-ENO6GVCR.js";import{d as i}from"./chunk-L532XSFN.js";import{a as o,g as e}from"./chunk-AIBCADE4.js";var p=e(n());var s=e(i()),r=o(({text:d})=>(0,s.jsx)("div",{className:"column-subheading",children:d}),"ColumnSubheading");r.propTypes={text:p.default.string.isRequired};var t=r;export{t as a};

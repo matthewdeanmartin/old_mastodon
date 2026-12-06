@@ -21,7 +21,7 @@
       "report_notification.attached_statuses",
       "trends.counter_by_accounts"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "ast": {
     "invalid": [],
@@ -155,7 +155,7 @@
       "upload_form.undo",
       "upload_form.video_description"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "bg": {
     "invalid": [],
@@ -411,7 +411,7 @@
       "upload_modal.preparing_ocr",
       "upload_progress.processing"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 85
   },
   "br": {
     "invalid": [],
@@ -453,7 +453,7 @@
       "report_notification.categories.spam",
       "search_popout.tips.hashtag"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "cy": {
     "invalid": [],
@@ -499,7 +499,7 @@
       "subscribed_languages.target",
       "trends.counter_by_accounts"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "da": {
     "invalid": [],
@@ -520,7 +520,7 @@
       "search_results.hashtags",
       "status.reblog"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "de": {
     "invalid": [],
@@ -541,7 +541,7 @@
       "units.short.million",
       "units.short.thousand"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "el": {
     "invalid": [],
@@ -652,7 +652,7 @@
       "subscribed_languages.lead",
       "subscribed_languages.target"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "en": {
     "invalid": [],
@@ -691,7 +691,7 @@
       "status.report",
       "tabs_bar.local_timeline"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "es-AR": {
     "invalid": [],
@@ -710,7 +710,7 @@
       "report_notification.categories.spam",
       "tabs_bar.local_timeline"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "es-MX": {
     "invalid": [
@@ -737,7 +737,7 @@
       "status.mention",
       "status.report"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "et": {
     "invalid": [],
@@ -987,7 +987,7 @@
       "upload_modal.preparing_ocr",
       "upload_progress.processing"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "eu": {
     "invalid": [],
@@ -1012,7 +1012,7 @@
       "units.short.million",
       "units.short.thousand"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "fa": {
     "invalid": [],
@@ -1050,7 +1050,7 @@
       "search.search_or_paste",
       "subscribed_languages.lead"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "fi": {
     "invalid": [],
@@ -1060,7 +1060,7 @@
       "bundle_column_error.routing.title",
       "compose_form.publish_loud"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "fil": {
     "invalid": [],
@@ -1423,7 +1423,7 @@
       "video.play",
       "video.unmute"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 85
   },
   "fo": {
     "invalid": [],
@@ -1460,7 +1460,7 @@
       "units.short.thousand",
       "video.pause"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "fr-CA": {
     "invalid": [],
@@ -1489,7 +1489,7 @@
       "tabs_bar.notifications",
       "video.pause"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "fy": {
     "invalid": [],
@@ -1662,7 +1662,7 @@
       "upload_modal.preview_label",
       "video.exit_fullscreen"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "gd": {
     "invalid": [],
@@ -1679,7 +1679,7 @@
       "units.short.million",
       "units.short.thousand"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "gl": {
     "invalid": [],
@@ -1699,7 +1699,7 @@
       "units.short.million",
       "units.short.thousand"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "he": {
     "invalid": [
@@ -2029,7 +2029,7 @@
       "video.play",
       "video.unmute"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 85
   },
   "hr": {
     "invalid": [],
@@ -2049,7 +2049,7 @@
       "units.short.million",
       "units.short.thousand"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "hy": {
     "invalid": [],
@@ -2080,7 +2080,7 @@
       "status.edit",
       "status.reblog"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 85
   },
   "ie": {
     "invalid": [],
@@ -2112,7 +2112,7 @@
       "units.short.million",
       "units.short.thousand"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "it": {
     "invalid": [],
@@ -2140,7 +2140,7 @@
       "units.short.million",
       "units.short.thousand"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "ja": {
     "invalid": [],
@@ -2161,7 +2161,7 @@
       "units.short.million",
       "units.short.thousand"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "ka": {
     "invalid": [],
@@ -2216,7 +2216,7 @@
       "units.short.billion",
       "units.short.thousand"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "ku": {
     "invalid": [],
@@ -2548,7 +2548,7 @@
       "upload_progress.processing",
       "video.unmute"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 85
   },
   "mr": {
     "invalid": [],
@@ -3076,7 +3076,7 @@
       "video.play",
       "video.unmute"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 85
   },
   "ms": {
     "invalid": [],
@@ -3296,7 +3296,7 @@
       "upload_modal.applying",
       "upload_progress.processing"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 85
   },
   "my": {
     "invalid": [],
@@ -3877,7 +3877,7 @@
       "video.play",
       "video.unmute"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 85
   },
   "nan-TW": {
     "invalid": [],
@@ -3912,7 +3912,7 @@
       "search_popout.tips.hashtag",
       "search_results.hashtags"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "nn": {
     "invalid": [],
@@ -3923,7 +3923,7 @@
       "compose_form.publish_loud",
       "video.pause"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "no": {
     "invalid": [],
@@ -4513,7 +4513,7 @@
       "video.play",
       "video.unmute"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 85
   },
   "pl": {
     "invalid": [],
@@ -4533,7 +4533,7 @@
       "report_notification.attached_statuses",
       "report_notification.categories.spam"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "pt-BR": {
     "invalid": [],
@@ -4553,7 +4553,7 @@
       "search_popout.tips.hashtag",
       "search_results.hashtags"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "pt-PT": {
     "invalid": [],
@@ -4584,7 +4584,7 @@
       "time_remaining.seconds",
       "units.short.million"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "ro": {
     "invalid": [],
@@ -4631,7 +4631,7 @@
       "status.report",
       "status.translated_from_with"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "ry": {
     "invalid": [],
@@ -4689,7 +4689,7 @@
       "search_popout.tips.hashtag",
       "units.short.thousand"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "sr": {
     "invalid": [],
@@ -4727,7 +4727,7 @@
       "units.short.million",
       "units.short.thousand"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "szl": {
     "invalid": [],
@@ -4965,7 +4965,7 @@
       "upload_modal.preparing_ocr",
       "upload_progress.processing"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 85
   },
   "tai": {
     "invalid": [],
@@ -5304,7 +5304,7 @@
       "upload_progress.processing",
       "video.download"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 85
   },
   "th": {
     "invalid": [],
@@ -5313,7 +5313,7 @@
       "bundle_column_error.routing.title",
       "compose_form.publish_loud"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "tok": {
     "invalid": [],
@@ -5330,7 +5330,7 @@
       "compose_form.publish_loud",
       "units.short.million"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "tt": {
     "invalid": [],
@@ -5353,7 +5353,7 @@
       "report_notification.attached_statuses",
       "status.edited_x_times"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "ur": {
     "invalid": [],
@@ -5760,7 +5760,7 @@
       "video.play",
       "video.unmute"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 85
   },
   "uz": {
     "invalid": [],
@@ -5787,7 +5787,7 @@
       "units.short.thousand",
       "upload_modal.description_placeholder"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "zgh": {
     "invalid": [],
@@ -5809,7 +5809,7 @@
       "media_gallery.toggle_visible",
       "trends.counter_by_accounts"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   },
   "zh-HK": {
     "invalid": [],
@@ -5913,7 +5913,7 @@
       "upload_modal.applying",
       "upload_progress.processing"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 85
   },
   "zh-TW": {
     "invalid": [],
@@ -5928,6 +5928,6 @@
       "units.short.million",
       "units.short.thousand"
     ],
-    "adapterTranslated": 84
+    "adapterTranslated": 87
   }
 }

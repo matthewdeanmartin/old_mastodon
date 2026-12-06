@@ -1,1 +1,0 @@
-import{a as t}from"./chunk-AIBCADE4.js";var r=t(e=>{switch(e){case"home":case"notifications":case"public":case"thread":case"account":return e;case"detailed":return"thread";case"bookmarks":case"favourites":return"home";default:return e.includes("list:")?"home":"public"}},"toServerSideType");export{r as a};

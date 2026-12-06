@@ -90,5 +90,21 @@
   "old_mastodon.reader.open_media": "to open media",
   "old_mastodon.poll.hours": "{number, plural, one {# hour} other {# hours}}",
   "old_mastodon.poll.days": "{number, plural, one {# day} other {# days}}",
-  "old_mastodon.poll.minutes": "{number, plural, one {# minute} other {# minutes}}"
+  "old_mastodon.poll.minutes": "{number, plural, one {# minute} other {# minutes}}",
+  "old_mastodon.stream.notifications": "सूचना",
+  "old_mastodon.stream.empty_bookmarks": "You don't have any bookmarked toots yet. When you bookmark one, it will show up here.",
+  "old_mastodon.stream.reblog": "{name} boosted your status",
+  "old_mastodon.keys.heading": "Keyboard Shortcuts",
+  "old_mastodon.keys.legend": "to display this legend",
+  "old_mastodon.keys.unfocus": "to un-focus compose textarea/search",
+  "old_mastodon.keys.compose": "to focus the compose textarea",
+  "old_mastodon.keys.close": "बंद करा",
+  "old_mastodon.keys.up": "to move up in the list",
+  "old_mastodon.keys.down": "to move down in the list",
+  "old_mastodon.keys.enter": "to open status",
+  "old_mastodon.keys.home": "to open home timeline",
+  "old_mastodon.keys.notifications": "to open notifications column",
+  "old_mastodon.stream.lists": "याद्या",
+  "old_mastodon.stream.empty_list": "There is nothing in this list yet. When members of this list post new statuses, they will appear here.",
+  "old_mastodon.stream.empty_trending": "No toots here!"
 }

@@ -22,6 +22,7 @@ export async function buildV0(adapterLanguages) {
   writeFileSync(resolve(out, 'styles/style.css'), css);
   cpSync(resolve(app, 'frontend/assets/images'), resolve(out, 'images'), { recursive: true });
   cpSync(resolve(app, 'background-1600.webp'), resolve(out, 'images/background-1600.webp'));
+  cpSync(resolve(app, 'background-glacier.webp'), resolve(out, 'images/background-glacier.webp'));
   mkdirSync(resolve(out, 'locales'), { recursive: true });
   for (const code of adapterLanguages) {
     cpSync(resolve('apps/adapter-i18n/messages', code + '.json'), resolve(out, 'locales', code + '.json'));

@@ -125,7 +125,7 @@ releases from one family would differ only in small details. See
 
 | Version | Release family | Mastodon release | What it looks like |
 |---|---|---|---|
-| v0 | **Left Shark** (0.x server pages) | 0.1 (Aug 2016), reconstructed | Before the React app: the original server-rendered dashboard, profiles and post pages, rebuilt as a browser app from their own templates and stylesheet. It supports reading quotes, creating and voting on polls, following hashtags, boosts and favourites, and its original Edit profile page; authorized apps and password changes open on your server, as the API can't do them. |
+| v0 | **Left Shark** (0.x server pages) | 0.1 (Aug 2016), reconstructed | Before the React app: the original server-rendered dashboard, profiles and post pages, rebuilt as a browser app from their own templates and stylesheet. The left menu opens notifications, bookmarks, favorites, private conversations, local and federated timelines, and trending posts. Lists and followed hashtags expand there too. You can reply, quote, bookmark or edit a post from its own page, publish media with descriptions, vote in polls and follow hashtags. It retains its original Edit profile page; authorized apps and password changes open on your server, as the API can't do them. |
 | v3 | **Blue Classic** (1.0–3.5) | 3.5.19 (2022) | The classic dark multi-column deck with its blue buttons, as it looked from 2017 to 2022. Single-column mode, Explore, bookmarks, lists, the profile directory and the audio player. |
 | v4 | **Purple Classic** (4.0–4.2) | 4.0.15 (2022) | The same deck after Mastodon 4.0: purple buttons, the new logo, a navigation panel in single-column mode, a filters UI and post editing. |
 | v4.7 | Redesign (4.3–4.7) | 4.7.7 (2026) | Mastodon's 2024 redesign: new icons, a reworked compose box and navigation. The last 4.x, with quote posts, collections, a Featured tab on profiles and alt-text reminders. |
@@ -133,7 +133,8 @@ releases from one family would differ only in small details. See
 
 Each one is a separate copy of that release's frontend source, not one interface
 adapted to different server APIs. v0 is rebuilt from Mastodon 0.1's
-server-rendered pages.
+server-rendered pages. For a look at the interface that followed those pages,
+Eugen Rochko included an October 2016 demo in [Mastodon’s two-year retrospective](https://blog.joinmastodon.org/2018/10/mastodons-2-year-anniversary/).
 
 Earlier copies of Old Mastodon also offered v1 (1.6), v2 (2.9) and v4.3. Their
 addresses still work and open v3, v3 and v4.7, the versions from the same

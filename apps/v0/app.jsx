@@ -8,14 +8,16 @@ import { HashRouter, Link, Navigate, Route, Routes, useLocation, useNavigate, us
 import { api, clean, displayName, entryClasses, plainText, properStatus, relativeTime, session } from './api';
 import { instanceUrl } from './navigation';
 import { logout } from './session';
-import { t } from '../adapter-i18n/intl.mjs';
+import { t, tParts } from '../adapter-i18n/intl.mjs';
 import { quoteView } from '../adapter-backfill/quotes.mjs';
 import { withoutInlineQuote } from '../adapter-backfill/quote-import.mjs';
 import { Composer, ComposeProvider, PostActions } from './composer';
 import { Poll } from './poll';
+import KeyboardHelp from './keyboard-help';
 
 const accountPath = account => `/@${account.acct}`;
 const statusPath = status => `/@${status.account.acct}/${status.id}`;
+const streamLabel = key => t('old_mastodon.stream.' + key);
 const signedIn = () => !!session()?.token;
 
 // Where a link inside a post or bio leads in this app, if anywhere: hashtags
@@ -70,10 +72,18 @@ const VersionLinks = () => (
   <span className="pages-version-links">
     Old Mastodon: <a href="../settings/?from=v0">{t('old_mastodon.settings.title')}</a>
     {' · '}<a href="../">{t('old_mastodon.footer.other_versions')}</a>
+    {' · '}<KeyboardHelp />
   </span>
 );
 
 const domain = () => new URL(session().origin).host;
+
+function Avatar({ account, className }) {
+  return <picture>
+    {account.avatar_static && <source media="(prefers-reduced-motion: reduce)" srcSet={account.avatar_static} />}
+    <img src={account.avatar} alt="" className={className} />
+  </picture>;
+}
 
 // app/views/layouts/public.html.haml. In 2016 these public pages had no
 // navigation (you went home with the browser); this app adds one link back.
@@ -82,8 +92,8 @@ const PublicLayout = ({ children }) => (
     <div className="container">
       <div className="pages-public-nav">
         {signedIn()
-          ? <Link to="/"><i className="fa fa-chevron-left" /> Home</Link>
-          : <a href={`${location.pathname}?sign_in`}><i className="fa fa-sign-in" /> {t('old_mastodon.sign_in.submit')}</a>}
+          ? <Link to="/"><i className="fa fa-chevron-left" aria-hidden="true" /> Home</Link>
+          : <a href={`${location.pathname}?sign_in`}><i className="fa fa-sign-in" aria-hidden="true" /> {t('old_mastodon.sign_in.submit')}</a>}
       </div>
       {children}
     </div>
@@ -95,8 +105,36 @@ const PublicLayout = ({ children }) => (
   </>
 );
 
+const streamIcons = {
+  notifications: 'bell', bookmarks: 'bookmark', favourites: 'star', conversations: 'envelope',
+  local: 'users', federated: 'globe', trending: 'line-chart',
+};
+
+function SidebarLinks({ lists, selected }) {
+  const [attempt, setAttempt] = useState(0);
+  const state = useLoad(() => api(lists ? '/api/v1/lists' : '/api/v1/followed_tags?limit=20'), attempt);
+  if (state.error) return <div role="alert">{state.error} <button onClick={() => setAttempt(n => n + 1)}>{t('old_mastodon.requests.retry')}</button></div>;
+  if (!state.value) return <span role="status">{t('old_mastodon.loading')}</span>;
+  const items = lists ? state.value.data : state.value.data.slice(0, 20);
+  if (!items.length) return <span role="status">{streamLabel(lists ? 'empty_lists' : 'empty_tags')}</span>;
+  return <ul>{items.map(item => lists ?
+    <li key={item.id} className={selected === item.id ? 'active' : ''}><Link to={'/lists/' + encodeURIComponent(item.id)}
+      aria-current={selected === item.id ? 'page' : undefined}>{item.title}</Link></li> :
+    <li key={item.name}><Link to={'/tags/' + encodeURIComponent(item.name)}>#{item.name}</Link></li>)}</ul>;
+}
+
+function SidebarDirectory({ lists, selected }) {
+  const [expanded, setExpanded] = useState(!!selected);
+  return <li className="shark-followed-tags">
+    <button type="button" aria-expanded={expanded} onClick={() => setExpanded(!expanded)}>
+      <i className={'fa fa-' + (lists ? 'list' : 'hashtag')} aria-hidden="true" /> {streamLabel(lists ? 'lists' : 'tags')}
+    </button>
+    {expanded && <SidebarLinks lists={lists} selected={selected} />}
+  </li>;
+}
+
 // app/views/layouts/dashboard.html.haml
-function DashboardLayout({ me, title = 'Mastodon', active = 'home', children, raw }) {
+function DashboardLayout({ me, title = 'Mastodon', active = 'home', children, raw, headingRef, listId }) {
   return (
     <>
       <div className="dashboard-wrapper">
@@ -104,26 +142,33 @@ function DashboardLayout({ me, title = 'Mastodon', active = 'home', children, ra
           <div className="dashboard__top-bar alternate">&nbsp;</div>
           <div className="dashboard__current-user">
             <Link to={accountPath(me)}>
-              <img src={me.avatar} alt="" className="dashboard__current-user__avatar" />
+              <Avatar account={me} className="dashboard__current-user__avatar" />
               <strong className="dashboard__current-user__display-name">{displayName(me)}</strong>
               <span className="dashboard__current-user__username">@{me.username}</span>
             </Link>
           </div>
           <ul>
-            <li className={active === 'home' ? 'active' : ''}><Link to="/"><i className="fa fa-home" /> Home</Link></li>
-            <li><a href={instanceUrl('/oauth/authorized_applications')} title={t('old_mastodon.server_link.hint')}><i className="fa fa-shield" /> Authorized apps</a></li>
-            <li className={active === 'settings' ? 'active' : ''}><Link to="/settings"><i className="fa fa-user" /> Edit profile</Link></li>
+            <li className={active === 'home' ? 'active' : ''}><Link to="/"><i className="fa fa-home" aria-hidden="true" /> Home</Link></li>
+            {Object.keys(streamIcons).map(kind => <li key={kind} className={active === kind ? 'active' : ''}>
+              <Link to={'/' + kind} aria-current={active === kind ? 'page' : undefined}>
+                <i className={'fa fa-' + streamIcons[kind]} aria-hidden="true" /> {streamLabel(kind)}
+              </Link>
+            </li>)}
+            <SidebarDirectory lists selected={listId} />
+            <SidebarDirectory />
+            <li><a href={instanceUrl('/oauth/authorized_applications')} title={t('old_mastodon.server_link.hint')}><i className="fa fa-shield" aria-hidden="true" /> Authorized apps</a></li>
+            <li className={active === 'settings' ? 'active' : ''}><Link to="/settings"><i className="fa fa-user" aria-hidden="true" /> Edit profile</Link></li>
           </ul>
         </div>
         <div className="dashboard__content">
           <div className="dashboard__top-bar">
-            {title}
+            <span role="heading" aria-level="1" tabIndex={-1} ref={headingRef}>{title}</span>
             <ul>
-              <li><a href={instanceUrl('/auth/edit')} title="Change password"><i className="fa fa-gear" /></a></li>
-              <li><a href="#" title="Sign out" onClick={event => { event.preventDefault(); logout(); }}><i className="fa fa-sign-out" /></a></li>
+              <li><a href={instanceUrl('/auth/edit')} title="Change password" aria-label="Change password"><i className="fa fa-gear" aria-hidden="true" /></a></li>
+              <li><a href="#" title="Sign out" aria-label="Sign out" onClick={event => { event.preventDefault(); logout(); }}><i className="fa fa-sign-out" aria-hidden="true" /></a></li>
             </ul>
           </div>
-          <div className="dashboard__content__content">{children}</div>
+          {children && <div className="dashboard__content__content">{children}</div>}
           {raw}
         </div>
       </div>
@@ -139,19 +184,27 @@ function DashboardLayout({ me, title = 'Mastodon', active = 'home', children, ra
 function Counter({ status, kind, onChange }) {
   const active = kind === 'reblog' ? status.reblogged : status.favourited;
   const count = kind === 'reblog' ? status.reblogs_count : status.favourites_count;
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState('');
   const toggle = async () => {
+    if (busy) return;
     if (!signedIn()) { location.assign(`${location.pathname}?sign_in`); return; }
     const action = kind === 'reblog' ? (active ? 'unreblog' : 'reblog') : (active ? 'unfavourite' : 'favourite');
-    const { data } = await api(`/api/v1/statuses/${status.id}/${action}`, { method: 'POST' });
-    onChange(data.reblog && kind === 'reblog' ? data.reblog : data);
+    setBusy(true);
+    setError('');
+    try {
+      const { data } = await api(`/api/v1/statuses/${status.id}/${action}`, { method: 'POST' });
+      onChange(data.reblog && kind === 'reblog' ? data.reblog : data);
+    } catch (failure) { setError(failure.message); }
+    finally { setBusy(false); }
   };
   const label = kind === 'reblog' ? (active ? 'Undo boost' : 'Boost') : (active ? 'Remove favourite' : 'Favourite');
   return (
-    <div className={`counter-btn ${active ? (kind === 'reblog' ? 'reblogged' : 'favourited') : ''}`} role="button" tabIndex={0} aria-label={label} title={label}
-      onClick={toggle} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); toggle(); } }}>
-      <i className={`fa fa-${kind === 'reblog' ? 'retweet' : 'star'}`} />
+    <><button type="button" className={`counter-btn ${active ? (kind === 'reblog' ? 'reblogged' : 'favourited') : ''}`}
+      aria-label={label} aria-pressed={!!active} aria-disabled={busy} title={label} onClick={toggle}>
+      <i className={`fa fa-${kind === 'reblog' ? 'retweet' : 'star'}`} aria-hidden="true" />
       <span className="counter-number">{count}</span>
-    </div>
+    </button>{error && <span role="alert">{error}</span>}</>
   );
 }
 
@@ -186,7 +239,7 @@ function Quote({ quote, context, nested }) {
   return <p className="content">{t(message.id || 'old_mastodon.quote.unavailable', message.values)}</p>;
 }
 
-function StatusEntry({ status: initial, context, nested, ...position }) {
+function StatusEntry({ status: initial, context, nested, notice, onUnbookmark, onUnfavourite, ...position }) {
   const [change, setChange] = useState(null);
   const status = change?.initial === initial ? change.status : initial;
   const proper = properStatus(status);
@@ -204,13 +257,14 @@ function StatusEntry({ status: initial, context, nested, ...position }) {
   const update = changed => setChange({ initial, status: status.reblog ? { ...status, reblog: { ...status.reblog, ...changed } } : { ...status, ...changed } });
   return (
     <div className={entryClasses(status, position)}>
+      {notice && <div className="pre-header">{notice}</div>}
       {status.reblog && (
         <div className="pre-header">
-          <i className="fa fa-retweet" /> Shared by <Link to={accountPath(status.account)} className="name">{displayName(status.account)}</Link>
+          <i className="fa fa-retweet" aria-hidden="true" /> Shared by <Link to={accountPath(status.account)} className="name">{displayName(status.account)}</Link>
         </div>
       )}
       <div className="entry__container">
-        <div className="avatar"><img src={proper.account.avatar} alt="" /></div>
+        <div className="avatar"><Avatar account={proper.account} /></div>
         <div className="entry__container__container">
           <div className="header">
             <div className="header__left">
@@ -220,7 +274,10 @@ function StatusEntry({ status: initial, context, nested, ...position }) {
             </div>
             <div className="header__right">
               <Counter status={proper} kind="reblog" onChange={update} />
-              <Counter status={proper} kind="favourite" onChange={update} />
+              <Counter status={proper} kind="favourite" onChange={changed => {
+                update(changed);
+                if (!changed.favourited) onUnfavourite?.();
+              }} />
             </div>
           </div>
           {proper.spoiler_text && <p className="content"><strong>{proper.spoiler_text}</strong>{' '}
@@ -234,6 +291,8 @@ function StatusEntry({ status: initial, context, nested, ...position }) {
             {proper.poll && <Poll key={proper.poll.id} poll={proper.poll} />}
             {proper.quote && <Quote quote={proper.quote} context={context} nested={nested} />}
           </>}
+          {(position.center || onUnbookmark) && !nested && signedIn() && <BookmarkAction status={proper} saved={!!onUnbookmark || !!proper.bookmarked}
+            onUpdated={changed => { update(changed); if (!changed.bookmarked) onUnbookmark?.(); }} />}
           {position.center && !nested && signedIn() && <PostActions key={proper.id} status={proper} onUpdated={update} />}
         </div>
       </div>
@@ -241,15 +300,35 @@ function StatusEntry({ status: initial, context, nested, ...position }) {
   );
 }
 
+function BookmarkAction({ status, saved, onUpdated }) {
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState('');
+  async function toggle() {
+    if (busy) return;
+    setBusy(true);
+    setError('');
+    try {
+      const action = saved ? 'unbookmark' : 'bookmark';
+      const { data } = await api('/api/v1/statuses/' + encodeURIComponent(status.id) + '/' + action, { method: 'POST' });
+      onUpdated(data);
+    } catch (failure) { setError(failure.message); }
+    finally { setBusy(false); }
+  }
+  return <div className="content">
+    <button type="button" aria-pressed={saved} aria-disabled={busy} onClick={toggle}>{streamLabel(saved ? 'remove_bookmark' : 'bookmark')}</button>
+    {error && <span role="alert">{error}</span>}
+  </div>;
+}
+
 // will_paginate, as in accounts/show.html.haml ("Prev" / "Next").
-const Pagination = ({ base, maxId, next }) => (
+const Pagination = ({ base, maxId, next, parameter = 'max_id' }) => (
   <div className="pagination">
     {maxId
-      ? <a className="previous_page" href="#" onClick={event => { event.preventDefault(); history.back(); }}><i className="fa fa-chevron-left" /> Prev</a>
-      : <span className="previous_page disabled"><i className="fa fa-chevron-left" /> Prev</span>}
+      ? <a className="previous_page" href="#" onClick={event => { event.preventDefault(); history.back(); }}><i className="fa fa-chevron-left" aria-hidden="true" /> Prev</a>
+      : <span className="previous_page disabled"><i className="fa fa-chevron-left" aria-hidden="true" /> Prev</span>}
     {next
-      ? <Link className="next_page" to={`${base}?max_id=${next}`}>Next <i className="fa fa-chevron-right" /></Link>
-      : <span className="next_page disabled">Next <i className="fa fa-chevron-right" /></span>}
+      ? <Link className="next_page" to={`${base}?${parameter}=${encodeURIComponent(next)}`}>Next <i className="fa fa-chevron-right" aria-hidden="true" /></Link>
+      : <span className="next_page disabled">Next <i className="fa fa-chevron-right" aria-hidden="true" /></span>}
   </div>
 );
 
@@ -277,7 +356,7 @@ const maxIdFrom = location => new URLSearchParams(location.search).get('max_id')
 // app/views/accounts/_header.html.haml
 const AccountHeader = ({ account, active }) => (
   <div className="card" style={{ backgroundImage: `url(${account.header})` }}>
-    <div className="avatar"><img src={account.avatar} alt="" /></div>
+    <div className="avatar"><Avatar account={account} /></div>
     <h1 className="name">{displayName(account)} <small>@{account.acct}</small></h1>
     <div className="details">
       {[['posts', 'Posts', account.statuses_count, ''], ['following', 'Following', account.following_count, '/following'], ['followers', 'Followers', account.followers_count, '/followers']].map(([key, label, count, suffix]) => (
@@ -322,7 +401,7 @@ const GridCard = ({ account }) => {
   return (
     <div className="account-grid-card">
       <div className="account-grid-card__header">
-        <div className="avatar"><img src={account.avatar} alt="" /></div>
+        <div className="avatar"><Avatar account={account} /></div>
         <div className="name">
           <Link to={accountPath(account)}>
             <span className="display_name">{displayName(account)}</span>
@@ -425,6 +504,115 @@ function TagPage() {
   );
 }
 
+const notificationKeys = {
+  favourite: 'stream.favourite', reblog: 'stream.reblog', follow: 'stream.follow', follow_request: 'stream.follow_request',
+  mention: 'stream.mention', status: 'stream.status', update: 'stream.update', quote: 'notification.quote',
+  quoted_update: 'notification.quoted_update', poll: 'stream.poll', 'admin.sign_up': 'stream.admin.sign_up',
+  'admin.report': 'stream.admin.report', added_to_collection: 'stream.added_to_collection', collection_update: 'stream.collection_update',
+  moderation_warning: 'event.moderation', relationships_severance_event: 'event.relationship', annual_report: 'event.annual',
+};
+
+function NotificationEntry({ item, me }) {
+  const actor = item.account;
+  const actorLink = actor && <Link className="name" to={accountPath(actor)}>{displayName(actor)}</Link>;
+  let key = Object.hasOwn(notificationKeys, item.type) && notificationKeys[item.type];
+  if (item.type === 'poll' && item.status?.account?.id === me.id) key = 'stream.own_poll';
+  const target = item.report?.target_account;
+  const values = {
+    name: item.type === 'relationships_severance_event' ? item.event?.target_name || actorLink || '' : actorLink || '',
+    target: target ? <Link to={accountPath(target)}>{displayName(target)}</Link> : '',
+    year: String(item.annual_report?.year || new Date(item.created_at).getFullYear()),
+  };
+  const message = key ? React.Children.toArray(tParts('old_mastodon.' + key, values)) :
+    (typeof item.fallback === 'string' && item.fallback) || React.Children.toArray(tParts('old_mastodon.server_notification.summary', values));
+  const notice = <>{message}
+    {item.type === 'moderation_warning' && item.moderation_warning?.text && <p>{item.moderation_warning.text}</p>}
+  </>;
+  return item.status?.account ? <StatusEntry status={item.status} context="notifications" notice={notice} /> :
+    <div className="entry entry-follow"><div className="content">{notice}</div></div>;
+}
+
+function ConversationEntry({ item }) {
+  const [unread, setUnread] = useState(item.unread);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState('');
+  async function markRead() {
+    setBusy(true);
+    setError('');
+    try {
+      await api('/api/v1/conversations/' + encodeURIComponent(item.id) + '/read', { method: 'POST' });
+      setUnread(false);
+    } catch (failure) { setError(failure.message); }
+    finally { setBusy(false); }
+  }
+  const names = (item.accounts || []).map((account, i) => <React.Fragment key={account.id}>
+    {i > 0 && ', '}<Link className="name" to={accountPath(account)}>@{account.acct}</Link>
+  </React.Fragment>);
+  const notice = <>
+    {names.length > 0 && React.Children.toArray(tParts('old_mastodon.stream.with', { names: <>{names}</> }))}
+    {unread && <> <button type="button" disabled={busy} onClick={markRead}>{streamLabel('mark_read')}</button></>}
+    {error && <span role="alert">{error}</span>}
+  </>;
+  return item.last_status?.account ? <StatusEntry status={item.last_status} context="notifications" notice={notice} /> :
+    <div className="entry entry-follow"><div className="content">{notice}</div></div>;
+}
+
+async function fetchStream(kind, cursor, listId) {
+  if (kind === 'trending') {
+    const offset = Number(cursor) || 0;
+    const { data } = await api('/api/v1/trends/statuses?limit=21&offset=' + offset);
+    return { data: data.slice(0, 20), next: data.length > 20 ? String(offset + 20) : null };
+  }
+  const query = new URLSearchParams({ limit: '20' });
+  if (cursor) query.set('max_id', cursor);
+  if (kind === 'local') query.set('local', 'true');
+  if (kind === 'lists') {
+    const id = encodeURIComponent(listId);
+    const [list, timeline] = await Promise.all([api('/api/v1/lists/' + id), api('/api/v1/timelines/list/' + id + '?' + query)]);
+    return { ...timeline, title: list.data.title };
+  }
+  const endpoint = kind === 'local' || kind === 'federated' ? 'timelines/public' : kind;
+  return api('/api/v1/' + endpoint + '?' + query);
+}
+
+function PersonalStream({ kind, me, cursor, listId }) {
+  const [attempt, setAttempt] = useState(0);
+  const [removed, setRemoved] = useState([]);
+  const heading = React.useRef(null);
+  const state = useLoad(() => fetchStream(kind, cursor, listId), attempt);
+  const title = state.value?.title || streamLabel(kind);
+  const context = ['local', 'federated', 'trending'].includes(kind) ? 'public' : 'home';
+  useEffect(() => { document.title = title + ' - Mastodon'; heading.current?.focus(); }, [title]);
+  const rows = state.value?.data.filter(item => !removed.includes(item.id));
+  return <DashboardLayout me={me} active={kind} listId={listId} title={title} headingRef={heading} raw={<>
+    <div className="activity-stream activity-stream-embedded" aria-label={title} role="region">
+      {rows?.map(item => {
+        if (kind === 'conversations') return <ConversationEntry key={item.id} item={item} />;
+        if (kind === 'notifications') return <NotificationEntry key={item.id} item={item} me={me} />;
+        function remove() {
+          heading.current?.focus();
+          setRemoved(ids => [...ids, item.id]);
+        }
+        return <StatusEntry key={item.id} status={item} context={context}
+          onUnbookmark={kind === 'bookmarks' ? remove : undefined}
+          onUnfavourite={kind === 'favourites' ? remove : undefined} />;
+      })}
+      {state.loading && <div role="status"><Nothing text={t('old_mastodon.loading')} /></div>}
+      {state.error && <div className="entry"><div className="content" role="alert">{state.error}{' '}
+        <button onClick={() => setAttempt(n => n + 1)}>{t('old_mastodon.requests.retry')}</button></div></div>}
+      {rows?.length === 0 && <div role="status"><Nothing text={streamLabel(kind === 'lists' ? 'empty_list' : 'empty_' + kind)} /></div>}
+    </div>
+    {state.value && <Pagination base={listId ? '/lists/' + encodeURIComponent(listId) : '/' + kind} parameter={kind === 'trending' ? 'offset' : 'max_id'} maxId={cursor} next={state.value.next} />}
+  </>} />;
+}
+
+function StreamRoute({ kind, me }) {
+  const { listId } = useParams();
+  const query = new URLSearchParams(useLocation().search);
+  const cursor = kind === 'trending' ? (Math.max(0, Number.parseInt(query.get('offset'), 10) || 0) || null) : query.get('max_id');
+  return <PersonalStream key={JSON.stringify([kind, cursor, listId])} listId={listId} kind={kind} cursor={cursor} me={me} />;
+}
+
 function HomePage({ me }) {
   const maxId = maxIdFrom(useLocation());
   const [posted, setPosted] = useState([]);
@@ -517,6 +705,8 @@ export default function App({ me: initialMe, guestStart }) {
     <HashRouter>
       <ComposeProvider me={me}><Routes>
         <Route path="/" element={me ? <HomePage me={me} /> : <Navigate replace to={guestStart} />} />
+        {Object.keys(streamIcons).map(kind => <Route key={kind} path={'/' + kind} element={me ? <StreamRoute kind={kind} me={me} /> : <Navigate replace to={guestStart} />} />)}
+        <Route path="/lists/:listId" element={me ? <StreamRoute kind="lists" me={me} /> : <Navigate replace to={guestStart} />} />
         <Route path="/settings" element={me ? <SettingsPage me={me} onSaved={setMe} /> : <Navigate replace to={guestStart} />} />
         <Route path="/tags/:tag" element={<TagPage />} />
         <Route path="/:handle/followers" element={<ProfileRoute kind="followers" />} />

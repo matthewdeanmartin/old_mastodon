@@ -85,6 +85,7 @@ for (const version of ['v3', 'v4']) {
     await request.post(origin + '/api/v1/accounts/' + me.id + '/follow', { headers: aliceHeaders });
     await signIn(page, version);
     await page.goto(version + '/#/@alice');
+    await expect(page.locator('.account__header').getByText('Follows you', { exact: true })).toBeVisible();
     await page.locator('.account__header').getByRole('button', { name: 'Menu', exact: true }).click();
     await page.getByRole('button', { name: 'Remove follower', exact: true }).click();
     const result = page.waitForResponse(r => r.url().endsWith('/' + alice.id + '/remove_from_followers'));

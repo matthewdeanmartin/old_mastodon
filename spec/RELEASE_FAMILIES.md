@@ -34,6 +34,33 @@ names appear on the version picker and the comparison page.
 Purple Classic is offered as 4.0.15 rather than the family's latest, 4.2.29.
 Moving v4 to 4.2 would be a new port. The [4.0 and 4.2 decision brief](4_0vs4_2_confusion.md) compares the competing family boundaries and baseline choices.
 
+## Left Shark visual references
+
+The March 16, 2016 release opened on an API directory. Its profile and individual
+post pages already had avatars, timestamps and counters. The home composer
+arrived on March 21. Left Shark uses the August 18 server-rendered dashboard.
+[March home template](https://github.com/mastodon/mastodon/blob/v0.1.0/app/views/home/index.html.haml) · [Composer commit](https://github.com/mastodon/mastodon/commit/f14f462eaf) · [August home template](https://github.com/mastodon/mastodon/blob/68c93f8b859617fb6bb2dc5cf6c5f9a6362bf6a8/app/views/home/index.html.haml)
+
+The first Old Mastodon port already included a dashboard capture. Its capture
+script signed in to a local mock and seeded the timeline. Use the pinned image
+for visual comparisons even if the version picker gets a newer screenshot.
+[Original dashboard JPEG](https://github.com/matthewdeanmartin/old_mastodon/blob/84fd9d2c9564a63b4a1ca95ade284bac7d9d95f9/site/previews/v0.jpg)
+
+These additional reference shots were rendered on December 6, 2026 in Firefox at
+1280 × 800. The March views use the tagged Haml templates and stylesheet with
+fixture data and stand-ins for Rails helpers. Fonts are served locally and the
+stylesheet’s background photo resolves to the bundled JPG. The August views
+use the first port at `84fd9d2c` with its original timeline fixtures.
+
+| Source | Home | Profile | Post |
+| --- | --- | --- | --- |
+| Mastodon v0.1.0, March | [API directory](reference/v0/march-home.png) | [Profile](reference/v0/march-profile.png) | [Post](reference/v0/march-thread.png) |
+| Old Mastodon’s August reconstruction | [Dashboard](reference/v0/august-home.png) | [Profile](reference/v0/august-profile.png) | [Post](reference/v0/august-thread.png) |
+
+For the transition to the later web UI, Rochko’s retrospective dates the public
+announcement to October 6, 2016 and includes a demo of that October interface.
+[Mastodon’s two-year retrospective](https://blog.joinmastodon.org/2018/10/mastodons-2-year-anniversary/)
+
 ## Stylesheet churn by release
 
 These figures come from the web app stylesheet,

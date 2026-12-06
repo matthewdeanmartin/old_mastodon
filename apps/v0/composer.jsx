@@ -13,6 +13,7 @@ const Config = createContext(null);
 const label = key => t('old_mastodon.compose.' + key);
 
 export function ComposeProvider({ me, children }) {
+  const [announcement, announce] = useState('');
   const [instance, setInstance] = useState(null);
   const [preferences, setPreferences] = useState(null);
   useEffect(() => {
@@ -24,9 +25,10 @@ export function ComposeProvider({ me, children }) {
   }, [me?.id]);
   const features = React.useMemo(() => {
     const { quotes, defaultQuotePolicy } = applyServerFeatures({ instance, preferences, account: me });
-    return { me, configuration: instance?.configuration || {}, limits: composerLimits(instance?.configuration), quotes, defaultQuotePolicy };
+    const defaultSensitive = preferences?.['posting:default:sensitive'] ?? me?.source?.sensitive ?? false;
+    return { me, announce, defaultSensitive, configuration: instance?.configuration || {}, limits: composerLimits(instance?.configuration), quotes, defaultQuotePolicy };
   }, [me, instance, preferences]);
-  return <Config.Provider value={features}>{children}</Config.Provider>;
+  return <Config.Provider value={features}>{children}<span className="shark-sr-only" role="status">{announcement}</span></Config.Provider>;
 }
 
 export function PostActions({ status, onUpdated }) {
@@ -35,6 +37,14 @@ export function PostActions({ status, onUpdated }) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   const navigate = useNavigate();
+  const replyButton = useRef(null);
+  const editButton = useRef(null);
+  const quoteButton = useRef(null);
+  function closeDraft() {
+    const trigger = draft.edit ? editButton : draft.reply ? replyButton : quoteButton;
+    setDraft(null);
+    requestAnimationFrame(() => trigger.current?.focus());
+  }
   if (!me) return null;
   const permission = quotePermission(status, me.id, quotes || !!status.quote_approval?.current_user);
   const quoted = status.quote;
@@ -55,26 +65,38 @@ export function PostActions({ status, onUpdated }) {
     } catch (failure) { setError(failure.message); }
     finally { setBusy(false); }
   }
-  if (draft) return <Composer {...draft} onCancel={() => setDraft(null)} onPosted={data => {
-    setDraft(null);
-    if (draft.edit) onUpdated(data);
-    else navigate('/statuses/' + encodeURIComponent(data.id));
+  if (draft) return <Composer {...draft} onCancel={closeDraft} onPosted={data => {
+    if (draft.edit) { closeDraft(); onUpdated(data); }
+    else { setDraft(null); navigate('/statuses/' + encodeURIComponent(data.id)); }
   }} />;
-  if (!edit && !canRevoke && !['quote', 'request'].includes(permission)) return null;
   return <div className="content shark-post-actions">
-    {edit && <button disabled={busy} onClick={() => act('edit')}>{label('edit')}</button>}
-    {['quote', 'request'].includes(permission) && <button disabled={busy} onClick={() => setDraft({ target: status })}>
+    <button ref={replyButton} type="button" disabled={busy} aria-label={label('reply')} title={label('reply')} onClick={() => setDraft({ reply: status })}>
+      <i className="fa fa-reply" aria-hidden="true" />
+    </button>
+    {edit && <button ref={editButton} disabled={busy} onClick={() => act('edit')}>{label('edit')}</button>}
+    {['quote', 'request'].includes(permission) && <button ref={quoteButton} disabled={busy} onClick={() => setDraft({ target: status })}>
       {t(permission === 'request' ? 'old_mastodon.quote.request' : 'old_mastodon.quote.action')}</button>}
     {canRevoke && <button disabled={busy} onClick={() => act('revoke')}>{t('old_mastodon.quote.remove', { name: status.account.acct })}</button>}
     {error && <p role="alert">{error}</p>}
   </div>;
 }
 
-export function Composer({ target, edit, source, onPosted, onCancel }) {
-  const { me, configuration, limits, quotes, defaultQuotePolicy } = useContext(Config);
-  const [text, setText] = useState(source?.text || '');
-  const [spoiler, setSpoiler] = useState(source?.spoiler_text || '');
-  const [visibility, setVisibility] = useState(edit?.visibility || me.source?.privacy || 'public');
+const audiences = ['public', 'unlisted', 'private', 'direct'];
+
+function replyMentions(reply, me) {
+  if (!reply) return '';
+  const people = [reply.account, ...(reply.mentions || [])].filter(person => person.id !== me.id && person.acct);
+  return [...new Set(people.map(person => '@' + person.acct + ' '))].join('');
+}
+
+export function Composer({ target, edit, source, reply, onPosted, onCancel }) {
+  const { me, announce, defaultSensitive, configuration, limits, quotes, defaultQuotePolicy } = useContext(Config);
+  const [text, setText] = useState(() => source?.text ?? replyMentions(reply, me));
+  const [spoiler, setSpoiler] = useState(source?.spoiler_text || reply?.spoiler_text || '');
+  const [sensitiveOverride, setSensitiveOverride] = useState(edit?.sensitive);
+  const defaultPrivacy = me.source?.privacy || 'public';
+  const minimumAudience = reply ? Math.max(0, audiences.indexOf(reply.visibility)) : 0;
+  const [visibility, setVisibility] = useState(edit?.visibility || audiences[Math.max(minimumAudience, audiences.indexOf(defaultPrivacy))]);
   const [policy, setPolicy] = useState(null);
   const [poll, setPoll] = useState(null);
   const [duration, setDuration] = useState('');
@@ -88,6 +110,8 @@ export function Composer({ target, edit, source, onPosted, onCancel }) {
   const options = poll?.options.map(option => option.trim()).filter(Boolean);
   const remaining = limits.maxChars - characterCount(text, spoiler, limits.urlChars);
   const restricted = ['private', 'direct'].includes(visibility);
+  const sensitive = sensitiveOverride ?? defaultSensitive;
+  const warningHidesMedia = media.length > 0 && !!spoiler.trim();
   const quoting = target || edit?.quote;
   // Mastodon requires the complete poll on PUT. An expired poll or one near
   // its deadline needs an explicit new duration before the server accepts it.
@@ -107,11 +131,14 @@ export function Composer({ target, edit, source, onPosted, onCancel }) {
     event.preventDefault();
     if (posting || !valid) return;
     if (media.some(item => !item.description.trim()) && !window.confirm(t('old_mastodon.media.missing_alt'))) return;
+    announce('');
     setPosting(true);
     setError('');
     try {
       const body = { status: text, visibility };
-      if (edit) Object.assign(body, { spoiler_text: spoiler, language: edit.language, sensitive: edit.sensitive });
+      if (spoiler || edit) body.spoiler_text = spoiler;
+      if (media.length || edit) body.sensitive = warningHidesMedia || sensitive;
+      if (edit) body.language = edit.language;
       if (edit?.poll) {
         const original = edit.poll;
         body.poll = { options: original.options.map(option => option.title), multiple: original.multiple,
@@ -119,6 +146,7 @@ export function Composer({ target, edit, source, onPosted, onCancel }) {
           expires_in: duration ? Number(duration) : Math.floor((Date.parse(original.expires_at) - Date.now()) / 1000) };
       }
       if (poll) body.poll = { ...poll, options };
+      if (reply) body.in_reply_to_id = reply.id;
       if (target) body.quoted_status_id = target.id;
       if (!edit && (quotes || target)) body.quote_approval_policy = restricted ? 'nobody' : policy || defaultQuotePolicy;
       if (media.length || edit?.media_attachments?.length) {
@@ -131,7 +159,8 @@ export function Composer({ target, edit, source, onPosted, onCancel }) {
       const { data } = await api(edit ? '/api/v1/statuses/' + encodeURIComponent(edit.id) : '/api/v1/statuses',
         { method: edit ? 'PUT' : 'POST', body, idempotencyKey: edit ? undefined : lastRequest.current.key });
       lastRequest.current = {};
-      setText(''); setMedia([]); setPoll(null); setPolicy(null); setMore(false);
+      setText(''); setSpoiler(''); setSensitiveOverride(undefined); setMedia([]); setPoll(null); setPolicy(null); setMore(false);
+      announce(t(edit ? 'old_mastodon.compose.saved' : 'old_mastodon.compose.published'));
       onPosted(data);
     } catch (failure) { setError(failure.message); }
     finally { setPosting(false); }
@@ -140,7 +169,9 @@ export function Composer({ target, edit, source, onPosted, onCancel }) {
     <fieldset disabled={posting} className="shark-compose-fields">
       {target && <p>{t('old_mastodon.quote.by', { name: target.account.acct })}</p>}
       {error && <p className="error_notification" role="alert">{error}</p>}
-      {edit && <label>{label('warning')} <input value={spoiler} onChange={e => setSpoiler(e.target.value)} /></label>}
+      {(edit || more || !!spoiler) && <div className="input"><label>{label('warning')}
+        <input type="text" value={spoiler} onChange={e => setSpoiler(e.target.value)} />
+      </label></div>}
       <div className="input text required status_text">
         <textarea autoFocus value={text} onChange={e => setText(e.target.value)} placeholder="What are you up to?" aria-label="What are you up to?" />
       </div>
@@ -148,7 +179,7 @@ export function Composer({ target, edit, source, onPosted, onCancel }) {
       {more && <>
         {!edit && <div className="input"><label>{label('visibility')}{' '}
           <select value={visibility} onChange={e => setVisibility(e.target.value)}>
-            {['public', 'unlisted', 'private', 'direct'].map(value => <option key={value} value={value} disabled={!!target && value === 'direct'}>{label(value)}</option>)}
+            {audiences.slice(minimumAudience).map(value => <option key={value} value={value} disabled={!!target && value === 'direct'}>{label(value)}</option>)}
           </select></label></div>}
         {!edit && (quotes || target) && !restricted && <div className="input"><label>{t('old_mastodon.quote.policy')}{' '}
           <select value={policy || defaultQuotePolicy} onChange={e => setPolicy(e.target.value)}>
@@ -166,6 +197,8 @@ export function Composer({ target, edit, source, onPosted, onCancel }) {
             onChange={e => setMedia(media.map((entry, i) => i === index ? { ...entry, description: e.target.value } : entry))} /></label>
         <button type="button" onClick={() => setMedia(media.filter((_, i) => i !== index))}>{label('remove')}</button>
       </div>)}
+      {media.length > 0 && <label><input type="checkbox" checked={warningHidesMedia || sensitive} disabled={warningHidesMedia}
+        onChange={e => setSensitiveOverride(e.target.checked)} /> {label('sensitive')}</label>}
       {renewPoll && <label>{t('old_mastodon.poll.duration')}{' '}
         <select value={duration} onChange={e => setDuration(e.target.value)}>
           <option value="">—</option>

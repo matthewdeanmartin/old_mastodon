@@ -69,15 +69,20 @@ need confirmation.
 | --- | --- | --- | --- | --- |
 | Apply server content filters (filters v2 `filtered` results: warn/hide) | ✓ | ✓ | ✓ | BF-1 |
 | Content warning hides the post body and media | ✓ | ✓ | ✓ | BF-1 |
-| Server character and attachment counts, URL reservation, poll options and duration | B | ✓ | ✓ | BF-1 |
+| Server character and attachment counts, URL reservation, poll options and duration | ✓ | ✓ | ✓ | BF-1 |
 | "Edited" marker on posts | ✓ | ✓ | ✓ | BF-1 |
 | Quote posts: display, all approval states | ✓ | ✓ | ✓ | BF-2 |
-| Quote and quoted-update notifications | — | ✓ | ✓ | BF-2 |
-| Quote posts: write, approval policy, revoke | B | ✓ | ✓ | BF-3 |
+| Quote and quoted-update notifications | ✓ | ✓ | ✓ | BF-2 |
+| Quote posts: write, approval policy, revoke | ✓ | ✓ | ✓ | BF-3 |
 | Polls: display, vote and create | ✓ | ✓ | ✓ | BF-4 |
-| Image descriptions (alt text): write | B | ✓ | ✓ | BF-4 |
+| Image descriptions (alt text): write | ✓ | ✓ | ✓ | BF-4 |
 | Image descriptions (alt text): read | ✓ | ✓ | ✓ | BF-4 |
-| Edit own posts | B | ✓ | ✓ | BF-5 |
+| Edit own posts | ✓ | ✓ | ✓ | BF-5 |
+| Notifications, bookmarks and favourites as individual streams | ✓ | ✓ | ✓ | Left Shark dashboard |
+| Reply to a post | ✓ | ✓ | ✓ | Left Shark post page |
+| Read list, local, federated and trending post streams | ✓ | ✓ | ✓ | Left Shark dashboard |
+| Read private conversations and mark them as read | ✓ | ✓ | ✓ | Left Shark dashboard |
+| List followed hashtags in the dashboard sidebar | ✓ | — | — | Left Shark dashboard |
 | Follow and unfollow hashtags | ✓ | ✓ | ✓ | BF-6 |
 | Remove a follower | — | ✓ | ✓ | BF-6 |
 | Filtered notifications (requests from people you don't follow) | — | ✓ | ✓ | BF-7 |

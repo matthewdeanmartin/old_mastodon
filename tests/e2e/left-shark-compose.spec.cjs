@@ -138,3 +138,36 @@ test('Left Shark keeps the August 2016 home form geometry and timeline controls'
   expect(bounds.actual).toEqual(bounds.original);
   await page.screenshot({ path: test.info().outputPath('left-shark-dashboard.png') });
 });
+
+test('Left Shark publishes a content warning and sensitive media from More', async ({ page, request }) => {
+  await page.goto('v0/');
+  const form = page.locator('form.new_status');
+  await expect(form.getByLabel('Content warning')).toHaveCount(0);
+  await form.getByRole('button', { name: 'More', exact: true }).click();
+  await form.getByLabel('Content warning').fill('Story ending');
+  await form.getByPlaceholder('What are you up to?').fill('The final scene');
+  await form.locator('input[type=file]').setInputFiles({
+    name: 'scene.png', mimeType: 'image/png',
+    buffer: Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII=', 'base64'),
+  });
+  const sensitive = form.getByLabel('Mark as sensitive');
+  await expect(sensitive).toBeChecked();
+  await form.getByLabel('Content warning').fill('');
+  await sensitive.check();
+  await form.getByLabel('Content warning').fill('Story ending');
+  await form.getByLabel(/Add alt text/).fill('A closing curtain');
+  await form.getByRole('button', { name: 'More', exact: true }).click();
+  await expect(form.getByLabel('Content warning')).toHaveValue('Story ending');
+  const published = page.waitForResponse(r => r.url() === origin + '/api/v1/statuses' && r.request().method() === 'POST');
+  await form.getByRole('button', { name: 'Post update' }).click();
+  const post = await (await published).json();
+  const saved = await (await request.get(origin + '/api/v1/statuses/' + post.id)).json();
+  expect(saved).toMatchObject({ spoiler_text: 'Story ending', sensitive: true });
+  const entry = page.locator('.entry').filter({ hasText: 'Story ending' }).first();
+  await expect(entry.getByText('The final scene')).toHaveCount(0);
+  await entry.getByRole('button', { name: 'Show more' }).click();
+  await expect(entry.getByText('The final scene')).toBeVisible();
+  await expect(entry.getByAltText('A closing curtain')).toHaveCount(0);
+  await entry.getByRole('button', { name: 'Show sensitive media' }).click();
+  await expect(entry.getByAltText('A closing curtain')).toBeVisible();
+});

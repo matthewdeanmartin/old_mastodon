@@ -27,7 +27,7 @@ export default class MediaItem extends ImmutablePureComponent {
       <div className='account-gallery__item'>
         <Permalink
           to={`/statuses/${status.get('id')}`}
-          href={status.get('url')}
+          href={`#/statuses/${status.get('id')}`}
           style={style}
         >
           {content}

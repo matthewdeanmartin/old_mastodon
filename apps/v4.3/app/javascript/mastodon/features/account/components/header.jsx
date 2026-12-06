@@ -1,3 +1,4 @@
+import { instanceUrl } from '../../../../../../navigation';
 import PropTypes from 'prop-types';
 
 import { defineMessages, injectIntl, FormattedMessage } from 'react-intl';
@@ -143,7 +144,7 @@ class Header extends ImmutablePureComponent {
   };
 
   openEditProfile = () => {
-    window.open('/settings/profile', '_blank');
+    window.open(instanceUrl('/settings/profile'), '_blank', 'noopener');
   };
 
   isStatusesPageActive = (match, location) => {

@@ -15,7 +15,8 @@ These are small boundary adapters, not a shared client or replacement app.
 | Account security, applications, moderation, invitations | Preserve the appropriate server path and qualify it with the session origin. Moderation links retain the specific report/account ID. |
 | Server-managed filters | `/filters`, including the specific filter edit destination in v4. |
 | Embed generation | The original Embed menu opens a short handoff with a server link and Close control. No `/api/web/embed` call or server-generated iframe is executed on Pages. Open the post on the server to obtain its embed code. |
-| Status/profile links opened in another tab | Resolve on the selected server; normal clicks retain original in-app navigation. |
+| Post links opened in another tab | Keep the thread in the versioned client. Guest links include the selected server. |
+| Profile links | Router links stay in the client. Server handoffs use the selected instance or the canonical profile URL. |
 | Local logout | Keep the local action and original confirmation where present. It is not a server-only feature. |
 | Column/layout settings | Keep original controls and account-scoped local persistence. Do not call `/api/web/settings`. |
 

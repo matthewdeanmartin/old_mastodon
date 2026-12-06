@@ -62,6 +62,7 @@ export const StatusContent: React.FC<{
       const { target } = event;
       if (
         !onClick ||
+        event.button > 1 ||
         !(target instanceof Element) ||
         target.closest(':is(a, button, label)')
       ) {
@@ -156,7 +157,7 @@ export const StatusContent: React.FC<{
   /* eslint-disable jsx-a11y/no-static-element-interactions, jsx-a11y/click-events-have-key-events */
   return (
     <>
-      <div className={classNames} ref={handleCollapse} onClick={handleClick}>
+      <div className={classNames} ref={handleCollapse} onClick={handleClick} onAuxClick={handleClick}>
         {content}
         {poll}
         {translateButton}

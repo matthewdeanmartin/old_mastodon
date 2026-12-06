@@ -22,3 +22,9 @@ Record the version, screen, visible label, source file and destination. Prioriti
 ## Record and verify a finding
 
 Record the date, tested version and locale, original URL, final URL or status, expected destination and reproduction steps. Redact credentials and private instance data. Compare the link with the pinned source in `sources.json` to distinguish an original historical reference from an adapter regression. Confirm any proposed replacement against the destination owner's current documentation. For an approved adapter fix, rerun the affected browser test and `npm run verify:upstream` before closing the finding.
+
+## New-tab navigation after an upstream merge
+
+Check post bodies as well as timestamps. A post body can open a thread from a mouse event without rendering an anchor. Use the client hash route for both paths. Profile settings open on the selected instance. Keep canonical post URLs for sharing. The per-version changes to imported files are listed in [the patch inventory](frontend-patches.json).
+
+Build the clients and run `npx playwright test tests/e2e/new-tabs.spec.cjs` against the mock server. The tests open a real second tab, check its version and post ID, and confirm the original tab stays on the timeline. Guest links carry the public server in the query string. Signed-in tabs use the browser's sign-in preference. On sign-out, the shared sign-in adapter adds the server and account ID to a short list in localStorage. Other tabs clear only that account's sessions when they receive the storage event or resume. In the desktop app, new-window requests for the app's own pages open a new app window with the same navigation rules.

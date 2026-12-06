@@ -120,6 +120,8 @@ class StatusContent extends PureComponent {
   }
 
   handleMouseDown = (e) => {
+    // Middle-button autoscroll can consume mouseup on a scrollable timeline.
+    if (e.button === 1 && this.props.onClick && !e.target.closest('a, button, label')) e.preventDefault();
     this.startXY = [e.clientX, e.clientY];
   };
 

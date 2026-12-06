@@ -1,3 +1,4 @@
+import { instanceUrl } from '../../../../../../navigation';
 import type { MouseEventHandler } from 'react';
 import { useCallback } from 'react';
 
@@ -105,7 +106,7 @@ export const AccountCard: React.FC<{ accountId: string }> = ({ accountId }) => {
   }, [account, dispatch]);
 
   const handleEditProfile = useCallback(() => {
-    window.open('/settings/profile', '_blank');
+    window.open(instanceUrl('/settings/profile'), '_blank', 'noopener');
   }, []);
 
   if (!account) return null;

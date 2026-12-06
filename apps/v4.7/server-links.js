@@ -14,9 +14,14 @@ function retarget(anchor) {
   // as a full page load did on the server.
   if(href.startsWith('/deck')) {
     const route=location.hash.slice(1).split('?')[0] || '/';
-    anchor.setAttribute('href',location.pathname+'#/deck'+(route==='/' ? '' : route));
+    anchor.setAttribute('href',location.pathname+location.search+'#/deck'+(route==='/' ? '' : route));
     anchor.removeAttribute('target');
-    anchor.addEventListener('click',event=>{event.preventDefault();location.assign(anchor.href);location.reload();});
+    anchor.addEventListener('click',event=>{
+      if(event.button!==0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      location.assign(anchor.href);
+      location.reload();
+    });
     return;
   }
   // Signed-out "Log in" buttons lead to this site's own sign-in screen.

@@ -2,7 +2,7 @@ import { t } from '../adapter-i18n/intl.mjs';
 import { hostedConfig, hostedDefaults, hostedSession } from '../hosted/hosted.mjs';
 import { sanitizeServerData } from '../adapter-safety/server-data.mjs';
 import { disablePush, pushScope } from '../adapter-push/push.mjs';
-import { PENDING_KEY, appCredentials, callbackUrl, clearSharedSignIn, forgetApp, rememberApp, rememberedApp, saveSharedSignIn, sharedSignIn } from '../adapter-auth/signin.mjs';
+import { PENDING_KEY, appCredentials, broadcastSignOut, callbackUrl, clearSharedSignIn, forgetApp, rememberApp, rememberedApp, saveSharedSignIn, sharedSignIn } from '../adapter-auth/signin.mjs';
 // This version's copy of the site-wide sign-in (../adapter-auth/signin.mjs).
 const sessionKey = 'old-mastodon:v0:session';
 export function instanceOrigin(value) {
@@ -37,7 +37,7 @@ export async function signIn(value, { push = false } = {}) {
   }
   if (!app.client_id || (!preset && !app.client_secret)) throw new Error(t('old_mastodon.session.invalid_app'));
   hostedSession.signingIn();
-  sessionStorage.setItem(PENDING_KEY, JSON.stringify({ origin, redirect_uri, verifier, state, client_id:app.client_id, client_secret:app.client_secret, preset, returnTo:location.origin + location.pathname, created:Date.now() }));
+  sessionStorage.setItem(PENDING_KEY, JSON.stringify({ origin, redirect_uri, verifier, state, client_id:app.client_id, client_secret:app.client_secret, preset, returnTo:location.origin + location.pathname, returnHash:location.hash, created:Date.now() }));
   location.assign(`${origin}/oauth/authorize?${new URLSearchParams({ client_id:app.client_id, redirect_uri, response_type:'code', scope:`read write follow${pushScope(push)}`, state, code_challenge:challenge, code_challenge_method:'S256' })}`);
 }
 // Looking around without signing in (Mastodon 4.0+ has a signed-out mode): a
@@ -51,7 +51,7 @@ export async function restore() {
   // ?server=example.social opens that server signed out; ?sign_in shows the
   // sign-in screen (to sign in to another server, or leave guest mode).
   if (query.has('server') || query.has('sign_in')) {
-    history.replaceState(null, '', location.pathname);
+    history.replaceState(null, '', location.pathname + location.hash);
     if (query.has('sign_in')) { sessionStorage.removeItem(sessionKey); return null; }
     startGuest(query.get('server') || 'mastodon.social');
   }
@@ -75,6 +75,7 @@ export async function restore() {
     const signedIn = { origin:pending.origin, token:token.access_token, scope:token.scope };
     sessionStorage.setItem(sessionKey, JSON.stringify(signedIn));
     saveSharedSignIn(signedIn);
+    if (pending.returnHash?.startsWith('#/')) history.replaceState(null, '', location.pathname + pending.returnHash);
   }
   if (!sessionStorage.getItem(sessionKey)) {
     // Signed in already (another version, or another tab): check it still works.
@@ -82,12 +83,18 @@ export async function restore() {
     if (shared) {
       try {
         await json(shared.origin, '/api/v1/accounts/verify_credentials', { headers:{ Authorization:`Bearer ${shared.token}` } });
-        sessionStorage.setItem(sessionKey, JSON.stringify(shared));
-      } catch { clearSharedSignIn(); }
+        if (sharedSignIn()?.token === shared.token) sessionStorage.setItem(sessionKey, JSON.stringify(shared));
+      } catch { if (sharedSignIn()?.token === shared.token) clearSharedSignIn(); }
     }
   }
   const session = JSON.parse(sessionStorage.getItem(sessionKey) || 'null');
-  if (session?.guest) return session;
+  if (session?.guest) {
+    // A tab opened with noopener needs the public server to resolve local post IDs.
+    const url = new URL(location.href);
+    url.searchParams.set('server', session.origin);
+    history.replaceState(history.state, '', url);
+    return session;
+  }
   if (session && !['read','write','follow'].every(scope => (session.scope || '').split(' ').includes(scope))) {
     sessionStorage.removeItem(sessionKey);
     throw new Error(t('old_mastodon.session.reauthorize'));
@@ -99,8 +106,8 @@ export async function restore() {
   }
   return session;
 }
-// Signing out ends the sign-in for every version and tab: the token is revoked
-// on the server, and the stored sign-in and every version's copy are removed.
+// Signing out ends this account's sign-in for every version and tab: the token
+// is revoked on the server, and its stored sign-in and every copy are removed.
 export function logout() {
   hostedSession.signOut();
   const session = JSON.parse(sessionStorage.getItem(sessionKey) || 'null') || sharedSignIn() || {};
@@ -112,7 +119,8 @@ export function logout() {
       fetch(`${session.origin}/oauth/revoke`, { method:'POST', keepalive:true, body:new URLSearchParams({ token:session.token, client_id:app.client_id, ...(app.client_secret ? { client_secret:app.client_secret } : {}) }) }).catch(() => {});
     }
   }
-  clearSharedSignIn();
+  clearSharedSignIn(session);
+  broadcastSignOut(session);
   sessionStorage.removeItem(PENDING_KEY);
   location.assign(location.pathname);
 }

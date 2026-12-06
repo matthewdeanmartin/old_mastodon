@@ -126,6 +126,8 @@ export default class StatusContent extends React.PureComponent {
   }
 
   handleMouseDown = (e) => {
+    // Middle-button autoscroll can consume mouseup on a scrollable timeline.
+    if (e.button === 1 && this.props.onClick && !e.target.closest('a, button, label')) e.preventDefault();
     this.startXY = [e.clientX, e.clientY];
   }
 
@@ -145,8 +147,13 @@ export default class StatusContent extends React.PureComponent {
       element = element.parentNode;
     }
 
-    if (deltaX + deltaY < 5 && e.button === 0 && this.props.onClick) {
-      this.props.onClick();
+    if (deltaX + deltaY < 5 && (e.button === 0 || e.button === 1) && this.props.onClick) {
+      if (e.button === 1 || e.ctrlKey || e.metaKey) {
+        const { status } = this.props;
+        window.open(`#/@${status.getIn(['account', 'acct'])}/${status.get('id')}`, '_blank', 'noopener');
+      } else {
+        this.props.onClick();
+      }
     }
 
     this.startXY = null;

@@ -10,6 +10,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Main-branch pushes publish a tested preview at `/old_mastodon/canary/`. The manual Pages workflow promotes the live canary to production with its default settings. [Deployment guide](ops/DEPLOY.md)
 - The automated release changelog commit and PR title include `[skip ci]`.
 
+### Fixed
+
+- Opening a post in another tab keeps the selected client and thread. Guest tabs also keep the selected Mastodon server.
+- Signing out ends that account's sign-in in other Old Mastodon tabs on the same site. Other accounts signed in to other tabs stay signed in.
+- In the desktop app, opening a post in a new tab opens it in a new app window instead of a broken page in the browser.
+
 ## [0.4.0] - 2026-12-05
 ### Added
 - Maintainers can run `npm run check:backports` to find stable-branch changes since the last [upstream review](ops/UPSTREAM_UPDATES.md#stable-branch-reviews).

@@ -22,7 +22,7 @@ function fn(text, name) {
 const withoutGuestMode = text => text
   .replace(/  \/\/ \?server=example\.social[\s\S]*?\n  \}\n/, '')
   .replace(/  \/\/ \?sign_in shows the sign-in screen \(to sign in to another server\)\.\n[\s\S]*?\n  \}\n/, '')
-  .replace('  if (session?.guest) return session;\n', '');
+  .replace(/  if \(session\?\.guest\) \{[\s\S]*?\n  \}\n/, '');
 // logout() without its last step (leaving the page differs by version).
 const withoutPageChange = text => text.replace(/\n(  \/\/ The sign-out dialog[\s\S]*|  location\.assign\(location\.pathname\);\n)\}\n?$/, '\n}');
 
@@ -60,7 +60,7 @@ test('guest browsing exists exactly where Mastodon had a signed-out mode', () =>
 test('sign-out revokes the token, clears every version\'s sign-in, push notifications and hosted auto sign-in', () => {
   for (const version of versions) {
     const logout = fn(sources[version], 'logout');
-    for (const step of ['hostedSession.signOut()', 'disablePush(', '/oauth/revoke', 'clearSharedSignIn()', 'sessionStorage.removeItem(PENDING_KEY)']) {
+    for (const step of ['hostedSession.signOut()', 'disablePush(', '/oauth/revoke', 'clearSharedSignIn(session)', 'broadcastSignOut(session)', 'sessionStorage.removeItem(PENDING_KEY)']) {
       assert.ok(logout?.includes(step), `${version} logout() is missing ${step}`);
     }
   }

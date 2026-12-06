@@ -309,7 +309,7 @@ class Status extends ImmutablePureComponent {
     const path = `/@${status.getIn(['account', 'acct'])}/${status.get('id')}`;
 
     if (newTab) {
-      window.open(path, '_blank', 'noopener');
+      window.open(history.createHref({ pathname: path }), '_blank', 'noopener');
     } else {
       if (history.location.pathname.replace('/deck/', '/') === path) {
         history.replace(path, {focusTarget: FOCUS_TARGET.POST});

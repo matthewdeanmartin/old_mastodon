@@ -70,9 +70,15 @@ export const Footer: React.FC<{
         return;
       }
 
+      const path = `/@${account?.acct}/${status.get('id') as string}`;
+      if (e.ctrlKey || e.metaKey) {
+        window.open(`#${path}`, '_blank', 'noopener');
+        return;
+      }
+
       onClose();
 
-      history.push(`/@${account?.acct}/${status.get('id') as string}`);
+      history.push(path);
     },
     [history, status, account, onClose],
   );
@@ -117,7 +123,7 @@ export const Footer: React.FC<{
           icon='external-link'
           iconComponent={OpenInNewIcon}
           onClick={handleOpenClick}
-          href={`/@${account?.acct}/${status.get('id') as string}`}
+          href={`#/@${account?.acct}/${status.get('id') as string}`}
         />
       )}
     </div>

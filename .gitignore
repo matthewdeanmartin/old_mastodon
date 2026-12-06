@@ -18,6 +18,9 @@ log/
 /test/version_tmp/
 /tmp/
 
+# Inactive translation staging files
+/apps/v4.7/translation-overlays/pending/
+
 # Used by dotenv library to load environment variables.
 # .env
 

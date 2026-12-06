@@ -5,20 +5,35 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
-### Changed
-- Main-branch pushes publish a tested preview at `/old_mastodon/canary/`. The manual Pages workflow promotes the live canary to production with its default settings. [Deployment guide](ops/DEPLOY.md)
-- The automated release changelog commit and PR title include `[skip ci]`.
-
-### Fixed
-- Opening a post in another tab keeps the selected client and thread. Guest tabs also keep the selected Mastodon server.
-- Signing out ends that account's sign-in in other Old Mastodon tabs on the same site. Other accounts signed in to other tabs stay signed in.
-- In the desktop app, opening a post in a new tab opens it in a new app window instead of a broken page in the browser.
 
 ### Added
-- The version picker and comparison page name the two classic decks: v3 is the Blue Classic and v4 the Purple Classic, the same layout before and after Mastodon 4.0 turned its buttons purple. [Release families](spec/RELEASE_FAMILIES.md)
+
+- Left Shark (v0.1) now opens notifications, favourites, bookmarks and private conversations from the left menu. You can mark conversations as read.
+- The same menu opens the local and federated timelines and trending posts. Expand Lists or Followed hashtags to open a feed. The menu shows up to 20 followed hashtags.
+- In Left Shark you can reply to posts, edit your own posts, upload media with descriptions, create and vote in polls, and follow hashtags. The composer uses your server’s limits for posts, attachments and polls.
+- Press `?` in Left Shark to see the keyboard shortcuts available on the current page.
+- Left Shark, Blue Classic (v3) and Purple Classic (v4) can display and publish quote posts, show quote notifications, and let you remove your own post from someone else’s quote. In the classic composers, the quotation-mark button beside post visibility opens **Who can quote**. In Left Shark, the setting is under **More**.
+- Blue Classic and Purple Classic show featured profiles, featured hashtags and followers you know on profile pages. You can also remove a follower, translate a post when the server offers translation, and review filtered notification requests.
+- Blue Classic now lets you edit posts and follow hashtags. Both classic composers remind you when an attachment has no description and let you add one before posting.
+- Blue Classic and Purple Classic now display notifications about moderation warnings, severed relationships and annual reports.
+- You can try upcoming releases in the [canary preview](https://matthewdeanmartin.github.io/old_mastodon/canary/).
+
+### Changed
+
+- The version picker and comparison page now group the interfaces by appearance and name the three oldest designs Left Shark, Blue Classic and Purple Classic. [Release families](spec/RELEASE_FAMILIES.md)
+- Left Shark’s light theme uses a pale Glacier version of the original marble background.
+
+### Fixed
+
+- Blue Classic and Purple Classic announce posting and editing results to screen readers and respect reduced-motion preferences when playing animated GIFs.
+- Left Shark respects your server’s content filters and keeps post text and media behind content warnings until you open them.
+- Quoted posts in Blue Classic and Purple Classic are easier to read in dark mode, including author names, links and timestamps.
+- Opening a post in another tab keeps the selected client and thread. Guest tabs also keep the selected Mastodon server. In the desktop app, the post opens in a new app window.
+- Signing out signs that account out of other Old Mastodon tabs on the same site. Tabs using another account stay signed in.
 
 ### Removed
-- v1 (Mastodon 1.6), v2 (2.9) and v4.3 are retired, leaving one version for each look Mastodon has had. Their addresses, bookmarks and installed apps open v3 or v4.7, which look the same, and keep your layout choice and the post you were on.
+
+- The standalone v1 (Mastodon 1.6), v2 (2.9) and v4.3 clients have been retired. Existing links, bookmarks and installed apps for v1 and v2 open v3. Those for v4.3 open v4.7. Your layout choice and links to individual posts carry over.
 
 ## [0.4.0] - 2026-12-05
 ### Added

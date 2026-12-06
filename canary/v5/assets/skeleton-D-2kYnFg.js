@@ -1,1 +1,0 @@
-import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{b as t}from"./button-B1zANMQI.js";import{o as n}from"./index-DrOhSyvS.js";var r=e(t()),i=n(),a=({className:e,width:t,height:n,style:a,...o})=>(0,i.jsx)(`span`,{...o,className:(0,r.default)(e,`skeleton`),style:{...a,width:t,height:n},children:`‌`});export{a as t};

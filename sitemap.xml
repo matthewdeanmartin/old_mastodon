@@ -49,6 +49,9 @@
     <loc>https://matthewdeanmartin.github.io/old_mastodon/gl/</loc>
   </url>
   <url>
+    <loc>https://matthewdeanmartin.github.io/old_mastodon/ig/</loc>
+  </url>
+  <url>
     <loc>https://matthewdeanmartin.github.io/old_mastodon/id/</loc>
   </url>
   <url>
@@ -64,6 +67,9 @@
     <loc>https://matthewdeanmartin.github.io/old_mastodon/ms/</loc>
   </url>
   <url>
+    <loc>https://matthewdeanmartin.github.io/old_mastodon/nan-tw/</loc>
+  </url>
+  <url>
     <loc>https://matthewdeanmartin.github.io/old_mastodon/nl/</loc>
   </url>
   <url>
@@ -77,6 +83,9 @@
   </url>
   <url>
     <loc>https://matthewdeanmartin.github.io/old_mastodon/pt-pt/</loc>
+  </url>
+  <url>
+    <loc>https://matthewdeanmartin.github.io/old_mastodon/ro/</loc>
   </url>
   <url>
     <loc>https://matthewdeanmartin.github.io/old_mastodon/sq/</loc>
@@ -133,7 +142,13 @@
     <loc>https://matthewdeanmartin.github.io/old_mastodon/te/</loc>
   </url>
   <url>
+    <loc>https://matthewdeanmartin.github.io/old_mastodon/kn/</loc>
+  </url>
+  <url>
     <loc>https://matthewdeanmartin.github.io/old_mastodon/ml/</loc>
+  </url>
+  <url>
+    <loc>https://matthewdeanmartin.github.io/old_mastodon/si/</loc>
   </url>
   <url>
     <loc>https://matthewdeanmartin.github.io/old_mastodon/th/</loc>
@@ -205,6 +220,9 @@
     <loc>https://matthewdeanmartin.github.io/old_mastodon/gl/versions/</loc>
   </url>
   <url>
+    <loc>https://matthewdeanmartin.github.io/old_mastodon/ig/versions/</loc>
+  </url>
+  <url>
     <loc>https://matthewdeanmartin.github.io/old_mastodon/id/versions/</loc>
   </url>
   <url>
@@ -220,6 +238,9 @@
     <loc>https://matthewdeanmartin.github.io/old_mastodon/ms/versions/</loc>
   </url>
   <url>
+    <loc>https://matthewdeanmartin.github.io/old_mastodon/nan-tw/versions/</loc>
+  </url>
+  <url>
     <loc>https://matthewdeanmartin.github.io/old_mastodon/nl/versions/</loc>
   </url>
   <url>
@@ -233,6 +254,9 @@
   </url>
   <url>
     <loc>https://matthewdeanmartin.github.io/old_mastodon/pt-pt/versions/</loc>
+  </url>
+  <url>
+    <loc>https://matthewdeanmartin.github.io/old_mastodon/ro/versions/</loc>
   </url>
   <url>
     <loc>https://matthewdeanmartin.github.io/old_mastodon/sq/versions/</loc>
@@ -289,7 +313,13 @@
     <loc>https://matthewdeanmartin.github.io/old_mastodon/te/versions/</loc>
   </url>
   <url>
+    <loc>https://matthewdeanmartin.github.io/old_mastodon/kn/versions/</loc>
+  </url>
+  <url>
     <loc>https://matthewdeanmartin.github.io/old_mastodon/ml/versions/</loc>
+  </url>
+  <url>
+    <loc>https://matthewdeanmartin.github.io/old_mastodon/si/versions/</loc>
   </url>
   <url>
     <loc>https://matthewdeanmartin.github.io/old_mastodon/th/versions/</loc>

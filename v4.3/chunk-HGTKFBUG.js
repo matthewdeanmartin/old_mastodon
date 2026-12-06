@@ -1,1 +1,0 @@
-import{a as l}from"./chunk-CEL5S3KB.js";import{a as t}from"./chunk-AIBCADE4.js";var d=t((a,{location:e})=>!(e.state?.mastodonModalKey&&e.state?.mastodonModalKey!==a?.location?.state?.mastodonModalKey),"defaultShouldUpdateScroll"),o=class extends l{static{t(this,"ScrollContainer")}static defaultProps={shouldUpdateScroll:d}};export{o as a};

@@ -1,1 +1,0 @@
-import{r as e}from"./environment-CIuau3Ci.js";import{o as t}from"./index-C5P-28Ez.js";var n=t(),r=({className:t,...r})=>(0,n.jsx)(e,{...r,children:e=>(0,n.jsx)(`time`,{dateTime:i(r.value),className:t,children:e})}),i=e=>{if(!e)return``;try{return new Date(e).toISOString()}catch{return e.toString()}};export{r as t};

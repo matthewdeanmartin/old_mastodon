@@ -16134,3 +16134,46 @@ main.login :focus-visible {
   outline: 3px solid currentColor;
   outline-offset: 3px;
 }
+
+.classic-quote-card,
+.compose-form .classic-quote-preview {
+  background: #282c37;
+  color: #ffffff;
+  border: 1px solid rgb(37.5810113519%, 41.3391124871%, 51.6738906089%);
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.classic-quote-card .status__relative-time, .classic-quote-card .status__display-name, .classic-quote-card .status-card__host {
+  color: #d9e1e8;
+}
+.classic-quote-card .status__content a.unhandled-link {
+  color: #d9e1e8;
+  text-decoration: underline;
+}
+
+.compose-form .classic-quote-preview .reply-indicator__content {
+  color: inherit;
+}
+.compose-form .classic-quote-preview .reply-indicator__content a, .compose-form .classic-quote-preview .text-icon-button {
+  color: #d9e1e8;
+}
+
+.classic-quote-policy {
+  text-align: start;
+}
+.classic-quote-policy legend {
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+.classic-quote-policy label {
+  display: block;
+  padding: 4px 0;
+  cursor: pointer;
+}
+
+.account-timeline__header .classic-profile-context {
+  margin: 0;
+  padding: 4px 15px;
+  overflow-wrap: anywhere;
+}

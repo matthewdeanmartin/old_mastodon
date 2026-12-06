@@ -67,18 +67,18 @@ need confirmation.
 
 | Feature | v0 | v3 (Blue) | v4 (Purple) | Sprint |
 | --- | --- | --- | --- | --- |
-| Apply server content filters (filters v2 `filtered` results: warn/hide) | B | ✓ | ✓ | BF-1 |
-| Content warning hides the post body and media | B | ✓ | ✓ | BF-1 |
+| Apply server content filters (filters v2 `filtered` results: warn/hide) | ✓ | ✓ | ✓ | BF-1 |
+| Content warning hides the post body and media | ✓ | ✓ | ✓ | BF-1 |
 | Server character and attachment counts, URL reservation, poll options and duration | B | ✓ | ✓ | BF-1 |
-| "Edited" marker on posts | B | ✓ | ✓ | BF-1 |
-| Quote posts: display, all approval states | B | ✓ | ✓ | BF-2 |
+| "Edited" marker on posts | ✓ | ✓ | ✓ | BF-1 |
+| Quote posts: display, all approval states | ✓ | ✓ | ✓ | BF-2 |
 | Quote and quoted-update notifications | — | ✓ | ✓ | BF-2 |
 | Quote posts: write, approval policy, revoke | B | ✓ | ✓ | BF-3 |
-| Polls: display, vote and create | B | ✓ | ✓ | BF-4 |
+| Polls: display, vote and create | ✓ | ✓ | ✓ | BF-4 |
 | Image descriptions (alt text): write | B | ✓ | ✓ | BF-4 |
-| Image descriptions (alt text): read | ? | ✓ | ✓ | BF-4 |
+| Image descriptions (alt text): read | ✓ | ✓ | ✓ | BF-4 |
 | Edit own posts | B | ✓ | ✓ | BF-5 |
-| Follow and unfollow hashtags | B | ✓ | ✓ | BF-6 |
+| Follow and unfollow hashtags | ✓ | ✓ | ✓ | BF-6 |
 | Remove a follower | — | ✓ | ✓ | BF-6 |
 | Filtered notifications (requests from people you don't follow) | — | ✓ | ✓ | BF-7 |
 | Newer notification types drawn natively (severed relationships, moderation warnings, annual report) | — | ✓ | ✓ | BF-7 |

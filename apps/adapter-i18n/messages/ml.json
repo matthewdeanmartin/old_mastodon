@@ -89,5 +89,15 @@
   "old_mastodon.tag.unfollow": "ചർച്ചാവിഷയം പിന്തുടരരുതു്",
   "old_mastodon.requests.accept": "സ്വീകരിക്കുക",
   "old_mastodon.requests.more": "കൂടുതൽ ലോഡു ചെയ്യുക",
-  "old_mastodon.event.warning_silence": "താങ്ങളുടെ ഇടപാടു് പരിധിപെട്ടിരിക്കുന്നു."
+  "old_mastodon.event.warning_silence": "താങ്ങളുടെ ഇടപാടു് പരിധിപെട്ടിരിക്കുന്നു.",
+  "old_mastodon.reader.show_more": "ഇനിയും കാണിക്കുക",
+  "old_mastodon.reader.show_less": "കുറച്ചു് കാണിക്കുക",
+  "old_mastodon.reader.open_media": "മീഡിയ തുറക്കാൻ",
+  "old_mastodon.poll.vote": "വോട്ട് ചെയ്യുക",
+  "old_mastodon.poll.closed": "അടച്ചു",
+  "old_mastodon.poll.option": "സാധ്യത {number}",
+  "old_mastodon.poll.multiple": "ഒരുപാടു് സാധ്യതകൾ",
+  "old_mastodon.poll.duration": "തിരഞ്ഞെടുപ്പിന്റെ സമയദൈർഖ്യം",
+  "old_mastodon.poll.add": "ഒരു പോൾ ചേർക്കുക",
+  "old_mastodon.poll.remove": "പോൾ നീക്കംചെയ്യുക"
 }

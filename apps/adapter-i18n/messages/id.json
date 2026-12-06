@@ -95,5 +95,21 @@
   "old_mastodon.compose.saved": "Postingan tersimpan.",
   "old_mastodon.profile.featured": "Unggulan",
   "old_mastodon.profile.familiar_one": "Diikuti oleh {name1}",
-  "old_mastodon.profile.familiar_two": "Diikuti oleh {name1} dan {name2}"
+  "old_mastodon.profile.familiar_two": "Diikuti oleh {name1} dan {name2}",
+  "old_mastodon.reader.show_more": "Tampilkan lebih banyak",
+  "old_mastodon.reader.show_less": "Tampilkan lebih sedikit",
+  "old_mastodon.reader.show_anyway": "Show anyway",
+  "old_mastodon.reader.open_media": "Buka media",
+  "old_mastodon.poll.vote": "Pilih",
+  "old_mastodon.poll.votes": "{votes, plural, other {# suara}}",
+  "old_mastodon.poll.closed": "Ditutup",
+  "old_mastodon.poll.option": "Opsi {number}",
+  "old_mastodon.poll.multiple": "Pilihan ganda",
+  "old_mastodon.poll.duration": "Durasi japat",
+  "old_mastodon.poll.add": "Tambah japat",
+  "old_mastodon.poll.remove": "Hapus japat",
+  "old_mastodon.poll.hours": "{number, plural, other {# jam}}",
+  "old_mastodon.poll.days": "{number, plural, other {# hari}}",
+  "old_mastodon.poll.minutes": "{number, plural, other {# menit}}",
+  "old_mastodon.poll.seconds": "{number}d"
 }

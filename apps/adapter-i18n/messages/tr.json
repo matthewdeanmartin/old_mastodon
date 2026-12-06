@@ -153,5 +153,22 @@
   "old_mastodon.profile.unfeature_tag": "Profilimde öne çıkarma",
   "old_mastodon.profile.familiar_one": "{name1} tarafından takip ediliyor",
   "old_mastodon.profile.familiar_two": "{name1} ve {name2} tarafından takip ediliyor",
-  "old_mastodon.profile.familiar_many": "{name1}, {name2}, {othersCount, plural, one {# diğer} other {# diğer}} bildiğiniz kişi tarafından takip ediliyor"
+  "old_mastodon.profile.familiar_many": "{name1}, {name2}, {othersCount, plural, one {# diğer} other {# diğer}} bildiğiniz kişi tarafından takip ediliyor",
+  "old_mastodon.reader.show_more": "Daha fazla göster",
+  "old_mastodon.reader.show_less": "Daha az göster",
+  "old_mastodon.reader.show_anyway": "Yine de göster",
+  "old_mastodon.reader.open_media": "Medyayı açmak için",
+  "old_mastodon.reader.edited": "Son düzenleme {date}",
+  "old_mastodon.poll.vote": "Oyla",
+  "old_mastodon.poll.votes": "{votes, plural, one {# oy} other {# oy}}",
+  "old_mastodon.poll.closed": "Kapandı",
+  "old_mastodon.poll.option": "Seçenek {number}",
+  "old_mastodon.poll.multiple": "Çoktan seçmeli",
+  "old_mastodon.poll.duration": "Anket süresi",
+  "old_mastodon.poll.add": "Bir anket ekleyin",
+  "old_mastodon.poll.remove": "Anketi kaldır",
+  "old_mastodon.poll.hours": "{number, plural, one {# saat} other {# saat}}",
+  "old_mastodon.poll.days": "{number, plural, one {# gün} other {# gün}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# dakika} other {# dakika}}",
+  "old_mastodon.poll.seconds": "{number}sn"
 }

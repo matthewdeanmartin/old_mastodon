@@ -153,5 +153,22 @@
   "old_mastodon.profile.unfeature_tag": "Fremhæv ikke på profil",
   "old_mastodon.profile.familiar_one": "Følges af {name1}",
   "old_mastodon.profile.familiar_two": "Følges af {name1} og {name2}",
-  "old_mastodon.profile.familiar_many": "Følges af {name1}, {name2} og {othersCount, plural, one {# mere, man kender} other {# mere, du kender}}"
+  "old_mastodon.profile.familiar_many": "Følges af {name1}, {name2} og {othersCount, plural, one {# mere, man kender} other {# mere, du kender}}",
+  "old_mastodon.reader.show_more": "Vis flere",
+  "old_mastodon.reader.show_less": "Vis mindre",
+  "old_mastodon.reader.show_anyway": "Vis alligevel",
+  "old_mastodon.reader.open_media": "Åbn medier",
+  "old_mastodon.reader.edited": "Senest redigeret {date}",
+  "old_mastodon.poll.vote": "Stem",
+  "old_mastodon.poll.votes": "{votes, plural, one {# stemme} other {# stemmer}}",
+  "old_mastodon.poll.closed": "Lukket",
+  "old_mastodon.poll.option": "Valgmulighed {number}",
+  "old_mastodon.poll.multiple": "Multivalg",
+  "old_mastodon.poll.duration": "Afstemningens varighed",
+  "old_mastodon.poll.add": "Tilføj en afstemning",
+  "old_mastodon.poll.remove": "Fjern afstemning",
+  "old_mastodon.poll.hours": "{number, plural, one {# time} other {# timer}}",
+  "old_mastodon.poll.days": "{number, plural, one {# dag} other {# dage}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# minut} other {# minutter}}",
+  "old_mastodon.poll.seconds": "{number}s"
 }

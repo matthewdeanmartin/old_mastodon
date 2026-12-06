@@ -48,7 +48,7 @@ smoke test. The owner authorizes commits per batch only (message style
    (last server-rendered commit before React). `upstream/v0/app` = original
    Haml/SCSS/images; `apps/v0/frontend` = copy with one recorded patch
    (local Roboto instead of Google Fonts; `background-photo.jpeg` → `.jpg`
-   typo fix). React 16 rebuild in `apps/v0/{app,main,api,locale}.jsx/js`,
+   typo fix). React 19 rebuild in `apps/v0/{app,main,api,locale}.jsx/js`,
    built by `scripts/build-v0.mjs`. Pages: sign-in, dashboard home (compose +
    timeline), Edit profile (update_credentials), profiles, threads,
    followers/following, guest browsing (`?server=`; guest start = server's
@@ -215,5 +215,5 @@ tests/e2e/preferences.spec.cjs.
   before rerunning.
 - Pushes run only smoke tests in CI; full suite = Actions "Run workflow" with
   "full", or `npm run test:e2e` locally.
-- React 16 (v0–v1) recycles events: capture `event.currentTarget` before `await`.
+- React 16 (v1) recycles events: capture `event.currentTarget` before `await`.
 - The mock can't stream to v4.3/v5 (`/api/v1/streaming/` path); real servers can.

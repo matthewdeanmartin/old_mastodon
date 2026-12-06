@@ -153,5 +153,22 @@
   "old_mastodon.profile.unfeature_tag": "Ne legyen kiemelve a profilodon",
   "old_mastodon.profile.familiar_one": "{name1} követi",
   "old_mastodon.profile.familiar_two": "{name1} és {name2} követi",
-  "old_mastodon.profile.familiar_many": "{name1}, {name2} és még {othersCount, plural, one {egy valaki} other {# valaki}}, akit ismersz"
+  "old_mastodon.profile.familiar_many": "{name1}, {name2} és még {othersCount, plural, one {egy valaki} other {# valaki}}, akit ismersz",
+  "old_mastodon.reader.show_more": "Több mutatása",
+  "old_mastodon.reader.show_less": "Kevesebb mutatása",
+  "old_mastodon.reader.show_anyway": "Megjelenítés mindenképp",
+  "old_mastodon.reader.open_media": "Média megnyitása",
+  "old_mastodon.reader.edited": "Utoljára szerkesztve {date}",
+  "old_mastodon.poll.vote": "Szavazás",
+  "old_mastodon.poll.votes": "{votes, plural, one {# szavazat} other {# szavazat}}",
+  "old_mastodon.poll.closed": "Lezárva",
+  "old_mastodon.poll.option": "Válasz {number}",
+  "old_mastodon.poll.multiple": "Több lehetőség",
+  "old_mastodon.poll.duration": "Szavazás időtartama",
+  "old_mastodon.poll.add": "Új szavazás",
+  "old_mastodon.poll.remove": "Szavazás eltávolítása",
+  "old_mastodon.poll.hours": "{number, plural, one {# óra} other {# óra}}",
+  "old_mastodon.poll.days": "{number, plural, one {# nap} other {# nap}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# perc} other {# perc}}",
+  "old_mastodon.poll.seconds": "{number}mp"
 }

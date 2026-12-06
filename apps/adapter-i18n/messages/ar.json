@@ -146,5 +146,22 @@
   "old_mastodon.profile.unfeature_tag": "أزله من العرض على الملف الشخصي",
   "old_mastodon.profile.familiar_one": "يتبعه {name1}",
   "old_mastodon.profile.familiar_two": "يتبعه {name1} و {name2}",
-  "old_mastodon.profile.familiar_many": "يتبعه {name1}، {name2} و{othersCount, plural, one {شخص آخر تعرفه} other {# أشخاص آخرون تعرفهم}}"
+  "old_mastodon.profile.familiar_many": "يتبعه {name1}، {name2} و{othersCount, plural, one {شخص آخر تعرفه} other {# أشخاص آخرون تعرفهم}}",
+  "old_mastodon.reader.show_more": "تفاصيل أكثر",
+  "old_mastodon.reader.show_less": "تفاصيل أقلّ",
+  "old_mastodon.reader.show_anyway": "إظهار على أي حال",
+  "old_mastodon.reader.open_media": "لفتح الوسائط",
+  "old_mastodon.reader.edited": "آخر تعديل يوم {date}",
+  "old_mastodon.poll.vote": "صَوّت",
+  "old_mastodon.poll.votes": "{votes, plural, one {# صوت} other {# أصوات}}",
+  "old_mastodon.poll.closed": "انتهى",
+  "old_mastodon.poll.option": "الخيار {number}",
+  "old_mastodon.poll.multiple": "متعدد الخيارات",
+  "old_mastodon.poll.duration": "مُدَّة اِستطلاع الرأي",
+  "old_mastodon.poll.add": "إضافة استطلاع للرأي",
+  "old_mastodon.poll.remove": "إزالة استطلاع الرأي",
+  "old_mastodon.poll.hours": "{number, plural, one {# ساعة} other {# ساعات}}",
+  "old_mastodon.poll.days": "{number, plural, one {# يوم} other {# أيام}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {دقيقة واحدة}two {دقيقتان} other {# دقائق}}",
+  "old_mastodon.poll.seconds": "{number}ثا"
 }

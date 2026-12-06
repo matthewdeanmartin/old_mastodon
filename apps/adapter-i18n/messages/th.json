@@ -131,5 +131,22 @@
   "old_mastodon.profile.unfeature_tag": "ไม่แสดงในโปรไฟล์",
   "old_mastodon.profile.familiar_one": "ติดตามโดย {name1}",
   "old_mastodon.profile.familiar_two": "ติดตามโดย {name1} และ {name2}",
-  "old_mastodon.profile.familiar_many": "ติดตามโดย {name1}, {name2}, และ {othersCount, plural, one {อีกหนึ่งผู้ใช้ที่คุณรู้จัก} other {# ผู้ใช้อื่น ๆ ที่คุณรู้จัก}}"
+  "old_mastodon.profile.familiar_many": "ติดตามโดย {name1}, {name2}, และ {othersCount, plural, one {อีกหนึ่งผู้ใช้ที่คุณรู้จัก} other {# ผู้ใช้อื่น ๆ ที่คุณรู้จัก}}",
+  "old_mastodon.reader.show_more": "แสดงเพิ่มเติม",
+  "old_mastodon.reader.show_less": "แสดงน้อยลง",
+  "old_mastodon.reader.show_anyway": "แสดงต่อไป",
+  "old_mastodon.reader.open_media": "เปิดสื่อ",
+  "old_mastodon.reader.edited": "แก้ไขล่าสุดเมื่อ {date}",
+  "old_mastodon.poll.vote": "ลงคะแนน",
+  "old_mastodon.poll.votes": "{votes, plural, other {# การลงคะแนน}}",
+  "old_mastodon.poll.closed": "ปิดแล้ว",
+  "old_mastodon.poll.option": "ตัวเลือก {number}",
+  "old_mastodon.poll.multiple": "หลายตัวเลือก",
+  "old_mastodon.poll.duration": "ระยะเวลาการสำรวจความคิดเห็น",
+  "old_mastodon.poll.add": "เพิ่มการสำรวจความคิดเห็น",
+  "old_mastodon.poll.remove": "เอาการสำรวจความคิดเห็นออก",
+  "old_mastodon.poll.hours": "{number, plural, other {# ชั่วโมง}}",
+  "old_mastodon.poll.days": "{number, plural, other {# วัน}}",
+  "old_mastodon.poll.minutes": "{number, plural, other {# นาที}}",
+  "old_mastodon.poll.seconds": "{number} วินาที"
 }

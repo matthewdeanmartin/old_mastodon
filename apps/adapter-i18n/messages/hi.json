@@ -93,5 +93,17 @@
   "old_mastodon.profile.featured": "प्रचलित",
   "old_mastodon.profile.familiar_one": "{name1} ने अनुसरण किया है",
   "old_mastodon.profile.familiar_two": "{name1} और {name2} ने अनुसरण किया है",
-  "old_mastodon.profile.familiar_many": "{name1}{name2} और {othersCount, plural, one {एक और जिन्हे आप जानते है} other {# और जिन्हे आप जानते है}}"
+  "old_mastodon.profile.familiar_many": "{name1}{name2} और {othersCount, plural, one {एक और जिन्हे आप जानते है} other {# और जिन्हे आप जानते है}}",
+  "old_mastodon.reader.show_more": "और दिखाएँ",
+  "old_mastodon.reader.show_less": "कम दिखाएं",
+  "old_mastodon.reader.open_media": "to open media",
+  "old_mastodon.reader.edited": "पिछला संशोधन {date}",
+  "old_mastodon.poll.vote": "वोट",
+  "old_mastodon.poll.closed": "बंद कर दिया",
+  "old_mastodon.poll.option": "विकल्प {number}",
+  "old_mastodon.poll.multiple": "बहुविकल्पी",
+  "old_mastodon.poll.duration": "चुनाव की अवधि",
+  "old_mastodon.poll.hours": "{number, plural,one {# घंटा} other {# घंटे}}",
+  "old_mastodon.poll.days": "{number, plural,one {# दिन} other {# दिन}}",
+  "old_mastodon.poll.seconds": "{number} सेकंड"
 }

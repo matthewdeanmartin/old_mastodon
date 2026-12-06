@@ -153,5 +153,22 @@
   "old_mastodon.profile.unfeature_tag": "Non mostrare sul profilo",
   "old_mastodon.profile.familiar_one": "Seguito da {name1}",
   "old_mastodon.profile.familiar_two": "Seguito da {name1} e {name2}",
-  "old_mastodon.profile.familiar_many": "Seguito da {name1}, {name2}, e {othersCount, plural, one {un altro che conosci} other {altri # che conosci}}"
+  "old_mastodon.profile.familiar_many": "Seguito da {name1}, {name2}, e {othersCount, plural, one {un altro che conosci} other {altri # che conosci}}",
+  "old_mastodon.reader.show_more": "Mostra di più",
+  "old_mastodon.reader.show_less": "Mostra meno",
+  "old_mastodon.reader.show_anyway": "Mostra comunque",
+  "old_mastodon.reader.open_media": "Apre i multimedia",
+  "old_mastodon.reader.edited": "Ultima modifica {date}",
+  "old_mastodon.poll.vote": "Vota",
+  "old_mastodon.poll.votes": "{votes, plural, one {# voto} other {# voti}}",
+  "old_mastodon.poll.closed": "Chiuso",
+  "old_mastodon.poll.option": "Opzione {number}",
+  "old_mastodon.poll.multiple": "Scelta multipla",
+  "old_mastodon.poll.duration": "Durata del sondaggio",
+  "old_mastodon.poll.add": "Aggiungi un sondaggio",
+  "old_mastodon.poll.remove": "Rimuovi il sondaggio",
+  "old_mastodon.poll.hours": "{number, plural, one {# ora} other {# ore}}",
+  "old_mastodon.poll.days": "{number, plural, one {# giorno} other {# giorni}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# minuto} other {# minuti}}",
+  "old_mastodon.poll.seconds": "{number}s"
 }

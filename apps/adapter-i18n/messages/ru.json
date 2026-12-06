@@ -153,5 +153,22 @@
   "old_mastodon.profile.unfeature_tag": "Не рекомендовать в профиле",
   "old_mastodon.profile.familiar_one": "В подписках у {name1}",
   "old_mastodon.profile.familiar_two": "В подписках у {name1} и {name2}",
-  "old_mastodon.profile.familiar_many": "В подписках у {name1}, {name2}, и ещё {othersCount, plural, one {# человека, которого вы знаете} other {# человек, которых вы знаете}}"
+  "old_mastodon.profile.familiar_many": "В подписках у {name1}, {name2}, и ещё {othersCount, plural, one {# человека, которого вы знаете} other {# человек, которых вы знаете}}",
+  "old_mastodon.reader.show_more": "Показать больше",
+  "old_mastodon.reader.show_less": "Показать меньше",
+  "old_mastodon.reader.show_anyway": "Всё равно показать",
+  "old_mastodon.reader.open_media": "открыть медиа",
+  "old_mastodon.reader.edited": "Последнее изменение: {date}",
+  "old_mastodon.poll.vote": "Голосовать",
+  "old_mastodon.poll.votes": "{votes, plural, one {# голос} many {# голосов} other {# голоса}}",
+  "old_mastodon.poll.closed": "Завершён",
+  "old_mastodon.poll.option": "Вариант {number}",
+  "old_mastodon.poll.multiple": "Несколько вариантов ответа",
+  "old_mastodon.poll.duration": "Продолжительность",
+  "old_mastodon.poll.add": "Добавить опрос",
+  "old_mastodon.poll.remove": "Удалить опрос",
+  "old_mastodon.poll.hours": "{number, plural, one {# час} few {# часа} other {# часов}}",
+  "old_mastodon.poll.days": "{number, plural, one {# день} few {# дня} other {# дней}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# минута} few {# минуты} other {# минут}}",
+  "old_mastodon.poll.seconds": "{number} с."
 }

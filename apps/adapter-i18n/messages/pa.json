@@ -121,5 +121,19 @@
   "old_mastodon.profile.feature_tag": "ਪਰੋਫਾਇਲ ਉੱਤੇ ਫ਼ੀਚਰ",
   "old_mastodon.profile.unfeature_tag": "ਪਰੋਫਾਇਲ ਉੱਤੇ ਫ਼ੀਚਰ ਨਾ ਕਰੋ",
   "old_mastodon.profile.familiar_one": "{name1} ਵਲੋਂ ਫ਼ਾਲੋ ਕੀਤਾ",
-  "old_mastodon.profile.familiar_two": "{name1} ਅਤੇ {name2} ਵਲੋਂ ਫ਼ਾਲੋ ਕੀਤਾ"
+  "old_mastodon.profile.familiar_two": "{name1} ਅਤੇ {name2} ਵਲੋਂ ਫ਼ਾਲੋ ਕੀਤਾ",
+  "old_mastodon.reader.show_more": "ਵੱਧ ਦਿਖਾਓ",
+  "old_mastodon.reader.show_less": "ਘੱਟ ਦਿਖਾਓ",
+  "old_mastodon.reader.show_anyway": "ਕਿਵੇਂ ਵੀ ਵੇਖਾਓ",
+  "old_mastodon.reader.open_media": "ਮੀਡੀਏ ਨੂੰ ਖੋਲ੍ਹੋ",
+  "old_mastodon.reader.edited": "ਆਖਰੀ ਸੋਧ ਦੀ ਤਾਰੀਖ {date}",
+  "old_mastodon.poll.vote": "ਵੋਟ ਪਾਓ",
+  "old_mastodon.poll.closed": "ਬੰਦ ਹੈ",
+  "old_mastodon.poll.option": "{number} ਚੋਣ",
+  "old_mastodon.poll.multiple": "ਕਈ ਚੋਣਾਂ",
+  "old_mastodon.poll.duration": "ਵੋਟ ਲਈ ਸਮਾਂ",
+  "old_mastodon.poll.hours": "{number, plural, one {# ਘੰਟਾ} other {# ਘੰਟੇ}}",
+  "old_mastodon.poll.days": "{number, plural, one {# ਦਿਨ} other {# ਦਿਨ}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# ਮਿੰਟ} other {# ਮਿੰਟ}}",
+  "old_mastodon.poll.seconds": "{number}ਸ"
 }

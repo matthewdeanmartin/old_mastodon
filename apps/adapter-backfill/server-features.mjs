@@ -7,7 +7,7 @@ const QUOTE_POLICIES = ['public', 'followers', 'nobody'];
 const positive = (value, fallback) => Number.isSafeInteger(value) && value > 0 ? value : fallback;
 const historicalDurations = [300, 1800, 3600, 21600, 86400, 259200, 604800];
 
-function composerLimits(configuration = {}) {
+export function composerLimits(configuration = {}) {
   const statuses = configuration?.statuses || {};
   const polls = configuration?.polls || {};
   const min = positive(polls.min_expiration, historicalDurations[0]);

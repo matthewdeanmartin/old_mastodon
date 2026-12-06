@@ -153,5 +153,22 @@
   "old_mastodon.profile.unfeature_tag": "Не паказваць у профілі",
   "old_mastodon.profile.familiar_one": "Мае сярод падпісчыкаў {name1}",
   "old_mastodon.profile.familiar_two": "Мае сярод падпісчыкаў {name1} і {name2}",
-  "old_mastodon.profile.familiar_many": "Мае сярод падпісчыкаў {name1}, {name2}, і {othersCount, plural, one {яшчэ #-го чалавека, знаёмага Вам} few {яшчэ #-х чалавек, знаёмых Вам} many {яшчэ # людзей, знаёмых Вам} other {яшчэ # чалавек, знаёмых Вам}}"
+  "old_mastodon.profile.familiar_many": "Мае сярод падпісчыкаў {name1}, {name2}, і {othersCount, plural, one {яшчэ #-го чалавека, знаёмага Вам} few {яшчэ #-х чалавек, знаёмых Вам} many {яшчэ # людзей, знаёмых Вам} other {яшчэ # чалавек, знаёмых Вам}}",
+  "old_mastodon.reader.show_more": "Паказаць больш",
+  "old_mastodon.reader.show_less": "Паказаць меньш",
+  "old_mastodon.reader.show_anyway": "Усё адно паказаць",
+  "old_mastodon.reader.open_media": "Адкрыць медыя",
+  "old_mastodon.reader.edited": "Апошняе рэдагаванне {date}",
+  "old_mastodon.poll.vote": "Прагаласаваць",
+  "old_mastodon.poll.votes": "{votes, plural, one {# голас} few {# галасы} many {# галасоў} other {# голасу}}",
+  "old_mastodon.poll.closed": "Закрыта",
+  "old_mastodon.poll.option": "Варыянт {number}",
+  "old_mastodon.poll.multiple": "Множны выбар",
+  "old_mastodon.poll.duration": "Працягласць апытання",
+  "old_mastodon.poll.add": "Дадаць апытанне",
+  "old_mastodon.poll.remove": "Выдаліць апытанне",
+  "old_mastodon.poll.hours": "{number, plural, one {# гадзіна} few {# гадзіны} many {# гадзін} other {# гадзіны}}",
+  "old_mastodon.poll.days": "{number, plural, one {# дзень} few {# дні} many {# дзён} other {# дня}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# хвіліна} few {# хвіліны} many {# хвілін} other {# хвіліны}}",
+  "old_mastodon.poll.seconds": "{number} с"
 }

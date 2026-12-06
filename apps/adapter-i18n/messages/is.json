@@ -153,5 +153,22 @@
   "old_mastodon.profile.unfeature_tag": "Ekki birta á notandasniði",
   "old_mastodon.profile.familiar_one": "Fylgt af {name1}",
   "old_mastodon.profile.familiar_two": "Fylgt af {name1} og {name2}",
-  "old_mastodon.profile.familiar_many": "Fylgt af {name1}, {name2} og {othersCount, plural, one {einum öðrum sem þú þekkir} other {# öðrum sem þú þekkir}}"
+  "old_mastodon.profile.familiar_many": "Fylgt af {name1}, {name2} og {othersCount, plural, one {einum öðrum sem þú þekkir} other {# öðrum sem þú þekkir}}",
+  "old_mastodon.reader.show_more": "Sýna meira",
+  "old_mastodon.reader.show_less": "Sýna minna",
+  "old_mastodon.reader.show_anyway": "Birta samt",
+  "old_mastodon.reader.open_media": "Opna margmiðlunargögn",
+  "old_mastodon.reader.edited": "Síðast breytt {date}",
+  "old_mastodon.poll.vote": "Greiða atkvæði",
+  "old_mastodon.poll.votes": "{votes, plural, one {# atkvæði} other {# atkvæði}}",
+  "old_mastodon.poll.closed": "Lokuð",
+  "old_mastodon.poll.option": "Valkostur {number}",
+  "old_mastodon.poll.multiple": "Margir valkostir",
+  "old_mastodon.poll.duration": "Tímalengd könnunar",
+  "old_mastodon.poll.add": "Bæta við könnun",
+  "old_mastodon.poll.remove": "Fjarlægja könnun",
+  "old_mastodon.poll.hours": "{number, plural, one {# klukkustund} other {# klukkustundir}}",
+  "old_mastodon.poll.days": "{number, plural, one {# dagur} other {# dagar}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# mínúta} other {# mínútur}}",
+  "old_mastodon.poll.seconds": "{number}sek"
 }

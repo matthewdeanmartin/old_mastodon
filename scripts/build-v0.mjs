@@ -4,9 +4,11 @@
 import { build } from 'esbuild';
 import * as sass from 'sass';
 import { cpSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { resolve } from 'node:path';
+import { createRequire } from 'node:module';
+import { dirname, resolve } from 'node:path';
 
 const app = resolve('apps/v0');
+const requireV0 = createRequire(resolve(app, 'package.json'));
 const out = resolve('dist/v0');
 
 export async function buildV0(adapterLanguages) {
@@ -19,6 +21,11 @@ export async function buildV0(adapterLanguages) {
   }).css;
   writeFileSync(resolve(out, 'styles/style.css'), css);
   cpSync(resolve(app, 'frontend/assets/images'), resolve(out, 'images'), { recursive: true });
+  cpSync(resolve(app, 'background-1600.webp'), resolve(out, 'images/background-1600.webp'));
+  mkdirSync(resolve(out, 'locales'), { recursive: true });
+  for (const code of adapterLanguages) {
+    cpSync(resolve('apps/adapter-i18n/messages', code + '.json'), resolve(out, 'locales', code + '.json'));
+  }
   mkdirSync(resolve(out, 'fonts'), { recursive: true });
   cpSync('node_modules/font-awesome/fonts', resolve(out, 'fonts'), { recursive: true });
   for (const file of ['roboto/roboto-regular-webfont.woff2', 'roboto/roboto-italic-webfont.woff2', 'roboto/roboto-medium-webfont.woff2', 'roboto-mono/robotomono-regular-webfont.woff2']) {
@@ -26,6 +33,9 @@ export async function buildV0(adapterLanguages) {
   }
   await build({
     entryPoints: [resolve(app, 'main.jsx')], bundle: true, outfile: resolve(out, 'app.js'),
+    jsx: 'automatic',
+    // npm may hoist router dependencies alongside the historical React runtime.
+    alias: Object.fromEntries(['react', 'react-dom'].map(name => [name, dirname(requireV0.resolve(name + '/package.json'))])),
     loader: { '.js': 'jsx' }, define: {
       'process.env.NODE_ENV': '"production"',
       __OLD_MASTODON_ADAPTER_LANGUAGES__: JSON.stringify(adapterLanguages),

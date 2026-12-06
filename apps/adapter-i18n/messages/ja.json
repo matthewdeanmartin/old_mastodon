@@ -141,5 +141,22 @@
   "old_mastodon.profile.unfeature_tag": "プロフィールから外す",
   "old_mastodon.profile.familiar_one": "{name1} さんがフォローしています",
   "old_mastodon.profile.familiar_two": "{name1} さんと {name2} さんもフォローしています",
-  "old_mastodon.profile.familiar_many": "{name1}、{name2}、他{othersCount, plural, one {one other you know} other {# others you know}}人のユーザーにフォローされています"
+  "old_mastodon.profile.familiar_many": "{name1}、{name2}、他{othersCount, plural, one {one other you know} other {# others you know}}人のユーザーにフォローされています",
+  "old_mastodon.reader.show_more": "続きを表示",
+  "old_mastodon.reader.show_less": "表示を減らす",
+  "old_mastodon.reader.show_anyway": "承知して表示",
+  "old_mastodon.reader.open_media": "メディアを開く",
+  "old_mastodon.reader.edited": "最終更新日 {date}",
+  "old_mastodon.poll.vote": "投票",
+  "old_mastodon.poll.votes": "{votes}票",
+  "old_mastodon.poll.closed": "終了",
+  "old_mastodon.poll.option": "項目{number}",
+  "old_mastodon.poll.multiple": "複数選択",
+  "old_mastodon.poll.duration": "アンケート期間",
+  "old_mastodon.poll.add": "アンケートを追加",
+  "old_mastodon.poll.remove": "アンケートを削除",
+  "old_mastodon.poll.hours": "{number}時間",
+  "old_mastodon.poll.days": "{number}日",
+  "old_mastodon.poll.minutes": "{number}分",
+  "old_mastodon.poll.seconds": "{number}秒前"
 }

@@ -153,5 +153,22 @@
   "old_mastodon.profile.unfeature_tag": "Mos e përfshi në profil",
   "old_mastodon.profile.familiar_one": "Ndjekur nga {name1}",
   "old_mastodon.profile.familiar_two": "Ndjekur nga {name1} dhe {name2}",
-  "old_mastodon.profile.familiar_many": "Ndjekur nga {name1}, {name2} dhe {othersCount, plural, one {një tjetër që njihni} other {# të tjerë që njihni}}"
+  "old_mastodon.profile.familiar_many": "Ndjekur nga {name1}, {name2} dhe {othersCount, plural, one {një tjetër që njihni} other {# të tjerë që njihni}}",
+  "old_mastodon.reader.show_more": "Shfaq më tepër",
+  "old_mastodon.reader.show_less": "Shfaq më pak",
+  "old_mastodon.reader.show_anyway": "Shfaqe, sido qoftë",
+  "old_mastodon.reader.open_media": "Për hapje mediash",
+  "old_mastodon.reader.edited": "Përpunuar së fundi më {date}",
+  "old_mastodon.poll.vote": "Votoni",
+  "old_mastodon.poll.votes": "{votes, plural, one {# votë} other {# vota}}",
+  "old_mastodon.poll.closed": "I mbyllur",
+  "old_mastodon.poll.option": "Mundësia {number}",
+  "old_mastodon.poll.multiple": "Shumë zgjedhje",
+  "old_mastodon.poll.duration": "Kohëzgjatje pyetësori",
+  "old_mastodon.poll.add": "Shtoni një pyetësor",
+  "old_mastodon.poll.remove": "Hiqe pyetësorin",
+  "old_mastodon.poll.hours": "{number, plural, one {# orë} other {# orë}}",
+  "old_mastodon.poll.days": "{number, plural, one {# ditë} other {# ditë}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# minutë} other {# minuta}}",
+  "old_mastodon.poll.seconds": "{number}s"
 }

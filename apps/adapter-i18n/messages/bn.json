@@ -92,5 +92,14 @@
   "old_mastodon.profile.featured": "ফিচারড/ বৈশিষ্ট্য যুক্ত",
   "old_mastodon.profile.familiar_one": "{name1} আপনাকে অনুসরণ করছেন",
   "old_mastodon.profile.familiar_two": "{name1} এবং {name2} আপনাকে অনুসরণ করছেন",
-  "old_mastodon.profile.familiar_many": "আপনাকে {name1},{name2}, এবং {othersCount, plural, one {one other you know} other {# others you know}}অনুসরণ করছেন"
+  "old_mastodon.profile.familiar_many": "আপনাকে {name1},{name2}, এবং {othersCount, plural, one {one other you know} other {# others you know}}অনুসরণ করছেন",
+  "old_mastodon.reader.open_media": "মিডিয়া খলার জন্য",
+  "old_mastodon.poll.vote": "ভোট",
+  "old_mastodon.poll.closed": "বন্ধ",
+  "old_mastodon.poll.duration": "ভোটগ্রহনের সময়",
+  "old_mastodon.poll.add": "একটা নির্বাচন যোগ করতে",
+  "old_mastodon.poll.remove": "নির্বাচন বাদ দিতে",
+  "old_mastodon.poll.hours": "{number, plural, one {# ঘটা} other {# ঘটা}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# মিনিট} other {# মিনিট}}",
+  "old_mastodon.poll.seconds": "{number} সেকেন্ড"
 }

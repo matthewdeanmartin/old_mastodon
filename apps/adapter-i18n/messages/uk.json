@@ -149,5 +149,22 @@
   "old_mastodon.profile.featured": "Рекомендоване",
   "old_mastodon.profile.familiar_one": "Має серед підписників {name1}",
   "old_mastodon.profile.familiar_two": "Має серед підписників {name1} та {name2}",
-  "old_mastodon.profile.familiar_many": "Має серед підисників {name1}, {name2} та ще {othersCount, plural, one {# відомого вам користувача} few {# відомих вам користувачів} many {# відомих вам користувачів} other {# відомих вам користувачів}}"
+  "old_mastodon.profile.familiar_many": "Має серед підисників {name1}, {name2} та ще {othersCount, plural, one {# відомого вам користувача} few {# відомих вам користувачів} many {# відомих вам користувачів} other {# відомих вам користувачів}}",
+  "old_mastodon.reader.show_more": "Розгорнути",
+  "old_mastodon.reader.show_less": "Згорнути",
+  "old_mastodon.reader.show_anyway": "Усе одно показати",
+  "old_mastodon.reader.open_media": "Відкрити медіа",
+  "old_mastodon.reader.edited": "Востаннє змінено {date}",
+  "old_mastodon.poll.vote": "Проголосувати",
+  "old_mastodon.poll.votes": "{votes, plural, one {# голос} few {# голоси} many {# голосів} other {# голоса}}",
+  "old_mastodon.poll.closed": "Закрито",
+  "old_mastodon.poll.option": "Варіант {number}",
+  "old_mastodon.poll.multiple": "Кілька варіантів",
+  "old_mastodon.poll.duration": "Тривалість опитування",
+  "old_mastodon.poll.add": "Додати опитування",
+  "old_mastodon.poll.remove": "Видалити опитування",
+  "old_mastodon.poll.hours": "{number, plural, one {# година} few {# години} other {# годин}}",
+  "old_mastodon.poll.days": "{number, plural, one {# день} few {# дні} other {# днів}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# хвилина} few {# хвилини} other {# хвилин}}",
+  "old_mastodon.poll.seconds": "{number}с"
 }

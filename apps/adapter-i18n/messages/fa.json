@@ -153,5 +153,22 @@
   "old_mastodon.profile.unfeature_tag": "معرّفی نکردن در نمایه",
   "old_mastodon.profile.familiar_one": "پی‌گرفته از سوی {name1}",
   "old_mastodon.profile.familiar_two": "پی‌گرفته از سوی {name1} و {name2}",
-  "old_mastodon.profile.familiar_many": "پی‌گرفته از سوی {name1}، {name2} و {othersCount, plural,one {یکی دیگر از پی‌گرفته‌هایتان} other {# نفر دیگر از پی‌گرفته‌هایتان}}"
+  "old_mastodon.profile.familiar_many": "پی‌گرفته از سوی {name1}، {name2} و {othersCount, plural,one {یکی دیگر از پی‌گرفته‌هایتان} other {# نفر دیگر از پی‌گرفته‌هایتان}}",
+  "old_mastodon.reader.show_more": "نمایش بیش‌تر",
+  "old_mastodon.reader.show_less": "نمایش کم‌تر",
+  "old_mastodon.reader.show_anyway": "در هر صورت نشان داده شود",
+  "old_mastodon.reader.open_media": "گشودن رسانه",
+  "old_mastodon.reader.edited": "آخرین ویرایش {date}",
+  "old_mastodon.poll.vote": "رأی",
+  "old_mastodon.poll.votes": "{votes, plural, one {# رأی} other {# رأی}}",
+  "old_mastodon.poll.closed": "پایان‌یافته",
+  "old_mastodon.poll.option": "گزینهٔ {number}",
+  "old_mastodon.poll.multiple": "چند گزینه‌ای",
+  "old_mastodon.poll.duration": "مدت نظرسنجی",
+  "old_mastodon.poll.add": "افزودن نظرسنجی",
+  "old_mastodon.poll.remove": "برداشتن نظرسنجی",
+  "old_mastodon.poll.hours": "{number, plural, one {# ساعت} other {# ساعت}}",
+  "old_mastodon.poll.days": "{number, plural, one {# روز} other {# روز}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# دقیقه} other {# دقیقه}}",
+  "old_mastodon.poll.seconds": "{number} ثانیه"
 }

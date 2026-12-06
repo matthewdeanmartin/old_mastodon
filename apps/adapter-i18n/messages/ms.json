@@ -100,5 +100,21 @@
   "old_mastodon.media.add_alt": "Tambah teks alternatif",
   "old_mastodon.compose.published": "Pos telah diterbitkan.",
   "old_mastodon.compose.saved": "Kiriman disimpan.",
-  "old_mastodon.profile.familiar_one": "melayuikutikut{name1}"
+  "old_mastodon.profile.familiar_one": "melayuikutikut{name1}",
+  "old_mastodon.reader.show_more": "Tunjuk lebih",
+  "old_mastodon.reader.show_less": "Tunjuk kurang",
+  "old_mastodon.reader.show_anyway": "Tunjuk saja",
+  "old_mastodon.reader.open_media": "to open media",
+  "old_mastodon.poll.vote": "Undi",
+  "old_mastodon.poll.votes": "{votes, plural, other {# undi}}",
+  "old_mastodon.poll.closed": "Ditutup",
+  "old_mastodon.poll.option": "Pilihan {number}",
+  "old_mastodon.poll.multiple": "Pelbagai pilihan",
+  "old_mastodon.poll.duration": "Tempoh undian",
+  "old_mastodon.poll.add": "Tambah undian",
+  "old_mastodon.poll.remove": "Buang undian",
+  "old_mastodon.poll.hours": "{number, plural, other {# jam}}",
+  "old_mastodon.poll.days": "{number, plural, other {# hari}}",
+  "old_mastodon.poll.minutes": "{number, plural, other {# minit}}",
+  "old_mastodon.poll.seconds": "{number}s"
 }

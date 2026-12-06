@@ -85,5 +85,11 @@
   "old_mastodon.web.use_pending_items": "నెమ్మది మోడ్: టైమ్‌లైన్ అప్‌డేట్‌లను ఒక క్లిక్ వెనుక దాచు",
   "old_mastodon.web.used_by": "{versions} ఉపయోగిస్తాయి",
   "old_mastodon.quote.open": "ఈ స్టేటస్ ను విస్తరించు",
-  "old_mastodon.requests.more": "మరిన్ని లోడ్ చేయి"
+  "old_mastodon.requests.more": "మరిన్ని లోడ్ చేయి",
+  "old_mastodon.reader.open_media": "to open media",
+  "old_mastodon.poll.vote": "ఎన్నుకోండి",
+  "old_mastodon.poll.closed": "మూసివేయబడినవి",
+  "old_mastodon.poll.duration": "ఎన్నిక వ్యవధి",
+  "old_mastodon.poll.add": "ఒక ఎన్నికను చేర్చు",
+  "old_mastodon.poll.remove": "ఎన్నికను తొలగించు"
 }

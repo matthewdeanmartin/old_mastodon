@@ -4,11 +4,15 @@
 // names the template it mirrors. Clickable boost/favourite counters and "load
 // more" paging are additions; the originals were read-only.
 import React, { useEffect, useState } from 'react';
-import { HashRouter, Link, Redirect, Route, Switch, withRouter } from 'react-router-dom';
+import { HashRouter, Link, Navigate, Route, Routes, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { api, clean, displayName, entryClasses, plainText, properStatus, relativeTime, session } from './api';
 import { instanceUrl } from './navigation';
 import { logout } from './session';
 import { t } from '../adapter-i18n/intl.mjs';
+import { quoteView } from '../adapter-backfill/quotes.mjs';
+import { withoutInlineQuote } from '../adapter-backfill/quote-import.mjs';
+import { composerLimits } from '../adapter-backfill/server-features.mjs';
+import { Poll, PollFields } from './poll';
 
 const accountPath = account => `/@${account.acct}`;
 const statusPath = status => `/@${status.account.acct}/${status.id}`;
@@ -33,15 +37,18 @@ export function internalPath(anchor, mentions = []) {
 }
 
 // Server HTML (a post or a bio) whose hashtag and mention links stay in the app.
-const ServerHtml = withRouter(({ html, mentions, className, history }) => (
-  <div className={className} dangerouslySetInnerHTML={{ __html: clean(html) }}
-    onClick={event => {
-      const anchor = event.target.closest('a');
-      if (!anchor || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey) return;
-      const path = internalPath(anchor, mentions);
-      if (path) { event.preventDefault(); history.push(path); }
-    }} />
-));
+function ServerHtml({ html, mentions, className }) {
+  const navigate = useNavigate();
+  return (
+    <div className={className} dangerouslySetInnerHTML={{ __html: clean(html) }}
+      onClick={event => {
+        const anchor = event.target.closest('a');
+        if (!anchor || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey) return;
+        const path = internalPath(anchor, mentions);
+        if (path) { event.preventDefault(); navigate(path); }
+      }} />
+  );
+}
 
 // app/views/application/_logo.html.erb
 export const Logo = ({ dim }) => (
@@ -148,11 +155,53 @@ function Counter({ status, kind, onChange }) {
   );
 }
 
+function Attachments({ status }) {
+  const [revealed, setRevealed] = useState(false);
+  if (!status.media_attachments?.length) return null;
+  return <div className="content">
+    {status.sensitive && <button type="button" aria-expanded={revealed} onClick={() => setRevealed(!revealed)}>
+      {t(revealed ? 'old_mastodon.reader.hide_sensitive' : 'old_mastodon.reader.show_sensitive')}
+    </button>}
+    {(!status.sensitive || revealed) && status.media_attachments.map(media => (
+      <div key={media.id}>
+        {media.type === 'image' ? <a href={media.url}><img className="attachment-preview" loading="lazy"
+          src={media.preview_url || media.url} alt={media.description || t('old_mastodon.reader.open_media')} /></a> :
+          <a href={media.url || media.remote_url}>{media.description || t('old_mastodon.reader.open_media')}</a>}
+      </div>
+    ))}
+  </div>;
+}
+
 // app/views/stream_entries/_status.html.haml
-function StatusEntry({ status: initial, ...position }) {
-  const [status, setStatus] = useState(initial);
+function Quote({ quote, context, nested }) {
+  const target = quote.quoted_status;
+  if (quote.state === 'accepted') {
+    const id = target?.id || quote.quoted_status_id;
+    if (nested && id) return <Link to={'/statuses/' + encodeURIComponent(id)}>{t('old_mastodon.quote.open')}</Link>;
+    if (target?.account && target.id) return <blockquote className="quoted-entry" aria-label={t('old_mastodon.quote.label')}>
+      <StatusEntry status={target} context={context} nested />
+    </blockquote>;
+  }
+  const message = quoteView(quote);
+  return <p className="content">{t(message.id || 'old_mastodon.quote.unavailable', message.values)}</p>;
+}
+
+function StatusEntry({ status: initial, context, nested, ...position }) {
+  const [change, setChange] = useState(null);
+  const status = change?.initial === initial ? change.status : initial;
   const proper = properStatus(status);
-  const update = changed => setStatus(status.reblog ? { ...status, reblog: { ...status.reblog, ...changed } } : { ...status, ...changed });
+  const filters = [...(status.filtered || []), ...(status.reblog?.filtered || [])].map(result => result.filter)
+    .filter(filter => filter?.context?.includes(context) && (!filter.expires_at || Date.parse(filter.expires_at) > Date.now()));
+  const [disclosed, setDisclosed] = useState(null);
+  const [expanded, setExpanded] = useState(null);
+  const titles = [...new Set(filters.map(filter => filter.title).filter(Boolean))].join(', ');
+  const warning = JSON.stringify([proper.id, proper.edited_at, filters.map(filter => [filter.id, filter.title])]);
+  const contentKey = JSON.stringify([proper.id, proper.edited_at, proper.spoiler_text]);
+  if (filters.some(filter => filter.filter_action === 'hide')) return null;
+  if (filters.length && disclosed !== warning) return <div className="entry"><div className="content">
+    {titles || t('old_mastodon.quote.filtered')}{' '}<button type="button" onClick={() => setDisclosed(warning)}>{t('old_mastodon.reader.show_anyway')}</button>
+  </div></div>;
+  const update = changed => setChange({ initial, status: status.reblog ? { ...status, reblog: { ...status.reblog, ...changed } } : { ...status, ...changed } });
   return (
     <div className={entryClasses(status, position)}>
       {status.reblog && (
@@ -167,14 +216,24 @@ function StatusEntry({ status: initial, ...position }) {
             <div className="header__left">
               <Link to={accountPath(proper.account)} className="name"><strong>{displayName(proper.account)}</strong> @{proper.account.acct}</Link>
               {' '}<Link to={statusPath(proper)} className="time"><span title={proper.created_at}>{relativeTime(proper.created_at)}</span></Link>
+              {proper.edited_at && <> <time className="time" dateTime={proper.edited_at} title={proper.edited_at}>{t('old_mastodon.reader.edited', { date: relativeTime(proper.edited_at) })}</time></>}
             </div>
             <div className="header__right">
               <Counter status={proper} kind="reblog" onChange={update} />
               <Counter status={proper} kind="favourite" onChange={update} />
             </div>
           </div>
-          {proper.spoiler_text && <p><strong>{proper.spoiler_text}</strong></p>}
-          <ServerHtml className="content" html={proper.content} mentions={proper.mentions} />
+          {proper.spoiler_text && <p className="content"><strong>{proper.spoiler_text}</strong>{' '}
+            <button type="button" aria-expanded={expanded === contentKey} onClick={() => setExpanded(expanded === contentKey ? null : contentKey)}>
+              {t(expanded === contentKey ? 'old_mastodon.reader.show_less' : 'old_mastodon.reader.show_more')}
+            </button>
+          </p>}
+          {(!proper.spoiler_text || expanded === contentKey) && <>
+            <ServerHtml className="content" html={proper.quote ? withoutInlineQuote(proper.content) : proper.content} mentions={proper.mentions} />
+            <Attachments key={contentKey + proper.sensitive} status={proper} />
+            {proper.poll && <Poll key={proper.poll.id} poll={proper.poll} />}
+            {proper.quote && <Quote quote={proper.quote} context={context} nested={nested} />}
+          </>}
         </div>
       </div>
     </div>
@@ -234,8 +293,8 @@ const AccountHeader = ({ account, active }) => (
 );
 
 // app/views/accounts/show.html.haml
-function AccountPage({ match, location }) {
-  const { acct } = match.params, maxId = maxIdFrom(location);
+function AccountPage({ acct }) {
+  const maxId = maxIdFrom(useLocation());
   const state = useLoad(async () => {
     const account = await lookup(acct);
     const { data, next } = await api(`/api/v1/accounts/${account.id}/statuses?limit=20${maxId ? `&max_id=${maxId}` : ''}`);
@@ -248,7 +307,7 @@ function AccountPage({ match, location }) {
     <PublicLayout>
       <AccountHeader account={account} active="posts" />
       <div className="activity-stream">
-        {statuses.map(status => <StatusEntry key={status.id} status={status} />)}
+        {statuses.map(status => <StatusEntry context="account" key={status.id} status={status} />)}
       </div>
       {statuses.length === 0 && <Nothing />}
       <Pagination base={accountPath(account)} maxId={maxId} next={next} />
@@ -276,8 +335,8 @@ const GridCard = ({ account }) => {
 };
 
 // app/views/accounts/followers.html.haml and following.html.haml
-function FollowPage({ match, location, kind }) {
-  const { acct } = match.params, maxId = maxIdFrom(location);
+function FollowPage({ acct, kind }) {
+  const maxId = maxIdFrom(useLocation());
   const state = useLoad(async () => {
     const account = await lookup(acct);
     const { data, next } = await api(`/api/v1/accounts/${account.id}/${kind}?limit=40${maxId ? `&max_id=${maxId}` : ''}`);
@@ -298,8 +357,8 @@ function FollowPage({ match, location, kind }) {
 }
 
 // app/views/stream_entries/show.html.haml with include_threads
-function StatusPage({ match }) {
-  const { statusId } = match.params;
+function StatusPage() {
+  const { statusId } = useParams();
   const state = useLoad(async () => {
     const [{ data: status }, { data: context }] = await Promise.all([api(`/api/v1/statuses/${statusId}`), api(`/api/v1/statuses/${statusId}/context`)]);
     return { status, context };
@@ -309,9 +368,9 @@ function StatusPage({ match }) {
   return (
     <PublicLayout>
       <div className="activity-stream activity-stream-headless">
-        {context.ancestors.map(item => <StatusEntry key={item.id} status={item} predecessor />)}
-        <StatusEntry key={status.id} status={status} center />
-        {context.descendants.map(item => <StatusEntry key={item.id} status={item} successor />)}
+        {context.ancestors.map(item => <StatusEntry context="thread" key={item.id} status={item} predecessor />)}
+        <StatusEntry context="thread" key={status.id} status={status} center />
+        {context.descendants.map(item => <StatusEntry context="thread" key={item.id} status={item} successor />)}
       </div>
     </PublicLayout>
   );
@@ -319,15 +378,44 @@ function StatusPage({ match }) {
 
 // Not in 2016 (hashtags arrived later that year): the tag's public feed, laid
 // out like a profile page so hashtags in posts have somewhere to go.
-function TagPage({ match, location }) {
-  const { tag } = match.params, maxId = maxIdFrom(location);
+function TagFollow({ tag }) {
+  const path = '/api/v1/tags/' + encodeURIComponent(tag);
+  const [following, setFollowing] = useState(null);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState('');
+  useEffect(() => {
+    let current = true;
+    api(path).then(({ data }) => { if (current) setFollowing(data.following); }).catch(() => {});
+    return () => { current = false; };
+  }, [path]);
+  if (typeof following !== 'boolean') return null;
+  const toggle = async () => {
+    setBusy(true);
+    setError('');
+    try {
+      const { data } = await api(path + (following ? '/unfollow' : '/follow'), { method: 'POST' });
+      setFollowing(data.following);
+    } catch (failure) { setError(failure.message); }
+    finally { setBusy(false); }
+  };
+  return <>
+    <button type="button" className="btn" aria-pressed={following} disabled={busy} onClick={toggle}>
+      {t(following ? 'old_mastodon.tag.unfollow' : 'old_mastodon.tag.follow')}
+    </button>
+    {error && <p role="alert">{error}</p>}
+  </>;
+}
+
+function TagPage() {
+  const { tag } = useParams();
+  const maxId = maxIdFrom(useLocation());
   const state = useLoad(() => api(`/api/v1/timelines/tag/${encodeURIComponent(tag)}?limit=20${maxId ? `&max_id=${maxId}` : ''}`), `${tag}:${maxId}`);
   useEffect(() => { document.title = `#${tag} - Mastodon`; }, [tag]);
   return (
     <PublicLayout>
-      <div className="card tag-card"><h1 className="name">#{tag}</h1></div>
+      <div className="card tag-card"><h1 className="name">#{tag}</h1>{signedIn() && <TagFollow tag={tag} key={tag} />}</div>
       <div className="activity-stream">
-        {state.value?.data.map(status => <StatusEntry key={status.id} status={status} />)}
+        {state.value?.data.map(status => <StatusEntry context="public" key={status.id} status={status} />)}
       </div>
       {!state.value && <Nothing text={state.error || t('old_mastodon.loading')} />}
       {state.value && state.value.data.length === 0 && <Nothing />}
@@ -337,43 +425,68 @@ function TagPage({ match, location }) {
 }
 
 // app/views/home/index.html.haml: the compose form and the home timeline.
-function HomePage({ location, me }) {
-  const maxId = maxIdFrom(location);
+function Composer({ me, onPosted }) {
   const [text, setText] = useState('');
+  const [limits, setLimits] = useState(null);
+  const [poll, setPoll] = useState(null);
+  useEffect(() => {
+    let current = true;
+    api('/api/v2/instance').then(({ data }) => {
+      if (current && data.configuration?.polls?.max_options >= 2) setLimits(composerLimits(data.configuration));
+    }).catch(() => {});
+    return () => { current = false; };
+  }, []);
   const [posting, setPosting] = useState(false);
   const [error, setError] = useState('');
-  const [posted, setPosted] = useState([]);
-  const state = useLoad(() => api(`/api/v1/timelines/home?limit=20${maxId ? `&max_id=${maxId}` : ''}`), maxId);
+  const options = poll?.options.map(option => option.trim()).filter(Boolean);
+  const validPoll = !poll || (options.length >= 2 && options.every(option => Array.from(option).length <= limits.maxOptionChars));
   const submit = async event => {
     event.preventDefault();
+    if (posting || !validPoll) return;
     setPosting(true); setError('');
     try {
-      const { data } = await api('/api/v1/statuses', { method: 'POST', body: { status: text, visibility: me.source?.privacy || 'public' } });
-      setPosted(list => [data, ...list]); setText('');
+      const body = { status: text, visibility: me.source?.privacy || 'public' };
+      if (poll) body.poll = { ...poll, options };
+      const { data } = await api('/api/v1/statuses', { method: 'POST', body });
+      onPosted(data); setText(''); setPoll(null);
     } catch (failure) { setError(failure.message); }
     setPosting(false);
   };
+  return (
+    <form className="simple_form new_status" onSubmit={submit}>
+      {error && <p className="error_notification">{error}</p>}
+      <div className="input text required status_text">
+        <textarea required autoFocus value={text} onChange={event => setText(event.target.value)} placeholder="What are you up to?" aria-label="What are you up to?" />
+      </div>
+      {poll && <PollFields draft={poll} setDraft={setPoll} limits={limits} />}
+      <div className="form-actions">
+        <input type="submit" className="btn" value="Post update" disabled={posting || !text.trim() || !validPoll} />
+        {limits && <button type="button" disabled={posting} aria-expanded={!!poll}
+          onClick={() => setPoll(poll ? null : { options: ['', ''], multiple: false, expires_in: limits.defaultPollDuration })}>
+          {t(poll ? 'old_mastodon.poll.remove' : 'old_mastodon.poll.add')}
+        </button>}
+      </div>
+    </form>
+  );
+}
+
+function HomePage({ me }) {
+  const maxId = maxIdFrom(useLocation());
+  const [posted, setPosted] = useState([]);
+  const state = useLoad(() => api(`/api/v1/timelines/home?limit=20${maxId ? `&max_id=${maxId}` : ''}`), maxId);
   const timeline = state.value ? [...posted, ...state.value.data.filter(item => !posted.some(own => own.id === item.id))] : posted;
   return (
     <DashboardLayout me={me} raw={(
       <>
         <div className="activity-stream activity-stream-embedded">
-          {timeline.map(status => <StatusEntry key={status.id} status={status} />)}
+          {timeline.map(status => <StatusEntry context="home" key={status.id} status={status} />)}
           {!state.value && <Nothing text={state.error || t('old_mastodon.loading')} />}
           {state.value && timeline.length === 0 && <Nothing />}
         </div>
         {state.value && <Pagination base="/" maxId={maxId} next={state.value.next} />}
       </>
     )}>
-      <form className="simple_form new_status" onSubmit={submit}>
-        {error && <p className="error_notification">{error}</p>}
-        <div className="input text required status_text">
-          <textarea required autoFocus value={text} onChange={event => setText(event.target.value)} placeholder="What are you up to?" aria-label="What are you up to?" />
-        </div>
-        <div className="form-actions">
-          <input type="submit" className="btn" value="Post update" disabled={posting || !text.trim()} />
-        </div>
-      </form>
+      <Composer me={me} onPosted={data => setPosted(list => [data, ...list])} />
     </DashboardLayout>
   );
 }
@@ -387,7 +500,6 @@ function SettingsPage({ me, onSaved }) {
   const [message, setMessage] = useState(null);
   const submit = async event => {
     event.preventDefault();
-    // React 16 reuses event objects, so keep the form element itself.
     const element = event.currentTarget;
     const form = new FormData();
     form.append('display_name', displayName);
@@ -436,20 +548,29 @@ function SettingsPage({ me, onSaved }) {
   );
 }
 
+function ProfileRoute({ kind }) {
+  const { handle } = useParams();
+  if (!handle.startsWith('@') || handle.length === 1) return <Navigate replace to="/" />;
+  const acct = handle.slice(1);
+  if (kind === 'post') return <StatusPage />;
+  return kind ? <FollowPage acct={acct} kind={kind} /> : <AccountPage acct={acct} />;
+}
+
 export default function App({ me: initialMe, guestStart }) {
   const [me, setMe] = useState(initialMe);
   return (
     <HashRouter>
-      <Switch>
-        <Route exact path="/" render={props => (me ? <HomePage {...props} me={me} /> : <Redirect to={guestStart} />)} />
-        <Route exact path="/settings" render={() => (me ? <SettingsPage me={me} onSaved={setMe} /> : <Redirect to={guestStart} />)} />
-        <Route path="/tags/:tag" component={TagPage} />
-        <Route path="/@:acct/followers" render={props => <FollowPage {...props} kind="followers" />} />
-        <Route path="/@:acct/following" render={props => <FollowPage {...props} kind="following" />} />
-        <Route path="/@:acct/:statusId" component={StatusPage} />
-        <Route path="/@:acct" component={AccountPage} />
-        <Redirect to="/" />
-      </Switch>
+      <Routes>
+        <Route path="/" element={me ? <HomePage me={me} /> : <Navigate replace to={guestStart} />} />
+        <Route path="/settings" element={me ? <SettingsPage me={me} onSaved={setMe} /> : <Navigate replace to={guestStart} />} />
+        <Route path="/tags/:tag" element={<TagPage />} />
+        <Route path="/:handle/followers" element={<ProfileRoute kind="followers" />} />
+        <Route path="/:handle/following" element={<ProfileRoute kind="following" />} />
+        <Route path="/:handle/:statusId" element={<ProfileRoute kind="post" />} />
+        <Route path="/statuses/:statusId" element={<StatusPage />} />
+        <Route path="/:handle" element={<ProfileRoute />} />
+        <Route path="*" element={<Navigate replace to="/" />} />
+      </Routes>
     </HashRouter>
   );
 }

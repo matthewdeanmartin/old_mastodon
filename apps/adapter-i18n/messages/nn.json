@@ -153,5 +153,22 @@
   "old_mastodon.profile.unfeature_tag": "Ikkje vis på profilen",
   "old_mastodon.profile.familiar_one": "Fylgt av {name1}",
   "old_mastodon.profile.familiar_two": "Fylgt av {name1} og {name2}",
-  "old_mastodon.profile.familiar_many": "Fylgt av {name1}, {name2}, og {othersCount, plural, one {ein annan du kjenner} other {# andre du kjenner}}"
+  "old_mastodon.profile.familiar_many": "Fylgt av {name1}, {name2}, og {othersCount, plural, one {ein annan du kjenner} other {# andre du kjenner}}",
+  "old_mastodon.reader.show_more": "Vis meir",
+  "old_mastodon.reader.show_less": "Vis mindre",
+  "old_mastodon.reader.show_anyway": "Vis likevel",
+  "old_mastodon.reader.open_media": "Opne media",
+  "old_mastodon.reader.edited": "Sist endra {date}",
+  "old_mastodon.poll.vote": "Røyst",
+  "old_mastodon.poll.votes": "{votes, plural, one {# røyst} other {# røyster}}",
+  "old_mastodon.poll.closed": "Lukka",
+  "old_mastodon.poll.option": "Alternativ {number}",
+  "old_mastodon.poll.multiple": "Fleirval",
+  "old_mastodon.poll.duration": "Varigheit for rundspørjing",
+  "old_mastodon.poll.add": "Lag ei rundspørjing",
+  "old_mastodon.poll.remove": "Fjern rundspørjing",
+  "old_mastodon.poll.hours": "{number, plural, one {# time} other {# timar}}",
+  "old_mastodon.poll.days": "{number, plural, one {# dag} other {# dagar}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# minutt} other {# minutt}}",
+  "old_mastodon.poll.seconds": "{number}sek"
 }

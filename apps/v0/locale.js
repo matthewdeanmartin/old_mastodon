@@ -2,7 +2,7 @@
 // language: the landing page's choice, then the browser, then English.
 import { setAdapterLocale } from '../adapter-i18n/intl.mjs';
 
-const CODES = __OLD_MASTODON_ADAPTER_LANGUAGES__;
+const CODES = ['en', ...__OLD_MASTODON_ADAPTER_LANGUAGES__];
 
 function match(preference) {
   if (!preference) return null;
@@ -14,6 +14,9 @@ export async function initializeLocale() {
   let saved = '';
   try { saved = localStorage.getItem('old-mastodon:locale') || ''; } catch { /* Private mode. */ }
   const locale = [saved, ...(navigator.languages || [navigator.language])].map(match).find(Boolean);
-  if (!locale) return;
-  try { setAdapterLocale(locale, (await import(`../adapter-i18n/messages/${locale}.json`)).default); } catch { /* English. */ }
+  if (!locale || locale === 'en') return;
+  try {
+    const response = await fetch('./locales/' + locale + '.json');
+    if (response.ok) setAdapterLocale(locale, await response.json());
+  } catch { /* English. */ }
 }

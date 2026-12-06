@@ -116,5 +116,22 @@
   "old_mastodon.profile.tags": "推薦嘅 #hashtag",
   "old_mastodon.profile.familiar_one": "{name1} 已追蹤",
   "old_mastodon.profile.familiar_two": "{name1} 及 {name2} 已追蹤",
-  "old_mastodon.profile.familiar_many": "{name1}、{name2} 及{othersCount, plural, other {你認識的 # 人}}已追蹤"
+  "old_mastodon.profile.familiar_many": "{name1}、{name2} 及{othersCount, plural, other {你認識的 # 人}}已追蹤",
+  "old_mastodon.reader.show_more": "顯示更多",
+  "old_mastodon.reader.show_less": "顯示更少",
+  "old_mastodon.reader.show_anyway": "仍要顯示",
+  "old_mastodon.reader.open_media": "開啟媒體",
+  "old_mastodon.reader.edited": "最後編輯於 {date}",
+  "old_mastodon.poll.vote": "投票",
+  "old_mastodon.poll.votes": "{votes, plural, one {# 票} other {# 票}}",
+  "old_mastodon.poll.closed": "已關閉",
+  "old_mastodon.poll.option": "選項 {number}",
+  "old_mastodon.poll.multiple": "多選",
+  "old_mastodon.poll.duration": "投票期限",
+  "old_mastodon.poll.add": "建立投票",
+  "old_mastodon.poll.remove": "移除投票",
+  "old_mastodon.poll.hours": "{number, plural, one {# 小時} other {# 小時}}",
+  "old_mastodon.poll.days": "{number, plural, one {# 天} other {# 天}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# 分鐘} other {# 分鐘}}",
+  "old_mastodon.poll.seconds": "{number}秒前"
 }

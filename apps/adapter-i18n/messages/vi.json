@@ -153,5 +153,22 @@
   "old_mastodon.profile.unfeature_tag": "Bỏ nêu bật trên hồ sơ",
   "old_mastodon.profile.familiar_one": "Theo dõi bởi {name1}",
   "old_mastodon.profile.familiar_two": "Theo dõi bởi {name1} và {name2}",
-  "old_mastodon.profile.familiar_many": "Theo dõi bởi {name1}, {name2} và {othersCount, plural, other {# tài khoản khác mà bạn biết}}"
+  "old_mastodon.profile.familiar_many": "Theo dõi bởi {name1}, {name2} và {othersCount, plural, other {# tài khoản khác mà bạn biết}}",
+  "old_mastodon.reader.show_more": "Hiện thêm",
+  "old_mastodon.reader.show_less": "Thu gọn",
+  "old_mastodon.reader.show_anyway": "Vẫn xem",
+  "old_mastodon.reader.open_media": "Mở phương tiện",
+  "old_mastodon.reader.edited": "Sửa lần cuối {date}",
+  "old_mastodon.poll.vote": "Vốt",
+  "old_mastodon.poll.votes": "{votes, plural, other {# lượt vốt}}",
+  "old_mastodon.poll.closed": "Đóng",
+  "old_mastodon.poll.option": "Lựa chọn {number}",
+  "old_mastodon.poll.multiple": "Chọn nhiều",
+  "old_mastodon.poll.duration": "Hết hạn sau",
+  "old_mastodon.poll.add": "Tạo vốt",
+  "old_mastodon.poll.remove": "Xóa vốt",
+  "old_mastodon.poll.hours": "{number, plural, other {# giờ}}",
+  "old_mastodon.poll.days": "{number, plural, other {# ngày}}",
+  "old_mastodon.poll.minutes": "{number, plural, other {# phút}}",
+  "old_mastodon.poll.seconds": "{number}s"
 }

@@ -84,5 +84,9 @@
   "old_mastodon.web.use_blurhash": "چھپے میڈیا کے لیے رنگین گریڈینٹ دکھائیں",
   "old_mastodon.web.use_pending_items": "سست موڈ: ٹائم لائن کی تازہ کاریاں ایک کلک کے پیچھے چھپائیں",
   "old_mastodon.web.used_by": "{versions} میں استعمال",
-  "old_mastodon.quote.open": "Expand this status"
+  "old_mastodon.quote.open": "Expand this status",
+  "old_mastodon.reader.open_media": "to open media",
+  "old_mastodon.poll.duration": "مدتِ رائے",
+  "old_mastodon.poll.hours": "{number, plural, one {# ساعت} other {# ساعت}}",
+  "old_mastodon.poll.days": "{number, plural, one {# روز} other {# روز}}"
 }

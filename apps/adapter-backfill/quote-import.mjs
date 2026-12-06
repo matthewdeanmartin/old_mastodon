@@ -15,12 +15,13 @@ export function prepareQuote(status, depth, importStatus) {
     const message = quoteView(quote);
     reference = { state: quote.state, message: message.id, values: message.values };
   }
-  let content = status.content;
-  if (content?.includes('quote-inline')) {
-    const template = document.createElement('template');
-    template.innerHTML = content;
-    template.content.querySelectorAll('.quote-inline').forEach(node => node.remove());
-    content = template.innerHTML;
-  }
-  return { ...status, content, quote: reference };
+  return { ...status, content: withoutInlineQuote(status.content), quote: reference };
+}
+
+export function withoutInlineQuote(content) {
+  if (!content?.includes('quote-inline')) return content;
+  const template = document.createElement('template');
+  template.innerHTML = content;
+  template.content.querySelectorAll('.quote-inline').forEach(node => node.remove());
+  return template.innerHTML;
 }

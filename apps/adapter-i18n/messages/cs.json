@@ -153,5 +153,22 @@
   "old_mastodon.profile.unfeature_tag": "Nezvýrazňovat na profilu",
   "old_mastodon.profile.familiar_one": "Sleduje je {name1}",
   "old_mastodon.profile.familiar_two": "Sleduje je {name1} a {name2}",
-  "old_mastodon.profile.familiar_many": "Sleduje je {name1}, {name2} a {othersCount, plural, one {jeden další, které znáte} few {# další, které znáte} many {# dalších, které znáte} other {# dalších, které znáte}}"
+  "old_mastodon.profile.familiar_many": "Sleduje je {name1}, {name2} a {othersCount, plural, one {jeden další, které znáte} few {# další, které znáte} many {# dalších, které znáte} other {# dalších, které znáte}}",
+  "old_mastodon.reader.show_more": "Zobrazit více",
+  "old_mastodon.reader.show_less": "Zobrazit méně",
+  "old_mastodon.reader.show_anyway": "Přesto zobrazit",
+  "old_mastodon.reader.open_media": "Otevřít média",
+  "old_mastodon.reader.edited": "Naposledy upraveno {date}",
+  "old_mastodon.poll.vote": "Hlasovat",
+  "old_mastodon.poll.votes": "{votes, plural, one {# hlas} few {# hlasy} many {# hlasů} other {# hlasů}}",
+  "old_mastodon.poll.closed": "Uzavřeno",
+  "old_mastodon.poll.option": "Volba {number}",
+  "old_mastodon.poll.multiple": "Výběr z více možností",
+  "old_mastodon.poll.duration": "Doba trvání ankety",
+  "old_mastodon.poll.add": "Přidat anketu",
+  "old_mastodon.poll.remove": "Odebrat anketu",
+  "old_mastodon.poll.hours": "{number, plural, one {# hodina} few {# hodiny} many {# hodin} other {# hodin}}",
+  "old_mastodon.poll.days": "{number, plural, one {# den} few {# dny} many {# dní} other {# dní}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# minuta} few {# minuty} many {# minut} other {# minut}}",
+  "old_mastodon.poll.seconds": "{number} s"
 }

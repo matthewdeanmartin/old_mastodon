@@ -87,5 +87,15 @@
   "old_mastodon.quote.open": "இந்த நிலையை விரிவாக்கு",
   "old_mastodon.requests.more": "அதிகமாய் ஏற்று",
   "old_mastodon.compose.published": "பதிவிடப்பட்டது.",
-  "old_mastodon.compose.saved": "பதிவு சேமிக்கப்பட்டது."
+  "old_mastodon.compose.saved": "பதிவு சேமிக்கப்பட்டது.",
+  "old_mastodon.reader.open_media": "படத்தைத் திறக்க‌",
+  "old_mastodon.poll.vote": "வாக்களி",
+  "old_mastodon.poll.closed": "மூடிய",
+  "old_mastodon.poll.duration": "கருத்துக்கணிப்பின் கால அளவு",
+  "old_mastodon.poll.add": "வாக்கெடுப்பைச் சேர்க்கவும்",
+  "old_mastodon.poll.remove": "வாக்கெடுப்பை அகற்று",
+  "old_mastodon.poll.hours": "{number, plural, one {# மணிநேரம்} other {# மணிநேரங்கள்}}",
+  "old_mastodon.poll.days": "{number, plural, one {# நாள்} other {# நாட்கள்}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# நிமிடம்} other {# நிமிடங்கள்}}",
+  "old_mastodon.poll.seconds": "{number}வி"
 }

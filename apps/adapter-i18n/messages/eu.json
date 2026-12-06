@@ -153,5 +153,22 @@
   "old_mastodon.profile.unfeature_tag": "Ez nabarmendu profilean",
   "old_mastodon.profile.familiar_one": "{name1}-k jarraitzen du",
   "old_mastodon.profile.familiar_two": "{name1}-k eta {name2}-k jarraitzen dute",
-  "old_mastodon.profile.familiar_many": "Jarraitzaileak: {name1}, {name2} eta beste {othersCount, plural, one {ezagun bat} other {# ezagun}}"
+  "old_mastodon.profile.familiar_many": "Jarraitzaileak: {name1}, {name2} eta beste {othersCount, plural, one {ezagun bat} other {# ezagun}}",
+  "old_mastodon.reader.show_more": "Erakutsi gehiago",
+  "old_mastodon.reader.show_less": "Erakutsi gutxiago",
+  "old_mastodon.reader.show_anyway": "Erakutsi hala ere",
+  "old_mastodon.reader.open_media": "Ireki edukia",
+  "old_mastodon.reader.edited": "Azken edizioa: {date}",
+  "old_mastodon.poll.vote": "Bozkatu",
+  "old_mastodon.poll.votes": "{votes, plural, one {boto #} other {# boto}}",
+  "old_mastodon.poll.closed": "Itxita",
+  "old_mastodon.poll.option": "{number}. aukera",
+  "old_mastodon.poll.multiple": "Aukera aniza",
+  "old_mastodon.poll.duration": "Inkestaren iraupena",
+  "old_mastodon.poll.add": "Gehitu inkesta bat",
+  "old_mastodon.poll.remove": "Kendu inkesta",
+  "old_mastodon.poll.hours": "{number, plural, one {ordu #} other {# ordu}}",
+  "old_mastodon.poll.days": "{number, plural, one {egun #} other {# egun}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {minutu #} other {# minutu}}",
+  "old_mastodon.poll.seconds": "{number}s"
 }

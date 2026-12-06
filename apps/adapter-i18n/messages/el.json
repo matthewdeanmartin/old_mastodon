@@ -153,5 +153,22 @@
   "old_mastodon.profile.unfeature_tag": "Να μην αναδεικνύεται στο προφίλ",
   "old_mastodon.profile.familiar_one": "Ακολουθείται από {name1}",
   "old_mastodon.profile.familiar_two": "Ακολουθείται από {name1} και {name2}",
-  "old_mastodon.profile.familiar_many": "Ακολουθείται από {name1}, {name2}, και {othersCount, plural, one {ένας ακόμα που ξέρεις} other {# ακόμα που ξέρεις}}"
+  "old_mastodon.profile.familiar_many": "Ακολουθείται από {name1}, {name2}, και {othersCount, plural, one {ένας ακόμα που ξέρεις} other {# ακόμα που ξέρεις}}",
+  "old_mastodon.reader.show_more": "Εμφάνιση περισσότερων",
+  "old_mastodon.reader.show_less": "Εμφάνιση λιγότερων",
+  "old_mastodon.reader.show_anyway": "Εμφάνιση ούτως ή άλλως",
+  "old_mastodon.reader.open_media": "Άνοιγμα πολυμέσων",
+  "old_mastodon.reader.edited": "Τελευταία επεξεργασία {date}",
+  "old_mastodon.poll.vote": "Ψήφισε",
+  "old_mastodon.poll.votes": "{votes, plural, one {# ψήφος} other {# ψήφοι}}",
+  "old_mastodon.poll.closed": "Κλειστή",
+  "old_mastodon.poll.option": "Επιλογή {number}",
+  "old_mastodon.poll.multiple": "Πολλαπλή επιλογή",
+  "old_mastodon.poll.duration": "Διάρκεια δημοσκόπησης",
+  "old_mastodon.poll.add": "Προσθήκη δημοσκόπησης",
+  "old_mastodon.poll.remove": "Αφαίρεση δημοσκόπησης",
+  "old_mastodon.poll.hours": "{number, plural, one {# ώρα} other {# ώρες}}",
+  "old_mastodon.poll.days": "{number, plural, one {# μέρα} other {# μέρες}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# λεπτό} other {# λεπτά}}",
+  "old_mastodon.poll.seconds": "{number}δ"
 }

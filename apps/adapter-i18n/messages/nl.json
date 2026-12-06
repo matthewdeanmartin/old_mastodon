@@ -153,5 +153,22 @@
   "old_mastodon.profile.unfeature_tag": "Niet op profiel uitlichten",
   "old_mastodon.profile.familiar_one": "Gevolgd door {name1}",
   "old_mastodon.profile.familiar_two": "Gevolgd door {name1} en {name2}",
-  "old_mastodon.profile.familiar_many": "Gevolgd door {name1}, {name2} en {othersCount, plural, one {één ander bekend account} other {# andere bekende accounts}}"
+  "old_mastodon.profile.familiar_many": "Gevolgd door {name1}, {name2} en {othersCount, plural, one {één ander bekend account} other {# andere bekende accounts}}",
+  "old_mastodon.reader.show_more": "Meer tonen",
+  "old_mastodon.reader.show_less": "Minder tonen",
+  "old_mastodon.reader.show_anyway": "Alsnog tonen",
+  "old_mastodon.reader.open_media": "Media openen",
+  "old_mastodon.reader.edited": "Laatste bewerking op {date}",
+  "old_mastodon.poll.vote": "Stemmen",
+  "old_mastodon.poll.votes": "{votes, plural, one {# stem} other {# stemmen}}",
+  "old_mastodon.poll.closed": "Gesloten",
+  "old_mastodon.poll.option": "Optie {number}",
+  "old_mastodon.poll.multiple": "Meerkeuze",
+  "old_mastodon.poll.duration": "Duur van de peiling",
+  "old_mastodon.poll.add": "Peiling toevoegen",
+  "old_mastodon.poll.remove": "Peiling verwijderen",
+  "old_mastodon.poll.hours": "{number, plural, one {# uur} other {# uur}}",
+  "old_mastodon.poll.days": "{number, plural, one {# dag} other {# dagen}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# minuut} other {# minuten}}",
+  "old_mastodon.poll.seconds": "{number}s"
 }

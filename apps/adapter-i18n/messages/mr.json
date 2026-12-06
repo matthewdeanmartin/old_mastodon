@@ -86,5 +86,9 @@
   "old_mastodon.web.used_by": "{versions} मध्ये वापर",
   "old_mastodon.quote.open": "Expand this status",
   "old_mastodon.tag.follow": "हॅशटॅग फॉलो करा",
-  "old_mastodon.tag.unfollow": "हॅशटॅग अनफॉलो करा"
+  "old_mastodon.tag.unfollow": "हॅशटॅग अनफॉलो करा",
+  "old_mastodon.reader.open_media": "to open media",
+  "old_mastodon.poll.hours": "{number, plural, one {# hour} other {# hours}}",
+  "old_mastodon.poll.days": "{number, plural, one {# day} other {# days}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# minute} other {# minutes}}"
 }

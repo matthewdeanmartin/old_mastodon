@@ -94,5 +94,15 @@
   "old_mastodon.profile.featured": "Itinatampok",
   "old_mastodon.profile.familiar_one": "Sinusindan ni/ng {name1}",
   "old_mastodon.profile.familiar_two": "Sinusindan nina {name1} at {name2}",
-  "old_mastodon.profile.familiar_many": "Sinusundan nina {name1}, {name2}, at {othersCount, plural, one {# iba pa na kilala mo} other {# na iba pa na kilala mo}}"
+  "old_mastodon.profile.familiar_many": "Sinusundan nina {name1}, {name2}, at {othersCount, plural, one {# iba pa na kilala mo} other {# na iba pa na kilala mo}}",
+  "old_mastodon.reader.show_more": "Magpakita ng higit pa",
+  "old_mastodon.reader.show_less": "Magpakita ng mas kaunti",
+  "old_mastodon.poll.closed": "Sarado",
+  "old_mastodon.poll.multiple": "Maraming pagpipilian",
+  "old_mastodon.poll.duration": "Tagal ng botohan",
+  "old_mastodon.poll.remove": "Tanggalin ang boto",
+  "old_mastodon.poll.hours": "{number, plural, one {# oras} other {# na oras}}",
+  "old_mastodon.poll.days": "{number, plural, one {# araw} other {# na araw}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# minuto} other {# na minuto}}",
+  "old_mastodon.poll.seconds": "{number}s"
 }

@@ -92,5 +92,16 @@
   "old_mastodon.status.translated": "{provider} ကို အသုံးပြု၍ {lang} မှ ဘာသာပြန်ထားသည်",
   "old_mastodon.requests.more": "ပို၍ဆောင်ရွက်ပါ",
   "old_mastodon.compose.published": "ပို့စ်တင်ပြီးပါပြီ။",
-  "old_mastodon.compose.saved": "ပို့စ် သိမ်းဆည်းပြီးပါပြီ။"
+  "old_mastodon.compose.saved": "ပို့စ် သိမ်းဆည်းပြီးပါပြီ။",
+  "old_mastodon.reader.open_media": "to open media",
+  "old_mastodon.poll.vote": "မဲပေးမည်",
+  "old_mastodon.poll.votes": "{votes, plural, one {# vote} other {# votes}}",
+  "old_mastodon.poll.closed": "ပိတ်သွားပြီ",
+  "old_mastodon.poll.duration": "စစ်တမ်းကြာချိန်",
+  "old_mastodon.poll.add": "စစ်တမ်းကောက်မည်",
+  "old_mastodon.poll.remove": "စစ်တမ်းပယ်ဖျက်မည်",
+  "old_mastodon.poll.hours": "{number, plural, one {# hour} other {# hours}}",
+  "old_mastodon.poll.days": "{number, plural, one {# day} other {# days}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# minute} other {# minutes}}",
+  "old_mastodon.poll.seconds": "{number}s"
 }

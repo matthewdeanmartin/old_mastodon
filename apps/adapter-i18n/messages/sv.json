@@ -153,5 +153,22 @@
   "old_mastodon.profile.unfeature_tag": "Visa inte på profil",
   "old_mastodon.profile.familiar_one": "Följs av {name1}",
   "old_mastodon.profile.familiar_two": "Följs av {name1} och {name2}",
-  "old_mastodon.profile.familiar_many": "Följs av {name1},{name2} och {othersCount, plural, one {en till du känner} other {# andra du känner}}"
+  "old_mastodon.profile.familiar_many": "Följs av {name1},{name2} och {othersCount, plural, one {en till du känner} other {# andra du känner}}",
+  "old_mastodon.reader.show_more": "Visa mer",
+  "old_mastodon.reader.show_less": "Visa mindre",
+  "old_mastodon.reader.show_anyway": "Visa ändå",
+  "old_mastodon.reader.open_media": "Öppna media",
+  "old_mastodon.reader.edited": "Senast ändrad {date}",
+  "old_mastodon.poll.vote": "Rösta",
+  "old_mastodon.poll.votes": "{votes, plural, one {# röst} other {# röster}}",
+  "old_mastodon.poll.closed": "Stängd",
+  "old_mastodon.poll.option": "Alternativ {number}",
+  "old_mastodon.poll.multiple": "Flera val",
+  "old_mastodon.poll.duration": "Varaktighet för omröstning",
+  "old_mastodon.poll.add": "Lägg till en omröstning",
+  "old_mastodon.poll.remove": "Ta bort omröstning",
+  "old_mastodon.poll.hours": "{number, plural, one {# timme} other {# timmar}}",
+  "old_mastodon.poll.days": "{number, plural, one {# dag} other {# dagar}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# minut} other {# minuter}}",
+  "old_mastodon.poll.seconds": "{number}sek"
 }

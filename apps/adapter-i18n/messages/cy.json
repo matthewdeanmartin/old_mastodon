@@ -153,5 +153,22 @@
   "old_mastodon.profile.unfeature_tag": "Peidio a'i gynnwys ar y proffil",
   "old_mastodon.profile.familiar_one": "Wedi'i ddilyn gan {name1}",
   "old_mastodon.profile.familiar_two": "Wedi'i ddilyn gan {name1} a {name2}",
-  "old_mastodon.profile.familiar_many": "Yn cael ei ddilyn gan {name1},{name2}, a {othersCount, plural, one {one other you know} other{# others you know}}"
+  "old_mastodon.profile.familiar_many": "Yn cael ei ddilyn gan {name1},{name2}, a {othersCount, plural, one {one other you know} other{# others you know}}",
+  "old_mastodon.reader.show_more": "Dangos rhagor",
+  "old_mastodon.reader.show_less": "Dangos llai",
+  "old_mastodon.reader.show_anyway": "Dangos beth bynnag",
+  "old_mastodon.reader.open_media": "Agor cyfryngau",
+  "old_mastodon.reader.edited": "Golygwyd ddiwethaf {date}",
+  "old_mastodon.poll.vote": "Pleidleisio",
+  "old_mastodon.poll.votes": "{votes, plural, one {# pleidlais} other {# pleidlais}}",
+  "old_mastodon.poll.closed": "Ar gau",
+  "old_mastodon.poll.option": "Dewis {number}",
+  "old_mastodon.poll.multiple": "Dewis lluosog",
+  "old_mastodon.poll.duration": "Cyfnod pleidlais",
+  "old_mastodon.poll.add": "Ychwanegu pleidlais",
+  "old_mastodon.poll.remove": "Tynnu pleidlais",
+  "old_mastodon.poll.hours": "{number, plural, one {# awr} other {# awr}}",
+  "old_mastodon.poll.days": "{number, plural, one {# diwrnod} two {# ddiwrnod} other {# diwrnod}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# funud} other {# munud}}",
+  "old_mastodon.poll.seconds": "{number} eiliad"
 }

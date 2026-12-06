@@ -153,5 +153,22 @@
   "old_mastodon.profile.unfeature_tag": "프로필에 추천하지 않기",
   "old_mastodon.profile.familiar_one": "{name1} 님이 팔로우함",
   "old_mastodon.profile.familiar_two": "{name1}, {name2} 님이 팔로우함",
-  "old_mastodon.profile.familiar_many": "{name1}, {name2} 님 외 내가 아는 {othersCount, plural, other {#}} 명이 팔로우함"
+  "old_mastodon.profile.familiar_many": "{name1}, {name2} 님 외 내가 아는 {othersCount, plural, other {#}} 명이 팔로우함",
+  "old_mastodon.reader.show_more": "더 보기",
+  "old_mastodon.reader.show_less": "간략히 보기",
+  "old_mastodon.reader.show_anyway": "무시하고 보기",
+  "old_mastodon.reader.open_media": "미디어 열기",
+  "old_mastodon.reader.edited": "{date}에 마지막으로 편집됨",
+  "old_mastodon.poll.vote": "투표",
+  "old_mastodon.poll.votes": "{votes} 표",
+  "old_mastodon.poll.closed": "마감",
+  "old_mastodon.poll.option": "{number}번째 옵션",
+  "old_mastodon.poll.multiple": "다중 선택",
+  "old_mastodon.poll.duration": "투표 기간",
+  "old_mastodon.poll.add": "설문 추가",
+  "old_mastodon.poll.remove": "설문 제거",
+  "old_mastodon.poll.hours": "{number} 시간",
+  "old_mastodon.poll.days": "{number} 일",
+  "old_mastodon.poll.minutes": "{number} 분",
+  "old_mastodon.poll.seconds": "{number}초 전"
 }

@@ -153,5 +153,22 @@
   "old_mastodon.profile.unfeature_tag": "Ära tõsta profiilis esile",
   "old_mastodon.profile.familiar_one": "Jälgijaks {name1}",
   "old_mastodon.profile.familiar_two": "Jälgijateks {name1} ja {name2}",
-  "old_mastodon.profile.familiar_many": "Jälgijateks {name1}, {name2} ja veel {othersCount, plural, one {üks kasutaja, keda tead} other {# kasutajat, keda tead}}"
+  "old_mastodon.profile.familiar_many": "Jälgijateks {name1}, {name2} ja veel {othersCount, plural, one {üks kasutaja, keda tead} other {# kasutajat, keda tead}}",
+  "old_mastodon.reader.show_more": "Kuva rohkem",
+  "old_mastodon.reader.show_less": "Kuva vähem",
+  "old_mastodon.reader.show_anyway": "Näita ikkagi",
+  "old_mastodon.reader.open_media": "Ava meedia",
+  "old_mastodon.reader.edited": "Viimati muudetud {date}",
+  "old_mastodon.poll.vote": "Hääleta",
+  "old_mastodon.poll.votes": "{votes, plural, one {# hääl} other {# häält}}",
+  "old_mastodon.poll.closed": "Suletud",
+  "old_mastodon.poll.option": "Valik {number}",
+  "old_mastodon.poll.multiple": "Mitu vastust",
+  "old_mastodon.poll.duration": "Küsitluse kestus",
+  "old_mastodon.poll.add": "Lisa küsitlus",
+  "old_mastodon.poll.remove": "Eemalda küsitlus",
+  "old_mastodon.poll.hours": "{number, plural, one {# tund} other {# tundi}}",
+  "old_mastodon.poll.days": "{number, plural, one {# päev} other {# päeva}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# minut} other {# minutit}}",
+  "old_mastodon.poll.seconds": "{number}s"
 }

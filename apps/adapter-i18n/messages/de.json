@@ -153,5 +153,22 @@
   "old_mastodon.profile.unfeature_tag": "Im Profil nicht mehr vorstellen",
   "old_mastodon.profile.familiar_one": "Gefolgt von {name1}",
   "old_mastodon.profile.familiar_two": "Gefolgt von {name1} und {name2}",
-  "old_mastodon.profile.familiar_many": "Gefolgt von {name1}, {name2} und {othersCount, plural, one {einem weiteren Profil, das dir bekannt ist} other {# weiteren Profilen, die dir bekannt sind}}"
+  "old_mastodon.profile.familiar_many": "Gefolgt von {name1}, {name2} und {othersCount, plural, one {einem weiteren Profil, das dir bekannt ist} other {# weiteren Profilen, die dir bekannt sind}}",
+  "old_mastodon.reader.show_more": "Mehr anzeigen",
+  "old_mastodon.reader.show_less": "Weniger anzeigen",
+  "old_mastodon.reader.show_anyway": "Trotzdem anzeigen",
+  "old_mastodon.reader.open_media": "Medien öffnen",
+  "old_mastodon.reader.edited": "Zuletzt am {date} bearbeitet",
+  "old_mastodon.poll.vote": "Abstimmen",
+  "old_mastodon.poll.votes": "{votes, plural, one {# Stimme} other {# Stimmen}}",
+  "old_mastodon.poll.closed": "Beendet",
+  "old_mastodon.poll.option": "{number}. Auswahl",
+  "old_mastodon.poll.multiple": "Mehrfachauswahl",
+  "old_mastodon.poll.duration": "Laufzeit",
+  "old_mastodon.poll.add": "Umfrage erstellen",
+  "old_mastodon.poll.remove": "Umfrage entfernen",
+  "old_mastodon.poll.hours": "{number, plural, one {# Stunde} other {# Stunden}}",
+  "old_mastodon.poll.days": "{number, plural, one {# Tag} other {# Tage}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# Minute} other {# Minuten}}",
+  "old_mastodon.poll.seconds": "{number} Sek."
 }

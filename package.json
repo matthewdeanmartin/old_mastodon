@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "Historical Mastodon frontends adapted for GitHub Pages and current instances.",
   "private": true,
+  "workspaces": ["apps/v0"],
   "overrides": {
     "@babel/runtime": "7.28.4",
     "node-fetch": "2.7.0"

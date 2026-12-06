@@ -153,5 +153,22 @@
   "old_mastodon.profile.unfeature_tag": "Ná cuir le feiceáil ar phróifíl",
   "old_mastodon.profile.familiar_one": "Ina dhiaidh sin {name1}",
   "old_mastodon.profile.familiar_two": "Ina dhiaidh sin tá {name1} agus {name2}",
-  "old_mastodon.profile.familiar_many": "Ina dhiaidh sin ag {name1}, {name2}, agus {othersCount, plural, \n    one {duine eile atá aithnid duit} \n    two {# duine eile atá aithnid duit} \n    few {# dhuine eile atá aithnid duit} \n    many {# nduine eile atá aithnid duit} \n    other {# duine eile atá aithnid duit}}"
+  "old_mastodon.profile.familiar_many": "Ina dhiaidh sin ag {name1}, {name2}, agus {othersCount, plural, \n    one {duine eile atá aithnid duit} \n    two {# duine eile atá aithnid duit} \n    few {# dhuine eile atá aithnid duit} \n    many {# nduine eile atá aithnid duit} \n    other {# duine eile atá aithnid duit}}",
+  "old_mastodon.reader.show_more": "Taispeáin níos mó",
+  "old_mastodon.reader.show_less": "Taispeáin níos lú",
+  "old_mastodon.reader.show_anyway": "Taispeáin ar aon nós",
+  "old_mastodon.reader.open_media": "Oscail meáin",
+  "old_mastodon.reader.edited": "Arna chuir in eagar anuas {date}",
+  "old_mastodon.poll.vote": "Vótáil",
+  "old_mastodon.poll.votes": "{votes, plural, one {# vóta} other {# vóta}}",
+  "old_mastodon.poll.closed": "Dúnta",
+  "old_mastodon.poll.option": "Rogha {number}",
+  "old_mastodon.poll.multiple": "Ilrogha",
+  "old_mastodon.poll.duration": "Fad an vótaíochta",
+  "old_mastodon.poll.add": "Cruthaigh suirbhé",
+  "old_mastodon.poll.remove": "Bain suirbhé",
+  "old_mastodon.poll.hours": "{number, plural, one {# uair} other {# uair}}",
+  "old_mastodon.poll.days": "{number, plural, one {# lá} other {# lá}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# nóiméad} other {# nóiméad}}",
+  "old_mastodon.poll.seconds": "{number}s"
 }

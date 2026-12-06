@@ -1,0 +1,9 @@
+{
+  "name": "left-shark",
+  "private": true,
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router-dom": "7.18.7"
+  }
+}

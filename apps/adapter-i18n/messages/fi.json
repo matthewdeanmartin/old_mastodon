@@ -153,5 +153,22 @@
   "old_mastodon.profile.unfeature_tag": "Kumoa profiilissa esittely",
   "old_mastodon.profile.familiar_one": "Seuraajana {name1}",
   "old_mastodon.profile.familiar_two": "Seuraajina {name1} ja {name2}",
-  "old_mastodon.profile.familiar_many": "Seuraajina {name1}, {name2} ja {othersCount, plural, one {1 muu, jonka tunnet} other {# muuta, jotka tunnet}}"
+  "old_mastodon.profile.familiar_many": "Seuraajina {name1}, {name2} ja {othersCount, plural, one {1 muu, jonka tunnet} other {# muuta, jotka tunnet}}",
+  "old_mastodon.reader.show_more": "Näytä enemmän",
+  "old_mastodon.reader.show_less": "Näytä vähemmän",
+  "old_mastodon.reader.show_anyway": "Näytä kuitenkin",
+  "old_mastodon.reader.open_media": "Avaa media",
+  "old_mastodon.reader.edited": "Viimeksi muokattu {date}",
+  "old_mastodon.poll.vote": "Äänestä",
+  "old_mastodon.poll.votes": "{votes, plural, one {# ääni} other {# ääntä}}",
+  "old_mastodon.poll.closed": "Päättynyt",
+  "old_mastodon.poll.option": "Vaihtoehto {number}",
+  "old_mastodon.poll.multiple": "Monivalinta",
+  "old_mastodon.poll.duration": "Äänestyksen kesto",
+  "old_mastodon.poll.add": "Lisää äänestys",
+  "old_mastodon.poll.remove": "Poista äänestys",
+  "old_mastodon.poll.hours": "{number, plural, one {# tunti} other {# tuntia}}",
+  "old_mastodon.poll.days": "{number, plural, one {# päivä} other {# päivää}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# minuutti} other {# minuuttia}}",
+  "old_mastodon.poll.seconds": "{number} s"
 }

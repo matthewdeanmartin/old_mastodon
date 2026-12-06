@@ -152,5 +152,22 @@
   "old_mastodon.profile.unfeature_tag": "Nie wyróżniaj w profilu",
   "old_mastodon.profile.familiar_one": "Konto jest obserwowane przez: {name1}",
   "old_mastodon.profile.familiar_two": "Konto jest obserwowane przez: {name1} i {name2}",
-  "old_mastodon.profile.familiar_many": "To konto jest obserwowane przez {name1}, {name2} i {othersCount, plural, one {jedną inną znaną ci osobę} few {# inne znane ci osoby} many {# innych znanych ci osób} other {# innych znanych ci osób}}"
+  "old_mastodon.profile.familiar_many": "To konto jest obserwowane przez {name1}, {name2} i {othersCount, plural, one {jedną inną znaną ci osobę} few {# inne znane ci osoby} many {# innych znanych ci osób} other {# innych znanych ci osób}}",
+  "old_mastodon.reader.show_more": "Pokaż więcej",
+  "old_mastodon.reader.show_less": "Pokaż mniej",
+  "old_mastodon.reader.show_anyway": "Pokaż mimo to",
+  "old_mastodon.reader.open_media": "Otwórz multimedia",
+  "old_mastodon.reader.edited": "Ostatnio edytowane {date}",
+  "old_mastodon.poll.vote": "Głosuj",
+  "old_mastodon.poll.votes": "{votes, plural, one {# głos} few {# głosy} many {# głosów} other {# głosów}}",
+  "old_mastodon.poll.closed": "Zamknięte",
+  "old_mastodon.poll.option": "Opcja {number}",
+  "old_mastodon.poll.multiple": "Możliwość wielokrotnego wyboru",
+  "old_mastodon.poll.duration": "Czas trwania ankiety",
+  "old_mastodon.poll.add": "Dodaj ankietę",
+  "old_mastodon.poll.remove": "Usuń ankietę",
+  "old_mastodon.poll.hours": "{number, plural, one {# godzina} few {# godziny} many {# godzin} other {# godzin}}",
+  "old_mastodon.poll.days": "{number, plural, one {# dzień} few {# dni} many {# dni} other {# dni}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# minuta} few {# minuty} many {# minut} other {# minut}}",
+  "old_mastodon.poll.seconds": "{number} s."
 }

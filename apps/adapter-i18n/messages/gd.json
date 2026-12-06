@@ -153,5 +153,22 @@
   "old_mastodon.profile.unfeature_tag": "Na brosnaich air a’ phròifil",
   "old_mastodon.profile.familiar_one": "’Ga leantainn le {name1}",
   "old_mastodon.profile.familiar_two": "’Ga leantainn le {name1} ’s {name2}",
-  "old_mastodon.profile.familiar_many": "’Ga leantainn le {name1}, {name2}, and {othersCount, plural, one {# eile air a bheil thu eòlach} other {# eile air a bheil thu eòlach}}"
+  "old_mastodon.profile.familiar_many": "’Ga leantainn le {name1}, {name2}, and {othersCount, plural, one {# eile air a bheil thu eòlach} other {# eile air a bheil thu eòlach}}",
+  "old_mastodon.reader.show_more": "Seall barrachd dheth",
+  "old_mastodon.reader.show_less": "Seall nas lugha dheth",
+  "old_mastodon.reader.show_anyway": "Seall e co-dhiù",
+  "old_mastodon.reader.open_media": "Fosgail meadhan",
+  "old_mastodon.reader.edited": "An deasachadh mu dheireadh {date}",
+  "old_mastodon.poll.vote": "Bhòt",
+  "old_mastodon.poll.votes": "{votes, plural, one {# bhòt} two {# bhòt} few {# bhòtaichean} other {# bhòt}}",
+  "old_mastodon.poll.closed": "Dùinte",
+  "old_mastodon.poll.option": "Roghainn {number}",
+  "old_mastodon.poll.multiple": "Iomadh-roghainn",
+  "old_mastodon.poll.duration": "Faide a’ chunntais",
+  "old_mastodon.poll.add": "Cuir cunntas-bheachd ris",
+  "old_mastodon.poll.remove": "Thoir air falbh an cunntas-bheachd",
+  "old_mastodon.poll.hours": "{number, plural, one {# uair a thìde} two {# uair a thìde} few {# uairean a thìde} other {# uair a thìde}}",
+  "old_mastodon.poll.days": "{number, plural, one {# latha} two {# latha} few {# làithean} other {# latha}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# mhionaid} two {# mhionaid} few {# mionaidean} other {# mionaid}}",
+  "old_mastodon.poll.seconds": "{number}d"
 }

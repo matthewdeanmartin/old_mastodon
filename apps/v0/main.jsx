@@ -2,7 +2,7 @@
 // OAuth flow as the other versions; the screen follows the original
 // app/views/layouts/auth.html.haml and auth/sessions/new.html.haml.
 import React, { useState } from 'react';
-import ReactDOM from 'react-dom';
+import { createRoot } from 'react-dom/client';
 import App, { Logo } from './app';
 import { api, session } from './api';
 import { restore, signIn, startGuest } from './session';
@@ -12,7 +12,7 @@ import { setStaySignedIn, staySignedIn } from '../adapter-auth/signin.mjs';
 import { t } from '../adapter-i18n/intl.mjs';
 import { defaultServer } from '../hosted/hosted.mjs';
 
-const mount = document.getElementById('app');
+const root = createRoot(document.getElementById('app'));
 
 function SignIn({ error: initialError = '' }) {
   const [instance, setInstance] = useState(defaultServer('mastodon.social'));
@@ -51,7 +51,7 @@ function SignIn({ error: initialError = '' }) {
   );
 }
 
-const showLogin = error => ReactDOM.render(<SignIn error={error} />, mount);
+const showLogin = error => root.render(<SignIn error={error} />);
 
 async function start(current) {
   let me = null;
@@ -68,10 +68,10 @@ async function start(current) {
     } catch { /* Keep the default. */ }
   }
   document.body.classList.add('v0-app');
-  ReactDOM.render(<App me={me} guestStart={guestStart} />, mount);
+  root.render(<App me={me} guestStart={guestStart} />);
 }
 
-ReactDOM.render(<p className="nothing-here">{t('old_mastodon.loading')}</p>, mount);
+root.render(<p className="nothing-here">{t('old_mastodon.loading')}</p>);
 initializeLocale()
   .then(() => restore())
   .then(current => (current ? start(current) : showLogin()))

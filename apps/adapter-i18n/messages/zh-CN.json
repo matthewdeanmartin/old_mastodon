@@ -153,5 +153,22 @@
   "old_mastodon.profile.unfeature_tag": "取消精选",
   "old_mastodon.profile.familiar_one": "{name1} 关注了此账号",
   "old_mastodon.profile.familiar_two": "{name1} 和 {name2} 关注了此账号",
-  "old_mastodon.profile.familiar_many": "被 {name1}、{name2}、及 {othersCount, plural, other {其他你认识的 # 人}} 关注"
+  "old_mastodon.profile.familiar_many": "被 {name1}、{name2}、及 {othersCount, plural, other {其他你认识的 # 人}} 关注",
+  "old_mastodon.reader.show_more": "显示更多",
+  "old_mastodon.reader.show_less": "折叠",
+  "old_mastodon.reader.show_anyway": "仍要显示",
+  "old_mastodon.reader.open_media": "打开媒体",
+  "old_mastodon.reader.edited": "最后编辑于 {date}",
+  "old_mastodon.poll.vote": "投票",
+  "old_mastodon.poll.votes": "{votes, plural, one {# 票} other {# 票}}",
+  "old_mastodon.poll.closed": "已关闭",
+  "old_mastodon.poll.option": "选项 {number}",
+  "old_mastodon.poll.multiple": "多选",
+  "old_mastodon.poll.duration": "投票期限",
+  "old_mastodon.poll.add": "发起投票",
+  "old_mastodon.poll.remove": "移除投票",
+  "old_mastodon.poll.hours": "{number} 小时",
+  "old_mastodon.poll.days": "{number} 天",
+  "old_mastodon.poll.minutes": "{number} 分钟",
+  "old_mastodon.poll.seconds": "{number} 秒前"
 }

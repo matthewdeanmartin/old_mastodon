@@ -153,5 +153,22 @@
   "old_mastodon.profile.unfeature_tag": "Non destacar no perfil",
   "old_mastodon.profile.familiar_one": "Seguida por {name1}",
   "old_mastodon.profile.familiar_two": "Seguida por {name1} e {name2}",
-  "old_mastodon.profile.familiar_many": "Seguida por {name1}, {name2}, e {othersCount, plural, one {outra conta que coñeces} other {outras # contas que coñeces}}"
+  "old_mastodon.profile.familiar_many": "Seguida por {name1}, {name2}, e {othersCount, plural, one {outra conta que coñeces} other {outras # contas que coñeces}}",
+  "old_mastodon.reader.show_more": "Mostrar máis",
+  "old_mastodon.reader.show_less": "Mostrar menos",
+  "old_mastodon.reader.show_anyway": "Mostrar igualmente",
+  "old_mastodon.reader.open_media": "Para abrir o contido multimedia",
+  "old_mastodon.reader.edited": "Última edición {date}",
+  "old_mastodon.poll.vote": "Votar",
+  "old_mastodon.poll.votes": "{votes, plural, one {# voto} other {# votos}}",
+  "old_mastodon.poll.closed": "Pechado",
+  "old_mastodon.poll.option": "Opción {number}",
+  "old_mastodon.poll.multiple": "Escolla múltiple",
+  "old_mastodon.poll.duration": "Duración da enquisa",
+  "old_mastodon.poll.add": "Engadir unha enquisa",
+  "old_mastodon.poll.remove": "Eliminar enquisa",
+  "old_mastodon.poll.hours": "{number, plural, one {# hora} other {# horas}}",
+  "old_mastodon.poll.days": "{number, plural,one {# día} other {# días}}",
+  "old_mastodon.poll.minutes": "{number, plural, one {# minuto} other {# minutos}}",
+  "old_mastodon.poll.seconds": "{number}s"
 }

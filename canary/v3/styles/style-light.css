@@ -18011,3 +18011,23 @@ main.login :focus-visible {
   outline: 3px solid currentColor;
   outline-offset: 3px;
 }
+
+.compose-form .classic-quote-policy {
+  display: block;
+  padding: 4px 0;
+  font-size: 13px;
+}
+.compose-form .classic-quote-policy select {
+  font: inherit;
+  color: #000000;
+  background: #d9e1e8;
+  border: 1px solid #9bcbed;
+  border-radius: 4px;
+  padding: 2px 4px;
+}
+
+.account-timeline__header .classic-profile-context {
+  margin: 0;
+  padding: 4px 15px;
+  overflow-wrap: anywhere;
+}

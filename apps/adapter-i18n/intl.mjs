@@ -5,8 +5,9 @@
 import * as messageFormatModule from 'intl-messageformat';
 import english from './messages/en.json' with {type:'json'};
 
-// Each version bundles its own intl-messageformat: v2 (v1–v4, CommonJS whose
-// export is the class), v10 (4.3, CommonJS with a named export) or v11 (5.0, ESM).
+// Each version bundles its own intl-messageformat: v2 (Old Mastodon v3 and v4,
+// CommonJS whose export is the class), v10 (4.7, CommonJS with a named export)
+// or v11 (5.0, ESM).
 const namespaceDefault=messageFormatModule.default;
 const IntlMessageFormat=messageFormatModule.IntlMessageFormat
   || namespaceDefault?.IntlMessageFormat

@@ -42,7 +42,7 @@ printed by `up` and saved in `generated/credentials.json`.
 1. A browser not logged in to the server is sent to the server's login page,
    then lands in Old Mastodon v4.7 with **no Authorize screen** (every visit to
    `/oauth/authorize` is an immediate redirect), and can post.
-2. v1, v5 and v0 then sign in with just a redirect: no login, no Authorize
+2. v3, v5 and v0 then sign in with just a redirect: no login, no Authorize
    screen.
 3. Signing out shows the sign-in screen with the server filled in, and doesn't
    sign straight back in.

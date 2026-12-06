@@ -1,27 +1,30 @@
 # Preserve the interface; maintain compatibility
 
 The baselines in sources.json are historical source choices, not versions to
-continually advance. v1 already uses 1.6.1. Its UI does not need to track modern
-Mastodon releases. The active maintenance target is today's server API.
+continually advance. Each one is the last release of its
+[release family](../spec/RELEASE_FAMILIES.md), and its UI does not need to track
+modern Mastodon releases. The active maintenance target is today's server API.
 
 Generate source/capability comparisons with `npm run report:compatibility`.
 See [the automation runbook](MAINTENANCE_AUTOMATION.md) for public probes, baseline
-candidate diffs and before/after reports. Nothing is automatically updated,
-committed or published.
+candidate diffs and before/after reports. The reports don't update, commit or
+publish anything.
 
 The exception is **v5**, which follows Mastodon's current release line (5.0, 5.1,
-6.x…). Upgrade it when the owner asks, using the procedure below.
+6.x…). Upgrade it with the procedure below.
 
 As of December 4, 2026, Mastodon's security policy lists versions below 4.4 as
-unsupported and 4.7 as supported. Our v4.3 snapshot stays at v4.3.23 and our
-v4.7 snapshot stays at v4.7.7 until the owner chooses a different source commit.
+unsupported and 4.7 as supported. Our v4.7 snapshot stays at v4.7.7. Moving it
+to another commit is an upgrade and follows the procedure below. (v4.3 was
+retired on 2026-12-06; only its language catalogs remain, as a translation
+donor.)
 A patch release gets its own tag. Rebuilding our adapters can also change the
 client's chunk filenames while the upstream commit stays the same.
 [Upstream support policy](https://github.com/mastodon/mastodon/security/policy)
 
 ## Stable branch reviews
 
-Run `npm run check:backports` to compare all eight clients' review checkpoints
+Run `npm run check:backports` to compare all five clients' review checkpoints
 with the official Git branch heads, including untagged commits. Exit 0 means
 the recorded heads still match, 1 means a branch changed, appeared or disappeared,
 and 2 means the check failed. Each changed head has a compare link with both
@@ -34,7 +37,8 @@ reviewed for each interface. A null checkpoint means the named branch was absent
 ### December 4, 2026
 
 Checked the six published branch heads against their source pins and inspected
-all three post-pin commits. No client backport was required.
+all three post-pin commits. No client backport was required. This review predates
+the retirement of v1, v2 and v4.3 (2026-12-06); their rows are kept as a record.
 
 | Interface | Upstream branch | Decision |
 | --- | --- | --- |
@@ -67,7 +71,7 @@ all three post-pin commits. No client backport was required.
    `reviewedThrough` only through the last fully resolved commit and rerun the
    check to catch any pushes that arrived during the review.
 
-## Upgrading v5 (or v4.3, v4.7) to a newer Mastodon release
+## Upgrading v5 (or v4.7) to a newer Mastodon release
 
 Done for 5.0.0-beta.1 → 5.0.0 on 2026-12-02 (about an hour; 527 upstream files
 changed, 13 patches).
@@ -114,8 +118,8 @@ tests and landing page.
    Include upstream release notes, dependency changes, license changes and visual
    differences in a local proposal. Never silently advance a tag in sources.json.
 3. Compare a copied adaptation to its source with
-   `node scripts/source-diff.mjs v2` and
-   `git diff --no-index upstream/v2/app/javascript apps/v2/frontend`.
+   `node scripts/source-diff.mjs v3` and
+   `git diff --no-index upstream/v3/app/javascript apps/v3/frontend`.
    Exit 1 here means differences were found. Review frontend-patches.json for
    the reason for every modified original file.
 4. For routine API changes, fix apps/vN/session.js, main.jsx or the explicit

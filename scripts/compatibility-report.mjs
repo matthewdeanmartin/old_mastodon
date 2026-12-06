@@ -12,13 +12,13 @@ const hash=path=>createHash('sha256').update(readFileSync(path)).digest('hex');
 // Installed dependencies and Yarn state are not source; skip them.
 const SKIP=new Set(['node_modules','.yarn']);
 const walk=path=>readdirSync(path,{withFileTypes:true}).filter(entry=>!SKIP.has(entry.name)).flatMap(entry=>entry.isDirectory()?walk(join(path,entry.name)):[join(path,entry.name)]).sort();
-// v4.3 and v5 keep upstream's app/javascript layout in their own workspaces.
-const workingRoot=version=>['v4.3','v4.7','v5'].includes(version) ? `apps/${version}/app/javascript` : `apps/${version}/frontend`;
+// v4.7 and v5 keep upstream's app/javascript layout in their own workspaces.
+const workingRoot=version=>['v4.7','v5'].includes(version) ? `apps/${version}/app/javascript` : `apps/${version}/frontend`;
 const git=(...values)=>execFileSync('git',values,{encoding:'utf8',maxBuffer:10*1024*1024}).trim();
 const sources=JSON.parse(readFileSync('sources.json','utf8')).versions;
 const patches=JSON.parse(readFileSync('ops/frontend-patches.json','utf8'));
 const report={schema:1,generated_at:new Date().toISOString(),head:git('rev-parse','HEAD'),dirty:!!git('status','--porcelain'),locks:{},versions:{}};
-for(const path of ['package-lock.json','apps/v4.3/yarn.lock','apps/v4.7/yarn.lock','apps/v5/yarn.lock','.github/workflows/actions.lock']) report.locks[path]=hash(path);
+for(const path of ['package-lock.json','apps/v4.7/yarn.lock','apps/v5/yarn.lock','.github/workflows/actions.lock']) report.locks[path]=hash(path);
 for(const [version,source] of Object.entries(sources)) {
   const baseline=version==='v0' ? 'upstream/v0/app' : `upstream/${version}/app/javascript`,working=workingRoot(version);
   const files=walk(baseline).map(file=>relative(baseline,file).replaceAll('\\','/'));

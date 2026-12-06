@@ -1,4 +1,4 @@
-// Push notifications for Old Mastodon v1–v5, through Mastodon's public push API
+// Push notifications for Old Mastodon v3–v5, through Mastodon's public push API
 // (/api/v1/push/subscription). People opt in on the sign-in screen; the browser
 // then shows notifications from their server even when no tab is open.
 //

@@ -12,7 +12,7 @@ async function fault(request,path,body,status=200,count=4,extraHeaders={}) {
   expect(response.ok()).toBeTruthy();
   return (await response.json()).id;
 }
-for(const version of ['v1','v2','v3','v4']) {
+for(const version of ['v3','v4']) {
   test(`${version} newer content and notifications have explicit server fallbacks`,async({page,request})=>{
     const errors=[];page.on('pageerror',e=>errors.push(e.message));
     const post=await(await request.post(origin+'/api/v1/statuses',{headers,form:{status:version+' future content'}})).json();
@@ -25,7 +25,7 @@ for(const version of ['v1','v2','v3','v4']) {
       const row=page.locator('.status').filter({hasText:'Future content'});
       await expect(row).toContainText('This post quotes another post.');
       await expect(row).toContainText("media this version can't show");
-      await expect(row.getByRole('link',{name:'opens on your server',exact:true})).toHaveAttribute('href',origin+'/@testuser/'+post.id);
+      await expect(row.getByRole('link',{name:'View it on your server',exact:true})).toHaveAttribute('href',origin+'/@testuser/'+post.id);
       await expect(page.locator('.notification--server-only')).toContainText("notification this version can't show");
       await expect(page.locator('.notification--server-only a')).toHaveAttribute('href',origin+'/notifications');
       await expect(page.getByText('SECRET QUOTE MUST NOT RENDER')).toHaveCount(0);
@@ -99,7 +99,7 @@ for(const version of ['v1','v2','v3','v4']) {
     }
   });
 }
-for(const version of ['v2','v3','v4']) test(`${version} original list membership controls persist`,async({page,request})=>{
+for(const version of ['v3','v4']) test(`${version} original list membership controls persist`,async({page,request})=>{
   const alice=await(await request.get(origin+'/api/v1/accounts/verify_credentials',{headers:aliceHeaders})).json();
   await request.post(origin+'/api/v1/accounts/'+alice.id+'/follow',{headers});
   const list=await(await request.post(origin+'/api/v1/lists',{headers,form:{title:version+' members'}})).json();

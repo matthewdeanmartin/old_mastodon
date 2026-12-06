@@ -7,8 +7,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
-const versions = ['v0', 'v1', 'v2', 'v3', 'v4', 'v4.3', 'v4.7', 'v5'];
-const guest = ['v0', 'v4', 'v4.3', 'v4.7', 'v5'];
+const versions = ['v0', 'v3', 'v4', 'v4.7', 'v5'];
+const guest = ['v0', 'v4', 'v4.7', 'v5'];
 const source = version => readFileSync(`apps/${version}/session.js`, 'utf8').replaceAll(`old-mastodon:${version}:`, 'old-mastodon:VERSION:');
 
 // A top-level function, from its declaration to the closing brace at column 0.

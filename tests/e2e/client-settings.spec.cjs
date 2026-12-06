@@ -50,10 +50,10 @@ test('appearance and layout chosen there are what the versions use', async ({ pa
   await page.getByRole('button', { name: 'Sign in', exact: true }).click();
   await page.getByRole('button', { name: /testuser/i }).click();
   await expect(page.locator('body')).toHaveClass(/layout-multiple-columns/);
-  // Back to each version's own default: v2 is dark again.
+  // Back to each version's own default: v3 is dark again.
   await page.goto('settings/');
   await page.getByLabel('Appearance').selectOption('');
-  await page.goto('v2/');
+  await page.goto('v3/');
   expect(await scheme(page)).toBe('dark');
 });
 
@@ -72,7 +72,7 @@ test('it shows who is signed in, links to the server settings, and keeps "Stay s
   await page.getByRole('link', { name: 'Back to Old Mastodon v4.7' }).click();
   await expect(page.locator('.compose-form textarea').last()).toBeVisible();
   expect(await page.evaluate(() => localStorage.getItem('old-mastodon:signin'))).toBeNull();
-  await page.goto('v2/?sign_in');
+  await page.goto('v3/?sign_in');
   await expect(page.getByLabel('Stay signed in on this browser')).not.toBeChecked();
 });
 

@@ -1,10 +1,7 @@
 {
   "v0":   { "branch": "stable-0.1", "reviewedThrough": null },
-  "v1":   { "branch": "stable-1.6", "reviewedThrough": null },
-  "v2":   { "branch": "stable-2.9", "reviewedThrough": "9bace2dd88d127d396794375c8fcb2132619a799" },
   "v3":   { "branch": "stable-3.5", "reviewedThrough": "2d6efc80c092401d00881c10e2341fb17d447fac" },
   "v4":   { "branch": "stable-4.0", "reviewedThrough": "2267b46c30b80f308a6cee1d4e2cfb00ba159b38" },
-  "v4.3": { "branch": "stable-4.3", "reviewedThrough": "5c4cd8cf3c51d0ba91ce2dfb49c386dd40bfbe7e" },
   "v4.7": { "branch": "stable-4.7", "reviewedThrough": "9ba2d5bba7c5bc09846951e4d0423a74fb7eecb2" },
   "v5":   { "branch": "stable-5.0", "reviewedThrough": "0406ba23be3de39ca5b0383ce83916e4b8645036" }
 }

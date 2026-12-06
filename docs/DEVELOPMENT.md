@@ -1,29 +1,32 @@
 # Development and project notes
 
-The maintainer notes that used to be in the README. For hosting your own copy, see
-[SELF_HOSTING.md](SELF_HOSTING.md).
+For hosting your own copy, see [SELF_HOSTING.md](SELF_HOSTING.md). Working
+notes and sprint plans are in [spec/](../spec/).
 
 ## Status
 
-All four versions mount their complete copied upstream applications, with their
-original composers, navigation, dialogs and styles. V2–v4 keep both their
+v3, v4, v4.7 and v5 mount their complete copied upstream applications, with
+their original composers, navigation, dialogs and styles. v0 is a reconstruction
+(see below). Each is the last release of its
+[release family](../spec/RELEASE_FAMILIES.md); v1, v2 and v4.3 were retired on
+2026-12-06 and their addresses forward to v3 and v4.7. v3–v5 keep both their
 single-column and advanced (multi-column) layouts. Each version has its own
-adapters. Live streaming reconnects and falls back to polling. Layout (v2–v5),
+adapters. Live streaming reconnects and falls back to polling. Layout (v3–v5),
 language and appearance are chosen on the sign-in screen or in Client settings
 (site/settings), which every version's footer links to. The server's own
-advanced-web-interface checkbox does not control this client. See
-[layout and hardening notes](../ops/HARDENING.md). Security backports are listed in [SECURITY.md](../SECURITY.md).
+advanced-web-interface checkbox does not control this client. Security
+backports are listed in [SECURITY.md](../SECURITY.md).
 
-Work follows [the restoration sprints](../spec/SPRINTS.md). See the
-[v1 matrix](../ops/V1_FEATURE_MATRIX.md), [v2 matrix](../ops/V2_FEATURE_MATRIX.md),
-[v3/v4 matrix](../ops/V3_V4_FEATURE_MATRIX.md) and
-[server-only handoffs](../ops/SERVER_HANDOFFS.md). Current changes are local
-candidates. Mock coverage does not show full parity with a live server.
+Features that only the server's own website offers are listed in
+[server-only handoffs](../ops/SERVER_HANDOFFS.md). The
+[sprint plans](../spec/SPRINTS.md) and per-version feature matrices in `spec/`
+record how each port was built and tested. Tests run against a mock
+server, so passing tests do not prove every feature works on a live server.
 Use [compatibility reports](../ops/MAINTENANCE_AUTOMATION.md) to compare API and
 source changes without rebasing or merging the historical UIs.
 
 The pre-v5 HTML loads a small recovery script before the client entry point.
-v0–v4 ship the application in one bundle. v4.3 and v4.7 also load route chunks
+v0–v4 ship the application in one bundle. v4.7 also loads route chunks
 on demand, so their startup and route-loader catches report module failures
 to the same script. Recovery reloads the current URL once per minute per tab
 and version. A draft, an offline browser, or an unavailable reload guard leaves
@@ -38,7 +41,7 @@ npm run build
 npm run serve
 ```
 
-Open http://127.0.0.1:4187/old_mastodon/v1/ . Browser tests use Playwright and the
+Open http://127.0.0.1:4187/old_mastodon/v3/ . Browser tests use Playwright and the
 sibling `../mastodon_mock` server. See [local development](../ops/LOCAL_DEVELOPMENT.md).
 
 ### Shell publication checks
@@ -59,12 +62,12 @@ For the periodic historical-client review, see the [client link audit](../ops/CL
 
 After building, run `npx playwright install chromium` and `npm run test:a11y`. The browser gate serves the built files locally and needs no Mastodon server or account. A nonempty axe violation report fails the test and identifies the page, rule and affected controls. The Pages workflow runs this gate before uploading a candidate. The release workflow runs it before attaching the localhost archive.
 
-| Surface | Finding and fix |
+| Surface | What the gate expects |
 | --- | --- |
-| Version picker | Keyboard users can now jump to the version cards. The screenshot stays available when the pointer moves onto it, Escape dismisses it, and keyboard focus stays on the card. The decorative floating copy no longer announces a duplicate caption. |
-| Client settings | Layout and version-specific settings now expose their explanatory text as accessible descriptions. An invalid storage address receives focus and points to its validation message. |
-| Sign-in return | The waiting message now has a main landmark and a heading before the redirect runs. |
-| Project-owned sign-in forms | The 2016 sign-in container overflowed a 320-pixel viewport. The form now fits, has a persistent server label and has larger footer link targets. Button and link contrast were corrected across affected themes. A raw catalog identifier no longer supplies an invalid pronunciation tag. |
+| Version picker | A skip link to the version cards. The screenshot preview stays open while the pointer is on it, Escape dismisses it, and keyboard focus stays on the card. The decorative floating copy is hidden from screen readers. |
+| Client settings | Layout and version-specific settings expose their explanatory text as accessible descriptions. An invalid storage address receives focus and points to its validation message. |
+| Sign-in return | The waiting message has a main landmark and a heading before the redirect runs. |
+| Project-owned sign-in forms | Forms fit a 320-pixel viewport, have a persistent server label, large enough footer link targets and sufficient contrast in every theme. Language tags are valid. |
 
 The browser suite runs applicable axe WCAG A/AA rules through 2.2 and axe best-practice rules, checks narrow-screen reflow, and drives the skip link, language disclosure, screenshot and update-recovery controls from the keyboard. Version routes are exercised signed out. The tests target the sign-in forms and recovery notice. The historical timelines, composers and other upstream screens are outside the gate.
 
@@ -96,8 +99,8 @@ seconds. They don't re-test Mastodon's own components.
   that every page in `dist/` loads only files the build produced.
 
 `tests/unit/helpers/contract.mjs` compiles each version's real modules with that
-version's own build settings and imports them, with jsdom as the DOM. (happy-dom
-was tried first: DOMPurify passed unsafe markup on it.) The v4.3+ tests need the
+version's own build settings and imports them, with jsdom as the DOM. Don't
+switch to happy-dom: DOMPurify lets unsafe markup through on it. The v4.7 and v5 tests need the
 workspaces installed (`make install`).
 
 ## Mastodon 0.1, reconstructed (v0)
@@ -116,15 +119,6 @@ counters, paging, a Home link on public pages, browsing without an account, and
 a hashtag feed (`#/tags/<name>`): hashtag and mention links in posts and bios
 stay in the app instead of opening the server's pages.
 
-## Mastodon 4.3 (v4.3)
-
-4.3 is built like v5, in its own Yarn workspace (`apps/v4.3`, 4.3's own lockfile,
-`npm run install:v4.3`), with its source at `apps/v4.3/app/javascript`. Its
-original Webpack 4 build does not run cleanly on current Node, so
-`scripts/build-v43.mjs` builds the same source with esbuild and reproduces what
-the frontend needs from `config/webpack` (path aliases, SVGR icons, asset files,
-Tesseract files and the build-time emoji table). Its adapters match v5's.
-
 ## Mastodon 4.7 (v4.7)
 
 The last 4.x (4.7.7), in the 4.3 design with quote posts, collections and the
@@ -135,7 +129,7 @@ v4.7 v4.7.7`; patches are under `v4.7` in `ops/frontend-patches.json`.
 
 ## Mastodon 5.0 (v5)
 
-v5 is built differently from v1–v4. Mastodon 5.0 uses React 19, TypeScript and
+v5 is built differently from v3 and v4. Mastodon 5.0 uses React 19, TypeScript and
 Vite, so `apps/v5` is its own Yarn workspace with Mastodon's own `package.json`
 and `yarn.lock`, and its source sits at `apps/v5/app/javascript` (the same depth
 as upstream, which some upstream code relies on). Install it once with
@@ -150,11 +144,14 @@ listed under `v5` in `ops/frontend-patches.json`.
 
 ## Upstream sources
 
-The six independent source baselines are Mastodon v1.6.1, v2.9.4, v3.5.19,
-v4.0.15, displayed as v1–v4, v4.3.23 as v4.3, v4.7.7 as v4.7, and v5.0.0 as v5. Exact commits are recorded in
+The four independent source baselines are Mastodon v3.5.19 (v3), v4.0.15 (v4),
+v4.7.7 (v4.7) and v5.0.0 (v5). `upstream/v4.3` keeps only 4.3.23's language
+catalogs, which fill translation gaps in v3 and v4 (`translationDonors` in
+sources.json).
+v0's source is commit `68c93f8b`. Exact commits are recorded in
 [sources.json](../sources.json). `upstream/` contains untouched frontend source,
 the original dependency locks and build references. Do not install or run those
-historical packages directly. The adaptations live separately under `apps/v1`
+historical packages directly. The adaptations live separately under `apps/v0`
 through `apps/v5`.
 
 Verify the imported files against a local Mastodon Git checkout:
@@ -165,11 +162,11 @@ node scripts/verify-upstream.mjs ../REFERENCE/mastodon
 
 For a fresh import only, use `node scripts/import-upstream.mjs <checkout>`. The
 importer refuses to overwrite existing snapshots and verifies tag commits. Run
-`python -X utf8 scripts/import-runtime-assets.py` to import the v2–v4 public
+`python -X utf8 scripts/import-runtime-assets.py` to import the v3/v4 public
 emoji and sounds, and the v3/v4 English OCR data, from the same pinned commits.
 
 See [future updates](../ops/UPSTREAM_UPDATES.md) before adding or advancing a
-baseline. Rebranding is planned but not implemented.
+baseline.
 
 ## Licensing obligations
 

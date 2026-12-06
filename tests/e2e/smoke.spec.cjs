@@ -6,11 +6,8 @@ const origin = 'http://127.0.0.1:3199';
 
 // What each interface shows once it has started.
 const ready = {
-  v1: page => page.locator('.compose-form textarea').last(),
-  v2: page => page.locator('.compose-form textarea').last(),
   v3: page => page.locator('.compose-form textarea').last(),
   v4: page => page.locator('.compose-form textarea').last(),
-  'v4.3': page => page.locator('.compose-form textarea').last(),
   'v4.7': page => page.locator('.compose-form textarea').last(),
   v5: page => page.getByRole('heading', { name: 'Old Mastodon', exact: true }),
 };
@@ -34,7 +31,7 @@ for (const [version, readyLocator] of Object.entries(ready)) {
 }
 
 // Mastodon 4.0 and later can be browsed without an account.
-for (const version of ['v4', 'v4.3', 'v4.7', 'v5']) {
+for (const version of ['v4', 'v4.7', 'v5']) {
   test(`@smoke ${version} can be browsed without signing in`, async ({ page, request }) => {
     const text = `Public smoke post for ${version} ${Date.now()}`;
     const post = await (await request.post(`${origin}/api/v1/statuses`, { headers: { Authorization: 'Bearer alice_mock_token' }, form: { status: text } })).json();
@@ -55,10 +52,6 @@ for (const version of ['v4', 'v4.3', 'v4.7', 'v5']) {
 // Signing out through the app's own menu and confirmation dialog (regression:
 // the dialog used to close itself under hash routing).
 const signOut = {
-  'v4.3': async page => {
-    await page.locator('.navigation-bar').getByRole('button').last().click();
-    await page.getByText('Logout', { exact: true }).click();
-  },
   'v4.7': async page => {
     // 4.4+ moved Logout into the navigation panel's "More" menu.
     await page.locator('.navigation-panel').getByRole('button', { name: 'More' }).click();
@@ -89,9 +82,9 @@ for (const [version, openSignOut] of Object.entries(signOut)) {
   });
 }
 
-// The layout chosen in Client settings really changes 4.3, 4.7 and 5.0 to
+// The layout chosen in Client settings really changes 4.7 and 5.0 to
 // multi-column (they need the initialPath the server used to send).
-for (const version of ['v4.3', 'v4.7', 'v5']) {
+for (const version of ['v4.7', 'v5']) {
   test(`@smoke ${version} switches to the multi-column layout`, async ({ page }) => {
     await page.setViewportSize({ width: 1400, height: 900 });
     await page.goto(version + '/');
@@ -105,8 +98,8 @@ for (const version of ['v4.3', 'v4.7', 'v5']) {
     await page.goto(page.url().split('#')[0] + '#/home');
     await page.reload();
     await expect(page.locator('body')).toHaveClass(/layout-multiple-columns/);
-    // 4.3 shows the mascot under the compose column; 5.0 moved it elsewhere.
-    if (version === 'v4.3') await expect(page.locator('.drawer__inner__mastodon img')).toBeVisible();
+    // 4.7 shows the mascot under the compose column; 5.0 moved it elsewhere.
+    if (version === 'v4.7') await expect(page.locator('.drawer__inner__mastodon img')).toBeVisible();
     // 5.0 collapses its menu in multi-column mode; the footer line is inside it.
     const expand = page.getByRole('button', { name: 'Expand Menu' });
     if (await expand.count()) await expand.click();

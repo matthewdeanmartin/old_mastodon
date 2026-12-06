@@ -1,7 +1,0 @@
-{
-  "status.reblogs": {
-    "source": "{count, plural, one {boost} other {boosts}}",
-    "message": "{count, plural, one {partage} other {partages}}",
-    "reason": "Translated historical wording."
-  }
-}

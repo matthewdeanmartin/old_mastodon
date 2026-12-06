@@ -9,11 +9,8 @@ const server = credentials.server;
 
 const ready = {
   v0: page => page.locator('.dashboard__current-user__username'),
-  v1: page => page.locator('.compose-form textarea').last(),
-  v2: page => page.locator('.compose-form textarea').last(),
   v3: page => page.locator('.compose-form textarea').last(),
   v4: page => page.locator('.compose-form textarea').last(),
-  'v4.3': page => page.locator('.compose-form textarea').last(),
   'v4.7': page => page.locator('.compose-form textarea').last(),
   v5: page => page.getByRole('heading', { name: 'Old Mastodon', exact: true }),
 };
@@ -57,7 +54,7 @@ test('runbook step 4: one sign-in on the server, no Authorize screen, every vers
   await page.getByRole('button', { name: 'Post', exact: true }).click();
   await expect(page.getByText(text, { exact: true }).first()).toBeVisible();
 
-  // 4.2 All eight versions are signed in already (one sign-in for the whole
+  // 4.2 All five versions are signed in already (one sign-in for the whole
   // site, kept by "Stay signed in"): no trip to the server at all.
   const signedIn = seen.authorize.length;
   for (const version of Object.keys(ready)) {
@@ -92,8 +89,8 @@ test('shared_sign_in off: a new tab signs in with just a redirect (nothing to cl
   await logInOnServer(page);
   await expect(ready['v4.7'](page)).toBeVisible();
   const other = await context.newPage();
-  await other.goto('v2/');
-  await expect(ready.v2(other)).toBeVisible();
+  await other.goto('v3/');
+  await expect(ready.v3(other)).toBeVisible();
   expect(seen.login, 'logged in on the server only once').toBe(1);
   expect(seen.authorize.every(status => status === 302), `authorization pages: ${seen.authorize}`).toBe(true);
   expect(await other.evaluate(() => localStorage.getItem('old-mastodon:signin')), 'nothing kept after the tab').toBeNull();

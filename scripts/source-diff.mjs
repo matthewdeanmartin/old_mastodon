@@ -1,8 +1,8 @@
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { join, relative } from 'node:path';
-const versions=process.argv[2] ? [process.argv[2]] : ['v1','v2','v3','v4'];
+const versions=process.argv[2] ? [process.argv[2]] : ['v3','v4'];
 for (const version of versions) {
-  if (!/^v[1-4]$/.test(version)) throw new Error('Expected v1, v2, v3 or v4');
+  if (!/^v[34]$/.test(version)) throw new Error('Expected v3 or v4');
   const original=`upstream/${version}/app/javascript`, working=`apps/${version}/frontend`;
   let identical=0, changed=0, missing=0;
   const walk=path=>readdirSync(path,{withFileTypes:true}).flatMap(item=>item.isDirectory()?walk(join(path,item.name)):[join(path,item.name)]);

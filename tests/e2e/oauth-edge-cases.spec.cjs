@@ -1,11 +1,11 @@
 // Gate 4 (spec/hosting_automated_test_ideas.md): every version handles a bad or
 // abandoned sign-in safely. No code is exchanged for a token unless this tab
 // started that sign-in moments ago, and each failure leaves a usable sign-in
-// screen. (versions.spec.cjs covers some of these for v1–v4 only.)
+// screen. (versions.spec.cjs covers some of these for v3 and v4 only.)
 const { test, expect } = require('@playwright/test');
 const origin = 'http://127.0.0.1:3199';
 const site = require('../fixtures/site.cjs').baseURL.slice(0, -1);
-const versions = ['v0', 'v1', 'v2', 'v3', 'v4', 'v4.3', 'v4.7', 'v5'];
+const versions = ['v0', 'v3', 'v4', 'v4.7', 'v5'];
 
 // Watch for any attempt to exchange a code for a token.
 function watchTokenRequests(page) {

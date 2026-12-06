@@ -13,10 +13,8 @@ export function modernCompat(version) {
     'react-redux':'react-redux-modern', 'redux':'redux-modern',
     'react-redux-loading-bar':'react-redux-loading-bar-modern',
     'stringz':'stringz-modern',
-    ...(version==='v2' ? {'react-select':'react-select-v2','emoji-mart':'emoji-mart-v2'} : {
-      'immutable':'immutable-v3','detect-passive-events':'detect-passive-events-modern',
-      'react-textarea-autosize':'react-textarea-autosize-modern',
-    }),
+    'immutable':'immutable-v3','detect-passive-events':'detect-passive-events-modern',
+    'react-textarea-autosize':'react-textarea-autosize-modern',
   };
   return {name:`${version}-original-application`,setup(builder) {
     builder.onResolve({filter:/^querystring$/},()=>({path:require.resolve('querystring-es3')}));
@@ -35,8 +33,7 @@ export function modernCompat(version) {
       // The historical @preval module executes at build time, with its pinned
       // version of emoji-mart. Do not rewrite its compression algorithm.
       const localRequire=createRequire(args.path), module={exports:{}};
-      const load=id=>version==='v2' && (id==='emoji-mart'||id.startsWith('emoji-mart/')) ? require('emoji-mart-v2'+id.slice(10)) : localRequire(id);
-      new Function('require','module','exports',readFileSync(args.path,'utf8'))(load,module,module.exports);
+      new Function('require','module','exports',readFileSync(args.path,'utf8'))(localRequire,module,module.exports);
       return {contents:`module.exports = ${JSON.stringify(module.exports)}`,loader:'js'};
     });
     builder.onLoad({filter:/\.js$/},args=> {

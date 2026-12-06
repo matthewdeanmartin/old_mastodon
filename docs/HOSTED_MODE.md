@@ -200,7 +200,7 @@ in your browser."
 | Mastodon says "The redirect uri included is not valid" | The app's redirect address isn't exactly `https://old.example.social/old_mastodon/signed-in/` (check `https` vs `http`, the path, the trailing `/`), or the app was registered before the shared sign-in (see step 6). |
 | Mastodon says "Client authentication failed" or the sign-in fails after the redirect | `client_id` or `client_secret` doesn't match the app. Print them again: `Doorkeeper::Application.find_by!(name: 'Old Mastodon').then { puts _1.uid, _1.secret }`. |
 | The Authorize screen still appears | The app isn't a superapp: `app.update!(superapp: true)`. |
-| A user is signed straight back in after signing out | Shouldn't happen. Signing out turns off automatic sign-in for that tab. If it does, please report it with the version and browser. |
+| A user is signed straight back in after signing out | A bug: signing out turns off automatic sign-in for that tab. Report it in [Old Mastodon issues](https://github.com/matthewdeanmartin/old_mastodon/issues) with the version and browser. |
 | Users can't type another server | They can, from the sign-in screen after signing out. |
 
 ## How it works

@@ -1,8 +1,8 @@
 # Local development and tests
 
 The production build is static JavaScript/CSS/HTML. There is no Ruby runtime.
-Node builds with esbuild and Dart Sass. The initial toolchain uses React 16.14
-with Redux 3 for v1 and aliased Redux 4/React Redux 7 for v2–v4.
+Node builds with esbuild and Dart Sass. The toolchain uses React 16.14
+with aliased Redux 4/React Redux 7 for v3 and v4.
 Version-specific dependency aliases preserve incompatible historical APIs. Every app has separate source and adapters. Do not upgrade
 major dependencies without exercising all four versions.
 
@@ -23,27 +23,25 @@ The landing page's version screenshots (`site/previews/*.jpg`) come from the moc
 server's made-up accounts, never a real server. Refresh them with `npm run previews`
 after a visible change, then commit the images.
 
-Open http://127.0.0.1:4187/old_mastodon/v1/ . The test configuration launches
+Open http://127.0.0.1:4187/old_mastodon/v3/ . The test configuration launches
 the sibling `../mastodon_mock` with uv, its frozen lock, UTF-8 mode and disposable
 in-memory state on port 3199. It does not modify the sibling repository or use
 its Angular UI. Both ports must be free; tests never reuse an unknown server.
 
 Playwright tests use real HTTP and the mock's OAuth account picker. Its permissive
-OAuth implementation does not establish production PKCE enforcement. The client
-sends S256 PKCE and checks state/expiry, but real mastodon.social login still needs
-an owner-run check. No production account has been used during development.
+OAuth implementation does not enforce PKCE the way a real server does. The client
+sends S256 PKCE and checks state and expiry; check sign-in against a real server
+by hand. Automated tests never use a real account.
 
-Session credentials are tab-scoped in sessionStorage; app registration credentials
-exist only for the pending OAuth exchange and are removed on callback. No secret
-is compiled into the bundle. Log out clears local credentials; it does not revoke
-the grant at the instance. all versions request read/write/follow; old read-only sessions require reauthorization.
+Sign-in handling is described in [SECURITY.md](../SECURITY.md#hardening-already-in-place).
+No secret is compiled into the bundle.
 
 The test harness currently covers sign-in, home timeline, content warnings,
 refresh persistence, instance settings links, logout, invalid sign-in input, expired-session recovery, the picker and mobile overflow.
-v1 mounts the copied original application. The expanded suite covers replies,
+Each version mounts its copied original application. The expanded suite covers replies,
 CW/privacy, image uploads, favourite/boost, profile relationships, pagination,
 notifications, pinned columns, emoji and failed-write draft retention. See
-[the feature matrix](V1_FEATURE_MATRIX.md) for exact scope and remaining gaps.
+[the v3/v4 feature matrix](../spec/V3_V4_FEATURE_MATRIX.md) for exact scope and remaining gaps.
 The mock fixtures enforce OAuth scopes and generate 18-digit IDs through a
 test-only launcher, exposing precision bugs that smaller mock IDs would hide.
 Node's built-in test runner checks asynchronous media and source preservation

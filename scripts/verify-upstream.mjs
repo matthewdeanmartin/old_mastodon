@@ -7,8 +7,9 @@ import { fileURLToPath } from 'node:url';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const reference = resolve(process.argv[2] || resolve(root, '../REFERENCE/mastodon'));
 const manifest = JSON.parse(readFileSync(resolve(root, 'sources.json'), 'utf8'));
-for (const [version, source] of Object.entries(manifest.versions)) {
-  const publicAssets = ['v2','v3','v4'].includes(version) ? ['public/emoji','public/sounds'] : [];
+// Built versions, plus retired versions kept only as translation donors.
+for (const [version, source] of Object.entries({ ...manifest.versions, ...manifest.translationDonors })) {
+  const publicAssets = ['v3','v4'].includes(version) ? ['public/emoji','public/sounds'] : [];
   if (['v3','v4'].includes(version)) publicAssets.push('public/ocr');
   const paths = source.paths || ['app/javascript', 'config/webpack', 'package.json', 'yarn.lock', 'LICENSE', ...publicAssets];
   const listing = execFileSync('git', ['-C', reference, 'ls-tree', '-r', source.commit, '--', ...paths], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });

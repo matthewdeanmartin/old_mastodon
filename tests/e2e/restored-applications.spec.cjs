@@ -1,6 +1,6 @@
 const {test,expect}=require('@playwright/test');
 const origin='http://127.0.0.1:3199';
-for (const version of ['v2','v3','v4']) {
+for (const version of ['v3','v4']) {
   test(`${version} original application, navigation and layout modes`,async({page,request},info)=>{
     const errors=[];
     page.on('pageerror',e=>errors.push(e.message));

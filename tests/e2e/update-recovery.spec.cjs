@@ -20,7 +20,7 @@ async function signIn(page, version) {
 }
 
 test('each historical entry loads recovery before its app, with v5 excluded', () => {
-  for (const version of ['v0', 'v1', 'v2', 'v3', 'v4', 'v4.3', 'v4.7', 'v5']) {
+  for (const version of ['v0', 'v3', 'v4', 'v4.7', 'v5']) {
     const html = readFileSync(`dist/${version}/index.html`, 'utf8');
     const first = html.match(/<script\b[^>]*>/)[0];
     if (version === 'v5') expect(html).not.toContain('update-recovery');
@@ -45,7 +45,7 @@ test('a persistent entry 404 reloads once, then lets the reader retry at the sam
   expect(attempts).toBe(3);
 });
 
-for (const version of ['v4.3', 'v4.7']) {
+for (const version of ['v4.7']) {
   test(version + ' keeps a draft editable when a lazy route disappears', async ({ page, request }) => {
     const id = await makePost(request);
     const editor = await signIn(page, version);
@@ -69,23 +69,23 @@ for (const version of ['v4.3', 'v4.7']) {
   });
 }
 
-test('v4.3 opens the requested post after the deployed status chunk changes name', async ({ page, request }) => {
+test('v4.7 opens the requested post after the deployed status chunk changes name', async ({ page, request }) => {
   const id = await makePost(request);
   let deployed = false;
   let missing = 0;
   // The previous route table names the removed file. The refreshed app gets the
   // current table. Retrying the old importer always returns a 404.
-  await page.route('**/v4.3/chunk-*.js', async route => {
+  await page.route('**/v4.7/assets/async-components-*.js', async route => {
     if (deployed) return route.continue();
     const response = await route.fetch();
-    const body = (await response.text()).replace(/import\("\.\/status-[A-Z0-9]+\.js"\)/g, 'import("./status-PREVIOUS.js")');
+    const body = (await response.text()).replace(/import\(`\.\/status-[\w-]+\.js`\)/g, 'import(`./status-PREVIOUS.js`)');
     await route.fulfill({ response, body });
   });
-  await page.route('**/v4.3/status-PREVIOUS.js', route => {
+  await page.route('**/v4.7/assets/status-PREVIOUS.js', route => {
     missing++;
     return route.fulfill({ status: 404 });
   });
-  await signIn(page, 'v4.3');
+  await signIn(page, 'v4.7');
   deployed = true;
   let reloads = 0;
   page.on('request', req => { if (req.isNavigationRequest() && req.frame() === page.mainFrame()) reloads++; });
@@ -96,22 +96,22 @@ test('v4.3 opens the requested post after the deployed status chunk changes name
   expect(page.url()).toContain('/@alice/' + id);
 });
 
-test('a transient v4.3 startup chunk failure restores the current route and session', async ({ page }) => {
-  await page.goto('v4.3/');
-  await page.evaluate(() => sessionStorage.setItem('old-mastodon:v4.3:session', JSON.stringify({
+test('a transient v4.7 startup chunk failure restores the current route and session', async ({ page }) => {
+  await page.goto('v4.7/');
+  await page.evaluate(() => sessionStorage.setItem('old-mastodon:v4.7:session', JSON.stringify({
     origin: 'http://127.0.0.1:3199', token: 'mock_token', scope: 'read write follow', accountId: '1',
   })));
   let attempts = 0;
-  await page.route('**/v4.3/polyfills-*.js', route => ++attempts === 1 ? route.fulfill({ status: 404 }) : route.continue());
-  await page.goto('v4.3/?check=1#/home');
+  await page.route('**/v4.7/assets/polyfills-*.js', route => ++attempts === 1 ? route.fulfill({ status: 404 }) : route.continue());
+  await page.goto('v4.7/?check=1#/home');
   await expect(page.locator('.compose-form textarea').last()).toBeVisible();
   expect(attempts).toBe(2);
-  expect(page.url()).toContain('v4.3/?check=1#/home');
-  expect(await page.evaluate(() => !!sessionStorage.getItem('old-mastodon:v4.3:session'))).toBe(true);
+  expect(page.url()).toContain('v4.7/?check=1#/home');
+  expect(await page.evaluate(() => !!sessionStorage.getItem('old-mastodon:v4.7:session'))).toBe(true);
 });
 
 test('offline module failures wait, and ordinary fetch failures stay with their caller', async ({ page, context }) => {
-  await page.goto('v4.3/');
+  await page.goto('v4.7/');
   await expect(page.getByLabel('Your Mastodon server')).toBeVisible();
   expect(await page.evaluate(() => window.oldMastodonUpdate.recover(new TypeError('Failed to fetch')))).toBe(false);
   await context.setOffline(true);

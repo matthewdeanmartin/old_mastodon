@@ -49,7 +49,7 @@ for (const mount of ['/', '/old_mastodon/', '/tools/social%20clients/archive/'])
     }
 
     if (mount.startsWith('/tools/')) {
-      for (const version of ['v4.3', 'v4.7', 'v5']) {
+      for (const version of ['v4.7', 'v5']) {
         test(version + ' loads the guest interaction helper from its own directory', async ({ page, request }) => {
           const created = await request.post(instance + '/api/v1/statuses', {
             headers: { Authorization: 'Bearer alice_mock_token' }, form: { status: 'Guest reply' },

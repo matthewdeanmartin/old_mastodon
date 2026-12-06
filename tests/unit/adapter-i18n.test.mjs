@@ -6,8 +6,8 @@ import {build} from 'esbuild';
 import {frontendRoot,loadAdapterCatalogs,validateAdapterCatalogs,validateOverrides,messageArguments} from '../../scripts/locales.mjs';
 
 const require=createRequire(import.meta.url);
-const legacyVersions=['v1','v2','v3','v4'];
-const versions=[...legacyVersions,'v4.3','v4.7','v5'];
+const legacyVersions=['v3','v4'];
+const versions=[...legacyVersions,'v4.7','v5'];
 const english={'old_mastodon.a':'Hello {name}','old_mastodon.b':'{n, plural, one {# day} other {# days}}'};
 const base={english,upstreamKeys:new Set(['upstream.key']),codes:new Set(['ru'])};
 

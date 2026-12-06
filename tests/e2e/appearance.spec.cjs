@@ -1,11 +1,10 @@
 // Appearance: Auto / Dark / Light on every version's sign-in screen
-// (site/appearance.js). Each version applies it its own way; 0.1 and 1.6 never
-// had a light mode, so theirs is labelled experimental.
+// (site/appearance.js). Each version applies it its own way; 0.1 never had a
+// light mode, so its light theme is labelled experimental.
 const { test, expect } = require('@playwright/test');
 
 const MODES = {
-  v0: 'experimental', v1: 'experimental', v2: 'stylesheets', v3: 'stylesheets', v4: 'stylesheets',
-  'v4.3': 'stylesheets', 'v4.7': 'tokens', v5: 'tokens',
+  v0: 'experimental', v3: 'stylesheets', v4: 'stylesheets', 'v4.7': 'tokens', v5: 'tokens',
 };
 const state = page => page.evaluate(() => ({
   scheme: document.documentElement.dataset.oldMastodonScheme,
@@ -33,7 +32,7 @@ for (const [version, mode] of Object.entries(MODES)) {
 
 test('each version starts with its own default: dark for the old ones, auto for 4.7 and 5.0', async ({ page }) => {
   await page.emulateMedia({ colorScheme: 'light' });
-  for (const [version, expected] of [['v1', 'dark'], ['v3', 'dark'], ['v4.3', 'dark'], ['v4.7', 'light'], ['v5', 'light']]) {
+  for (const [version, expected] of [['v0', 'dark'], ['v3', 'dark'], ['v4', 'dark'], ['v4.7', 'light'], ['v5', 'light']]) {
     await page.goto(`${version}/`);
     expect((await state(page)).scheme, version).toBe(expected);
   }
@@ -41,7 +40,7 @@ test('each version starts with its own default: dark for the old ones, auto for 
 
 test('Auto follows the system setting, also when it changes', async ({ page }) => {
   await page.emulateMedia({ colorScheme: 'dark' });
-  await page.goto('v2/');
+  await page.goto('v3/');
   await page.getByLabel('Appearance').selectOption('auto');
   expect((await state(page)).sheets).toEqual({ dark: 'all', light: 'not all' });
   await page.emulateMedia({ colorScheme: 'light' });
@@ -53,6 +52,6 @@ test('the choice carries over to the other versions', async ({ page }) => {
   await page.getByLabel('Appearance').selectOption('light');
   await page.goto('v4.7/');
   expect((await state(page)).colorScheme).toBe('light');
-  await page.goto('v1/');
+  await page.goto('v0/');
   expect((await state(page)).experimental).toBe(true);
 });

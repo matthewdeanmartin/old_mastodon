@@ -1,7 +1,6 @@
 .PHONY: install build test test-all serve verify-upstream hosted-up hosted-test hosted-down
 install:
 	npm ci
-	npm run install:v4.3
 	npm run install:v4.7
 	npm run install:v5
 build:

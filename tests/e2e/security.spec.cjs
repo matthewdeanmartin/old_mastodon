@@ -9,8 +9,8 @@ async function fault(request, path, body) {
   expect(response.ok()).toBeTruthy();
   return (await response.json()).id;
 }
-// Single-post route: /statuses/:id until 3.0, /@acct/:id afterwards.
-const postRoute = (version, id) => ['v1', 'v2'].includes(version) ? `#/statuses/${id}` : `#/@testuser/${id}`;
+// Single-post route (/@acct/:id since 3.0).
+const postRoute = (version, id) => `#/@testuser/${id}`;
 const clear = (request, ids) => Promise.all(ids.map(id => request.delete(`${origin}/api/v1/_mock/faults/${id}`)));
 
 async function login(page, version) {
@@ -23,7 +23,7 @@ async function login(page, version) {
 
 // CVE-2023-36459: link-preview embed HTML must not run script, even if a
 // server sends it unsanitized.
-for (const version of ['v1', 'v2', 'v3', 'v4']) {
+for (const version of ['v3', 'v4']) {
   test(`${version} link-preview embeds keep only the player iframe`, async ({ page, request }) => {
     const post = await (await request.post(`${origin}/api/v1/statuses`, { headers, form: { status: `${version} embed check` } })).json();
     const card = {
@@ -37,11 +37,11 @@ for (const version of ['v1', 'v2', 'v3', 'v4']) {
     try {
       await login(page, version);
       await page.goto(page.url().split('#')[0] + postRoute(version, post.id));
-      // 1.6 shows the player straight away; later versions show a preview with a play button.
-      const cardSelector = version === 'v1' ? '.status-card-video' : '.status-card';
+      // The preview shows a play button; the player loads after it is pressed.
+      const cardSelector = '.status-card';
       const preview = page.locator(`.detailed-status ${cardSelector}`).first();
       await expect(preview).toBeAttached();
-      if (version !== 'v1') await preview.locator('.status-card__actions button').first().click();
+      await preview.locator('.status-card__actions button').first().click();
       await expect(page.locator(`${cardSelector} iframe[src^="https://www.youtube.com/embed/"]`)).toBeAttached();
       expect(await page.locator(`${cardSelector} img[onerror], ${cardSelector} iframe[onload], ${cardSelector} script`).count()).toBe(0);
       expect(await page.evaluate(() => window.compromised)).toBeUndefined();
@@ -50,7 +50,7 @@ for (const version of ['v1', 'v2', 'v3', 'v4']) {
 }
 
 // Mastodon #17041: replies that point at each other must not hang the thread view.
-for (const version of ['v2', 'v3', 'v4']) {
+for (const version of ['v3', 'v4']) {
   test(`${version} a reply cycle does not hang the thread view`, async ({ page, request }) => {
     const a = await (await request.post(`${origin}/api/v1/statuses`, { headers, form: { status: `${version} cycle A` } })).json();
     const b = await (await request.post(`${origin}/api/v1/statuses`, { headers, form: { status: `${version} cycle B` } })).json();

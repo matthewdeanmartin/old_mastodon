@@ -7,7 +7,7 @@ const adapterLabel=(locale,id)=>{
   try {translated=require(`../../apps/adapter-i18n/messages/${locale}.json`);} catch {}
   return translated[`old_mastodon.${id}`] ?? require('../../apps/adapter-i18n/messages/en.json')[`old_mastodon.${id}`];
 };
-const counts={v1:31,v2:56,v3:85,v4:88};
+const counts={v3:85,v4:88};
 // The interface language for every version is chosen in Client settings (the
 // page reloads with the choice); the footer links there.
 async function chooseInSettings(page,version,locale,code) {
@@ -34,7 +34,6 @@ for(const version of Object.keys(counts)) {
   test(`${version} Russian browser preference and explicit language choice persist`,async({page},info)=>{
     const packs=[];page.on('request',request=>{if(/\/locales\/[^/]+\.js$/.test(request.url())) packs.push(request.url());});
     await login(page,version);await home(page,version,'ru');
-    if(version==='v1') await page.goto(page.url().split('#')[0]+'#/getting-started');
     const footer=page.locator('.pages-version-links');
     await expect(footer.getByRole('link',{name:adapterLabel('ru','settings.title'),exact:true})).toHaveAttribute('href','../settings/?from='+version);
     await expect(footer.getByRole('link',{name:adapterLabel('ru','footer.other_versions'),exact:true})).toBeVisible();

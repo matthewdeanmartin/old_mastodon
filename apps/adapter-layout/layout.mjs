@@ -1,4 +1,4 @@
-// Layout (Single column / Advanced, multi-column) for v2–v5. Mastodon keeps
+// Layout (Single column / Advanced, multi-column) for v3–v5. Mastodon keeps
 // "advanced web interface" as a server setting that no API exposes, so it's
 // chosen on the version picker, in Client settings, or on the sign-in screen.
 // The choice is kept in this browser and used by every version; with none, each

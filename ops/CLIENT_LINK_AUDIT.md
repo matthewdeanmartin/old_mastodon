@@ -4,10 +4,10 @@ Run this audit when a visitor reports a stale destination or when revisiting a c
 
 ## Inventory the destinations
 
-From the repository root, search the version's working source for hard-coded web addresses, routed links and browser navigation. For example, for v4.3 run
+From the repository root, search the version's working source for hard-coded web addresses, routed links and browser navigation. For example, for v4.7 run
 
 ```sh
-rg -n --glob '!*.lock' --glob '!*.map' --glob '!*.svg' --glob '!**/locales/**' 'https?://|href=|window\.open\(|location\.(assign|replace)\(' apps/v4.3
+rg -n --glob '!*.lock' --glob '!*.map' --glob '!*.svg' --glob '!**/locales/**' 'https?://|href=|window\.open\(|location\.(assign|replace)\(' apps/v4.7
 ```
 
 Record the version, screen, visible label, source file and destination. Prioritize user-facing Help, About, privacy, source, profile, preferences and moderation links. Dependency metadata and example URLs in documentation can appear in the search results. Check the rendered control to see which URL it actually uses. For a report about a translated string, search for the affected wording or hostname in that locale as well.

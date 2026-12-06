@@ -126,7 +126,7 @@ def publish_search_urls(site, base):
             if html.count(PUBLIC_URLS) != 1:
                 raise ValueError(f"Missing public URL placeholder in {page}")
             canonical = escape(urls[lang])
-            image = escape(urljoin(base, "previews/v1.jpg"))
+            image = escape(urljoin(base, "previews/v3.jpg"))
             head = (f'<link rel="canonical" href="{canonical}">\n<meta property="og:url" content="{canonical}">\n'
                     f'<meta property="og:image" content="{image}">\n{alternates}')
             page.write_text(html.replace(PUBLIC_URLS, head), encoding="utf-8")

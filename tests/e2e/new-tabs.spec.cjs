@@ -13,6 +13,9 @@ async function signIn(page, version, token = 'mock_token') {
 // A sign-in kept in this tab only (not shared through localStorage).
 async function signInTab(page, version, token) {
   await page.goto(version + '/');
+  // Let the page finish adopting any site-wide sign-in first, or it can
+  // overwrite the tab-only session written below.
+  await page.waitForLoadState('networkidle');
   await page.evaluate(([key, origin, token]) => sessionStorage.setItem(key, JSON.stringify({
     origin, token, scope: 'read write follow',
   })), ['old-mastodon:' + version + ':session', origin, token]);
@@ -21,7 +24,7 @@ async function signInTab(page, version, token) {
 
 const sessionOf = (page, version) => page.evaluate(key => JSON.parse(sessionStorage.getItem(key) || 'null'), 'old-mastodon:' + version + ':session');
 
-for (const version of ['v0', 'v1', 'v2', 'v3', 'v4', 'v4.3', 'v4.7', 'v5']) {
+for (const version of ['v0', 'v3', 'v4', 'v4.7', 'v5']) {
   test(version + ' opens the selected post in a separate client tab', async ({ page, context, request }) => {
     const content = 'Tab navigation ' + version;
     const response = await request.post(origin + '/api/v1/statuses', {
@@ -47,27 +50,28 @@ for (const version of ['v0', 'v1', 'v2', 'v3', 'v4', 'v4.3', 'v4.7', 'v5']) {
 }
 
 test('signing out closes that account in other tabs and leaves other accounts signed in', async ({ page, context }) => {
-  await signIn(page, 'v1', 'bob_mock_token');
-  await expect.poll(async () => (await sessionOf(page, 'v1'))?.accountId).toBeTruthy();
+  await signIn(page, 'v3', 'bob_mock_token');
+  await expect.poll(async () => (await sessionOf(page, 'v3'))?.accountId).toBeTruthy();
   const second = await context.newPage();
   await second.goto('v4.7/');
   await expect.poll(async () => (await sessionOf(second, 'v4.7'))?.accountId).toBeTruthy();
   const away = await context.newPage();
-  await away.goto('v2/');
-  await expect.poll(async () => (await sessionOf(away, 'v2'))?.accountId).toBeTruthy();
+  await away.goto('v4/');
+  await expect.poll(async () => (await sessionOf(away, 'v4'))?.accountId).toBeTruthy();
   await away.goto('about:blank');
   const alice = await context.newPage();
   await signInTab(alice, 'v4.7', 'alice_mock_token');
   await expect.poll(async () => (await sessionOf(alice, 'v4.7'))?.accountId).toBeTruthy();
 
-  await page.goto('v1/#/getting-started');
+  await page.goto('v3/#/getting-started');
   await page.getByRole('link', { name: 'Logout', exact: true }).first().click();
+  await page.getByRole('dialog').getByRole('button', { name: 'Log out', exact: true }).click();
   await expect(second.getByRole('button', { name: 'Sign in', exact: true })).toBeVisible();
   expect(await sessionOf(second, 'v4.7')).toBeNull();
   expect(await page.evaluate(() => localStorage.getItem('old-mastodon:signin'))).toBeNull();
-  await away.goto('v2/');
+  await away.goto('v4/');
   await expect(away.getByRole('button', { name: 'Sign in', exact: true })).toBeVisible();
-  expect(await sessionOf(away, 'v2')).toBeNull();
+  expect(await sessionOf(away, 'v4')).toBeNull();
 
   // Alice's tab heard the same sign-out and kept her session.
   await alice.reload();

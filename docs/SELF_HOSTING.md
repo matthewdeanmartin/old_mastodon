@@ -27,7 +27,6 @@ sign-in that skips the server address and the Authorize screen, follow
 git clone https://github.com/matthewdeanmartin/old_mastodon.git
 cd old_mastodon
 npm ci
-npm run install:v4.3
 npm run install:v4.7
 npm run install:v5
 npm run build
@@ -76,7 +75,7 @@ Upload the contents of `dist/` to the chosen directory. The host needs:
 
 - HTTPS. The OAuth authorization code comes back to the page in its URL, and the
   page sends it, with the PKCE verifier, to the Mastodon server.
-- Directory URLs (`.../v2/`) that serve `index.html`. Don't add SPA rewrites that
+- Directory URLs (`.../v3/`) that serve `index.html`. Don't add SPA rewrites that
   strip the `code` and `state` query parameters from the OAuth callback.
 - Normal MIME types for `.js`, `.css`, `.wasm` and the image formats.
 
@@ -87,10 +86,11 @@ framing your copy. A header policy and the HTML policy are both enforced.
 
 ## After deploying
 
-For each of `/v1/` to `/v4/`: load the page, sign in to a server, approve the app,
-check that Home loads, reload the page, then log out. Logging out clears the
-credentials stored in the browser tab. It does not revoke the app's authorization
-on the server; do that in that server's settings if you need to.
+For each of `/v0/` to `/v5/`: load the page, sign in to a server, approve the
+app, check that Home loads, reload the page, then log out. Logging out revokes
+the access token and clears it from the browser. The app stays registered on
+the server; remove it under **Preferences → Account → Authorized apps** there if
+you need to.
 
 ## Tests
 

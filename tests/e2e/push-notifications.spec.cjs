@@ -9,11 +9,8 @@ const origin = 'http://127.0.0.1:3199';
 const site = 'http://127.0.0.1:4187';
 
 const ready = {
-  v1: page => page.locator('.compose-form textarea').last(),
-  v2: page => page.locator('.compose-form textarea').last(),
   v3: page => page.locator('.compose-form textarea').last(),
   v4: page => page.locator('.compose-form textarea').last(),
-  'v4.3': page => page.locator('.compose-form textarea').last(),
   'v4.7': page => page.locator('.compose-form textarea').last(),
   v5: page => page.getByRole('heading', { name: 'Old Mastodon', exact: true }),
 };
@@ -100,8 +97,8 @@ test('browsers without push support are not offered the checkbox', async ({ cont
   await expect(page.getByLabel('Send notifications to this browser')).toHaveCount(0);
 });
 
-// v1–v4 can't show Mastodon 4.3+'s filtered notifications, so they link to the server.
-for (const version of ['v1', 'v2', 'v3', 'v4']) {
+// v3 and v4 can't show Mastodon 4.3+'s filtered notifications, so they link to the server.
+for (const version of ['v3', 'v4']) {
   test(`${version} links to the server's filtered notifications when some are waiting`, async ({ context, page }) => {
     await context.route(`${origin}/api/v2/notifications/policy`, route => route.fulfill({ json: { summary: { pending_requests_count: 2, pending_notifications_count: 3 } } }));
     await signIn(page, version, { notifications: false });
@@ -114,7 +111,7 @@ for (const version of ['v1', 'v2', 'v3', 'v4']) {
 
 test('older servers (no filtered notifications) show no link', async ({ context, page }) => {
   await context.route(`${origin}/api/v2/notifications/policy`, route => route.fulfill({ status: 404, json: { error: 'Not found' } }));
-  await signIn(page, 'v2', { notifications: false });
+  await signIn(page, 'v3', { notifications: false });
   await page.goto(page.url().split('#')[0] + '#/notifications');
   await expect(page.locator('.notification, .empty-column-indicator').first()).toBeVisible();
   await expect(page.locator('.old-mastodon-filtered-notifications')).toHaveCount(0);

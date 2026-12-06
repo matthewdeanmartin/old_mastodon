@@ -10,22 +10,18 @@ const serverHost = new URL(origin).host;
 
 const ready = {
   v0: page => page.locator('.dashboard__current-user__username'),
-  v1: page => page.locator('.compose-form textarea').last(),
-  v2: page => page.locator('.compose-form textarea').last(),
   v3: page => page.locator('.compose-form textarea').last(),
   v4: page => page.locator('.compose-form textarea').last(),
-  'v4.3': page => page.locator('.compose-form textarea').last(),
   'v4.7': page => page.locator('.compose-form textarea').last(),
   v5: page => page.getByRole('heading', { name: 'Old Mastodon', exact: true }),
 };
 // Screens to visit after signing in (hash routes), per version.
 const routes = (version, alice, post) => {
   if (version === 'v0') return ['/', '/@alice', `/@alice/${post}`, '/@alice/followers'];
-  const classic = ['v1', 'v2'].includes(version);
   return [
     '/notifications',
-    classic ? `/accounts/${alice}` : '/@alice',
-    classic ? `/statuses/${post}` : `/@alice/${post}`,
+    '/@alice',
+    `/@alice/${post}`,
     version === 'v5' ? '/home' : '/timelines/home',
   ];
 };

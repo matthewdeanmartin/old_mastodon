@@ -1,4 +1,4 @@
-// Moves a workspace-based version (v4.3, v5) to a newer Mastodon tag.
+// Moves a workspace-based version (v4.7, v5) to a newer Mastodon tag.
 //   node scripts/upgrade-workspace.mjs v5 v5.0.0 [../REFERENCE/mastodon]
 // - Replaces upstream/<version> with the new tag's files (same paths as before).
 // - Copies every unpatched frontend file from the new tag into apps/<version>.

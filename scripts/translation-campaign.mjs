@@ -8,7 +8,7 @@ export const targetLocales = [
   'ja', 'kn', 'ko', 'ml', 'mr', 'ms', 'my', 'nl', 'pa', 'pl',
   'pt-BR', 'ru', 'ta', 'te', 'th', 'tr', 'uk', 'ur', 'vi', 'zh-CN',
 ];
-export const backportVersions = ['v1', 'v2', 'v3', 'v4', 'v4.3'];
+export const backportVersions = ['v3', 'v4'];
 export const landingFollowupLocales = [
   'be', 'cs', 'cy', 'da', 'el', 'es-AR', 'es-MX', 'et', 'eu', 'fi',
   'fr-CA', 'ga', 'gd', 'gl', 'hu', 'is', 'mr', 'nn', 'pt-PT', 'sq',
@@ -22,7 +22,7 @@ const requireV47 = createRequire(resolve(root, 'apps/v4.7/package.json'));
 const readJson = path => JSON.parse(readFileSync(path, 'utf8'));
 
 export function catalogRoot(version) {
-  const frontend = ['v4.3', 'v4.7', 'v5'].includes(version) ? 'app/javascript' : 'frontend';
+  const frontend = ['v4.7', 'v5'].includes(version) ? 'app/javascript' : 'frontend';
   return resolve(root, 'apps', version, frontend, 'mastodon/locales');
 }
 

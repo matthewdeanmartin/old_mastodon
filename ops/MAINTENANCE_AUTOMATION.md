@@ -14,7 +14,7 @@ npm run report:compatibility -- --instance=https://mastodon.social --out=artifac
 # After an API change, compare a second report:
 npm run report:compatibility -- --instance=https://mastodon.social --previous=artifacts/server-before.json --out=artifacts/server-after.json
 # Review a possible baseline using the local reference Git checkout:
-npm run report:compatibility -- --candidate=v1:v1.6.0 --out=artifacts/candidate.json
+npm run report:compatibility -- --candidate=v3:v3.5.18 --out=artifacts/candidate.json
 ```
 
 The last command is an example comparison, not a recommendation to downgrade.
@@ -38,7 +38,7 @@ excluding timestamps and Git working-tree status.
 
 ## Bot runbook
 
-1. Capture Git status and preserve owner changes. Read the current feature matrix.
+1. Capture Git status and keep any uncommitted work intact.
 2. Generate a report; compare with the last accepted report. Public probes require
    no account credentials. Never include access tokens in report arguments/files.
 3. Verify immutable snapshots with `npm run verify:upstream` using the reference
@@ -46,12 +46,11 @@ excluding timestamps and Git working-tree status.
 4. Reproduce API breakage against mastodon_mock. Distinguish native mock behavior
    from fault fixtures and the documented streaming bridge.
 5. Fix each affected version's boundary independently. Keep original styles and
-   screens. Add focused behavior coverage, then build all four and run `npm test`.
+   screens. Add focused behavior coverage, then build every version and run `npm test`.
 6. Run the Firefox acceptance subset, review images, audit dependencies, and check
    workflow locks/actionlint/zizmor when workflow changes are involved.
 7. Produce a local proposal with before/after reports and remaining limitations.
-   Baseline changes, commits, pushes and deployment require explicit owner requests.
+   Don't change baselines, commit, push or deploy; a person does those.
 
 Automated diff reports and regressions are worthwhile. Automatic upstream UI
 rebases are not: a moving historical interface defeats the preservation goal.
-See [the extraction assessment](SERVICE_LAYER_ASSESSMENT.md) for the next decision.

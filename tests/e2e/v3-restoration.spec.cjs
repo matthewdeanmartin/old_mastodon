@@ -35,7 +35,7 @@ test('v3 original modal supports browser Back and logout confirmation',async({pa
   await page.getByRole('dialog').getByRole('button',{name:'Log out',exact:true}).click();
   await expect(page.getByRole('button',{name:'Sign in',exact:true})).toBeVisible();
 });
-for(const version of ['v2','v3','v4']) {
+for(const version of ['v3','v4']) {
   test(`${version} old read-only session requests fresh authorization`,async({page})=>{
     await page.goto(version+'/');
     await page.evaluate(({version,origin})=>sessionStorage.setItem('old-mastodon:'+version+':session',JSON.stringify({origin,token:'mock_token',scope:'read'})),{version,origin});

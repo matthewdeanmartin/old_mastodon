@@ -34,11 +34,11 @@ try {
   assert.match(response.headers()['permissions-policy'], /accelerometer=\(\)/);
   assert.equal(await page.evaluate(() => document.featurePolicy.allowsFeature('accelerometer')), false);
   assert.equal(await page.locator('footer a[href="./install/"]').count(), 1);
-  assert.equal(await page.locator('.card[data-preview]').count(), 8);
+  assert.equal(await page.locator('.card[data-preview]').count(), 5);
   const callback = await page.evaluate(() => window.oldMastodonDesktopCallback);
   assert.match(callback, /^http:\/\/127\.0\.0\.1:\d+\/callback$/);
   assert.equal((await fetch(callback + '?state=wrong&code=unused')).status, 400);
-  for (const version of ['v0','v1','v2','v3','v4','v4.3','v4.7','v5']) {
+  for (const version of ['v0','v3','v4','v4.7','v5']) {
     await page.goto(`https://tauri.localhost/old_mastodon/${version}/`);
     await page.getByLabel('Your Mastodon server').waitFor();
   }
@@ -46,7 +46,7 @@ try {
     const { checkDesktopLogin } = await import('./smoke-desktop-login.mjs');
     await checkDesktopLogin(page, callback);
   }
-  console.log('WebView2 enforced the native policies and loaded all eight clients.');
+  console.log('WebView2 enforced the native policies and loaded all five clients.');
 } finally {
   await browser?.close();
   if (child.exitCode === null && child.signalCode === null) {

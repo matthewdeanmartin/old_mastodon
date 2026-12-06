@@ -72,9 +72,9 @@ test('a malformed push still shows a notification; a click target from another s
 
 test('a click focuses an already open tab of that version instead of opening another', async () => {
   let focused = false;
-  const tab = { url: 'https://old.example.social/old_mastodon/v2/#/home', focus: async () => { focused = true; }, navigate: async () => {} };
+  const tab = { url: 'https://old.example.social/old_mastodon/v3/#/home', focus: async () => { focused = true; }, navigate: async () => {} };
   const worker = serviceWorker({ windows: [tab] });
-  await worker.dispatch('notificationclick', { notification: { data: { url: 'https://old.example.social/old_mastodon/v2/#/notifications' }, close: () => {} } });
+  await worker.dispatch('notificationclick', { notification: { data: { url: 'https://old.example.social/old_mastodon/v3/#/notifications' }, close: () => {} } });
   assert.equal(focused, true);
   assert.deepEqual(worker.opened, []);
 });

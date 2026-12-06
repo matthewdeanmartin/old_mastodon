@@ -9,9 +9,11 @@ const MessageFormat=frameworkRequire('intl-messageformat');
 const MessageParser=frameworkRequire('intl-messageformat-parser');
 const ADAPTER_MESSAGES='apps/adapter-i18n/messages';
 const ADAPTER_PREFIX='old_mastodon.';
-// v4.3 and v5 mirror upstream's app/javascript layout (their own Yarn
-// workspaces); v1–v4 use frontend/.
-export const frontendRoot=version=>['v4.3','v4.7','v5'].includes(version) ? `apps/${version}/app/javascript` : `apps/${version}/frontend`;
+// v4.7 and v5 mirror upstream's app/javascript layout (their own Yarn
+// workspaces); v3 and v4 use frontend/. v4.3 is retired but its pinned
+// catalogs stay in upstream/ as a translation donor (sources.json).
+export const frontendRoot=version=>version==='v4.3' ? 'upstream/v4.3/app/javascript'
+  : ['v4.7','v5'].includes(version) ? `apps/${version}/app/javascript` : `apps/${version}/frontend`;
 
 export function readCatalog(path) {
   const messages={},invalid=[],empty=[];
@@ -150,7 +152,8 @@ export function loadOverrides(version,inventory=localeInventory(version)) {
 }
 
 function backportedCatalogs(version,historical) {
-  const versions=['v1','v2','v3','v4','v4.3','v4.7','v5'];
+  // Donors in release order, including the retired v4.3 catalogs.
+  const versions=['v3','v4','v4.3','v4.7','v5'];
   const english=upstreamEnglish(version);
   const missingCodes=localeInventory('v5').map(item=>item.code).filter(code=>!historical.has(code));
   const catalogs=new Map(missingCodes.map(code=>[code,{}]));

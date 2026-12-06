@@ -4,17 +4,17 @@
 // by every version that originally read them. With nothing chosen, each version
 // keeps its own behaviour.
 const KEY = 'old-mastodon:web-settings';
-const ALL = ['v1', 'v2', 'v3', 'v4', 'v4.3', 'v4.7', 'v5'];
+const ALL = ['v3', 'v4', 'v4.7', 'v5'];
 const from = first => ALL.slice(ALL.indexOf(first));
 const BOOL = ['true', 'false'];
 
 // id: Mastodon's setting name. meta: the initial-state key a version reads it as
 // (when that differs from id). options: the values offered ('' = the original).
 export const WEB_SETTINGS = [
-  { id: 'reduce_motion', versions: from('v2'), options: BOOL },
-  { id: 'boost_modal', versions: from('v1'), options: BOOL },
-  { id: 'delete_modal', versions: from('v1'), options: BOOL },
-  { id: 'unfollow_modal', versions: ['v2', 'v3', 'v4'], options: BOOL },
+  { id: 'reduce_motion', versions: from('v3'), options: BOOL },
+  { id: 'boost_modal', versions: from('v3'), options: BOOL },
+  { id: 'delete_modal', versions: from('v3'), options: BOOL },
+  { id: 'unfollow_modal', versions: ['v3', 'v4'], options: BOOL },
   { id: 'missing_alt_text_modal', versions: ['v4.7', 'v5'], options: BOOL },
   { id: 'quick_boosting', versions: ['v4.7', 'v5'], options: BOOL },
   { id: 'disable_swiping', versions: from('v3'), options: BOOL },
@@ -22,12 +22,12 @@ export const WEB_SETTINGS = [
   { id: 'use_pending_items', versions: from('v3'), options: BOOL },
   { id: 'crop_images', versions: ['v3', 'v4'], options: BOOL },
   { id: 'show_trends', versions: from('v3'), meta: { v3: 'trends', v4: 'trends' }, options: BOOL },
-  { id: 'disable_hover_cards', versions: from('v4.3'), options: BOOL },
+  { id: 'disable_hover_cards', versions: from('v4.7'), options: BOOL },
   { id: 'show_stats_in_feed', versions: ['v5'], options: BOOL },
   { id: 'emoji_style', versions: ['v4.7', 'v5'], options: ['auto', 'twemoji', 'native'] },
 ];
 
-// "v2–v5", "v4.7, v5", "v5": for the "Used by" note.
+// "v3–v5", "v4.7, v5", "v5": for the "Used by" note.
 export function versionRange(versions) {
   if (versions.length === 1) return versions[0];
   const contiguous = ALL.slice(ALL.indexOf(versions[0]), ALL.indexOf(versions[versions.length - 1]) + 1).length === versions.length;

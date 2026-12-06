@@ -43,7 +43,7 @@ notifications, pagination and expired-token draft retention have mock coverage.
 All browser fixtures use 18-digit IDs and enforce OAuth scopes. Media now uses
 the asynchronous v2 endpoint; the null text-URL and removed card endpoint are
 adapted. Local/federated/hashtag polling has been connected. Streaming and the
-remaining daily-use cases remain open; see [the matrix](../ops/V1_FEATURE_MATRIX.md).
+remaining daily-use cases remain open; see [the matrix](V1_FEATURE_MATRIX.md).
 
 ## Sprint 03 — v1 preservation and release gate
 
@@ -71,7 +71,7 @@ Result, 2026-12-01: original v2.9.4 application mounted with its own store, rout
 composer, dialogs and full styles. Both layout modes, desktop/mobile navigation,
 route reload and OAuth have browser coverage. Poll creation and voting use the
 original controls. All 546 source files remain; 527 are byte-identical.
-See [the port inventory](../ops/V2_V3_PORT.md).
+See [the port inventory](V2_V3_PORT.md).
 
 ## Sprint 05 — v2 daily use and release gate
 
@@ -84,7 +84,7 @@ search/profile, follow/mute/block, pagination, notifications, polling, draft
 retention on rejection, column order/pinning and emoji. Source preservation and
 review screenshots are included. The release gate is still open for streaming,
 remaining workflow cases and owner testing on mastodon.social; see the explicit
-[v2 feature matrix](../ops/V2_FEATURE_MATRIX.md).
+[v2 feature matrix](V2_FEATURE_MATRIX.md).
 
 ## Sprint 06 — v3 application restoration (local candidate)
 
@@ -108,7 +108,7 @@ Local candidate, 2026-12-01: expanded coverage includes original replies/CW/priv
 media/alt text, polls, reactions, relationships, bookmarks, lists, reports,
 pagination, notifications and column/emoji controls. Corrected the v3 polling
 boundary to use its object-shaped subscription parameters. Remaining release
-cases are recorded in [the v3/v4 matrix](../ops/V3_V4_FEATURE_MATRIX.md).
+cases are recorded in [the v3/v4 matrix](V3_V4_FEATURE_MATRIX.md).
 
 ## Sprint 08 — v4 application restoration
 
@@ -155,14 +155,14 @@ handoffs. Rate limits and offline failures retain drafts for manual retry. Origi
 follow requests and list membership have real mock API coverage. Layout switches
 are now labeled in the original navigation footer, separately from the server's
 web-interface checkbox. Public mastodon.social metadata probes succeed; authenticated
-live-account acceptance remains open. See [hardening notes](../ops/HARDENING.md).
+live-account acceptance remains open. See [hardening notes](HARDENING.md).
 
 ## Sprint 12 — maintenance automation and service-layer assessment
 
 Automate upstream/API diff reports, preservation checks and compatibility evidence.
 Reconcile runbooks with all four working ports. Assess extraction of duplicate
 transport/auth code only after parity is established; do not merge the original
-UIs. Rebranding remains planned until separately requested.
+UIs.
 
 Local candidate: `npm run report:compatibility` inventories source preservation,
 patch/adapter/lock hashes, optional upstream candidates and public API capabilities.
@@ -172,14 +172,14 @@ future candidate; this batch keeps runtime clients independent. See the
 [maintenance runbook](../ops/MAINTENANCE_AUTOMATION.md).
 
 Batch acceptance and publication evidence for Sprints 10–12 is recorded in
-[HARDENING.md](../ops/HARDENING.md), including the local follow-up for list-write
+[HARDENING.md](HARDENING.md), including the local follow-up for list-write
 and v1 timeline-reopening races. Original interfaces remain separate.
 
 ## Sprint 13 — adapter translations and session isolation
 
 In progress: [detailed scope](SPRINT_13.md). Move the port's own labels into a
 shared adapter catalog that adds to the upstream catalogs. Use the
-[translation workflow](../ops/TRANSLATION_HANDOFF.md) to fill gaps. Review
+[translation workflow](../ops/TRANSLATIONS.md) to fill gaps. Review
 session and preference isolation in code.
 
 ## Sprint 14 — work against the current server
@@ -226,6 +226,13 @@ collections and the Featured tab, tested against the mock
 (`tests/e2e/v4.7-features.spec.cjs`). Landing page now 2 rows of 4 cards.
 Open: full browser run, owner live check on mastodon.social, SECURITY.md audit
 of the v4.7 bundle, handoff update.
+
+## Sprint 21+ — feature backfill and shell
+
+Planned 2026-12-06: [roadmap](FEATURE_BACKFILL.md). Old versions keep their look
+but gain quote posts, polls, filters and other current features built from their
+own parts (BF track). The shell gets 4.7 design cues, accessibility, i18n, SEO
+and a Storybook (SH track). Supersedes Sprint 14's "no newer features" rule.
 
 ## Working rules
 

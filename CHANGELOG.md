@@ -5,16 +5,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
-
 ### Changed
 - Main-branch pushes publish a tested preview at `/old_mastodon/canary/`. The manual Pages workflow promotes the live canary to production with its default settings. [Deployment guide](ops/DEPLOY.md)
 - The automated release changelog commit and PR title include `[skip ci]`.
 
 ### Fixed
-
 - Opening a post in another tab keeps the selected client and thread. Guest tabs also keep the selected Mastodon server.
 - Signing out ends that account's sign-in in other Old Mastodon tabs on the same site. Other accounts signed in to other tabs stay signed in.
 - In the desktop app, opening a post in a new tab opens it in a new app window instead of a broken page in the browser.
+
+### Added
+- The version picker and comparison page name the two classic decks: v3 is the Blue Classic and v4 the Purple Classic, the same layout before and after Mastodon 4.0 turned its buttons purple. [Release families](spec/RELEASE_FAMILIES.md)
+
+### Removed
+- v1 (Mastodon 1.6), v2 (2.9) and v4.3 are retired, leaving one version for each look Mastodon has had. Their addresses, bookmarks and installed apps open v3 or v4.7, which look the same, and keep your layout choice and the post you were on.
 
 ## [0.4.0] - 2026-12-05
 ### Added

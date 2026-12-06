@@ -18,16 +18,21 @@ cost without a look anyone would choose it for.
 Recorded 2026-12-06 from the upstream history in `../REFERENCE/mastodon` and the
 picker screenshots in `site/previews/`.
 
-| Family | Releases | Look | Latest release |
-| --- | --- | --- | --- |
-| Server pages | 0.x | Server-rendered dashboard, profile and post pages. No React app. | 0.1 (reconstructed as v0) |
-| Classic deck | 1.0–4.2 | Dark multi-column deck, compose panel with the mascot, slate column headers. 2.9 adds single column; 4.0 adds the purple brand color, new logo and navigation panel. | 4.2.29 |
-| Redesign | 4.3–4.7 | 2024 redesign: new icons, sidebar navigation, compose pills, hashtag chips. 4.4 reorders navigation and restyles content warnings; 4.6 redesigns profiles. | 4.7.7 |
-| Sidebar | 5.x | The 5.0 navigation sidebar and rebuilt components. | 5.0.0 |
+| Family | Releases | Look | Latest release | Offered as |
+| --- | --- | --- | --- | --- |
+| Server pages | 0.x | Server-rendered dashboard, profile and post pages. No React app. | 0.1 | v0 (reconstructed) |
+| Blue Classic | 1.0–3.5 | Dark multi-column deck, compose panel with the mascot, slate column headers, blue buttons. 2.9 adds single column. | 3.5.19 | v3 |
+| Purple Classic | 4.0–4.2 | The same deck with the purple brand color, new logo, stacked names and a navigation panel in single column. | 4.2.29 | v4 (4.0.15) |
+| Redesign | 4.3–4.7 | 2024 redesign: new icons, sidebar navigation, compose pills, hashtag chips. 4.4 reorders navigation and restyles content warnings; 4.6 redesigns profiles. | 4.7.7 | v4.7 |
+| Sidebar | 5.x | The 5.0 navigation sidebar and rebuilt components. | 5.0.0 | v5 |
 
-Open question: whether 4.0's purple brand color and stacked names split the
-classic deck into a "blue" (1.0–3.5) and a "purple" (4.0–4.2) family. In the
-screenshots it reads as a shade, not a new look.
+Owner decision, 2026-12-06: the classic deck splits into **Blue Classic** and
+**Purple Classic**. The layout is the same, but people react to a color change
+first, and 4.0's switch from blue to purple is the change they notice. Both
+names appear on the version picker and the comparison page.
+
+Purple Classic is offered as 4.0.15 rather than the family's latest, 4.2.29.
+4.0 to 4.2 is a small visual step, and moving v4 to 4.2 would be a new port.
 
 ## Stylesheet churn by release
 
@@ -83,19 +88,23 @@ git diff --name-only v4.2.29 v4.3.23 -- app/javascript/images app/javascript/svg
 git log --oneline --no-merges v4.2.29..v4.3.23 | grep -i redesign
 ```
 
-## Current lineup against the rule
+## Lineup
 
-| Version | Release | Family | Status under the rule |
+Changed 2026-12-06, from eight versions to five:
+
+| Version | Release | Family | Status |
 | --- | --- | --- | --- |
-| v0 | 0.1 | Server pages | Keep (only member). |
-| v1 | 1.6.1 | Classic deck | Redundant. |
-| v2 | 2.9.4 | Classic deck | Redundant. |
-| v3 | 3.5.19 | Classic deck | Redundant. |
-| v4 | 4.0.15 | Classic deck | Closest to the family's latest. The rule picks 4.2.29. |
-| v4.3 | 4.3.23 | Redesign | Redundant once quote posts are backfilled. |
-| v4.7 | 4.7.7 | Redesign | Keep (family latest). |
-| v5 | 5.0.0 | Sidebar | Keep (family latest). |
+| v0 | 0.1 | Server pages | Kept. |
+| v1 | 1.6.1 | Blue Classic | Retired. `/v1/` forwards to v3. |
+| v2 | 2.9.4 | Blue Classic | Retired. `/v2/` forwards to v3. |
+| v3 | 3.5.19 | Blue Classic | Kept (family latest). |
+| v4 | 4.0.15 | Purple Classic | Kept. |
+| v4.3 | 4.3.23 | Redesign | Retired. `/v4.3/` forwards to v4.7. Its pinned language catalogs stay in `upstream/v4.3/` as a translation donor for v3 and v4. |
+| v4.7 | 4.7.7 | Redesign | Kept (family latest). |
+| v5 | 5.0.0 | Sidebar | Kept (family latest). |
 
-Not yet supported: **4.2.29**, the latest of the classic deck family.
-
-No retirement decision is recorded here yet.
+`sources.json` records the retired versions under `retired` (the build writes a
+forwarding page for each, keeping `?layout=` and the `#/` route) and the v4.3
+donor under `translationDonors` (checked by `npm run verify:upstream`). Earlier
+sprint records under `spec/` still describe all eight versions as they were
+then.

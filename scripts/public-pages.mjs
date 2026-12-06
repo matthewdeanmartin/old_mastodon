@@ -2,6 +2,9 @@ import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const read = path => readFileSync(path, 'utf8');
+// Release families with a name of their own (spec/RELEASE_FAMILIES.md): the
+// classic deck before and after Mastodon 4.0 changed its blue to purple.
+const FAMILIES = { v3: 'blue', v4: 'purple' };
 const escape = value => value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 const languageName = code => code === 'my' ? 'မြန်မာ' : new Intl.DisplayNames([code], { type: 'language' }).of(code);
 const guides = {
@@ -120,8 +123,11 @@ export function buildPublicPages(versions, adapterCatalogs, output = 'dist') {
       const key = version.replace('.', '');
       const when = m[key + '_when'];
       const label = version === 'v0' ? '0.1.2+49' : release.tag;
+      const family = FAMILIES[version];
+      const badge = family ? `<span class="family family-${family}">${escape(m['family_' + family])}</span>
+` : '';
       return `<section><h2><a href="../#version-${version}">${escape(when)}</a></h2>
-<figure><img src="${compareRoot}previews/${version}.jpg" alt="${escape(m.preview_caption.replace('{version}', 'Old Mastodon ' + version))}" width="1280" height="800" loading="lazy">
+${badge}<figure><img src="${compareRoot}previews/${version}.jpg" alt="${escape(m.preview_caption.replace('{version}', 'Old Mastodon ' + version))}" width="1280" height="800" loading="lazy">
 <figcaption>${escape(m['compare_' + key])}</figcaption></figure>
 <a href="https://github.com/mastodon/mastodon/tree/${release.commit}">${escape(m.source_code)} · ${label}</a></section>`;
     });

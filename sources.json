@@ -17,14 +17,6 @@
         "README.md"
       ]
     },
-    "v1": {
-      "tag": "v1.6.1",
-      "commit": "4c14ff659b8a03c69123ef7b78f4db5c137deeb0"
-    },
-    "v2": {
-      "tag": "v2.9.4",
-      "commit": "9bace2dd88d127d396794375c8fcb2132619a799"
-    },
     "v3": {
       "tag": "v3.5.19",
       "commit": "e9123ad691727ffec3672ff3912ef56e67c930ef"
@@ -32,28 +24,6 @@
     "v4": {
       "tag": "v4.0.15",
       "commit": "e5726d211fd3dc1d640f202e808e25891d765586"
-    },
-    "v4.3": {
-      "tag": "v4.3.23",
-      "commit": "efb25b6aa2014201b04f25c390ad1f516a3ff52d",
-      "paths": [
-        "app/javascript",
-        "package.json",
-        "yarn.lock",
-        ".yarnrc.yml",
-        ".yarn/patches",
-        "streaming/package.json",
-        "config/webpack",
-        "tsconfig.json",
-        "babel.config.js",
-        ".browserslistrc",
-        "LICENSE",
-        "public/emoji",
-        "public/sounds",
-        "public/ocr",
-        "public/oops.gif",
-        "public/oops.png"
-      ]
     },
     "v4.7": {
       "tag": "v4.7.7",
@@ -104,5 +74,21 @@
         "public/oops.png"
       ]
     }
+  },
+  "translationDonors": {
+    "v4.3": {
+      "tag": "v4.3.23",
+      "commit": "efb25b6aa2014201b04f25c390ad1f516a3ff52d",
+      "note": "Retired from the picker (spec/RELEASE_FAMILIES.md). Its catalogs still fill translation gaps in v3 and v4.",
+      "paths": [
+        "app/javascript/mastodon/locales",
+        "LICENSE"
+      ]
+    }
+  },
+  "retired": {
+    "v1": "v3",
+    "v2": "v3",
+    "v4.3": "v4.7"
   }
 }

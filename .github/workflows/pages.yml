@@ -46,8 +46,7 @@ jobs:
       - run: python -X utf8 -B -m unittest discover -s tests/pages
       # Cheapest checks first, so most failures show up within a minute or two.
       - run: npm run report:compatibility
-      # Mastodon 4.3 and 5.0 have their own pinned Yarn workspaces; install scripts stay off.
-      - run: npm run install:v4.3
+      # Mastodon 4.7 and 5.0 have their own pinned Yarn workspaces; install scripts stay off.
       - run: npm run install:v4.7
       - run: npm run install:v5
       - run: npm run build

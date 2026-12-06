@@ -4,16 +4,13 @@
 const { test, expect } = require('@playwright/test');
 const origin = 'http://127.0.0.1:3199';
 const site = require('../fixtures/site.cjs').baseURL.slice(0, -1);
-const versions = ['v0', 'v1', 'v2', 'v3', 'v4', 'v4.3', 'v4.7', 'v5'];
+const versions = ['v0', 'v3', 'v4', 'v4.7', 'v5'];
 
 // What each interface shows once it has started.
 const ready = {
   v0: page => page.locator('.dashboard__current-user__username'),
-  v1: page => page.locator('.compose-form textarea').last(),
-  v2: page => page.locator('.compose-form textarea').last(),
   v3: page => page.locator('.compose-form textarea').last(),
   v4: page => page.locator('.compose-form textarea').last(),
-  'v4.3': page => page.locator('.compose-form textarea').last(),
   'v4.7': page => page.locator('.compose-form textarea').last(),
   v5: page => page.getByRole('heading', { name: 'Old Mastodon', exact: true }),
 };
@@ -67,8 +64,8 @@ test('hosted mode can share one sign-in between versions and tabs', async ({ con
   expect(authorizations).toHaveLength(1);
   // Another version, in a new tab, starts signed in.
   const other = await context.newPage();
-  await other.goto('v2/');
-  await expect(ready.v2(other)).toBeVisible();
+  await other.goto('v3/');
+  await expect(ready.v3(other)).toBeVisible();
   expect(authorizations).toHaveLength(1);
   // Signing out ends the shared sign-in and does not bounce straight back.
   await page.locator('.navigation-panel').getByRole('button', { name: 'More' }).click();

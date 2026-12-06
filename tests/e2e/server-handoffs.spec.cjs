@@ -1,5 +1,5 @@
 const {test,expect}=require('@playwright/test');
-for (const version of ['v1','v2','v3','v4']) for (const host of ['127.0.0.1','localhost']) {
+for (const version of ['v3','v4']) for (const host of ['127.0.0.1','localhost']) {
   test(`${version} server-only links use ${host}, without private Rails requests`,async({page,request})=>{
     const origin=`http://${host}:3199`;
     const privateRequests=[];

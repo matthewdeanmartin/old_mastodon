@@ -6,7 +6,7 @@ push or deployment.
 Owner decisions, 2026-12-01:
 
 - Translate the adapter labels through the
-  [translation workflow](../ops/TRANSLATION_HANDOFF.md).
+  [translation workflow](../ops/TRANSLATIONS.md).
 - Browser coverage is Firefox only.
 - Browser integration tests and live-instance acceptance move to the final sprint,
   [Sprint 17](SPRINT_17.md). This sprint uses the build and Node unit tests.
@@ -75,7 +75,7 @@ uses no browser storage. Logout and failed restores remove the session.
 ## 13.3 — documentation
 
 Keep the README's version and compatibility tables, the feature matrices and
-`ops/TRANSLATION_HANDOFF.md` consistent with what is implemented.
+`ops/TRANSLATIONS.md` consistent with what is implemented.
 
 ## Validation
 

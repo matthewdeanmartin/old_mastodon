@@ -1,8 +1,7 @@
 # API compatibility maintenance
 
-All four frontends are runnable. Use this for live-instance acceptance alongside
-[the current hardening candidate](HARDENING.md) and
-[automated compatibility reports](MAINTENANCE_AUTOMATION.md).
+Use this checklist to test the clients against a live Mastodon server. For
+automated checks, see [compatibility reports](MAINTENANCE_AUTOMATION.md).
 
 1. Record the date, instance version from `/api/v2/instance`, app commit and
    browser used. Consult official Mastodon API changelogs and deprecations.
@@ -16,8 +15,8 @@ All four frontends are runnable. Use this for live-instance acceptance alongside
    for the observed response change; never store access tokens or private posts.
 6. Verify server-only links resolve on the signed-in user's instance, and version
    switching does not expose credentials in URLs or break callback routing.
-7. Record results and unresolved failures in a dated ops report. Deployment is a
-   separate owner-authorized action; keep the previous artifact for rollback.
+7. Record results and unresolved failures in a dated report. Deploy as a separate
+   step, and keep the previous artifact for rollback.
 
 Do not change historical source baselines as an incidental API repair. Baseline
 changes require provenance, license review and visual comparison.

@@ -1,7 +1,0 @@
-{
-  "onboarding.steps.publish_status.body": {
-    "source": "Say hello to the world with text, photos, videos, or polls {emoji}",
-    "message": "用文字、照片、视频或投票向世界打个招呼 {emoji}",
-    "reason": "Translated historical wording."
-  }
-}

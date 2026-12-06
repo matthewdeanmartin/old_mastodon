@@ -2,21 +2,22 @@ import { build } from 'esbuild';
 import * as sass from 'sass';
 import { mkdirSync, writeFileSync, cpSync, readFileSync, readdirSync, existsSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { v1Compat } from './v1-compat.mjs';
 import { modernCompat } from './modern-compat.mjs';
 import { buildLocales, frontendRoot, loadAdapterCatalogs } from './locales.mjs';
 import { buildV0 } from './build-v0.mjs';
-import { buildV43 } from './build-v43.mjs';
 import { buildVite } from './build-v5.mjs';
 import { loadTranslationCampaign } from './translation-campaign.mjs';
 import { addContentSecurityPolicies } from './content-security-policy.mjs';
 import { buildPublicPages } from './public-pages.mjs';
-const versions = JSON.parse(readFileSync('sources.json', 'utf8')).versions;
+const sources = JSON.parse(readFileSync('sources.json', 'utf8'));
+const versions = sources.versions;
+// Each retired version and the version that replaced it in its release family.
+const RETIRED_VERSIONS = sources.retired;
 const adapterCatalogs = loadAdapterCatalogs(Object.keys(versions));
 const adapterLanguages = Object.keys(adapterCatalogs.translations);
 const translationCampaign = loadTranslationCampaign();
 for (const version of Object.keys(versions)) {
-  if (['v0', 'v4.3', 'v4.7', 'v5'].includes(version)) continue; // Built separately below.
+  if (['v0', 'v4.7', 'v5'].includes(version)) continue; // Built separately below.
   const out = `dist/${version}`;
   const app = resolve(`apps/${version}`);
   mkdirSync(`${out}/styles`, { recursive: true });
@@ -25,7 +26,7 @@ for (const version of Object.keys(versions)) {
   // The version's own light theme, where it had one (see site/appearance.js).
   if (existsSync(`${app}/style-light.scss`)) writeFileSync(`${out}/styles/style-light.css`, sass.compile(`${app}/style-light.scss`, { silenceDeprecations: ['import', 'global-builtin', 'color-functions', 'legacy-js-api', 'slash-div'] }).css);
   cpSync(`apps/${version}/frontend/images`, `${out}/images`, { recursive: true });
-  if (['v2','v3','v4'].includes(version)) {
+  if (['v3','v4'].includes(version)) {
     cpSync(`apps/${version}/frontend/fonts`, `${out}/fonts`, {recursive:true});
     cpSync('node_modules/font-awesome/fonts', `${out}/fonts`, {recursive:true});
     cpSync(`upstream/${version}/public/emoji`, `${out}/emoji`, {recursive:true});
@@ -37,33 +38,24 @@ for (const version of Object.keys(versions)) {
     cpSync('node_modules/tesseract.js-core/tesseract-core.wasm', `${out}/assets/tesseract-core.wasm`);
   }
   if (version === 'v4') {
-    // These two upstream images are identical in 4.0 and 4.3.
-    for (const image of ['oops.gif', 'oops.png']) cpSync(`upstream/v4.3/public/${image}`, `${out}/${image}`);
-  }
-  if (version === 'v1') {
-    cpSync('apps/v1/frontend/fonts', `${out}/fonts`, {recursive:true});
-    cpSync('node_modules/font-awesome/fonts', `${out}/fonts`, {recursive:true});
-    cpSync('node_modules/emojione/assets/svg', `${out}/emoji`, {recursive:true});
-    cpSync('node_modules/emojione/assets/png', `${out}/emoji`, {recursive:true});
+    // 4.0's own public/ has no copy; these two upstream images are unchanged through 4.7.
+    for (const image of ['oops.gif', 'oops.png']) cpSync(`upstream/v4.7/public/${image}`, `${out}/${image}`);
   }
   const localesPlugin=await buildLocales(version,out,adapterCatalogs,translationCampaign);
   await build({ entryPoints: [`${app}/main.jsx`], bundle: true, outfile: `${out}/app.js`, loader: { '.js': 'jsx', '.svg':'file', '.png':'file', '.jpg':'file' }, assetNames:'assets/[name]-[hash]', define: { 'process.env.NODE_ENV': '"production"', 'process.env.CDN_HOST':JSON.stringify('.') }, minify: !process.env.OLD_MASTODON_DEBUG,
     keepNames: true,
-    plugins: [localesPlugin, version === 'v1' ? v1Compat() : modernCompat(version)],
+    plugins: [localesPlugin, modernCompat(version)],
   });
   writeFileSync(`${out}/index.html`, readFileSync(`${app}/index.html`, 'utf8').replaceAll('href="./style', 'href="./styles/style'));
   console.log(`Built ${version} (${versions[version].tag})`);
 }
 await buildV0(adapterLanguages);
-await buildV43(translationCampaign);
-// The 4.0 and 4.3 form styles resolve images/void.png from the stylesheet.
-for (const version of ['v4', 'v4.3']) {
-  cpSync(`dist/${version}/images/void.png`, `dist/${version}/styles/images/void.png`);
-}
+// The 4.0 form styles resolve images/void.png from the stylesheet.
+cpSync('dist/v4/images/void.png', 'dist/v4/styles/images/void.png');
 buildVite('v4.7');
 buildVite('v5');
 // Rails served this same-origin iframe for guest interactions.
-for (const version of ['v4.3', 'v4.7', 'v5']) {
+for (const version of ['v4.7', 'v5']) {
   await build({
     entryPoints: [`apps/${version}/app/javascript/entrypoints/remote_interaction_helper.ts`],
     bundle: true, minify: true, outfile: `dist/${version}/remote-interaction.js`,
@@ -112,11 +104,32 @@ const recoveryMessages = Object.fromEntries(Object.entries(adapterCatalogs.engli
 await build({ entryPoints: ['site/update-recovery.js'], outfile: 'dist/update-recovery.js', minify: true,
   define: { __RECOVERY_MESSAGES__: JSON.stringify(recoveryMessages) } });
 cpSync('site/update-recovery.css', 'dist/update-recovery.css');
-for (const version of ['v0', 'v1', 'v2', 'v3', 'v4', 'v4.3', 'v4.7']) {
+for (const version of ['v0', 'v3', 'v4', 'v4.7']) {
   const page = `dist/${version}/index.html`;
-  const split = ['v4.3', 'v4.7'].includes(version);
+  const split = version === 'v4.7';
   const recovery = `<link rel="stylesheet" href="../update-recovery.css"><script src="../update-recovery.js"${split ? ' data-split' : ''}></script>`;
   writeFileSync(page, readFileSync(page, 'utf8').replace('<script', recovery + '\n<script'));
 }
-addContentSecurityPolicies(Object.keys(versions), publicRoutes);
+// Retired versions forward to the version kept from the same release family
+// (spec/RELEASE_FAMILIES.md), so bookmarks and installed apps keep working.
+for (const [retired, replacement] of Object.entries(RETIRED_VERSIONS)) {
+  mkdirSync(`dist/${retired}`, { recursive: true });
+  writeFileSync(`dist/${retired}/index.html`, `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="../${replacement}/">
+<title>Moved to ${replacement} · Old Mastodon</title>
+<script src="../retired.js"></script>
+<noscript><meta http-equiv="refresh" content="0; url=../${replacement}/"></noscript>
+</head>
+<body>
+<p>Old Mastodon ${retired} has moved to <a href="../${replacement}/">${replacement}</a>, which has the same look.</p>
+</body>
+</html>
+`);
+}
+cpSync('site/retired.js', 'dist/retired.js');
+addContentSecurityPolicies(Object.keys(versions), publicRoutes, Object.keys(RETIRED_VERSIONS));
 writeFileSync('dist/.nojekyll', '');

@@ -1,1 +1,0 @@
-export {connectStream} from '../../stream';

@@ -60,8 +60,7 @@ Progress: four independent React/Redux entry points build with esbuild and Dart
 Sass. Each version uses its own original components/styles with explicit static
 hosting adaptations. OAuth/state/PKCE, tab-local sessions, logout, pagination,
 expired-session recovery and instance links are implemented. All 21 Playwright
-tests pass against the sibling mastodon_mock. The explanatory picker includes
-the planned rebranding notice. Pages automation, action locks and security checks
+tests pass against the sibling mastodon_mock. Pages automation, action locks and security checks
 are implemented. These are vertical slices, not the full upstream interfaces;
 composer and other screens remain pending. No live-account test yet.
 

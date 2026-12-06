@@ -50,7 +50,7 @@ test('a whole response is sanitized in place, including nested posts and profile
   assert.equal(clean.account.url, 'https://example.social/@alice');
 });
 
-// --- Response defaults (v4.3+) and normalizing (v1–v4) ---
+// --- Response defaults (v4.7+) and normalizing (v3, v4) ---
 
 for (const version of VERSIONS.filter(isWorkspace)) {
   test(`${version} fills in fields newer servers always send, also in streamed posts`, async () => {
@@ -60,7 +60,7 @@ for (const version of VERSIONS.filter(isWorkspace)) {
     const [filled] = withServerDefaults([status]);
     assert.deepEqual(filled.tagged_collections, []);
     assert.deepEqual(filled.card.authors, []);
-    if (version !== 'v4.3') assert.equal(filled.quotes_count, 0);
+    assert.equal(filled.quotes_count, 0);
     const event = withServerDefaults({ event: 'update', payload: JSON.stringify(sampleStatus('2003')) });
     const streamed = JSON.parse(event.payload);
     assert.deepEqual(streamed.tagged_collections, []);
@@ -76,8 +76,7 @@ for (const version of VERSIONS.filter(version => !isWorkspace(version))) {
     assert.equal(clean.id, '2004', 'IDs become strings');
     assert.equal(clean.in_reply_to_id, '2001');
     assert.equal(clean.media_attachments[0].id, '7');
-    // Blurhash previews arrived in 2.8, so v1 never reads them.
-    if (version !== 'v1') assert.equal(clean.media_attachments[0].blurhash, null, 'invalid blurhash dropped');
+    assert.equal(clean.media_attachments[0].blurhash, null, 'invalid blurhash dropped');
     assert.doesNotMatch(clean.content, /onerror/);
   });
 }

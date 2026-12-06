@@ -12,7 +12,7 @@ is a behavior-preserving refactor, not the start of a replacement shared UI.
 ## Entry gate
 
 Review [Sprints 13](SPRINT_13.md) and [14](SPRINT_14.md), the current feature matrices,
-and [SERVICE_LAYER_ASSESSMENT.md](../ops/SERVICE_LAYER_ASSESSMENT.md). Before extraction:
+and [SERVICE_LAYER_ASSESSMENT.md](SERVICE_LAYER_ASSESSMENT.md). Before extraction:
 
 - The relevant transport/session workflows pass in all six versions, and known
   live-instance failures have been resolved or explicitly documented as accepted

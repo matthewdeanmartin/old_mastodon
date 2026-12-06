@@ -5,11 +5,8 @@ const { test, expect } = require('@playwright/test');
 const origin = 'http://127.0.0.1:3199';
 
 const ready = {
-  v1: page => page.locator('.compose-form textarea').last(),
-  v2: page => page.locator('.compose-form textarea').last(),
   v3: page => page.locator('.compose-form textarea').last(),
   v4: page => page.locator('.compose-form textarea').last(),
-  'v4.3': page => page.locator('.compose-form textarea').last(),
   'v4.7': page => page.locator('.compose-form textarea').last(),
   v5: page => page.getByRole('heading', { name: 'Old Mastodon', exact: true }),
 };
@@ -28,8 +25,8 @@ async function signIn(page, version, preferences) {
   return requested;
 }
 
-// 1.6 had no "expand content warnings" setting; v2 onwards read it.
-for (const version of ['v2', 'v3', 'v4', 'v4.3', 'v4.7', 'v5']) {
+// Every version from 2.x on reads the "expand content warnings" setting.
+for (const version of ['v3', 'v4', 'v4.7', 'v5']) {
   test(`${version} opens content warnings when the account says to expand them`, async ({ page, request }) => {
     const hidden = `Behind the warning ${version} ${Date.now()}`;
     const post = await (await request.post(`${origin}/api/v1/statuses`, {
@@ -60,7 +57,7 @@ test('v4.7 keeps content warnings closed by default', async ({ page, request }) 
 });
 
 // The default visibility comes from the preferences on every version.
-for (const version of ['v1', 'v2', 'v3', 'v4']) {
+for (const version of ['v3', 'v4']) {
   test(`${version} posts with the account's default visibility`, async ({ page, request }) => {
     await signIn(page, version, { 'posting:default:visibility': 'unlisted' });
     const text = `Unlisted by default ${version} ${Date.now()}`;

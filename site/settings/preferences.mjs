@@ -1,7 +1,7 @@
 import { LAYOUTS, layoutChoice, resetAccountLayouts } from '../../apps/adapter-layout/layout.mjs';
 import { WEB_SETTINGS, webSettingChoice } from '../../apps/adapter-settings/web-settings.mjs';
 
-export const VERSIONS = ['v0', 'v1', 'v2', 'v3', 'v4', 'v4.3', 'v4.7', 'v5'];
+export const VERSIONS = ['v0', 'v3', 'v4', 'v4.7', 'v5'];
 export const MAX_FILE_BYTES = 65536;
 const format = 'old-mastodon-preferences';
 const webKey = 'old-mastodon:web-settings';

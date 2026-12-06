@@ -7,7 +7,7 @@ import {localeInventory,readCatalog} from '../../scripts/locales.mjs';
 import {catalog,catalogRoot,catalogTransform,loadTranslationCampaign,translationBackports} from '../../scripts/translation-campaign.mjs';
 
 const require=createRequire(import.meta.url);
-const expected={v1:31,v2:56,v3:85,v4:88};
+const expected={v3:85,v4:88};
 test('v4.7 translations fill compatible historical gaps and preserve existing translations',()=>{
   const {compatible}=loadTranslationCampaign();
   const english={missing:'Hello {name}',existing:'Ready',changed:'Display',bad:'Open {where}',retired:'Back'};
@@ -28,8 +28,8 @@ test('the v4.7 bundle overlays approved entries on the matching locale only',()=
   assert.equal(transform(catalogRoot('v5')+'/fr.json',upstream),undefined);
 });
 
-test('v4.3 applies explicit historical wording after the v4.7 backport',()=>{
-  const english={'status.copy':catalog('v4.3','en')['status.copy']};
+test('a historical version applies explicit wording after the v4.7 backport',()=>{
+  const english={'status.copy':catalog('v4','en')['status.copy']};
   assert.ok(english['status.copy']);
   const campaign={
     english,
@@ -37,9 +37,9 @@ test('v4.3 applies explicit historical wording after the v4.7 backport',()=>{
     compatible:message=>typeof message==='string',
   };
   const override={'status.copy':'Salin tautan ke kiriman'};
-  const transform=catalogTransform('v4.3',campaign,{id:override});
+  const transform=catalogTransform('v4',campaign,{id:override});
   const upstream=JSON.stringify({...english,'status.cancel':'Batal'});
-  assert.deepEqual(JSON.parse(transform(catalogRoot('v4.3')+'/id.json',upstream)),{...override,'status.cancel':'Batal'});
+  assert.deepEqual(JSON.parse(transform(catalogRoot('v4')+'/id.json',upstream)),{...override,'status.cancel':'Batal'});
 });
 
 for(const version of Object.keys(expected)) {
@@ -66,7 +66,7 @@ for(const version of Object.keys(expected)) {
     assert.equal(resolveLocale(['pt-BR-u-nu-latn']),'pt-BR');
     assert.equal(resolveLocale(['sr-Latn-RS']),'sr-Latn');
     assert.equal(resolveLocale(['fr-CA']),'fr-CA');
-    assert.equal(resolveLocale(['pt']),['v1','v2'].includes(version)?'pt':'pt-PT');
+    assert.equal(resolveLocale(['pt']),'pt-PT');
   });
   test(`${version} every historical catalog builds a usable locale pack`,async()=>{
     assert.equal(inventory.length,expected[version]);

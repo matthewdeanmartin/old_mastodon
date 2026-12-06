@@ -17,8 +17,8 @@ test('every build script is valid JavaScript for this Node', () => {
 
 // These are libraries (no work at import time); the rest run when loaded.
 const libraries = {
-  'v1-compat.mjs': ['v1Compat'], 'modern-compat.mjs': ['modernCompat'], 'locales.mjs': ['buildLocales', 'frontendRoot'],
-  'build-v0.mjs': ['buildV0'], 'build-v43.mjs': ['buildV43', 'v43Compat'], 'build-v5.mjs': ['buildVite', 'buildV5'],
+  'modern-compat.mjs': ['modernCompat'], 'locales.mjs': ['buildLocales', 'frontendRoot'],
+  'build-v0.mjs': ['buildV0'], 'build-v5.mjs': ['buildVite', 'buildV5'],
 };
 test('build library modules load on this Node and export what the build uses', async () => {
   for (const [name, exported] of Object.entries(libraries)) {
@@ -69,5 +69,21 @@ test('the landing page loads only files the build produced, and has every versio
 for (const version of versions) {
   test(`${version}'s page loads only files the build produced`, { skip: !built && 'dist/ not built' }, () => {
     checkPage(`${version}/index.html`, `/old_mastodon/${version}/index.html`);
+  });
+}
+
+// Retired versions (sources.json "retired") forward to the version kept from
+// their release family, so bookmarks and installed apps keep working.
+const retired = JSON.parse(readFileSync(join(root, 'sources.json'), 'utf8')).retired;
+for (const [version, replacement] of Object.entries(retired)) {
+  test(`retired ${version} forwards to ${replacement}`, { skip: !built && 'dist/ not built' }, () => {
+    assert.ok(!versions.includes(version), `${version} is both retired and built`);
+    assert.ok(versions.includes(replacement), `${replacement} is a built version`);
+    checkPage(`${version}/index.html`, `/old_mastodon/${version}/index.html`);
+    const html = readFileSync(join(dist, version, 'index.html'), 'utf8');
+    assert.match(html, new RegExp(`<link rel="canonical" href="\.\./${replacement.replace('.', '\.')}/">`));
+    assert.match(html, new RegExp(`url=\.\./${replacement.replace('.', '\.')}/`), 'forwards without JavaScript');
+    assert.match(html, /<meta name="robots" content="noindex">/);
+    assert.match(html, /Content-Security-Policy/);
   });
 }

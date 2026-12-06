@@ -1,4 +1,4 @@
-// Layout on the sign-in screen (v2–v5): Single column / Advanced (multi-column),
+// Layout on the sign-in screen (v3–v5): Single column / Advanced (multi-column),
 // remembered for every version, and changed later in Client settings.
 const { test, expect } = require('@playwright/test');
 const origin = 'http://127.0.0.1:3199';
@@ -10,19 +10,19 @@ async function signIn(page, version, layout) {
   await page.getByRole('button', { name: 'Sign in', exact: true }).click();
   await page.getByRole('button', { name: /testuser/i }).click();
 }
-// v2–v4: single column has the navigation panel; multi-column has the drawer.
+// v3 and v4: single column has the navigation panel; multi-column has the drawer.
 const single = async page => { await expect(page.locator('.navigation-panel')).toBeVisible(); await expect(page.locator('.drawer')).toHaveCount(0); };
 
 test('version cards launch the chosen layout and share the preference with Client settings', async ({ page }) => {
   await page.setViewportSize({ width: 1400, height: 900 });
   await page.goto('./');
   const card = page.locator('[data-preview="v4.7"]');
-  for (const version of ['v2', 'v3', 'v4', 'v4.3', 'v4.7', 'v5']) {
+  for (const version of ['v3', 'v4', 'v4.7', 'v5']) {
     const links = page.locator(`[data-preview="${version}"] .layout-links`);
     await expect(links.getByRole('link', { name: 'Use single-column layout' })).toHaveAttribute('href', `./${version}/?layout=single`);
     await expect(links.getByRole('link', { name: 'Use multi-column layout' })).toHaveAttribute('href', `./${version}/?layout=advanced`);
   }
-  await expect(page.locator('[data-preview="v0"], [data-preview="v1"]').locator('.layout-links')).toHaveCount(0);
+  await expect(page.locator('[data-preview="v0"]').locator('.layout-links')).toHaveCount(0);
   await card.getByRole('link', { name: 'Use multi-column layout' }).click();
   await expect(page.getByLabel('Layout')).toHaveValue('advanced');
   await page.getByLabel('Your Mastodon server').fill(origin);
@@ -44,11 +44,11 @@ test('version cards launch the chosen layout and share the preference with Clien
 });
 
 test('each version offers its own original default', async ({ page }) => {
-  for (const [version, expected] of [['v2', 'advanced'], ['v4', 'advanced'], ['v4.3', 'single'], ['v5', 'single']]) {
+  for (const [version, expected] of [['v3', 'advanced'], ['v4', 'advanced'], ['v4.7', 'single'], ['v5', 'single']]) {
     await page.goto(`${version}/`);
     await expect(page.getByLabel('Layout'), version).toHaveValue(expected);
   }
-  await page.goto('v1/');
+  await page.goto('v0/');
   await expect(page.getByLabel('Layout')).toHaveCount(0);
 });
 
@@ -61,12 +61,12 @@ test('choosing Advanced at sign-in opens 4.7 in the multi-column layout', async 
   expect(JSON.parse(saved).pagesAdvancedLayout).toBe(true);
 });
 
-test('choosing Single column at sign-in opens v2 single-column, and the choice carries to other versions', async ({ page }) => {
+test('choosing Single column at sign-in opens v3 single-column, and the choice carries to other versions', async ({ page }) => {
   await page.setViewportSize({ width: 1400, height: 900 });
-  await signIn(page, 'v2', 'single');
+  await signIn(page, 'v3', 'single');
   await single(page);
   // Another version (already signed in: one sign-in for the whole site) uses the same choice.
-  await page.goto('v3/');
+  await page.goto('v4/');
   await single(page);
 });
 

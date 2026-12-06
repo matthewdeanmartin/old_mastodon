@@ -13,14 +13,14 @@ class ShellChecks(unittest.TestCase):
     def test_links_stop_at_client_entry_and_report_broken_fragments_and_css(self):
         with tempfile.TemporaryDirectory() as temp:
             site = Path(temp)
-            for route in ("", "settings/", "signed-in/", "agpl-3.0/", "v1/"):
+            for route in ("", "settings/", "signed-in/", "agpl-3.0/", "v3/"):
                 (site / route).mkdir(exist_ok=True)
                 (site / route / "index.html").touch()
             (site / "404.html").touch()
             (site / "public-pages.json").write_text('[{"en":""}]', encoding="utf-8")
-            (site / "v1/index.html").write_text('<a href="stale-client-link">', encoding="utf-8")
+            (site / "v3/index.html").write_text('<a href="stale-client-link">', encoding="utf-8")
             (site / "index.html").write_text(
-                '<a href="v1/?layout=advanced">v1</a><a href="settings/#missing">settings</a>'
+                '<a href="v3/?layout=advanced">v3</a><a href="settings/#missing">settings</a>'
                 '<link rel="stylesheet" href="style.css">', encoding="utf-8")
             (site / "style.css").write_text('a { background: url("absent.png") }', encoding="utf-8")
             with self.assertRaises(ValueError) as caught:
@@ -35,7 +35,7 @@ class ShellChecks(unittest.TestCase):
             site = Path(temp)
             (site / "public-pages.json").write_text(json.dumps([{"en": "", "fr": "fr/"}]), encoding="utf-8")
             (site / "previews").mkdir()
-            (site / "previews/v1.jpg").write_bytes(b"\xff\xd8\xff\xe0")
+            (site / "previews/v3.jpg").write_bytes(b"\xff\xd8\xff\xe0")
             for code, route in [("en", ""), ("fr", "fr/")]:
                 (site / route).mkdir(exist_ok=True)
                 (site / route / "index.html").write_text(

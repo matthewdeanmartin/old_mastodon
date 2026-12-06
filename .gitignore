@@ -69,9 +69,7 @@ __pycache__/
 
 # v5 Yarn workspace state
 apps/v5/.yarn/*
-apps/v4.3/.yarn/*
 apps/v4.7/.yarn/*
-!apps/v4.3/.yarn/patches/
 !apps/v5/.yarn/patches/
 
 # Hosted-mode rehearsal (scripts/hosted-mode.mjs): generated secrets and config

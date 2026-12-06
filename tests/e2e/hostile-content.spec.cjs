@@ -84,22 +84,18 @@ function makeHostile(value, depth = 0) {
 
 const ready = {
   v0: page => page.locator('.dashboard__current-user__username'),
-  v1: page => page.locator('.compose-form textarea').last(),
-  v2: page => page.locator('.compose-form textarea').last(),
   v3: page => page.locator('.compose-form textarea').last(),
   v4: page => page.locator('.compose-form textarea').last(),
-  'v4.3': page => page.locator('.compose-form textarea').last(),
   'v4.7': page => page.locator('.compose-form textarea').last(),
   v5: page => page.getByRole('heading', { name: 'Old Mastodon', exact: true }),
 };
 const screens = (version, alice, post) => {
   if (version === 'v0') return ['/', '/@alice', `/@alice/${post}`];
-  const classic = ['v1', 'v2'].includes(version);
   return [
     version === 'v5' ? '/home' : '/timelines/home',
     '/notifications',
-    classic ? `/accounts/${alice}` : '/@alice',
-    classic ? `/statuses/${post}` : `/@alice/${post}`,
+    '/@alice',
+    `/@alice/${post}`,
   ];
 };
 

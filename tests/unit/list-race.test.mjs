@@ -6,9 +6,9 @@ import {createRequire} from 'node:module';
 import {build} from 'esbuild';
 
 const require=createRequire(import.meta.url);
-for(const version of ['v1','v2','v3','v4']) {
+for(const version of ['v3','v4']) {
   const constants={};
-  const immutable=require(['v3','v4'].includes(version)?'immutable-v3':'immutable');
+  const immutable=require('immutable-v3');
   const compiled=await build({entryPoints:[`apps/${version}/frontend/mastodon/reducers/status_lists.js`],
     bundle:true,write:false,format:'cjs',platform:'node',plugins:[{
       name:'action-constants-only',setup(builder) {
@@ -20,7 +20,7 @@ for(const version of ['v1','v2','v3','v4']) {
           for(const [,key,value] of exports) constants[key]=value;
           return {contents:exports.map(([,key,value])=>`export const ${key}=${JSON.stringify(value)};`).join('\n')};
         });
-        builder.onResolve({filter:/^immutable$/},()=>({path:require.resolve(['v3','v4'].includes(version)?'immutable-v3':'immutable')}));
+        builder.onResolve({filter:/^immutable$/},()=>({path:require.resolve('immutable-v3')}));
       },
     }]});
   const module={exports:{}};

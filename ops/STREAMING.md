@@ -15,16 +15,14 @@ This is an authorization style supported by the
 Connections have a ten-second handshake timeout and exponential reconnect delay,
 with jitter and a thirty-second base cap. Online/offline events reconnect or close
 the socket. Each subscription has one cancellable polling interval while offline;
-disconnecting a column clears sockets, timers and browser listeners. V3/v4's old
-recursive fallback timers are removed because their adapters own that lifetime.
+disconnecting a column clears sockets, timers and browser listeners. In v3 and
+v4 the adapters own that lifetime, so the original recursive fallback timers
+don't run.
 Reconnection refreshes missed timeline/notification entries through the original
 actions. Incoming JSON goes through the same HTML sanitation and string-ID
 normalization as REST before reaching the original reducers.
 
-V1/v2 now process `status.update`. V2's normalizer invalidates cached rendered HTML
-when content or the content warning changes. V1 merges streaming arrivals with
-initial HTTP responses and deduplicates reconnect overlap without converting IDs
-to numbers. V3/v4 retain their existing update handlers.
+V3 and v4 retain their existing `status.update` handlers.
 
 ## Limits
 
@@ -46,8 +44,8 @@ token. The bridge echoes the requested subprotocol only after the mock accepts.
 `serve-mock.py` also puts CORS outside the mock's fault middleware. Otherwise an
 injected 429 becomes an opaque browser network failure. These are test-only
 adaptations, not production transports or fabricated timeline responses. Remove
-them when a reviewed, pinned mock update provides equivalent behavior. No sibling
-repository was modified in this batch.
+them when a reviewed, pinned mock update provides equivalent behavior. Neither
+changes the mastodon_mock repository.
 
 Run `npx playwright test streaming` for live update/edit/delete, reconnect gap
 recovery, column unsubscribe, token-free URLs and polling fallback. Newer API

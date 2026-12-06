@@ -1,5 +1,5 @@
-// Contract smoke, group 1: each version's request client (our api.js in v1–v4,
-// Mastodon's api.ts in v4.3+) makes real HTTP requests, with that version's own
+// Contract smoke, group 1: each version's request client (our api.js in v3 and v4,
+// Mastodon's api.ts in v4.7+) makes real HTTP requests, with that version's own
 // installed axios, against a tiny local server. Catches axios or Node changes
 // that break sending the token, refusing other servers, paging, rate limits,
 // error shapes, or the sanitizing and defaults applied to responses.
@@ -25,7 +25,7 @@ after(() => server.close());
 
 const requestsTo = path => server.requests.filter(request => request.path === path);
 
-// v1–v4: apps/<v>/api.js, which reads the tab's session for server and token.
+// v3 and v4: apps/<v>/api.js, which reads the tab's session for server and token.
 async function classicClient(version) {
   sessionStorage.setItem(`old-mastodon:${version}:session`, JSON.stringify({ origin: server.origin, token, scope: 'read write follow' }));
   const module = await loadVersion(version, "export { default as api, getLinks } from './api';");
@@ -34,7 +34,7 @@ async function classicClient(version) {
   return { client: module.api(getState), getLinks: module.getLinks };
 }
 
-// v4.3+: Mastodon's own api.ts, set up the way our main.jsx does (initial
+// v4.7+: Mastodon's own api.ts, set up the way our main.jsx does (initial
 // state carries the token; axios points at the server).
 async function workspaceClient(version) {
   document.getElementById('initial-state')?.remove();
@@ -65,8 +65,8 @@ for (const version of VERSIONS) {
     assert.ok(next?.uri.includes('max_id=2000'), 'paging link parsed');
     if (isWorkspace(version)) {
       assert.deepEqual(status.tagged_collections, [], 'server defaults applied');
-      // 4.5+ adds quotes to the boost count (4.3 predates quote posts).
-      if (version !== 'v4.3') assert.equal(status.quotes_count, 0);
+      // 4.5+ adds quotes to the boost count.
+      assert.equal(status.quotes_count, 0);
     }
   });
 

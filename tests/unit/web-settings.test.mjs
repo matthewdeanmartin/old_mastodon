@@ -14,7 +14,7 @@ const { WEB_SETTINGS, chooseWebSetting, versionRange, webSettingChoice, webSetti
 beforeEach(() => items.clear());
 
 test('nothing chosen: every version keeps its own values', () => {
-  for (const version of ['v1', 'v2', 'v3', 'v4', 'v4.3', 'v4.7', 'v5']) assert.deepEqual(webSettings(version), {});
+  for (const version of ['v3', 'v4', 'v4.7', 'v5']) assert.deepEqual(webSettings(version), {});
   assert.equal(webSettingChoice('boost_modal'), '');
 });
 
@@ -22,9 +22,8 @@ test('a choice reaches only the versions that read it, under their own key', () 
   chooseWebSetting('boost_modal', 'true');
   chooseWebSetting('show_trends', 'false');
   chooseWebSetting('emoji_style', 'native');
-  assert.deepEqual(webSettings('v1'), { boost_modal: true });
   assert.deepEqual(webSettings('v3'), { boost_modal: true, trends: false });
-  assert.deepEqual(webSettings('v4.3'), { boost_modal: true, show_trends: false });
+  assert.deepEqual(webSettings('v4.7'), { boost_modal: true, show_trends: false, emoji_style: 'native' });
   assert.deepEqual(webSettings('v5'), { boost_modal: true, show_trends: false, emoji_style: 'native' });
   assert.equal(webSettingChoice('boost_modal'), 'true');
 });
@@ -47,7 +46,7 @@ test('every setting has a label and a version note', () => {
     assert.ok(en[`old_mastodon.web.${setting.id}`], setting.id);
     for (const option of setting.options.filter(value => !['true', 'false'].includes(value))) assert.ok(en[`old_mastodon.web.${setting.id}.${option}`], option);
   }
-  assert.equal(versionRange(['v2', 'v3', 'v4', 'v4.3', 'v4.7', 'v5']), 'v2–v5');
+  assert.equal(versionRange(['v3', 'v4', 'v4.7', 'v5']), 'v3–v5');
   assert.equal(versionRange(['v4.7', 'v5']), 'v4.7, v5');
   assert.equal(versionRange(['v5']), 'v5');
 });

@@ -91,7 +91,7 @@ class PagesPublishing(unittest.TestCase):
             site, tested = (Path(work) / name for name in ("site", "tested"))
             build(site / "canary", "a" * 40)
             build(tested, "b" * 40)
-            (tested / "v4.3/index.html").unlink()
+            (tested / "v4.7/index.html").unlink()
             before = contents(site)
             with self.assertRaisesRegex(ValueError, "Incomplete Pages build"):
                 assemble(site, tested)

@@ -18,14 +18,12 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { JSDOM } from 'jsdom';
-import { v1Compat } from '../../../scripts/v1-compat.mjs';
 import { modernCompat } from '../../../scripts/modern-compat.mjs';
-import { v43Compat } from '../../../scripts/build-v43.mjs';
 
 export const root = resolve(import.meta.dirname, '../../..');
 const cache = join(root, 'node_modules/.cache/old-mastodon-contract');
-export const VERSIONS = ['v1', 'v2', 'v3', 'v4', 'v4.3', 'v4.7', 'v5'];
-export const isWorkspace = version => ['v4.3', 'v4.7', 'v5'].includes(version);
+export const VERSIONS = ['v3', 'v4', 'v4.7', 'v5'];
+export const isWorkspace = version => ['v4.7', 'v5'].includes(version);
 
 // The aliases of apps/<v>/vite.config.mts (v4.7 and v5).
 function viteAliases(version) {
@@ -44,7 +42,7 @@ function viteAliases(version) {
   } };
 }
 
-// v1–v4's language list is generated at build time (scripts/locales.mjs, which
+// v3 and v4's language list is generated at build time (scripts/locales.mjs, which
 // also writes files); tests use a two-language list of the same shape.
 const testLocales = { name: 'test-locales', setup(builder) {
   builder.onResolve({ filter: /^old-mastodon:locales$/ }, () => ({ path: 'locales', namespace: 'test-locales' }));
@@ -52,9 +50,7 @@ const testLocales = { name: 'test-locales', setup(builder) {
 } };
 
 const plugins = version => {
-  if (version === 'v1') return [testLocales, v1Compat()];
-  if (['v2', 'v3', 'v4'].includes(version)) return [testLocales, modernCompat(version)];
-  if (version === 'v4.3') return [v43Compat()];
+  if (['v3', 'v4'].includes(version)) return [testLocales, modernCompat(version)];
   return [viteAliases(version)];
 };
 
@@ -64,7 +60,7 @@ export async function loadVersion(version, source) {
   const result = await build({
     stdin: { contents: source, resolveDir: join(root, 'apps', version), loader: 'tsx', sourcefile: `${version}-contract-entry.tsx` },
     bundle: true, write: false, format: 'esm', platform: 'browser', target: 'es2022', logLevel: 'silent',
-    // 4.3+ use React's automatic JSX runtime (Vite's React plugin; esbuild for 4.3).
+    // 4.7+ use React's automatic JSX runtime (Vite's React plugin).
     ...(isWorkspace(version) ? { jsx: 'automatic' } : {}),
     plugins: plugins(version),
     loader: { '.js': 'jsx', '.svg': 'dataurl', '.png': 'dataurl', '.jpg': 'dataurl', '.gif': 'dataurl', '.woff': 'empty', '.woff2': 'empty', '.mp3': 'empty', '.ogg': 'empty', '.wasm': 'empty', '.scss': 'empty', '.css': 'empty' },

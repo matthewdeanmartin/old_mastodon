@@ -1,10 +1,10 @@
 const { test, expect } = require('@playwright/test');
 const { readdirSync } = require('node:fs');
-const versions = ['v1', 'v2', 'v3', 'v4', 'v4.3', 'v4.7', 'v5'];
+const versions = ['v3', 'v4', 'v4.7', 'v5'];
 
 test('@smoke landing page explains the site and opens every version', async ({page}, info) => {
   // A short window, so a sign-in screen too tall to scroll fails here too, not
-  // only where fonts render taller (it once broke v1, whose page body is fixed).
+  // only where fonts render taller (it once broke 1.6, whose page body was fixed).
   await page.setViewportSize({width:1280, height:560});
   await page.goto('./');
   await expect(page.getByRole('heading', {name:'Pick a version'})).toBeVisible();
@@ -86,16 +86,35 @@ test.describe('static public pages', () => {
   test('Arabic picker, language links and comparison work without JavaScript @smoke', async ({ page }) => {
     await page.goto('ar/');
     await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
-    await expect(page.locator('.card')).toHaveCount(8);
+    await expect(page.locator('.card')).toHaveCount(5);
     await page.locator('footer a[href="./versions/"]').click();
     await expect(page.locator('html')).toHaveAttribute('lang', 'ar');
-    await expect(page.locator('.comparison figure')).toHaveCount(8);
+    await expect(page.locator('.comparison figure')).toHaveCount(5);
+    await expect(page.locator('.comparison .family')).toHaveText(['الكلاسيكي الأزرق', 'الكلاسيكي البنفسجي']);
     await page.locator('summary').click();
     await page.locator('a[hreflang="ja"]').click();
     await expect(page.locator('html')).toHaveAttribute('lang', 'ja');
-    await page.locator('a[href="../#version-v4.3"]').click();
-    await expect(page.locator(':target')).toHaveAttribute('data-preview', 'v4.3');
+    await page.locator('a[href="../#version-v4.7"]').click();
+    await expect(page.locator(':target')).toHaveAttribute('data-preview', 'v4.7');
     await page.locator('footer a[href="../use-the-old-mastodon-interface/"]').click();
     await expect(page.locator('html')).toHaveAttribute('lang', 'en');
   });
 });
+
+test('the two classic decks carry their release family names', async ({ page }) => {
+  await page.goto('./');
+  await expect(page.locator('#version-v3 .family')).toHaveText('Blue Classic');
+  await expect(page.locator('#version-v4 .family')).toHaveText('Purple Classic');
+  await expect(page.locator('.card .family')).toHaveCount(2);
+});
+
+// Retired versions forward to the version kept from their release family
+// (sources.json "retired"), keeping the layout choice and the in-app route.
+for (const [retired, replacement] of [['v1', 'v3'], ['v2', 'v3'], ['v4.3', 'v4.7']]) {
+  test(`${retired} bookmarks open ${replacement}`, async ({ page }) => {
+    await page.goto(`${retired}/?layout=single#/home`);
+    // The kept version applies ?layout= and then drops it from the address.
+    await expect(page).toHaveURL(new RegExp(`/${replacement.replace('.', '\.')}/#/home$`));
+    expect(await page.evaluate(() => localStorage.getItem('old-mastodon:layout'))).toBe('single');
+  });
+}

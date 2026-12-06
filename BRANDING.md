@@ -1,30 +1,61 @@
-# Branding and support
+# Old Mastodon is not Mastodon
 
-Old Mastodon is an independent project that adapts historical Mastodon web interfaces into a static client. Someone can open the client on GitHub Pages, on their own computer, or on a community website and sign in to the same home server. The place serving the interface and the place keeping the account can have different operators.
+Old Mastodon is a third-party web client for Mastodon. It belongs in the same
+category as [Elk](https://elk.zone/), [Phanpy](https://phanpy.social/) or
+[Mawkingbird](https://mawkingbird.com/). It takes the web interfaces from five past Mastodon releases, one for each look Mastodon has had, and
+runs each one as a standalone app that signs in to your existing Mastodon
+account.
 
-## What to tell users
+Old Mastodon is an independent project. It is not affiliated with or endorsed by
+Mastodon GmbH or Mastodon Inc.
 
-For a community running its own Mastodon server, a short About entry is enough to explain who runs it. For example, “WahooYahoo is an independently operated community running Mastodon. For account help, contact the WahooYahoo admins.” Give an admin handle and an email address people can use if they are locked out. If WahooYahoo only hosts a copy of the client, describe it as the client host and direct account questions to the user's home server. [Mastodon's server setup guide](https://docs.joinmastodon.org/admin/setup/)
+You don't need a new account or a different server. Your account, posts,
+followers, server rules and moderation all stay with your home server. Old
+Mastodon only changes how they look on your screen.
 
-| What someone needs | Where to send them |
+## Why it looks like Mastodon
+
+Each version is Mastodon's own interface code from that release. It keeps
+Mastodon's logo, mascot, menus and links. Those links still go to the Mastodon
+project, not to Old Mastodon:
+
+| Link in the old interface | Where it goes |
 | --- | --- |
-| Help with a broken interface, such as a recurring client 404 | [Old Mastodon issues](https://github.com/matthewdeanmartin/old_mastodon/issues) |
-| Help with an unavailable hosted copy | The operator of the site serving that copy |
-| Account recovery, server rules or moderation | The account's home server. Its About page identifies the operator. Use the in-app reporting flow for a post or account. |
-| Mastodon software documentation or upstream source | [Mastodon documentation](https://docs.joinmastodon.org/) or [mastodon/mastodon](https://github.com/mastodon/mastodon) |
+| **Apps**, **Mobile apps**, **Get the app** | Mastodon's [app directory](https://joinmastodon.org/apps), which lists the official apps and other third-party clients. Old Mastodon's own install options are on the [install page](https://matthewdeanmartin.github.io/old_mastodon/install/). |
+| **Documentation**, FAQ, user guide, help links | [Mastodon's documentation](https://docs.joinmastodon.org/) |
+| **Source code**, "Mastodon is open source software", contribution notices | The Mastodon project's repository, [mastodon/mastodon](https://github.com/mastodon/mastodon). Old Mastodon's source is at [matthewdeanmartin/old_mastodon](https://github.com/matthewdeanmartin/old_mastodon). |
+| Sign-up and server-finder links, the Mastodon link in the v5 footer | [joinmastodon.org](https://joinmastodon.org/) |
+| Donation and sponsor links (v4.7 and v5, including a hidden keyboard shortcut kept from the original) | Mastodon's [sponsors page](https://joinmastodon.org/sponsors). Money given there supports the Mastodon project. It does not go to Old Mastodon. |
 
-`mastodon.social` is one specific server. It is the right account-support destination for someone whose account lives there. Mastodon's project site is [joinmastodon.org](https://joinmastodon.org/).
+Old Mastodon adds only a few things of its own: the version picker, the
+**Old Mastodon** line at the bottom of each version's menu, **Client
+settings** and the sign-in screens.
 
-## Historical interfaces
+## Where to get help
 
-Keep the familiar navigation, footer labels and crash screens. Explain the relationship in the project documentation and the hosted site's About information. When an old resource moves, preserve the label and update its destination. For example, **Apps**, **Mobile apps** and **Get the app** refer to Mastodon's app directory, which includes the official iOS and Android apps and third-party clients. Old Mastodon's own installation options are on the version picker. [Mastodon app directory](https://joinmastodon.org/apps)
+| What you need | Who to ask |
+| --- | --- |
+| An Old Mastodon screen is broken or shows an error | [Old Mastodon issues](https://github.com/matthewdeanmartin/old_mastodon/issues) |
+| A copy of Old Mastodon on someone else's website is down | Whoever runs that website |
+| Account recovery, server rules, moderation or a blocked account | Your home server's admins. Its About page says who they are. To report a post or account, use the report option in the app. |
+| Mastodon itself, or a problem that also happens on your server's own website | [Mastodon's documentation](https://docs.joinmastodon.org/) or [mastodon/mastodon](https://github.com/mastodon/mastodon) |
 
-The v1 contribution notices explicitly describe the upstream Mastodon software and link to its repository. Record changes to imported frontend files, including link repairs, in the [frontend patch inventory](ops/frontend-patches.json). The [upstream maintenance guide](ops/UPSTREAM_UPDATES.md) explains how to compare the adaptations with their pinned originals.
+`mastodon.social` is one Mastodon server among many. It is the right place for
+account help only if your account is there.
 
-v4.7 and v5 also preserve an upstream keyboard Easter egg. On the timeline, click an empty part of the page. Tap the arrow keys in order (Up, Up, Down, Down, Left, Right, Left, Right), then press B, A and Enter. Skip the space bar and keep each pause under one second. The final Enter opens Mastodon's donation page in the current tab. [Original key sequence](upstream/v4.7/app/javascript/mastodon/components/hotkeys/index.tsx) · [Original donation handler](upstream/v4.7/app/javascript/mastodon/features/ui/index.jsx)
+## For server admins hosting a copy
 
-## Names and marks
+Most people use the public copy and never need this section. If you run a
+Mastodon server and host Old Mastodon for your users
+([hosted mode](docs/HOSTED_MODE.md)), tell them that it is an independent
+client and that account questions still go to you. For example:
 
-Mastodon GmbH publishes separate guidance for server operators and for projects that substantially adapt the software. An independently named server such as `wahooyahoo.social` can describe itself as running Mastodon. Using the mark in a permitted server subdomain, such as `mastodon.wahooyahoo.social`, triggers a specific visible disclaimer under the policy. Operators considering such a name should consult the exact wording and domain conditions. [Mastodon trademark policy](https://joinmastodon.org/trademark)
+> example.social offers Old Mastodon, an independent third-party client, at
+> old.example.social. For account help, contact the example.social admins at
+> admin@example.social.
 
-For derived software, the policy calls for a project's own name, logo and branding and allows truthful descriptions of compatibility or derivation. A standalone port of the web interfaces fits that guidance more closely than an ordinary server installation. The use of “Mastodon” in the **Old Mastodon** product name is therefore a separate naming question from crediting the original interfaces or routing support requests. [Mastodon trademark policy](https://joinmastodon.org/trademark)
+## Name and trademark
+
+Mastodon's name and logo belong to the Mastodon project. Old Mastodon uses the
+name to say which software it was made from and works with. See Mastodon's
+[trademark policy](https://joinmastodon.org/trademark).

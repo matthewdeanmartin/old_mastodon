@@ -23,38 +23,7 @@ async function login(page,version) {
 async function connected(page,channel) {
   await expect.poll(()=>page.evaluate(channel=>window.streams.some(s=>new URL(s.url).searchParams.get('stream')===channel&&s.socket.readyState===1),channel)).toBe(true);
 }
-test('v1 reopening a column queues catch-up behind an in-flight HTTP page',async({page,request})=>{
-  let release,held=false,captured=false;
-  const gate=new Promise(resolve=>{release=resolve;});
-  await page.route('**/api/v1/timelines/public?*',async route=>{
-    if(held) return route.continue();
-    held=true;
-    const response=await route.fetch(); // Snapshot taken before the missing post.
-    captured=true;
-    await gate;
-    await route.fulfill({response});
-  });
-  try {
-    await login(page,'v1');
-    await page.getByRole('link',{name:'Local timeline',exact:true}).first().click();
-    await connected(page,'public:local');
-    await expect.poll(()=>captured).toBe(true);
-    await page.getByRole('link',{name:'Getting started',exact:true}).first().click();
-    await expect.poll(()=>page.evaluate(()=>window.streams.filter(s=>new URL(s.url).searchParams.get('stream')==='public:local').every(s=>s.closed))).toBe(true);
-    const text='v1 pending page catch-up '+Date.now();
-    await request.post(origin+'/api/v1/statuses',{headers:{Authorization:'Bearer alice_mock_token'},form:{status:text}});
-    await page.getByRole('link',{name:'Local timeline',exact:true}).first().click();
-    await connected(page,'public:local');
-    const column=page.locator('.column').filter({has:page.locator('.column-header').filter({hasText:'Local timeline'})});
-    const newer=text+' after reconnect';
-    await request.post(origin+'/api/v1/statuses',{headers:{Authorization:'Bearer alice_mock_token'},form:{status:newer}});
-    await expect(column.locator('.status').filter({hasText:newer})).toBeVisible();
-    release();
-    // A newer live arrival must not move the queued refresh past the gap.
-    await expect(column.locator('.status').filter({hasText:text}).filter({hasNotText:'after reconnect'})).toBeVisible();
-  } finally {release();}
-});
-for(const version of ['v1','v2','v3','v4']) {
+for(const version of ['v3','v4']) {
   test(`${version} real stream updates, edits, deletes, reconnects and unsubscribes`,async({page,request})=>{
     skipUntilMockLockFixed(test); // See ./mock-lock.cjs
     await login(page,version);
@@ -87,7 +56,7 @@ for(const version of ['v1','v2','v3','v4']) {
     await expect(page.locator('.column').filter({has:page.locator('.column-header').filter({hasText:'Local timeline'})}).locator('.status').filter({hasText:away})).toBeVisible();
     expect(await page.evaluate(()=>window.streams.every(s=>s.authenticated&&!new URL(s.url).searchParams.has('access_token')))).toBe(true);
     await page.getByRole('link',{name:'Logout',exact:true}).first().click();
-    if(['v3','v4'].includes(version)) await page.getByRole('dialog').getByRole('button',{name:'Log out',exact:true}).click();
+    await page.getByRole('dialog').getByRole('button',{name:'Log out',exact:true}).click();
     await expect(page.getByRole('button',{name:'Sign in',exact:true})).toBeVisible();
   });
   test(`${version} unavailable streaming falls back to polling`,async({page,request})=>{

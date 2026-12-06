@@ -36,7 +36,7 @@ export function withCompatibilityNotice(status) {
   const href=instanceUrl(path).replaceAll('&','&amp;').replaceAll('"','&quot;');
   return {...status,pages_compatibility_notice:true,
     media_attachments:status.media_attachments?.filter(media=>supported.includes(media.type)),
-    content:status.content+'<p>'+notices.map(escapeHtml).join(' ')+' <a href="'+href+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(t('old_mastodon.server_link.hint'))+'</a></p>'};
+    content:status.content+'<p>'+notices.map(escapeHtml).join(' ')+' <a href="'+href+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(t('old_mastodon.notice.view_on_server'))+'</a></p>'};
 }
 
 let retryAt=0;

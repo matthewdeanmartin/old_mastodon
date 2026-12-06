@@ -28,6 +28,8 @@
   "old_mastodon.notice.quote": "این نوشته از نوشته‌ای دیگر نقل‌قول می‌کند.",
   "old_mastodon.notice.unsupported_media": "این نوشته رسانه‌ای دارد که این نسخه نمی‌تواند نشان دهد.",
   "old_mastodon.notice.view_on_server": "آن را در سرور خود ببینید",
+  "old_mastodon.notification.quote": "{name} فرسته‌تان را نقل کرد",
+  "old_mastodon.notification.quoted_update": "‏{name} فرسته‌ای که نقل کردید را ویراست",
   "old_mastodon.notifications.filtered": "{count, plural, one {# اعلان پالایش‌شده} other {# اعلان پالایش‌شده}}",
   "old_mastodon.push.ask": "اعلان‌ها را به این مرورگر بفرست",
   "old_mastodon.rate_limited": "سرور شما از ما خواست درخواست‌های کمتری بفرستیم. پس از {seconds, plural, one {# ثانیه} other {# ثانیه}} دوباره تلاش کنید. پیش‌نویس شما هنوز اینجاست.",

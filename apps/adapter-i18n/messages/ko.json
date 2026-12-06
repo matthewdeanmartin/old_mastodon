@@ -28,6 +28,8 @@
   "old_mastodon.notice.quote": "이 게시물은 다른 게시물을 인용합니다.",
   "old_mastodon.notice.unsupported_media": "이 게시물에는 이 버전에서 표시할 수 없는 미디어가 있습니다.",
   "old_mastodon.notice.view_on_server": "내 서버에서 보기",
+  "old_mastodon.notification.quote": "{name} 님이 내 게시물을 인용했습니다",
+  "old_mastodon.notification.quoted_update": "{name} 님이 내가 인용한 게시물을 수정했습니다",
   "old_mastodon.notifications.filtered": "{count, plural, other {필터링된 알림 #개}}",
   "old_mastodon.push.ask": "이 브라우저로 알림 보내기",
   "old_mastodon.rate_limited": "서버가 요청을 줄여 달라고 했습니다. {seconds, plural, other {#초}} 후에 다시 시도하세요. 초안은 그대로 남아 있습니다.",

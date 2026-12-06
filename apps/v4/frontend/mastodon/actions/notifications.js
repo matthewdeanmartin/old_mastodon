@@ -63,7 +63,7 @@ export function updateNotifications(notification, intlMessages, intlLocale) {
 
     let filtered = false;
 
-    if (['mention', 'status'].includes(notification.type) && notification.status.filtered) {
+    if (['mention', 'status', 'quote', 'quoted_update'].includes(notification.type) && notification.status?.filtered) {
       const filters = notification.status.filtered.filter(result => result.filter.context.includes('notifications'));
 
       if (filters.some(result => result.filter.filter_action === 'hide')) {
@@ -106,8 +106,9 @@ export function updateNotifications(notification, intlMessages, intlLocale) {
     }
 
     // Desktop notifications
-    if (typeof window.Notification !== 'undefined' && intlMessages[`notification.${notification.type}`] && showAlert && !filtered) {
-      const title = new IntlMessageFormat(intlMessages[`notification.${notification.type}`], intlLocale).format({ name: notification.account.display_name.length > 0 ? notification.account.display_name : notification.account.username });
+    const messageId = ['quote', 'quoted_update'].includes(notification.type) ? `old_mastodon.notification.${notification.type}` : `notification.${notification.type}`;
+    if (typeof window.Notification !== 'undefined' && intlMessages[messageId] && showAlert && !filtered) {
+      const title = new IntlMessageFormat(intlMessages[messageId], intlLocale).format({ name: notification.account.display_name.length > 0 ? notification.account.display_name : notification.account.username });
       const body  = (notification.status && notification.status.spoiler_text.length > 0) ? notification.status.spoiler_text : unescapeHTML(notification.status ? notification.status.content : '');
 
       const notify = new Notification(title, { body, icon: notification.account.avatar, tag: notification.id });
@@ -132,6 +133,8 @@ const excludeTypesFromFilter = filter => {
     'poll',
     'status',
     'update',
+    'quote',
+    'quoted_update',
     'admin.sign_up',
     'admin.report',
   ]);

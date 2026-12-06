@@ -28,6 +28,8 @@
   "old_mastodon.notice.quote": "Bài đăng này trích dẫn một bài đăng khác.",
   "old_mastodon.notice.unsupported_media": "Bài đăng này có nội dung đa phương tiện mà phiên bản này không thể hiển thị.",
   "old_mastodon.notice.view_on_server": "Xem trên máy chủ của bạn",
+  "old_mastodon.notification.quote": "{name} đã trích dẫn tút của bạn",
+  "old_mastodon.notification.quoted_update": "{name} đã chỉnh sửa tút mà bạn trích dẫn",
   "old_mastodon.notifications.filtered": "{count, plural, other {# thông báo đã lọc}}",
   "old_mastodon.push.ask": "Gửi thông báo đến trình duyệt này",
   "old_mastodon.rate_limited": "Máy chủ của bạn yêu cầu chúng tôi gửi ít yêu cầu hơn. Hãy thử lại sau {seconds, plural, other {# giây}}. Bản nháp của bạn vẫn còn.",

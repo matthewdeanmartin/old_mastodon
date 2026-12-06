@@ -28,6 +28,8 @@
   "old_mastodon.notice.quote": "Цей допис цитує інший допис.",
   "old_mastodon.notice.unsupported_media": "Цей допис містить медіа, які ця версія не може показати.",
   "old_mastodon.notice.view_on_server": "Переглянути на вашому сервері",
+  "old_mastodon.notification.quote": "{name} цитує ваш допис",
+  "old_mastodon.notification.quoted_update": "{name} редагує цитований вами допис",
   "old_mastodon.notifications.filtered": "{count, plural, one {# відфільтроване сповіщення} few {# відфільтровані сповіщення} many {# відфільтрованих сповіщень} other {# відфільтрованого сповіщення}}",
   "old_mastodon.push.ask": "Надсилати сповіщення в цей браузер",
   "old_mastodon.rate_limited": "Сервер просить зменшити частоту запитів. Повторіть спробу через {seconds, plural, one {# секунду} few {# секунди} many {# секунд} other {# секунди}}. Чернетка збережена.",

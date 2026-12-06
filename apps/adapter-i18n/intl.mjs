@@ -42,6 +42,18 @@ export function t(id,values) {
   return format(fallback,'en',values);
 }
 
+// Like t(), for a message whose values include React elements (a linked name,
+// say): returns an array of strings and those elements, in the translation's
+// word order. Render it as children; React.Children.toArray adds keys.
+export function tParts(id,values={}) {
+  const elements=[],plain={};
+  for(const [key,value] of Object.entries(values)) {
+    if(value && typeof value==='object') {plain[key]=`\u0000${elements.length}\u0000`;elements.push(value);}
+    else plain[key]=value;
+  }
+  return t(id,plain).split('\u0000').map((part,index)=>index%2 ? elements[Number(part)] : part).filter(part=>part!=='');
+}
+
 export function escapeHtml(text) {
   return String(text).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 }

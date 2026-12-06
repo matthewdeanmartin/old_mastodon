@@ -28,6 +28,8 @@
   "old_mastodon.notice.quote": "Ez a bejegyzés egy másik bejegyzést idéz.",
   "old_mastodon.notice.unsupported_media": "Ez a bejegyzés olyan médiát tartalmaz, amelyet ez a verzió nem tud megjeleníteni.",
   "old_mastodon.notice.view_on_server": "Megtekintés a kiszolgálódon",
+  "old_mastodon.notification.quote": "{name} idézte a bejegyzésedet",
+  "old_mastodon.notification.quoted_update": "{name} szerkesztett egy bejegyzést, melyet idéztél",
   "old_mastodon.notifications.filtered": "{count, plural, one {# kiszűrt értesítés} other {# kiszűrt értesítés}}",
   "old_mastodon.push.ask": "Értesítések küldése ebbe a böngészőbe",
   "old_mastodon.rate_limited": "A kiszolgálód lassítást kért. Próbáld újra {seconds, plural, one {# másodperc} other {# másodperc}} múlva. A piszkozatod továbbra is itt van.",

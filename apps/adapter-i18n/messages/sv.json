@@ -28,6 +28,8 @@
   "old_mastodon.notice.quote": "Det här inlägget citerar ett annat inlägg.",
   "old_mastodon.notice.unsupported_media": "Det här inlägget innehåller medier som versionen inte kan visa.",
   "old_mastodon.notice.view_on_server": "Visa det på din server",
+  "old_mastodon.notification.quote": "{name} citerade ditt inlägg",
+  "old_mastodon.notification.quoted_update": "{name} redigerade ett inlägg du har citerat",
   "old_mastodon.notifications.filtered": "{count, plural, one {# filtrerad avisering} other {# filtrerade aviseringar}}",
   "old_mastodon.push.ask": "Skicka aviseringar till den här webbläsaren",
   "old_mastodon.rate_limited": "Din server bad oss att sakta ner. Försök igen om {seconds, plural, one {# sekund} other {# sekunder}}. Ditt utkast finns kvar.",

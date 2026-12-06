@@ -28,6 +28,8 @@
   "old_mastodon.notice.quote": "Гэты допіс цытуе іншы допіс.",
   "old_mastodon.notice.unsupported_media": "У гэтым допісе ёсць медыя, якія гэтая версія не можа паказаць.",
   "old_mastodon.notice.view_on_server": "Паглядзець на вашым серверы",
+  "old_mastodon.notification.quote": "{name} цытаваў(-ла) Ваш допіс",
+  "old_mastodon.notification.quoted_update": "{name} адрэдагаваў(-ла) допіс, які Вы цытавалі",
   "old_mastodon.notifications.filtered": "{count, plural, one {# адфільтраванае апавяшчэнне} few {# адфільтраваныя апавяшчэнні} many {# адфільтраваных апавяшчэнняў} other {# адфільтраванага апавяшчэння}}",
   "old_mastodon.push.ask": "Адпраўляць апавяшчэнні ў гэты браўзер",
   "old_mastodon.rate_limited": "Ваш сервер папрасіў запаволіцца. Паспрабуйце зноў праз {seconds, plural, one {# секунду} few {# секунды} many {# секунд} other {# секунды}}. Ваш чарнавік захаваны.",

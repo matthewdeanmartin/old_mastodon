@@ -28,6 +28,8 @@
   "old_mastodon.notice.quote": "See postitus tsiteerib teist postitust.",
   "old_mastodon.notice.unsupported_media": "Selles postituses on meedia, mida see versioon ei saa kuvada.",
   "old_mastodon.notice.view_on_server": "Vaata seda oma serveris",
+  "old_mastodon.notification.quote": "{name} tsiteeris sinu postitust",
+  "old_mastodon.notification.quoted_update": "{name} on muutnud sinu poolt tsiteeritud postitust",
   "old_mastodon.notifications.filtered": "{count, plural, one {# filtreeritud teavitus} other {# filtreeritud teavitust}}",
   "old_mastodon.push.ask": "Saada teavitused sellesse brauserisse",
   "old_mastodon.rate_limited": "Server palus meil tempot maha võtta. Proovi uuesti {seconds, plural, one {# sekundi} other {# sekundi}} pärast. Mustand on alles.",

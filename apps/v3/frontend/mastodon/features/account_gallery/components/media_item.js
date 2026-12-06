@@ -1,3 +1,5 @@
+import { matchingFilters, hidesPost } from '../../../../../content-filters';
+import { FilterWarning } from '../../../../../filter-warning';
 import Blurhash from 'mastodon/components/blurhash';
 import classNames from 'classnames';
 import Icon from 'mastodon/components/icon';
@@ -61,6 +63,16 @@ export default class MediaItem extends ImmutablePureComponent {
     const width  = `${Math.floor((displayWidth - 4) / 3) - 4}px`;
     const height = width;
     const status = attachment.get('status');
+    const results = status.get('filtered');
+    const matches = matchingFilters(results, 'account');
+    if (hidesPost(matches)) return null;
+    if (matches?.size && this.state.revealedFilters !== results) {
+      return (
+        <div className='account-gallery__item' style={{ width, height }}>
+          <FilterWarning titles={matches.map(filter => filter.get('title')).join(', ')} onReveal={() => this.setState({ revealedFilters: results })} />
+        </div>
+      );
+    }
     const title  = status.get('spoiler_text') || attachment.get('description');
 
     let thumbnail, label, icon, content;

@@ -1,3 +1,4 @@
+import { serverFeatures } from '../../../../adapter-backfill/server-features.mjs';
 import {
   COMPOSE_MOUNT,
   COMPOSE_UNMOUNT,
@@ -96,7 +97,6 @@ const initialState = ImmutableMap({
 
 const initialPoll = ImmutableMap({
   options: ImmutableList(['', '']),
-  expires_in: 24 * 3600,
   multiple: false,
 });
 
@@ -245,9 +245,9 @@ const expandMentions = status => {
 };
 
 const expiresInFromExpiresAt = expires_at => {
-  if (!expires_at) return 24 * 3600;
+  if (!expires_at) return serverFeatures().defaultPollDuration;
   const delta = (new Date(expires_at).getTime() - Date.now()) / 1000;
-  return [300, 1800, 3600, 21600, 86400, 259200, 604800].find(expires_in => expires_in >= delta) || 24 * 3600;
+  return serverFeatures().pollDurations.find(expires_in => expires_in >= delta) || serverFeatures().defaultPollDuration;
 };
 
 const mergeLocalHashtagResults = (suggestions, prefix, tagHistory) => {
@@ -503,7 +503,7 @@ export default function compose(state = initialState, action) {
       }
     });
   case COMPOSE_POLL_ADD:
-    return state.set('poll', initialPoll);
+    return state.set('poll', initialPoll.set('expires_in', serverFeatures().defaultPollDuration));
   case COMPOSE_POLL_REMOVE:
     return state.set('poll', null);
   case COMPOSE_POLL_OPTION_ADD:

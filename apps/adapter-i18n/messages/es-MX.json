@@ -28,6 +28,8 @@
   "old_mastodon.notice.quote": "Esta publicación cita otra publicación.",
   "old_mastodon.notice.unsupported_media": "Esta publicación contiene archivos multimedia que esta versión no puede mostrar.",
   "old_mastodon.notice.view_on_server": "Velo en tu servidor",
+  "old_mastodon.notification.quote": "{name} citó tu publicación",
+  "old_mastodon.notification.quoted_update": "{name} editó una publicación que has citado",
   "old_mastodon.notifications.filtered": "{count, plural, one {# notificación filtrada} other {# notificaciones filtradas}}",
   "old_mastodon.push.ask": "Enviar notificaciones a este navegador",
   "old_mastodon.rate_limited": "Tu servidor nos pidió que enviemos menos solicitudes. Inténtalo de nuevo en {seconds, plural, one {# segundo} other {# segundos}}. Tu borrador sigue aquí.",

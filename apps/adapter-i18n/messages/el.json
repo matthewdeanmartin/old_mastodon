@@ -28,6 +28,8 @@
   "old_mastodon.notice.quote": "Αυτή η δημοσίευση παραθέτει μια άλλη.",
   "old_mastodon.notice.unsupported_media": "Αυτή η δημοσίευση περιέχει πολυμέσα που δεν μπορεί να εμφανίσει αυτή η έκδοση.",
   "old_mastodon.notice.view_on_server": "Δες το στον διακομιστή σου",
+  "old_mastodon.notification.quote": "Ο/Η {name} έκανε παράθεση της ανάρτησής σου",
+  "old_mastodon.notification.quoted_update": "Ο/Η {name} επεξεργάστηκε μία ανάρτηση που παρέθεσες",
   "old_mastodon.notifications.filtered": "{count, plural, one {# φιλτραρισμένη ειδοποίηση} other {# φιλτραρισμένες ειδοποιήσεις}}",
   "old_mastodon.push.ask": "Αποστολή ειδοποιήσεων σε αυτό το πρόγραμμα περιήγησης",
   "old_mastodon.rate_limited": "Ο διακομιστής σου ζήτησε να επιβραδύνουμε. Δοκίμασε ξανά σε {seconds, plural, one {# δευτερόλεπτο} other {# δευτερόλεπτα}}. Το πρόχειρό σου παραμένει εδώ.",

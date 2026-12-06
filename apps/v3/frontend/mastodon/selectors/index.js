@@ -1,5 +1,6 @@
 import { createSelector } from 'reselect';
 import { List as ImmutableList, Map as ImmutableMap, is } from 'immutable';
+import { matchingFilters, hidesPost } from '../../../content-filters';
 import { me } from '../initial_state';
 
 const getAccountBase         = (state, id) => state.getIn(['accounts', id], null);
@@ -84,6 +85,20 @@ const makeGetFiltersRegex = () => {
 export const getFiltersRegex = makeGetFiltersRegex();
 
 export const makeGetStatus = () => {
+  // Keep selector inputs stable between store updates, while letting an
+  // expiring filter take effect on the next read.
+  let previousMatches;
+  const getServerMatches = (state, { id, contextType }) => {
+    if (!contextType) return undefined;
+    const status = state.getIn(['statuses', id]);
+    const original = state.getIn(['statuses', status?.get('reblog')]);
+    const context = toServerSideType(contextType);
+    const outer = matchingFilters(status?.get('filtered'), context);
+    const inner = matchingFilters(original?.get('filtered'), context);
+    const matches = outer && inner ? outer.concat(inner) : outer || inner;
+    if (!is(matches, previousMatches)) previousMatches = matches;
+    return previousMatches;
+  };
   return createSelector(
     [
       (state, { id }) => state.getIn(['statuses', id]),
@@ -91,9 +106,10 @@ export const makeGetStatus = () => {
       (state, { id }) => state.getIn(['accounts', state.getIn(['statuses', id, 'account'])]),
       (state, { id }) => state.getIn(['accounts', state.getIn(['statuses', state.getIn(['statuses', id, 'reblog']), 'account'])]),
       getFiltersRegex,
+      getServerMatches,
     ],
 
-    (statusBase, statusReblog, accountBase, accountReblog, filtersRegex) => {
+    (statusBase, statusReblog, accountBase, accountReblog, filtersRegex, matches) => {
       if (!statusBase) {
         return null;
       }
@@ -104,18 +120,21 @@ export const makeGetStatus = () => {
         statusReblog = null;
       }
 
-      const dropRegex = (accountReblog || accountBase).get('id') !== me && filtersRegex[0];
+      if (hidesPost(matches)) return null;
+      const useLegacy = matches === undefined;
+      const dropRegex = useLegacy && (accountReblog || accountBase).get('id') !== me && filtersRegex[0];
       if (dropRegex && dropRegex.test(statusBase.get('reblog') ? statusReblog.get('search_index') : statusBase.get('search_index'))) {
         return null;
       }
 
-      const regex     = (accountReblog || accountBase).get('id') !== me && filtersRegex[1];
+      const regex     = useLegacy && (accountReblog || accountBase).get('id') !== me && filtersRegex[1];
       const filtered  = regex && regex.test(statusBase.get('reblog') ? statusReblog.get('search_index') : statusBase.get('search_index'));
 
       return statusBase.withMutations(map => {
         map.set('reblog', statusReblog);
         map.set('account', accountBase);
-        map.set('filtered', filtered);
+        map.set('filtered', !!matches?.size || filtered);
+        map.set('filter_titles', matches?.map(filter => filter.get('title')).filter(Boolean).join(', '));
       });
     },
   );

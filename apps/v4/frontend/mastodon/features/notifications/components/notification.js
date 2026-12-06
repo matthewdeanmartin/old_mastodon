@@ -23,6 +23,8 @@ const messages = defineMessages({
   reblog: { id: 'notification.reblog', defaultMessage: '{name} boosted your status' },
   status: { id: 'notification.status', defaultMessage: '{name} just posted' },
   update: { id: 'notification.update', defaultMessage: '{name} edited a post' },
+  quote: { id: 'old_mastodon.notification.quote', defaultMessage: '{name} quoted your post' },
+  quoted_update: { id: 'old_mastodon.notification.quoted_update', defaultMessage: '{name} edited a post you have quoted' },
   adminSignUp: { id: 'notification.admin.sign_up', defaultMessage: '{name} signed up' },
   adminReport: { id: 'notification.admin.report', defaultMessage: '{name} reported {target}' },
 });
@@ -282,20 +284,24 @@ class Notification extends ImmutablePureComponent {
   renderUpdate (notification, link) {
     const { intl, unread } = this.props;
 
+    const type = notification.get('type');
+    const message = messages[type];
+
     return (
       <HotKeys handlers={this.getHandlers()}>
-        <div className={classNames('notification notification-update focusable', { unread })} tabIndex='0' aria-label={notificationForScreenReader(intl, intl.formatMessage(messages.update, { name: notification.getIn(['account', 'acct']) }), notification.get('created_at'))}>
+        <div className={classNames('notification notification-update focusable', { unread })} tabIndex='0' aria-label={notificationForScreenReader(intl, intl.formatMessage(message, { name: notification.getIn(['account', 'acct']) }), notification.get('created_at'))}>
           <div className='notification__message'>
             <div className='notification__favourite-icon-wrapper'>
-              <Icon id='pencil' fixedWidth />
+              <Icon id={type === 'quote' ? 'quote-right' : 'pencil'} fixedWidth />
             </div>
 
             <span title={notification.get('created_at')}>
-              <FormattedMessage id='notification.update' defaultMessage='{name} edited a post' values={{ name: link }} />
+              <FormattedMessage {...message} values={{ name: link }} />
             </span>
           </div>
 
           <StatusContainer
+            contextType='notifications'
             id={notification.get('status')}
             account={notification.get('account')}
             muted
@@ -420,6 +426,8 @@ class Notification extends ImmutablePureComponent {
       return this.renderReblog(notification, link);
     case 'status':
       return this.renderStatus(notification, link);
+    case 'quote':
+    case 'quoted_update':
     case 'update':
       return this.renderUpdate(notification, link);
     case 'poll':

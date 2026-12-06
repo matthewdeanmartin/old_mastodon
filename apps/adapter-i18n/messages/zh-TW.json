@@ -28,6 +28,8 @@
   "old_mastodon.notice.quote": "這則貼文引用了另一則貼文。",
   "old_mastodon.notice.unsupported_media": "這則貼文包含此版本無法顯示的媒體。",
   "old_mastodon.notice.view_on_server": "在你的伺服器上查看",
+  "old_mastodon.notification.quote": "{name} 已引用您的嘟文",
+  "old_mastodon.notification.quoted_update": "{name} 已編輯一則您曾引用之嘟文",
   "old_mastodon.notifications.filtered": "{count, plural, other {# 則已過濾的通知}}",
   "old_mastodon.push.ask": "傳送通知到此瀏覽器",
   "old_mastodon.rate_limited": "你的伺服器要求我們放慢請求速度。請在 {seconds, plural, other {# 秒}}後重試。你的草稿仍在。",

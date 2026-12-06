@@ -28,6 +28,8 @@
   "old_mastodon.notice.quote": "Ten wpis cytuje inny wpis.",
   "old_mastodon.notice.unsupported_media": "Ten wpis zawiera multimedia, których ta wersja nie może wyświetlić.",
   "old_mastodon.notice.view_on_server": "Zobacz na swoim serwerze",
+  "old_mastodon.notification.quote": "{name} cytował twój post",
+  "old_mastodon.notification.quoted_update": "{name} edytował post, który cytowałeś",
   "old_mastodon.notifications.filtered": "{count, plural, one {# odfiltrowane powiadomienie} few {# odfiltrowane powiadomienia} many {# odfiltrowanych powiadomień} other {# odfiltrowanego powiadomienia}}",
   "old_mastodon.push.ask": "Wysyłaj powiadomienia do tej przeglądarki",
   "old_mastodon.rate_limited": "Twój serwer prosi o zmniejszenie liczby żądań. Spróbuj ponownie za {seconds, plural, one {# sekundę} few {# sekundy} many {# sekund} other {# sekundy}}. Szkic został zachowany.",

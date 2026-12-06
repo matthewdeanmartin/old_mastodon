@@ -28,6 +28,8 @@
   "old_mastodon.notice.quote": "Dette innlegget siterer eit anna innlegg.",
   "old_mastodon.notice.unsupported_media": "Dette innlegget har medium som denne versjonen ikkje kan vise.",
   "old_mastodon.notice.view_on_server": "Sjå det på tenaren din",
+  "old_mastodon.notification.quote": "{name} siterte innlegget ditt",
+  "old_mastodon.notification.quoted_update": "{name} redigerte eit innlegg du har sitert",
   "old_mastodon.notifications.filtered": "{count, plural, one {# filtrert varsel} other {# filtrerte varsel}}",
   "old_mastodon.push.ask": "Send varsel til denne nettlesaren",
   "old_mastodon.rate_limited": "Tenaren din bad oss roe ned. Prøv igjen om {seconds, plural, one {# sekund} other {# sekund}}. Utkastet ditt er framleis her.",

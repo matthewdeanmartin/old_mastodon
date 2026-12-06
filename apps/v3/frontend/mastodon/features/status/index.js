@@ -1,3 +1,4 @@
+import { FilterWarning, filterWarningKey } from '../../../../filter-warning';
 import Immutable from 'immutable';
 import React from 'react';
 import { connect } from 'react-redux';
@@ -131,7 +132,7 @@ const makeMapStateToProps = () => {
   });
 
   const mapStateToProps = (state, props) => {
-    const status = getStatus(state, { id: props.params.statusId });
+    const status = getStatus(state, { id: props.params.statusId, contextType: 'thread' });
 
     let ancestorsIds   = Immutable.List();
     let descendantsIds = Immutable.List();
@@ -484,10 +485,10 @@ class Status extends ImmutablePureComponent {
     const { status, ancestorsIds } = this.props;
 
     if (status && ancestorsIds && ancestorsIds.size > 0) {
-      const element = this.node.querySelectorAll('.focusable')[ancestorsIds.size - 1];
+      const element = this.node?.querySelector('.detailed-status__wrapper');
 
       window.requestAnimationFrame(() => {
-        element.scrollIntoView(true);
+        element?.scrollIntoView(true);
       });
       this._scrolledIntoView = true;
     }
@@ -550,7 +551,11 @@ class Status extends ImmutablePureComponent {
           <div className={classNames('scrollable', { fullscreen })} ref={this.setRef}>
             {ancestors}
 
-            <HotKeys handlers={handlers}>
+            {status.get('filtered') && this.state.revealedFilter !== filterWarningKey(status) ? (
+              <div className='detailed-status__wrapper status__wrapper status__wrapper--filtered focusable' tabIndex='0'>
+                <FilterWarning titles={status.get('filter_titles')} onReveal={() => this.setState({ revealedFilter: filterWarningKey(status) })} />
+              </div>
+            ) : <HotKeys handlers={handlers}>
               <div className={classNames('focusable', 'detailed-status__wrapper')} tabIndex='0' aria-label={textForScreenReader(intl, status, false)}>
                 <DetailedStatus
                   key={`details-${status.get('id')}`}
@@ -587,7 +592,7 @@ class Status extends ImmutablePureComponent {
                   onEmbed={this.handleEmbed}
                 />
               </div>
-            </HotKeys>
+            </HotKeys>}
 
             {descendants}
           </div>

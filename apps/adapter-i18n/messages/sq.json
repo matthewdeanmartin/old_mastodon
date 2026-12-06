@@ -28,6 +28,8 @@
   "old_mastodon.notice.quote": "Ky postim citon një postim tjetër.",
   "old_mastodon.notice.unsupported_media": "Ky postim përmban media që ky version s’mund t’i shfaqë.",
   "old_mastodon.notice.view_on_server": "Shiheni te shërbyesi juaj",
+  "old_mastodon.notification.quote": "{name} citoi postimin tuaj",
+  "old_mastodon.notification.quoted_update": "{name} përpunoi një postim që keni cituar",
   "old_mastodon.notifications.filtered": "{count, plural, one {# njoftim i filtruar} other {# njoftime të filtruara}}",
   "old_mastodon.push.ask": "Dërgo njoftime në këtë shfletues",
   "old_mastodon.rate_limited": "Shërbyesi juaj kërkoi të ngadalësohemi. Riprovoni pas {seconds, plural, one {# sekonde} other {# sekondash}}. Skica juaj është ende këtu.",

@@ -1,3 +1,4 @@
+import { applyServerFeatures } from '../adapter-backfill/server-features.mjs';
 import LanguageSelect from './language-select';
 import AppearanceSelect from './appearance-select';
 import LayoutSelect from './layout-select';
@@ -49,15 +50,18 @@ initializeLocale().then(() => {
   // Guests look around signed out (Mastodon 4.0's signed-out mode): no account, no token.
   const account = session.guest ? null : normalizeResponse(await json(session.origin,'/api/v1/accounts/verify_credentials',{headers:{Authorization:`Bearer ${session.token}`}}));
   // Guests only see live timelines the server lets signed-out visitors read.
-  const instance = account ? null : await json(session.origin,'/api/v2/instance').catch(() => null);
-  const publicFeeds = instance?.configuration?.timelines_access?.live_feeds?.local === 'public';
   if (account) sessionStorage.setItem('old-mastodon:v4:session',JSON.stringify({...session,accountId:account.id}));
   // Push notifications, if asked for on the sign-in screen (never blocks start-up).
   if (account) enablePush({ origin: session.origin, token: session.token, scope: session.scope, openUrl: location.origin + location.pathname + '#/notifications' });
   sessionStorage.setItem('old-mastodon:v4:cache-scope',session.origin + ':' + (account ? account.id : 'guest'));
   // The account's own preferences, as far as the REST API exposes them
   // (GET /api/v1/preferences). Errors and older servers keep the defaults.
-  const preferences = account ? await json(session.origin,'/api/v1/preferences',{headers:{Authorization:`Bearer ${session.token}`}}).catch(() => ({})) : {};
+  const [instance, preferences] = await Promise.all([
+    json(session.origin,'/api/v2/instance').catch(() => null),
+    account ? json(session.origin,'/api/v1/preferences',{headers:{Authorization:`Bearer ${session.token}`}}).catch(() => ({})) : {},
+  ]);
+  applyServerFeatures({ instance, preferences, account });
+  const publicFeeds = instance?.configuration?.timelines_access?.live_feeds?.local === 'public';
   const pref = (key, fallback, valid = value => value !== undefined && value !== null) => valid(preferences?.[key]) ? preferences[key] : fallback;
   const displayMedia = pref('reading:expand:media','default',value => ['default','show_all','hide_all'].includes(value));
   let settings = {};
@@ -77,7 +81,7 @@ initializeLocale().then(() => {
       mascot:assetBase+'/images/elephant_ui_plane.svg',profile_directory:false,is_staff:false,use_blurhash:false,use_pending_items:false,trends:!account,timeline_preview:!!account || publicFeeds,crop_images:true,disable_swiping:false,title:'Old Mastodon v4',
       ...webSettings('v4')},
     accounts:account ? {[account.id]:account} : {},
-    media_attachments:{accept_content_types:['image/jpeg','image/png','image/gif','image/webp','video/mp4','video/webm','audio/mpeg']},
+    media_attachments:{accept_content_types:Array.isArray(instance?.configuration?.media_attachments?.supported_mime_types) ? instance.configuration.media_attachments.supported_mime_types : ['image/jpeg','image/png','image/gif','image/webp','video/mp4','video/webm','audio/mpeg']},
     compose:{default_privacy:pref('posting:default:visibility',account?.source?.privacy || 'public'),default_sensitive:pref('posting:default:sensitive',account?.source?.sensitive || false),default_language:pref('posting:default:language',account?.source?.language || locale)},
     settings:{...settings,onboarded:true,introductionVersion:20181216044202},languages:[['en','English','English']],
   };

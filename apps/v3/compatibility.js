@@ -5,7 +5,7 @@ import DOMPurify from 'dompurify';
 // Notification types this version's original notification component renders.
 // Sent as supported_types[] so newer servers (5.0+) add a localized fallback
 // title/summary for rarer types this version cannot display.
-export const SUPPORTED_NOTIFICATION_TYPES = ['mention','reblog','favourite','follow','poll','follow_request','status','update','admin.sign_up'];
+export const SUPPORTED_NOTIFICATION_TYPES = ['mention','reblog','favourite','follow','poll','follow_request','status','update','quote','quoted_update','admin.sign_up'];
 
 // The original reducers keep only the fields they know, so fallbacks are kept
 // here by notification ID for the server-notification placeholder to read.

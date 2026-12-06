@@ -28,6 +28,8 @@
   "old_mastodon.notice.quote": "Tämä julkaisu lainaa toista julkaisua.",
   "old_mastodon.notice.unsupported_media": "Tässä julkaisussa on mediaa, jota tämä versio ei voi näyttää.",
   "old_mastodon.notice.view_on_server": "Katso se palvelimellasi",
+  "old_mastodon.notification.quote": "{name} lainasi julkaisuasi",
+  "old_mastodon.notification.quoted_update": "{name} muokkasi lainaamaasi julkaisua",
   "old_mastodon.notifications.filtered": "{count, plural, one {# suodatettu ilmoitus} other {# suodatettua ilmoitusta}}",
   "old_mastodon.push.ask": "Lähetä ilmoituksia tähän selaimeen",
   "old_mastodon.rate_limited": "Palvelimesi pyysi hidastamaan. Yritä uudelleen {seconds, plural, one {# sekunnin} other {# sekunnin}} kuluttua. Luonnoksesi on yhä tallessa.",

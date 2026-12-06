@@ -28,6 +28,8 @@
   "old_mastodon.notice.quote": "この投稿は別の投稿を引用しています。",
   "old_mastodon.notice.unsupported_media": "この投稿には、このバージョンで表示できないメディアが含まれています。",
   "old_mastodon.notice.view_on_server": "ご利用のサーバーで見る",
+  "old_mastodon.notification.quote": "{name}さんがあなたの投稿を引用しました",
+  "old_mastodon.notification.quoted_update": "あなたが引用した投稿を {name} が編集しました",
   "old_mastodon.notifications.filtered": "{count, plural, other {フィルターされた通知 # 件}}",
   "old_mastodon.push.ask": "このブラウザに通知を送る",
   "old_mastodon.rate_limited": "サーバーからリクエストを減らすよう求められました。{seconds, plural, other {# 秒}}後にもう一度お試しください。下書きは残っています。",

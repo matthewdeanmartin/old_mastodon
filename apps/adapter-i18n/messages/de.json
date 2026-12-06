@@ -28,6 +28,8 @@
   "old_mastodon.notice.quote": "Dieser Beitrag zitiert einen anderen Beitrag.",
   "old_mastodon.notice.unsupported_media": "Dieser Beitrag enthält Medien, die diese Version nicht anzeigen kann.",
   "old_mastodon.notice.view_on_server": "Auf deinem Server ansehen",
+  "old_mastodon.notification.quote": "{name} zitierte deinen Beitrag",
+  "old_mastodon.notification.quoted_update": "{name} bearbeitete einen von dir zitierten Beitrag",
   "old_mastodon.notifications.filtered": "{count, plural, one {# gefilterte Benachrichtigung} other {# gefilterte Benachrichtigungen}}",
   "old_mastodon.push.ask": "Benachrichtigungen an diesen Browser senden",
   "old_mastodon.rate_limited": "Dein Server hat uns gebeten, weniger Anfragen zu senden. Versuche es in {seconds, plural, one {# Sekunde} other {# Sekunden}} erneut. Dein Entwurf ist noch da.",

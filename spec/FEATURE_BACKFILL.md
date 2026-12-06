@@ -22,6 +22,7 @@ design system.
 | Question | Decision |
 | --- | --- |
 | Lineup | One version per release family: v0 (Server pages), v3 (Blue Classic), v4 (Purple Classic), v4.7 (Redesign), v5 (Sidebar). v1, v2 and v4.3 are retired and forward to v3 and v4.7. |
+| Priority | Finish the non-v0 server-feature backfills and test them on canary before starting v0. Client-only redesigns stay with the version that shipped them. |
 | Visual rule | **Native idiom.** Build each backport from the target version's own components, class names, icons, colors and spacing. It should look like that release could have shipped it. |
 | Opt-out | **None.** Backports are always on. There is no "classic only" switch. |
 | Backfill targets | v0, v3, v4. v4.7 gets v5 features when the effort is low (the end-of-year report is easy; collections is borderline). v5 gets fixes only. |
@@ -66,12 +67,12 @@ need confirmation.
 
 | Feature | v0 | v3 (Blue) | v4 (Purple) | Sprint |
 | --- | --- | --- | --- | --- |
-| Apply server content filters (filters v2 `filtered` results: warn/hide) | B | B | ✓ | BF-1 |
+| Apply server content filters (filters v2 `filtered` results: warn/hide) | B | ✓ | ✓ | BF-1 |
 | Content warning hides the post body and media | B | ✓ | ✓ | BF-1 |
-| Server character limit and media limits (`configuration.statuses`); v3 and v4 hardcode 500 | B | B | B | BF-1 |
+| Server character and attachment counts, URL reservation, poll options and duration | B | ✓ | ✓ | BF-1 |
 | "Edited" marker on posts | B | ✓ | ✓ | BF-1 |
 | Quote posts: display, all approval states | B | B | B | BF-2 |
-| Quote and quoted-update notifications | — | B | B | BF-2 |
+| Quote and quoted-update notifications | — | ✓ | ✓ | BF-2 |
 | Quote posts: write, approval policy, revoke | B | B | B | BF-3 |
 | Polls: display, vote and create | B | ✓ | ✓ | BF-4 |
 | Image descriptions (alt text): write | B | ✓ | ✓ | BF-4 |

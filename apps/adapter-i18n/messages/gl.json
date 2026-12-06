@@ -28,6 +28,8 @@
   "old_mastodon.notice.quote": "Esta publicación cita outra publicación.",
   "old_mastodon.notice.unsupported_media": "Esta publicación contén multimedia que esta versión non pode amosar.",
   "old_mastodon.notice.view_on_server": "Velo no teu servidor",
+  "old_mastodon.notification.quote": "{name} citou a túa publicación",
+  "old_mastodon.notification.quoted_update": "{name} editou unha publicación que citaches",
   "old_mastodon.notifications.filtered": "{count, plural, one {# notificación filtrada} other {# notificacións filtradas}}",
   "old_mastodon.push.ask": "Enviar notificacións a este navegador",
   "old_mastodon.rate_limited": "O teu servidor solicitou reducir o ritmo. Téntao de novo en {seconds, plural, one {# segundo} other {# segundos}}. O borrador segue aquí.",

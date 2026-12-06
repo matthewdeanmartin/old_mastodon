@@ -55,6 +55,8 @@
   "old_mastodon.notice.quote": "This post quotes another post.",
   "old_mastodon.notice.unsupported_media": "This post has media this version can't show.",
   "old_mastodon.notice.view_on_server": "View it on your server",
+  "old_mastodon.notification.quote": "{name} quoted your post",
+  "old_mastodon.notification.quoted_update": "{name} edited a post you have quoted",
   "old_mastodon.notifications.filtered": "{count, plural, one {# filtered notification} other {# filtered notifications}}",
   "old_mastodon.push.ask": "Send notifications to this browser",
   "old_mastodon.rate_limited": "Your server asked us to slow down. Try again in {seconds, plural, one {# second} other {# seconds}}. Your draft is still here.",

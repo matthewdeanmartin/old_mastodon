@@ -5,7 +5,8 @@ import { length } from 'stringz';
 export default class CharacterCounter extends React.PureComponent {
 
   static propTypes = {
-    text: PropTypes.string.isRequired,
+    text: PropTypes.string,
+    count: PropTypes.number,
     max: PropTypes.number.isRequired,
   };
 
@@ -18,7 +19,7 @@ export default class CharacterCounter extends React.PureComponent {
   }
 
   render () {
-    const diff = this.props.max - length(this.props.text);
+    const diff = this.props.max - (this.props.count ?? length(this.props.text));
     return this.checkRemainingText(diff);
   }
 

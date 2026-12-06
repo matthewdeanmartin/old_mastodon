@@ -1,3 +1,4 @@
+import { serverFeatures } from '../../../../../../adapter-backfill/server-features.mjs';
 import React from 'react';
 import CharacterCounter from './character_counter';
 import Button from '../../../components/button';
@@ -18,8 +19,7 @@ import WarningContainer from '../containers/warning_container';
 import LanguageDropdown from '../containers/language_dropdown_container';
 import { isMobile } from '../../../is_mobile';
 import ImmutablePureComponent from 'react-immutable-pure-component';
-import { length } from 'stringz';
-import { countableText } from '../util/counter';
+import { characterCount } from '../util/counter';
 import Icon from 'mastodon/components/icon';
 
 const allowedAroundShortCode = '><\u0085\u0020\u00a0\u1680\u2000\u2001\u2002\u2003\u2004\u2005\u2006\u2007\u2008\u2009\u200a\u202f\u205f\u3000\u2028\u2029\u0009\u000a\u000b\u000c\u000d';
@@ -81,16 +81,16 @@ class ComposeForm extends ImmutablePureComponent {
     }
   }
 
-  getFulltextForCharacterCounting = () => {
-    return [this.props.spoiler? this.props.spoilerText: '', countableText(this.props.text)].join('');
+  getCharacterCount = () => {
+    return characterCount(this.props.text, this.props.spoiler ? this.props.spoilerText : '', serverFeatures().urlChars);
   }
 
   canSubmit = () => {
     const { isSubmitting, isChangingUpload, isUploading, anyMedia } = this.props;
-    const fulltext = this.getFulltextForCharacterCounting();
+    const fulltext = (this.props.spoiler ? this.props.spoilerText : '') + this.props.text;
     const isOnlyWhitespace = fulltext.length !== 0 && fulltext.trim().length === 0;
 
-    return !(isSubmitting || isUploading || isChangingUpload || length(fulltext) > 500 || (isOnlyWhitespace && !anyMedia));
+    return !(isSubmitting || isUploading || isChangingUpload || this.getCharacterCount() > serverFeatures().maxChars || (isOnlyWhitespace && !anyMedia));
   }
 
   handleSubmit = (e) => {
@@ -277,7 +277,7 @@ class ComposeForm extends ImmutablePureComponent {
           </div>
 
           <div className='character-counter__wrapper'>
-            <CharacterCounter max={500} text={this.getFulltextForCharacterCounting()} />
+            <CharacterCounter max={serverFeatures().maxChars} count={this.getCharacterCount()} />
           </div>
         </div>
 

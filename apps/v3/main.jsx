@@ -1,3 +1,4 @@
+import { applyServerFeatures } from '../adapter-backfill/server-features.mjs';
 import LanguageSelect from './language-select';
 import AppearanceSelect from './appearance-select';
 import LayoutSelect from './layout-select';
@@ -49,7 +50,11 @@ initializeLocale().then(() => {
   sessionStorage.setItem('old-mastodon:v3:cache-scope',session.origin + ':' + account.id);
   // The account's own preferences, as far as the REST API exposes them
   // (GET /api/v1/preferences). Errors and older servers keep the defaults.
-  const preferences = account ? await json(session.origin,'/api/v1/preferences',{headers:{Authorization:`Bearer ${session.token}`}}).catch(() => ({})) : {};
+  const [instance, preferences] = await Promise.all([
+    json(session.origin,'/api/v2/instance').catch(() => null),
+    account ? json(session.origin,'/api/v1/preferences',{headers:{Authorization:`Bearer ${session.token}`}}).catch(() => ({})) : {},
+  ]);
+  applyServerFeatures({ instance, preferences, account });
   const pref = (key, fallback, valid = value => value !== undefined && value !== null) => valid(preferences?.[key]) ? preferences[key] : fallback;
   const displayMedia = pref('reading:expand:media','default',value => ['default','show_all','hide_all'].includes(value));
   let settings = {};
@@ -68,7 +73,7 @@ initializeLocale().then(() => {
       mascot:assetBase+'/images/elephant_ui_plane.svg',profile_directory:false,is_staff:false,use_blurhash:false,use_pending_items:false,trends:false,crop_images:true,disable_swiping:false,title:'Old Mastodon v3',
       ...webSettings('v3')},
     accounts:{[account.id]:account},
-    media_attachments:{accept_content_types:['image/jpeg','image/png','image/gif','image/webp','video/mp4','video/webm','audio/mpeg']},
+    media_attachments:{accept_content_types:Array.isArray(instance?.configuration?.media_attachments?.supported_mime_types) ? instance.configuration.media_attachments.supported_mime_types : ['image/jpeg','image/png','image/gif','image/webp','video/mp4','video/webm','audio/mpeg']},
     compose:{default_privacy:pref('posting:default:visibility',account.source?.privacy || 'public'),default_sensitive:pref('posting:default:sensitive',account.source?.sensitive || false),default_language:pref('posting:default:language',account.source?.language || locale)},
     settings:{...settings,onboarded:true,introductionVersion:20181216044202},languages:[['en','English','English']],
   };

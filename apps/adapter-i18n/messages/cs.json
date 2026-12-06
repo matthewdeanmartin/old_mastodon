@@ -28,6 +28,8 @@
   "old_mastodon.notice.quote": "Tento příspěvek cituje jiný příspěvek.",
   "old_mastodon.notice.unsupported_media": "Tento příspěvek obsahuje média, která tato verze neumí zobrazit.",
   "old_mastodon.notice.view_on_server": "Zobrazit na vašem serveru",
+  "old_mastodon.notification.quote": "{name} citovali váš příspěvek",
+  "old_mastodon.notification.quoted_update": "{name} upravili příspěvek, který jste citovali",
   "old_mastodon.notifications.filtered": "{count, plural, one {# odfiltrované oznámení} few {# odfiltrovaná oznámení} other {# odfiltrovaných oznámení}}",
   "old_mastodon.push.ask": "Posílat oznámení do tohoto prohlížeče",
   "old_mastodon.rate_limited": "Váš server nás požádal o zpomalení. Zkuste to znovu za {seconds, plural, one {# sekundu} few {# sekundy} other {# sekund}}. Koncept je stále k dispozici.",

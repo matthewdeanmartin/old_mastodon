@@ -28,6 +28,8 @@
   "old_mastodon.notice.quote": "Mae’r post hwn yn dyfynnu post arall.",
   "old_mastodon.notice.unsupported_media": "Mae cyfryngau yn y post hwn na all y fersiwn hon eu dangos.",
   "old_mastodon.notice.view_on_server": "Gweld ar eich gweinydd",
+  "old_mastodon.notification.quote": "Mae {name} wedi dyfynnu eich postiad",
+  "old_mastodon.notification.quoted_update": "Golygodd {name} bostiad rydych chi wedi'i ddyfynnu",
   "old_mastodon.notifications.filtered": "{count, plural, one {# hysbysiad wedi’i hidlo} other {Hysbysiadau wedi’u hidlo: #}}",
   "old_mastodon.push.ask": "Anfon hysbysiadau i’r porwr hwn",
   "old_mastodon.rate_limited": "Gofynnodd eich gweinydd i ni arafu. Rhowch gynnig arall arni ymhen {seconds, plural, one {# eiliad} other {# eiliad}}. Mae eich drafft yn dal yma.",

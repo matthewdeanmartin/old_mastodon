@@ -79,8 +79,14 @@ experimental.
 
 To get notifications when no tab is open, tick **Send notifications to this
 browser** on a version's sign-in screen (v3–v5, in browsers that support it).
-Your browser asks for permission; signing out turns them off again. If your
-server holds back notifications from people you don't follow (Mastodon 4.3+),
+Your browser asks for permission; signing out turns them off again.
+
+In v3 and v4, quote notifications and edits to posts you quoted appear in the
+original notification column. Both composers use your server’s character, attachment
+and poll limits. In v3, a matching server filter can hide a post or show its filter
+title with a **Show more** button.
+
+If your server holds back notifications from people you don't follow (Mastodon 4.3+),
 v3 and v4 show a link to review them on your server; v4.7 and v5 show them
 themselves.
 

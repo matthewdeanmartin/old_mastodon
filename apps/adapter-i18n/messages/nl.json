@@ -28,6 +28,8 @@
   "old_mastodon.notice.quote": "Dit bericht citeert een ander bericht.",
   "old_mastodon.notice.unsupported_media": "Dit bericht bevat media die deze versie niet kan weergeven.",
   "old_mastodon.notice.view_on_server": "Bekijk het op je server",
+  "old_mastodon.notification.quote": "{name} heeft jouw bericht geciteerd",
+  "old_mastodon.notification.quoted_update": "{name} bewerkte een door jou geciteerd bericht",
   "old_mastodon.notifications.filtered": "{count, plural, one {# gefilterde melding} other {# gefilterde meldingen}}",
   "old_mastodon.push.ask": "Stuur meldingen naar deze browser",
   "old_mastodon.rate_limited": "Je server vroeg ons het rustiger aan te doen. Probeer het over {seconds, plural, one {# seconde} other {# seconden}} opnieuw. Je concept is bewaard.",

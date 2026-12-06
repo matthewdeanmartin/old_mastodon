@@ -12,6 +12,7 @@ import { saveSettings } from './settings';
 import { defineMessages } from 'react-intl';
 import { List as ImmutableList } from 'immutable';
 import { unescapeHTML } from '../utils/html';
+import { matchingFilters, hidesPost } from '../../../content-filters';
 import { getFiltersRegex } from '../selectors';
 import { usePendingItems as preferPendingItems } from 'mastodon/initial_state';
 import compareId from 'mastodon/compare_id';
@@ -66,7 +67,12 @@ export function updateNotifications(notification, intlMessages, intlLocale) {
 
     let filtered = false;
 
-    if (['mention', 'status'].includes(notification.type)) {
+    const outer = matchingFilters(notification.status?.filtered, 'notifications');
+    const inner = matchingFilters(notification.status?.reblog?.filtered, 'notifications');
+    if (hidesPost(outer) || hidesPost(inner)) return;
+    if (outer || inner) {
+      filtered = !!(outer?.size || inner?.size);
+    } else if (['mention', 'status'].includes(notification.type)) {
       const dropRegex   = filters[0];
       const regex       = filters[1];
       const searchIndex = searchTextFromRawStatus(notification.status);
@@ -107,8 +113,9 @@ export function updateNotifications(notification, intlMessages, intlLocale) {
     }
 
     // Desktop notifications
-    if (typeof window.Notification !== 'undefined' && intlMessages[`notification.${notification.type}`] && showAlert && !filtered) {
-      const title = new IntlMessageFormat(intlMessages[`notification.${notification.type}`], intlLocale).format({ name: notification.account.display_name.length > 0 ? notification.account.display_name : notification.account.username });
+    const messageId = ['quote', 'quoted_update'].includes(notification.type) ? `old_mastodon.notification.${notification.type}` : `notification.${notification.type}`;
+    if (typeof window.Notification !== 'undefined' && intlMessages[messageId] && showAlert && !filtered) {
+      const title = new IntlMessageFormat(intlMessages[messageId], intlLocale).format({ name: notification.account.display_name.length > 0 ? notification.account.display_name : notification.account.username });
       const body  = (notification.status && notification.status.spoiler_text.length > 0) ? notification.status.spoiler_text : unescapeHTML(notification.status ? notification.status.content : '');
 
       const notify = new Notification(title, { body, icon: notification.account.avatar, tag: notification.id });
@@ -133,6 +140,8 @@ const excludeTypesFromFilter = filter => {
     'poll',
     'status',
     'update',
+    'quote',
+    'quoted_update',
     'admin.sign_up',
   ]);
 

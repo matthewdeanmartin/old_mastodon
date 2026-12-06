@@ -28,6 +28,8 @@
   "old_mastodon.notice.quote": "Tha am post seo a’ luaidh post eile.",
   "old_mastodon.notice.unsupported_media": "Tha meadhanan sa phost seo nach urrainn don tionndadh seo sealltainn.",
   "old_mastodon.notice.view_on_server": "Seall air an fhrithealaiche agad",
+  "old_mastodon.notification.quote": "Luaidh {name} am post agad",
+  "old_mastodon.notification.quoted_update": "Dheasaich {name} post a luaidh thu",
   "old_mastodon.notifications.filtered": "{count, plural, one {# bhrath air a chriathradh} two {# bhrath air an criathradh} few {# brathan air an criathradh} other {# brath air an criathradh}}",
   "old_mastodon.push.ask": "Cuir brathan dhan bhrabhsair seo",
   "old_mastodon.rate_limited": "Dh’iarr am frithealaiche ort a dhol nas slaodaiche. Feuch a-rithist an ceann {seconds, plural, one {# diog} two {# dhiog} few {# diogan} other {# diog}}. Tha an dreachd agad fhathast an seo.",

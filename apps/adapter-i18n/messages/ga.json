@@ -28,6 +28,8 @@
   "old_mastodon.notice.quote": "Tá postáil eile luaite sa phostáil seo.",
   "old_mastodon.notice.unsupported_media": "Tá meáin sa phostáil seo nach féidir leis an leagan seo a thaispeáint.",
   "old_mastodon.notice.view_on_server": "Féach air ar do fhreastalaí",
+  "old_mastodon.notification.quote": "Luaigh {name} do phost",
+  "old_mastodon.notification.quoted_update": "Chuir {name} post in eagar a luaigh tú",
   "old_mastodon.notifications.filtered": "{count, plural, one {# fhógra scagtha} other {Fógraí scagtha: #}}",
   "old_mastodon.push.ask": "Seol fógraí chuig an mbrabhsálaí seo",
   "old_mastodon.rate_limited": "D’iarr do fhreastalaí orainn moilliú. {seconds, plural, one {Bain triail eile as i gceann soicind amháin} other {Bain triail eile as nuair a bheidh # soicind caite}}. Tá do dhréacht fós anseo.",

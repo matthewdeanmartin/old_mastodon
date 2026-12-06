@@ -28,6 +28,8 @@
   "old_mastodon.notice.quote": "Cette publication en cite une autre.",
   "old_mastodon.notice.unsupported_media": "Cette publication contient des médias que cette version ne peut pas afficher.",
   "old_mastodon.notice.view_on_server": "L’afficher sur votre serveur",
+  "old_mastodon.notification.quote": "{name} a cité votre message",
+  "old_mastodon.notification.quoted_update": "{name} a modifié un message que vous avez cité",
   "old_mastodon.notifications.filtered": "{count, plural, one {# notification filtrée} other {# notifications filtrées}}",
   "old_mastodon.push.ask": "Envoyer les notifications à ce navigateur",
   "old_mastodon.rate_limited": "Votre serveur nous a demandé de ralentir. Réessayez dans {seconds, plural, one {# seconde} other {# secondes}}. Votre brouillon est toujours là.",

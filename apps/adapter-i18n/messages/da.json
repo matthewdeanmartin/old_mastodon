@@ -28,6 +28,8 @@
   "old_mastodon.notice.quote": "Dette opslag citerer et andet opslag.",
   "old_mastodon.notice.unsupported_media": "Dette opslag indeholder medier, som denne version ikke kan vise.",
   "old_mastodon.notice.view_on_server": "Se det på din server",
+  "old_mastodon.notification.quote": "{name} citerede dit indlæg",
+  "old_mastodon.notification.quoted_update": "{name} redigerede et indlæg, du har citeret",
   "old_mastodon.notifications.filtered": "{count, plural, one {# filtreret notifikation} other {# filtrerede notifikationer}}",
   "old_mastodon.push.ask": "Send notifikationer til denne browser",
   "old_mastodon.rate_limited": "Din server bad os sætte tempoet ned. Prøv igen om {seconds, plural, one {# sekund} other {# sekunder}}. Din kladde er her stadig.",

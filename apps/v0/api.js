@@ -14,11 +14,12 @@ function nextMaxId(link) {
 }
 
 // Requests go only to the signed-in (or browsed) server, with its token if any.
-export async function api(path, { method = 'GET', body } = {}) {
+export async function api(path, { method = 'GET', body, idempotencyKey } = {}) {
   const current = session();
   const url = new URL(path, current.origin);
   if (url.origin !== current.origin) throw new Error(t('old_mastodon.api.wrong_instance'));
   const headers = { Accept: 'application/json' };
+  if (idempotencyKey) headers['Idempotency-Key'] = idempotencyKey;
   if (current.token) headers.Authorization = `Bearer ${current.token}`;
   // FormData (file uploads) sets its own content type; other bodies are JSON.
   const form = typeof FormData !== 'undefined' && body instanceof FormData;

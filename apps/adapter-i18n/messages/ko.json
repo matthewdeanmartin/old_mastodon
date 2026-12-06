@@ -170,5 +170,19 @@
   "old_mastodon.poll.hours": "{number} 시간",
   "old_mastodon.poll.days": "{number} 일",
   "old_mastodon.poll.minutes": "{number} 분",
-  "old_mastodon.poll.seconds": "{number}초 전"
+  "old_mastodon.poll.seconds": "{number}초 전",
+  "old_mastodon.compose.edit": "수정",
+  "old_mastodon.compose.save": "저장",
+  "old_mastodon.compose.warning": "열람 주의",
+  "old_mastodon.compose.visibility": "공개 범위",
+  "old_mastodon.compose.upload": "이미지, 영상, 오디오 파일 추가",
+  "old_mastodon.compose.upload_limit": "파일 업로드 제한에 도달했습니다.",
+  "old_mastodon.compose.remove": "제거",
+  "old_mastodon.compose.cancel": "취소",
+  "old_mastodon.compose.counter": "{currentLength}/{maxLength} 글자",
+  "old_mastodon.compose.public": "공개",
+  "old_mastodon.compose.private": "팔로워",
+  "old_mastodon.compose.unlisted": "조용한 공개",
+  "old_mastodon.compose.direct": "개인 멘션",
+  "old_mastodon.compose.more": "자세히"
 }

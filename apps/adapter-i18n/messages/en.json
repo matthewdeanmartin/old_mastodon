@@ -199,5 +199,19 @@
   "old_mastodon.poll.hours": "{number, plural, one {# hour} other {# hours}}",
   "old_mastodon.poll.days": "{number, plural, one {# day} other {# days}}",
   "old_mastodon.poll.minutes": "{number, plural, one {# minute} other {# minutes}}",
-  "old_mastodon.poll.seconds": "{number}s"
+  "old_mastodon.poll.seconds": "{number}s",
+  "old_mastodon.compose.edit": "Edit",
+  "old_mastodon.compose.save": "Save",
+  "old_mastodon.compose.warning": "Content warning",
+  "old_mastodon.compose.visibility": "Visibility",
+  "old_mastodon.compose.upload": "Add images, a video or an audio file",
+  "old_mastodon.compose.upload_limit": "File upload limit exceeded.",
+  "old_mastodon.compose.remove": "Remove",
+  "old_mastodon.compose.cancel": "Cancel",
+  "old_mastodon.compose.counter": "{currentLength}/{maxLength} characters",
+  "old_mastodon.compose.public": "Public",
+  "old_mastodon.compose.private": "Followers",
+  "old_mastodon.compose.unlisted": "Quiet public",
+  "old_mastodon.compose.direct": "Private mention",
+  "old_mastodon.compose.more": "More"
 }

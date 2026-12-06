@@ -170,5 +170,19 @@
   "old_mastodon.poll.hours": "{number, plural, one {# час} few {# часа} other {# часов}}",
   "old_mastodon.poll.days": "{number, plural, one {# день} few {# дня} other {# дней}}",
   "old_mastodon.poll.minutes": "{number, plural, one {# минута} few {# минуты} other {# минут}}",
-  "old_mastodon.poll.seconds": "{number} с."
+  "old_mastodon.poll.seconds": "{number} с.",
+  "old_mastodon.compose.edit": "Редактировать",
+  "old_mastodon.compose.save": "Сохранить",
+  "old_mastodon.compose.warning": "Предупреждение о содержании",
+  "old_mastodon.compose.visibility": "Видимость",
+  "old_mastodon.compose.upload": "Прикрепить фото, видео или аудио",
+  "old_mastodon.compose.upload_limit": "Превышено максимальное количество вложений.",
+  "old_mastodon.compose.remove": "Удалить",
+  "old_mastodon.compose.cancel": "Отмена",
+  "old_mastodon.compose.counter": "{currentLength}/{maxLength} символов",
+  "old_mastodon.compose.public": "Публичный",
+  "old_mastodon.compose.private": "Для подписчиков",
+  "old_mastodon.compose.unlisted": "Тихий публичный",
+  "old_mastodon.compose.direct": "Личное упоминание",
+  "old_mastodon.compose.more": "Ещё"
 }

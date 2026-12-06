@@ -170,5 +170,19 @@
   "old_mastodon.poll.hours": "{number, plural, one {# tunti} other {# tuntia}}",
   "old_mastodon.poll.days": "{number, plural, one {# päivä} other {# päivää}}",
   "old_mastodon.poll.minutes": "{number, plural, one {# minuutti} other {# minuuttia}}",
-  "old_mastodon.poll.seconds": "{number} s"
+  "old_mastodon.poll.seconds": "{number} s",
+  "old_mastodon.compose.edit": "Muokkaa",
+  "old_mastodon.compose.save": "Tallenna",
+  "old_mastodon.compose.warning": "Sisältövaroitus",
+  "old_mastodon.compose.visibility": "Näkyvyys",
+  "old_mastodon.compose.upload": "Lisää kuvia, video tai äänitiedosto",
+  "old_mastodon.compose.upload_limit": "Tiedostolähetysten rajoitus ylitetty.",
+  "old_mastodon.compose.remove": "Poista",
+  "old_mastodon.compose.cancel": "Peruuta",
+  "old_mastodon.compose.counter": "{currentLength}/{maxLength} merkkiä",
+  "old_mastodon.compose.public": "Julkinen",
+  "old_mastodon.compose.private": "Seuraajat",
+  "old_mastodon.compose.unlisted": "Vaivihkaa julkinen",
+  "old_mastodon.compose.direct": "Yksityismaininta",
+  "old_mastodon.compose.more": "Enemmän"
 }

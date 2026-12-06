@@ -91,5 +91,9 @@
   "old_mastodon.poll.closed": "మూసివేయబడినవి",
   "old_mastodon.poll.duration": "ఎన్నిక వ్యవధి",
   "old_mastodon.poll.add": "ఒక ఎన్నికను చేర్చు",
-  "old_mastodon.poll.remove": "ఎన్నికను తొలగించు"
+  "old_mastodon.poll.remove": "ఎన్నికను తొలగించు",
+  "old_mastodon.compose.upload": "మీడియాను జోడించండి (JPEG, PNG, GIF, WebM, MP4, MOV)",
+  "old_mastodon.compose.cancel": "రద్దు చెయ్యి",
+  "old_mastodon.compose.public": "ప్రజా",
+  "old_mastodon.compose.more": "ఇంకొన్ని"
 }

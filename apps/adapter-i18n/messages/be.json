@@ -170,5 +170,19 @@
   "old_mastodon.poll.hours": "{number, plural, one {# гадзіна} few {# гадзіны} many {# гадзін} other {# гадзіны}}",
   "old_mastodon.poll.days": "{number, plural, one {# дзень} few {# дні} many {# дзён} other {# дня}}",
   "old_mastodon.poll.minutes": "{number, plural, one {# хвіліна} few {# хвіліны} many {# хвілін} other {# хвіліны}}",
-  "old_mastodon.poll.seconds": "{number} с"
+  "old_mastodon.poll.seconds": "{number} с",
+  "old_mastodon.compose.edit": "Рэдагаваць",
+  "old_mastodon.compose.save": "Захаваць",
+  "old_mastodon.compose.warning": "Папярэджанне аб змесціве",
+  "old_mastodon.compose.visibility": "Бачнасць",
+  "old_mastodon.compose.upload": "Дадаць выяву, відэа- ці аўдыяфайл",
+  "old_mastodon.compose.upload_limit": "Перавышана колькасць файлаў.",
+  "old_mastodon.compose.remove": "Выдаліць",
+  "old_mastodon.compose.cancel": "Скасаваць",
+  "old_mastodon.compose.counter": "{currentLength}/{maxLength} сімвалаў",
+  "old_mastodon.compose.public": "Публічны",
+  "old_mastodon.compose.private": "Падпісчыкі",
+  "old_mastodon.compose.unlisted": "Ціхі публічны",
+  "old_mastodon.compose.direct": "Асабістае згадванне",
+  "old_mastodon.compose.more": "Больш"
 }

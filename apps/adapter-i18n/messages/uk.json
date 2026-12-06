@@ -166,5 +166,17 @@
   "old_mastodon.poll.hours": "{number, plural, one {# година} few {# години} other {# годин}}",
   "old_mastodon.poll.days": "{number, plural, one {# день} few {# дні} other {# днів}}",
   "old_mastodon.poll.minutes": "{number, plural, one {# хвилина} few {# хвилини} other {# хвилин}}",
-  "old_mastodon.poll.seconds": "{number}с"
+  "old_mastodon.poll.seconds": "{number}с",
+  "old_mastodon.compose.edit": "Редагувати",
+  "old_mastodon.compose.save": "Зберегти",
+  "old_mastodon.compose.visibility": "Видимість",
+  "old_mastodon.compose.upload": "Додати зображення, відео або аудіо",
+  "old_mastodon.compose.upload_limit": "Ви перевищили ліміт завантаження файлів.",
+  "old_mastodon.compose.remove": "Вилучити",
+  "old_mastodon.compose.cancel": "Скасувати",
+  "old_mastodon.compose.public": "Публічно",
+  "old_mastodon.compose.private": "Підписники",
+  "old_mastodon.compose.unlisted": "Без додавання до стрічки",
+  "old_mastodon.compose.direct": "Особиста згадка",
+  "old_mastodon.compose.more": "Більше"
 }

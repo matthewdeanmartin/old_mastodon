@@ -170,5 +170,19 @@
   "old_mastodon.poll.hours": "{number, plural, one {# uair} other {# uair}}",
   "old_mastodon.poll.days": "{number, plural, one {# lá} other {# lá}}",
   "old_mastodon.poll.minutes": "{number, plural, one {# nóiméad} other {# nóiméad}}",
-  "old_mastodon.poll.seconds": "{number}s"
+  "old_mastodon.poll.seconds": "{number}s",
+  "old_mastodon.compose.edit": "Cuir in eagar",
+  "old_mastodon.compose.save": "Sábháil",
+  "old_mastodon.compose.warning": "Rabhadh ábhair",
+  "old_mastodon.compose.visibility": "Infheictheacht",
+  "old_mastodon.compose.upload": "Cuir íomhánna, físeán nó comhad fuaime leis",
+  "old_mastodon.compose.upload_limit": "Sáraíodh an teorainn uaslódála comhaid.",
+  "old_mastodon.compose.remove": "Bain",
+  "old_mastodon.compose.cancel": "Cealaigh",
+  "old_mastodon.compose.counter": "{currentLength}/{maxLength} carachtar",
+  "old_mastodon.compose.public": "Poiblí",
+  "old_mastodon.compose.private": "Leantóirí",
+  "old_mastodon.compose.unlisted": "Poiblí ciúin",
+  "old_mastodon.compose.direct": "Tagairt phríobháideach",
+  "old_mastodon.compose.more": "Tuilleadh"
 }

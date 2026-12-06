@@ -170,5 +170,19 @@
   "old_mastodon.poll.hours": "{number, plural, one {# uur} other {# uur}}",
   "old_mastodon.poll.days": "{number, plural, one {# dag} other {# dagen}}",
   "old_mastodon.poll.minutes": "{number, plural, one {# minuut} other {# minuten}}",
-  "old_mastodon.poll.seconds": "{number}s"
+  "old_mastodon.poll.seconds": "{number}s",
+  "old_mastodon.compose.edit": "Bewerken",
+  "old_mastodon.compose.save": "Opslaan",
+  "old_mastodon.compose.warning": "Inhoudswaarschuwing",
+  "old_mastodon.compose.visibility": "Zichtbaarheid",
+  "old_mastodon.compose.upload": "Afbeeldingen, een video- of een geluidsbestand toevoegen",
+  "old_mastodon.compose.upload_limit": "Uploadlimiet van bestand overschreden.",
+  "old_mastodon.compose.remove": "Verwijderen",
+  "old_mastodon.compose.cancel": "Annuleren",
+  "old_mastodon.compose.counter": "{currentLength}/{maxLength} tekens",
+  "old_mastodon.compose.public": "Openbaar",
+  "old_mastodon.compose.private": "Volgers",
+  "old_mastodon.compose.unlisted": "Minder openbaar",
+  "old_mastodon.compose.direct": "Privébericht",
+  "old_mastodon.compose.more": "Meer"
 }

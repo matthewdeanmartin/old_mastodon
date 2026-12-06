@@ -170,5 +170,19 @@
   "old_mastodon.poll.hours": "{number, plural, one {# time} other {# timar}}",
   "old_mastodon.poll.days": "{number, plural, one {# dag} other {# dagar}}",
   "old_mastodon.poll.minutes": "{number, plural, one {# minutt} other {# minutt}}",
-  "old_mastodon.poll.seconds": "{number}sek"
+  "old_mastodon.poll.seconds": "{number}sek",
+  "old_mastodon.compose.edit": "Rediger",
+  "old_mastodon.compose.save": "Lagre",
+  "old_mastodon.compose.warning": "Innhaldsåtvaring",
+  "old_mastodon.compose.visibility": "Vising",
+  "old_mastodon.compose.upload": "Legg til medium",
+  "old_mastodon.compose.upload_limit": "Du har gått over opplastingsgrensa.",
+  "old_mastodon.compose.remove": "Fjern",
+  "old_mastodon.compose.cancel": "Avbryt",
+  "old_mastodon.compose.counter": "{currentLength}/{maxLength} teikn",
+  "old_mastodon.compose.public": "Offentleg",
+  "old_mastodon.compose.private": "Fylgjarar",
+  "old_mastodon.compose.unlisted": "Stille offentleg",
+  "old_mastodon.compose.direct": "Privat omtale",
+  "old_mastodon.compose.more": "Meir"
 }

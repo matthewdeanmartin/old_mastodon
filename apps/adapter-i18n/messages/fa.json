@@ -170,5 +170,19 @@
   "old_mastodon.poll.hours": "{number, plural, one {# ساعت} other {# ساعت}}",
   "old_mastodon.poll.days": "{number, plural, one {# روز} other {# روز}}",
   "old_mastodon.poll.minutes": "{number, plural, one {# دقیقه} other {# دقیقه}}",
-  "old_mastodon.poll.seconds": "{number} ثانیه"
+  "old_mastodon.poll.seconds": "{number} ثانیه",
+  "old_mastodon.compose.edit": "ویرایش",
+  "old_mastodon.compose.save": "ذخیره",
+  "old_mastodon.compose.warning": "هشدار محتوا",
+  "old_mastodon.compose.visibility": "نمایانی",
+  "old_mastodon.compose.upload": "افزودن تصاویر، ویدیو یا یک پروندهٔ صوتی",
+  "old_mastodon.compose.upload_limit": "از حد مجاز بارگذاری پرونده فراتر رفتید.",
+  "old_mastodon.compose.remove": "برداشتن",
+  "old_mastodon.compose.cancel": "لغو",
+  "old_mastodon.compose.counter": "{currentLength} از {maxLength} نویسه",
+  "old_mastodon.compose.public": "عمومی",
+  "old_mastodon.compose.private": "پی‌گیرندگان",
+  "old_mastodon.compose.unlisted": "عمومی ساکت",
+  "old_mastodon.compose.direct": "اشارهٔ خصوصی",
+  "old_mastodon.compose.more": "بیشتر"
 }

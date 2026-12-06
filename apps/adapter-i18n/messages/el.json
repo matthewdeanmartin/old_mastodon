@@ -170,5 +170,19 @@
   "old_mastodon.poll.hours": "{number, plural, one {# ώρα} other {# ώρες}}",
   "old_mastodon.poll.days": "{number, plural, one {# μέρα} other {# μέρες}}",
   "old_mastodon.poll.minutes": "{number, plural, one {# λεπτό} other {# λεπτά}}",
-  "old_mastodon.poll.seconds": "{number}δ"
+  "old_mastodon.poll.seconds": "{number}δ",
+  "old_mastodon.compose.edit": "Επεξεργασία",
+  "old_mastodon.compose.save": "Αποθήκευση",
+  "old_mastodon.compose.warning": "Προειδοποίηση περιεχομένου",
+  "old_mastodon.compose.visibility": "Ορατότητα",
+  "old_mastodon.compose.upload": "Πρόσθεσε εικόνες, ένα βίντεο ή ένα αρχείο ήχου",
+  "old_mastodon.compose.upload_limit": "Υπέρβαση ορίου μεγέθους ανεβασμένων αρχείων.",
+  "old_mastodon.compose.remove": "Αφαίρεση",
+  "old_mastodon.compose.cancel": "Άκυρο",
+  "old_mastodon.compose.counter": "{currentLength}/{maxLength} χαρακτήρες",
+  "old_mastodon.compose.public": "Δημόσια",
+  "old_mastodon.compose.private": "Ακόλουθοι",
+  "old_mastodon.compose.unlisted": "Ήσυχα δημόσια",
+  "old_mastodon.compose.direct": "Ιδιωτική επισήμανση",
+  "old_mastodon.compose.more": "Περισσότερα"
 }

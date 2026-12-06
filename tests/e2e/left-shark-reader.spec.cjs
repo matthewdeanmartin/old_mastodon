@@ -28,6 +28,7 @@ test('Left Shark creates a poll, votes on another account’s poll and follows a
   await useLocalAccount(page);
   await page.goto('v0/');
   await page.getByPlaceholder('What are you up to?').fill('Pick a season');
+  await page.getByRole('button', { name: 'More', exact: true }).click();
   await page.getByRole('button', { name: 'Add a poll' }).click();
   await page.getByRole('textbox', { name: 'Option 1' }).fill('Winter');
   await page.getByRole('textbox', { name: 'Option 2' }).fill('Summer');

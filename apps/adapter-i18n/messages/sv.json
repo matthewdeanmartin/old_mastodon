@@ -170,5 +170,19 @@
   "old_mastodon.poll.hours": "{number, plural, one {# timme} other {# timmar}}",
   "old_mastodon.poll.days": "{number, plural, one {# dag} other {# dagar}}",
   "old_mastodon.poll.minutes": "{number, plural, one {# minut} other {# minuter}}",
-  "old_mastodon.poll.seconds": "{number}sek"
+  "old_mastodon.poll.seconds": "{number}sek",
+  "old_mastodon.compose.edit": "Redigera",
+  "old_mastodon.compose.save": "Spara",
+  "old_mastodon.compose.warning": "Innehållsvarning",
+  "old_mastodon.compose.visibility": "Synlighet",
+  "old_mastodon.compose.upload": "Lägg till media",
+  "old_mastodon.compose.upload_limit": "Filöverföringsgränsen överskriden.",
+  "old_mastodon.compose.remove": "Ta bort",
+  "old_mastodon.compose.cancel": "Avbryt",
+  "old_mastodon.compose.counter": "{currentLength}/{maxLength} tecken",
+  "old_mastodon.compose.public": "Offentlig",
+  "old_mastodon.compose.private": "Följare",
+  "old_mastodon.compose.unlisted": "Offentlig (begränsad)",
+  "old_mastodon.compose.direct": "Privat omnämnande",
+  "old_mastodon.compose.more": "Mer"
 }

@@ -170,5 +170,19 @@
   "old_mastodon.poll.hours": "{number, plural, one {# orë} other {# orë}}",
   "old_mastodon.poll.days": "{number, plural, one {# ditë} other {# ditë}}",
   "old_mastodon.poll.minutes": "{number, plural, one {# minutë} other {# minuta}}",
-  "old_mastodon.poll.seconds": "{number}s"
+  "old_mastodon.poll.seconds": "{number}s",
+  "old_mastodon.compose.edit": "Përpunojeni",
+  "old_mastodon.compose.save": "Ruaje",
+  "old_mastodon.compose.warning": "Sinjalizim lënde",
+  "old_mastodon.compose.visibility": "Dukshmëri",
+  "old_mastodon.compose.upload": "Shtoni figura, një video ose një kartelë audio",
+  "old_mastodon.compose.upload_limit": "U tejkalua kufi ngarkimi kartelash.",
+  "old_mastodon.compose.remove": "Hiqe",
+  "old_mastodon.compose.cancel": "Anuloje",
+  "old_mastodon.compose.counter": "{currentLength}/{maxLength} shenja",
+  "old_mastodon.compose.public": "Publik",
+  "old_mastodon.compose.private": "Ndjekës",
+  "old_mastodon.compose.unlisted": "Publik i qetë",
+  "old_mastodon.compose.direct": "Përmendje private",
+  "old_mastodon.compose.more": "Më tepër"
 }

@@ -111,5 +111,11 @@
   "old_mastodon.poll.hours": "{number, plural, other {# jam}}",
   "old_mastodon.poll.days": "{number, plural, other {# hari}}",
   "old_mastodon.poll.minutes": "{number, plural, other {# menit}}",
-  "old_mastodon.poll.seconds": "{number}d"
+  "old_mastodon.poll.seconds": "{number}d",
+  "old_mastodon.compose.edit": "Edit",
+  "old_mastodon.compose.upload": "Tambahkan media",
+  "old_mastodon.compose.upload_limit": "Batas unggah berkas terlampaui.",
+  "old_mastodon.compose.cancel": "Batal",
+  "old_mastodon.compose.public": "Publik",
+  "old_mastodon.compose.more": "Lebih banyak"
 }

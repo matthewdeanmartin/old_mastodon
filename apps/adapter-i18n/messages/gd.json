@@ -170,5 +170,19 @@
   "old_mastodon.poll.hours": "{number, plural, one {# uair a thìde} two {# uair a thìde} few {# uairean a thìde} other {# uair a thìde}}",
   "old_mastodon.poll.days": "{number, plural, one {# latha} two {# latha} few {# làithean} other {# latha}}",
   "old_mastodon.poll.minutes": "{number, plural, one {# mhionaid} two {# mhionaid} few {# mionaidean} other {# mionaid}}",
-  "old_mastodon.poll.seconds": "{number}d"
+  "old_mastodon.poll.seconds": "{number}d",
+  "old_mastodon.compose.edit": "Deasaich",
+  "old_mastodon.compose.save": "Sàbhail",
+  "old_mastodon.compose.warning": "Rabhadh susbainte",
+  "old_mastodon.compose.visibility": "Faicsinneachd",
+  "old_mastodon.compose.upload": "Cuir ris dealbhan, video no faidhle fuaime",
+  "old_mastodon.compose.upload_limit": "Luchdaich thu suas na tha ceadaichte dhut a dh’fhaidhlichean mu thràth.",
+  "old_mastodon.compose.remove": "Thoir air falbh",
+  "old_mastodon.compose.cancel": "Sguir dheth",
+  "old_mastodon.compose.counter": "{currentLength}/{maxLength} caractar(an)",
+  "old_mastodon.compose.public": "Poblach",
+  "old_mastodon.compose.private": "Luchd-leantainn",
+  "old_mastodon.compose.unlisted": "Sàmhach",
+  "old_mastodon.compose.direct": "Iomradh prìobhaideach",
+  "old_mastodon.compose.more": "Barrachd"
 }

@@ -170,5 +170,19 @@
   "old_mastodon.poll.hours": "{number, plural, one {ordu #} other {# ordu}}",
   "old_mastodon.poll.days": "{number, plural, one {egun #} other {# egun}}",
   "old_mastodon.poll.minutes": "{number, plural, one {minutu #} other {# minutu}}",
-  "old_mastodon.poll.seconds": "{number}s"
+  "old_mastodon.poll.seconds": "{number}s",
+  "old_mastodon.compose.edit": "Editatu",
+  "old_mastodon.compose.save": "Gorde",
+  "old_mastodon.compose.warning": "Edukiaren abisua",
+  "old_mastodon.compose.visibility": "Ikusgarritasuna",
+  "old_mastodon.compose.upload": "Gehitu multimedia  (JPEG, PNG, GIF, WebM, MP4, MOV)",
+  "old_mastodon.compose.upload_limit": "Fitxategi igoera muga gaindituta.",
+  "old_mastodon.compose.remove": "Ezabatu",
+  "old_mastodon.compose.cancel": "Utzi",
+  "old_mastodon.compose.counter": "{currentLength}/{maxLength} karaktere",
+  "old_mastodon.compose.public": "Publikoa",
+  "old_mastodon.compose.private": "Jarraitzaileak",
+  "old_mastodon.compose.unlisted": "Ikusgarritasun mugatua",
+  "old_mastodon.compose.direct": "Aipu pribatua",
+  "old_mastodon.compose.more": "Gehiago"
 }

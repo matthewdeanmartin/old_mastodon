@@ -116,5 +116,12 @@
   "old_mastodon.poll.hours": "{number, plural, other {# jam}}",
   "old_mastodon.poll.days": "{number, plural, other {# hari}}",
   "old_mastodon.poll.minutes": "{number, plural, other {# minit}}",
-  "old_mastodon.poll.seconds": "{number}s"
+  "old_mastodon.poll.seconds": "{number}s",
+  "old_mastodon.compose.edit": "Sunting",
+  "old_mastodon.compose.upload": "Tambah fail imej, video atau audio",
+  "old_mastodon.compose.upload_limit": "Sudah melebihi had muat naik.",
+  "old_mastodon.compose.cancel": "Batal",
+  "old_mastodon.compose.public": "Awam",
+  "old_mastodon.compose.private": "Pengikut",
+  "old_mastodon.compose.more": "Lagi"
 }

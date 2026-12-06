@@ -170,5 +170,19 @@
   "old_mastodon.poll.hours": "{number, plural, one {# saat} other {# saat}}",
   "old_mastodon.poll.days": "{number, plural, one {# gün} other {# gün}}",
   "old_mastodon.poll.minutes": "{number, plural, one {# dakika} other {# dakika}}",
-  "old_mastodon.poll.seconds": "{number}sn"
+  "old_mastodon.poll.seconds": "{number}sn",
+  "old_mastodon.compose.edit": "Düzenle",
+  "old_mastodon.compose.save": "Kaydet",
+  "old_mastodon.compose.warning": "İçerik uyarısı",
+  "old_mastodon.compose.visibility": "Görünürlük",
+  "old_mastodon.compose.upload": "Resim, video veya ses dosyası ekleyin",
+  "old_mastodon.compose.upload_limit": "Dosya yükleme sınırı aşıldı.",
+  "old_mastodon.compose.remove": "Kaldır",
+  "old_mastodon.compose.cancel": "İptal",
+  "old_mastodon.compose.counter": "{currentLength}/{maxLength} karakter",
+  "old_mastodon.compose.public": "Herkese açık",
+  "old_mastodon.compose.private": "Takipçiler",
+  "old_mastodon.compose.unlisted": "Sessizce herkese açık",
+  "old_mastodon.compose.direct": "Özel bahsetme",
+  "old_mastodon.compose.more": "Daha fazla"
 }

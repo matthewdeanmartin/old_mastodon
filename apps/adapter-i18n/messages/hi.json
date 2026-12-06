@@ -105,5 +105,8 @@
   "old_mastodon.poll.duration": "चुनाव की अवधि",
   "old_mastodon.poll.hours": "{number, plural,one {# घंटा} other {# घंटे}}",
   "old_mastodon.poll.days": "{number, plural,one {# दिन} other {# दिन}}",
-  "old_mastodon.poll.seconds": "{number} सेकंड"
+  "old_mastodon.poll.seconds": "{number} सेकंड",
+  "old_mastodon.compose.cancel": "रद्द करें",
+  "old_mastodon.compose.public": "सार्वजनिक",
+  "old_mastodon.compose.more": "अतिरिक्त"
 }

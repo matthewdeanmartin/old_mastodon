@@ -148,5 +148,16 @@
   "old_mastodon.poll.hours": "{number, plural, other {# ชั่วโมง}}",
   "old_mastodon.poll.days": "{number, plural, other {# วัน}}",
   "old_mastodon.poll.minutes": "{number, plural, other {# นาที}}",
-  "old_mastodon.poll.seconds": "{number} วินาที"
+  "old_mastodon.poll.seconds": "{number} วินาที",
+  "old_mastodon.compose.edit": "แก้ไข",
+  "old_mastodon.compose.save": "บันทึก",
+  "old_mastodon.compose.visibility": "การมองเห็น",
+  "old_mastodon.compose.upload": "เพิ่มไฟล์ภาพ, วิดีโอ หรือเสียง",
+  "old_mastodon.compose.upload_limit": "เกินขีดจำกัดการอัปโหลดไฟล์แล้ว",
+  "old_mastodon.compose.cancel": "ยกเลิก",
+  "old_mastodon.compose.public": "สาธารณะ",
+  "old_mastodon.compose.private": "ผู้ติดตาม",
+  "old_mastodon.compose.unlisted": "สาธารณะแบบเงียบ",
+  "old_mastodon.compose.direct": "การกล่าวถึงแบบส่วนตัว",
+  "old_mastodon.compose.more": "เพิ่มเติม"
 }

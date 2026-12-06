@@ -96,3 +96,8 @@ main.old-mastodon-sign-in {
   .actions button:hover { background:#194c78; }
   :is(input, select, button, a):focus-visible { outline:3px solid currentColor; outline-offset:3px; }
 }
+
+.shark-compose-fields { min-inline-size: 0; border: 0; margin: 0; padding: 0; }
+.shark-post-actions button + button { margin-inline-start: 10px; }
+.new_status .form-actions { position: relative; }
+.new_status .form-actions .shark-more { position: absolute; inset-inline-end: 0; bottom: 0; }

@@ -133,5 +133,14 @@
   "old_mastodon.poll.hours": "{number, plural, one {# 小時} other {# 小時}}",
   "old_mastodon.poll.days": "{number, plural, one {# 天} other {# 天}}",
   "old_mastodon.poll.minutes": "{number, plural, one {# 分鐘} other {# 分鐘}}",
-  "old_mastodon.poll.seconds": "{number}秒前"
+  "old_mastodon.poll.seconds": "{number}秒前",
+  "old_mastodon.compose.edit": "編輯",
+  "old_mastodon.compose.save": "儲存",
+  "old_mastodon.compose.upload": "加入圖片、影片或音訊檔",
+  "old_mastodon.compose.upload_limit": "已達到檔案上傳限制。",
+  "old_mastodon.compose.cancel": "取消",
+  "old_mastodon.compose.public": "公共",
+  "old_mastodon.compose.private": "追蹤者",
+  "old_mastodon.compose.unlisted": "半公開",
+  "old_mastodon.compose.more": "更多"
 }

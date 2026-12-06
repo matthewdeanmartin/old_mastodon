@@ -104,5 +104,11 @@
   "old_mastodon.poll.hours": "{number, plural, one {# oras} other {# na oras}}",
   "old_mastodon.poll.days": "{number, plural, one {# araw} other {# na araw}}",
   "old_mastodon.poll.minutes": "{number, plural, one {# minuto} other {# na minuto}}",
-  "old_mastodon.poll.seconds": "{number}s"
+  "old_mastodon.poll.seconds": "{number}s",
+  "old_mastodon.compose.edit": "Baguhin",
+  "old_mastodon.compose.cancel": "Pagpaliban",
+  "old_mastodon.compose.public": "Pampubliko",
+  "old_mastodon.compose.private": "Mga tagasunod",
+  "old_mastodon.compose.unlisted": "Hindi nakalista",
+  "old_mastodon.compose.more": "Higit pa"
 }

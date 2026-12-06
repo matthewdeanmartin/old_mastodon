@@ -99,5 +99,11 @@
   "old_mastodon.poll.multiple": "ഒരുപാടു് സാധ്യതകൾ",
   "old_mastodon.poll.duration": "തിരഞ്ഞെടുപ്പിന്റെ സമയദൈർഖ്യം",
   "old_mastodon.poll.add": "ഒരു പോൾ ചേർക്കുക",
-  "old_mastodon.poll.remove": "പോൾ നീക്കംചെയ്യുക"
+  "old_mastodon.poll.remove": "പോൾ നീക്കംചെയ്യുക",
+  "old_mastodon.compose.upload": "ഇമേജുകൾ, ഒരു വീഡിയോ അല്ലെങ്കിൽ ഓഡിയോ ഫയൽ ചേർക്കുക",
+  "old_mastodon.compose.upload_limit": "ഫയൽ അപ്‌ലോഡ് പരിധി കവിഞ്ഞു.",
+  "old_mastodon.compose.cancel": "റദ്ദാക്കുക",
+  "old_mastodon.compose.public": "എല്ലാവര്‍ക്കും",
+  "old_mastodon.compose.private": "പിന്തുടരുന്നവർ",
+  "old_mastodon.compose.more": "കൂടുതൽ"
 }

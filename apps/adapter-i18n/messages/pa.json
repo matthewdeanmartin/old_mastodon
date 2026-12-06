@@ -135,5 +135,14 @@
   "old_mastodon.poll.hours": "{number, plural, one {# ਘੰਟਾ} other {# ਘੰਟੇ}}",
   "old_mastodon.poll.days": "{number, plural, one {# ਦਿਨ} other {# ਦਿਨ}}",
   "old_mastodon.poll.minutes": "{number, plural, one {# ਮਿੰਟ} other {# ਮਿੰਟ}}",
-  "old_mastodon.poll.seconds": "{number}ਸ"
+  "old_mastodon.poll.seconds": "{number}ਸ",
+  "old_mastodon.compose.edit": "ਸੋਧ",
+  "old_mastodon.compose.save": "ਸੰਭਾਲੋ",
+  "old_mastodon.compose.warning": "ਸਮੱਗਰੀ ਬਾਰੇ ਚੇਤਾਵਨੀ",
+  "old_mastodon.compose.upload": "ਚਿੱਤਰ, ਵੀਡੀਓ ਜਾਂ ਆਡੀਓ ਫਾਇਲ ਨੂੰ ਜੋੜੋ",
+  "old_mastodon.compose.cancel": "ਰੱਦ ਕਰੋ",
+  "old_mastodon.compose.public": "ਜਨਤਕ",
+  "old_mastodon.compose.private": "ਫ਼ਾਲੋਅਰ",
+  "old_mastodon.compose.direct": "ਨਿੱਜੀ ਜ਼ਿਕਰ",
+  "old_mastodon.compose.more": "ਹੋਰ"
 }

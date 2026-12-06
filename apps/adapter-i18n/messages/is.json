@@ -170,5 +170,19 @@
   "old_mastodon.poll.hours": "{number, plural, one {# klukkustund} other {# klukkustundir}}",
   "old_mastodon.poll.days": "{number, plural, one {# dagur} other {# dagar}}",
   "old_mastodon.poll.minutes": "{number, plural, one {# mínúta} other {# mínútur}}",
-  "old_mastodon.poll.seconds": "{number}sek"
+  "old_mastodon.poll.seconds": "{number}sek",
+  "old_mastodon.compose.edit": "Breyta",
+  "old_mastodon.compose.save": "Vista",
+  "old_mastodon.compose.warning": "Aðvörun vegna efnis",
+  "old_mastodon.compose.visibility": "Sýnileiki",
+  "old_mastodon.compose.upload": "Bæta við myndum, myndskeiði eða hljóðskrá",
+  "old_mastodon.compose.upload_limit": "Fór yfir takmörk á innsendingum skráa.",
+  "old_mastodon.compose.remove": "Fjarlægja",
+  "old_mastodon.compose.cancel": "Hætta við",
+  "old_mastodon.compose.counter": "{currentLength}/{maxLength} stafir",
+  "old_mastodon.compose.public": "Opinbert",
+  "old_mastodon.compose.private": "Fylgjendur",
+  "old_mastodon.compose.unlisted": "Hljóðlátt opinbert",
+  "old_mastodon.compose.direct": "Einkaspjall",
+  "old_mastodon.compose.more": "Meira"
 }

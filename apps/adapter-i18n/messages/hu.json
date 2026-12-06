@@ -170,5 +170,19 @@
   "old_mastodon.poll.hours": "{number, plural, one {# óra} other {# óra}}",
   "old_mastodon.poll.days": "{number, plural, one {# nap} other {# nap}}",
   "old_mastodon.poll.minutes": "{number, plural, one {# perc} other {# perc}}",
-  "old_mastodon.poll.seconds": "{number}mp"
+  "old_mastodon.poll.seconds": "{number}mp",
+  "old_mastodon.compose.edit": "Szerkesztés",
+  "old_mastodon.compose.save": "Mentés",
+  "old_mastodon.compose.warning": "Tartalmi figyelmeztetés",
+  "old_mastodon.compose.visibility": "Láthatóság",
+  "old_mastodon.compose.upload": "Képek, videó vagy audiófájl hozzáadása",
+  "old_mastodon.compose.upload_limit": "A fájlfeltöltési korlát elérésre került.",
+  "old_mastodon.compose.remove": "Eltávolítás",
+  "old_mastodon.compose.cancel": "Mégsem",
+  "old_mastodon.compose.counter": "{currentLength}/{maxLength} karakter",
+  "old_mastodon.compose.public": "Nyilvános",
+  "old_mastodon.compose.private": "Követők",
+  "old_mastodon.compose.unlisted": "Csendes nyilvános",
+  "old_mastodon.compose.direct": "Privát említés",
+  "old_mastodon.compose.more": "Többet"
 }

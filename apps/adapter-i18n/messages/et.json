@@ -170,5 +170,19 @@
   "old_mastodon.poll.hours": "{number, plural, one {# tund} other {# tundi}}",
   "old_mastodon.poll.days": "{number, plural, one {# päev} other {# päeva}}",
   "old_mastodon.poll.minutes": "{number, plural, one {# minut} other {# minutit}}",
-  "old_mastodon.poll.seconds": "{number}s"
+  "old_mastodon.poll.seconds": "{number}s",
+  "old_mastodon.compose.edit": "Muuda",
+  "old_mastodon.compose.save": "Salvesta",
+  "old_mastodon.compose.warning": "Sisuhoiatus",
+  "old_mastodon.compose.visibility": "Nähtavus",
+  "old_mastodon.compose.upload": "Lisa pilte, üks video- või helifail",
+  "old_mastodon.compose.upload_limit": "Faili üleslaadimise piir ületatud.",
+  "old_mastodon.compose.remove": "Eemalda",
+  "old_mastodon.compose.cancel": "Katkesta",
+  "old_mastodon.compose.counter": "{currentLength}/{maxLength} märki",
+  "old_mastodon.compose.public": "Avalik",
+  "old_mastodon.compose.private": "Jälgijad",
+  "old_mastodon.compose.unlisted": "Vaikselt avalik",
+  "old_mastodon.compose.direct": "Privaatne mainimine",
+  "old_mastodon.compose.more": "Veel"
 }

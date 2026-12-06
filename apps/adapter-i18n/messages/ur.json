@@ -88,5 +88,6 @@
   "old_mastodon.reader.open_media": "to open media",
   "old_mastodon.poll.duration": "مدتِ رائے",
   "old_mastodon.poll.hours": "{number, plural, one {# ساعت} other {# ساعت}}",
-  "old_mastodon.poll.days": "{number, plural, one {# روز} other {# روز}}"
+  "old_mastodon.poll.days": "{number, plural, one {# روز} other {# روز}}",
+  "old_mastodon.compose.cancel": "منسوخ"
 }

@@ -170,5 +170,19 @@
   "old_mastodon.poll.hours": "{number, plural, one {# hodina} few {# hodiny} many {# hodin} other {# hodin}}",
   "old_mastodon.poll.days": "{number, plural, one {# den} few {# dny} many {# dní} other {# dní}}",
   "old_mastodon.poll.minutes": "{number, plural, one {# minuta} few {# minuty} many {# minut} other {# minut}}",
-  "old_mastodon.poll.seconds": "{number} s"
+  "old_mastodon.poll.seconds": "{number} s",
+  "old_mastodon.compose.edit": "Upravit",
+  "old_mastodon.compose.save": "Uložit",
+  "old_mastodon.compose.warning": "Varování o obsahu",
+  "old_mastodon.compose.visibility": "Viditelnost",
+  "old_mastodon.compose.upload": "Přidat obrázky, video nebo audio soubor",
+  "old_mastodon.compose.upload_limit": "Byl překročen limit nahraných souborů.",
+  "old_mastodon.compose.remove": "Odebrat",
+  "old_mastodon.compose.cancel": "Zrušit",
+  "old_mastodon.compose.counter": "{currentLength}/{maxLength} znaků",
+  "old_mastodon.compose.public": "Veřejné",
+  "old_mastodon.compose.private": "Sledující",
+  "old_mastodon.compose.unlisted": "Ztišené veřejné",
+  "old_mastodon.compose.direct": "Soukromá zmínka",
+  "old_mastodon.compose.more": "Více"
 }

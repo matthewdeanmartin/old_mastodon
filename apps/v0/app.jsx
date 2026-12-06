@@ -11,8 +11,8 @@ import { logout } from './session';
 import { t } from '../adapter-i18n/intl.mjs';
 import { quoteView } from '../adapter-backfill/quotes.mjs';
 import { withoutInlineQuote } from '../adapter-backfill/quote-import.mjs';
-import { composerLimits } from '../adapter-backfill/server-features.mjs';
-import { Poll, PollFields } from './poll';
+import { Composer, ComposeProvider, PostActions } from './composer';
+import { Poll } from './poll';
 
 const accountPath = account => `/@${account.acct}`;
 const statusPath = status => `/@${status.account.acct}/${status.id}`;
@@ -234,6 +234,7 @@ function StatusEntry({ status: initial, context, nested, ...position }) {
             {proper.poll && <Poll key={proper.poll.id} poll={proper.poll} />}
             {proper.quote && <Quote quote={proper.quote} context={context} nested={nested} />}
           </>}
+          {position.center && !nested && signedIn() && <PostActions key={proper.id} status={proper} onUpdated={update} />}
         </div>
       </div>
     </div>
@@ -424,52 +425,6 @@ function TagPage() {
   );
 }
 
-// app/views/home/index.html.haml: the compose form and the home timeline.
-function Composer({ me, onPosted }) {
-  const [text, setText] = useState('');
-  const [limits, setLimits] = useState(null);
-  const [poll, setPoll] = useState(null);
-  useEffect(() => {
-    let current = true;
-    api('/api/v2/instance').then(({ data }) => {
-      if (current && data.configuration?.polls?.max_options >= 2) setLimits(composerLimits(data.configuration));
-    }).catch(() => {});
-    return () => { current = false; };
-  }, []);
-  const [posting, setPosting] = useState(false);
-  const [error, setError] = useState('');
-  const options = poll?.options.map(option => option.trim()).filter(Boolean);
-  const validPoll = !poll || (options.length >= 2 && options.every(option => Array.from(option).length <= limits.maxOptionChars));
-  const submit = async event => {
-    event.preventDefault();
-    if (posting || !validPoll) return;
-    setPosting(true); setError('');
-    try {
-      const body = { status: text, visibility: me.source?.privacy || 'public' };
-      if (poll) body.poll = { ...poll, options };
-      const { data } = await api('/api/v1/statuses', { method: 'POST', body });
-      onPosted(data); setText(''); setPoll(null);
-    } catch (failure) { setError(failure.message); }
-    setPosting(false);
-  };
-  return (
-    <form className="simple_form new_status" onSubmit={submit}>
-      {error && <p className="error_notification">{error}</p>}
-      <div className="input text required status_text">
-        <textarea required autoFocus value={text} onChange={event => setText(event.target.value)} placeholder="What are you up to?" aria-label="What are you up to?" />
-      </div>
-      {poll && <PollFields draft={poll} setDraft={setPoll} limits={limits} />}
-      <div className="form-actions">
-        <input type="submit" className="btn" value="Post update" disabled={posting || !text.trim() || !validPoll} />
-        {limits && <button type="button" disabled={posting} aria-expanded={!!poll}
-          onClick={() => setPoll(poll ? null : { options: ['', ''], multiple: false, expires_in: limits.defaultPollDuration })}>
-          {t(poll ? 'old_mastodon.poll.remove' : 'old_mastodon.poll.add')}
-        </button>}
-      </div>
-    </form>
-  );
-}
-
 function HomePage({ me }) {
   const maxId = maxIdFrom(useLocation());
   const [posted, setPosted] = useState([]);
@@ -486,7 +441,7 @@ function HomePage({ me }) {
         {state.value && <Pagination base="/" maxId={maxId} next={state.value.next} />}
       </>
     )}>
-      <Composer me={me} onPosted={data => setPosted(list => [data, ...list])} />
+      <Composer onPosted={data => setPosted(list => [data, ...list])} />
     </DashboardLayout>
   );
 }
@@ -560,7 +515,7 @@ export default function App({ me: initialMe, guestStart }) {
   const [me, setMe] = useState(initialMe);
   return (
     <HashRouter>
-      <Routes>
+      <ComposeProvider me={me}><Routes>
         <Route path="/" element={me ? <HomePage me={me} /> : <Navigate replace to={guestStart} />} />
         <Route path="/settings" element={me ? <SettingsPage me={me} onSaved={setMe} /> : <Navigate replace to={guestStart} />} />
         <Route path="/tags/:tag" element={<TagPage />} />
@@ -570,7 +525,7 @@ export default function App({ me: initialMe, guestStart }) {
         <Route path="/statuses/:statusId" element={<StatusPage />} />
         <Route path="/:handle" element={<ProfileRoute />} />
         <Route path="*" element={<Navigate replace to="/" />} />
-      </Routes>
+      </Routes></ComposeProvider>
     </HashRouter>
   );
 }

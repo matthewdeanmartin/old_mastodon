@@ -163,5 +163,19 @@
   "old_mastodon.poll.hours": "{number, plural, one {# ساعة} other {# ساعات}}",
   "old_mastodon.poll.days": "{number, plural, one {# يوم} other {# أيام}}",
   "old_mastodon.poll.minutes": "{number, plural, one {دقيقة واحدة}two {دقيقتان} other {# دقائق}}",
-  "old_mastodon.poll.seconds": "{number}ثا"
+  "old_mastodon.poll.seconds": "{number}ثا",
+  "old_mastodon.compose.edit": "تعديل",
+  "old_mastodon.compose.save": "حفظ",
+  "old_mastodon.compose.warning": "تحذير عن المحتوى",
+  "old_mastodon.compose.visibility": "مدى الظهور",
+  "old_mastodon.compose.upload": "إضافة وسائط",
+  "old_mastodon.compose.upload_limit": "لقد تم بلوغ الحد الأقصى المسموح به لإرسال الملفات.",
+  "old_mastodon.compose.remove": "إزالة",
+  "old_mastodon.compose.cancel": "إلغاء",
+  "old_mastodon.compose.counter": "{currentLength}/{maxLength} حرف",
+  "old_mastodon.compose.public": "للعامة",
+  "old_mastodon.compose.private": "للمتابِعين",
+  "old_mastodon.compose.unlisted": "للعامة دون صخب",
+  "old_mastodon.compose.direct": "إشارة خاصة",
+  "old_mastodon.compose.more": "المزيد"
 }

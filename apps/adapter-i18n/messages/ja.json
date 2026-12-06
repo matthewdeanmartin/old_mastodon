@@ -158,5 +158,17 @@
   "old_mastodon.poll.hours": "{number}時間",
   "old_mastodon.poll.days": "{number}日",
   "old_mastodon.poll.minutes": "{number}分",
-  "old_mastodon.poll.seconds": "{number}秒前"
+  "old_mastodon.poll.seconds": "{number}秒前",
+  "old_mastodon.compose.edit": "編集",
+  "old_mastodon.compose.save": "保存",
+  "old_mastodon.compose.warning": "閲覧注意",
+  "old_mastodon.compose.visibility": "公開範囲",
+  "old_mastodon.compose.upload": "メディアを追加 (複数の画像または1つの動画か音声ファイル)",
+  "old_mastodon.compose.upload_limit": "アップロードできる上限を超えています。",
+  "old_mastodon.compose.cancel": "キャンセル",
+  "old_mastodon.compose.public": "公開",
+  "old_mastodon.compose.private": "フォロワー",
+  "old_mastodon.compose.unlisted": "ひかえめな公開",
+  "old_mastodon.compose.direct": "非公開の返信",
+  "old_mastodon.compose.more": "もっと見る"
 }

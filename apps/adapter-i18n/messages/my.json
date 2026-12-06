@@ -103,5 +103,11 @@
   "old_mastodon.poll.hours": "{number, plural, one {# hour} other {# hours}}",
   "old_mastodon.poll.days": "{number, plural, one {# day} other {# days}}",
   "old_mastodon.poll.minutes": "{number, plural, one {# minute} other {# minutes}}",
-  "old_mastodon.poll.seconds": "{number}s"
+  "old_mastodon.poll.seconds": "{number}s",
+  "old_mastodon.compose.edit": "ပြင်ဆင်ရန်",
+  "old_mastodon.compose.upload": "ပုံများ၊ ဗီဒီယို သို့မဟုတ် အသံဖိုင်တစ်ခု ထည့်ပါ",
+  "old_mastodon.compose.upload_limit": "ဖိုင်အများဆုံးတင်နိုင်မည့်ကန့်သတ်ချက်ကို ကျော်သွားပါပြီ။",
+  "old_mastodon.compose.cancel": "ပယ်ဖျက်မည်",
+  "old_mastodon.compose.public": "အများကိုပြမည်",
+  "old_mastodon.compose.more": "နောက်ထပ်"
 }

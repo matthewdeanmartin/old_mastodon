@@ -1,1 +1,0 @@
-import"./rolldown-runtime-BCiCTKAo.js";import{t as e}from"./react-BWPDF9mI.js";import{o as t}from"./index-CDO6zig4.js";e();var n=t(),r=e=>(0,n.jsx)(`svg`,{xmlns:`http://www.w3.org/2000/svg`,height:24,viewBox:`0 -960 960 960`,width:24,...e,children:(0,n.jsx)(`path`,{d:`M480-345 240-585l56-56 184 184 184-184 56 56-240 240Z`})});export{r as t};

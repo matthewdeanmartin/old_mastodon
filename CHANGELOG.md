@@ -6,6 +6,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- Fixed notification and custom emoji loading on GoToSocial and stopped repeated requests and 404 popups for unsupported notification and translation features.
+
 ## [1.0.0] - 2026-12-06
 ### Added
 - Left Shark (v0.1) now opens notifications, favourites, bookmarks and private conversations from the left menu. You can mark conversations as read.

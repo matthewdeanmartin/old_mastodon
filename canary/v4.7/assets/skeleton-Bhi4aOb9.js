@@ -1,1 +1,0 @@
-import{o as e}from"./index-B1ZLvPyC.js";var t=e(),n=({width:e,height:n})=>(0,t.jsx)(`span`,{className:`skeleton`,style:{width:e,height:n},children:`‌`});export{n as t};

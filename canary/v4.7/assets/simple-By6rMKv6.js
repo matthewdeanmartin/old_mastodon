@@ -1,1 +1,0 @@
-import{o as e}from"./index-B1ZLvPyC.js";import{t}from"./html-ByQhnwBu.js";var n=e(),r=({account:e,localDomain:r,...i})=>e?(0,n.jsx)(`bdi`,{children:(0,n.jsx)(t,{...i,as:`span`,htmlString:e.display_name_html,extraEmojis:e.emojis})}):null;export{r as t};

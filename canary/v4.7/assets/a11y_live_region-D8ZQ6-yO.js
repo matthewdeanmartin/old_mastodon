@@ -1,1 +1,0 @@
-import{o as e}from"./index-B1ZLvPyC.js";import{t}from"./polymorphic-BHw2eKRx.js";var n=e(),r=t(({role:e=`status`,as:t=`div`,children:r,...i},a)=>(0,n.jsx)(t,{role:e,"aria-live":e===`alert`?`assertive`:`polite`,ref:a,...i,children:r}));export{r as t};

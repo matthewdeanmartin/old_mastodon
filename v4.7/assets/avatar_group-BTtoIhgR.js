@@ -1,1 +1,0 @@
-import{o as e}from"./rolldown-runtime-C0FnF6B9.js";import{t}from"./jsx-runtime-BdxMnOeJ.js";import{t as n}from"./classnames-CfLRLWYq.js";var r=e(n()),i=t(),a=({children:e,compact:t=!1,avatarHeight:n})=>(0,i.jsx)(`div`,{className:(0,r.default)(`avatar-group`,{"avatar-group--compact":t}),style:n?{"--avatar-height":`${n}px`}:void 0,children:e});export{a as t};

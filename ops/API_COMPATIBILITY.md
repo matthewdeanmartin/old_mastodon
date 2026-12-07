@@ -39,3 +39,12 @@ Chromium displayed the same GTS mention in v0, v3, v4, v4.7 and v5. Both modern 
 With the streaming fallback active, advancing the browser clock through four 41-second intervals produced four successful v1 notification polls and zero further requests to the missing v2 list or policy. Reloading the client probes server capabilities again.
 
 The two initial 404 popups came from the notification policy and translation language GET requests. The modern clients now treat a 404 on either request as an unavailable feature. Other HTTP errors still follow the existing alert handling.
+
+### Hashtag and custom emoji follow-up, 2026-12-06
+
+Tested the local 4.7.7 build in Chromium against Docker GoToSocial `0.22.1+git-fdff42b`. The reporter identified their package as `3.5.3+0.22.1_7`.
+
+| Check | Observed result |
+| --- | --- |
+| Open a known hashtag | Both the tag details and timeline returned 200. The details contained `history: []`, and the timeline contained the seeded post. After the fix the page showed the tag, follow button and post, and omitted the unavailable statistics. |
+| Insert a custom emoji | The authenticated emoji list included categorized and uncategorized uploads and had no ETag. The fixed 4.7 picker showed the uncategorized emoji and inserted `:probebare:` into the composer on first load and after reload. |

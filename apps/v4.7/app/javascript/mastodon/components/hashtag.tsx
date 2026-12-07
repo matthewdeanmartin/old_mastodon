@@ -88,8 +88,9 @@ export const CompatibilityHashtag: React.FC<{
     name={hashtag.name}
     to={`/tags/${hashtag.name}`}
     people={
-      (hashtag.history[0].accounts as unknown as number) * 1 +
-      ((hashtag.history[1]?.accounts ?? 0) as unknown as number) * 1
+      hashtag.history[0]
+        ? Number(hashtag.history[0].accounts) + Number(hashtag.history[1]?.accounts ?? 0)
+        : undefined
     }
     history={hashtag.history
       .map((day) => (day.uses as unknown as number) * 1)

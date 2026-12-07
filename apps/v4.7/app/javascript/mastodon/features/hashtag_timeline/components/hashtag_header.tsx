@@ -173,6 +173,7 @@ export const HashtagHeader: React.FC<{
     return null;
   }
 
+  const [today] = tag.history;
   const [uses, people] = tag.history.reduce(
     (arr, day) => [
       arr[0] + parseInt(day.uses),
@@ -210,16 +211,18 @@ export const HashtagHeader: React.FC<{
         </div>
       </div>
 
-      <div>
-        <ShortNumber value={uses} renderer={usesRenderer} />
-        {dividingCircle}
-        <ShortNumber value={people} renderer={peopleRenderer} />
-        {dividingCircle}
-        <ShortNumber
-          value={parseInt(tag.history[0].uses)}
-          renderer={usesTodayRenderer}
-        />
-      </div>
+      {today && (
+        <div>
+          <ShortNumber value={uses} renderer={usesRenderer} />
+          {dividingCircle}
+          <ShortNumber value={people} renderer={peopleRenderer} />
+          {dividingCircle}
+          <ShortNumber
+            value={parseInt(today.uses)}
+            renderer={usesTodayRenderer}
+          />
+        </div>
+      )}
     </div>
   );
 };

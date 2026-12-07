@@ -11,7 +11,7 @@ interface ApiHashtagBase {
 }
 
 export interface ApiHashtagJSON extends ApiHashtagBase {
-  history: [ApiHistoryJSON, ...ApiHistoryJSON[]];
+  history: ApiHistoryJSON[];
   following?: boolean;
   featuring?: boolean;
 }

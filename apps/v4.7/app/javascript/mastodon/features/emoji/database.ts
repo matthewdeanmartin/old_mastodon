@@ -190,10 +190,6 @@ export async function loadCustomEmojiKeys(
 
 export async function loadAllCustomEmoji() {
   const db = await loadDB();
-  const cacheValue = await db.get('etags', 'custom');
-  if (!cacheValue) {
-    return null;
-  }
   return db.getAll('custom');
 }
 

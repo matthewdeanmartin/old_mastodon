@@ -41,9 +41,10 @@ const FollowedTag: React.FC<{
     });
   }, [dispatch, onUnfollow, tagId]);
 
-  const people =
-    parseInt(tag.history[0].accounts) +
-    parseInt(tag.history[1]?.accounts ?? '');
+  const [today, yesterday] = tag.history;
+  const people = today
+    ? Number(today.accounts) + Number(yesterday?.accounts ?? 0)
+    : undefined;
 
   return (
     <Hashtag

@@ -1,4 +1,5 @@
-import { isAxiosError } from 'axios';
+import { readInstance } from '../../../../server-compat.mjs';
+import axios, { isAxiosError } from 'axios';
 
 import { apiRequestGet } from 'mastodon/api';
 import type {
@@ -20,8 +21,8 @@ export const apiGetTermsOfService = (version?: string) =>
 export const apiGetPrivacyPolicy = () =>
   apiRequestGet<ApiPrivacyPolicyJSON>('v1/instance/privacy_policy');
 
-export const apiGetInstance = () =>
-  apiRequestGet<ApiInstanceJSON>('v2/instance');
+export const apiGetInstance = (): Promise<ApiInstanceJSON> =>
+  readInstance((path: 'v1/instance' | 'v2/instance') => apiRequestGet<ApiInstanceJSON>(path), axios.defaults.baseURL);
 
 export const apiGetExtendedDescription = () =>
   apiRequestGet<ApiExtendedDescriptionJSON>('v1/instance/extended_description');

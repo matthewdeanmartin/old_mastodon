@@ -67,8 +67,7 @@ export const ImmutableHashtag = ({ hashtag }: ImmutableHashtagProps) => (
     name={hashtag.get('name') as string}
     to={`/tags/${hashtag.get('name') as string}`}
     people={
-      (hashtag.getIn(['history', 0, 'accounts']) as number) * 1 +
-      (hashtag.getIn(['history', 1, 'accounts']) as number) * 1
+      hashtag.hasIn(['history', 0]) ? Number(hashtag.getIn(['history', 0, 'accounts'])) + Number(hashtag.getIn(['history', 1, 'accounts']) ?? 0) : undefined
     }
     history={(
       hashtag.get('history') as Immutable.Collection.Indexed<
@@ -89,8 +88,7 @@ export const CompatibilityHashtag: React.FC<{
     name={hashtag.name}
     to={`/tags/${hashtag.name}`}
     people={
-      (hashtag.history[0].accounts as unknown as number) * 1 +
-      ((hashtag.history[1]?.accounts ?? 0) as unknown as number) * 1
+      hashtag.history[0] ? Number(hashtag.history[0].accounts) + Number(hashtag.history[1]?.accounts ?? 0) : undefined
     }
     history={hashtag.history
       .map((day) => (day.uses as unknown as number) * 1)
@@ -147,7 +145,7 @@ export const Hashtag: React.FC<HashtagProps> = ({
       ) : typeof people !== 'undefined' ? (
         <ShortNumber value={people} renderer={accountsCountRenderer} />
       ) : (
-        <Skeleton width={100} />
+        name ? null : <Skeleton width={100} />
       )}
     </div>
 
@@ -157,7 +155,7 @@ export const Hashtag: React.FC<HashtagProps> = ({
       </div>
     )}
 
-    {withGraph && (
+    {withGraph && (!name || !!history?.length) && (
       <div className='trends__item__sparkline'>
         <SilentErrorBoundary>
           <Sparklines

@@ -1,3 +1,4 @@
+import { optionalRead, unavailable } from '../../../../server-compat.mjs';
 import {
   apiRequestPost,
   apiRequestPut,
@@ -31,11 +32,21 @@ export const apiGetCollection = (collectionId: string) =>
     `v1/collections/${collectionId}`,
   );
 
+type CollectionList = 'collections' | 'in_collections';
+const listPath = (accountId: string, list: CollectionList) => `v1/accounts/${accountId}/${list}` as const;
+export const collectionListUnavailable = (accountId: string, list: CollectionList) =>
+  unavailable(listPath(accountId, list));
+
+function readCollectionList(accountId: string, list: CollectionList): Promise<ApiCollectionsJSON> {
+  const path = listPath(accountId, list);
+  return optionalRead(path, () => apiRequestGet<ApiCollectionsJSON>(path), () => ({ collections: [] }));
+}
+
 export const apiGetCollectionsCreatedByAccount = (accountId: string) =>
-  apiRequestGet<ApiCollectionsJSON>(`v1/accounts/${accountId}/collections`);
+  readCollectionList(accountId, 'collections');
 
 export const apiGetCollectionsFeaturingAccount = (accountId: string) =>
-  apiRequestGet<ApiCollectionsJSON>(`v1/accounts/${accountId}/in_collections`);
+  readCollectionList(accountId, 'in_collections');
 
 export const apiAddCollectionItem = (collectionId: string, accountId: string) =>
   apiRequestPost<WrappedCollectionAccountItem>(

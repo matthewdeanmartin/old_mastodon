@@ -26,6 +26,8 @@ export const Picker: FC<PickerProps> = ({
 
   return (
     <PickerRaw
+      // Emoji Mart builds its custom categories when the picker mounts.
+      key={emojis.length > 0 ? 'with-custom' : 'standard'}
       data={EmojiData}
       custom={emojis}
       include={categories}

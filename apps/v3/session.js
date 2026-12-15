@@ -1,3 +1,4 @@
+import { verifyAccount } from '../adapter-auth/verify-account.mjs';
 import { t } from '../adapter-i18n/intl.mjs';
 import { hostedConfig, hostedDefaults, hostedSession } from '../hosted/hosted.mjs';
 import { sanitizeServerData } from '../adapter-safety/server-data.mjs';
@@ -13,7 +14,7 @@ export function instanceOrigin(value) {
 }
 export async function json(origin, path, options = {}) {
   const response = await fetch(origin + path, { ...options, signal:AbortSignal.timeout(20000), redirect: 'error' });
-  if (!response.ok) throw new Error(t('old_mastodon.session.request_failed',{status:response.status}));
+  if (!response.ok) throw Object.assign(new Error(t('old_mastodon.session.request_failed',{status:response.status})), { status: response.status });
   // Server data is untrusted (see ../adapter-safety/server-data.mjs).
   return sanitizeServerData(await response.json());
 }
@@ -76,9 +77,12 @@ export async function restore() {
     const shared = sharedSignIn();
     if (shared) {
       try {
-        await json(shared.origin, '/api/v1/accounts/verify_credentials', { headers:{ Authorization:`Bearer ${shared.token}` } });
+        await verifyAccount(json, shared);
         if (sharedSignIn()?.token === shared.token) sessionStorage.setItem(sessionKey, JSON.stringify(shared));
-      } catch { if (sharedSignIn()?.token === shared.token) clearSharedSignIn(); }
+      } catch (error) {
+        if (error.retryVerification) throw error;
+        if (sharedSignIn()?.token === shared.token) clearSharedSignIn();
+      }
     }
   }
   const session = JSON.parse(sessionStorage.getItem(sessionKey) || 'null');

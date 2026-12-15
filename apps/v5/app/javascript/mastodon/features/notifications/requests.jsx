@@ -16,6 +16,7 @@ import {
   acceptNotificationRequests,
   dismissNotificationRequests,
 } from 'mastodon/actions/notification_requests';
+import { notificationRequestsUnavailable } from 'mastodon/api/notifications';
 import { CheckBox } from 'mastodon/components/check_box';
 import { Column } from '@/mastodon/components/column';
 import { Icon } from 'mastodon/components/icon';
@@ -190,7 +191,7 @@ export const NotificationRequests = ({ multiColumn }) => {
       <ColumnHeader
         withBackButton
         title={intl.formatMessage(messages.title)}
-        extraButtons={
+        extraButtons={!notificationRequestsUnavailable() &&
           <ColumnHeaderButton icon={GearIcon} onClick={openNotificationRequestsSettings}>
               <FormattedMessage
                 id='notifications.settings'
@@ -209,7 +210,7 @@ export const NotificationRequests = ({ multiColumn }) => {
         showLoading={isLoading && notificationRequests.size === 0}
         hasMore={hasMore}
         onLoadMore={handleLoadMore}
-        emptyMessage={<FormattedMessage id='empty_column.notification_requests' defaultMessage='All clear! There is nothing here. When you receive new notifications, they will appear here according to your settings.' />}
+        emptyMessage={notificationRequestsUnavailable() ? <FormattedMessage id="old_mastodon.notification_requests.unavailable" defaultMessage="Filtered notifications are unavailable on this server." /> : <FormattedMessage id='empty_column.notification_requests' defaultMessage='All clear! There is nothing here. When you receive new notifications, they will appear here according to your settings.' />}
       >
         {notificationRequests.map(request => (
           <NotificationRequest

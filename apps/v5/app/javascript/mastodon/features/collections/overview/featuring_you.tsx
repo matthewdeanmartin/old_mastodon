@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 
+import { collectionListUnavailable } from 'mastodon/api/collections';
 import { FormattedMessage } from 'react-intl';
 
 import { useAccount } from '@/mastodon/hooks/useAccount';
@@ -40,6 +41,10 @@ export const CollectionsFeaturingYou: React.FC = () => {
 
   if (status === 'error' || !accountId) {
     return <CollectionListError />;
+  }
+
+  if (collectionListUnavailable(accountId, 'in_collections')) {
+    return <EmptyState message={<FormattedMessage id='old_mastodon.collections.unavailable' defaultMessage='Collections are unavailable on this server.' />} />;
   }
 
   if (status === 'loading') {

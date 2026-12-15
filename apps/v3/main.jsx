@@ -1,3 +1,4 @@
+import { verifyAccount } from '../adapter-auth/verify-account.mjs';
 import { applyServerFeatures } from '../adapter-backfill/server-features.mjs';
 import LanguageSelect from './language-select';
 import AppearanceSelect from './appearance-select';
@@ -30,11 +31,12 @@ class SignIn extends React.Component {
     return <main className="login"><h1>Old Mastodon v3</h1><p>{t('old_mastodon.sign_in.subtitle',{version:'3.5.19'})}</p>
       <LanguageSelect/><AppearanceSelect /><LayoutSelect versionDefault="advanced" /><form onSubmit={this.submit}><label>{t('old_mastodon.sign_in.instance')}<input required value={this.state.instance} onChange={e => this.setState({instance:e.target.value})} /></label><label className="old-mastodon-push"><input type="checkbox" defaultChecked={staySignedIn()} onChange={e => setStaySignedIn(e.target.checked)} /> {t('old_mastodon.sign_in.stay')}</label>{pushSupported() && <label className="old-mastodon-push"><input type="checkbox" checked={this.state.push} onChange={e => this.setState({push:e.target.checked})} /> {t('old_mastodon.push.ask')}</label>}<button className="button" disabled={this.state.busy}>{t('old_mastodon.sign_in.submit')}</button></form>
       {this.state.error && <p role="alert">{this.state.error}</p>}
+      {this.props.retryVerification && <button type="button" className="button" onClick={() => location.reload()}>{t('old_mastodon.requests.retry')}</button>}
       <p>{t('old_mastodon.sign_in.password_note')}</p><p>{t('old_mastodon.sign_in.browse_unavailable')}</p><a href="../">{t('old_mastodon.sign_in.choose_version')}</a>
     </main>;
   }
 }
-const showLogin = error => ReactDOM.render(<SignIn error={error}/>,mount);
+const showLogin = (error, retryVerification = false) => ReactDOM.render(<SignIn retryVerification={retryVerification} error={error}/>,mount);
 const showLoading = () => ReactDOM.render(<p role="status">{t('old_mastodon.loading')}</p>,mount);
 showLoading();
 applyLinkedLayout();
@@ -43,7 +45,7 @@ initializeLocale().then(() => {
   return restore();
 }).then(async session => {
   if (!session) {showLogin(); return;}
-  const account = normalizeResponse(await json(session.origin,'/api/v1/accounts/verify_credentials',{headers:{Authorization:`Bearer ${session.token}`}}));
+  const account = normalizeResponse(await verifyAccount(json, session));
   sessionStorage.setItem('old-mastodon:v3:session',JSON.stringify({...session,accountId:account.id}));
   // Push notifications, if asked for on the sign-in screen (never blocks start-up).
   if (account) enablePush({ origin: session.origin, token: session.token, scope: session.scope, openUrl: location.origin + location.pathname + '#/notifications' });
@@ -84,4 +86,7 @@ initializeLocale().then(() => {
   // Same root element as the original page: <div class="app-holder" id="mastodon">.
   mount.className='app-holder';
   ReactDOM.render(<Mastodon locale={locale}/>,mount);
-}).catch(error => {sessionStorage.removeItem('old-mastodon:v3:session');showLogin(error.message);});
+}).catch(error => {
+  if (!error.retryVerification) sessionStorage.removeItem('old-mastodon:v3:session');
+  showLogin(error.message, error.retryVerification);
+});

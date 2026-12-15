@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { useEffect } from 'react';
 
+import { collectionListUnavailable } from 'mastodon/api/collections';
 import { FormattedMessage } from 'react-intl';
 
 import { PlusIcon } from '@phosphor-icons/react';
@@ -90,6 +91,10 @@ export const CollectionsCreatedByAccount: React.FC = () => {
 
   if (status === 'error' || !accountId) {
     return <CollectionListError />;
+  }
+
+  if (collectionListUnavailable(accountId, 'collections')) {
+    return <EmptyState message={<FormattedMessage id='old_mastodon.collections.unavailable' defaultMessage='Collections are unavailable on this server.' />} />;
   }
 
   if (status === 'loading') {

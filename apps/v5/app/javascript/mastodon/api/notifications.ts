@@ -1,3 +1,6 @@
+import LinkHeader from 'http-link-header';
+
+import { optionalRead, unavailable } from '../../../../server-compat.mjs';
 import api, {
   apiRequest,
   getLinks,
@@ -55,22 +58,23 @@ export const apiFetchNotificationGroups = async (params?: {
 export const apiClearNotifications = () =>
   apiRequest<undefined>('POST', 'v1/notifications/clear');
 
+const requestListPath = '/api/v1/notifications/requests';
+export const notificationRequestsUnavailable = () => unavailable(requestListPath);
+
 export const apiFetchNotificationRequests = async (
   params?: {
     since_id?: string;
   },
   url?: string,
-) => {
-  const response = await api().request<ApiNotificationRequestJSON[]>({
-    method: 'GET',
-    url: url ?? '/api/v1/notifications/requests',
-    params,
-  });
-
-  return {
-    requests: response.data,
-    links: getLinks(response),
+): Promise<{ requests: ApiNotificationRequestJSON[]; links: ReturnType<typeof getLinks> }> => {
+  const read = async () => {
+    const response = await api().request<ApiNotificationRequestJSON[]>({
+      method: 'GET', url: url ?? requestListPath, params,
+    });
+    return { requests: response.data, links: getLinks(response) };
   };
+  if (url) return read();
+  return optionalRead(requestListPath, read, () => ({ requests: [], links: new LinkHeader() }));
 };
 
 export const apiFetchNotificationRequest = async (id: string) => {

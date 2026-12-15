@@ -1,6 +1,8 @@
 // Entry point for the Mastodon 5.0 interface on a static site. It replaces the
 // page the Rails server would render: sign in with OAuth, build the initial
 // state the server used to embed, then start Mastodon's own application.
+import { verifyAccount } from '../adapter-auth/verify-account.mjs';
+import { readInstance } from './server-compat.mjs';
 import axios from 'axios';
 import { StrictMode, useState } from 'react';
 import { createRoot } from 'react-dom/client';
@@ -28,7 +30,7 @@ const VERSION = __OLD_MASTODON_UPSTREAM_VERSION__;
 const mount = document.getElementById('mastodon');
 const root = createRoot(mount);
 
-function SignIn({ error: initialError = '' }) {
+function SignIn({ error: initialError = '', retryVerification }) {
   const [instance, setInstance] = useState(defaultServer('mastodon.social'));
   const [busy, setBusy] = useState(false);
   const [push, setPush] = useState(false);
@@ -49,11 +51,12 @@ function SignIn({ error: initialError = '' }) {
   return <main className="login"><h1>Old Mastodon v5</h1><p>{t('old_mastodon.sign_in.subtitle', { version: VERSION })}</p>
     <LanguageSelect /><AppearanceSelect /><LayoutSelect versionDefault="single" /><form onSubmit={submit}><label>{t('old_mastodon.sign_in.instance')}<input required value={instance} onChange={e => setInstance(e.target.value)} /></label><label className="old-mastodon-push"><input type="checkbox" defaultChecked={staySignedIn()} onChange={e => setStaySignedIn(e.target.checked)} /> {t('old_mastodon.sign_in.stay')}</label>{pushSupported() && <label className="old-mastodon-push"><input type="checkbox" checked={push} onChange={e => setPush(e.target.checked)} /> {t('old_mastodon.push.ask')}</label>}<button className="button" disabled={busy}>{t('old_mastodon.sign_in.submit')}</button> <button type="button" className="button button-secondary" onClick={browse}>{t('old_mastodon.sign_in.browse')}</button></form>
     {error && <p role="alert">{error}</p>}
+      {retryVerification && <button type="button" className="button" onClick={() => location.reload()}>{t('old_mastodon.requests.retry')}</button>}
     <p>{t('old_mastodon.sign_in.password_note')}</p><a href="../">{t('old_mastodon.sign_in.choose_version')}</a>
   </main>;
 }
 
-const showLogin = error => root.render(<SignIn error={error} />);
+const showLogin = (error, retryVerification = false) => root.render(<SignIn retryVerification={retryVerification} error={error} />);
 
 async function publicJson(origin, path) {
   try { return await json(origin, path); } catch { return null; }
@@ -76,7 +79,7 @@ function feedAccess(value, fallback) {
 async function start(session) {
   const authorization = { headers: { Authorization: `Bearer ${session.token}` } };
   // Guests look around signed out: no account and no token.
-  const account = session.guest ? null : await json(session.origin, '/api/v1/accounts/verify_credentials', authorization);
+  const account = session.guest ? null : await verifyAccount(json, session);
   if (account) sessionStorage.setItem('old-mastodon:v5:session', JSON.stringify({ ...session, accountId: account.id }));
   // Push notifications, if asked for on the sign-in screen (never blocks start-up).
   if (account) enablePush({ origin: session.origin, token: session.token, scope: session.scope, openUrl: location.origin + location.pathname + '#/notifications' });
@@ -86,7 +89,7 @@ async function start(session) {
   const pref = (key, fallback, valid = value => value !== undefined && value !== null) => (valid(preferences?.[key]) ? preferences[key] : fallback);
 
   const [instance, serverLanguages] = await Promise.all([
-    publicJson(session.origin, '/api/v2/instance'),
+    readInstance(path => json(session.origin, '/api/' + path), session.origin).catch(() => null),
     publicJson(session.origin, '/api/v1/instance/languages'),
   ]);
   let settings = {};
@@ -156,7 +159,7 @@ async function start(session) {
       default_language: pref('posting:default:language', account?.source?.language || locale),
       default_quote_policy: pref('posting:default:quote_policy', account?.source?.quote_policy),
     },
-    languages: postingLanguages(serverLanguages),
+    languages: postingLanguages(serverLanguages ?? instance?.languages),
     role: account?.role,
     features: [],
     settings,
@@ -202,4 +205,7 @@ applyLinkedLayout();
 initializeLocale().then(() => restore()).then(session => {
   if (!session) { showLogin(); return; }
   return start(session);
-}).catch(error => { sessionStorage.removeItem('old-mastodon:v5:session'); showLogin(error.message); });
+}).catch(error => {
+  if (!error.retryVerification) sessionStorage.removeItem('old-mastodon:v5:session');
+  showLogin(error.message, error.retryVerification);
+});

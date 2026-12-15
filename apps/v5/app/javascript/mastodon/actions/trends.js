@@ -1,3 +1,4 @@
+import { optionalRead } from '../../../../server-compat.mjs';
 import api, { getLinks } from '../api';
 
 import { importFetchedStatuses, importFetchedAccounts } from './importer';
@@ -21,8 +22,8 @@ export const TRENDS_STATUSES_EXPAND_FAIL    = 'TRENDS_STATUSES_EXPAND_FAIL';
 export const fetchTrendingHashtags = () => (dispatch) => {
   dispatch(fetchTrendingHashtagsRequest());
 
-  api()
-    .get('/api/v1/trends/tags')
+  const client = api();
+  optionalRead('/api/v1/trends/tags', () => client.get('/api/v1/trends/tags'), () => client.get('/api/v1/trends'))
     .then(({ data }) => dispatch(fetchTrendingHashtagsSuccess(data)))
     .catch(err => dispatch(fetchTrendingHashtagsFail(err)));
 };

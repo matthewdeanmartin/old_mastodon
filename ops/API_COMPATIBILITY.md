@@ -65,3 +65,26 @@ Tested the local 4.7.7 build in Chromium against Docker GoToSocial `0.22.1+git-f
 | --- | --- |
 | Open a known hashtag | Both the tag details and timeline returned 200. The details contained `history: []`, and the timeline contained the seeded post. After the fix the page showed the tag, follow button and post, and omitted the unavailable statistics. |
 | Insert a custom emoji | The authenticated emoji list included categorized and uncategorized uploads and had no ETag. The fixed 4.7 picker showed the uncategorized emoji and inserted `:probebare:` into the composer on first load and after reload. |
+
+### Compatibility survey with the v5 client
+
+Chromium ran the local static build at checkout `a6c7460f`. Public-server tests used guest mode and read-only requests. Signed-in tests used the existing local GTS container.
+
+| Server and scenario | Observation |
+| --- | --- |
+| Mastodon 4.7.7 on mastodon.au | The local public timeline and photography hashtag timeline each returned 20 posts. Explore displayed 10 trending tags, and the directory displayed profiles. Authenticated actions were outside this guest test. |
+| Akkoma 3.20.1 on pleroma.envs.net | The public timeline returned 20 posts and the directory displayed profiles. Both screens also showed a 404 popup. The instance supports v1 instance metadata. The client requested v2 and received 404. Trending tags returned 404 and the UI displayed an empty list. |
+| GTS 0.22.3, followed hashtags | Following a local tag succeeded. Its timeline displayed a public test post. Opening Followed Hashtags then showed the page-render error. The v5 list reads the first history entry even when GTS sends an empty array. |
+| GTS, collections and notification requests | The account collections endpoint returned 404 and the column displayed an error. The notification requests endpoint also returned 404, but its column displayed both “All clear!” and an error popup. |
+| GTS, rate limiting during version switching | Rapid page reloads reached the local server's rate limit. Switching to v4.7 then received 429 on credential verification and showed the sign-in screen. The shared sign-in restoration code clears the saved sign-in on any verification failure, including transient errors. |
+
+A separate Playwright check delayed an uncategorized custom emoji response with no ETag until after the picker opened. The v4.7 picker inserted the emoji immediately. In v3 and v4 the emoji only appeared after closing and reopening the picker. In v5 it was absent on first open, and the v5 database reader still requires an ETag before returning the stored custom emoji list. The v0 composer has no equivalent picker. The v0, v3 and v4 hashtag timelines all displayed the public GTS test post.
+
+### Maintaining the v5 compatibility changes
+
+The per-file record for v5 is in [frontend-patches.json](frontend-patches.json). After importing a new frontend, check the following behaviors in addition to running the source preservation test.
+
+- When v2 instance discovery returns 404, both startup and the Mastodon store read v1 metadata. Posting languages can come from that metadata. A missing tag-trends route falls back to the original v1 trends route. Keep the fallback limited to 404 so permission and service failures remain visible.
+- GoToSocial can return an empty hashtag history and an emoji list without an ETag. Verify Followed Hashtags, then open the picker before the emoji response arrives and insert a custom emoji. Keep the storage and picker patches together.
+- Check both collection tabs and Filtered Notifications against an instance lacking the list APIs. The columns should explain the capability is unavailable and omit their create or settings controls. Successful empty lists keep their normal UI.
+- In all five clients, a transient failure verifying a saved credential blocks entry and offers Retry and preserves the credential for a fresh verification. A rejected credential still fails sign-in. The browser regression cases are in [server-restoration.spec.cjs](../tests/e2e/server-restoration.spec.cjs).

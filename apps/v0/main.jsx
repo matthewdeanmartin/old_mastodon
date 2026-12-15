@@ -1,11 +1,12 @@
 // Entry point for v0, the reconstructed 2016 interface. Sign-in uses the same
 // OAuth flow as the other versions; the screen follows the original
 // app/views/layouts/auth.html.haml and auth/sessions/new.html.haml.
+import { verifyAccount } from '../adapter-auth/verify-account.mjs';
 import React, { useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import App, { Logo } from './app';
 import { api, session } from './api';
-import { restore, signIn, startGuest } from './session';
+import { json, restore, signIn, startGuest } from './session';
 import { initializeLocale } from './locale';
 import AppearanceSelect from './appearance-select';
 import { setStaySignedIn, staySignedIn } from '../adapter-auth/signin.mjs';
@@ -14,7 +15,7 @@ import { defaultServer } from '../hosted/hosted.mjs';
 
 const root = createRoot(document.getElementById('app'));
 
-function SignIn({ error: initialError = '' }) {
+function SignIn({ error: initialError = '', retryVerification }) {
   const [instance, setInstance] = useState(defaultServer('mastodon.social'));
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState(initialError);
@@ -40,6 +41,7 @@ function SignIn({ error: initialError = '' }) {
           <div className="actions"><button type="submit" disabled={busy}>{t('old_mastodon.sign_in.submit')}</button></div>
         </form>
         {error && <p className="error" role="alert">{error}</p>}
+      {retryVerification && <button type="button" className="button" onClick={() => location.reload()}>{t('old_mastodon.requests.retry')}</button>}
         <AppearanceSelect experimentalVersion="0.1" />
         <div className="form-footer">
           <a href="#" onClick={event => { event.preventDefault(); browse(); }}>{t('old_mastodon.sign_in.browse')}</a><br />
@@ -51,12 +53,12 @@ function SignIn({ error: initialError = '' }) {
   );
 }
 
-const showLogin = error => root.render(<SignIn error={error} />);
+const showLogin = (error, retryVerification = false) => root.render(<SignIn retryVerification={retryVerification} error={error} />);
 
 async function start(current) {
   let me = null;
   if (current.token) {
-    me = (await api('/api/v1/accounts/verify_credentials')).data;
+    me = await verifyAccount(json, current);
     sessionStorage.setItem('old-mastodon:v0:session', JSON.stringify({ ...current, accountId: me.id }));
   }
   // Guests start on the server's contact (admin) profile: v0 had no public timeline.
@@ -75,4 +77,7 @@ root.render(<p className="nothing-here">{t('old_mastodon.loading')}</p>);
 initializeLocale()
   .then(() => restore())
   .then(current => (current ? start(current) : showLogin()))
-  .catch(error => { sessionStorage.removeItem('old-mastodon:v0:session'); showLogin(error.message); });
+  .catch(error => {
+  if (!error.retryVerification) sessionStorage.removeItem('old-mastodon:v0:session');
+  showLogin(error.message, error.retryVerification);
+});

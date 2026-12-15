@@ -6,6 +6,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- Posts from other servers now keep heading text as bold paragraphs. Text inside unsupported formatting and tables also stays readable. [#8](https://github.com/matthewdeanmartin/old_mastodon/issues/8)
+
 ## [1.0.1] - 2026-12-06
 ### Fixed
 - Fixed notification and custom emoji loading on GoToSocial and stopped repeated requests and 404 popups for unsupported notification and translation features.

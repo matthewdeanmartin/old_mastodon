@@ -18,7 +18,7 @@ test('ordinary Mastodon post HTML survives sanitizing', () => {
     + 'see <a href="https://example.social/tags/cats" class="mention hashtag" rel="tag">#<span>cats</span></a><br />and '
     + '<a href="https://example.org/a-long-path" rel="nofollow noopener" translate="no"><span class="invisible">https://</span><span class="ellipsis">example.org/a-lo</span><span class="invisible">ng-path</span></a></p>';
   const clean = sanitizeHtml(html);
-  for (const kept of ['class="u-url mention"', 'href="https://example.social/@bob"', 'class="mention hashtag"', 'rel="tag"', '<br>', 'class="invisible"', 'class="ellipsis"']) {
+  for (const kept of ['class="u-url mention"', 'href="https://example.social/@bob"', 'class="mention hashtag"', 'rel="tag nofollow noopener"', '<br>', 'class="invisible"', 'class="ellipsis"']) {
     assert.ok(clean.includes(kept), `kept ${kept}: ${clean}`);
   }
 });

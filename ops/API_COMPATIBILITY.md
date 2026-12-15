@@ -21,6 +21,23 @@ automated checks, see [compatibility reports](MAINTENANCE_AUTOMATION.md).
 Do not change historical source baselines as an incidental API repair. Baseline
 changes require provenance, license review and visual comparison.
 
+## Shared rich text handling, 2026-12-14
+
+[Issue #8](https://github.com/matthewdeanmartin/old_mastodon/issues/8) exposed
+a difference between servers that send raw heading tags and Mastodon's web
+clients, which expect the server to convert them to bold paragraphs. All five
+clients use [the shared response adapter](../apps/adapter-safety/server-data.mjs)
+for post HTML, bios and profile field values. This change lives outside the
+imported trees, so it has no per-file entry in the frontend patch ledger.
+
+On upgrades, compare the adapter with [Mastodon 4.7.7's strict sanitizer](https://github.com/mastodon/mastodon/blob/v4.7.7/lib/sanitize_ext/sanitize_config.rb)
+and the new release's `app/javascript/config/html-tags.json`. Check tags,
+attributes, classes, link schemes and heading conversion. The adapter also
+separates table cells and rows, preserves the `tag` and `me` link relations
+and leaves out MathML conversion. Media attachments and preview embeds have
+separate rules. Run `node --test tests/unit/server-html.test.mjs` to check
+ordinary posts, repeated sanitization and both modern HTML renderers.
+
 ## GoToSocial browser check, 2026-12-06
 
 Tested the local static build under `/old_mastodon/` in Chromium against a separate loopback origin running GoToSocial 0.22.3+git-5a6c8e2 in Docker with SQLite. Two local accounts completed the application's OAuth flow. The checkout was at `02871e56`.

@@ -1,1 +1,0 @@
-import{o as e}from"./index-CeMQ07-d.js";import{c as t}from"./react-intl-ClshL4sl.js";var n=e(),r=({component:e,props:r})=>{let i=t();return(0,n.jsx)(e,{...r,intl:i})},i=e=>{let t=t=>(0,n.jsx)(r,{component:e,props:t});return t.displayName=`injectIntl(${(e.displayName??e.name)||`Component`})`,t};export{i as t};

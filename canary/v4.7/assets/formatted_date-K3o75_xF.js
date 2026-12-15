@@ -1,1 +1,0 @@
-import{o as e}from"./index-CeMQ07-d.js";import{t}from"./react-intl-ClshL4sl.js";var n=e(),r=e=>(0,n.jsx)(t,{...e,children:t=>(0,n.jsx)(`time`,{dateTime:i(e.value),className:e.className,children:t})}),i=e=>{if(!e)return``;try{return new Date(e).toISOString()}catch{return e.toString()}};export{r as t};

@@ -1,0 +1,1 @@
+import{o as e}from"./index-DPI0BH-F.js";var t=e(),n=({width:e,height:n})=>(0,t.jsx)(`span`,{className:`skeleton`,style:{width:e,height:n},children:`‌`});export{n as t};

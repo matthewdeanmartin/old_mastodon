@@ -27,11 +27,11 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: '24'
           cache: npm
-      - uses: astral-sh/setup-uv@v10.4.0
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
           version: '0.13.10'
           enable-cache: false
@@ -65,7 +65,7 @@ jobs:
           SUITE: ${{ inputs.full && 'test:e2e' || 'test:smoke' }}
         run: npm run "$SUITE"
       - id: candidate
-        uses: actions/upload-pages-artifact@v5.0.0
+        uses: actions/upload-pages-artifact@v5.0.1
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:
           name: tested-canary-${{ github.run_id }}-${{ github.run_attempt }}
